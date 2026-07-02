@@ -356,7 +356,7 @@ class RenderCuratedSeriesTests(unittest.TestCase):
                         "numbering_policy": "no-renumbering",
                         "note": "In the Baxter--Sagart grouping followed here, {secondary_gsc_id} is treated under {primary_gsc_id}.",
                         "primary_render_note": "In the Baxter--Sagart grouping followed here, {secondary_gsc_id} is treated under {primary_gsc_id}.",
-                        "secondary_cross_reference_note": "Schuessler distinguishes ({secondary_gsc_id}) as a separate series. In the Baxter--Sagart grouping followed here, the ({secondary_gsc_id}) series is treated under ({primary_gsc_id}). The present entry is retained as a Schuessler cross-reference.",
+                        "secondary_cross_reference_note": "Schuessler distinguishes {secondary_gsc_id} as a separate series. In the Baxter--Sagart grouping followed here, the {secondary_gsc_id} series is treated under {primary_gsc_id}. Retained as a Schuessler cross-reference.",
                     }
                 ],
             }
@@ -368,11 +368,11 @@ class RenderCuratedSeriesTests(unittest.TestCase):
             )
             primary_block = evaluate_pilot_render.extract_entry_block(doc, "04-26") or ""
             secondary_block = evaluate_pilot_render.extract_entry_block(doc, "04-29") or ""
-            self.assertIn("Baxter--Sagart grouping: Schuessler (04-29)", primary_block)
-            self.assertIn(r"\item \textbf{Schuessler (04-29) series} (止)", primary_block)
+            self.assertIn("Baxter--Sagart grouping, Schuessler 04-29.", primary_block)
+            self.assertIn(r"\textbf{Schuessler 04-29}", primary_block)
             self.assertIn(r"{\large{ty₈}},", primary_block)
-            self.assertIn("retained as a Schuessler cross-reference", secondary_block)
-            self.assertNotIn(r"\item \textbf{Schuessler (04-29) series}", secondary_block)
+            self.assertIn("Retained as a Schuessler cross-reference", secondary_block)
+            self.assertNotIn(r"\textbf{Schuessler (04-29) series}", secondary_block)
 
     def test_baxter_sagart_rendering_report_lists_four_overrides(self) -> None:
         entries = self.load_active_entries()

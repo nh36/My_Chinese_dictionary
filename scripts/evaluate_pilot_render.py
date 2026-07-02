@@ -13,7 +13,7 @@ DEFAULT_INPUT_DIR = "data/entries/curation"
 DEFAULT_TEX_PATH = "build/generated_curated_series_sample.tex"
 DEFAULT_REPORT_OUT = "reports/pilot_render_readiness.md"
 TEXTSUP_RE = re.compile(r"\\textsuperscript\{[^}]*\}")
-CROSS_REFERENCE_MARKER = "retained as a Schuessler cross-reference"
+CROSS_REFERENCE_MARKER = "Retained as a Schuessler cross-reference"
 ENTRY_MARKER_RE = re.compile(r"\\paragraph\{\\textoversetlarge\{([^}]+)\}")
 
 

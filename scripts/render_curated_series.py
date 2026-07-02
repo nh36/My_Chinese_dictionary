@@ -2206,9 +2206,9 @@ def render_baxter_sagart_secondary_cross_reference_entry(
         else f"\\paragraph{{\\textoversetlarge{{{entry_id}}}{{\\huge{{{heading_character}}}}}}}"
     )
     note_template = merge.get("secondary_cross_reference_note") or (
-        "Schuessler distinguishes ({secondary_gsc_id}) as a separate series. "
-        "In the Baxter--Sagart grouping followed here, the ({secondary_gsc_id}) series is treated under ({primary_gsc_id}). "
-        "The present entry is retained as a Schuessler cross-reference."
+        "Schuessler distinguishes {secondary_gsc_id} as a separate series. "
+        "In the Baxter--Sagart grouping followed here, the {secondary_gsc_id} series is treated under {primary_gsc_id}. "
+        "Retained as a Schuessler cross-reference."
     )
     note_text = format_override_note(
         note_template,
@@ -2232,7 +2232,7 @@ def render_baxter_sagart_secondary_series_under_primary(
     if secondary_lines and secondary_lines[0].startswith(r"\paragraph{\textoversetlarge{"):
         secondary_lines = secondary_lines[1:]
     lines = [
-        rf"\item \textbf{{Schuessler ({secondary_gsc_id}) series}} ({heading_character})",
+        rf"\item \textbf{{Schuessler {secondary_gsc_id}}} ({heading_character})",
     ]
     lines.extend(secondary_lines)
     return lines
@@ -2246,10 +2246,10 @@ def render_baxter_sagart_primary_grouping_block(
     secondary_ids = merge.get("secondary_gsc_ids") or []
     if not secondary_ids:
         return ""
-    secondary_heading_label = ", ".join(f"({secondary_id})" for secondary_id in secondary_ids)
+    secondary_heading_label = ", ".join(secondary_ids)
     note_template = merge.get("primary_render_note") or merge.get("note") or (
-        "In the Baxter--Sagart grouping followed here, the ({secondary_gsc_id}) series is "
-        "provisionally treated under ({primary_gsc_id}), while retaining Schuessler cross-references."
+        "In the Baxter--Sagart grouping followed here, the {secondary_gsc_id} series is "
+        "provisionally treated under {primary_gsc_id}, while retaining Schuessler cross-references."
     )
     note_text = format_override_note(
         note_template,
@@ -2258,7 +2258,7 @@ def render_baxter_sagart_primary_grouping_block(
     )
     lines = [
         r"\medskip",
-        rf"\noindent\textbf{{Baxter--Sagart grouping: Schuessler {secondary_heading_label}}}.",
+        rf"\noindent{{\small\textbf{{Baxter--Sagart grouping, Schuessler {secondary_heading_label}.}}}}",
         note_text,
         r"\begin{itemize}[noitemsep]",
     ]

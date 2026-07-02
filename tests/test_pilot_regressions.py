@@ -190,21 +190,21 @@ class PilotRegressionTests(unittest.TestCase):
     def test_baxter_sagart_groupings_render_only_approved_pairs(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
         pairings = [("04-26", "04-29"), ("05-37", "13-74"), ("15-07", "27-20"), ("30-19", "30-20")]
-        self.assertEqual(rendered.count(r"\noindent\textbf{Baxter--Sagart grouping: Schuessler"), 4)
-        seen_secondary_ids = re.findall(r"Baxter--Sagart grouping: Schuessler \((\d{2}-\d{2})\)", rendered)
+        self.assertEqual(rendered.count(r"\noindent{\small\textbf{Baxter--Sagart grouping, Schuessler"), 4)
+        seen_secondary_ids = re.findall(r"Baxter--Sagart grouping, Schuessler (\d{2}-\d{2})\.", rendered)
         self.assertEqual(sorted(seen_secondary_ids), sorted([secondary for _, secondary in pairings]))
         for primary_id, secondary_id in pairings:
             primary_block = self.extract_entry_block(rendered, primary_id)
-            self.assertIn(f"Baxter--Sagart grouping: Schuessler ({secondary_id})", primary_block)
-            self.assertIn(rf"\item \textbf{{Schuessler ({secondary_id}) series}}", primary_block)
+            self.assertIn(f"Baxter--Sagart grouping, Schuessler {secondary_id}.", primary_block)
+            self.assertIn(rf"\textbf{{Schuessler {secondary_id}}}", primary_block)
 
     def test_secondary_entries_render_as_cross_references_not_full_duplicates(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
         for primary_id, secondary_id in [("04-26", "04-29"), ("05-37", "13-74"), ("15-07", "27-20"), ("30-19", "30-20")]:
             secondary_block = self.extract_entry_block(rendered, secondary_id)
-            self.assertIn("retained as a Schuessler cross-reference", secondary_block)
+            self.assertIn("Retained as a Schuessler cross-reference", secondary_block)
             self.assertIn(
-                f"the ({secondary_id}) series is provisionally treated under ({primary_id})",
+                f"the {secondary_id} series is provisionally treated under {primary_id}",
                 secondary_block,
             )
             self.assertNotIn(r"\begin{itemize}[noitemsep]", secondary_block)
@@ -253,6 +253,37 @@ class PilotRegressionTests(unittest.TestCase):
         self.assertNotIn("pilot", note_text)
         self.assertNotIn("confirmed", note_text)
         self.assertNotIn("proven", note_text)
+        self.assertNotIn("the present entry", note_text)
+
+    def test_grouping_notes_contain_citations(self) -> None:
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        for entry_id in ["04-26", "04-29", "05-37", "13-74", "15-07", "27-20", "30-19", "30-20"]:
+            block = self.extract_entry_block(rendered, entry_id)
+            grouping_lines = [
+                line for line in block.splitlines()
+                if any(
+                    marker in line
+                    for marker in [
+                        "Baxter--Sagart grouping",
+                        "Schuessler distinguishes",
+                        "provisionally treated under",
+                    ]
+                )
+            ]
+            grouping_text = " ".join(grouping_lines)
+            self.assertIn(r"\parencite", grouping_text,
+                          msg=f"Entry {entry_id} grouping note lacks a citation")
+
+    def test_grouping_note_citation_keys_exist_in_bib(self) -> None:
+        import json as _json
+        overrides_path = ROOT / "data/baxter_sagart/rendering_overrides.json"
+        overrides = _json.loads(overrides_path.read_text(encoding="utf-8"))
+        keys_declared = overrides.get("citation_keys_used") or []
+        bib_text = (ROOT / "asia.bib").read_text(encoding="utf-8")
+        for key in keys_declared:
+            # BibTeX entries appear as @Type{key, so check for {key,
+            self.assertIn(f"{{{key},", bib_text,
+                          msg=f"Citation key '{key}' declared in rendering_overrides.json but not found in asia.bib")
 
     def test_generated_sample_includes_front_matter_and_book_section_titles(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
