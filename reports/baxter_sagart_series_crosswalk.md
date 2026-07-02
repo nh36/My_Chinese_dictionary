@@ -2,7 +2,7 @@
 
 - This is a non-invasive analytic layer. GSC IDs remain the stable reference organization.
 - All groups are draft proposals; no rendered entry movement is applied in this pass.
-- Generated at: 2026-07-02T11:49:00.123458+00:00
+- Generated at: 2026-07-02T21:11:26.919378+00:00
 - GSC series examined from curation packets: 1145
 
 ## Summary
@@ -20,10 +20,10 @@
 - Repository data: `data/entries/curation/*.json`, `data/entries/integrated_series/*.json`, `data/derived/bs_gsr.csv`.
 - Hand-authored B&S note evidence from integrated notes (for explicit merge hints).
 - Located wiki references (for review context, not auto-applied as migration rules):
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR (retrieved 2026-07-02T11:49:00.123458+00:00)
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR (retrieved 2026-07-02T11:49:00.123458+00:00)
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart (retrieved 2026-07-02T11:49:00.123458+00:00)
-  - https://en.wikibooks.org/w/index.php?title=Character_List_for_Karlgren%27s_GSR&oldid=3229525 (retrieved 2026-07-02T11:49:00.123458+00:00)
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR (retrieved 2026-07-02T21:11:26.919378+00:00)
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR (retrieved 2026-07-02T21:11:26.919378+00:00)
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart (retrieved 2026-07-02T21:11:26.919378+00:00)
+  - https://en.wikibooks.org/w/index.php?title=Character_List_for_Karlgren%27s_GSR&oldid=3229525 (retrieved 2026-07-02T21:11:26.919378+00:00)
 
 - Wikiversity/Wikibooks assessment: The Wikiversity/Wikibooks crosswalk pages are primarily character lists with occasional short merger notes (often citing personal communication). They are useful for membership checks but usually do not provide full palaeographic argumentation.
 - Local Baxter–Sagart 2014 copies found and consulted:

@@ -2,7 +2,7 @@
 
 - This report is a second-stage migration dossier. It classifies merger/split proposals for review without moving entries.
 - GSC IDs remain stable; root changes and numbering changes are flagged but not applied.
-- Generated at: 2026-07-02T11:49:00.123458+00:00
+- Generated at: 2026-07-02T21:11:26.919378+00:00
 
 ## Dossier-level summary
 
@@ -79,9 +79,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (0700 (n=3; p. 106); 0746 (n=3; p. 118)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `split-review`
 - draft future note for the printed dictionary: Schuessler treats 03-12 as one series. On the present Baxter–Sagart review, internal clustering appears possible, but the basis seems partly phonological and still needs confirmation before any split is rendered.
 - open questions: Split handling should follow a dedicated split policy and not be mixed with first merge pilot.
@@ -136,12 +136,12 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (GSR 0961 (pp. 151–152; includes 0961a 止 and 0961l 齒)): Base-level clustering and OC/MC rows align both pilot series with no root-change pressure.
   - Baxter & Sagart 2014 English extract (p.172 (止 as phonetic element), p.47 (齒 reconstruction example)): Book text supports graph/phonology context but does not by itself state a migration policy.
 - online references:
-  - Wikiversity Character_List_for_Baxter&Sagart (04-26 section) — https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, support=supports-merger-with-caveat, retrieved 2026-07-02T11:49:00.123458+00:00]: Records Schuessler (2009:98) note on 0961l 齒 and later-added 止 phonetic.
-  - Wikiversity Character_List_for_Schuessler's_CGSR (04-26/04-29) — https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, support=supports-merger-with-caveat, retrieved 2026-07-02T11:49:00.123458+00:00]: Confirms shared 0961 material while preserving Schuessler split IDs.
-  - Wiktionary (止) — https://en.wiktionary.org/wiki/止 [medium, support=background, retrieved 2026-07-02T11:49:00.123458+00:00]: Glyph-origin discussion treats 止 as an independent pictographic graph ('foot; stop').
-  - ZDIC (止) — https://www.zdic.net/hans/%E6%AD%A2 [medium, support=background, retrieved 2026-07-02T11:49:00.123458+00:00]: Shows Shuowen/Kangxi material for 止 and identifies pictographic structure.
-  - zi.tools API (止) — https://zi.tools/api/zi/%E6%AD%A2 [low, support=background, retrieved 2026-07-02T11:49:00.123458+00:00]: Structured dictionary bundle confirms traditional lexicographic glosses but no explicit merge argument.
-  - Xiaoxuetang query attempt (止) — https://xiaoxue.iis.sinica.edu.tw/?char=%E6%AD%A2 [low, support=background, retrieved 2026-07-02T11:49:00.123458+00:00]: Endpoint returned HTTP 400 from this environment; no case-specific data recovered.
+  - Wikiversity Character_List_for_Baxter&Sagart (04-26 section) — https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, support=supports-merger-with-caveat, retrieved 2026-07-02T21:11:26.919378+00:00]: Records Schuessler (2009:98) note on 0961l 齒 and later-added 止 phonetic.
+  - Wikiversity Character_List_for_Schuessler's_CGSR (04-26/04-29) — https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, support=supports-merger-with-caveat, retrieved 2026-07-02T21:11:26.919378+00:00]: Confirms shared 0961 material while preserving Schuessler split IDs.
+  - Wiktionary (止) — https://en.wiktionary.org/wiki/止 [medium, support=background, retrieved 2026-07-02T21:11:26.919378+00:00]: Glyph-origin discussion treats 止 as an independent pictographic graph ('foot; stop').
+  - ZDIC (止) — https://www.zdic.net/hans/%E6%AD%A2 [medium, support=background, retrieved 2026-07-02T21:11:26.919378+00:00]: Shows Shuowen/Kangxi material for 止 and identifies pictographic structure.
+  - zi.tools API (止) — https://zi.tools/api/zi/%E6%AD%A2 [low, support=background, retrieved 2026-07-02T21:11:26.919378+00:00]: Structured dictionary bundle confirms traditional lexicographic glosses but no explicit merge argument.
+  - Xiaoxuetang query attempt (止) — https://xiaoxue.iis.sinica.edu.tw/?char=%E6%AD%A2 [low, support=background, retrieved 2026-07-02T21:11:26.919378+00:00]: Endpoint returned HTTP 400 from this environment; no case-specific data recovered.
 - recommended action: `safe-pilot-merge`
 - draft future note for the printed dictionary: Schuessler distinguishes 04-26 and 04-29, and the separation is reported to hinge on 0961l 齒, where 止 is treated as a later-added phonetic. Baxter–Sagart nevertheless cluster these forms under GSR 0961. Because the present transcription already gives both series root ty and no numbering change is needed, this remains a provisional Baxter–Sagart pilot merge, with an explicit note preserving Schuessler’s graphic-historical distinction.
 - open questions: Confirm Schuessler (2009:98) wording directly from the print source before any rendered migration., Decide whether the 0961l (齒) branch should be described as a historical subseries in printed notes.
@@ -175,9 +175,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (0945 (n=4; p. 149)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `root-changing-review`
 - draft future note for the printed dictionary: Schuessler distinguishes 04-38, 06-14. Baxter–Sagart clustering suggests possible consolidation under 04-38, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Root reassignment review required for merged members (06-14:liṅ).
@@ -211,9 +211,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1260 (n=3; p. 187)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `root-changing-review`
 - draft future note for the printed dictionary: Schuessler distinguishes 05-03, 08-11, 08-22. Baxter–Sagart clustering suggests possible consolidation under 05-03, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Root reassignment review required for merged members (08-11:tek, 08-22:mek).
@@ -268,11 +268,11 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (GSR 1062 (p. 164; 冒/媢/帽 rows all with OC *mˤuk-s)): Case-specific cluster shows identical broad OC root behavior.
   - Baxter & Sagart 2014 local PDFs (character-level search performed; no extended standalone discussion recovered): Available support is mainly table/database-level for this case.
 - online references:
-  - Wikiversity Character_List_for_Baxter&Sagart — https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, support=supports-merger, retrieved 2026-07-02T11:49:00.123458+00:00]: Lists both GSC IDs with shared 1062-family mapping.
-  - Wiktionary (冒) — https://en.wiktionary.org/wiki/%E5%86%92 [medium, support=supports-merger, retrieved 2026-07-02T11:49:00.123458+00:00]: Describes 冒 as phono-semantic and notes relation to 帽 as an original/derived graph.
-  - ZDIC (冒) — https://www.zdic.net/hans/%E5%86%92 [medium, support=supports-merger, retrieved 2026-07-02T11:49:00.123458+00:00]: Records traditional analysis 从冃目 and linked lexical family usage.
-  - zi.tools API (冒) — https://zi.tools/api/zi/%E5%86%92 [low, support=background, retrieved 2026-07-02T11:49:00.123458+00:00]: Structured dictionary fields align with 冒-family derivation but provide no explicit series policy.
-  - Xiaoxuetang query attempt (冒) — https://xiaoxue.iis.sinica.edu.tw/?char=%E5%86%92 [low, support=background, retrieved 2026-07-02T11:49:00.123458+00:00]: Endpoint returned HTTP 400 from this environment; no case-specific data recovered.
+  - Wikiversity Character_List_for_Baxter&Sagart — https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, support=supports-merger, retrieved 2026-07-02T21:11:26.919378+00:00]: Lists both GSC IDs with shared 1062-family mapping.
+  - Wiktionary (冒) — https://en.wiktionary.org/wiki/%E5%86%92 [medium, support=supports-merger, retrieved 2026-07-02T21:11:26.919378+00:00]: Describes 冒 as phono-semantic and notes relation to 帽 as an original/derived graph.
+  - ZDIC (冒) — https://www.zdic.net/hans/%E5%86%92 [medium, support=supports-merger, retrieved 2026-07-02T21:11:26.919378+00:00]: Records traditional analysis 从冃目 and linked lexical family usage.
+  - zi.tools API (冒) — https://zi.tools/api/zi/%E5%86%92 [low, support=background, retrieved 2026-07-02T21:11:26.919378+00:00]: Structured dictionary fields align with 冒-family derivation but provide no explicit series policy.
+  - Xiaoxuetang query attempt (冒) — https://xiaoxue.iis.sinica.edu.tw/?char=%E5%86%92 [low, support=background, retrieved 2026-07-02T21:11:26.919378+00:00]: Endpoint returned HTTP 400 from this environment; no case-specific data recovered.
 - recommended action: `safe-pilot-merge`
 - draft future note for the printed dictionary: Schuessler distinguishes 05-37 and 13-74, although both are organized around 冒-family material. Baxter–Sagart cluster 冒/媢/帽 under GSR 1062 with OC *mˤuk-s, and the current dictionary already gives both series root muk. The pairing is therefore treated as a provisional safe pilot merge, pending a clearer primary citation for Schuessler’s split rationale.
 - open questions: Recover a direct Schuessler citation explaining why 05-37 and 13-74 are separated despite shared 1062 material., Confirm whether any non-1062 evidence should remain as a printed caveat when cross-referencing the secondary ID.
@@ -306,9 +306,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1238 (n=2; p. 186)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `root-changing-review`
 - draft future note for the printed dictionary: Schuessler distinguishes 07-16, 07-19. Baxter–Sagart clustering suggests possible consolidation under 07-16, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Root reassignment review required for merged members (07-19:lay).
@@ -342,9 +342,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1240 (n=2; p. 186)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `overlap-review`
 - draft future note for the printed dictionary: Schuessler distinguishes 07-33, 28-07. Baxter–Sagart clustering suggests possible consolidation under 07-33, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Component contains overlapping proposals; adopt/reject at component scope, not row scope.
@@ -379,9 +379,9 @@
   - Integrated note evidence (data/entries/integrated_series/07-33.json): Baxter \& Sagart (personal communication 11 April 2017) combine Schuessler's 07-33, 18-03, 18-10, and 18-17.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `overlap-review`
 - draft future note for the printed dictionary: Schuessler distinguishes 07-33, 18-03, 18-10, 18-17. Baxter–Sagart clustering suggests possible consolidation under 07-33, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Component contains overlapping proposals; adopt/reject at component scope, not row scope.
@@ -415,9 +415,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1190 (n=4; p. 181); 1173 (n=2; pp. 178-179)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `split-review`
 - draft future note for the printed dictionary: Schuessler treats 12-13 as one series. On the present Baxter–Sagart review, internal clustering appears possible, but the basis seems partly phonological and still needs confirmation before any split is rendered.
 - open questions: Split handling should follow a dedicated split policy and not be mixed with first merge pilot.
@@ -451,9 +451,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1041 (n=5; p. 162); 0013 (n=2; p. 6)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `overlap-review`
 - draft future note for the printed dictionary: Schuessler distinguishes 13-03, 16-08. Baxter–Sagart clustering suggests possible consolidation under 13-03, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Component contains overlapping proposals; adopt/reject at component scope, not row scope.
@@ -487,9 +487,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1244 (n=10; p. 186)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `root-changing-review`
 - draft future note for the printed dictionary: Schuessler distinguishes 13-10, 16-02, 16-28, 16-29. Baxter–Sagart clustering suggests possible consolidation under 13-10, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Root reassignment review required for merged members (16-02:ku, 16-28:ku, 16-29:ku).
@@ -523,9 +523,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1048 (n=3; p. 163); 1102 (n=2; p. 168)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `split-review`
 - draft future note for the printed dictionary: Schuessler treats 13-38 as one series. On the present Baxter–Sagart review, internal clustering appears possible, but the basis seems partly phonological and still needs confirmation before any split is rendered.
 - open questions: Split handling should follow a dedicated split policy and not be mixed with first merge pilot.
@@ -559,9 +559,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1154 (n=3; p. 176)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `note-only-for-now`
 - draft future note for the printed dictionary: Schuessler distinguishes 13-71, 16-36, 36-24. Baxter–Sagart clustering suggests possible consolidation under 13-71, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Add page-level citations in Baxter–Sagart and related references before final migration.
@@ -616,11 +616,11 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (GSR 1009 (p. 158; 蟲 and 融 rows)): Case-specific OC rows align the pair under one base without forcing root renumbering.
   - Baxter & Sagart 2014 English extract (p.124 and p.187 (蟲 *C.lruŋ examples)): Provides direct reconstruction context for the 蟲 branch.
 - online references:
-  - Wikiversity Character_List_for_Baxter&Sagart — https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, support=supports-merger-with-caveat, retrieved 2026-07-02T11:49:00.123458+00:00]: Maps both IDs through 1009 material but gives little narrative explanation.
-  - Wiktionary (蟲) — https://en.wiktionary.org/wiki/%E8%9F%B2 [medium, support=supports-merger-with-caveat, retrieved 2026-07-02T11:49:00.123458+00:00]: Glyph-origin notes and alternant listings support close relation of 蟲/虫 forms.
-  - ZDIC (蟲) — https://www.zdic.net/hans/%E8%9F%B2 [medium, support=supports-merger-with-caveat, retrieved 2026-07-02T11:49:00.123458+00:00]: Lexicographic entries describe 蟲 from three 虫 components and acknowledge graph-family layering.
-  - zi.tools API (蟲) — https://zi.tools/api/zi/%E8%9F%B2 [low, support=background, retrieved 2026-07-02T11:49:00.123458+00:00]: Shows standard-aggregation links between 蟲 and 虫 forms.
-  - Xiaoxuetang query attempt (蟲) — https://xiaoxue.iis.sinica.edu.tw/?char=%E8%9F%B2 [low, support=background, retrieved 2026-07-02T11:49:00.123458+00:00]: Endpoint returned HTTP 400 from this environment; no case-specific data recovered.
+  - Wikiversity Character_List_for_Baxter&Sagart — https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, support=supports-merger-with-caveat, retrieved 2026-07-02T21:11:26.919378+00:00]: Maps both IDs through 1009 material but gives little narrative explanation.
+  - Wiktionary (蟲) — https://en.wiktionary.org/wiki/%E8%9F%B2 [medium, support=supports-merger-with-caveat, retrieved 2026-07-02T21:11:26.919378+00:00]: Glyph-origin notes and alternant listings support close relation of 蟲/虫 forms.
+  - ZDIC (蟲) — https://www.zdic.net/hans/%E8%9F%B2 [medium, support=supports-merger-with-caveat, retrieved 2026-07-02T21:11:26.919378+00:00]: Lexicographic entries describe 蟲 from three 虫 components and acknowledge graph-family layering.
+  - zi.tools API (蟲) — https://zi.tools/api/zi/%E8%9F%B2 [low, support=background, retrieved 2026-07-02T21:11:26.919378+00:00]: Shows standard-aggregation links between 蟲 and 虫 forms.
+  - Xiaoxuetang query attempt (蟲) — https://xiaoxue.iis.sinica.edu.tw/?char=%E8%9F%B2 [low, support=background, retrieved 2026-07-02T21:11:26.919378+00:00]: Endpoint returned HTTP 400 from this environment; no case-specific data recovered.
 - recommended action: `safe-pilot-merge`
 - draft future note for the printed dictionary: Schuessler distinguishes 15-07 and 27-20, while Baxter–Sagart data cluster the relevant material under GSR 1009. Current curation assigns both series root luṅ and requires no numbering change, so this remains a provisional safe pilot merge. Because the packet evidence includes both 蟲 and 虫 spellings, the printed note should state that the consolidation may partly reflect script/variant normalization.
 - open questions: Confirm from primary Schuessler material why 15-07 and 27-20 are separated despite shared 1009 evidence., Decide whether 蟲/虫 variation should be explicitly noted as orthographic layering in the final printed note.
@@ -654,9 +654,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1041 (n=3; p. 162); 0013 (n=2; p. 6)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `overlap-review`
 - draft future note for the printed dictionary: Schuessler treats 16-08 as one series. On the present Baxter–Sagart review, internal clustering appears possible, but the basis seems partly phonological and still needs confirmation before any split is rendered.
 - open questions: Component contains overlapping proposals; adopt/reject at component scope, not row scope., Split handling should follow a dedicated split policy and not be mixed with first merge pilot.
@@ -690,9 +690,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1149 (n=13; pp. 175-176)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `note-only-for-now`
 - draft future note for the printed dictionary: Schuessler distinguishes 16-22, 16-33. Baxter–Sagart clustering suggests possible consolidation under 16-22, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Add page-level citations in Baxter–Sagart and related references before final migration.
@@ -726,9 +726,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (0013 (n=2; p. 6); 1152 (n=1; p. 176)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `note-only-for-now`
 - draft future note for the printed dictionary: Schuessler distinguishes 16-27, 19-22. Baxter–Sagart clustering suggests possible consolidation under 16-27, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Add page-level citations in Baxter–Sagart and related references before final migration.
@@ -762,9 +762,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (0346 (n=5; p. 56); 0303 (n=3; p. 50)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `split-review`
 - draft future note for the printed dictionary: Schuessler treats 22-05 as one series. On the present Baxter–Sagart review, internal clustering appears possible, but the basis seems partly phonological and still needs confirmation before any split is rendered.
 - open questions: Split handling should follow a dedicated split policy and not be mixed with first merge pilot.
@@ -798,9 +798,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (0256 (n=13; pp. 44-45); 0829 (n=1; p. 129)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `root-changing-review`
 - draft future note for the printed dictionary: Schuessler distinguishes 23-11, 25-15. Baxter–Sagart clustering suggests possible consolidation under 23-11, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Root reassignment review required for merged members (25-15:quan).
@@ -834,9 +834,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (0167 (n=2; p. 34)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `note-only-for-now`
 - draft future note for the printed dictionary: Schuessler distinguishes 23-12, 25-13. Baxter–Sagart clustering suggests possible consolidation under 23-12, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Add page-level citations in Baxter–Sagart and related references before final migration.
@@ -870,9 +870,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (0145 (n=2; p. 30); 0186 (n=2; p. 37)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `split-review`
 - draft future note for the printed dictionary: Schuessler treats 24-15 as one series. On the present Baxter–Sagart review, internal clustering appears possible, but the basis seems partly phonological and still needs confirmation before any split is rendered.
 - open questions: Split handling should follow a dedicated split policy and not be mixed with first merge pilot.
@@ -906,9 +906,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1241 (n=6; p. 186)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `root-changing-review`
 - draft future note for the printed dictionary: Schuessler distinguishes 26-03, 26-05, 29-14. Baxter–Sagart clustering suggests possible consolidation under 26-03, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Root reassignment review required for merged members (29-14:nit).
@@ -942,9 +942,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (0595 (n=4; p. 90); 0596 (n=2; p. 90)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `overlap-review`
 - draft future note for the printed dictionary: Schuessler distinguishes 26-16, 26-32. Baxter–Sagart clustering suggests possible consolidation under 26-16, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Component contains overlapping proposals; adopt/reject at component scope, not row scope.
@@ -978,9 +978,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (0595 (n=2; p. 90); 0596 (n=2; p. 90)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `overlap-review`
 - draft future note for the printed dictionary: Schuessler treats 26-16 as one series. On the present Baxter–Sagart review, internal clustering appears possible, but the basis seems partly phonological and still needs confirmation before any split is rendered.
 - open questions: Component contains overlapping proposals; adopt/reject at component scope, not row scope., Split handling should follow a dedicated split policy and not be mixed with first merge pilot.
@@ -1014,9 +1014,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1237 (n=3; p. 186)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `root-changing-review`
 - draft future note for the printed dictionary: Schuessler distinguishes 26-18, 26-30. Baxter–Sagart clustering suggests possible consolidation under 26-18, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Root reassignment review required for merged members (26-30:tsit).
@@ -1050,9 +1050,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (1257 (n=6; p. 187)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `root-changing-review`
 - draft future note for the printed dictionary: Schuessler distinguishes 29-20, 29-33, 31-22. Baxter–Sagart clustering suggests possible consolidation under 29-20, but the historical basis seems incomplete and this should remain a review note until explicit evidence is added.
 - open questions: Root reassignment review required for merged members (31-22:mit).
@@ -1086,9 +1086,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (0399 (n=3; pp. 62-63); 0923 (n=2; p. 145)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `split-review`
 - draft future note for the printed dictionary: Schuessler treats 29-30 as one series. On the present Baxter–Sagart review, internal clustering appears possible, but the basis seems partly phonological and still needs confirmation before any split is rendered.
 - open questions: Split handling should follow a dedicated split policy and not be mixed with first merge pilot.
@@ -1143,11 +1143,11 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (GSR 0503 (p. 77; 勿/物/芴/忽 rows)): Case-specific cluster supports one broad family with unchanged root behavior in current curation.
   - Baxter & Sagart 2014 English extract (p.126 (explicit comparison of 芴 *m̥ˤut and 勿 *mut)): Provides textual context for the same phonological family.
 - online references:
-  - Wikiversity Character_List_for_Baxter&Sagart — https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, support=supports-merger, retrieved 2026-07-02T11:49:00.123458+00:00]: Lists both IDs in the 0503-family region.
-  - Wiktionary (勿) — https://en.wiktionary.org/wiki/%E5%8B%BF [medium, support=supports-merger, retrieved 2026-07-02T11:49:00.123458+00:00]: Glyph-origin and etymology notes align with a stable 勿 head and derived family.
-  - ZDIC (勿) — https://www.zdic.net/hans/%E5%8B%BF [medium, support=supports-merger, retrieved 2026-07-02T11:49:00.123458+00:00]: Shuowen/Kangxi entries describe 勿 as an independent graph with a clear derivative tradition.
-  - zi.tools API (勿) — https://zi.tools/api/zi/%E5%8B%BF [low, support=background, retrieved 2026-07-02T11:49:00.123458+00:00]: Structured dictionary data supports family membership but does not itself decide merge policy.
-  - Xiaoxuetang query attempt (勿) — https://xiaoxue.iis.sinica.edu.tw/?char=%E5%8B%BF [low, support=background, retrieved 2026-07-02T11:49:00.123458+00:00]: Endpoint returned HTTP 400 from this environment; no case-specific data recovered.
+  - Wikiversity Character_List_for_Baxter&Sagart — https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, support=supports-merger, retrieved 2026-07-02T21:11:26.919378+00:00]: Lists both IDs in the 0503-family region.
+  - Wiktionary (勿) — https://en.wiktionary.org/wiki/%E5%8B%BF [medium, support=supports-merger, retrieved 2026-07-02T21:11:26.919378+00:00]: Glyph-origin and etymology notes align with a stable 勿 head and derived family.
+  - ZDIC (勿) — https://www.zdic.net/hans/%E5%8B%BF [medium, support=supports-merger, retrieved 2026-07-02T21:11:26.919378+00:00]: Shuowen/Kangxi entries describe 勿 as an independent graph with a clear derivative tradition.
+  - zi.tools API (勿) — https://zi.tools/api/zi/%E5%8B%BF [low, support=background, retrieved 2026-07-02T21:11:26.919378+00:00]: Structured dictionary data supports family membership but does not itself decide merge policy.
+  - Xiaoxuetang query attempt (勿) — https://xiaoxue.iis.sinica.edu.tw/?char=%E5%8B%BF [low, support=background, retrieved 2026-07-02T21:11:26.919378+00:00]: Endpoint returned HTTP 400 from this environment; no case-specific data recovered.
 - recommended action: `safe-pilot-merge`
 - draft future note for the printed dictionary: Schuessler distinguishes 30-19 and 30-20, but Baxter–Sagart rows place their shared 勿-family material under GSR 0503. Because current transcription already gives both series root mut and no numbering update is needed, this pair is treated as a provisional safe pilot merge, with the secondary ID retained as a Schuessler-facing cross-reference.
 - open questions: Locate a primary Schuessler note explaining why 30-19 and 30-20 were separated., Check whether any early-graph distinctions should be mentioned in the eventual printed note.
@@ -1181,9 +1181,9 @@
   - Baxter-Sagart database (data/derived/bs_gsr.csv) (0607 (n=5; pp. 91-92); 0036 (n=4; p. 10)): Dominant GSR-base clustering and OC examples from imported BS/GSR rows.
   - Baxter & Sagart 2014 (local PDFs, English + Chinese translation) (front matter / methodology sections consulted): Used for framework context; case-by-case page extraction is still pending.
 - online references:
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T11:49:00.123458+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: B&S-oriented character list with occasional short merger notes; mostly list-like.
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Schuessler list baseline; useful for membership checks, not a full argument.
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR [medium, retrieved 2026-07-02T21:11:26.919378+00:00]: Karlgren/GSR list baseline for cluster membership cross-checking.
 - recommended action: `split-review`
 - draft future note for the printed dictionary: Schuessler treats 36-02 as one series. On the present Baxter–Sagart review, internal clustering appears possible, but the basis seems partly phonological and still needs confirmation before any split is rendered.
 - open questions: Split handling should follow a dedicated split policy and not be mixed with first merge pilot.

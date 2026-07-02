@@ -83,6 +83,17 @@ def collapse_consecutive_duplicates(values: list[str]) -> list[str]:
 class PilotLayoutDensityTests(unittest.TestCase):
     @unittest.skipUnless(shutil.which("pdftotext"), "requires pdftotext")
     def test_pdf_preserves_entry_order_in_two_column_reading_order(self) -> None:
+        import json
+        # Load secondary IDs from BS rendering overrides - these intentionally appear
+        # at two locations in the PDF (in the primary grouping block and at their own
+        # cross-reference position), so exclude them from the PDF order check.
+        overrides_path = ROOT / "data/baxter_sagart/rendering_overrides.json"
+        bs_secondary_ids: set[str] = set()
+        if overrides_path.exists():
+            overrides = json.loads(overrides_path.read_text(encoding="utf-8"))
+            for merge in (overrides.get("merges") or []):
+                bs_secondary_ids.update(merge.get("secondary_gsc_ids") or [])
+
         expected_ids = collapse_consecutive_duplicates(
             TEX_ENTRY_ID_RE.findall(TEX_PATH.read_text(encoding="utf-8"))
         )
@@ -91,13 +102,18 @@ class PilotLayoutDensityTests(unittest.TestCase):
         for page in pages:
             observed_ids.extend(entry_id for entry_id, _ in page["left_ids"])  # type: ignore[index]
             observed_ids.extend(entry_id for entry_id, _ in page["right_ids"])  # type: ignore[index]
-        observed_ids = collapse_consecutive_duplicates(observed_ids)
+        # Remove secondary IDs that intentionally appear twice (in primary grouping block
+        # and at their own cross-reference position).
+        observed_ids = collapse_consecutive_duplicates(
+            [eid for eid in observed_ids if eid not in bs_secondary_ids]
+        )
         observed_set = set(observed_ids)
-        expected_subsequence = [entry_id for entry_id in expected_ids if entry_id in observed_set]
+        expected_subsequence = [entry_id for entry_id in expected_ids
+                                 if entry_id in observed_set and entry_id not in bs_secondary_ids]
         self.assertEqual(observed_ids, expected_subsequence)
 
         unique_expected = list(dict.fromkeys(expected_ids))
-        unique_observed = set(observed_ids)
+        unique_observed = set(observed_ids) | bs_secondary_ids
         missing_unique = [entry_id for entry_id in unique_expected if entry_id not in unique_observed]
         self.assertLessEqual(
             len(missing_unique),

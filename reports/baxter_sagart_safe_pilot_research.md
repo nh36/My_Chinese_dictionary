@@ -2,7 +2,7 @@
 
 - Scope: evidence hardening for the four selected safe-pilot candidate pairs only.
 - This report does not move rendered entries, does not change roots, and does not apply numbering changes.
-- Generated at: 2026-07-02T11:49:00.123458+00:00
+- Generated at: 2026-07-02T21:11:26.919378+00:00
 
 ## Case summary
 
@@ -53,12 +53,12 @@
 - other online/local references checked:
   | Source | URL / locator | Retrieved date | Confidence | Support | Notes |
   | --- | --- | --- | --- | --- | --- |
-  | Wikiversity Character_List_for_Baxter&Sagart (04-26 section) | https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart | 2026-07-02T11:49:00.123458+00:00 | medium | supports-merger-with-caveat | Records Schuessler (2009:98) note on 0961l 齒 and later-added 止 phonetic. |
-  | Wikiversity Character_List_for_Schuessler's_CGSR (04-26/04-29) | https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR | 2026-07-02T11:49:00.123458+00:00 | medium | supports-merger-with-caveat | Confirms shared 0961 material while preserving Schuessler split IDs. |
-  | Wiktionary (止) | https://en.wiktionary.org/wiki/止 | 2026-07-02T11:49:00.123458+00:00 | medium | background | Glyph-origin discussion treats 止 as an independent pictographic graph ('foot; stop'). |
-  | ZDIC (止) | https://www.zdic.net/hans/%E6%AD%A2 | 2026-07-02T11:49:00.123458+00:00 | medium | background | Shows Shuowen/Kangxi material for 止 and identifies pictographic structure. |
-  | zi.tools API (止) | https://zi.tools/api/zi/%E6%AD%A2 | 2026-07-02T11:49:00.123458+00:00 | low | background | Structured dictionary bundle confirms traditional lexicographic glosses but no explicit merge argument. |
-  | Xiaoxuetang query attempt (止) | https://xiaoxue.iis.sinica.edu.tw/?char=%E6%AD%A2 | 2026-07-02T11:49:00.123458+00:00 | low | background | Endpoint returned HTTP 400 from this environment; no case-specific data recovered. |
+  | Wikiversity Character_List_for_Baxter&Sagart (04-26 section) | https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart | 2026-07-02T21:11:26.919378+00:00 | medium | supports-merger-with-caveat | Records Schuessler (2009:98) note on 0961l 齒 and later-added 止 phonetic. |
+  | Wikiversity Character_List_for_Schuessler's_CGSR (04-26/04-29) | https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR | 2026-07-02T21:11:26.919378+00:00 | medium | supports-merger-with-caveat | Confirms shared 0961 material while preserving Schuessler split IDs. |
+  | Wiktionary (止) | https://en.wiktionary.org/wiki/止 | 2026-07-02T21:11:26.919378+00:00 | medium | background | Glyph-origin discussion treats 止 as an independent pictographic graph ('foot; stop'). |
+  | ZDIC (止) | https://www.zdic.net/hans/%E6%AD%A2 | 2026-07-02T21:11:26.919378+00:00 | medium | background | Shows Shuowen/Kangxi material for 止 and identifies pictographic structure. |
+  | zi.tools API (止) | https://zi.tools/api/zi/%E6%AD%A2 | 2026-07-02T21:11:26.919378+00:00 | low | background | Structured dictionary bundle confirms traditional lexicographic glosses but no explicit merge argument. |
+  | Xiaoxuetang query attempt (止) | https://xiaoxue.iis.sinica.edu.tw/?char=%E6%AD%A2 | 2026-07-02T21:11:26.919378+00:00 | low | background | Endpoint returned HTTP 400 from this environment; no case-specific data recovered. |
 
 ### draft-bs-gsr-1062: 05-37 + 13-74
 
@@ -98,11 +98,11 @@
 - other online/local references checked:
   | Source | URL / locator | Retrieved date | Confidence | Support | Notes |
   | --- | --- | --- | --- | --- | --- |
-  | Wikiversity Character_List_for_Baxter&Sagart | https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart | 2026-07-02T11:49:00.123458+00:00 | medium | supports-merger | Lists both GSC IDs with shared 1062-family mapping. |
-  | Wiktionary (冒) | https://en.wiktionary.org/wiki/%E5%86%92 | 2026-07-02T11:49:00.123458+00:00 | medium | supports-merger | Describes 冒 as phono-semantic and notes relation to 帽 as an original/derived graph. |
-  | ZDIC (冒) | https://www.zdic.net/hans/%E5%86%92 | 2026-07-02T11:49:00.123458+00:00 | medium | supports-merger | Records traditional analysis 从冃目 and linked lexical family usage. |
-  | zi.tools API (冒) | https://zi.tools/api/zi/%E5%86%92 | 2026-07-02T11:49:00.123458+00:00 | low | background | Structured dictionary fields align with 冒-family derivation but provide no explicit series policy. |
-  | Xiaoxuetang query attempt (冒) | https://xiaoxue.iis.sinica.edu.tw/?char=%E5%86%92 | 2026-07-02T11:49:00.123458+00:00 | low | background | Endpoint returned HTTP 400 from this environment; no case-specific data recovered. |
+  | Wikiversity Character_List_for_Baxter&Sagart | https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart | 2026-07-02T21:11:26.919378+00:00 | medium | supports-merger | Lists both GSC IDs with shared 1062-family mapping. |
+  | Wiktionary (冒) | https://en.wiktionary.org/wiki/%E5%86%92 | 2026-07-02T21:11:26.919378+00:00 | medium | supports-merger | Describes 冒 as phono-semantic and notes relation to 帽 as an original/derived graph. |
+  | ZDIC (冒) | https://www.zdic.net/hans/%E5%86%92 | 2026-07-02T21:11:26.919378+00:00 | medium | supports-merger | Records traditional analysis 从冃目 and linked lexical family usage. |
+  | zi.tools API (冒) | https://zi.tools/api/zi/%E5%86%92 | 2026-07-02T21:11:26.919378+00:00 | low | background | Structured dictionary fields align with 冒-family derivation but provide no explicit series policy. |
+  | Xiaoxuetang query attempt (冒) | https://xiaoxue.iis.sinica.edu.tw/?char=%E5%86%92 | 2026-07-02T21:11:26.919378+00:00 | low | background | Endpoint returned HTTP 400 from this environment; no case-specific data recovered. |
 
 ### draft-bs-gsr-1009: 15-07 + 27-20
 
@@ -142,11 +142,11 @@
 - other online/local references checked:
   | Source | URL / locator | Retrieved date | Confidence | Support | Notes |
   | --- | --- | --- | --- | --- | --- |
-  | Wikiversity Character_List_for_Baxter&Sagart | https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart | 2026-07-02T11:49:00.123458+00:00 | medium | supports-merger-with-caveat | Maps both IDs through 1009 material but gives little narrative explanation. |
-  | Wiktionary (蟲) | https://en.wiktionary.org/wiki/%E8%9F%B2 | 2026-07-02T11:49:00.123458+00:00 | medium | supports-merger-with-caveat | Glyph-origin notes and alternant listings support close relation of 蟲/虫 forms. |
-  | ZDIC (蟲) | https://www.zdic.net/hans/%E8%9F%B2 | 2026-07-02T11:49:00.123458+00:00 | medium | supports-merger-with-caveat | Lexicographic entries describe 蟲 from three 虫 components and acknowledge graph-family layering. |
-  | zi.tools API (蟲) | https://zi.tools/api/zi/%E8%9F%B2 | 2026-07-02T11:49:00.123458+00:00 | low | background | Shows standard-aggregation links between 蟲 and 虫 forms. |
-  | Xiaoxuetang query attempt (蟲) | https://xiaoxue.iis.sinica.edu.tw/?char=%E8%9F%B2 | 2026-07-02T11:49:00.123458+00:00 | low | background | Endpoint returned HTTP 400 from this environment; no case-specific data recovered. |
+  | Wikiversity Character_List_for_Baxter&Sagart | https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart | 2026-07-02T21:11:26.919378+00:00 | medium | supports-merger-with-caveat | Maps both IDs through 1009 material but gives little narrative explanation. |
+  | Wiktionary (蟲) | https://en.wiktionary.org/wiki/%E8%9F%B2 | 2026-07-02T21:11:26.919378+00:00 | medium | supports-merger-with-caveat | Glyph-origin notes and alternant listings support close relation of 蟲/虫 forms. |
+  | ZDIC (蟲) | https://www.zdic.net/hans/%E8%9F%B2 | 2026-07-02T21:11:26.919378+00:00 | medium | supports-merger-with-caveat | Lexicographic entries describe 蟲 from three 虫 components and acknowledge graph-family layering. |
+  | zi.tools API (蟲) | https://zi.tools/api/zi/%E8%9F%B2 | 2026-07-02T21:11:26.919378+00:00 | low | background | Shows standard-aggregation links between 蟲 and 虫 forms. |
+  | Xiaoxuetang query attempt (蟲) | https://xiaoxue.iis.sinica.edu.tw/?char=%E8%9F%B2 | 2026-07-02T21:11:26.919378+00:00 | low | background | Endpoint returned HTTP 400 from this environment; no case-specific data recovered. |
 
 ### draft-bs-gsr-0503: 30-19 + 30-20
 
@@ -186,9 +186,9 @@
 - other online/local references checked:
   | Source | URL / locator | Retrieved date | Confidence | Support | Notes |
   | --- | --- | --- | --- | --- | --- |
-  | Wikiversity Character_List_for_Baxter&Sagart | https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart | 2026-07-02T11:49:00.123458+00:00 | medium | supports-merger | Lists both IDs in the 0503-family region. |
-  | Wiktionary (勿) | https://en.wiktionary.org/wiki/%E5%8B%BF | 2026-07-02T11:49:00.123458+00:00 | medium | supports-merger | Glyph-origin and etymology notes align with a stable 勿 head and derived family. |
-  | ZDIC (勿) | https://www.zdic.net/hans/%E5%8B%BF | 2026-07-02T11:49:00.123458+00:00 | medium | supports-merger | Shuowen/Kangxi entries describe 勿 as an independent graph with a clear derivative tradition. |
-  | zi.tools API (勿) | https://zi.tools/api/zi/%E5%8B%BF | 2026-07-02T11:49:00.123458+00:00 | low | background | Structured dictionary data supports family membership but does not itself decide merge policy. |
-  | Xiaoxuetang query attempt (勿) | https://xiaoxue.iis.sinica.edu.tw/?char=%E5%8B%BF | 2026-07-02T11:49:00.123458+00:00 | low | background | Endpoint returned HTTP 400 from this environment; no case-specific data recovered. |
+  | Wikiversity Character_List_for_Baxter&Sagart | https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart | 2026-07-02T21:11:26.919378+00:00 | medium | supports-merger | Lists both IDs in the 0503-family region. |
+  | Wiktionary (勿) | https://en.wiktionary.org/wiki/%E5%8B%BF | 2026-07-02T21:11:26.919378+00:00 | medium | supports-merger | Glyph-origin and etymology notes align with a stable 勿 head and derived family. |
+  | ZDIC (勿) | https://www.zdic.net/hans/%E5%8B%BF | 2026-07-02T21:11:26.919378+00:00 | medium | supports-merger | Shuowen/Kangxi entries describe 勿 as an independent graph with a clear derivative tradition. |
+  | zi.tools API (勿) | https://zi.tools/api/zi/%E5%8B%BF | 2026-07-02T21:11:26.919378+00:00 | low | background | Structured dictionary data supports family membership but does not itself decide merge policy. |
+  | Xiaoxuetang query attempt (勿) | https://xiaoxue.iis.sinica.edu.tw/?char=%E5%8B%BF | 2026-07-02T21:11:26.919378+00:00 | low | background | Endpoint returned HTTP 400 from this environment; no case-specific data recovered. |
 

@@ -276,14 +276,49 @@ class PilotRegressionTests(unittest.TestCase):
 
     def test_grouping_note_citation_keys_exist_in_bib(self) -> None:
         import json as _json
+        import re as _re
         overrides_path = ROOT / "data/baxter_sagart/rendering_overrides.json"
         overrides = _json.loads(overrides_path.read_text(encoding="utf-8"))
-        keys_declared = overrides.get("citation_keys_used") or []
         bib_text = (ROOT / "asia.bib").read_text(encoding="utf-8")
+
+        # Check keys declared in citation_keys_used
+        keys_declared = overrides.get("citation_keys_used") or []
         for key in keys_declared:
-            # BibTeX entries appear as @Type{key, so check for {key,
             self.assertIn(f"{{{key},", bib_text,
-                          msg=f"Citation key '{key}' declared in rendering_overrides.json but not found in asia.bib")
+                          msg=f"Citation key '{key}' in citation_keys_used not found in asia.bib")
+
+        # Also extract citation keys from rendered note strings (process through format to
+        # resolve double-brace escapes), and check those against asia.bib
+        all_note_keys: set[str] = set()
+        for merge in (overrides.get("merges") or []):
+            primary_id = merge["primary_gsc_id"]
+            secondary_ids = merge.get("secondary_gsc_ids") or ["XX-XX"]
+            for field in ("note", "primary_render_note", "secondary_cross_reference_note"):
+                template = merge.get(field) or ""
+                if not template:
+                    continue
+                try:
+                    formatted = template.format(
+                        primary_gsc_id=primary_id,
+                        secondary_gsc_id=secondary_ids[0],
+                    )
+                except (KeyError, IndexError):
+                    formatted = template
+                for key in _re.findall(r"\\parencite\s*(?:\[[^\]]*\])?\s*\{([^}]+)\}", formatted):
+                    all_note_keys.update(k.strip() for k in key.split(",") if k.strip())
+
+        for key in sorted(all_note_keys):
+            self.assertIn(f"{{{key},", bib_text,
+                          msg=f"Citation key '{key}' used in grouping note not found in asia.bib")
+
+        # Also check all parencite keys in the generated TeX
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        for body in _re.findall(r"\\parencite\s*(?:\[[^\]]*\])?\s*\{([^}]+)\}", rendered):
+            for key in body.split(","):
+                key = key.strip()
+                if key:
+                    self.assertIn(f"{{{key},", bib_text,
+                                  msg=f"\\parencite key '{key}' in generated TeX not found in asia.bib")
 
     def test_generated_sample_includes_front_matter_and_book_section_titles(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
