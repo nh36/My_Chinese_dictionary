@@ -196,9 +196,11 @@ class BuildBaxterSagartCrosswalkArtifactTests(unittest.TestCase):
         cls.crosswalk_path = ROOT / "data/baxter_sagart/series_crosswalk_draft.json"
         cls.report_path = ROOT / "reports/baxter_sagart_series_crosswalk.md"
         cls.dossier_report_path = ROOT / "reports/baxter_sagart_migration_dossiers.md"
+        cls.safe_pilot_report_path = ROOT / "reports/baxter_sagart_safe_pilot_research.md"
         cls.payload = json.loads(cls.crosswalk_path.read_text(encoding="utf-8"))
         cls.report_text = cls.report_path.read_text(encoding="utf-8")
         cls.dossier_report_text = cls.dossier_report_path.read_text(encoding="utf-8")
+        cls.safe_pilot_report_text = cls.safe_pilot_report_path.read_text(encoding="utf-8")
         cls.groups = cls.payload["groups"]
         cls.dossiers = cls.payload["migration_dossiers"]
 
@@ -264,6 +266,10 @@ class BuildBaxterSagartCrosswalkArtifactTests(unittest.TestCase):
         for dossier in self.dossiers:
             if dossier["merge_changes_roots"]:
                 self.assertNotEqual(dossier["recommended_action"], "safe-pilot-merge")
+                self.assertNotIn(
+                    dossier.get("safe_pilot_recommended_final_status", ""),
+                    {"confirmed-safe-pilot", "provisional-safe-pilot"},
+                )
 
     def test_split_candidates_not_treated_as_regular_merges(self) -> None:
         allowed_split_actions = {"split-review", "overlap-review", "human-review", "reject-crosswalk-artifact"}
@@ -292,6 +298,49 @@ class BuildBaxterSagartCrosswalkArtifactTests(unittest.TestCase):
             )
             self.assertFalse(set(dossier["evidence_types"]).issubset(weak_cluster_types))
 
+    def test_safe_pilot_report_contains_all_four_cases(self) -> None:
+        self.assertTrue(self.safe_pilot_report_path.exists())
+        for case in ["draft-bs-gsr-0961", "draft-bs-gsr-1062", "draft-bs-gsr-1009", "draft-bs-gsr-0503"]:
+            self.assertIn(case, self.safe_pilot_report_text)
+
+    def test_provisional_or_confirmed_safe_cases_have_structured_evidence_fields(self) -> None:
+        pilot_cases = [
+            dossier
+            for dossier in self.dossiers
+            if frozenset(dossier["member_gsc_ids"]) in build_baxter_sagart_crosswalk.SAFE_PILOT_MEMBER_SETS
+        ]
+        self.assertEqual(len(pilot_cases), 4)
+        for dossier in pilot_cases:
+            status = dossier.get("safe_pilot_recommended_final_status", "")
+            if status not in {"provisional-safe-pilot", "confirmed-safe-pilot"}:
+                continue
+            self.assertTrue(dossier.get("graphic_evidence"))
+            self.assertTrue(dossier.get("phonological_evidence"))
+            self.assertTrue(dossier.get("editorial_evidence"))
+            self.assertTrue(str(dossier.get("draft_dictionary_note", "")).strip())
+
+    def test_confirmed_safe_cases_require_more_than_generic_clustering(self) -> None:
+        weak_cluster_types = {"bs-gsr-base-cluster", "baxter-sagart-database", "online-reference", "manual-review-needed"}
+        confirmed = [
+            dossier
+            for dossier in self.dossiers
+            if dossier.get("safe_pilot_recommended_final_status") == "confirmed-safe-pilot"
+        ]
+        for dossier in confirmed:
+            self.assertFalse(set(dossier["evidence_types"]).issubset(weak_cluster_types))
+            self.assertTrue(str(dossier.get("baxter_sagart_locator", "")).strip())
+            self.assertTrue(str(dossier.get("schuessler_placement_rationale", "")).strip())
+
+    def test_every_pilot_case_has_draft_dictionary_note(self) -> None:
+        pilot_cases = [
+            dossier
+            for dossier in self.dossiers
+            if frozenset(dossier["member_gsc_ids"]) in build_baxter_sagart_crosswalk.SAFE_PILOT_MEMBER_SETS
+        ]
+        self.assertEqual(len(pilot_cases), 4)
+        for dossier in pilot_cases:
+            self.assertTrue(str(dossier.get("draft_dictionary_note", "")).strip())
+
     def test_online_discussion_only_cases_are_not_safe_pilot(self) -> None:
         for dossier in self.dossiers:
             if set(dossier["evidence_types"]) == {"online-discussion"}:
@@ -313,6 +362,8 @@ class BuildBaxterSagartCrosswalkArtifactTests(unittest.TestCase):
                     str(tmp / "crosswalk.md"),
                     "--out-dossier-report",
                     str(tmp / "dossiers.md"),
+                    "--out-safe-pilot-report",
+                    str(tmp / "safe-pilot.md"),
                 ],
                 check=True,
                 cwd=ROOT,

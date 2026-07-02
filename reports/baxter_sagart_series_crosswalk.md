@@ -2,7 +2,7 @@
 
 - This is a non-invasive analytic layer. GSC IDs remain the stable reference organization.
 - All groups are draft proposals; no rendered entry movement is applied in this pass.
-- Generated at: 2026-07-02T10:33:00.347349+00:00
+- Generated at: 2026-07-02T11:49:00.123458+00:00
 - GSC series examined from curation packets: 1145
 
 ## Summary
@@ -20,10 +20,10 @@
 - Repository data: `data/entries/curation/*.json`, `data/entries/integrated_series/*.json`, `data/derived/bs_gsr.csv`.
 - Hand-authored B&S note evidence from integrated notes (for explicit merge hints).
 - Located wiki references (for review context, not auto-applied as migration rules):
-  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR (retrieved 2026-07-02T10:33:00.347349+00:00)
-  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR (retrieved 2026-07-02T10:33:00.347349+00:00)
-  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart (retrieved 2026-07-02T10:33:00.347349+00:00)
-  - https://en.wikibooks.org/w/index.php?title=Character_List_for_Karlgren%27s_GSR&oldid=3229525 (retrieved 2026-07-02T10:33:00.347349+00:00)
+  - https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR (retrieved 2026-07-02T11:49:00.123458+00:00)
+  - https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR (retrieved 2026-07-02T11:49:00.123458+00:00)
+  - https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart (retrieved 2026-07-02T11:49:00.123458+00:00)
+  - https://en.wikibooks.org/w/index.php?title=Character_List_for_Karlgren%27s_GSR&oldid=3229525 (retrieved 2026-07-02T11:49:00.123458+00:00)
 
 - Wikiversity/Wikibooks assessment: The Wikiversity/Wikibooks crosswalk pages are primarily character lists with occasional short merger notes (often citing personal communication). They are useful for membership checks but usually do not provide full palaeographic argumentation.
 - Local Baxter–Sagart 2014 copies found and consulted:
@@ -112,16 +112,16 @@ _Showing first 40 of 879 rows._
 
 | B&S group | primary GSC | member GSC IDs | Schuessler heads | proposed Nathan root | action | confidence | recommended action | evidence types | notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `draft-bs-gsr-0961` | `04-26` | `04-26, 04-29` | `止, 止` | `ty` | `merge-under-primary` | `high` | `safe-pilot-merge` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, oc-root-pattern, online-reference` | Current rendering keeps separate GSC entries. Member heads: 止, 止. |
+| `draft-bs-gsr-0961` | `04-26` | `04-26, 04-29` | `止, 止` | `ty` | `merge-under-primary` | `high` | `safe-pilot-merge` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, karlgren-gsr-subletter-alignment, oc-root-pattern, online-reference, palaeographic-literature, schuessler-rationale-recovered` | Current rendering keeps separate GSC entries. Member heads: 止, 止. |
 | `draft-bs-gsr-0945` | `04-38` | `04-38, 06-14` | `乃, 孕` | `ny` | `merge-under-primary` | `high` | `root-changing-review` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, online-reference` | Current rendering keeps separate GSC entries. Member heads: 乃, 孕. |
-| `draft-bs-gsr-1062` | `05-37` | `05-37, 13-74` | `冒, 冒` | `muk` | `merge-under-primary` | `high` | `safe-pilot-merge` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, oc-root-pattern, online-reference` | Current rendering keeps separate GSC entries. Member heads: 冒, 冒. |
+| `draft-bs-gsr-1062` | `05-37` | `05-37, 13-74` | `冒, 冒` | `muk` | `merge-under-primary` | `high` | `safe-pilot-merge` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, karlgren-gsr-subletter-alignment, oc-root-pattern, online-reference, palaeographic-literature` | Current rendering keeps separate GSC entries. Member heads: 冒, 冒. |
 | `draft-bs-gsr-1238` | `07-16` | `07-16, 07-19` | `豸, 豕` | `te` | `merge-under-primary` | `high` | `root-changing-review` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, online-reference` | Current rendering keeps separate GSC entries. Member heads: 豸, 豕. |
 | `draft-bs-gsr-1240` | `07-33` | `07-33, 28-07` | `買, 乖` | `-` | `merge-under-primary` | `high` | `overlap-review` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, oc-root-pattern, online-reference` | Current rendering keeps separate GSC entries. Member heads: 買, 乖. |
 | `draft-bs-note-0001` | `07-33` | `07-33, 18-03, 18-10, 18-17` | `買, ?, 羅, 罷` | `-` | `merge-under-primary` | `high` | `overlap-review` | `baxter-sagart-book, explicit-bs-note, online-reference, repo-internal-current-root, wikiversity-bs-note` | Explicit Baxter-Sagart merge note in hand-authored material. Roots currently attested in curation members: pay, ray. |
 | `draft-bs-gsr-1041` | `13-03` | `13-03, 16-08` | `丂, 号` | `ku` | `merge-under-primary` | `high` | `overlap-review` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, oc-root-pattern, online-reference` | Current rendering keeps separate GSC entries. Member heads: 丂, 号. |
 | `draft-bs-gsr-1244` | `13-10` | `13-10, 16-02, 16-28, 16-29` | `薅, 羔, 羔, 羔` | `qu` | `merge-under-primary` | `high` | `root-changing-review` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, online-reference` | Current rendering keeps separate GSC entries. Member heads: 薅, 羔, 羔, 羔. |
 | `draft-bs-gsr-1154` | `13-71` | `13-71, 16-36, 36-24` | `髟, 髟, 髟` | `sam` | `merge-under-primary` | `high` | `note-only-for-now` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, oc-root-pattern, online-reference` | Current rendering keeps separate GSC entries. Member heads: 髟, 髟, 髟. |
-| `draft-bs-gsr-1009` | `15-07` | `15-07, 27-20` | `蟲, 蟲` | `luṅ` | `merge-under-primary` | `high` | `safe-pilot-merge` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, oc-root-pattern, online-reference` | Current rendering keeps separate GSC entries. Member heads: 蟲, 蟲. |
+| `draft-bs-gsr-1009` | `15-07` | `15-07, 27-20` | `蟲, 蟲` | `luṅ` | `merge-under-primary` | `high` | `safe-pilot-merge` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, karlgren-gsr-subletter-alignment, oc-root-pattern, online-reference, palaeographic-literature, variant-graph-layering` | Current rendering keeps separate GSC entries. Member heads: 蟲, 蟲. |
 | `draft-bs-gsr-1149` | `16-22` | `16-22, 16-33` | `少, 小` | `sew` | `merge-under-primary` | `high` | `note-only-for-now` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, oc-root-pattern, online-reference` | Current rendering keeps separate GSC entries. Member heads: 少, 小. |
 | `draft-bs-gsr-0013` | `16-27` | `16-27, 19-22` | `擾, 𧴪` | `miw` | `merge-under-primary` | `high` | `note-only-for-now` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, oc-root-pattern, online-reference` | Current rendering keeps separate GSC entries. Member heads: 擾, 𧴪. |
 | `draft-bs-gsr-0256` | `23-11` | `23-11, 25-15` | `瞏, 袁` | `kueṅ` | `merge-under-primary` | `high` | `root-changing-review` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, online-reference` | Current rendering keeps separate GSC entries. Member heads: 瞏, 袁. |
@@ -130,7 +130,7 @@ _Showing first 40 of 879 rows._
 | `draft-bs-gsr-0595` | `26-16` | `26-16, 26-32` | `屖, 屖` | `ly` | `merge-under-primary` | `high` | `overlap-review` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, oc-root-pattern, online-reference` | Current rendering keeps separate GSC entries. Member heads: 屖, 屖. |
 | `draft-bs-gsr-1237` | `26-18` | `26-18, 26-30` | `彝, 自` | `ly` | `merge-under-primary` | `high` | `root-changing-review` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, online-reference` | Current rendering keeps separate GSC entries. Member heads: 彝, 自. |
 | `draft-bs-gsr-1257` | `29-20` | `29-20, 29-33, 31-22` | `溢, 溢, 戌` | `qik` | `merge-under-primary` | `high` | `root-changing-review` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, online-reference` | Current rendering keeps separate GSC entries. Member heads: 溢, 溢, 戌. |
-| `draft-bs-gsr-0503` | `30-19` | `30-19, 30-20` | `勿, 勿` | `mut` | `merge-under-primary` | `high` | `safe-pilot-merge` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, oc-root-pattern, online-reference` | Current rendering keeps separate GSC entries. Member heads: 勿, 勿. |
+| `draft-bs-gsr-0503` | `30-19` | `30-19, 30-20` | `勿, 勿` | `mut` | `merge-under-primary` | `high` | `safe-pilot-merge` | `baxter-sagart-book, baxter-sagart-database, bs-gsr-base-cluster, karlgren-gsr-subletter-alignment, oc-root-pattern, online-reference, palaeographic-literature` | Current rendering keeps separate GSC entries. Member heads: 勿, 勿. |
 
 ## Possible mergers needing review
 
@@ -200,7 +200,7 @@ _Showing first 40 of 879 rows._
 
 | Group | Member GSC IDs | Draft note basis |
 | --- | --- | --- |
-| `draft-bs-gsr-0961` | `04-26, 04-29` | All members share the same head graph (止) with no current root change required. The merger is likely organizational rather than a new root analysis, pending targeted citation checks. |
-| `draft-bs-gsr-1062` | `05-37, 13-74` | All members share the same head graph (冒) with no current root change required. The merger is likely organizational rather than a new root analysis, pending targeted citation checks. |
-| `draft-bs-gsr-1009` | `15-07, 27-20` | All members share the same head graph (蟲) with no current root change required. The merger is likely organizational rather than a new root analysis, pending targeted citation checks. |
-| `draft-bs-gsr-0503` | `30-19, 30-20` | All members share the same head graph (勿) with no current root change required. The merger is likely organizational rather than a new root analysis, pending targeted citation checks. |
+| `draft-bs-gsr-0961` | `04-26, 04-29` | Both current pilot packets are headed by 止, but the subgroup containing 齒 is historically complex: secondary sources explicitly describe 止 as a later phonetic addition for that branch. |
+| `draft-bs-gsr-1062` | `05-37, 13-74` | Both entries use 冒 as head graph, and lexicographic sources describe closely related derived forms such as 帽. |
+| `draft-bs-gsr-1009` | `15-07, 27-20` | The pair is graphically tight but not trivial: 蟲 and 虫 can reflect script/variant layering, and the broader candidate set includes both forms. |
+| `draft-bs-gsr-0503` | `30-19, 30-20` | Both series are headed by 勿 and share the same candidate character set, so the split appears editorial rather than graph-divergent in current data. |

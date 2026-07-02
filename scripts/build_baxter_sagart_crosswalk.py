@@ -18,6 +18,7 @@ DEFAULT_BS_GSR = "data/derived/bs_gsr.csv"
 DEFAULT_OUT_JSON = "data/baxter_sagart/series_crosswalk_draft.json"
 DEFAULT_OUT_REPORT = "reports/baxter_sagart_series_crosswalk.md"
 DEFAULT_OUT_DOSSIER_REPORT = "reports/baxter_sagart_migration_dossiers.md"
+DEFAULT_OUT_SAFE_PILOT_REPORT = "reports/baxter_sagart_safe_pilot_research.md"
 
 WIKI_REFERENCE_URLS = [
     "https://en.wikiversity.org/wiki/Character_List_for_Karlgren%27s_GSR",
@@ -42,6 +43,22 @@ SAFE_PILOT_MEMBER_SETS = {
     frozenset(("05-37", "13-74")),
     frozenset(("15-07", "27-20")),
     frozenset(("30-19", "30-20")),
+}
+
+SAFE_PILOT_STATUS_TO_RECOMMENDED_ACTION = {
+    "confirmed-safe-pilot": "safe-pilot-merge",
+    "provisional-safe-pilot": "safe-pilot-merge",
+    "downgrade-to-note-only": "note-only-for-now",
+    "downgrade-to-human-review": "human-review",
+    "reject-as-crosswalk-artifact": "reject-crosswalk-artifact",
+}
+
+SAFE_PILOT_STATUS_TO_RESEARCH_STATUS = {
+    "confirmed-safe-pilot": "researched",
+    "provisional-safe-pilot": "researched",
+    "downgrade-to-note-only": "partial",
+    "downgrade-to-human-review": "human-review",
+    "reject-as-crosswalk-artifact": "human-review",
 }
 
 STRONG_EVIDENCE_TYPES = {
@@ -855,6 +872,498 @@ def build_online_references(generated_at: str) -> list[dict[str, str]]:
     ]
 
 
+def build_safe_pilot_research_overrides(generated_at: str) -> dict[frozenset[str], dict[str, Any]]:
+    return {
+        frozenset(("04-26", "04-29")): {
+            "recommended_final_status": "provisional-safe-pilot",
+            "schuessler_placement_rationale": (
+                "Partially recoverable: the Wikiversity CGSR/B&S list for 04-26 records that Schuessler (2009:98) "
+                "places 0961l 齒 in its own series (04-29), noting that 止 is a later-added phonetic."
+            ),
+            "schuessler_vs_baxter_sagart": (
+                "Schuessler separates 04-29 from 04-26 at least partly on graphic-history grounds (齒 with later-added "
+                "止), while Baxter–Sagart grouping keeps both under GSR base 0961."
+            ),
+            "baxter_sagart_grouping_evidence": (
+                "Imported BS/GSR rows for base 0961 include 止, 齒, and related members together; the current curation "
+                "layer assigns both GSC series to root ty without root-change pressure."
+            ),
+            "baxter_sagart_locator": (
+                "data/derived/bs_gsr.csv base 0961 (pp. 151–152; rows 0961a…0961z, including 0961l 齒). "
+                "B&S 2014 English text extract: p.172 (phonetic element 止), p.47 (齒 reconstruction example)."
+            ),
+            "wikiversity_wikibooks_evidence": (
+                "Wikiversity B&S/CGSR lists include an explicit note for 04-26 about Schuessler separating 0961l 齒; "
+                "this is more than a bare membership list but still secondary reporting."
+            ),
+            "karlgren_gsr_evidence": (
+                "Karlgren/GSR alignment remains at base 0961 with distinct subletters; the Schuessler split appears "
+                "to partition subletter material rather than break base-level GSR affiliation."
+            ),
+            "graphic_explanation": (
+                "Both current pilot packets are headed by 止, but the subgroup containing 齒 is historically complex: "
+                "secondary sources explicitly describe 止 as a later phonetic addition for that branch."
+            ),
+            "phonological_explanation": (
+                "Current roots are identical (ty / ty). No root reassignment or subscript renumbering is required for "
+                "this pilot pairing."
+            ),
+            "implementation_assessment": (
+                "Provisionally safe for pilot migration mechanics, but the printed note must retain Schuessler’s reason "
+                "for separating the 齒 branch."
+            ),
+            "draft_dictionary_note": (
+                "Schuessler distinguishes 04-26 and 04-29, and the separation is reported to hinge on 0961l 齒, where 止 "
+                "is treated as a later-added phonetic. Baxter–Sagart nevertheless cluster these forms under GSR 0961. "
+                "Because the present transcription already gives both series root ty and no numbering change is needed, "
+                "this remains a provisional Baxter–Sagart pilot merge, with an explicit note preserving Schuessler’s "
+                "graphic-historical distinction."
+            ),
+            "open_questions": [
+                "Confirm Schuessler (2009:98) wording directly from the print source before any rendered migration.",
+                "Decide whether the 0961l (齒) branch should be described as a historical subseries in printed notes.",
+            ],
+            "graphic_evidence": [
+                "Wikiversity CGSR/B&S list note explicitly reports Schuessler’s later-addition analysis for 止 in 0961l 齒.",
+                "Wiktionary/zdic both describe 止 as an old pictographic graph with independent lexical history.",
+                "Candidate set contains both 止 and 齒 branch material, so graphic layering is real and not a pure duplicate list.",
+            ],
+            "phonological_evidence": [
+                "Both series currently resolve to Nathan root ty.",
+                "BS/GSR base 0961 rows remain in one cluster with compatible broad OC mapping used by the root layer.",
+                "Subscript-numbering impact estimate is zero for this pair.",
+            ],
+            "editorial_evidence": [
+                "Wikiversity lists align the two series under one Baxter–Sagart-facing base while preserving Schuessler split IDs.",
+                "Crosswalk dossier keeps GSC IDs stable and treats this as migration-policy review only (no movement yet).",
+                "Root and numbering gates are unchanged, so this case is isolated to editorial grouping policy.",
+            ],
+            "additional_evidence_types": [
+                "palaeographic-literature",
+                "schuessler-rationale-recovered",
+                "karlgren-gsr-subletter-alignment",
+            ],
+            "baxter_sagart_evidence": [
+                {
+                    "source": "Baxter-Sagart database (data/derived/bs_gsr.csv)",
+                    "locator": "GSR 0961 (pp. 151–152; includes 0961a 止 and 0961l 齒)",
+                    "summary": "Base-level clustering and OC/MC rows align both pilot series with no root-change pressure.",
+                },
+                {
+                    "source": "Baxter & Sagart 2014 English extract",
+                    "locator": "p.172 (止 as phonetic element), p.47 (齒 reconstruction example)",
+                    "summary": "Book text supports graph/phonology context but does not by itself state a migration policy.",
+                },
+            ],
+            "online_references": [
+                {
+                    "source": "Wikiversity Character_List_for_Baxter&Sagart (04-26 section)",
+                    "url": "https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "supports-merger-with-caveat",
+                    "summary": "Records Schuessler (2009:98) note on 0961l 齒 and later-added 止 phonetic.",
+                },
+                {
+                    "source": "Wikiversity Character_List_for_Schuessler's_CGSR (04-26/04-29)",
+                    "url": "https://en.wikiversity.org/wiki/Character_List_for_Schuessler%27s_CGSR",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "supports-merger-with-caveat",
+                    "summary": "Confirms shared 0961 material while preserving Schuessler split IDs.",
+                },
+                {
+                    "source": "Wiktionary (止)",
+                    "url": "https://en.wiktionary.org/wiki/止",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "background",
+                    "summary": "Glyph-origin discussion treats 止 as an independent pictographic graph ('foot; stop').",
+                },
+                {
+                    "source": "ZDIC (止)",
+                    "url": "https://www.zdic.net/hans/%E6%AD%A2",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "background",
+                    "summary": "Shows Shuowen/Kangxi material for 止 and identifies pictographic structure.",
+                },
+                {
+                    "source": "zi.tools API (止)",
+                    "url": "https://zi.tools/api/zi/%E6%AD%A2",
+                    "retrieved_at": generated_at,
+                    "confidence": "low",
+                    "support": "background",
+                    "summary": "Structured dictionary bundle confirms traditional lexicographic glosses but no explicit merge argument.",
+                },
+                {
+                    "source": "Xiaoxuetang query attempt (止)",
+                    "url": "https://xiaoxue.iis.sinica.edu.tw/?char=%E6%AD%A2",
+                    "retrieved_at": generated_at,
+                    "confidence": "low",
+                    "support": "background",
+                    "summary": "Endpoint returned HTTP 400 from this environment; no case-specific data recovered.",
+                },
+            ],
+        },
+        frozenset(("05-37", "13-74")): {
+            "recommended_final_status": "provisional-safe-pilot",
+            "schuessler_placement_rationale": (
+                "Schuessler’s immediate reason for separating these entries is not explicit in the current project data; "
+                "the separation may reflect CGSR/GSC organization, rhyme-section placement, or inherited source organization."
+            ),
+            "schuessler_vs_baxter_sagart": (
+                "Schuessler keeps 05-37 and 13-74 separate in different rhyme sections, while Baxter–Sagart rows cluster "
+                "both under GSR 1062 with the same OC form."
+            ),
+            "baxter_sagart_grouping_evidence": (
+                "BS/GSR rows place 冒/媢/帽 in base 1062 and reconstruct them uniformly as *mˤuk-s."
+            ),
+            "baxter_sagart_locator": (
+                "data/derived/bs_gsr.csv base 1062 (p. 164, lines 1/3/5/7; 冒, 媢, 帽 with OC *mˤuk-s)."
+            ),
+            "wikiversity_wikibooks_evidence": (
+                "Wikiversity lists show both GSC IDs mapped through 1062 material; no extended argument beyond list-level grouping."
+            ),
+            "karlgren_gsr_evidence": (
+                "Both series align to the same Karlgren base (1062), with split behavior occurring at the Schuessler/GSC "
+                "organizational layer rather than at the base identifier."
+            ),
+            "graphic_explanation": (
+                "Both entries use 冒 as head graph, and lexicographic sources describe closely related derived forms such as 帽."
+            ),
+            "phonological_explanation": (
+                "Both entries currently resolve to muk and match BS/GSR OC *mˤuk-s; no root or numbering change is required."
+            ),
+            "implementation_assessment": (
+                "Provisionally safe for pilot migration mechanics, but still lacks an explicit Schuessler-side rationale from "
+                "primary citation."
+            ),
+            "draft_dictionary_note": (
+                "Schuessler distinguishes 05-37 and 13-74, although both are organized around 冒-family material. "
+                "Baxter–Sagart cluster 冒/媢/帽 under GSR 1062 with OC *mˤuk-s, and the current dictionary already gives "
+                "both series root muk. The pairing is therefore treated as a provisional safe pilot merge, pending a clearer "
+                "primary citation for Schuessler’s split rationale."
+            ),
+            "open_questions": [
+                "Recover a direct Schuessler citation explaining why 05-37 and 13-74 are separated despite shared 1062 material.",
+                "Confirm whether any non-1062 evidence should remain as a printed caveat when cross-referencing the secondary ID.",
+            ],
+            "graphic_evidence": [
+                "Both pilot entries are headed by 冒 and share the same candidate character family.",
+                "Wiktionary and zdic both describe 冒/帽 relationship through 冃 + semantic augmentation pathways.",
+                "No conflicting head graph appears in current packet candidates.",
+            ],
+            "phonological_evidence": [
+                "Current Nathan roots are identical (muk / muk).",
+                "BS/GSR base 1062 rows reconstruct OC *mˤuk-s consistently.",
+                "Subscript-numbering impact estimate remains zero.",
+            ],
+            "editorial_evidence": [
+                "Wikiversity list alignment places both GSC IDs in the same 1062 orbit.",
+                "Crosswalk keeps both GSC IDs and proposes only cross-reference behavior, not deletion.",
+                "No rendering movement is applied in this pass.",
+            ],
+            "additional_evidence_types": [
+                "palaeographic-literature",
+                "karlgren-gsr-subletter-alignment",
+            ],
+            "baxter_sagart_evidence": [
+                {
+                    "source": "Baxter-Sagart database (data/derived/bs_gsr.csv)",
+                    "locator": "GSR 1062 (p. 164; 冒/媢/帽 rows all with OC *mˤuk-s)",
+                    "summary": "Case-specific cluster shows identical broad OC root behavior.",
+                },
+                {
+                    "source": "Baxter & Sagart 2014 local PDFs",
+                    "locator": "character-level search performed; no extended standalone discussion recovered",
+                    "summary": "Available support is mainly table/database-level for this case.",
+                },
+            ],
+            "online_references": [
+                {
+                    "source": "Wikiversity Character_List_for_Baxter&Sagart",
+                    "url": "https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "supports-merger",
+                    "summary": "Lists both GSC IDs with shared 1062-family mapping.",
+                },
+                {
+                    "source": "Wiktionary (冒)",
+                    "url": "https://en.wiktionary.org/wiki/%E5%86%92",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "supports-merger",
+                    "summary": "Describes 冒 as phono-semantic and notes relation to 帽 as an original/derived graph.",
+                },
+                {
+                    "source": "ZDIC (冒)",
+                    "url": "https://www.zdic.net/hans/%E5%86%92",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "supports-merger",
+                    "summary": "Records traditional analysis 从冃目 and linked lexical family usage.",
+                },
+                {
+                    "source": "zi.tools API (冒)",
+                    "url": "https://zi.tools/api/zi/%E5%86%92",
+                    "retrieved_at": generated_at,
+                    "confidence": "low",
+                    "support": "background",
+                    "summary": "Structured dictionary fields align with 冒-family derivation but provide no explicit series policy.",
+                },
+                {
+                    "source": "Xiaoxuetang query attempt (冒)",
+                    "url": "https://xiaoxue.iis.sinica.edu.tw/?char=%E5%86%92",
+                    "retrieved_at": generated_at,
+                    "confidence": "low",
+                    "support": "background",
+                    "summary": "Endpoint returned HTTP 400 from this environment; no case-specific data recovered.",
+                },
+            ],
+        },
+        frozenset(("15-07", "27-20")): {
+            "recommended_final_status": "provisional-safe-pilot",
+            "schuessler_placement_rationale": (
+                "Schuessler’s immediate reason for separating these entries is not explicit in the current project data; "
+                "the separation may reflect CGSR/GSC organization, rhyme-section placement, or inherited source organization."
+            ),
+            "schuessler_vs_baxter_sagart": (
+                "Schuessler keeps 15-07 and 27-20 apart, but Baxter–Sagart data place both under base 1009; the split may "
+                "be organizational while the B&S layer treats the material as one xiesheng cluster."
+            ),
+            "baxter_sagart_grouping_evidence": (
+                "BS/GSR base 1009 contains 蟲 and 融 rows, both contributing to the broad luṅ root outcome in current curation."
+            ),
+            "baxter_sagart_locator": (
+                "data/derived/bs_gsr.csv base 1009 (p. 158; 蟲 1009a and 融 1009d). "
+                "B&S 2014 English text extract: p.124 and p.187 cite 蟲 *C.lruŋ."
+            ),
+            "wikiversity_wikibooks_evidence": (
+                "Wikiversity list entries map both IDs to 1009 material; no long-form explanatory note was found."
+            ),
+            "karlgren_gsr_evidence": (
+                "Karlgren base 1009 is shared; packet-level variation includes both 蟲 and 虫 spellings plus related members."
+            ),
+            "graphic_explanation": (
+                "The pair is graphically tight but not trivial: 蟲 and 虫 can reflect script/variant layering, and the broader "
+                "candidate set includes both forms."
+            ),
+            "phonological_explanation": (
+                "Both series currently resolve to luṅ with no root reassignment and no numbering impact under pilot merge policy."
+            ),
+            "implementation_assessment": (
+                "Provisionally safe for pilot mechanics, with explicit caution that this may partly reflect orthographic "
+                "normalization rather than a single simple graph-history argument."
+            ),
+            "draft_dictionary_note": (
+                "Schuessler distinguishes 15-07 and 27-20, while Baxter–Sagart data cluster the relevant material under GSR 1009. "
+                "Current curation assigns both series root luṅ and requires no numbering change, so this remains a provisional "
+                "safe pilot merge. Because the packet evidence includes both 蟲 and 虫 spellings, the printed note should "
+                "state that the consolidation may partly reflect script/variant normalization."
+            ),
+            "open_questions": [
+                "Confirm from primary Schuessler material why 15-07 and 27-20 are separated despite shared 1009 evidence.",
+                "Decide whether 蟲/虫 variation should be explicitly noted as orthographic layering in the final printed note.",
+            ],
+            "graphic_evidence": [
+                "Both pilot packets share 蟲-family candidates and include 虫 as a related written form.",
+                "Wiktionary marks 蟲 as an ideogrammic compound and recognizes 虫-related alternants.",
+                "zdic/zi.tools preserve the traditional/simplified relationship, supporting a close graphic connection.",
+            ],
+            "phonological_evidence": [
+                "Current Nathan roots are identical (luṅ / luṅ).",
+                "BS/GSR base 1009 rows map to compatible broad OC roots used by the resolver.",
+                "Subscript-numbering impact estimate is zero.",
+            ],
+            "editorial_evidence": [
+                "Wikiversity B&S and CGSR lists both map these IDs through the same 1009 cluster.",
+                "Crosswalk policy here is still non-invasive (no rendered movement yet).",
+                "Series IDs remain preserved as cross-reference candidates, not deleted.",
+            ],
+            "additional_evidence_types": [
+                "palaeographic-literature",
+                "variant-graph-layering",
+                "karlgren-gsr-subletter-alignment",
+            ],
+            "baxter_sagart_evidence": [
+                {
+                    "source": "Baxter-Sagart database (data/derived/bs_gsr.csv)",
+                    "locator": "GSR 1009 (p. 158; 蟲 and 融 rows)",
+                    "summary": "Case-specific OC rows align the pair under one base without forcing root renumbering.",
+                },
+                {
+                    "source": "Baxter & Sagart 2014 English extract",
+                    "locator": "p.124 and p.187 (蟲 *C.lruŋ examples)",
+                    "summary": "Provides direct reconstruction context for the 蟲 branch.",
+                },
+            ],
+            "online_references": [
+                {
+                    "source": "Wikiversity Character_List_for_Baxter&Sagart",
+                    "url": "https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "supports-merger-with-caveat",
+                    "summary": "Maps both IDs through 1009 material but gives little narrative explanation.",
+                },
+                {
+                    "source": "Wiktionary (蟲)",
+                    "url": "https://en.wiktionary.org/wiki/%E8%9F%B2",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "supports-merger-with-caveat",
+                    "summary": "Glyph-origin notes and alternant listings support close relation of 蟲/虫 forms.",
+                },
+                {
+                    "source": "ZDIC (蟲)",
+                    "url": "https://www.zdic.net/hans/%E8%9F%B2",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "supports-merger-with-caveat",
+                    "summary": "Lexicographic entries describe 蟲 from three 虫 components and acknowledge graph-family layering.",
+                },
+                {
+                    "source": "zi.tools API (蟲)",
+                    "url": "https://zi.tools/api/zi/%E8%9F%B2",
+                    "retrieved_at": generated_at,
+                    "confidence": "low",
+                    "support": "background",
+                    "summary": "Shows standard-aggregation links between 蟲 and 虫 forms.",
+                },
+                {
+                    "source": "Xiaoxuetang query attempt (蟲)",
+                    "url": "https://xiaoxue.iis.sinica.edu.tw/?char=%E8%9F%B2",
+                    "retrieved_at": generated_at,
+                    "confidence": "low",
+                    "support": "background",
+                    "summary": "Endpoint returned HTTP 400 from this environment; no case-specific data recovered.",
+                },
+            ],
+        },
+        frozenset(("30-19", "30-20")): {
+            "recommended_final_status": "provisional-safe-pilot",
+            "schuessler_placement_rationale": (
+                "Schuessler’s immediate reason for separating these entries is not explicit in the current project data; "
+                "the separation may reflect CGSR/GSC organization, rhyme-section placement, or inherited source organization."
+            ),
+            "schuessler_vs_baxter_sagart": (
+                "Schuessler keeps 30-19 and 30-20 as separate series IDs, while Baxter–Sagart rows cluster 勿/物/芴/忽 "
+                "under base 0503 and the current root layer resolves both IDs as mut."
+            ),
+            "baxter_sagart_grouping_evidence": (
+                "BS/GSR base 0503 includes the full 勿-family cluster used by both packets."
+            ),
+            "baxter_sagart_locator": (
+                "data/derived/bs_gsr.csv base 0503 (p. 77; lines 25/27/29/31/33 for 勿, 物, 芴, 忽). "
+                "B&S 2014 English text extract: p.126 compares 芴 *m̥ˤut and 勿 *mut."
+            ),
+            "wikiversity_wikibooks_evidence": (
+                "Wikiversity list entries place both GSC IDs in the same 0503 cluster; no detailed narrative note recovered."
+            ),
+            "karlgren_gsr_evidence": (
+                "Both IDs map to Karlgren base 0503 with subletter variation in the same lexical family."
+            ),
+            "graphic_explanation": (
+                "Both series are headed by 勿 and share the same candidate character set, so the split appears editorial "
+                "rather than graph-divergent in current data."
+            ),
+            "phonological_explanation": (
+                "Current roots are identical (mut / mut), and BS/GSR evidence remains in one base cluster; no renumbering "
+                "impact is estimated."
+            ),
+            "implementation_assessment": (
+                "Provisionally safe for pilot migration mechanics, with remaining uncertainty about Schuessler’s reason for "
+                "keeping two IDs."
+            ),
+            "draft_dictionary_note": (
+                "Schuessler distinguishes 30-19 and 30-20, but Baxter–Sagart rows place their shared 勿-family material "
+                "under GSR 0503. Because current transcription already gives both series root mut and no numbering update is "
+                "needed, this pair is treated as a provisional safe pilot merge, with the secondary ID retained as a "
+                "Schuessler-facing cross-reference."
+            ),
+            "open_questions": [
+                "Locate a primary Schuessler note explaining why 30-19 and 30-20 were separated.",
+                "Check whether any early-graph distinctions should be mentioned in the eventual printed note.",
+            ],
+            "graphic_evidence": [
+                "Both packet heads are 勿 and candidate sets overlap completely.",
+                "Wiktionary/zdic describe 勿 as an old standalone graph with a large derivative family (物, 芴, 忽, etc.).",
+                "No conflicting alternate head graph was found in current packet data.",
+            ],
+            "phonological_evidence": [
+                "Current Nathan roots are identical (mut / mut).",
+                "BS/GSR base 0503 rows remain in one cluster with compatible broad OC mapping.",
+                "Subscript-numbering impact estimate remains zero.",
+            ],
+            "editorial_evidence": [
+                "Wikiversity list mapping keeps both IDs in the same 0503 family.",
+                "Crosswalk review preserves both GSC IDs and treats any merge as policy-level only for now.",
+                "No root-policy or rendering-policy side effects were triggered by this case.",
+            ],
+            "additional_evidence_types": [
+                "palaeographic-literature",
+                "karlgren-gsr-subletter-alignment",
+            ],
+            "baxter_sagart_evidence": [
+                {
+                    "source": "Baxter-Sagart database (data/derived/bs_gsr.csv)",
+                    "locator": "GSR 0503 (p. 77; 勿/物/芴/忽 rows)",
+                    "summary": "Case-specific cluster supports one broad family with unchanged root behavior in current curation.",
+                },
+                {
+                    "source": "Baxter & Sagart 2014 English extract",
+                    "locator": "p.126 (explicit comparison of 芴 *m̥ˤut and 勿 *mut)",
+                    "summary": "Provides textual context for the same phonological family.",
+                },
+            ],
+            "online_references": [
+                {
+                    "source": "Wikiversity Character_List_for_Baxter&Sagart",
+                    "url": "https://en.wikiversity.org/wiki/Character_List_for_Baxter%26Sagart",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "supports-merger",
+                    "summary": "Lists both IDs in the 0503-family region.",
+                },
+                {
+                    "source": "Wiktionary (勿)",
+                    "url": "https://en.wiktionary.org/wiki/%E5%8B%BF",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "supports-merger",
+                    "summary": "Glyph-origin and etymology notes align with a stable 勿 head and derived family.",
+                },
+                {
+                    "source": "ZDIC (勿)",
+                    "url": "https://www.zdic.net/hans/%E5%8B%BF",
+                    "retrieved_at": generated_at,
+                    "confidence": "medium",
+                    "support": "supports-merger",
+                    "summary": "Shuowen/Kangxi entries describe 勿 as an independent graph with a clear derivative tradition.",
+                },
+                {
+                    "source": "zi.tools API (勿)",
+                    "url": "https://zi.tools/api/zi/%E5%8B%BF",
+                    "retrieved_at": generated_at,
+                    "confidence": "low",
+                    "support": "background",
+                    "summary": "Structured dictionary data supports family membership but does not itself decide merge policy.",
+                },
+                {
+                    "source": "Xiaoxuetang query attempt (勿)",
+                    "url": "https://xiaoxue.iis.sinica.edu.tw/?char=%E5%8B%BF",
+                    "retrieved_at": generated_at,
+                    "confidence": "low",
+                    "support": "background",
+                    "summary": "Endpoint returned HTTP 400 from this environment; no case-specific data recovered.",
+                },
+            ],
+        },
+    }
+
+
 def build_open_questions(
     *,
     group: dict[str, Any],
@@ -970,6 +1479,7 @@ def build_migration_dossiers(
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     component_by_id = {component["component_id"]: component for component in components}
     component_actions: dict[str, list[str]] = defaultdict(list)
+    safe_pilot_overrides = build_safe_pilot_research_overrides(generated_at)
     dossiers: list[dict[str, Any]] = []
     for group in sorted(
         proposal_groups,
@@ -1043,12 +1553,7 @@ def build_migration_dossiers(
             graphic_argument_summary=graphic_argument_summary,
             based_only_cluster=based_only_cluster,
         )
-        dossier_status = derive_dossier_status(recommended_action)
-        research_status = {
-            "review-ready": "researched",
-            "draft": "partial",
-            "needs-human-review": "human-review",
-        }[dossier_status]
+
         if group.get("group_kind") == "explicit_note_merge":
             wikiversity_evidence_summary = (
                 "Integrated note contains explicit Baxter–Sagart merge wording; this aligns with list-level Wikiversity notes "
@@ -1064,6 +1569,72 @@ def build_migration_dossiers(
             if item.get("type") in {"repo-note", "repo-data"} and "Baxter" in str(item.get("summary") or ""):
                 repo_note_evidence_summary = str(item.get("summary"))
                 break
+
+        safe_pilot_override = safe_pilot_overrides.get(frozenset(member_ids))
+        safe_pilot_status = ""
+        schuessler_placement_rationale = ""
+        schuessler_vs_baxter_sagart = ""
+        baxter_sagart_grouping_evidence = ""
+        baxter_sagart_locator = ""
+        karlgren_gsr_evidence = ""
+        graphic_explanation = ""
+        phonological_explanation = ""
+        implementation_assessment = ""
+        graphic_evidence: list[str] = []
+        phonological_evidence: list[str] = []
+        editorial_evidence: list[str] = []
+
+        baxter_sagart_evidence = build_baxter_sagart_evidence(
+            group=group,
+            dominant_bases=dominant_bases,
+            local_bs_sources=local_bs_sources,
+        )
+        online_references = build_online_references(generated_at)
+        open_questions = build_open_questions(
+            group=group,
+            component=component,
+            recommended_action=recommended_action,
+            root_change_members=root_change_members,
+            based_only_cluster=based_only_cluster,
+        )
+
+        if safe_pilot_override is not None:
+            safe_pilot_status = str(safe_pilot_override["recommended_final_status"])
+            recommended_action = SAFE_PILOT_STATUS_TO_RECOMMENDED_ACTION[safe_pilot_status]
+            evidence_types = sorted(
+                set(evidence_types) | set(safe_pilot_override.get("additional_evidence_types", []))
+            )
+            wikiversity_evidence_summary = str(safe_pilot_override["wikiversity_wikibooks_evidence"])
+            repo_note_evidence_summary = str(
+                safe_pilot_override.get("repo_note_evidence_summary", repo_note_evidence_summary)
+            )
+            graphic_argument_summary = str(safe_pilot_override["graphic_explanation"])
+            baxter_sagart_evidence = list(safe_pilot_override["baxter_sagart_evidence"])
+            online_references = list(safe_pilot_override["online_references"])
+            open_questions = list(safe_pilot_override["open_questions"])
+
+            schuessler_placement_rationale = str(safe_pilot_override["schuessler_placement_rationale"])
+            schuessler_vs_baxter_sagart = str(safe_pilot_override["schuessler_vs_baxter_sagart"])
+            baxter_sagart_grouping_evidence = str(safe_pilot_override["baxter_sagart_grouping_evidence"])
+            baxter_sagart_locator = str(safe_pilot_override["baxter_sagart_locator"])
+            karlgren_gsr_evidence = str(safe_pilot_override["karlgren_gsr_evidence"])
+            graphic_explanation = str(safe_pilot_override["graphic_explanation"])
+            phonological_explanation = str(safe_pilot_override["phonological_explanation"])
+            implementation_assessment = str(safe_pilot_override["implementation_assessment"])
+            graphic_evidence = list(safe_pilot_override["graphic_evidence"])
+            phonological_evidence = list(safe_pilot_override["phonological_evidence"])
+            editorial_evidence = list(safe_pilot_override["editorial_evidence"])
+
+        dossier_status = derive_dossier_status(recommended_action)
+        if safe_pilot_status:
+            research_status = SAFE_PILOT_STATUS_TO_RESEARCH_STATUS[safe_pilot_status]
+        else:
+            research_status = {
+                "review-ready": "researched",
+                "draft": "partial",
+                "needs-human-review": "human-review",
+            }[dossier_status]
+
         dossier = {
             "bs_group_id": group["bs_group_id"],
             "component_id": component_id,
@@ -1092,26 +1663,32 @@ def build_migration_dossiers(
             "component_recommended_handling": component["recommended_handling"],
             "member_group_membership": {member: member_to_groups.get(member, []) for member in member_ids},
             "evidence_types": evidence_types,
+            "safe_pilot_recommended_final_status": safe_pilot_status,
+            "schuessler_placement_rationale": schuessler_placement_rationale,
+            "schuessler_vs_baxter_sagart": schuessler_vs_baxter_sagart,
+            "baxter_sagart_grouping_evidence": baxter_sagart_grouping_evidence,
+            "baxter_sagart_locator": baxter_sagart_locator,
+            "karlgren_gsr_evidence": karlgren_gsr_evidence,
+            "graphic_explanation": graphic_explanation,
+            "phonological_explanation": phonological_explanation,
+            "implementation_assessment": implementation_assessment,
+            "graphic_evidence": graphic_evidence,
+            "phonological_evidence": phonological_evidence,
+            "editorial_evidence": editorial_evidence,
             "wikiversity_evidence_summary": wikiversity_evidence_summary,
             "repo_note_evidence_summary": repo_note_evidence_summary,
             "graphic_argument_summary": graphic_argument_summary,
-            "baxter_sagart_evidence": build_baxter_sagart_evidence(
-                group=group,
-                dominant_bases=dominant_bases,
-                local_bs_sources=local_bs_sources,
-            ),
+            "baxter_sagart_evidence": baxter_sagart_evidence,
             "secondary_literature": build_secondary_literature(),
-            "online_references": build_online_references(generated_at),
+            "online_references": online_references,
+            "other_references_checked": online_references,
             "recommended_action": recommended_action,
-            "open_questions": build_open_questions(
-                group=group,
-                component=component,
-                recommended_action=recommended_action,
-                root_change_members=root_change_members,
-                based_only_cluster=based_only_cluster,
-            ),
+            "open_questions": open_questions,
         }
-        dossier["draft_dictionary_note"] = build_draft_dictionary_note(dossier)
+        if safe_pilot_override is not None:
+            dossier["draft_dictionary_note"] = str(safe_pilot_override["draft_dictionary_note"])
+        else:
+            dossier["draft_dictionary_note"] = build_draft_dictionary_note(dossier)
         dossiers.append(dossier)
         component_actions[component_id].append(recommended_action)
 
@@ -1120,6 +1697,7 @@ def build_migration_dossiers(
         group["recommended_action"] = recommended_action
         group["dossier_status"] = dossier_status
         group["research_status"] = research_status
+        group["safe_pilot_recommended_final_status"] = safe_pilot_status
         group["root_change_required"] = dossier["merge_changes_roots"]
         group["subscript_numbering_impact_estimate"] = numbering_impact_estimate
         group["crosses_schuessler_rhyme_sections"] = crosses_rhyme_sections
@@ -1484,12 +2062,52 @@ def render_dossier_report(
         lines.append(
             f"- whether the merger conflicts with current hierarchy: `{dossier['conflicts_current_hierarchy']}`"
         )
+        if dossier.get("safe_pilot_recommended_final_status"):
+            lines.append(
+                f"- recommended final safe-pilot status: `{dossier['safe_pilot_recommended_final_status']}`"
+            )
+            lines.append(
+                f"- Schuessler placement rationale, if recoverable: {dossier['schuessler_placement_rationale']}"
+            )
+            lines.append(
+                f"- Schuessler vs Baxter–Sagart contrast: {dossier['schuessler_vs_baxter_sagart']}"
+            )
+            lines.append(
+                f"- Baxter–Sagart grouping evidence (case-specific): {dossier['baxter_sagart_grouping_evidence']}"
+            )
+            lines.append(
+                f"- Baxter–Sagart page/table/database locator: {dossier['baxter_sagart_locator']}"
+            )
+            lines.append(
+                f"- Karlgren/GSR evidence: {dossier['karlgren_gsr_evidence']}"
+            )
+            lines.append(
+                f"- graphic explanation: {dossier['graphic_explanation']}"
+            )
+            lines.append(
+                f"- phonological explanation: {dossier['phonological_explanation']}"
+            )
+            lines.append(
+                f"- implementation assessment: {dossier['implementation_assessment']}"
+            )
         lines.append(
             f"- evidence type classification: `{', '.join(dossier['evidence_types'])}`"
         )
         lines.append(f"- evidence from Nathan’s Wikiversity/Wikibooks notes, if any: {dossier['wikiversity_evidence_summary']}")
         lines.append(f"- evidence from repo notes, if any: {dossier['repo_note_evidence_summary']}")
         lines.append(f"- research summary of the graphic / palaeographic argument: {dossier['graphic_argument_summary']}")
+        if dossier.get("graphic_evidence"):
+            lines.append("- graphic evidence:")
+            for item in dossier["graphic_evidence"]:
+                lines.append(f"  - {item}")
+        if dossier.get("phonological_evidence"):
+            lines.append("- phonological evidence:")
+            for item in dossier["phonological_evidence"]:
+                lines.append(f"  - {item}")
+        if dossier.get("editorial_evidence"):
+            lines.append("- editorial evidence:")
+            for item in dossier["editorial_evidence"]:
+                lines.append(f"  - {item}")
         lines.append("- secondary literature consulted:")
         for item in dossier["secondary_literature"]:
             lines.append(
@@ -1502,12 +2120,154 @@ def render_dossier_report(
             )
         lines.append("- online references:")
         for item in dossier["online_references"]:
+            source = item.get("source")
+            source_prefix = f"{source} — " if source else ""
+            support = item.get("support")
+            support_suffix = f", support={support}" if support else ""
             lines.append(
-                f"  - {item['url']} [{item['confidence']}, retrieved {item['retrieved_at']}]: {item['summary']}"
+                f"  - {source_prefix}{item['url']} [{item['confidence']}{support_suffix}, retrieved {item['retrieved_at']}]: {item['summary']}"
             )
         lines.append(f"- recommended action: `{dossier['recommended_action']}`")
         lines.append(f"- draft future note for the printed dictionary: {dossier['draft_dictionary_note']}")
         lines.append(f"- open questions: {', '.join(dossier['open_questions'])}")
+        lines.append("")
+
+    return "\n".join(lines) + "\n"
+
+
+def render_safe_pilot_research_report(
+    *,
+    metadata: dict[str, Any],
+    dossiers: list[dict[str, Any]],
+) -> str:
+    pilot_cases = [
+        dossier
+        for dossier in dossiers
+        if frozenset(dossier["member_gsc_ids"]) in SAFE_PILOT_MEMBER_SETS
+    ]
+    pilot_cases = sorted(
+        pilot_cases,
+        key=lambda dossier: (gsc_sort_key(dossier["primary_gsc_id"]), dossier["bs_group_id"]),
+    )
+    lines = [
+        "# Baxter-Sagart safe pilot research memo",
+        "",
+        "- Scope: evidence hardening for the four selected safe-pilot candidate pairs only.",
+        "- This report does not move rendered entries, does not change roots, and does not apply numbering changes.",
+        f"- Generated at: {metadata['generated_at']}",
+        "",
+        "## Case summary",
+        "",
+        "| Case ID | Primary GSC ID | Secondary GSC ID(s) | Recommended final status | Recommended action |",
+        "| --- | --- | --- | --- | --- |",
+    ]
+    for dossier in pilot_cases:
+        secondary = [member for member in dossier["member_gsc_ids"] if member != dossier["primary_gsc_id"]]
+        lines.append(
+            "| `{}` | `{}` | `{}` | `{}` | `{}` |".format(
+                dossier["bs_group_id"],
+                dossier["primary_gsc_id"],
+                ", ".join(secondary) or "-",
+                dossier.get("safe_pilot_recommended_final_status") or "-",
+                dossier["recommended_action"],
+            )
+        )
+
+    lines.extend(
+        [
+            "",
+            "## Detailed case notes",
+            "",
+        ]
+    )
+    for dossier in pilot_cases:
+        secondary = [member for member in dossier["member_gsc_ids"] if member != dossier["primary_gsc_id"]]
+        lines.append(f"### {dossier['bs_group_id']}: {dossier['primary_gsc_id']} + {', '.join(secondary) or '-'}")
+        lines.append("")
+        lines.append(f"- case ID: `{dossier['bs_group_id']}`")
+        lines.append(f"- primary GSC ID: `{dossier['primary_gsc_id']}`")
+        lines.append(f"- secondary GSC ID(s): `{', '.join(secondary) or '-'}`")
+        lines.append(f"- Schuessler heads: `{', '.join(dossier['schuessler_heads'])}`")
+        lines.append(
+            "- current roots: "
+            + ", ".join(f"{member}:{root or '-'}" for member, root in dossier["current_root_by_member"].items())
+        )
+        lines.append(
+            f"- current candidate characters: {', '.join(dossier['candidate_characters_affected']) or 'none'}"
+        )
+        lines.append(
+            f"- Schuessler placement rationale, if recoverable: {dossier.get('schuessler_placement_rationale') or 'not yet recovered'}"
+        )
+        lines.append(
+            f"- Schuessler vs Baxter–Sagart contrast: {dossier.get('schuessler_vs_baxter_sagart') or 'not recorded'}"
+        )
+        lines.append(
+            f"- Baxter–Sagart grouping evidence: {dossier.get('baxter_sagart_grouping_evidence') or 'not recorded'}"
+        )
+        lines.append(
+            f"- Baxter–Sagart page/table/database locator: {dossier.get('baxter_sagart_locator') or 'not recorded'}"
+        )
+        lines.append(
+            f"- Wikiversity/Wikibooks evidence: {dossier['wikiversity_evidence_summary']}"
+        )
+        lines.append(
+            f"- Karlgren/GSR evidence: {dossier.get('karlgren_gsr_evidence') or 'not recorded'}"
+        )
+        lines.append(
+            f"- graphic/palaeographic explanation: {dossier.get('graphic_explanation') or dossier['graphic_argument_summary']}"
+        )
+        lines.append(
+            f"- phonological explanation: {dossier.get('phonological_explanation') or 'not recorded'}"
+        )
+        lines.append(
+            f"- whether this is truly safe to implement: {dossier.get('implementation_assessment') or 'not recorded'}"
+        )
+        lines.append(
+            f"- recommended final status: `{dossier.get('safe_pilot_recommended_final_status') or 'not-assigned'}`"
+        )
+        lines.append(
+            f"- draft printed note: {dossier['draft_dictionary_note']}"
+        )
+        lines.append(
+            f"- open questions: {', '.join(dossier['open_questions']) or 'none'}"
+        )
+        if dossier.get("graphic_evidence"):
+            lines.append("- graphic evidence:")
+            for item in dossier["graphic_evidence"]:
+                lines.append(f"  - {item}")
+        if dossier.get("phonological_evidence"):
+            lines.append("- phonological evidence:")
+            for item in dossier["phonological_evidence"]:
+                lines.append(f"  - {item}")
+        if dossier.get("editorial_evidence"):
+            lines.append("- editorial evidence:")
+            for item in dossier["editorial_evidence"]:
+                lines.append(f"  - {item}")
+
+        lines.append("- Baxter–Sagart evidence entries:")
+        for item in dossier["baxter_sagart_evidence"]:
+            lines.append(
+                f"  - {item['source']} ({item['locator']}): {item['summary']}"
+            )
+
+        references = dossier.get("other_references_checked") or dossier.get("online_references") or []
+        lines.append("- other online/local references checked:")
+        if references:
+            lines.append("  | Source | URL / locator | Retrieved date | Confidence | Support | Notes |")
+            lines.append("  | --- | --- | --- | --- | --- | --- |")
+            for item in references:
+                lines.append(
+                    "  | {} | {} | {} | {} | {} | {} |".format(
+                        str(item.get("source") or item.get("url") or "-").replace("|", "/"),
+                        str(item.get("url") or "-").replace("|", "/"),
+                        str(item.get("retrieved_at") or "-").replace("|", "/"),
+                        str(item.get("confidence") or "-").replace("|", "/"),
+                        str(item.get("support") or "-").replace("|", "/"),
+                        str(item.get("summary") or "-").replace("|", "/"),
+                    )
+                )
+        else:
+            lines.append("  - none recorded")
         lines.append("")
 
     return "\n".join(lines) + "\n"
@@ -1521,6 +2281,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--out-json", default=DEFAULT_OUT_JSON)
     parser.add_argument("--out-report", default=DEFAULT_OUT_REPORT)
     parser.add_argument("--out-dossier-report", default=DEFAULT_OUT_DOSSIER_REPORT)
+    parser.add_argument("--out-safe-pilot-report", default=DEFAULT_OUT_SAFE_PILOT_REPORT)
     return parser
 
 
@@ -1532,6 +2293,7 @@ def main() -> int:
     out_json = Path(args.out_json)
     out_report = Path(args.out_report)
     out_dossier_report = Path(args.out_dossier_report)
+    out_safe_pilot_report = Path(args.out_safe_pilot_report)
 
     entries = [
         json.loads(path.read_text(encoding="utf-8"))
@@ -1626,6 +2388,13 @@ def main() -> int:
     )
     out_dossier_report.parent.mkdir(parents=True, exist_ok=True)
     out_dossier_report.write_text(dossier_report_text, encoding="utf-8")
+
+    safe_pilot_report_text = render_safe_pilot_research_report(
+        metadata=metadata,
+        dossiers=dossiers,
+    )
+    out_safe_pilot_report.parent.mkdir(parents=True, exist_ok=True)
+    out_safe_pilot_report.write_text(safe_pilot_report_text, encoding="utf-8")
     return 0
 
 
