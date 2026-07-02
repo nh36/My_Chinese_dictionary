@@ -1169,6 +1169,8 @@ DEFAULT_OUTPUT = "build/generated_curated_series_sample.tex"
 DEFAULT_PDF_OUTPUT = "build/generated_curated_series_sample.pdf"
 DEFAULT_REPORT = "reports/generated_curated_series_sample.md"
 DEFAULT_HEADING_REPORT = "reports/rhyme_section_headings.md"
+DEFAULT_BS_RENDERING_OVERRIDES = "data/baxter_sagart/rendering_overrides.json"
+DEFAULT_BS_RENDERING_REPORT = "reports/baxter_sagart_rendering_pilot.md"
 BOOK_TITLE = "A Chinese Historical Phonology Dictionary"
 BOOK_SUBTITLE = "Curated Schuessler Series with Old Chinese Reconstructions"
 BOOK_AUTHOR = "Nathan W. Hill"
@@ -1296,6 +1298,8 @@ COLUMN_CONTEXT_PREFIXES = (
     r"\end{multicols*}",
 )
 
+BS_RENDERING_ALLOWED_STATUSES = {"provisional-safe-pilot", "confirmed-safe-pilot"}
+
 
 def load_curated_entry(path: Path) -> dict[str, Any]:
     return json.loads(path.read_text(encoding="utf-8"))
@@ -1305,6 +1309,43 @@ def load_semantic_items(path: Path) -> dict[str, Any]:
     if not path.exists():
         return {"items": []}
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def load_baxter_sagart_rendering_overrides(path: Path) -> dict[str, Any]:
+    if not path.exists():
+        return {"status": "unconfigured", "description": "No Baxter-Sagart rendering overrides found.", "merges": []}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    merges = data.get("merges")
+    if not isinstance(merges, list):
+        data["merges"] = []
+    return data
+
+
+def entry_display_root(entry: dict[str, Any]) -> str:
+    resolved_root_data = entry.get("resolved_series_root") or {}
+    return str(resolved_root_data.get("display_root") or resolved_root_data.get("root") or "")
+
+
+def normalize_root_for_render_policy(root: str) -> str:
+    return re.sub(r"[₀₁₂₃₄₅₆₇₈₉]+$", "", root or "")
+
+
+def resolve_entry_heading_character(entry: dict[str, Any]) -> str:
+    if entry.get("packet_kind") == "missing_series":
+        head_character, head_candidate = resolve_missing_series_head(entry)
+        return render_missing_series_heading_character(head_character, head_candidate)
+    tex_entry = entry.get("tex_entry") or {}
+    head = (tex_entry.get("head") or {}).get("raw")
+    if isinstance(head, str) and head.strip():
+        return head
+    return entry.get("id") or "unknown"
+
+
+def format_override_note(template: str, *, primary_gsc_id: str, secondary_gsc_id: str) -> str:
+    return template.format(
+        primary_gsc_id=primary_gsc_id,
+        secondary_gsc_id=secondary_gsc_id,
+    ).strip()
 
 
 def extract_preamble(main_tex_path: Path) -> str:
@@ -1503,6 +1544,144 @@ def entry_sort_key(entry: dict[str, Any]) -> tuple[int, int, str]:
 
 def sort_entries(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return sorted(entries, key=entry_sort_key)
+
+
+def build_baxter_sagart_rendering_plan(
+    entries: list[dict[str, Any]],
+    overrides: dict[str, Any] | None,
+) -> dict[str, Any]:
+    if not overrides:
+        return {"status": "disabled", "description": "No overrides provided.", "merges": [], "skipped_merges": []}
+
+    entry_by_id = {entry["id"]: entry for entry in entries}
+    primary_to_merge: dict[str, dict[str, Any]] = {}
+    secondary_to_merge: dict[str, dict[str, Any]] = {}
+    active_merges: list[dict[str, Any]] = []
+    skipped_merges: list[dict[str, Any]] = []
+
+    for raw_merge in overrides.get("merges") or []:
+        primary_gsc_id = str(raw_merge.get("primary_gsc_id") or "").strip()
+        secondary_ids = [str(item).strip() for item in (raw_merge.get("secondary_gsc_ids") or []) if str(item).strip()]
+        status = str(raw_merge.get("status") or "").strip()
+        root_policy = str(raw_merge.get("root_policy") or "").strip()
+        numbering_policy = str(raw_merge.get("numbering_policy") or "").strip()
+        bs_group_id = str(raw_merge.get("bs_group_id") or "").strip()
+
+        if not primary_gsc_id or not secondary_ids:
+            skipped_merges.append(
+                {
+                    "primary_gsc_id": primary_gsc_id or "(missing)",
+                    "secondary_gsc_ids": secondary_ids,
+                    "reason": "missing-primary-or-secondary",
+                    "bs_group_id": bs_group_id,
+                }
+            )
+            continue
+        if status not in BS_RENDERING_ALLOWED_STATUSES:
+            skipped_merges.append(
+                {
+                    "primary_gsc_id": primary_gsc_id,
+                    "secondary_gsc_ids": secondary_ids,
+                    "reason": f"unsupported-status:{status or 'missing'}",
+                    "bs_group_id": bs_group_id,
+                }
+            )
+            continue
+        if root_policy != "preserve-current-roots" or numbering_policy != "no-renumbering":
+            skipped_merges.append(
+                {
+                    "primary_gsc_id": primary_gsc_id,
+                    "secondary_gsc_ids": secondary_ids,
+                    "reason": "unsupported-policy",
+                    "bs_group_id": bs_group_id,
+                }
+            )
+            continue
+        if primary_gsc_id not in entry_by_id or any(secondary_id not in entry_by_id for secondary_id in secondary_ids):
+            skipped_merges.append(
+                {
+                    "primary_gsc_id": primary_gsc_id,
+                    "secondary_gsc_ids": secondary_ids,
+                    "reason": "entry-not-in-active-render-set",
+                    "bs_group_id": bs_group_id,
+                }
+            )
+            continue
+        if primary_gsc_id in secondary_ids:
+            skipped_merges.append(
+                {
+                    "primary_gsc_id": primary_gsc_id,
+                    "secondary_gsc_ids": secondary_ids,
+                    "reason": "self-reference",
+                    "bs_group_id": bs_group_id,
+                }
+            )
+            continue
+        if primary_gsc_id in secondary_to_merge or primary_gsc_id in primary_to_merge:
+            skipped_merges.append(
+                {
+                    "primary_gsc_id": primary_gsc_id,
+                    "secondary_gsc_ids": secondary_ids,
+                    "reason": "duplicate-primary",
+                    "bs_group_id": bs_group_id,
+                }
+            )
+            continue
+        if any(secondary_id in secondary_to_merge or secondary_id in primary_to_merge for secondary_id in secondary_ids):
+            skipped_merges.append(
+                {
+                    "primary_gsc_id": primary_gsc_id,
+                    "secondary_gsc_ids": secondary_ids,
+                    "reason": "secondary-conflict",
+                    "bs_group_id": bs_group_id,
+                }
+            )
+            continue
+
+        primary_entry = entry_by_id[primary_gsc_id]
+        primary_root = normalize_root_for_render_policy(entry_display_root(primary_entry))
+        roots_changed = any(
+            normalize_root_for_render_policy(entry_display_root(entry_by_id[secondary_id]))
+            and normalize_root_for_render_policy(entry_display_root(entry_by_id[secondary_id])) != primary_root
+            for secondary_id in secondary_ids
+        )
+        if roots_changed:
+            skipped_merges.append(
+                {
+                    "primary_gsc_id": primary_gsc_id,
+                    "secondary_gsc_ids": secondary_ids,
+                    "reason": "root-change-required",
+                    "bs_group_id": bs_group_id,
+                }
+            )
+            continue
+
+        merge = {
+            "primary_gsc_id": primary_gsc_id,
+            "secondary_gsc_ids": secondary_ids,
+            "bs_group_id": bs_group_id,
+            "status": status,
+            "root_policy": root_policy,
+            "numbering_policy": numbering_policy,
+            "note": str(raw_merge.get("note") or "").strip(),
+            "primary_render_note": str(raw_merge.get("primary_render_note") or "").strip(),
+            "secondary_cross_reference_note": str(raw_merge.get("secondary_cross_reference_note") or "").strip(),
+            "roots_changed": False,
+            "numbering_changed": False,
+        }
+        active_merges.append(merge)
+        primary_to_merge[primary_gsc_id] = merge
+        for secondary_id in secondary_ids:
+            secondary_to_merge[secondary_id] = merge
+
+    return {
+        "status": overrides.get("status") or "configured",
+        "description": overrides.get("description") or "",
+        "merges": active_merges,
+        "skipped_merges": skipped_merges,
+        "primary_to_merge": primary_to_merge,
+        "secondary_to_merge": secondary_to_merge,
+    }
 
 
 def entry_rhyme_section(entry: dict[str, Any]) -> int | None:
@@ -2006,7 +2185,7 @@ def render_existing_addendum_entry(entry: dict[str, Any]) -> str:
     return "\n".join(body_lines)
 
 
-def render_curated_entry(entry: dict[str, Any]) -> str:
+def render_curated_entry_baseline(entry: dict[str, Any]) -> str:
     if entry["packet_kind"] == "missing_series":
         return render_missing_series_entry(entry)
 
@@ -2015,11 +2194,138 @@ def render_curated_entry(entry: dict[str, Any]) -> str:
     return wrapped_tex_entry + "\n\n" + addition_block
 
 
-def render_entry_blocks(entries: list[dict[str, Any]]) -> list[str]:
+def render_baxter_sagart_secondary_cross_reference_entry(
+    entry: dict[str, Any],
+    merge: dict[str, Any],
+) -> str:
+    entry_id = entry["id"]
+    heading_character = resolve_entry_heading_character(entry)
+    heading_line = (
+        build_existing_heading_line(entry)
+        if entry.get("packet_kind") != "missing_series" and entry.get("tex_entry")
+        else f"\\paragraph{{\\textoversetlarge{{{entry_id}}}{{\\huge{{{heading_character}}}}}}}"
+    )
+    note_template = merge.get("secondary_cross_reference_note") or (
+        "Schuessler distinguishes ({secondary_gsc_id}) as a separate series. "
+        "In the Baxter--Sagart grouping followed here, the ({secondary_gsc_id}) series is treated under ({primary_gsc_id}). "
+        "The present entry is retained as a Schuessler cross-reference."
+    )
+    note_text = format_override_note(
+        note_template,
+        primary_gsc_id=merge["primary_gsc_id"],
+        secondary_gsc_id=entry_id,
+    )
+    lines = [heading_line]
+    resolved_root = entry_display_root(entry)
+    if resolved_root:
+        lines.append(rf"{{\large{{{resolved_root}}}}},")
+    lines.append(note_text)
+    return "\n".join(lines)
+
+
+def render_baxter_sagart_secondary_series_under_primary(
+    secondary_entry: dict[str, Any],
+    secondary_gsc_id: str,
+) -> list[str]:
+    heading_character = resolve_entry_heading_character(secondary_entry)
+    secondary_lines = render_curated_entry_baseline(secondary_entry).splitlines()
+    if secondary_lines and secondary_lines[0].startswith(r"\paragraph{\textoversetlarge{"):
+        secondary_lines = secondary_lines[1:]
+    lines = [
+        rf"\item \textbf{{Schuessler ({secondary_gsc_id}) series}} ({heading_character})",
+    ]
+    lines.extend(secondary_lines)
+    return lines
+
+
+def render_baxter_sagart_primary_grouping_block(
+    primary_entry: dict[str, Any],
+    merge: dict[str, Any],
+    entry_by_id: dict[str, dict[str, Any]],
+) -> str:
+    secondary_ids = merge.get("secondary_gsc_ids") or []
+    if not secondary_ids:
+        return ""
+    secondary_heading_label = ", ".join(f"({secondary_id})" for secondary_id in secondary_ids)
+    note_template = merge.get("primary_render_note") or merge.get("note") or (
+        "In the Baxter--Sagart grouping followed here, the ({secondary_gsc_id}) series is "
+        "provisionally treated under ({primary_gsc_id}), while retaining Schuessler cross-references."
+    )
+    note_text = format_override_note(
+        note_template,
+        primary_gsc_id=merge["primary_gsc_id"],
+        secondary_gsc_id=secondary_ids[0],
+    )
+    lines = [
+        r"\medskip",
+        rf"\noindent\textbf{{Baxter--Sagart grouping: Schuessler {secondary_heading_label}}}.",
+        note_text,
+        r"\begin{itemize}[noitemsep]",
+    ]
+    for secondary_id in secondary_ids:
+        secondary_entry = entry_by_id.get(secondary_id)
+        if not secondary_entry:
+            continue
+        lines.extend(render_baxter_sagart_secondary_series_under_primary(secondary_entry, secondary_id))
+    lines.append(r"\end{itemize}")
+    return "\n".join(lines)
+
+
+def render_curated_entry(
+    entry: dict[str, Any],
+    *,
+    bs_rendering_plan: dict[str, Any] | None = None,
+    entry_by_id: dict[str, dict[str, Any]] | None = None,
+) -> str:
+    entry_id = entry["id"]
+    plan = bs_rendering_plan or {}
+    secondary_to_merge = plan.get("secondary_to_merge") or {}
+    primary_to_merge = plan.get("primary_to_merge") or {}
+
+    if entry_id in secondary_to_merge:
+        return render_baxter_sagart_secondary_cross_reference_entry(entry, secondary_to_merge[entry_id])
+
+    rendered = render_curated_entry_baseline(entry)
+    if entry_id in primary_to_merge and entry_by_id is not None:
+        grouping_block = render_baxter_sagart_primary_grouping_block(entry, primary_to_merge[entry_id], entry_by_id)
+        if grouping_block.strip():
+            rendered = rendered.rstrip() + "\n\n" + grouping_block
+    return rendered
+
+
+def render_entry_blocks(
+    entries: list[dict[str, Any]],
+    *,
+    bs_rendering_plan: dict[str, Any] | None = None,
+    entry_by_id: dict[str, dict[str, Any]] | None = None,
+) -> list[str]:
+    resolved_entry_map = entry_by_id or {entry["id"]: entry for entry in entries}
+    plan = bs_rendering_plan or {}
+    secondary_to_merge = plan.get("secondary_to_merge") or {}
+    primary_to_merge = plan.get("primary_to_merge") or {}
     lines: list[str] = []
     for entry in entries:
-        lines.append(wrap_entry_guardrail(render_curated_entry(entry)))
+        entry_id = entry["id"]
+        if entry_id in secondary_to_merge:
+            lines.append(
+                wrap_entry_guardrail(
+                    render_baxter_sagart_secondary_cross_reference_entry(entry, secondary_to_merge[entry_id])
+                )
+            )
+            lines.append("")
+            continue
+
+        lines.append(wrap_entry_guardrail(render_curated_entry_baseline(entry)))
         lines.append("")
+        if entry_id in primary_to_merge:
+            grouping_block = render_baxter_sagart_primary_grouping_block(
+                entry,
+                primary_to_merge[entry_id],
+                resolved_entry_map,
+            )
+            if grouping_block.strip():
+                lines.append(grouping_block)
+                lines.append("")
     return lines
 
 
@@ -2029,7 +2335,10 @@ def render_document(
     semantic_data: dict[str, Any] | None = None,
     introduction_source_path: Path = Path(DEFAULT_INTRODUCTION_SOURCE),
     introduction_output_path: Path = Path(DEFAULT_INTRODUCTION_OUTPUT),
+    bs_rendering_overrides: dict[str, Any] | None = None,
 ) -> str:
+    bs_rendering_plan = build_baxter_sagart_rendering_plan(entries, bs_rendering_overrides)
+    entry_by_id = {entry["id"]: entry for entry in entries}
     rhyme_groups = group_entries_by_rhyme_section(entries)
     body = [
         "\\begin{document}",
@@ -2065,7 +2374,13 @@ def render_document(
                 r"\begin{spacing}{0.7}",
             ]
         )
-        body.extend(render_entry_blocks(group_entries))
+        body.extend(
+            render_entry_blocks(
+                group_entries,
+                bs_rendering_plan=bs_rendering_plan,
+                entry_by_id=entry_by_id,
+            )
+        )
         body.extend(
             [
                 r"\end{spacing}",
@@ -2078,10 +2393,16 @@ def render_document(
     return extract_preamble(main_tex_path) + "\n".join(body) + "\n"
 
 
-def render_report(entries: list[dict[str, Any]], tex_path: Path) -> str:
+def render_report(
+    entries: list[dict[str, Any]],
+    tex_path: Path,
+    *,
+    bs_rendering_plan: dict[str, Any] | None = None,
+) -> str:
     entries = sort_entries(entries)
     rhyme_groups = group_entries_by_rhyme_section(entries)
     subsection_hints = section_subsection_hints_by_section(entries)
+    plan = bs_rendering_plan or {"merges": [], "skipped_merges": []}
     hinted_sections = sorted(subsection_hints)
     hinted_sections_text = ", ".join(f"{section:02d}" for section in hinted_sections) if hinted_sections else "none"
     lines = [
@@ -2094,6 +2415,8 @@ def render_report(entries: list[dict[str, Any]], tex_path: Path) -> str:
         "- Missing-series packets are rendered as provisional dictionary-style draft entries with a resolved packet root line when available.",
         "- Existing-series packets show the original TeX baseline followed by a comparable-format additions block.",
         "- Entries are grouped by Schuessler rhyme section in render order.",
+        f"- Baxter-Sagart rendering overrides applied: {len(plan.get('merges') or [])}.",
+        f"- Baxter-Sagart rendering overrides skipped: {len(plan.get('skipped_merges') or [])}.",
         f"- Sections with direct `tex_entry.subsection` hints in the active dataset: {hinted_sections_text}.",
         "- Rhyme heading labels now use the curated Nathan-style section labels; see `reports/rhyme_section_headings.md` for the source-vs-evidence comparison.",
         f"- If a section lacks a curated label, headings use `{RHYME_LABEL_FALLBACK}`.",
@@ -2127,6 +2450,105 @@ def render_report(entries: list[dict[str, Any]], tex_path: Path) -> str:
             f"| `{entry['id']}` | `{entry['packet_kind']}` | "
             f"{'yes' if entry.get('tex_entry') else 'no'} | {len(entry['proposed_additions'])} | {hierarchy_linked} |"
         )
+    if plan.get("skipped_merges"):
+        lines.extend(
+            [
+                "",
+                "## Skipped Baxter-Sagart rendering overrides",
+                "",
+                "| Primary GSC | Secondary GSC IDs | Reason |",
+                "| --- | --- | --- |",
+            ]
+        )
+        for merge in plan["skipped_merges"]:
+            lines.append(
+                f"| `{merge.get('primary_gsc_id', '-')}` | `{', '.join(merge.get('secondary_gsc_ids') or [])}` | `{merge.get('reason', '-')}` |"
+            )
+    return "\n".join(lines) + "\n"
+
+
+def render_baxter_sagart_rendering_report(
+    entries: list[dict[str, Any]],
+    tex_path: Path,
+    overrides_path: Path,
+    *,
+    bs_rendering_overrides: dict[str, Any] | None = None,
+    bs_rendering_plan: dict[str, Any] | None = None,
+) -> str:
+    entry_by_id = {entry["id"]: entry for entry in entries}
+    plan = bs_rendering_plan or build_baxter_sagart_rendering_plan(entries, bs_rendering_overrides)
+    merges = plan.get("merges") or []
+    lines = [
+        "# Baxter-Sagart rendering pilot report",
+        "",
+        f"- Generated TeX file: `{tex_path}`",
+        f"- Override source file: `{overrides_path}`",
+        f"- Active rendering merges: {len(merges)}",
+        f"- Skipped overrides: {len(plan.get('skipped_merges') or [])}",
+        "",
+        "| Primary GSC ID | Secondary GSC ID | Status | Rendering note used | Roots changed | Numbering changed | Series printed under | Cross-reference appears at |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- |",
+    ]
+    for merge in merges:
+        primary_id = merge["primary_gsc_id"]
+        note_template = merge.get("primary_render_note") or merge.get("note") or ""
+        for secondary_id in merge.get("secondary_gsc_ids") or []:
+            note = format_override_note(
+                note_template,
+                primary_gsc_id=primary_id,
+                secondary_gsc_id=secondary_id,
+            )
+            lines.append(
+                "| `{}` | `{}` | `{}` | {} | `{}` | `{}` | `{}` | `{}` |".format(
+                    primary_id,
+                    secondary_id,
+                    merge.get("status") or "-",
+                    note.replace("|", "/"),
+                    "yes" if merge.get("roots_changed") else "no",
+                    "yes" if merge.get("numbering_changed") else "no",
+                    f"Primary entry {primary_id}",
+                    f"Entry {secondary_id}",
+                )
+            )
+
+    if merges:
+        lines.extend(
+            [
+                "",
+                "## Root and numbering checks",
+                "",
+                "| Entry | Display root in source data | Heading character |",
+                "| --- | --- | --- |",
+            ]
+        )
+        for merge in merges:
+            primary_id = merge["primary_gsc_id"]
+            primary_entry = entry_by_id.get(primary_id)
+            if primary_entry:
+                lines.append(
+                    f"| `{primary_id}` | `{entry_display_root(primary_entry) or '-'}` | `{resolve_entry_heading_character(primary_entry)}` |"
+                )
+            for secondary_id in merge.get("secondary_gsc_ids") or []:
+                secondary_entry = entry_by_id.get(secondary_id)
+                if secondary_entry:
+                    lines.append(
+                        f"| `{secondary_id}` | `{entry_display_root(secondary_entry) or '-'}` | `{resolve_entry_heading_character(secondary_entry)}` |"
+                    )
+
+    if plan.get("skipped_merges"):
+        lines.extend(
+            [
+                "",
+                "## Skipped overrides",
+                "",
+                "| Primary GSC ID | Secondary GSC IDs | Reason |",
+                "| --- | --- | --- |",
+            ]
+        )
+        for merge in plan["skipped_merges"]:
+            lines.append(
+                f"| `{merge.get('primary_gsc_id', '-')}` | `{', '.join(merge.get('secondary_gsc_ids') or [])}` | `{merge.get('reason', '-')}` |"
+            )
     return "\n".join(lines) + "\n"
 
 
@@ -2194,9 +2616,11 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--input-dir", default=DEFAULT_INPUT_DIR)
     parser.add_argument("--main-tex", default=DEFAULT_MAIN_TEX)
     parser.add_argument("--semantic-json", default=DEFAULT_SEMANTIC_JSON)
+    parser.add_argument("--bs-rendering-overrides", default=DEFAULT_BS_RENDERING_OVERRIDES)
     parser.add_argument("--output", default=DEFAULT_OUTPUT)
     parser.add_argument("--report-out", default=DEFAULT_REPORT)
     parser.add_argument("--heading-report-out", default=DEFAULT_HEADING_REPORT)
+    parser.add_argument("--bs-rendering-report-out", default=DEFAULT_BS_RENDERING_REPORT)
     parser.add_argument("--ids", nargs="+", default=DEFAULT_IDS)
     return parser
 
@@ -2208,11 +2632,35 @@ def main() -> int:
         for gsc_id in args.ids
     ]
     semantic_data = load_semantic_items(Path(args.semantic_json))
-    write_output(Path(args.output), render_document(entries, Path(args.main_tex), semantic_data))
-    write_output(Path(args.report_out), render_report(entries, Path(args.output)))
+    bs_rendering_overrides_path = Path(args.bs_rendering_overrides)
+    bs_rendering_overrides = load_baxter_sagart_rendering_overrides(bs_rendering_overrides_path)
+    bs_rendering_plan = build_baxter_sagart_rendering_plan(entries, bs_rendering_overrides)
+    write_output(
+        Path(args.output),
+        render_document(
+            entries,
+            Path(args.main_tex),
+            semantic_data,
+            bs_rendering_overrides=bs_rendering_overrides,
+        ),
+    )
+    write_output(
+        Path(args.report_out),
+        render_report(entries, Path(args.output), bs_rendering_plan=bs_rendering_plan),
+    )
     write_output(
         Path(args.heading_report_out),
         render_rhyme_section_heading_report(entries, Path(args.output)),
+    )
+    write_output(
+        Path(args.bs_rendering_report_out),
+        render_baxter_sagart_rendering_report(
+            entries,
+            Path(args.output),
+            bs_rendering_overrides_path,
+            bs_rendering_overrides=bs_rendering_overrides,
+            bs_rendering_plan=bs_rendering_plan,
+        ),
     )
     return 0
 

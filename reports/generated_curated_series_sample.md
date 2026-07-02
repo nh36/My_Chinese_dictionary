@@ -7,6 +7,8 @@
 - Missing-series packets are rendered as provisional dictionary-style draft entries with a resolved packet root line when available.
 - Existing-series packets show the original TeX baseline followed by a comparable-format additions block.
 - Entries are grouped by Schuessler rhyme section in render order.
+- Baxter-Sagart rendering overrides applied: 4.
+- Baxter-Sagart rendering overrides skipped: 0.
 - Sections with direct `tex_entry.subsection` hints in the active dataset: 01, 18, 19.
 - Rhyme heading labels now use the curated Nathan-style section labels; see `reports/rhyme_section_headings.md` for the source-vs-evidence comparison.
 - If a section lacks a curated label, headings use `label unavailable`.

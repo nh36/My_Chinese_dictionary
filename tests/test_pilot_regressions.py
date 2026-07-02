@@ -187,6 +187,73 @@ class PilotRegressionTests(unittest.TestCase):
         expected_ids = [entry["id"] for entry in render_curated_series.sort_entries(entries)]
         self.assertEqual(actual_ids, expected_ids)
 
+    def test_baxter_sagart_groupings_render_only_approved_pairs(self) -> None:
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        pairings = [("04-26", "04-29"), ("05-37", "13-74"), ("15-07", "27-20"), ("30-19", "30-20")]
+        self.assertEqual(rendered.count(r"\noindent\textbf{Baxter--Sagart grouping: Schuessler"), 4)
+        seen_secondary_ids = re.findall(r"Baxter--Sagart grouping: Schuessler \((\d{2}-\d{2})\)", rendered)
+        self.assertEqual(sorted(seen_secondary_ids), sorted([secondary for _, secondary in pairings]))
+        for primary_id, secondary_id in pairings:
+            primary_block = self.extract_entry_block(rendered, primary_id)
+            self.assertIn(f"Baxter--Sagart grouping: Schuessler ({secondary_id})", primary_block)
+            self.assertIn(rf"\item \textbf{{Schuessler ({secondary_id}) series}}", primary_block)
+
+    def test_secondary_entries_render_as_cross_references_not_full_duplicates(self) -> None:
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        for primary_id, secondary_id in [("04-26", "04-29"), ("05-37", "13-74"), ("15-07", "27-20"), ("30-19", "30-20")]:
+            secondary_block = self.extract_entry_block(rendered, secondary_id)
+            self.assertIn("retained as a Schuessler cross-reference", secondary_block)
+            self.assertIn(
+                f"the ({secondary_id}) series is provisionally treated under ({primary_id})",
+                secondary_block,
+            )
+            self.assertNotIn(r"\begin{itemize}[noitemsep]", secondary_block)
+
+    def test_secondary_roots_and_subscripts_are_preserved(self) -> None:
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        expectations = {
+            "04-29": ("04-26", "ty₈"),
+            "13-74": ("05-37", "muk₂"),
+            "27-20": ("15-07", "luṅ₄"),
+            "30-20": ("30-19", "mut₆"),
+        }
+        for secondary_id, (primary_id, expected_display_root) in expectations.items():
+            source_entry = json.loads((ROOT / "data/entries/curation" / f"{secondary_id}.json").read_text(encoding="utf-8"))
+            self.assertEqual(
+                (source_entry.get("resolved_series_root") or {}).get("display_root"),
+                expected_display_root,
+            )
+            primary_block = self.extract_entry_block(rendered, primary_id)
+            secondary_block = self.extract_entry_block(rendered, secondary_id)
+            self.assertIn(expected_display_root, primary_block)
+            self.assertIn(expected_display_root, secondary_block)
+
+    def test_grouping_note_language_avoids_disallowed_public_terms(self) -> None:
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        note_text_chunks: list[str] = []
+        for entry_id in ["04-26", "04-29", "05-37", "13-74", "15-07", "27-20", "30-19", "30-20"]:
+            block = self.extract_entry_block(rendered, entry_id)
+            for line in block.splitlines():
+                if any(
+                    marker in line
+                    for marker in [
+                        "Baxter--Sagart grouping",
+                        "Schuessler distinguishes",
+                        "provisionally treated under",
+                        "cross-reference",
+                        "later-added phonetic",
+                        "script or variant normalization",
+                    ]
+                ):
+                    note_text_chunks.append(line)
+        note_text = " ".join(note_text_chunks).lower()
+        self.assertNotIn("this material here", note_text)
+        self.assertNotIn("this material", note_text)
+        self.assertNotIn("this book", note_text)
+        self.assertNotIn("pilot", note_text)
+        self.assertNotIn("confirmed", note_text)
+        self.assertNotIn("proven", note_text)
+
     def test_generated_sample_includes_front_matter_and_book_section_titles(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
         self.assertIn("A Chinese Historical Phonology Dictionary", rendered)

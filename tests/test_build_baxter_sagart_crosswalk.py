@@ -341,6 +341,12 @@ class BuildBaxterSagartCrosswalkArtifactTests(unittest.TestCase):
         for dossier in pilot_cases:
             self.assertTrue(str(dossier.get("draft_dictionary_note", "")).strip())
 
+    def test_safe_pilot_research_report_keeps_four_cases_provisional(self) -> None:
+        for case in ["draft-bs-gsr-0961", "draft-bs-gsr-1062", "draft-bs-gsr-1009", "draft-bs-gsr-0503"]:
+            self.assertIn(case, self.safe_pilot_report_text)
+        self.assertGreaterEqual(self.safe_pilot_report_text.count("`provisional-safe-pilot`"), 4)
+        self.assertNotIn("`confirmed-safe-pilot`", self.safe_pilot_report_text)
+
     def test_online_discussion_only_cases_are_not_safe_pilot(self) -> None:
         for dossier in self.dossiers:
             if set(dossier["evidence_types"]) == {"online-discussion"}:

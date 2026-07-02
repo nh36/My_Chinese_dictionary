@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import re
 import sys
 import tempfile
@@ -297,6 +298,99 @@ class RenderCuratedSeriesTests(unittest.TestCase):
         self.assertIn("`*ek`", report)
         self.assertIn("`*oy`", report)
         self.assertIn("`*ut`", report)
+
+    def test_build_baxter_sagart_rendering_plan_only_uses_safe_overrides(self) -> None:
+        entries = self.load_active_entries()
+        overrides = render_curated_series.load_baxter_sagart_rendering_overrides(
+            ROOT / "data/baxter_sagart/rendering_overrides.json"
+        )
+        plan = render_curated_series.build_baxter_sagart_rendering_plan(entries, overrides)
+        self.assertEqual(len(plan["merges"]), 4)
+        self.assertFalse(plan["skipped_merges"])
+        self.assertEqual(
+            {
+                (merge["primary_gsc_id"], tuple(merge["secondary_gsc_ids"]))
+                for merge in plan["merges"]
+            },
+            {
+                ("04-26", ("04-29",)),
+                ("05-37", ("13-74",)),
+                ("15-07", ("27-20",)),
+                ("30-19", ("30-20",)),
+            },
+        )
+        crosswalk = json.loads(
+            (ROOT / "data/baxter_sagart/series_crosswalk_draft.json").read_text(encoding="utf-8")
+        )
+        dossiers_by_group_id = {
+            dossier["bs_group_id"]: dossier
+            for dossier in crosswalk["migration_dossiers"]
+        }
+        for merge in plan["merges"]:
+            dossier = dossiers_by_group_id[merge["bs_group_id"]]
+            self.assertEqual(dossier["recommended_action"], "safe-pilot-merge")
+            self.assertEqual(dossier["safe_pilot_recommended_final_status"], "provisional-safe-pilot")
+            self.assertFalse(bool(dossier["merge_changes_roots"]))
+            self.assertEqual(dossier["subscript_numbering_impact_estimate"], 0)
+            self.assertFalse(dossier.get("component_overlap_members"))
+            self.assertNotIn("split-schussler-series", dossier.get("component_actions") or [])
+
+    def test_render_document_applies_secondary_cross_reference_overlay(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            main_tex = Path(temp_dir) / "main.tex"
+            main_tex.write_text("\\documentclass{article}\n\\begin{document}\n\\end{document}\n", encoding="utf-8")
+            entries = [
+                self.make_missing_entry("04-26", heading_character="止", root="ty"),
+                self.make_missing_entry("04-29", heading_character="止", root="ty", display_root="ty₈"),
+            ]
+            overrides = {
+                "status": "pilot-internal",
+                "description": "test override",
+                "merges": [
+                    {
+                        "primary_gsc_id": "04-26",
+                        "secondary_gsc_ids": ["04-29"],
+                        "bs_group_id": "draft-bs-gsr-0961",
+                        "status": "provisional-safe-pilot",
+                        "root_policy": "preserve-current-roots",
+                        "numbering_policy": "no-renumbering",
+                        "note": "In the Baxter--Sagart grouping followed here, {secondary_gsc_id} is treated under {primary_gsc_id}.",
+                        "primary_render_note": "In the Baxter--Sagart grouping followed here, {secondary_gsc_id} is treated under {primary_gsc_id}.",
+                        "secondary_cross_reference_note": "Schuessler distinguishes ({secondary_gsc_id}) as a separate series. In the Baxter--Sagart grouping followed here, the ({secondary_gsc_id}) series is treated under ({primary_gsc_id}). The present entry is retained as a Schuessler cross-reference.",
+                    }
+                ],
+            }
+            doc = render_curated_series.render_document(
+                entries,
+                main_tex,
+                semantic_data=None,
+                bs_rendering_overrides=overrides,
+            )
+            primary_block = evaluate_pilot_render.extract_entry_block(doc, "04-26") or ""
+            secondary_block = evaluate_pilot_render.extract_entry_block(doc, "04-29") or ""
+            self.assertIn("Baxter--Sagart grouping: Schuessler (04-29)", primary_block)
+            self.assertIn(r"\item \textbf{Schuessler (04-29) series} (止)", primary_block)
+            self.assertIn(r"{\large{ty₈}},", primary_block)
+            self.assertIn("retained as a Schuessler cross-reference", secondary_block)
+            self.assertNotIn(r"\item \textbf{Schuessler (04-29) series}", secondary_block)
+
+    def test_baxter_sagart_rendering_report_lists_four_overrides(self) -> None:
+        entries = self.load_active_entries()
+        overrides_path = ROOT / "data/baxter_sagart/rendering_overrides.json"
+        overrides = render_curated_series.load_baxter_sagart_rendering_overrides(overrides_path)
+        plan = render_curated_series.build_baxter_sagart_rendering_plan(entries, overrides)
+        report = render_curated_series.render_baxter_sagart_rendering_report(
+            entries,
+            Path("build/generated_curated_series_sample.tex"),
+            overrides_path,
+            bs_rendering_overrides=overrides,
+            bs_rendering_plan=plan,
+        )
+        self.assertIn("Active rendering merges: 4", report)
+        self.assertIn("| `04-26` | `04-29` | `provisional-safe-pilot` |", report)
+        self.assertIn("| `05-37` | `13-74` | `provisional-safe-pilot` |", report)
+        self.assertIn("| `15-07` | `27-20` | `provisional-safe-pilot` |", report)
+        self.assertIn("| `30-19` | `30-20` | `provisional-safe-pilot` |", report)
 
     def test_default_ids_are_unique(self) -> None:
         self.assertEqual(len(render_curated_series.DEFAULT_IDS), len(set(render_curated_series.DEFAULT_IDS)))

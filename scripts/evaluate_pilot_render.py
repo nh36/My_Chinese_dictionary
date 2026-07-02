@@ -13,6 +13,7 @@ DEFAULT_INPUT_DIR = "data/entries/curation"
 DEFAULT_TEX_PATH = "build/generated_curated_series_sample.tex"
 DEFAULT_REPORT_OUT = "reports/pilot_render_readiness.md"
 TEXTSUP_RE = re.compile(r"\\textsuperscript\{[^}]*\}")
+CROSS_REFERENCE_MARKER = "retained as a Schuessler cross-reference"
 ENTRY_MARKER_RE = re.compile(r"\\paragraph\{\\textoversetlarge\{([^}]+)\}")
 
 
@@ -91,6 +92,8 @@ def evaluate_entries(entries: list[dict[str, Any]], rendered_tex: str) -> dict[s
         entry_id = entry.get("id") or (entry.get("tex_entry") or {}).get("id")
         entry_block = extract_entry_block(rendered_tex, entry_id) if entry_id else rendered_tex
         entry_block = entry_block or ""
+        if CROSS_REFERENCE_MARKER in entry_block:
+            continue
         candidate_children = hierarchy_utils.collect_candidate_children(entry)
         packet_head_character = None
         if entry.get("packet_kind") == "missing_series":
