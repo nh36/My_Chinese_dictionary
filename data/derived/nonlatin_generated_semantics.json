@@ -1,54 +1,10 @@
 {
   "summary": {
-    "case_count": 1,
-    "unique_component_count": 1,
-    "by_classification": {
-      "needs_human_review": 1
-    },
-    "by_source": {
-      "packet_family_component_literal_fallback": 1
-    }
+    "case_count": 0,
+    "unique_component_count": 0,
+    "by_classification": {},
+    "by_source": {}
   },
-  "cases": [
-    {
-      "entry_id": "04-52",
-      "character": "𣬔",
-      "abbreviation": "𭯍",
-      "semantic_component": "𭯍",
-      "position": "prefix-colon",
-      "source": "packet_family_component_literal_fallback",
-      "template_raw": null,
-      "template_alt_graph": null,
-      "template_gloss_primary": null,
-      "template_gloss_secondary": null,
-      "semantic_component_ids": "⿳𠂊𫩏比",
-      "transliteration_latex": "{\\large{\\textsuperscript{𭯍˸}ry₇}},",
-      "render_latex": "𣬔\t%shi4\n{\\large{\\textsuperscript{𭯍˸}ry₇}},\n\\textit{ṣiH};\t%0975k",
-      "classification": "needs_human_review",
-      "proposal": "Keep `𭯍` out of the canonical semantic inventory until a scholar can confirm whether it is semantic at all; current evidence suggests a rare phonetic component."
-    }
-  ],
-  "components": [
-    {
-      "semantic_component": "𭯍",
-      "classification": "needs_human_review",
-      "proposal": "Keep `𭯍` out of the canonical semantic inventory until a scholar can confirm whether it is semantic at all; current evidence suggests a rare phonetic component.",
-      "target_graph": null,
-      "target_abbreviation": null,
-      "reason": null,
-      "semantic_component_ids": "⿳𠂊𫩏比",
-      "template_alt_graph": null,
-      "template_gloss_primary": null,
-      "template_gloss_secondary": null,
-      "case_count": 1,
-      "examples": [
-        {
-          "entry_id": "04-52",
-          "character": "𣬔",
-          "position": "prefix-colon",
-          "source": "packet_family_component_literal_fallback"
-        }
-      ]
-    }
-  ]
+  "cases": [],
+  "components": []
 }

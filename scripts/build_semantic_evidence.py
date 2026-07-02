@@ -318,6 +318,13 @@ APPROVED_SEMANTIC_OVERRIDES = {
         "source": "approved_prior_phonogram_layer",
         "note": "Treat 𦰩 as the older phonogram block and 艮 as the later added phonetic.",
     },
+    "𣬔": {
+        "abbreviation": "lepus",
+        "position": "prefix-colon",
+        "semantic_component": "兔",
+        "source": "approved_variant_semantic_family",
+        "note": "Treat the non-phonetic residue in 𣬔 as the hare-family semantic layer (𭯍/㲋/兔 allographs) over the 吏/史 phonetic line.",
+    },
 }
 
 CHARACTER_FOOTNOTE_OVERRIDES = {
@@ -325,6 +332,7 @@ CHARACTER_FOOTNOTE_OVERRIDES = {
     "旁": r"Here \textsuperscript{discr˸} marks graphic elaboration rather than a historical 同 component. Following Ying Jinqi's MA thesis, the received 旁 is treated as an elaborated development of 方, while the visually similar older graph cited in her note is a distinct character rather than the ancestor of the received form. \parencite[24, n.~4]{Ying2023ZhouPhonology}",
     "燅": r"Here \textsuperscript{prior·} marks the older phonogram block represented by 坴 (ultimately traced to a Jin-script form written as \mbox{⿱木土}) from the viewpoint of the later 炎-series. \parencite[662--671]{Li1998NanyueTally}; \parencite[50--55]{Xu2022ShangchengPi}; \parencite[278--291]{He2025SpecialPhonology}",
     "艱": r"Here \textsuperscript{prior·} marks the older phonogram 𦰩; 艮 is treated as a later added phonetic. Personal communication from Jinqi Ying, email to Nathan Hill, 23 June 2026.",
+    "𣬔": r"Here \textsuperscript{lepus˸} marks the hare-family semantic layer in 𣬔 (graphically written with 𭯍, related to 㲋/兔), while 吏 remains the phonetic line.",
 }
 
 

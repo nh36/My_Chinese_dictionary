@@ -38,37 +38,26 @@ class AuditGeneratedNonLatinSemanticsTests(unittest.TestCase):
         self.assertEqual(result["classification"], "template_alt_graph")
         self.assertEqual(result["target_graph"], "冃")
 
-    def test_classify_case_marks_obscure_phonetic_component_for_human_review(self) -> None:
+    def test_classify_case_maps_hare_family_variant_to_existing_inventory(self) -> None:
         result = audit_generated_nonlatin_semantics.classify_case(
             {
                 "semantic_component": "𭯍",
                 "template_alt_graph": None,
             },
-            {},
+            {"兔": [{"graph_raw": "兔", "abbreviation": "lepus"}]},
         )
-        self.assertEqual(result["classification"], "needs_human_review")
+        self.assertEqual(result["classification"], "existing_inventory_variant")
+        self.assertEqual(result["target_graph"], "兔")
+        self.assertEqual(result["target_abbreviation"], "lepus")
 
-    def test_current_unresolved_generated_semantics_match_approved_hold_set(self) -> None:
+    def test_current_unresolved_generated_semantics_are_empty(self) -> None:
         inventory = json.loads(
             (ROOT / "data/derived/nonlatin_generated_semantics.json").read_text(encoding="utf-8")
         )
         components = {row["semantic_component"] for row in inventory["components"]}
-        self.assertFalse({"一", "同", "坴", "𦰩"} & components)
-        self.assertTrue(components)
-        self.assertIn("𭯍", components)
-        self.assertTrue(
-            {
-                "八",
-                "曰",
-                "㯻",
-                "䖵",
-                "殺",
-                "𣒚",
-                "嗇",
-                "𤼽",
-                "庚",
-            }.isdisjoint(components)
-        )
+        self.assertEqual(components, set())
+        self.assertEqual(inventory["summary"]["case_count"], 0)
+        self.assertEqual(inventory["summary"]["unique_component_count"], 0)
 
 
 if __name__ == "__main__":

@@ -24,6 +24,10 @@ EXISTING_VARIANT_PROPOSALS = {
         "target_graph": "歹",
         "reason": "Death-radical variant that should be reviewed against the existing 歹 inventory row.",
     },
+    "𭯍": {
+        "target_graph": "兔",
+        "reason": "Hare-family allograph; normalize to the canonical rabbit/hare semantic graph already labeled in the inventory.",
+    },
 }
 
 RESEARCH_HEAVY_GRAPHS = {
@@ -36,9 +40,7 @@ RESEARCH_HEAVY_GRAPHS = {
     "𦰩",
 }
 
-NEEDS_HUMAN_REVIEW_GRAPHS = {
-    "𭯍",
-}
+NEEDS_HUMAN_REVIEW_GRAPHS: set[str] = set()
 
 
 def classify_case(

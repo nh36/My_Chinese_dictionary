@@ -474,14 +474,23 @@
       "semantic_candidates_from_ids": [],
       "semantic_assignment": {
         "token": null,
-        "abbreviation": "𭯍",
+        "abbreviation": "lepus",
         "position": "prefix-colon",
-        "inventory_matches": [],
-        "source": "packet_family_component_literal_fallback",
-        "semantic_component": "𭯍"
+        "inventory_matches": [
+          {
+            "graph_raw": "兔",
+            "label_token": "lepus",
+            "abbreviation": "lepus",
+            "start_line": null,
+            "source": "semantic_label_supplement"
+          }
+        ],
+        "source": "approved_variant_semantic_family",
+        "semantic_component": "兔",
+        "research_note": "Treat the non-phonetic residue in 𣬔 as the hare-family semantic layer (𭯍/㲋/兔 allographs) over the 吏/史 phonetic line."
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{𭯍˸}ry₇}},",
-      "render_latex": "𣬔\t%shi4\n{\\large{\\textsuperscript{𭯍˸}ry₇}},\n\\textit{ṣiH};\t%0975k",
+      "transliteration_latex": "{\\large{\\textsuperscript{lepus˸}ry₇}},",
+      "render_latex": "𣬔\t%shi4\n{\\large{\\textsuperscript{lepus˸}ry₇}},\\footnote{Here \\textsuperscript{lepus˸} marks the hare-family semantic layer in 𣬔 (graphically written with 𭯍, related to 㲋/兔), while 吏 remains the phonetic line.}\n\\textit{ṣiH};\t%0975k",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -489,7 +498,7 @@
         "parent_display_line": null,
         "parent_rhs_snippet": null,
         "parent_kind": "candidate",
-        "source": "ids_inferred_phonetic_parent",
+        "source": "ids_parent_family_inference",
         "phonetic_hint": "吏"
       },
       "resolved_node_root": null

@@ -135,10 +135,12 @@ class PilotRegressionTests(unittest.TestCase):
             self.assertEqual(assignment.get("position"), position)
             self.assertIn("discr", candidate.get("transliteration_latex") or "")
 
-        unresolved = json.loads((ROOT / "data/entries/curation/04-52.json").read_text(encoding="utf-8"))
-        unresolved_candidate = next(item for item in unresolved["proposed_additions"] if item["character"] == "𣬔")
-        unresolved_assignment = unresolved_candidate.get("semantic_assignment") or {}
-        self.assertEqual(unresolved_assignment.get("abbreviation"), "𭯍")
+        resolved = json.loads((ROOT / "data/entries/curation/04-52.json").read_text(encoding="utf-8"))
+        resolved_candidate = next(item for item in resolved["proposed_additions"] if item["character"] == "𣬔")
+        resolved_assignment = resolved_candidate.get("semantic_assignment") or {}
+        self.assertEqual(resolved_assignment.get("abbreviation"), "lepus")
+        self.assertEqual(resolved_assignment.get("position"), "prefix-colon")
+        self.assertEqual(resolved_assignment.get("semantic_component"), "兔")
 
     def test_generated_override_footnotes_anchor_to_first_transliteration_line(self) -> None:
         active_entries = self.load_active_entries()
@@ -161,6 +163,8 @@ class PilotRegressionTests(unittest.TestCase):
         self.assertNotIn(r"{\footnotesize[MC disagreement among imported sources]}", rendered)
         self.assertIn(r"{\large{\textsuperscript{oryz·}ka}},", rendered)
         self.assertIn(r"{\large{kym}},", rendered)
+        self.assertIn(r"{\large{\textsuperscript{lepus˸}ry₇}},", rendered)
+        self.assertNotIn(r"\textsuperscript{𭯍˸}", rendered)
         self.assertNotIn("ŋrrar", rendered)
         self.assertRegex(
             rendered,
