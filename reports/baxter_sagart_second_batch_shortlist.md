@@ -15,6 +15,19 @@ No new rendered grouping has been activated in this report pass.
 
 `scripts/build_baxter_sagart_crosswalk.py` now reuses prior `retrieved_at` values per URL from the existing crosswalk draft, so reruns do not rewrite every dossier reference timestamp. The remaining routine volatility is mainly the top-level `generated_at` stamp.
 
+## Follow-up research status (2026-07-03)
+
+Detailed memo: `reports/baxter_sagart_second_batch_research.md`.
+
+Revised statuses for the four previously `research-first` cases:
+
+- `draft-bs-gsr-0167` (`23-12 + 25-13`): `ready-for-rendering-review`
+- `draft-bs-gsr-1149` (`16-22 + 16-33`): `still-research-first`
+- `draft-bs-gsr-1154` (`13-71 + 16-36 + 36-24`): `ready-for-rendering-review`
+- `draft-bs-gsr-0013` (`16-27 + 19-22`): `downgrade-to-root-or-metadata-review`
+
+No new rendering overrides were activated.
+
 ## Remaining merger dossiers (excluding the four active renderings)
 
 Remaining merger candidates examined: **16**.
