@@ -471,7 +471,7 @@
 | `14-11` | 育→quk [*m-quk] (1020a) | `quk` | `head_graph_oc_bs` |
 | `14-12` | 毓→quk [*m-quk] (1021a) | `quk` | `head_graph_oc_bs` |
 | `14-13` | 逐→lik [*lriwk {*[l]riwk}] (1022a) | `lik` | `head_graph_oc_bs` |
-| `14-14` | 賣→me [*mʳe̠s] (None); 賣→ray [*C.raj-s] (None) | `me` | `head_graph_shengfu_head` |
+| `14-14` | 賣→me [*mʳe̠s] (None); 賣→ray [*C.raj-s] (None) | `lok` | `head_graph_lexical_root_conflicts_with_family_root` |
 | `14-15` | 畜→quk [*qʰ<r>uk-s] (1018a) | `quk` | `head_graph_oc_bs` |
 | `14-16` | 六→ruk [*k.ruk] (1032a) | `ruk` | `head_graph_oc_bs` |
 | `14-17` | 肉→nuk [*k.nuk] (1033a) | `nuk` | `head_graph_oc_bs` |

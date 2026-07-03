@@ -820,6 +820,20 @@ class PilotRegressionTests(unittest.TestCase):
         self.assertNotIn(r"= {\large{phy}},", rendered)
         self.assertNotIn(r"= {\large{theṅ}},", rendered)
 
+    def test_14_14_uses_family_root_not_me_in_rendered_block(self) -> None:
+        entry = json.loads((ROOT / "data/entries/curation/14-14.json").read_text(encoding="utf-8"))
+        resolved = entry.get("resolved_series_root") or {}
+        expected_display_root = resolved.get("display_root") or ""
+
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        block = self.extract_entry_block(rendered, "14-14")
+        self.assertNotIn(r"{\large{me₂}},", block)
+        self.assertNotIn(r"\textsuperscript{dic·}me₂", block)
+        self.assertNotIn(r"\textsuperscript{ser·}me₂", block)
+        self.assertNotIn("·me₂, duwk", block)
+        self.assertTrue(expected_display_root, msg="14-14 missing resolved display_root in source data")
+        self.assertIn(expected_display_root, block)
+
     def test_active_curated_entries_have_no_candidate_parent_cycles(self) -> None:
         for entry in self.load_active_entries():
             cycles = build_parent_cycles(entry)

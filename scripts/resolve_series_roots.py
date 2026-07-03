@@ -12,6 +12,7 @@ import mc_resolution
 
 DEFAULT_INPUT_DIR = "data/entries/curation"
 DEFAULT_REPORT_OUT = "reports/series_root_resolution.md"
+DEFAULT_CONFLICT_REPORT_OUT = "reports/series_root_conflict_audit.md"
 DEFAULT_HEAD_SUPPLEMENT = "data/series_root_head_supplement.json"
 WIKTIONARY_CACHE_DIR = Path("data/raw/wiktionary")
 
@@ -23,6 +24,7 @@ OC_CLEAN_RE = re.compile(r"[\[\]\(\)<>]")
 OC_BRACED_ALT_RE = re.compile(r"\{([^}]*)\}")
 ZH_SEE_RE = re.compile(r"\{\{zh-see\|([^}|]+)")
 HAN_CHAR_RE = re.compile(r"[\u3400-\u4DBF\u4E00-\u9FFF\U00020000-\U0003134A]")
+PRIORITY_HEAD_GRAPH_CONFLICT_IDS = {"11-07", "13-37", "13-56", "13-60", "13-62", "13-68", "14-14"}
 
 
 def split_gsr(value: str | None) -> tuple[int, str] | None:
@@ -837,6 +839,182 @@ def derive_packet_shengfu_consensus(entry: dict[str, Any]) -> dict[str, Any] | N
     }
 
 
+def derive_packet_node_root_consensus(entry: dict[str, Any]) -> dict[str, Any] | None:
+    root_votes: dict[str, dict[str, Any]] = {}
+    proposed = entry.get("proposed_additions", [])
+    for candidate in proposed:
+        node_root = candidate.get("resolved_node_root") or {}
+        root = node_root.get("root")
+        if not root:
+            continue
+        descendant_count = int(node_root.get("descendant_count") or 0)
+        bs_support_count = int(node_root.get("bs_support_count") or 0)
+        vote_weight = max(descendant_count, bs_support_count, 1)
+        payload = root_votes.setdefault(
+            root,
+            {
+                "vote_weight": 0,
+                "candidate_count": 0,
+                "descendant_count": 0,
+                "bs_support_count": 0,
+                "display_root": node_root.get("display_root"),
+                "division_class": node_root.get("division_class"),
+                "division_note": node_root.get("division_note"),
+            },
+        )
+        payload["vote_weight"] += vote_weight
+        payload["candidate_count"] += 1
+        payload["descendant_count"] = max(payload["descendant_count"], descendant_count)
+        payload["bs_support_count"] = max(payload["bs_support_count"], bs_support_count)
+
+    if not root_votes:
+        return None
+    ranked = sorted(
+        root_votes.items(),
+        key=lambda item: (
+            -item[1]["vote_weight"],
+            -item[1]["candidate_count"],
+            item[0],
+        ),
+    )
+    if (
+        len(ranked) > 1
+        and ranked[0][1]["vote_weight"] == ranked[1][1]["vote_weight"]
+        and ranked[0][1]["candidate_count"] == ranked[1][1]["candidate_count"]
+    ):
+        return None
+
+    top_root, top_data = ranked[0]
+    # Require either multi-candidate agreement or strong descendant support.
+    if (
+        top_data["candidate_count"] < 2
+        and top_data["vote_weight"] < 3
+        and top_data["descendant_count"] < 5
+    ):
+        return None
+
+    head_candidate = proposed[0] if proposed else {}
+    head_node = (head_candidate.get("resolved_node_root") or {}).get("root")
+    source = "packet_node_root_consensus"
+    if head_node == top_root and top_data["descendant_count"] >= 5:
+        source = "head_candidate_node_root_consensus"
+
+    resolved = {
+        "root": top_root,
+        "source": source,
+        "character": None,
+        "oc_bs": None,
+        "confidence": "provisional-oc",
+        "supporting_characters": top_data["candidate_count"],
+        "descendant_support": top_data["descendant_count"],
+        "bs_support_count": top_data["bs_support_count"],
+    }
+    if top_data.get("display_root"):
+        resolved["display_root"] = top_data["display_root"]
+    if top_data.get("division_class"):
+        resolved["division_class"] = top_data["division_class"]
+    if top_data.get("division_note"):
+        resolved["division_note"] = top_data["division_note"]
+    return resolved
+
+
+def derive_packet_mc_coda_counts(entry: dict[str, Any]) -> dict[str, int]:
+    counts: dict[str, int] = {}
+    for candidate in entry.get("proposed_additions", []):
+        resolution = candidate.get("mc_resolution") or mc_resolution.resolve_candidate_mc(candidate)
+        for form in resolution.get("display_forms") or []:
+            coda = extract_mc_coda(form)
+            if not coda:
+                continue
+            counts[coda] = counts.get(coda, 0) + 1
+    return counts
+
+
+def derive_packet_dominant_mc_coda(entry: dict[str, Any]) -> str | None:
+    counts = derive_packet_mc_coda_counts(entry)
+    if not counts:
+        return None
+    ranked = sorted(counts.items(), key=lambda item: (-item[1], item[0]))
+    if ranked[0][1] < 2:
+        return None
+    if len(ranked) > 1 and ranked[0][1] <= ranked[1][1]:
+        return None
+    return ranked[0][0]
+
+
+def resolve_head_graph_lexical_root_conflict(
+    entry: dict[str, Any],
+    *,
+    head_graph_candidate: dict[str, Any],
+    packet_node_consensus: dict[str, Any] | None,
+    packet_root_consensus: dict[str, Any] | None,
+    packet_shengfu_consensus: dict[str, Any] | None,
+) -> dict[str, Any] | None:
+    dominant_mc_coda = derive_packet_dominant_mc_coda(entry)
+    if not dominant_mc_coda:
+        return None
+
+    head_root = head_graph_candidate.get("root")
+    if not head_root:
+        return None
+    if extract_root_coda(head_root) == dominant_mc_coda:
+        return None
+
+    family_consensus_candidates: list[dict[str, Any]] = []
+    for consensus in (packet_node_consensus, packet_root_consensus, packet_shengfu_consensus):
+        if not consensus:
+            continue
+        consensus_root = consensus.get("root")
+        if not consensus_root or consensus_root == head_root:
+            continue
+        if extract_root_coda(consensus_root) != dominant_mc_coda:
+            continue
+        family_consensus_candidates.append(consensus)
+    if not family_consensus_candidates:
+        return None
+
+    priority = {
+        "head_candidate_node_root_consensus": 0,
+        "packet_node_root_consensus": 1,
+        "packet_bs_consensus": 2,
+        "packet_bs_majority": 3,
+        "packet_shengfu_majority": 4,
+    }
+    selected = sorted(
+        family_consensus_candidates,
+        key=lambda item: (
+            priority.get(str(item.get("source")), 99),
+            -(item.get("supporting_characters") or 0),
+            -(item.get("descendant_support") or 0),
+            str(item.get("root") or ""),
+        ),
+    )[0]
+
+    resolved = {
+        "root": selected["root"],
+        "source": "head_graph_lexical_root_conflicts_with_family_root",
+        "character": selected.get("character"),
+        "oc_bs": selected.get("oc_bs"),
+        "confidence": selected.get("confidence", "provisional-oc"),
+        "family_root_source": selected.get("source"),
+        "head_graph_root": head_root,
+        "head_graph_candidate_source": head_graph_candidate.get("source"),
+        "dominant_mc_coda": dominant_mc_coda,
+    }
+    for key in (
+        "supporting_characters",
+        "descendant_support",
+        "bs_support_count",
+        "display_root",
+        "division_class",
+        "division_note",
+    ):
+        value = selected.get(key)
+        if value is not None:
+            resolved[key] = value
+    return resolved
+
+
 def resolved_root_from_candidate(
     candidate: dict[str, Any],
     *,
@@ -863,6 +1041,9 @@ def resolve_root(
     component_root_index: dict[str, dict[str, Any]] | None = None,
     candidates: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any] | None:
+    packet_node_consensus = derive_packet_node_root_consensus(entry)
+    packet_root_consensus = derive_packet_root_consensus(entry)
+    packet_shengfu_consensus = derive_packet_shengfu_consensus(entry)
     if candidates is None:
         candidates = derive_root_candidates(
             entry,
@@ -870,7 +1051,39 @@ def resolve_root(
             component_root_index=component_root_index,
         )
     if not candidates:
-        return derive_packet_root_consensus(entry) or derive_packet_shengfu_consensus(entry)
+        return packet_root_consensus or packet_shengfu_consensus
+    existing_resolved = entry.get("resolved_series_root") or {}
+    existing_source = existing_resolved.get("source")
+    existing_root = existing_resolved.get("root")
+    if existing_source == "head_graph_shengfu_head" and len(candidates) == 2:
+        shengfu_candidates = [
+            candidate for candidate in candidates if candidate.get("source") == "head_graph_oc_shengfu"
+        ]
+        component_root_candidates = [
+            candidate for candidate in candidates if candidate.get("source") == "phonetic_component_series_root"
+        ]
+        if len(shengfu_candidates) == 1 and len(component_root_candidates) == 1:
+            conflict_resolution = resolve_head_graph_lexical_root_conflict(
+                entry,
+                head_graph_candidate=shengfu_candidates[0],
+                packet_node_consensus=packet_node_consensus,
+                packet_root_consensus=packet_root_consensus,
+                packet_shengfu_consensus=packet_shengfu_consensus,
+            )
+            if conflict_resolution is not None:
+                return conflict_resolution
+    if (
+        existing_source in {"head_graph_bs_head", "head_graph_mc_coda"}
+        and existing_root
+        and any(candidate.get("root") == existing_root for candidate in candidates)
+    ):
+        preserved = dict(existing_resolved)
+        preserved["root"] = existing_root
+        preserved["source"] = existing_source
+        preserved["character"] = existing_resolved.get("character")
+        preserved["oc_bs"] = existing_resolved.get("oc_bs")
+        preserved.setdefault("confidence", "provisional-oc")
+        return preserved
     supplement_candidates = [
         candidate for candidate in candidates if candidate.get("source") == "head_graph_supplement"
     ]
@@ -909,6 +1122,15 @@ def resolve_root(
         if len(bs_candidates) == 1 and len(shengfu_candidates) == 1:
             return resolved_root_from_candidate(bs_candidates[0], source="head_graph_bs_head")
         if len(shengfu_candidates) == 1 and len(component_root_candidates) == 1:
+            conflict_resolution = resolve_head_graph_lexical_root_conflict(
+                entry,
+                head_graph_candidate=shengfu_candidates[0],
+                packet_node_consensus=packet_node_consensus,
+                packet_root_consensus=packet_root_consensus,
+                packet_shengfu_consensus=packet_shengfu_consensus,
+            )
+            if conflict_resolution is not None:
+                return conflict_resolution
             return resolved_root_from_candidate(shengfu_candidates[0], source="head_graph_shengfu_head")
     ranked = sorted(
         candidates,
@@ -928,7 +1150,7 @@ def resolve_root(
             ]
             if len(onset_matched) == 1:
                 return resolved_root_from_candidate(onset_matched[0], source="head_graph_mc_onset")
-    return derive_packet_root_consensus(entry) or derive_packet_shengfu_consensus(entry)
+    return packet_root_consensus or packet_shengfu_consensus
 
 
 def apply_root_resolution(
@@ -943,13 +1165,14 @@ def apply_root_resolution(
         head_supplement=head_supplement,
         component_root_index=component_root_index,
     )
-    entry["series_root_candidates"] = candidates
-    entry["resolved_series_root"] = resolve_root(
+    resolved = resolve_root(
         entry,
         head_supplement=head_supplement,
         component_root_index=component_root_index,
         candidates=candidates,
     )
+    entry["series_root_candidates"] = candidates
+    entry["resolved_series_root"] = resolved
     head_data = get_head_supplement(entry, head_supplement)
     if head_data and entry.get("resolved_series_root"):
         entry["resolved_series_root"].setdefault("head_gloss", head_data.get("gloss"))
@@ -981,10 +1204,151 @@ def render_report(entries: list[dict[str, Any]]) -> str:
     return "\n".join(lines) + "\n"
 
 
+def render_conflict_audit_report(entries: list[dict[str, Any]]) -> str:
+    missing_entries = [entry for entry in entries if entry.get("packet_kind") == "missing_series"]
+    lines = [
+        "# Series root conflict audit",
+        "",
+        "Rows include packets where the selected root conflicts with packet-level evidence,",
+        "or where priority IDs require explicit review tracking.",
+        "",
+        "| GSC ID | Head graph | Current resolved root | Current source | MC forms | Dominant MC coda | Candidate node roots | Packet BS consensus root | Packet shengfu majority root | Recommended action | Changed automatically? |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+    ]
+
+    included_rows = 0
+    auto_changed_rows = 0
+    for entry in missing_entries:
+        gsc_id = entry_gsc_id(entry) or ""
+        resolved = entry.get("resolved_series_root") or {}
+        resolved_root = str(resolved.get("root") or "")
+        resolved_source = str(resolved.get("source") or "")
+        head_graph = ""
+        if entry.get("proposed_additions"):
+            head_graph = str(entry["proposed_additions"][0].get("character") or "")
+
+        mc_forms: list[str] = []
+        for candidate in entry.get("proposed_additions", []):
+            resolution = candidate.get("mc_resolution") or mc_resolution.resolve_candidate_mc(candidate)
+            mc_forms.extend(resolution.get("display_forms") or [])
+        mc_forms = dedupe_preserve(mc_forms)
+        mc_forms_text = ", ".join(mc_forms[:12])
+        if len(mc_forms) > 12:
+            mc_forms_text += ", ..."
+        if not mc_forms_text:
+            mc_forms_text = "—"
+
+        dominant_coda = derive_packet_dominant_mc_coda(entry) or "—"
+        packet_node_consensus = derive_packet_node_root_consensus(entry)
+        packet_bs_consensus = derive_packet_root_consensus(entry)
+        packet_shengfu_consensus = derive_packet_shengfu_consensus(entry)
+
+        candidate_node_root_notes: list[str] = []
+        candidate_node_roots: list[str] = []
+        for candidate in entry.get("proposed_additions", []):
+            node_root = candidate.get("resolved_node_root") or {}
+            root = node_root.get("root")
+            if not root:
+                continue
+            candidate_node_roots.append(root)
+            descendant_count = int(node_root.get("descendant_count") or 0)
+            bs_support_count = int(node_root.get("bs_support_count") or 0)
+            candidate_node_root_notes.append(
+                f"{candidate.get('character')}→{root} (desc={descendant_count}, bs={bs_support_count})"
+            )
+        node_roots_text = "; ".join(candidate_node_root_notes) if candidate_node_root_notes else "—"
+
+        bs_consensus_text = (
+            f"{packet_bs_consensus.get('root')} ({packet_bs_consensus.get('source')})"
+            if packet_bs_consensus and packet_bs_consensus.get("root")
+            else "—"
+        )
+        shengfu_consensus_text = (
+            f"{packet_shengfu_consensus.get('root')} ({packet_shengfu_consensus.get('source')})"
+            if packet_shengfu_consensus and packet_shengfu_consensus.get("root")
+            else "—"
+        )
+
+        packet_node_root = packet_node_consensus.get("root") if packet_node_consensus else None
+        packet_bs_root = packet_bs_consensus.get("root") if packet_bs_consensus else None
+        packet_shengfu_root = packet_shengfu_consensus.get("root") if packet_shengfu_consensus else None
+        candidate_node_disagrees = bool(
+            resolved_root and any(root != resolved_root for root in candidate_node_roots)
+        )
+        packet_node_disagrees = bool(packet_node_root and packet_node_root != resolved_root)
+        packet_bs_disagrees = bool(packet_bs_root and packet_bs_root != resolved_root)
+        packet_shengfu_disagrees = bool(packet_shengfu_root and packet_shengfu_root != resolved_root)
+        has_consensus_disagreement = (
+            candidate_node_disagrees
+            or packet_node_disagrees
+            or packet_bs_disagrees
+            or packet_shengfu_disagrees
+        )
+
+        coda_conflict_with_competing_consensus = False
+        if dominant_coda != "—" and extract_root_coda(resolved_root) != dominant_coda:
+            for root in [packet_node_root, packet_bs_root, packet_shengfu_root, *candidate_node_roots]:
+                if not root or root == resolved_root:
+                    continue
+                if extract_root_coda(root) == dominant_coda:
+                    coda_conflict_with_competing_consensus = True
+                    break
+
+        is_head_graph_shengfu_tie = resolved_source == "head_graph_shengfu_head"
+        changed_automatically = resolved_source == "head_graph_lexical_root_conflicts_with_family_root"
+        is_priority = gsc_id in PRIORITY_HEAD_GRAPH_CONFLICT_IDS
+        include = changed_automatically or (
+            is_head_graph_shengfu_tie
+            and (coda_conflict_with_competing_consensus or has_consensus_disagreement or is_priority)
+        )
+        if not include:
+            continue
+
+        if changed_automatically:
+            recommended_action = "Auto-corrected to packet family root (retain and monitor)."
+            auto_changed_rows += 1
+        elif coda_conflict_with_competing_consensus:
+            recommended_action = "Manual review: head-graph shengfu root conflicts with dominant MC coda and packet consensus."
+        elif has_consensus_disagreement:
+            recommended_action = "Manual review: candidate/node/packet consensus disagrees with current head-graph shengfu root."
+        else:
+            recommended_action = "Priority review: monitor known head-graph-sensitive case."
+
+        lines.append(
+            "| "
+            + " | ".join(
+                [
+                    f"`{gsc_id}`" if gsc_id else "—",
+                    head_graph or "—",
+                    f"`{resolved_root}`" if resolved_root else "—",
+                    f"`{resolved_source}`" if resolved_source else "—",
+                    mc_forms_text,
+                    dominant_coda,
+                    node_roots_text,
+                    bs_consensus_text,
+                    shengfu_consensus_text,
+                    recommended_action,
+                    "yes" if changed_automatically else "no",
+                ]
+            )
+            + " |"
+        )
+        included_rows += 1
+
+    lines[4:4] = [
+        f"- Missing-series packets inspected: {len(missing_entries)}",
+        f"- Conflict/priority rows included: {included_rows}",
+        f"- Automatically changed by resolver: {auto_changed_rows}",
+        "",
+    ]
+    return "\n".join(lines) + "\n"
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Build provisional root candidates for missing GSC series.")
     parser.add_argument("--input-dir", default=DEFAULT_INPUT_DIR)
     parser.add_argument("--report-out", default=DEFAULT_REPORT_OUT)
+    parser.add_argument("--conflict-report-out", default=DEFAULT_CONFLICT_REPORT_OUT)
     parser.add_argument("--head-supplement", default=DEFAULT_HEAD_SUPPLEMENT)
     return parser
 
@@ -1033,6 +1397,9 @@ def main() -> int:
     report_path = Path(args.report_out)
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(render_report(entries), encoding="utf-8")
+    conflict_report_path = Path(args.conflict_report_out)
+    conflict_report_path.parent.mkdir(parents=True, exist_ok=True)
+    conflict_report_path.write_text(render_conflict_audit_report(entries), encoding="utf-8")
     return 0
 
 

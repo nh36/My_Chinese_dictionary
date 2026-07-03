@@ -13,6 +13,49 @@ import resolve_series_roots  # noqa: E402
 
 
 class ResolveSeriesRootsTests(unittest.TestCase):
+    def resolve_entries_with_live_component_index(self) -> list[dict[str, object]]:
+        entries = [
+            json.loads(path.read_text(encoding="utf-8"))
+            for path in sorted((ROOT / "data/entries/curation").glob("*.json"))
+        ]
+        for _ in range(3):
+            changed = False
+            component_root_index = resolve_series_roots.build_component_root_index(entries)
+            next_entries: list[dict[str, object]] = []
+            for entry in entries:
+                before = json.dumps(
+                    {
+                        "series_root_candidates": entry.get("series_root_candidates"),
+                        "resolved_series_root": entry.get("resolved_series_root"),
+                    },
+                    ensure_ascii=False,
+                    sort_keys=True,
+                )
+                updated = resolve_series_roots.apply_root_resolution(
+                    entry,
+                    component_root_index=component_root_index,
+                )
+                after = json.dumps(
+                    {
+                        "series_root_candidates": updated.get("series_root_candidates"),
+                        "resolved_series_root": updated.get("resolved_series_root"),
+                    },
+                    ensure_ascii=False,
+                    sort_keys=True,
+                )
+                if before != after:
+                    changed = True
+                next_entries.append(updated)
+                component_root_index.update(resolve_series_roots.build_component_root_index([updated]))
+            entries = next_entries
+            if not changed:
+                break
+        return entries
+
+    def resolve_with_live_component_index(self, entry_id: str) -> dict[str, object]:
+        entries = self.resolve_entries_with_live_component_index()
+        return next(entry for entry in entries if entry.get("id") == entry_id)
+
     def test_derive_oc_root_examples(self) -> None:
         self.assertEqual(resolve_series_roots.derive_oc_root("*kˤak"), "kak")
         self.assertEqual(resolve_series_roots.derive_oc_root("*krəm {*[k]r[ə]m}"), "kym")
@@ -475,6 +518,76 @@ class ResolveSeriesRootsTests(unittest.TestCase):
         self.assertEqual(resolved.get("character"), "自")
         self.assertEqual(resolved.get("root"), "tsit")
         self.assertEqual(resolved.get("source"), "head_graph_mc_onset")
+
+    def test_14_14_prefers_packet_family_consensus_over_head_lexical_root(self) -> None:
+        entry = self.resolve_with_live_component_index("14-14")
+
+        resolved = entry.get("resolved_series_root") or {}
+        self.assertEqual(resolved.get("root"), "lok")
+        self.assertNotEqual(resolved.get("root"), "me")
+        self.assertNotEqual(resolved.get("source"), "head_graph_shengfu_head")
+        self.assertEqual(
+            resolved.get("source"),
+            "head_graph_lexical_root_conflicts_with_family_root",
+        )
+        self.assertEqual(resolved.get("dominant_mc_coda"), "k")
+        self.assertIn(
+            resolved.get("family_root_source"),
+            {"head_candidate_node_root_consensus", "packet_bs_consensus", "packet_bs_majority"},
+        )
+
+    def test_head_graph_shengfu_tie_does_not_survive_coda_conflict_with_family_consensus(self) -> None:
+        failures: list[str] = []
+        for path in sorted((ROOT / "data/entries/curation").glob("*.json")):
+            entry = json.loads(path.read_text(encoding="utf-8"))
+            if entry.get("packet_kind") != "missing_series":
+                continue
+            updated = resolve_series_roots.apply_root_resolution(entry)
+            resolved = updated.get("resolved_series_root") or {}
+            if resolved.get("source") != "head_graph_shengfu_head":
+                continue
+
+            dominant_coda = resolve_series_roots.derive_packet_dominant_mc_coda(updated)
+            if not dominant_coda:
+                continue
+            resolved_root = resolved.get("root")
+            if not resolved_root:
+                continue
+
+            competing = []
+            for consensus in (
+                resolve_series_roots.derive_packet_node_root_consensus(updated),
+                resolve_series_roots.derive_packet_root_consensus(updated),
+                resolve_series_roots.derive_packet_shengfu_consensus(updated),
+            ):
+                if not consensus:
+                    continue
+                consensus_root = consensus.get("root")
+                if not consensus_root or consensus_root == resolved_root:
+                    continue
+                if resolve_series_roots.extract_root_coda(consensus_root) != dominant_coda:
+                    continue
+                competing.append(f"{consensus.get('source')}:{consensus_root}")
+
+            if competing and resolve_series_roots.extract_root_coda(resolved_root) != dominant_coda:
+                failures.append(
+                    f"{updated.get('id')}: resolved={resolved_root} source={resolved.get('source')} "
+                    f"dominant_coda={dominant_coda} competing={competing}"
+                )
+
+        self.assertFalse(
+            failures,
+            msg="Found head_graph_shengfu_head outcomes with incompatible dominant coda and competing family consensus:\n"
+            + "\n".join(failures),
+        )
+
+    def test_conflict_audit_report_records_14_14_as_auto_corrected(self) -> None:
+        entries = self.resolve_entries_with_live_component_index()
+        report_text = resolve_series_roots.render_conflict_audit_report(entries)
+        self.assertIn("`14-14`", report_text)
+        line_1414 = next(line for line in report_text.splitlines() if "`14-14`" in line)
+        self.assertIn("Auto-corrected to packet family root", line_1414)
+        self.assertTrue(line_1414.rstrip().endswith("| yes |"), msg=f"Unexpected 14-14 audit row: {line_1414}")
 
 
 if __name__ == "__main__":
