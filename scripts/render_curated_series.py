@@ -1171,6 +1171,7 @@ DEFAULT_REPORT = "reports/generated_curated_series_sample.md"
 DEFAULT_HEADING_REPORT = "reports/rhyme_section_headings.md"
 DEFAULT_BS_RENDERING_OVERRIDES = "data/baxter_sagart/rendering_overrides.json"
 DEFAULT_BS_RENDERING_REPORT = "reports/baxter_sagart_rendering_pilot.md"
+DEFAULT_BS_DEDUP_AUDIT_REPORT = "reports/baxter_sagart_grouping_dedup_audit.md"
 BOOK_TITLE = "A Chinese Historical Phonology Dictionary"
 BOOK_SUBTITLE = "Curated Schuessler Series with Old Chinese Reconstructions"
 BOOK_AUTHOR = "Nathan W. Hill"
@@ -1303,6 +1304,15 @@ BS_RENDERING_ALLOWED_STATUSES = {
     "confirmed-safe-pilot",
     "provisional-rendering-review",
 }
+BS_VISIBLE_GRAPH_RE = re.compile(
+    r"[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\U00020000-\U0002EBEF\U00030000-\U000323AF]"
+)
+BS_INCLUDEGRAPHICS_RE = re.compile(r"\\includegraphics(?:\[[^\]]*\])?\{(?P<path>[^}]+)\}")
+BS_PARENCITE_RE = re.compile(r"\\parencite\s*(?:\[(?P<locator>[^\]]+)\])?\s*\{(?P<keys>[^}]+)\}")
+BS_SOURCE_KEY_LABELS = {
+    "schuessler-2009": "Sch. 2009",
+    "baxter-sagart-2014": r"B\&S 2014",
+}
 
 
 def load_curated_entry(path: Path) -> dict[str, Any]:
@@ -1345,11 +1355,263 @@ def resolve_entry_heading_character(entry: dict[str, Any]) -> str:
     return entry.get("id") or "unknown"
 
 
-def format_override_note(template: str, *, primary_gsc_id: str, secondary_gsc_id: str) -> str:
-    return template.format(
-        primary_gsc_id=primary_gsc_id,
-        secondary_gsc_id=secondary_gsc_id,
-    ).strip()
+def format_override_note(template: str, **kwargs: str) -> str:
+    try:
+        return template.format(**kwargs).strip()
+    except (KeyError, IndexError, ValueError):
+        return template.strip()
+
+
+def extract_visible_graphs_from_text(text: str) -> list[str]:
+    if not text:
+        return []
+    graphs: list[str] = [match.group(0) for match in BS_VISIBLE_GRAPH_RE.finditer(text)]
+    for match in BS_INCLUDEGRAPHICS_RE.finditer(text):
+        stem = Path(match.group("path")).stem.strip()
+        if not stem:
+            continue
+        stem_graphs = [graph for graph in BS_VISIBLE_GRAPH_RE.findall(stem)]
+        if len(stem_graphs) == 1:
+            graphs.append(stem_graphs[0])
+        else:
+            graphs.append(f"[img:{stem}]")
+    return dedupe_preserve(graphs)
+
+
+def resolve_entry_head_graph(entry: dict[str, Any]) -> str:
+    heading = resolve_entry_heading_character(entry)
+    graphs = extract_visible_graphs_from_text(heading)
+    if graphs:
+        return graphs[0]
+    return heading.strip() or str(entry.get("id") or "unknown")
+
+
+def collect_candidate_visible_graph_inventory(candidate: dict[str, Any]) -> set[str]:
+    graphs: set[str] = set()
+    character = str(candidate.get("character") or "").strip()
+    if character:
+        graphs.add(character)
+    render_latex = candidate.get("render_latex")
+    if isinstance(render_latex, str) and render_latex.strip():
+        graphs.update(extract_visible_graphs_from_text(render_latex))
+    return graphs
+
+
+def collect_entry_visible_graph_inventory(entry: dict[str, Any]) -> set[str]:
+    graphs: set[str] = set()
+    graphs.update(extract_visible_graphs_from_text(resolve_entry_heading_character(entry)))
+    tex_entry = entry.get("tex_entry") or {}
+    raw_block = tex_entry.get("raw_block")
+    if isinstance(raw_block, str) and raw_block.strip():
+        graphs.update(extract_visible_graphs_from_text(raw_block))
+    hierarchy = entry.get("entry_hierarchy") or {}
+    for node in hierarchy.get("nodes") or []:
+        key_character = node.get("key_character")
+        if isinstance(key_character, str) and key_character.strip():
+            graphs.add(key_character.strip())
+        for field in ("display_line", "rhs_snippet"):
+            value = node.get(field)
+            if isinstance(value, str) and value.strip():
+                graphs.update(extract_visible_graphs_from_text(value))
+    for candidate in entry.get("proposed_additions") or []:
+        graphs.update(collect_candidate_visible_graph_inventory(candidate))
+    return graphs
+
+
+def sort_graph_inventory(graphs: set[str]) -> list[str]:
+    return sorted(graphs)
+
+
+def compute_secondary_graph_overlap(
+    primary_entry: dict[str, Any],
+    secondary_entry: dict[str, Any],
+) -> dict[str, Any]:
+    primary_graphs = collect_entry_visible_graph_inventory(primary_entry)
+    secondary_graphs = collect_entry_visible_graph_inventory(secondary_entry)
+    duplicate_graphs = primary_graphs & secondary_graphs
+    unique_graphs = secondary_graphs - primary_graphs
+    return {
+        "primary_graphs": primary_graphs,
+        "secondary_graphs": secondary_graphs,
+        "duplicate_graphs": duplicate_graphs,
+        "unique_graphs": unique_graphs,
+        "primary_graphs_sorted": sort_graph_inventory(primary_graphs),
+        "secondary_graphs_sorted": sort_graph_inventory(secondary_graphs),
+        "duplicate_graphs_sorted": sort_graph_inventory(duplicate_graphs),
+        "unique_graphs_sorted": sort_graph_inventory(unique_graphs),
+    }
+
+
+def select_secondary_unique_candidates(
+    primary_entry: dict[str, Any],
+    secondary_entry: dict[str, Any],
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
+    overlap = compute_secondary_graph_overlap(primary_entry, secondary_entry)
+    unique_graphs = overlap["unique_graphs"]
+    unique_candidates: list[dict[str, Any]] = []
+    duplicate_candidates: list[dict[str, Any]] = []
+    for candidate in secondary_entry.get("proposed_additions") or []:
+        candidate_graphs = collect_candidate_visible_graph_inventory(candidate)
+        if candidate_graphs:
+            if candidate_graphs & unique_graphs:
+                unique_candidates.append(candidate)
+            else:
+                duplicate_candidates.append(candidate)
+            continue
+        character = str(candidate.get("character") or "").strip()
+        if character and character in unique_graphs:
+            unique_candidates.append(candidate)
+        else:
+            duplicate_candidates.append(candidate)
+    return unique_candidates, duplicate_candidates, overlap
+
+
+def format_id_list(ids: list[str]) -> str:
+    if not ids:
+        return ""
+    if len(ids) == 1:
+        return ids[0]
+    if len(ids) == 2:
+        return f"{ids[0]} and {ids[1]}"
+    return f"{', '.join(ids[:-1])}, and {ids[-1]}"
+
+
+def build_head_graph_phrase(entries: list[dict[str, Any]]) -> str:
+    heads: list[str] = []
+    for entry in entries:
+        head = resolve_entry_head_graph(entry)
+        if head:
+            heads.append(head)
+    heads = dedupe_preserve(heads)
+    if not heads:
+        return ""
+    if len(heads) == 1 and len(entries) > 1:
+        return f", all headed {heads[0]}"
+    if len(heads) == 1:
+        return f", headed {heads[0]}"
+    return f", headed {format_id_list(heads)}"
+
+
+def compact_source_label_for_key(citation_key: str) -> str:
+    return BS_SOURCE_KEY_LABELS.get(citation_key, citation_key)
+
+
+def extract_compact_source_locators_from_text(text: str) -> list[str]:
+    if not text:
+        return []
+    locators: list[str] = []
+    for match in BS_PARENCITE_RE.finditer(text):
+        raw_locator = " ".join((match.group("locator") or "").split())
+        keys = [key.strip() for key in match.group("keys").split(",") if key.strip()]
+        for key in keys:
+            label = compact_source_label_for_key(key)
+            locators.append(f"{label}: {raw_locator}" if raw_locator else label)
+    return dedupe_preserve(locators)
+
+
+def compact_source_locator_text_for_merge(merge: dict[str, Any]) -> str:
+    explicit_locator = str(merge.get("source_locator") or "").strip()
+    if explicit_locator:
+        return explicit_locator
+    primary_id = merge.get("primary_gsc_id") or ""
+    secondary_ids = merge.get("secondary_gsc_ids") or []
+    first_secondary = secondary_ids[0] if secondary_ids else ""
+    formatted_templates: list[str] = []
+    for field in ("primary_render_note", "secondary_cross_reference_note", "note"):
+        template = str(merge.get(field) or "").strip()
+        if not template:
+            continue
+        formatted_templates.append(
+            format_override_note(
+                template,
+                primary_gsc_id=str(primary_id),
+                secondary_gsc_id=str(first_secondary),
+            )
+        )
+    labels_in_order: list[str] = []
+    locators_by_label: dict[str, list[str]] = {}
+    for text in formatted_templates:
+        for match in BS_PARENCITE_RE.finditer(text):
+            locator = " ".join((match.group("locator") or "").split())
+            keys = [key.strip() for key in match.group("keys").split(",") if key.strip()]
+            for key in keys:
+                label = compact_source_label_for_key(key)
+                if label not in locators_by_label:
+                    labels_in_order.append(label)
+                    locators_by_label[label] = []
+                locators_by_label[label].append(locator)
+    rendered_tokens: list[str] = []
+    for label in labels_in_order:
+        locators = dedupe_preserve([locator for locator in locators_by_label[label] if locator])
+        if locators:
+            rendered_tokens.extend(f"{label}: {locator}" for locator in locators)
+        else:
+            rendered_tokens.append(label)
+    return "; ".join(rendered_tokens)
+
+
+def append_source_locator(note_text: str, source_locator: str) -> str:
+    note = note_text.strip()
+    if not source_locator:
+        return note
+    if note.endswith("."):
+        return f"{note[:-1]} ({source_locator})."
+    return f"{note} ({source_locator})."
+
+
+def build_primary_concluding_note(
+    primary_entry: dict[str, Any],
+    secondary_entries: list[dict[str, Any]],
+    merge: dict[str, Any],
+) -> str:
+    primary_id = str(merge.get("primary_gsc_id") or primary_entry.get("id") or "")
+    secondary_ids = [str(item) for item in (merge.get("secondary_gsc_ids") or []) if str(item)]
+    ids_text = format_id_list([primary_id, *secondary_ids])
+    secondaries_text = format_id_list(secondary_ids)
+    copula = "is" if len(secondary_ids) == 1 else "are"
+    cross_reference_label = "a cross-reference" if len(secondary_ids) == 1 else "cross-references"
+    head_phrase = build_head_graph_phrase([primary_entry, *secondary_entries])
+    template = str(merge.get("primary_concluding_note") or "").strip()
+    if template:
+        note = format_override_note(
+            template,
+            primary_gsc_id=primary_id,
+            secondary_gsc_id=secondary_ids[0] if secondary_ids else "",
+            secondary_gsc_ids=", ".join(secondary_ids),
+            primary_head_graph=resolve_entry_head_graph(primary_entry),
+            secondary_head_graphs=", ".join(resolve_entry_head_graph(entry) for entry in secondary_entries),
+        )
+    else:
+        note = (
+            f"Schuessler distinguishes {ids_text} as separate series{head_phrase}. "
+            f"In the Baxter--Sagart grouping followed here, the material is treated together under {primary_id}. "
+            f"Schuessler {secondaries_text} {copula} retained as {cross_reference_label}."
+        ).strip()
+    return append_source_locator(note, compact_source_locator_text_for_merge(merge))
+
+
+def build_secondary_compact_cross_reference_note(
+    entry: dict[str, Any],
+    merge: dict[str, Any],
+) -> str:
+    secondary_id = str(entry.get("id") or "")
+    primary_id = str(merge.get("primary_gsc_id") or "")
+    secondary_head_graph = resolve_entry_head_graph(entry)
+    template = str(merge.get("secondary_compact_note") or "").strip()
+    if template:
+        note = format_override_note(
+            template,
+            primary_gsc_id=primary_id,
+            secondary_gsc_id=secondary_id,
+            secondary_head_graph=secondary_head_graph,
+        )
+    else:
+        note = (
+            f"Schuessler distinguishes {secondary_id} as a separate series, headed {secondary_head_graph}. "
+            f"In the Baxter--Sagart grouping followed here, see {primary_id}. "
+            "Retained as a Schuessler cross-reference."
+        )
+    return append_source_locator(note, compact_source_locator_text_for_merge(merge))
 
 
 def extract_preamble(main_tex_path: Path) -> str:
@@ -2203,43 +2465,41 @@ def render_baxter_sagart_secondary_cross_reference_entry(
     merge: dict[str, Any],
 ) -> str:
     entry_id = entry["id"]
-    heading_character = resolve_entry_heading_character(entry)
-    heading_line = (
-        build_existing_heading_line(entry)
-        if entry.get("packet_kind") != "missing_series" and entry.get("tex_entry")
-        else f"\\paragraph{{\\textoversetlarge{{{entry_id}}}{{\\huge{{{heading_character}}}}}}}"
-    )
-    note_template = merge.get("secondary_cross_reference_note") or (
-        "Schuessler distinguishes {secondary_gsc_id} as a separate series. "
-        "In the Baxter--Sagart grouping followed here, the {secondary_gsc_id} series is treated under {primary_gsc_id}. "
-        "Retained as a Schuessler cross-reference."
-    )
-    note_text = format_override_note(
-        note_template,
-        primary_gsc_id=merge["primary_gsc_id"],
-        secondary_gsc_id=entry_id,
-    )
-    lines = [heading_line]
-    resolved_root = entry_display_root(entry)
-    if resolved_root:
-        lines.append(rf"{{\large{{{resolved_root}}}}},")
-    lines.append(note_text)
-    return "\n".join(lines)
+    heading_line = rf"\paragraph{{\textoversetlarge{{{entry_id}}}{{\textbf{{{entry_id}.}}}}}}"
+    note_text = build_secondary_compact_cross_reference_note(entry, merge)
+    return "\n".join([heading_line, note_text])
 
 
 def render_baxter_sagart_secondary_series_under_primary(
+    primary_entry: dict[str, Any],
     secondary_entry: dict[str, Any],
     secondary_gsc_id: str,
-) -> list[str]:
-    heading_character = resolve_entry_heading_character(secondary_entry)
-    secondary_lines = render_curated_entry_baseline(secondary_entry).splitlines()
-    if secondary_lines and secondary_lines[0].startswith(r"\paragraph{\textoversetlarge{"):
-        secondary_lines = secondary_lines[1:]
+) -> dict[str, Any]:
+    unique_candidates, duplicate_candidates, overlap = select_secondary_unique_candidates(
+        primary_entry,
+        secondary_entry,
+    )
+    if not unique_candidates:
+        return {
+            "rendered": False,
+            "lines": [],
+            "unique_candidates": unique_candidates,
+            "duplicate_candidates": duplicate_candidates,
+            "overlap": overlap,
+        }
+    heading_graph = resolve_entry_head_graph(secondary_entry)
     lines = [
-        rf"\item \textbf{{Schuessler {secondary_gsc_id}}} ({heading_character})",
+        rf"\item \textbf{{Schuessler {secondary_gsc_id}}} ({heading_graph})",
     ]
-    lines.extend(secondary_lines)
-    return lines
+    for candidate in unique_candidates:
+        lines.extend(render_candidate_lines(candidate))
+    return {
+        "rendered": True,
+        "lines": lines,
+        "unique_candidates": unique_candidates,
+        "duplicate_candidates": duplicate_candidates,
+        "overlap": overlap,
+    }
 
 
 def render_baxter_sagart_primary_grouping_block(
@@ -2250,28 +2510,31 @@ def render_baxter_sagart_primary_grouping_block(
     secondary_ids = merge.get("secondary_gsc_ids") or []
     if not secondary_ids:
         return ""
-    secondary_heading_label = ", ".join(secondary_ids)
-    note_template = merge.get("primary_render_note") or merge.get("note") or (
-        "In the Baxter--Sagart grouping followed here, the {secondary_gsc_id} series is "
-        "provisionally treated under {primary_gsc_id}, while retaining Schuessler cross-references."
-    )
-    note_text = format_override_note(
-        note_template,
-        primary_gsc_id=merge["primary_gsc_id"],
-        secondary_gsc_id=secondary_ids[0],
-    )
-    lines = [
-        r"\medskip",
-        rf"\noindent{{\small\textbf{{Baxter--Sagart grouping, Schuessler {secondary_heading_label}.}}}}",
-        note_text,
-        r"\begin{itemize}[noitemsep]",
+    secondary_entries = [
+        entry_by_id[secondary_id]
+        for secondary_id in secondary_ids
+        if secondary_id in entry_by_id
     ]
+    lines = [r"\medskip"]
+    secondary_material_lines: list[str] = []
     for secondary_id in secondary_ids:
         secondary_entry = entry_by_id.get(secondary_id)
         if not secondary_entry:
             continue
-        lines.extend(render_baxter_sagart_secondary_series_under_primary(secondary_entry, secondary_id))
-    lines.append(r"\end{itemize}")
+        rendered_secondary = render_baxter_sagart_secondary_series_under_primary(
+            primary_entry,
+            secondary_entry,
+            secondary_id,
+        )
+        if rendered_secondary["rendered"]:
+            secondary_material_lines.extend(rendered_secondary["lines"])
+    if secondary_material_lines:
+        lines.append(r"\begin{itemize}[noitemsep]")
+        lines.extend(secondary_material_lines)
+        lines.append(r"\end{itemize}")
+    lines.append(r"\smallskip")
+    concluding_note = build_primary_concluding_note(primary_entry, secondary_entries, merge)
+    lines.append(rf"\noindent{{\small\textit{{Baxter--Sagart grouping.}} {concluding_note}}}")
     return "\n".join(lines)
 
 
@@ -2471,6 +2734,104 @@ def render_report(
     return "\n".join(lines) + "\n"
 
 
+def format_graph_inventory_for_report(graphs: list[str]) -> str:
+    if not graphs:
+        return "—"
+    return ", ".join(graphs)
+
+
+def collect_baxter_sagart_secondary_render_decisions(
+    entries: list[dict[str, Any]],
+    plan: dict[str, Any],
+) -> list[dict[str, Any]]:
+    entry_by_id = {entry["id"]: entry for entry in entries}
+    decisions: list[dict[str, Any]] = []
+    for merge in plan.get("merges") or []:
+        primary_id = merge.get("primary_gsc_id")
+        primary_entry = entry_by_id.get(primary_id)
+        if not primary_entry:
+            continue
+        for secondary_id in merge.get("secondary_gsc_ids") or []:
+            secondary_entry = entry_by_id.get(secondary_id)
+            if not secondary_entry:
+                continue
+            unique_candidates, duplicate_candidates, overlap = select_secondary_unique_candidates(
+                primary_entry,
+                secondary_entry,
+            )
+            decisions.append(
+                {
+                    "primary_gsc_id": primary_id,
+                    "secondary_gsc_id": secondary_id,
+                    "status": merge.get("status") or "-",
+                    "primary_head_graph": resolve_entry_head_graph(primary_entry),
+                    "secondary_head_graph": resolve_entry_head_graph(secondary_entry),
+                    "primary_graph_inventory": overlap["primary_graphs_sorted"],
+                    "secondary_graph_inventory": overlap["secondary_graphs_sorted"],
+                    "secondary_unique_graphs": overlap["unique_graphs_sorted"],
+                    "secondary_duplicate_graphs": overlap["duplicate_graphs_sorted"],
+                    "secondary_sub_block_rendered": bool(unique_candidates),
+                    "secondary_cross_reference_compact": True,
+                    "unique_candidate_count": len(unique_candidates),
+                    "duplicate_candidate_count": len(duplicate_candidates),
+                    "source_locator": compact_source_locator_text_for_merge(merge),
+                }
+            )
+    return decisions
+
+
+def render_baxter_sagart_grouping_dedup_audit_report(
+    entries: list[dict[str, Any]],
+    plan: dict[str, Any],
+) -> str:
+    decisions = collect_baxter_sagart_secondary_render_decisions(entries, plan)
+    lines = [
+        "# Baxter-Sagart grouping dedup audit",
+        "",
+        f"- Active rendered groupings audited: {len(plan.get('merges') or [])}",
+        "- Rendering model: combined analytic series under primary Schuessler IDs with duplicate visible graphs suppressed.",
+        "- Secondary entry style: compact Schuessler cross-reference (no headword-style root/body rendering).",
+        "",
+        "| Primary GSC ID | Secondary GSC ID | Primary head graph | Secondary head graph | Primary graph inventory | Secondary graph inventory | Unique secondary graphs | Duplicate secondary graphs | Secondary sub-block rendered | Secondary cross-reference compact |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+    ]
+    for decision in decisions:
+        lines.append(
+            "| `{}` | `{}` | `{}` | `{}` | {} | {} | {} | {} | `{}` | `{}` |".format(
+                decision["primary_gsc_id"],
+                decision["secondary_gsc_id"],
+                decision["primary_head_graph"],
+                decision["secondary_head_graph"],
+                format_graph_inventory_for_report(decision["primary_graph_inventory"]).replace("|", "/"),
+                format_graph_inventory_for_report(decision["secondary_graph_inventory"]).replace("|", "/"),
+                format_graph_inventory_for_report(decision["secondary_unique_graphs"]).replace("|", "/"),
+                format_graph_inventory_for_report(decision["secondary_duplicate_graphs"]).replace("|", "/"),
+                "yes" if decision["secondary_sub_block_rendered"] else "no",
+                "yes" if decision["secondary_cross_reference_compact"] else "no",
+            )
+        )
+    if decisions:
+        lines.extend(
+            [
+                "",
+                "## Rendering decisions by pair",
+                "",
+            ]
+        )
+        for decision in decisions:
+            lines.extend(
+                [
+                    f"### `{decision['primary_gsc_id']} + {decision['secondary_gsc_id']}`",
+                    "",
+                    f"- Secondary unique candidate units rendered: {decision['unique_candidate_count']}",
+                    f"- Secondary duplicate candidate units suppressed: {decision['duplicate_candidate_count']}",
+                    f"- Compact source locator: {decision['source_locator'] or '—'}",
+                    "",
+                ]
+            )
+    return "\n".join(lines) + "\n"
+
+
 def render_baxter_sagart_rendering_report(
     entries: list[dict[str, Any]],
     tex_path: Path,
@@ -2482,38 +2843,34 @@ def render_baxter_sagart_rendering_report(
     entry_by_id = {entry["id"]: entry for entry in entries}
     plan = bs_rendering_plan or build_baxter_sagart_rendering_plan(entries, bs_rendering_overrides)
     merges = plan.get("merges") or []
+    decisions = collect_baxter_sagart_secondary_render_decisions(entries, plan)
     lines = [
         "# Baxter-Sagart rendering pilot report",
         "",
         f"- Generated TeX file: `{tex_path}`",
         f"- Override source file: `{overrides_path}`",
         f"- Active rendering merges: {len(merges)}",
+        "- Rendering model: primary analytic series + deduped secondary material + concluding grouping note.",
+        "- Primary note position: after any unique secondary material.",
+        "- Secondary entry style: compact Schuessler cross-reference (no large head graph or root/body line).",
         f"- Skipped overrides: {len(plan.get('skipped_merges') or [])}",
         "",
-        "| Primary GSC ID | Secondary GSC ID | Status | Rendering note used | Roots changed | Numbering changed | Series printed under | Cross-reference appears at |",
+        "| Primary GSC ID | Secondary GSC ID | Status | Unique secondary graphs rendered under primary | Duplicate secondary graphs suppressed | Secondary sub-block rendered | Secondary cross-reference style | Compact source locator |",
         "| --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
-    for merge in merges:
-        primary_id = merge["primary_gsc_id"]
-        note_template = merge.get("primary_render_note") or merge.get("note") or ""
-        for secondary_id in merge.get("secondary_gsc_ids") or []:
-            note = format_override_note(
-                note_template,
-                primary_gsc_id=primary_id,
-                secondary_gsc_id=secondary_id,
+    for decision in decisions:
+        lines.append(
+            "| `{}` | `{}` | `{}` | {} | {} | `{}` | `{}` | {} |".format(
+                decision["primary_gsc_id"],
+                decision["secondary_gsc_id"],
+                decision["status"],
+                format_graph_inventory_for_report(decision["secondary_unique_graphs"]).replace("|", "/"),
+                format_graph_inventory_for_report(decision["secondary_duplicate_graphs"]).replace("|", "/"),
+                "yes" if decision["secondary_sub_block_rendered"] else "no",
+                "compact-cross-reference" if decision["secondary_cross_reference_compact"] else "legacy-entry",
+                (decision["source_locator"] or "—").replace("|", "/"),
             )
-            lines.append(
-                "| `{}` | `{}` | `{}` | {} | `{}` | `{}` | `{}` | `{}` |".format(
-                    primary_id,
-                    secondary_id,
-                    merge.get("status") or "-",
-                    note.replace("|", "/"),
-                    "yes" if merge.get("roots_changed") else "no",
-                    "yes" if merge.get("numbering_changed") else "no",
-                    f"Primary entry {primary_id}",
-                    f"Entry {secondary_id}",
-                )
-            )
+        )
 
     if merges:
         lines.extend(
@@ -2625,6 +2982,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--report-out", default=DEFAULT_REPORT)
     parser.add_argument("--heading-report-out", default=DEFAULT_HEADING_REPORT)
     parser.add_argument("--bs-rendering-report-out", default=DEFAULT_BS_RENDERING_REPORT)
+    parser.add_argument("--bs-dedup-audit-report-out", default=DEFAULT_BS_DEDUP_AUDIT_REPORT)
     parser.add_argument("--ids", nargs="+", default=DEFAULT_IDS)
     return parser
 
@@ -2665,6 +3023,10 @@ def main() -> int:
             bs_rendering_overrides=bs_rendering_overrides,
             bs_rendering_plan=bs_rendering_plan,
         ),
+    )
+    write_output(
+        Path(args.bs_dedup_audit_report_out),
+        render_baxter_sagart_grouping_dedup_audit_report(entries, bs_rendering_plan),
     )
     return 0
 

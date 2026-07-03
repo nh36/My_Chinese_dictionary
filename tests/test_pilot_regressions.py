@@ -197,18 +197,17 @@ class PilotRegressionTests(unittest.TestCase):
             "23-12": ["25-13"],
             "13-71": ["16-36", "36-24"],
         }
-        expected_heading_labels = [
-            ", ".join(secondaries)
-            for secondaries in expected_primary_to_secondaries.values()
-        ]
-        self.assertEqual(rendered.count(r"\noindent{\small\textbf{Baxter--Sagart grouping, Schuessler"), 6)
-        seen_heading_labels = re.findall(r"Baxter--Sagart grouping, Schuessler ([^\.]+)\.", rendered)
-        self.assertEqual(sorted(seen_heading_labels), sorted(expected_heading_labels))
+        self.assertEqual(rendered.count(r"\textit{Baxter--Sagart grouping.}"), 6)
         for primary_id, secondary_ids in expected_primary_to_secondaries.items():
             primary_block = self.extract_entry_block(rendered, primary_id)
-            self.assertIn(f"Baxter--Sagart grouping, Schuessler {', '.join(secondary_ids)}.", primary_block)
+            note_index = primary_block.find(r"\textit{Baxter--Sagart grouping.}")
+            self.assertNotEqual(note_index, -1, msg=f"{primary_id} missing grouping note")
+            secondary_material_index = primary_block.find(r"\item \textbf{Schuessler")
+            if secondary_material_index != -1:
+                self.assertLess(secondary_material_index, note_index)
+            self.assertIn(f"treated together under {primary_id}", primary_block)
             for secondary_id in secondary_ids:
-                self.assertIn(rf"\textbf{{Schuessler {secondary_id}}}", primary_block)
+                self.assertIn(secondary_id, primary_block)
 
     def test_secondary_entries_render_as_cross_references_not_full_duplicates(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
@@ -222,35 +221,36 @@ class PilotRegressionTests(unittest.TestCase):
             "36-24": "13-71",
         }
         for secondary_id, primary_id in secondary_to_primary.items():
+            source_entry = json.loads((ROOT / "data/entries/curation" / f"{secondary_id}.json").read_text(encoding="utf-8"))
+            head_graph = source_entry["proposed_additions"][0]["character"]
             secondary_block = self.extract_entry_block(rendered, secondary_id)
+            self.assertIn(rf"\textoversetlarge{{{secondary_id}}}{{\textbf{{{secondary_id}.}}}}", secondary_block)
             self.assertIn("Retained as a Schuessler cross-reference", secondary_block)
-            self.assertIn(
-                f"the {secondary_id} series is provisionally treated under {primary_id}",
-                secondary_block,
-            )
+            self.assertIn(f"see {primary_id}", secondary_block)
+            self.assertIn(f"headed {head_graph}", secondary_block)
+            self.assertNotIn(r"\huge{", secondary_block)
+            self.assertNotRegex(secondary_block, re.compile(r"^\{\\large\{", re.M))
             self.assertNotIn(r"\begin{itemize}[noitemsep]", secondary_block)
 
-    def test_secondary_roots_and_subscripts_are_preserved(self) -> None:
+    def test_secondary_roots_and_subscripts_are_preserved_in_source_data(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
         expectations = {
-            "04-29": ("04-26", "ty₈"),
-            "13-74": ("05-37", "muk₂"),
-            "27-20": ("15-07", "luṅ₄"),
-            "30-20": ("30-19", "mut₆"),
-            "25-13": ("23-12", r"q\textoverset{a}{o}n₂"),
-            "16-36": ("13-71", "sam₂"),
-            "36-24": ("13-71", "sam₃"),
+            "04-29": "ty₈",
+            "13-74": "muk₂",
+            "27-20": "luṅ₄",
+            "30-20": "mut₆",
+            "25-13": r"q\textoverset{a}{o}n₂",
+            "16-36": "sam₂",
+            "36-24": "sam₃",
         }
-        for secondary_id, (primary_id, expected_display_root) in expectations.items():
+        for secondary_id, expected_display_root in expectations.items():
             source_entry = json.loads((ROOT / "data/entries/curation" / f"{secondary_id}.json").read_text(encoding="utf-8"))
             self.assertEqual(
                 (source_entry.get("resolved_series_root") or {}).get("display_root"),
                 expected_display_root,
             )
-            primary_block = self.extract_entry_block(rendered, primary_id)
             secondary_block = self.extract_entry_block(rendered, secondary_id)
-            self.assertIn(expected_display_root, primary_block)
-            self.assertIn(expected_display_root, secondary_block)
+            self.assertNotIn(expected_display_root, secondary_block)
 
     def test_grouping_note_language_avoids_disallowed_public_terms(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
@@ -277,10 +277,10 @@ class PilotRegressionTests(unittest.TestCase):
                     for marker in [
                         "Baxter--Sagart grouping",
                         "Schuessler distinguishes",
-                        "provisionally treated under",
+                        "treated together under",
+                        "see ",
                         "cross-reference",
-                        "later-added phonetic",
-                        "script or variant normalization",
+                        "headed ",
                     ]
                 ):
                     note_text_chunks.append(line)
@@ -293,7 +293,7 @@ class PilotRegressionTests(unittest.TestCase):
         self.assertNotIn("proven", note_text)
         self.assertNotIn("the present entry", note_text)
 
-    def test_grouping_notes_contain_citations(self) -> None:
+    def test_grouping_notes_contain_compact_source_locators(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
         for entry_id in [
             "04-26",
@@ -318,13 +318,25 @@ class PilotRegressionTests(unittest.TestCase):
                     for marker in [
                         "Baxter--Sagart grouping",
                         "Schuessler distinguishes",
-                        "provisionally treated under",
+                        "treated together under",
+                        "see ",
                     ]
                 )
             ]
             grouping_text = " ".join(grouping_lines)
-            self.assertIn(r"\parencite", grouping_text,
-                          msg=f"Entry {entry_id} grouping note lacks a citation")
+            self.assertIn("Sch. 2009", grouping_text, msg=f"Entry {entry_id} note lacks Schuessler locator")
+            self.assertIn(r"B\&S 2014", grouping_text, msg=f"Entry {entry_id} note lacks Baxter-Sagart locator")
+
+    def test_30_19_primary_does_not_duplicate_30_20_series_block(self) -> None:
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        primary_block = self.extract_entry_block(rendered, "30-19")
+        secondary_block = self.extract_entry_block(rendered, "30-20")
+        self.assertIn(r"\textit{Baxter--Sagart grouping.}", primary_block)
+        self.assertNotIn(r"\item \textbf{Schuessler 30-20}", primary_block)
+        self.assertNotIn("mut₆", primary_block)
+        self.assertIn(r"\textoversetlarge{30-20}{\textbf{30-20.}}", secondary_block)
+        self.assertNotIn(r"\huge{勿}", secondary_block)
+        self.assertNotRegex(secondary_block, re.compile(r"^\{\\large\{", re.M))
 
     def test_grouping_note_citation_keys_exist_in_bib(self) -> None:
         import json as _json

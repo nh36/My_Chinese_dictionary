@@ -412,11 +412,19 @@ class RenderCuratedSeriesTests(unittest.TestCase):
             )
             primary_block = evaluate_pilot_render.extract_entry_block(doc, "04-26") or ""
             secondary_block = evaluate_pilot_render.extract_entry_block(doc, "04-29") or ""
-            self.assertIn("Baxter--Sagart grouping, Schuessler 04-29.", primary_block)
-            self.assertIn(r"\textbf{Schuessler 04-29}", primary_block)
-            self.assertIn(r"{\large{ty₈}},", primary_block)
+            self.assertIn(r"\textit{Baxter--Sagart grouping.}", primary_block)
+            self.assertIn("the material is treated together under 04-26", primary_block)
+            self.assertIn("Schuessler 04-29 is retained as a cross-reference", primary_block)
+            self.assertNotIn(r"\textbf{Schuessler 04-29}", primary_block)
+            self.assertNotIn(r"{\large{ty₈}},", primary_block)
+            self.assertNotIn(r"\begin{itemize}[noitemsep]", primary_block)
             self.assertIn("Retained as a Schuessler cross-reference", secondary_block)
-            self.assertNotIn(r"\textbf{Schuessler (04-29) series}", secondary_block)
+            self.assertIn("headed 止", secondary_block)
+            self.assertIn("see 04-26", secondary_block)
+            self.assertIn(r"\textoversetlarge{04-29}{\textbf{04-29.}}", secondary_block)
+            self.assertNotIn(r"\huge{", secondary_block)
+            self.assertNotIn(r"{\large{ty₈}},", secondary_block)
+            self.assertNotIn(r"\begin{itemize}[noitemsep]", secondary_block)
 
     def test_baxter_sagart_rendering_report_lists_six_overrides(self) -> None:
         entries = self.load_active_entries()
@@ -431,6 +439,8 @@ class RenderCuratedSeriesTests(unittest.TestCase):
             bs_rendering_plan=plan,
         )
         self.assertIn("Active rendering merges: 6", report)
+        self.assertIn("Rendering model: primary analytic series + deduped secondary material + concluding grouping note.", report)
+        self.assertIn("Secondary entry style: compact Schuessler cross-reference", report)
         self.assertIn("| `04-26` | `04-29` | `provisional-safe-pilot` |", report)
         self.assertIn("| `05-37` | `13-74` | `provisional-safe-pilot` |", report)
         self.assertIn("| `15-07` | `27-20` | `provisional-safe-pilot` |", report)
@@ -438,6 +448,20 @@ class RenderCuratedSeriesTests(unittest.TestCase):
         self.assertIn("| `23-12` | `25-13` | `provisional-rendering-review` |", report)
         self.assertIn("| `13-71` | `16-36` | `provisional-rendering-review` |", report)
         self.assertIn("| `13-71` | `36-24` | `provisional-rendering-review` |", report)
+        self.assertIn("compact-cross-reference", report)
+
+    def test_baxter_sagart_dedup_audit_report_lists_active_pairs(self) -> None:
+        entries = self.load_active_entries()
+        overrides = render_curated_series.load_baxter_sagart_rendering_overrides(
+            ROOT / "data/baxter_sagart/rendering_overrides.json"
+        )
+        plan = render_curated_series.build_baxter_sagart_rendering_plan(entries, overrides)
+        report = render_curated_series.render_baxter_sagart_grouping_dedup_audit_report(entries, plan)
+        self.assertIn("Active rendered groupings audited: 6", report)
+        self.assertIn("| `30-19` | `30-20` |", report)
+        self.assertIn("| `23-12` | `25-13` |", report)
+        self.assertIn("| `13-71` | `16-36` |", report)
+        self.assertIn("| `13-71` | `36-24` |", report)
 
     def test_default_ids_are_unique(self) -> None:
         self.assertEqual(len(render_curated_series.DEFAULT_IDS), len(set(render_curated_series.DEFAULT_IDS)))

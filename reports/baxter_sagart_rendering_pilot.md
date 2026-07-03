@@ -3,23 +3,20 @@
 - Generated TeX file: `build/generated_curated_series_sample.tex`
 - Override source file: `data/baxter_sagart/rendering_overrides.json`
 - Active rendering merges: 6
-- Newly added in this pass: 2 (`23-12 + 25-13`, `13-71 + 16-36 + 36-24`)
+- Rendering model: primary analytic series + deduped secondary material + concluding grouping note.
+- Primary note position: after any unique secondary material.
+- Secondary entry style: compact Schuessler cross-reference (no large head graph or root/body line).
 - Skipped overrides: 0
 
-## Second-batch exclusions kept inactive
-
-- `16-22 + 16-33` remains `still-research-first`.
-- `16-27 + 19-22` remains `downgrade-to-root-or-metadata-review`.
-
-| Primary GSC ID | Secondary GSC ID | Status | Rendering note used | Roots changed | Numbering changed | Series printed under | Cross-reference appears at |
+| Primary GSC ID | Secondary GSC ID | Status | Unique secondary graphs rendered under primary | Duplicate secondary graphs suppressed | Secondary sub-block rendered | Secondary cross-reference style | Compact source locator |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `04-26` | `04-29` | `provisional-safe-pilot` | Schuessler distinguishes 04-29 as a separate series; his separation is reported to hinge on 齒, where 止 is treated as a later-added phonetic \parencite[98]{schuessler-2009}. In the Baxter--Sagart grouping followed here \parencite{baxter-sagart-2014}, the 04-29 series is provisionally treated under 04-26. | `no` | `no` | `Primary entry 04-26` | `Entry 04-29` |
-| `05-37` | `13-74` | `provisional-safe-pilot` | Schuessler distinguishes 13-74 as a separate series \parencite{schuessler-2009}. In the Baxter--Sagart grouping followed here \parencite{baxter-sagart-2014}, the 13-74 series is provisionally treated under 05-37. | `no` | `no` | `Primary entry 05-37` | `Entry 13-74` |
-| `15-07` | `27-20` | `provisional-safe-pilot` | Schuessler distinguishes 27-20 as a separate series \parencite{schuessler-2009}. In the Baxter--Sagart grouping followed here \parencite{baxter-sagart-2014}, the 27-20 series is provisionally treated under 15-07; the consolidation may partly reflect script or variant normalization between 蟲 and 虫. | `no` | `no` | `Primary entry 15-07` | `Entry 27-20` |
-| `30-19` | `30-20` | `provisional-safe-pilot` | Schuessler distinguishes 30-20 as a separate series \parencite{schuessler-2009}. In the Baxter--Sagart grouping followed here \parencite{baxter-sagart-2014}, the 30-20 series is provisionally treated under 30-19. | `no` | `no` | `Primary entry 30-19` | `Entry 30-20` |
-| `23-12` | `25-13` | `provisional-rendering-review` | Schuessler distinguishes 25-13 as a separate series and states that GSR 167 includes 23-12 even though the graphs and rimes are distinct \parencite[272, 292]{schuessler-2009}. In the Baxter--Sagart grouping followed here, the 25-13 series is provisionally treated under 23-12, with both series represented in the 0167 cluster \parencite[34]{baxter-sagart-2014}. | `no` | `no` | `Primary entry 23-12` | `Entry 25-13` |
-| `13-71` | `16-36` | `provisional-rendering-review` | Schuessler keeps 16-36 and 36-24 as separate series but cross-references them to the 13-71 K.1154 material \parencite[207, 228, 377]{schuessler-2009}. In the Baxter--Sagart grouping followed here, the 16-36 and 36-24 series are provisionally treated under 13-71 within the 1154 cluster \parencite[176]{baxter-sagart-2014}. | `no` | `no` | `Primary entry 13-71` | `Entry 16-36` |
-| `13-71` | `36-24` | `provisional-rendering-review` | Schuessler keeps 16-36 and 36-24 as separate series but cross-references them to the 13-71 K.1154 material \parencite[207, 228, 377]{schuessler-2009}. In the Baxter--Sagart grouping followed here, the 16-36 and 36-24 series are provisionally treated under 13-71 within the 1154 cluster \parencite[176]{baxter-sagart-2014}. | `no` | `no` | `Primary entry 13-71` | `Entry 36-24` |
+| `04-26` | `04-29` | `provisional-safe-pilot` | — | 侍, 偫, 塒, 寺, 峙, 庤, 待, 恃, 持, 旹, 時, 止, 沚, 洔, 特, 畤, 痔, 祉, 等, 芷, 詩, 趾, 跱, 邿, 齒 | `no` | `compact-cross-reference` | Sch. 2009: 98; B\&S 2014 |
+| `05-37` | `13-74` | `provisional-safe-pilot` | — | 冒, 媢, 帽, 瑁 | `no` | `compact-cross-reference` | Sch. 2009; B\&S 2014 |
+| `15-07` | `27-20` | `provisional-safe-pilot` | — | 虫, 融, 蟲, 赨, 𢥞 | `no` | `compact-cross-reference` | Sch. 2009; B\&S 2014 |
+| `30-19` | `30-20` | `provisional-safe-pilot` | — | 刎, 勿, 吻, 忽, 惚, 歾, 物, 笏, 脗, 芴 | `no` | `compact-cross-reference` | Sch. 2009; B\&S 2014 |
+| `23-12` | `25-13` | `provisional-rendering-review` | — | 奐, 寏, 換, 敻, 渙, 煥, 瓊, 讂 | `no` | `compact-cross-reference` | Sch. 2009: 272, 292; B\&S 2014: 34 |
+| `13-71` | `16-36` | `provisional-rendering-review` | — | 髟 | `no` | `compact-cross-reference` | Sch. 2009: 207, 228, 377; B\&S 2014: 176 |
+| `13-71` | `36-24` | `provisional-rendering-review` | — | 髟 | `no` | `compact-cross-reference` | Sch. 2009: 207, 228, 377; B\&S 2014: 176 |
 
 ## Root and numbering checks
 
