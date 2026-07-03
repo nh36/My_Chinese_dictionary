@@ -183,7 +183,14 @@ class PilotRegressionTests(unittest.TestCase):
     def test_generated_sample_orders_entries_by_schuessler_id(self) -> None:
         entries = self.load_active_entries()
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
-        actual_ids = re.findall(r"\\paragraph\{\\textoversetlarge\{([^}]+)\}", rendered)
+        # Collect IDs from both primary headings (\textoversetlarge) and compact secondary headings
+        # (\paragraph{\textbf{ID.}}), preserving document order via match positions.
+        positions: list[tuple[int, str]] = []
+        for m in re.finditer(r"\\paragraph\{\\textoversetlarge\{([^}]+)\}", rendered):
+            positions.append((m.start(), m.group(1)))
+        for m in re.finditer(r"\\paragraph\{\\textbf\{([^.}]+)\.\}\}", rendered):
+            positions.append((m.start(), m.group(1)))
+        actual_ids = [id_ for _, id_ in sorted(positions)]
         expected_ids = [entry["id"] for entry in render_curated_series.sort_entries(entries)]
         self.assertEqual(actual_ids, expected_ids)
 
@@ -224,10 +231,13 @@ class PilotRegressionTests(unittest.TestCase):
             source_entry = json.loads((ROOT / "data/entries/curation" / f"{secondary_id}.json").read_text(encoding="utf-8"))
             head_graph = source_entry["proposed_additions"][0]["character"]
             secondary_block = self.extract_entry_block(rendered, secondary_id)
-            self.assertIn(rf"\textoversetlarge{{{secondary_id}}}{{\textbf{{{secondary_id}.}}}}", secondary_block)
+            # Secondary entries must use compact paragraph heading, NOT \textoversetlarge.
+            self.assertIn(rf"\paragraph{{\textbf{{{secondary_id}.}}}}", secondary_block)
+            self.assertNotIn(r"\textoversetlarge", secondary_block)
             self.assertIn("Retained as a Schuessler cross-reference", secondary_block)
             self.assertIn(f"see {primary_id}", secondary_block)
-            self.assertIn(f"headed {head_graph}", secondary_block)
+            # Secondary notes must not claim a head graph (that is a renderer inference, not a source fact).
+            self.assertNotIn(f"headed {head_graph}", secondary_block)
             self.assertNotIn(r"\huge{", secondary_block)
             self.assertNotRegex(secondary_block, re.compile(r"^\{\\large\{", re.M))
             self.assertNotIn(r"\begin{itemize}[noitemsep]", secondary_block)
@@ -334,9 +344,22 @@ class PilotRegressionTests(unittest.TestCase):
         self.assertIn(r"\textit{Baxter--Sagart grouping.}", primary_block)
         self.assertNotIn(r"\item \textbf{Schuessler 30-20}", primary_block)
         self.assertNotIn("mut₆", primary_block)
-        self.assertIn(r"\textoversetlarge{30-20}{\textbf{30-20.}}", secondary_block)
+        # Secondary must use compact heading, NOT \textoversetlarge.
+        self.assertIn(r"\paragraph{\textbf{30-20.}}", secondary_block)
+        self.assertNotIn(r"\textoversetlarge", secondary_block)
         self.assertNotIn(r"\huge{勿}", secondary_block)
         self.assertNotRegex(secondary_block, re.compile(r"^\{\\large\{", re.M))
+
+    def test_grouping_notes_do_not_infer_shared_head_graphs(self) -> None:
+        """Generated grouping notes must not use renderer-inferred 'all headed X' or 'both headed X' phrases."""
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        self.assertNotIn("all headed", rendered)
+        self.assertNotIn("both headed", rendered)
+        # Also confirm specific cases that were historically problematic.
+        for entry_id in ("30-19", "30-20", "04-26", "04-29", "23-12", "25-13", "13-71", "16-36", "36-24"):
+            block = self.extract_entry_block(rendered, entry_id)
+            self.assertNotIn("all headed", block, msg=f"{entry_id}: block contains 'all headed'")
+            self.assertNotIn("both headed", block, msg=f"{entry_id}: block contains 'both headed'")
 
     def test_grouping_note_citation_keys_exist_in_bib(self) -> None:
         import json as _json

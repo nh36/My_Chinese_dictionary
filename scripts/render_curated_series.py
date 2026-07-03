@@ -1570,23 +1570,24 @@ def build_primary_concluding_note(
     secondaries_text = format_id_list(secondary_ids)
     copula = "is" if len(secondary_ids) == 1 else "are"
     cross_reference_label = "a cross-reference" if len(secondary_ids) == 1 else "cross-references"
-    head_phrase = build_head_graph_phrase([primary_entry, *secondary_entries])
+    # primary_concluding_note is an explicit curated note with inline citations already embedded.
+    # It is returned as-is (no source-locator appended, no head-graph inference).
     template = str(merge.get("primary_concluding_note") or "").strip()
     if template:
-        note = format_override_note(
+        return format_override_note(
             template,
             primary_gsc_id=primary_id,
             secondary_gsc_id=secondary_ids[0] if secondary_ids else "",
             secondary_gsc_ids=", ".join(secondary_ids),
             primary_head_graph=resolve_entry_head_graph(primary_entry),
             secondary_head_graphs=", ".join(resolve_entry_head_graph(entry) for entry in secondary_entries),
-        )
-    else:
-        note = (
-            f"Schuessler distinguishes {ids_text} as separate series{head_phrase}. "
-            f"In the Baxter--Sagart grouping followed here, the material is treated together under {primary_id}. "
-            f"Schuessler {secondaries_text} {copula} retained as {cross_reference_label}."
         ).strip()
+    # Generic fallback: do not infer shared head graphs; append compact source locator.
+    note = (
+        f"Schuessler distinguishes {ids_text} as separate series. "
+        f"In the Baxter--Sagart grouping followed here, the material is treated together under {primary_id}. "
+        f"Schuessler {secondaries_text} {copula} retained as {cross_reference_label}."
+    ).strip()
     return append_source_locator(note, compact_source_locator_text_for_merge(merge))
 
 
@@ -1597,20 +1598,22 @@ def build_secondary_compact_cross_reference_note(
     secondary_id = str(entry.get("id") or "")
     primary_id = str(merge.get("primary_gsc_id") or "")
     secondary_head_graph = resolve_entry_head_graph(entry)
+    # secondary_compact_note is an explicit curated note with inline citations already embedded.
+    # It is returned as-is (no source-locator appended, no head-graph inference).
     template = str(merge.get("secondary_compact_note") or "").strip()
     if template:
-        note = format_override_note(
+        return format_override_note(
             template,
             primary_gsc_id=primary_id,
             secondary_gsc_id=secondary_id,
             secondary_head_graph=secondary_head_graph,
-        )
-    else:
-        note = (
-            f"Schuessler distinguishes {secondary_id} as a separate series, headed {secondary_head_graph}. "
-            f"In the Baxter--Sagart grouping followed here, see {primary_id}. "
-            "Retained as a Schuessler cross-reference."
-        )
+        ).strip()
+    # Generic fallback: do not infer secondary head graph; append compact source locator.
+    note = (
+        f"Schuessler distinguishes {secondary_id} as a separate series. "
+        f"In the Baxter--Sagart grouping followed here, see {primary_id}. "
+        "Retained as a Schuessler cross-reference."
+    )
     return append_source_locator(note, compact_source_locator_text_for_merge(merge))
 
 
@@ -1932,6 +1935,8 @@ def build_baxter_sagart_rendering_plan(
             "note": str(raw_merge.get("note") or "").strip(),
             "primary_render_note": str(raw_merge.get("primary_render_note") or "").strip(),
             "secondary_cross_reference_note": str(raw_merge.get("secondary_cross_reference_note") or "").strip(),
+            "primary_concluding_note": str(raw_merge.get("primary_concluding_note") or "").strip(),
+            "secondary_compact_note": str(raw_merge.get("secondary_compact_note") or "").strip(),
             "roots_changed": False,
             "numbering_changed": False,
         }
@@ -2465,7 +2470,7 @@ def render_baxter_sagart_secondary_cross_reference_entry(
     merge: dict[str, Any],
 ) -> str:
     entry_id = entry["id"]
-    heading_line = rf"\paragraph{{\textoversetlarge{{{entry_id}}}{{\textbf{{{entry_id}.}}}}}}"
+    heading_line = rf"\paragraph{{\textbf{{{entry_id}.}}}}"
     note_text = build_secondary_compact_cross_reference_note(entry, merge)
     return "\n".join([heading_line, note_text])
 

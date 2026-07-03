@@ -14,7 +14,14 @@ DEFAULT_TEX_PATH = "build/generated_curated_series_sample.tex"
 DEFAULT_REPORT_OUT = "reports/pilot_render_readiness.md"
 TEXTSUP_RE = re.compile(r"\\textsuperscript\{[^}]*\}")
 CROSS_REFERENCE_MARKER = "Retained as a Schuessler cross-reference"
-ENTRY_MARKER_RE = re.compile(r"\\paragraph\{\\textoversetlarge\{([^}]+)\}")
+ENTRY_MARKER_RE = re.compile(
+    r"\\paragraph\{(?:\\textoversetlarge\{([^}]+)\}|\\textbf\{([^.}]+)\.\})"
+)
+
+
+def _match_entry_id(m: re.Match) -> str:  # type: ignore[type-arg]
+    """Return the entry ID from an ENTRY_MARKER_RE match (primary or compact secondary heading)."""
+    return m.group(1) or m.group(2) or ""
 
 
 def load_curated_entries(input_dir: Path) -> list[dict[str, Any]]:
@@ -27,10 +34,10 @@ def load_curated_entries(input_dir: Path) -> list[dict[str, Any]]:
 def extract_entry_block(rendered_tex: str, entry_id: str) -> str | None:
     matches = list(ENTRY_MARKER_RE.finditer(rendered_tex))
     for index, match in enumerate(matches):
-        if match.group(1) != entry_id:
+        if _match_entry_id(match) != entry_id:
             continue
         end_index = index + 1
-        while end_index < len(matches) and matches[end_index].group(1) == entry_id:
+        while end_index < len(matches) and _match_entry_id(matches[end_index]) == entry_id:
             end_index += 1
         end = matches[end_index].start() if end_index < len(matches) else len(rendered_tex)
         return rendered_tex[match.start() : end]
