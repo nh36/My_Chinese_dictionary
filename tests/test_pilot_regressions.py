@@ -355,11 +355,71 @@ class PilotRegressionTests(unittest.TestCase):
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
         self.assertNotIn("all headed", rendered)
         self.assertNotIn("both headed", rendered)
-        # Also confirm specific cases that were historically problematic.
+        # Specific head-graph phrases that must never appear in public generated notes.
+        forbidden_headed_phrases = [
+            "headed 止", "headed 冒", "headed 蟲", "headed 勿", "headed 奐", "headed 髟",
+        ]
+        for phrase in forbidden_headed_phrases:
+            self.assertNotIn(phrase, rendered, msg=f"Rendered TeX contains forbidden phrase: '{phrase}'")
+        # Also confirm specific historically problematic entries.
         for entry_id in ("30-19", "30-20", "04-26", "04-29", "23-12", "25-13", "13-71", "16-36", "36-24"):
             block = self.extract_entry_block(rendered, entry_id)
             self.assertNotIn("all headed", block, msg=f"{entry_id}: block contains 'all headed'")
             self.assertNotIn("both headed", block, msg=f"{entry_id}: block contains 'both headed'")
+
+    def test_grouping_notes_contain_source_specific_wording(self) -> None:
+        """Each active primary grouping note must contain source-specific wording, not just the generic fallback."""
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        source_claims = {
+            "04-26": ["later-added phonetic", "K.961"],
+            "05-37": ["K.1062"],
+            "15-07": ["K.1009"],
+            "30-19": ["oracle-bone", "K.503"],
+            "23-12": ["graphs and rimes", "GSR 167"],
+            "13-71": ["K.1154"],
+        }
+        for entry_id, expected_terms in source_claims.items():
+            block = self.extract_entry_block(rendered, entry_id)
+            for term in expected_terms:
+                self.assertIn(term, block, msg=f"{entry_id}: note lacks expected source term '{term}'")
+
+    def test_source_relation_audit_statuses_are_valid(self) -> None:
+        """All active merges must use valid audit_status values; 'audited-from-template-evidence' is not acceptable."""
+        import json as _json
+        overrides_path = ROOT / "data/baxter_sagart/rendering_overrides.json"
+        overrides = _json.loads(overrides_path.read_text(encoding="utf-8"))
+        valid_statuses = set(overrides.get("audit_status_vocabulary") or [
+            "source-verified",
+            "source-verified-but-bs-page-missing",
+            "needs-source-audit",
+            "render-only-neutral-note",
+        ])
+        for merge in (overrides.get("merges") or []):
+            primary_id = merge.get("primary_gsc_id", "?")
+            status = merge.get("audit_status", "")
+            self.assertIn(
+                status, valid_statuses,
+                msg=f"{primary_id}: invalid audit_status '{status}'. Use one of: {valid_statuses}",
+            )
+            self.assertNotEqual(
+                status, "audited-from-template-evidence",
+                msg=f"{primary_id}: 'audited-from-template-evidence' is not a valid final audit_status",
+            )
+
+    def test_source_verified_requires_located_bs_pages(self) -> None:
+        """Merges with audit_status='source-verified' must have bs_source_pages that is not 'not separately located'."""
+        import json as _json
+        overrides_path = ROOT / "data/baxter_sagart/rendering_overrides.json"
+        overrides = _json.loads(overrides_path.read_text(encoding="utf-8"))
+        for merge in (overrides.get("merges") or []):
+            primary_id = merge.get("primary_gsc_id", "?")
+            status = merge.get("audit_status", "")
+            bs_pages = merge.get("bs_source_pages", "")
+            if status == "source-verified":
+                self.assertNotEqual(
+                    bs_pages, "not separately located",
+                    msg=f"{primary_id}: audit_status='source-verified' but bs_source_pages is unlocated",
+                )
 
     def test_grouping_note_citation_keys_exist_in_bib(self) -> None:
         import json as _json

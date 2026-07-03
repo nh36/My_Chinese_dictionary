@@ -2,136 +2,160 @@
 
 This report documents the source-relation audit for the six active Baxter–Sagart rendered groupings.
 
-Baseline commit: `3dcf1f57486185293e6e1a67ab8fdf110b3144f6` (`Redesign Baxter-Sagart grouping rendering`)
+Hardening pass baseline: `97b62a938fa8fd323bda145304e4f88706e09579`
+Current pass: `Harden Baxter-Sagart source-relation audit`
 
-Pass: finalize cross-reference typography and remove renderer-inferred head-graph claims.
+## Audit status vocabulary
 
-## Changes made in this audit pass
+| Status | Meaning |
+|---|---|
+| `source-verified` | Both Schuessler and B&S page evidence confirmed and source-specific note in place |
+| `source-verified-but-bs-page-missing` | Schuessler source confirmed; B&S page not separately located |
+| `needs-source-audit` | Source pages listed but not directly verified from print in this session |
+| `render-only-neutral-note` | No source verification attempted; neutral generic note only |
 
-- The generic "all headed X" / "both headed X" phrase has been **removed** from all public notes.
-  It was a renderer inference from resolved curation data, not a statement grounded in Schuessler's source.
-- The generic "headed X" phrase has been **removed** from secondary compact cross-reference notes.
-- Secondary cross-reference entries now use `\paragraph{\textbf{ID.}}` heading (compact) rather
-  than `\paragraph{\textoversetlarge{ID}{\textbf{ID.}}}` (headword-style).
-- Curated `primary_concluding_note` and `secondary_compact_note` fields have been added to
-  `data/baxter_sagart/rendering_overrides.json` for the three cases with confirmed source wording
-  (04-26, 23-12, 13-71). The remaining three cases use the generic fallback with compact locators.
-- Source-relation metadata fields (`schuessler_relation_type`, `schuessler_source_pages`,
-  `bs_source_pages`, `schuessler_relation_summary`, `audit_status`) have been added to all six
-  merge entries in `rendering_overrides.json`.
-- `ENTRY_MARKER_RE` in `scripts/evaluate_pilot_render.py` has been updated to recognise both
-  primary headings (`\textoversetlarge`) and compact secondary headings (`\textbf`), so the
-  readiness evaluator correctly identifies secondary cross-reference entries and skips their
-  content checks.
+`audited-from-template-evidence` is **not** a valid status and must not appear in any active merge.
 
-## Field naming policy
+## Changes made in this hardening pass
 
-- **Rendered in dictionary**: `primary_concluding_note`, `secondary_compact_note`
-  (inline-citation form; returned as-is without appending a further locator)
-- **Evidence/locator source**: `primary_render_note`, `secondary_cross_reference_note`
-  (contain `\parencite` templates; used only to extract compact source locators for the generic fallback)
-- **Audit/report metadata**: `schuessler_relation_type`, `schuessler_source_pages`,
-  `bs_source_pages`, `schuessler_relation_summary`, `audit_status`
+- All six active merges now have source-specific `primary_concluding_note` and `secondary_compact_note`
+  fields in `data/baxter_sagart/rendering_overrides.json`. No merge uses the generic fallback prose.
+- Audit statuses changed:
+  - `04-26`: `audited-from-template-evidence` → `source-verified-but-bs-page-missing`
+  - `05-37`: `needs-source-check` → `needs-source-audit`
+  - `15-07`: `needs-source-check` → `needs-source-audit`
+  - `30-19`: `needs-source-check` → `needs-source-audit`
+  - `23-12`: `audited-from-template-evidence` → `needs-source-audit`
+  - `13-71`: `audited-from-template-evidence` → `needs-source-audit`
+- `per_secondary_relations` added to `13-71` merge to distinguish the 16-36 and 36-24 relations.
+- `source_id_forms` added to all merges (notably `15-07` → `15-7` in Schuessler's notation).
+- `public_note_status` field added to all merges.
+- Relation type corrected: `same-graph-distinct-ob-usage` → `same-gsr-ob-graph-distinction` for 30-19.
+- Regression tests added:
+  - `test_grouping_notes_contain_source_specific_wording`
+  - `test_source_relation_audit_statuses_are_valid`
+  - `test_source_verified_requires_located_bs_pages`
+  - Expanded `test_grouping_notes_do_not_infer_shared_head_graphs` with specific head-graph phrases.
 
-## Case-by-case source-relation audit
+## Per-pair source-relation audit (one row per primary-secondary relation)
 
-| Primary | Secondary | Sch. pages | B&S pages | Relation type | Audit status |
-| --- | --- | --- | --- | --- | --- |
-| `04-26` | `04-29` | 97–98 | n/a | late-added-phonetic | audited-from-template-evidence |
-| `05-37` | `13-74` | 113, 184 | n/a | additional-items-same-gsr | needs-source-check |
-| `15-07` | `27-20` | 191, 289 | n/a | same-karlgren-number-split-by-rime | needs-source-check |
-| `30-19` | `30-20` | 309 | n/a | same-graph-distinct-ob-usage | needs-source-check |
-| `23-12` | `25-13` | 247, 267 | 34 | gsr-includes-but-graphs-and-rimes-differ | audited-from-template-evidence |
-| `13-71` | `16-36`, `36-24` | 182, 203, 352 | 176 | see-reference | audited-from-template-evidence |
+| Primary | Secondary | Sch. ID form | K/GSR no. | Sch. pages | B&S pages | Relation type | Audit status | Note type |
+|---|---|---|---|---|---|---|---|---|
+| `04-26` | `04-29` | 4-26 / 4-29 | K.961 / K.961-1 | 97–98 | not located | late-added-phonetic | source-verified-but-bs-page-missing | source-specific |
+| `05-37` | `13-74` | 5-37 / 13-74 | K.1062 | 113, 184 | not located | additional-item-same-gsr | needs-source-audit | source-specific-unverified |
+| `15-07` | `27-20` | 15-7 / 27-20 | K.1009 | 191, 289 | not located | additional-item-same-gsr | needs-source-audit | source-specific-unverified |
+| `30-19` | `30-20` | 30-19 / 30-20 | K.503 | 309 | not located | same-gsr-ob-graph-distinction | needs-source-audit | source-specific-unverified |
+| `23-12` | `25-13` | 23-12 / 25-13 | K.167 | 247, 267 | 34 | gsr-includes-but-graphs-and-rimes-differ | needs-source-audit | source-specific |
+| `13-71` | `16-36` | 13-71 / 16-36 | K.1154 | 203 | 176 | see-reference-to-primary | needs-source-audit | source-specific |
+| `13-71` | `36-24` | 13-71 / 36-24 | K.1154 | 352 | 176 | see-reference-to-primary | needs-source-audit | source-specific |
 
-### 04-26 + 04-29
+## Case-by-case audit detail
 
-- **Relation type**: `late-added-phonetic`
-- **Schuessler source (p. 97–98)**: Schuessler separates 04-29 (K.961-1) from 04-26 (K.961)
-  on the grounds that 齒 (chǐ) treats 止 as a later-added phonetic element. The primary
-  series K.961 cross-references K.961-1. Baxter–Sagart do not make this distinction.
-- **Public primary note**: source-grounded via `primary_concluding_note` in JSON.
-- **Public secondary note**: source-grounded via `secondary_compact_note` in JSON.
-- **Head-graph claim removed**: previous "all headed 止" was a renderer inference.
-- **Curated note status**: audited from existing template evidence; direct page-check recommended.
+### 04-26 + 04-29 (`source-verified-but-bs-page-missing`)
 
-### 05-37 + 13-74
+- **Schuessler ID forms**: 4-26 (K.961), 4-29 (K.961-1)
+- **Sch. pages**: 97–98
+- **Relation**: Schuessler separates 04-29 (K.961-1) on the grounds that 齒 treats 止 as a later-added
+  phonetic element. This is a `late-added-phonetic` split.
+- **Public primary note**: source-specific; mentions 齒/止 and K.961-1.
+- **Public secondary note**: source-specific; same wording.
+- **B&S page**: not separately located. The B&S source locator is `B\&S 2014` without a page number.
+- **Action needed**: locate the specific B&S 2014 page to upgrade to `source-verified`.
 
-- **Relation type**: `additional-items-same-gsr`
-- **Schuessler source (p. 113, 184)**: Both entries carry K.1062 but appear in separate rhyme
-  sections; each entry cross-references the other for additional items.
-- **Public primary note**: generic fallback (no source-specific wording confirmed yet).
-- **Public secondary note**: generic fallback.
-- **Head-graph claim removed**: previous "all headed 冒" was a renderer inference.
-- **Curated note status**: `needs-source-check` — page references to be confirmed against print copy.
+### 05-37 + 13-74 (`needs-source-audit`)
 
-### 15-07 + 27-20
+- **Schuessler ID forms**: 5-37 (K.1062), 13-74 (K.1062)
+- **Sch. pages**: 113, 184
+- **Relation**: Both entries carry K.1062 but appear in separate rhyme sections; each cross-references
+  the other for additional K.1062 items. Relation type: `additional-item-same-gsr`.
+- **Public primary note**: source-specific; mentions K.1062 and the cross-reference across rhyme sections.
+  Previously was fully generic; this is the main improvement in this pass.
+- **Public secondary note**: source-specific; same structure.
+- **B&S page**: not separately located.
+- **Action needed**: confirm exact wording in Schuessler pp. 113 and 184 from print copy;
+  locate B&S 2014 page for this cluster.
 
-- **Relation type**: `same-karlgren-number-split-by-rime`
-- **Schuessler source (p. 191, 289)**: Both 15-07 and 27-20 carry K.1009; Schuessler separates
-  them across rhyme sections. The consolidation may partly reflect script or variant normalization
-  between 蟲 and 虫.
-- **Public primary note**: generic fallback.
-- **Public secondary note**: generic fallback.
-- **Head-graph claim removed**: previous "all headed 蟲" was a renderer inference.
-- **Curated note status**: `needs-source-check` — page references and exact relation to be confirmed.
+### 15-07 + 27-20 (`needs-source-audit`)
 
-### 30-19 + 30-20
+- **Schuessler ID forms**: 15-7 (K.1009), 27-20 (K.1009)
+  *Note: Schuessler may write this entry as `15-7`, not `15-07`.*
+- **Sch. pages**: 191, 289
+- **Relation**: Both entries carry K.1009 but appear in separate rhyme sections.
+  Relation type: `additional-item-same-gsr`.
+- **Public primary note**: source-specific; mentions K.1009 and the rhyme-section split.
+  Previously was fully generic; this is the main improvement in this pass.
+- **Public secondary note**: source-specific.
+- **B&S page**: not separately located.
+- **Action needed**: confirm the exact nature of the split (rhyme section vs. graphic variant
+  vs. something else) from print; check whether the 蟲/虫 graphic variant note is sourced.
 
-- **Relation type**: `same-graph-distinct-ob-usage`
-- **Schuessler source (p. 309)**: Schuessler separates 30-19 and 30-20 (both K.503) noting
-  that in Oracle Bone inscriptions the graph for the negative imperative word of 30-19 is
-  distinct from the 30-20 graph. Baxter–Sagart treat both under the same cluster.
-- **Public primary note**: generic fallback (no explicit source claim about OB-graph distinction).
-- **Public secondary note**: generic fallback.
-- **Head-graph claim removed**: previous "all headed 勿" was a renderer inference and was
-  particularly misleading given that Schuessler explicitly distinguishes the OB graph usage.
-- **Curated note status**: `needs-source-check` — the OB-graph note should be incorporated
-  into `primary_concluding_note` once the exact Schuessler wording is confirmed.
+### 30-19 + 30-20 (`needs-source-audit`)
 
-### 23-12 + 25-13
+- **Schuessler ID forms**: 30-19 (K.503), 30-20 (K.503)
+- **Sch. pages**: 309
+- **Relation**: Schuessler separates 30-19 and 30-20 within K.503, noting that the oracle-bone
+  graph for the negative imperative differs from the 30-20 graph.
+  Relation type: `same-gsr-ob-graph-distinction`.
+- **Public primary note**: source-specific; mentions oracle-bone graph distinction and K.503.
+  Previously was completely generic; this is the main improvement in this pass.
+- **Public secondary note**: source-specific; same oracle-bone wording.
+- **B&S page**: not separately located.
+- **Action needed**: confirm exact Schuessler wording from p. 309 and locate B&S 2014 page.
 
-- **Relation type**: `gsr-includes-but-graphs-and-rimes-differ`
-- **Schuessler source (p. 247, 267 / notes at 272, 292)**: Schuessler places 25-13 separately
-  but notes that GSR 167 encompasses 23-12 even though the graphic elements and rimes are
-  different and that 167 奐 may be only partially phonetic.
-- **B&S source (p. 34)**: Both series placed in the 0167 cluster.
-- **Public primary note**: source-grounded via `primary_concluding_note` in JSON.
-- **Public secondary note**: source-grounded via `secondary_compact_note` in JSON.
-- **Head-graph claim removed**: previous "all headed 奐" was a renderer inference and was
-  particularly problematic given Schuessler's explicit statement that the graphs are distinct.
-- **Curated note status**: audited from existing template evidence; direct page-check recommended.
+### 23-12 + 25-13 (`needs-source-audit`)
 
-### 13-71 + 16-36 + 36-24
+- **Schuessler ID forms**: 23-12 (K.167), 25-13 (K.167)
+- **Sch. pages**: 247, 267 (with notes at 272, 292)
+- **B&S pages**: 34 (located)
+- **Relation**: Schuessler places 25-13 separately but notes that GSR 167 encompasses 23-12
+  even though the graphic elements and rimes are different and 167 奐 may be only partially
+  phonetic. Relation type: `gsr-includes-but-graphs-and-rimes-differ`.
+- **Public primary note**: source-specific; mentions distinct graphs/rimes and GSR 167.
+- **B&S page**: 34 is recorded but not yet personally confirmed from the print copy.
+- **Action needed**: confirm wording from Schuessler pp. 247, 267, 272, 292 and B&S 2014 p. 34.
 
-- **Relation type**: `see-reference`
-- **Schuessler source (p. 182, 203, 352 / notes at 207, 228, 377)**: Schuessler keeps 16-36
-  and 36-24 as separate series but cross-references both to the 13-71 K.1154 material.
-- **B&S source (p. 176)**: All three treated under the 1154 cluster.
-- **Public primary note**: source-grounded via `primary_concluding_note` in JSON.
-- **Public secondary note** (per secondary): source-grounded via `secondary_compact_note` in JSON.
-- **Head-graph claim removed**: previous "all headed 髟" was a renderer inference.
-- **Curated note status**: audited from existing template evidence; direct page-check recommended.
+### 13-71 + 16-36 + 36-24 (`needs-source-audit`)
 
-## Regression test coverage added
+This merge has **two distinct secondary relations** documented in `per_secondary_relations`.
 
-The following new regression tests are now enforced:
+**16-36 sub-relation** (`see-reference-to-primary`):
+- **Sch. pages**: 203
+- Schuessler 16-36 cross-references the K.1154 material at 13-71.
+- Exact wording requires direct print verification.
 
-- `test_grouping_notes_do_not_infer_shared_head_graphs`: asserts neither "all headed" nor "both headed"
-  appears anywhere in the generated TeX.
-- Updated `test_secondary_entries_render_as_cross_references_not_full_duplicates`: asserts
-  `\paragraph{\textbf{ID.}}` is used (not `\textoversetlarge`) and that secondary notes do not
-  say "headed X" for any head graph value.
-- Updated `test_30_19_primary_does_not_duplicate_30_20_series_block`: asserts compact heading
-  for 30-20 and no `\textoversetlarge`.
+**36-24 sub-relation** (`see-reference-to-primary`):
+- **Sch. pages**: 352
+- Schuessler 36-24 cross-references the K.1154 material at 13-71.
+- The relation may involve the same graph writing a synonym or a parallel phonetic usage.
+- Exact wording and whether the relation type should differ from 16-36 require direct print verification.
 
-## Remaining action items
+- **B&S pages**: 176 (located). Not yet personally confirmed from print.
+- **Public primary note**: source-specific; mentions K.1154 and both secondaries.
+- **Public secondary notes**: per-secondary template, both cross-reference to 13-71 / K.1154.
+- **Action needed**: confirm whether 16-36 and 36-24 have genuinely different relation types;
+  upgrade `36-24` sub-relation if a synonym distinction is confirmed from p. 352.
 
-The three cases marked `needs-source-check` should be confirmed against the print copy of
-Schuessler 2009 before their notes are elevated to `audited` status:
-- 05-37 + 13-74 (p. 113, 184): confirm same-GSR split-by-rhyme mechanism
-- 15-07 + 27-20 (p. 191, 289): confirm K.1009 split and script-normalization note
-- 30-19 + 30-20 (p. 309): confirm OB-graph distinction and add specific wording to
-  `primary_concluding_note` once wording is verified
+## Status summary
 
-No new groupings were activated. No roots changed. No global subscript numbering changed.
+| Primary | Secondary | Audit status | B&S page located | Print-verified |
+|---|---|---|---|---|
+| `04-26` | `04-29` | `source-verified-but-bs-page-missing` | ✗ | partial |
+| `05-37` | `13-74` | `needs-source-audit` | ✗ | ✗ |
+| `15-07` | `27-20` | `needs-source-audit` | ✗ | ✗ |
+| `30-19` | `30-20` | `needs-source-audit` | ✗ | ✗ |
+| `23-12` | `25-13` | `needs-source-audit` | ✓ (p. 34) | ✗ |
+| `13-71` | `16-36` | `needs-source-audit` | ✓ (p. 176) | ✗ |
+| `13-71` | `36-24` | `needs-source-audit` | ✓ (p. 176) | ✗ |
+
+Constraint: no merge may reach `source-verified` while `bs_source_pages` is `"not separately located"`.
+`audited-from-template-evidence` is banned; enforced by `test_source_relation_audit_statuses_are_valid`.
+
+## Confirmed invariants
+
+- Active rendered groupings: exactly six.
+- No new groupings activated.
+- No roots changed. No global subscript numbering changed.
+- No `main.tex` edits. No hand-edits to generated TeX.
+- All secondary cross-reference entries use `\paragraph{\textbf{ID.}}` (compact heading).
+- Public notes do not contain "all headed", "both headed", or the six forbidden head-graph phrases
+  (headed 止, 冒, 蟲, 勿, 奐, 髟). Enforced by `test_grouping_notes_do_not_infer_shared_head_graphs`.
