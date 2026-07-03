@@ -24,6 +24,8 @@ class BaxterSagartSecondBatchResearchTests(unittest.TestCase):
             "draft-bs-gsr-1154": ("13-71", ("16-36", "36-24")),
             "draft-bs-gsr-0013": ("16-27", ("19-22",)),
         }
+        cls.expected_active_second_batch_cases = {"draft-bs-gsr-0167", "draft-bs-gsr-1154"}
+        cls.expected_inactive_second_batch_cases = {"draft-bs-gsr-1149", "draft-bs-gsr-0013"}
         cls.summary_rows = cls._parse_summary_rows(cls.research_report)
         cls.queue_text = cls._extract_queue_section(cls.research_report)
 
@@ -57,10 +59,20 @@ class BaxterSagartSecondBatchResearchTests(unittest.TestCase):
         )
         return match.group("body") if match else ""
 
-    def test_rendering_overrides_remain_exactly_four(self) -> None:
-        self.assertEqual(len(self.overrides.get("merges", [])), 4)
+    def test_rendering_overrides_activate_exactly_six(self) -> None:
+        self.assertEqual(len(self.overrides.get("merges", [])), 6)
 
-    def test_second_batch_research_cases_are_not_active_in_rendering_overrides(self) -> None:
+    def test_second_batch_case_activation_matches_expected(self) -> None:
+        merge_by_group_id = {
+            str(merge.get("bs_group_id") or ""): merge
+            for merge in self.overrides.get("merges", [])
+        }
+        for case_id in self.expected_active_second_batch_cases:
+            self.assertIn(case_id, merge_by_group_id)
+        for case_id in self.expected_inactive_second_batch_cases:
+            self.assertNotIn(case_id, merge_by_group_id)
+
+    def test_non_selected_second_batch_cases_are_not_active_in_rendering_overrides(self) -> None:
         active_pairs = {
             (
                 merge["primary_gsc_id"],
@@ -68,7 +80,8 @@ class BaxterSagartSecondBatchResearchTests(unittest.TestCase):
             )
             for merge in self.overrides.get("merges", [])
         }
-        for _, (primary, secondaries) in self.expected_second_batch_cases.items():
+        for case_id in self.expected_inactive_second_batch_cases:
+            primary, secondaries = self.expected_second_batch_cases[case_id]
             self.assertNotIn((primary, tuple(sorted(secondaries))), active_pairs)
 
     def test_research_report_contains_all_four_cases(self) -> None:
@@ -110,14 +123,31 @@ class BaxterSagartSecondBatchResearchTests(unittest.TestCase):
         for phrase in forbidden:
             self.assertNotIn(phrase, lowered)
 
-    def test_root_changing_and_overlap_cases_are_excluded_from_rendering_queue(self) -> None:
-        blocked_case_ids = {
-            dossier["bs_group_id"]
-            for dossier in self.crosswalk.get("migration_dossiers", [])
-            if dossier.get("recommended_action") in {"root-changing-review", "overlap-review"}
+    def test_root_changing_and_overlap_cases_are_inactive_in_overrides(self) -> None:
+        active_pairs = {
+            (
+                merge["primary_gsc_id"],
+                tuple(sorted(merge.get("secondary_gsc_ids", []))),
+            )
+            for merge in self.overrides.get("merges", [])
         }
-        for case_id in blocked_case_ids:
-            self.assertNotIn(case_id, self.queue_text)
+        blocked_dossiers = [
+            dossier
+            for dossier in self.crosswalk.get("migration_dossiers", [])
+            if dossier.get("recommended_action") in {"root-changing-review", "overlap-review", "split-review"}
+            and dossier.get("source_action") in {"merge-under-primary", "split-schussler-series"}
+        ]
+        for dossier in blocked_dossiers:
+            primary = str(dossier.get("primary_gsc_id") or "")
+            secondaries = tuple(
+                sorted(
+                    member
+                    for member in (dossier.get("member_gsc_ids") or [])
+                    if member != primary
+                )
+            )
+            if primary and secondaries:
+                self.assertNotIn((primary, secondaries), active_pairs)
 
 
 if __name__ == "__main__":

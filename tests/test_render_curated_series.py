@@ -299,26 +299,45 @@ class RenderCuratedSeriesTests(unittest.TestCase):
         self.assertIn("`*oy`", report)
         self.assertIn("`*ut`", report)
 
-    def test_build_baxter_sagart_rendering_plan_only_uses_safe_overrides(self) -> None:
+    def test_build_baxter_sagart_rendering_plan_uses_exactly_six_approved_overrides(self) -> None:
         entries = self.load_active_entries()
         overrides = render_curated_series.load_baxter_sagart_rendering_overrides(
             ROOT / "data/baxter_sagart/rendering_overrides.json"
         )
         plan = render_curated_series.build_baxter_sagart_rendering_plan(entries, overrides)
-        self.assertEqual(len(plan["merges"]), 4)
+        self.assertEqual(len(plan["merges"]), 6)
         self.assertFalse(plan["skipped_merges"])
+        expected_pairs = {
+            ("04-26", ("04-29",)),
+            ("05-37", ("13-74",)),
+            ("15-07", ("27-20",)),
+            ("30-19", ("30-20",)),
+            ("23-12", ("25-13",)),
+            ("13-71", ("16-36", "36-24")),
+        }
         self.assertEqual(
             {
                 (merge["primary_gsc_id"], tuple(merge["secondary_gsc_ids"]))
                 for merge in plan["merges"]
             },
-            {
-                ("04-26", ("04-29",)),
-                ("05-37", ("13-74",)),
-                ("15-07", ("27-20",)),
-                ("30-19", ("30-20",)),
-            },
+            expected_pairs,
         )
+        safe_status_pairs = {
+            ("04-26", ("04-29",)),
+            ("05-37", ("13-74",)),
+            ("15-07", ("27-20",)),
+            ("30-19", ("30-20",)),
+        }
+        rendering_review_pairs = {
+            ("23-12", ("25-13",)),
+            ("13-71", ("16-36", "36-24")),
+        }
+        for merge in plan["merges"]:
+            pair = (merge["primary_gsc_id"], tuple(merge["secondary_gsc_ids"]))
+            if pair in safe_status_pairs:
+                self.assertEqual(merge["status"], "provisional-safe-pilot")
+            if pair in rendering_review_pairs:
+                self.assertEqual(merge["status"], "provisional-rendering-review")
         crosswalk = json.loads(
             (ROOT / "data/baxter_sagart/series_crosswalk_draft.json").read_text(encoding="utf-8")
         )
@@ -328,14 +347,23 @@ class RenderCuratedSeriesTests(unittest.TestCase):
         }
         for merge in plan["merges"]:
             dossier = dossiers_by_group_id[merge["bs_group_id"]]
-            self.assertEqual(dossier["recommended_action"], "safe-pilot-merge")
-            self.assertEqual(dossier["safe_pilot_recommended_final_status"], "provisional-safe-pilot")
             self.assertFalse(bool(dossier["merge_changes_roots"]))
             self.assertEqual(dossier["subscript_numbering_impact_estimate"], 0)
             self.assertFalse(dossier.get("component_overlap_members"))
             self.assertNotIn("split-schussler-series", dossier.get("component_actions") or [])
+            if merge["bs_group_id"] in {
+                "draft-bs-gsr-0961",
+                "draft-bs-gsr-1062",
+                "draft-bs-gsr-1009",
+                "draft-bs-gsr-0503",
+            }:
+                self.assertEqual(dossier["recommended_action"], "safe-pilot-merge")
+                self.assertEqual(dossier["safe_pilot_recommended_final_status"], "provisional-safe-pilot")
+            if merge["bs_group_id"] in {"draft-bs-gsr-0167", "draft-bs-gsr-1154"}:
+                self.assertEqual(dossier["recommended_action"], "note-only-for-now")
+                self.assertEqual(dossier.get("safe_pilot_recommended_final_status", ""), "")
 
-    def test_second_batch_shortlist_mergers_are_not_active_overrides(self) -> None:
+    def test_non_approved_second_batch_mergers_are_not_active_overrides(self) -> None:
         entries = self.load_active_entries()
         overrides = render_curated_series.load_baxter_sagart_rendering_overrides(
             ROOT / "data/baxter_sagart/rendering_overrides.json"
@@ -345,13 +373,11 @@ class RenderCuratedSeriesTests(unittest.TestCase):
             (merge["primary_gsc_id"], tuple(sorted(merge["secondary_gsc_ids"])))
             for merge in plan["merges"]
         }
-        second_batch_shortlist = {
-            ("13-71", ("16-36", "36-24")),
+        inactive_second_batch = {
             ("16-22", ("16-33",)),
             ("16-27", ("19-22",)),
-            ("23-12", ("25-13",)),
         }
-        self.assertTrue(active.isdisjoint(second_batch_shortlist))
+        self.assertTrue(active.isdisjoint(inactive_second_batch))
 
     def test_render_document_applies_secondary_cross_reference_overlay(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -392,7 +418,7 @@ class RenderCuratedSeriesTests(unittest.TestCase):
             self.assertIn("Retained as a Schuessler cross-reference", secondary_block)
             self.assertNotIn(r"\textbf{Schuessler (04-29) series}", secondary_block)
 
-    def test_baxter_sagart_rendering_report_lists_four_overrides(self) -> None:
+    def test_baxter_sagart_rendering_report_lists_six_overrides(self) -> None:
         entries = self.load_active_entries()
         overrides_path = ROOT / "data/baxter_sagart/rendering_overrides.json"
         overrides = render_curated_series.load_baxter_sagart_rendering_overrides(overrides_path)
@@ -404,11 +430,14 @@ class RenderCuratedSeriesTests(unittest.TestCase):
             bs_rendering_overrides=overrides,
             bs_rendering_plan=plan,
         )
-        self.assertIn("Active rendering merges: 4", report)
+        self.assertIn("Active rendering merges: 6", report)
         self.assertIn("| `04-26` | `04-29` | `provisional-safe-pilot` |", report)
         self.assertIn("| `05-37` | `13-74` | `provisional-safe-pilot` |", report)
         self.assertIn("| `15-07` | `27-20` | `provisional-safe-pilot` |", report)
         self.assertIn("| `30-19` | `30-20` | `provisional-safe-pilot` |", report)
+        self.assertIn("| `23-12` | `25-13` | `provisional-rendering-review` |", report)
+        self.assertIn("| `13-71` | `16-36` | `provisional-rendering-review` |", report)
+        self.assertIn("| `13-71` | `36-24` | `provisional-rendering-review` |", report)
 
     def test_default_ids_are_unique(self) -> None:
         self.assertEqual(len(render_curated_series.DEFAULT_IDS), len(set(render_curated_series.DEFAULT_IDS)))

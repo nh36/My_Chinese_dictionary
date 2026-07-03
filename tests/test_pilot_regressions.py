@@ -189,18 +189,39 @@ class PilotRegressionTests(unittest.TestCase):
 
     def test_baxter_sagart_groupings_render_only_approved_pairs(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
-        pairings = [("04-26", "04-29"), ("05-37", "13-74"), ("15-07", "27-20"), ("30-19", "30-20")]
-        self.assertEqual(rendered.count(r"\noindent{\small\textbf{Baxter--Sagart grouping, Schuessler"), 4)
-        seen_secondary_ids = re.findall(r"Baxter--Sagart grouping, Schuessler (\d{2}-\d{2})\.", rendered)
-        self.assertEqual(sorted(seen_secondary_ids), sorted([secondary for _, secondary in pairings]))
-        for primary_id, secondary_id in pairings:
+        expected_primary_to_secondaries = {
+            "04-26": ["04-29"],
+            "05-37": ["13-74"],
+            "15-07": ["27-20"],
+            "30-19": ["30-20"],
+            "23-12": ["25-13"],
+            "13-71": ["16-36", "36-24"],
+        }
+        expected_heading_labels = [
+            ", ".join(secondaries)
+            for secondaries in expected_primary_to_secondaries.values()
+        ]
+        self.assertEqual(rendered.count(r"\noindent{\small\textbf{Baxter--Sagart grouping, Schuessler"), 6)
+        seen_heading_labels = re.findall(r"Baxter--Sagart grouping, Schuessler ([^\.]+)\.", rendered)
+        self.assertEqual(sorted(seen_heading_labels), sorted(expected_heading_labels))
+        for primary_id, secondary_ids in expected_primary_to_secondaries.items():
             primary_block = self.extract_entry_block(rendered, primary_id)
-            self.assertIn(f"Baxter--Sagart grouping, Schuessler {secondary_id}.", primary_block)
-            self.assertIn(rf"\textbf{{Schuessler {secondary_id}}}", primary_block)
+            self.assertIn(f"Baxter--Sagart grouping, Schuessler {', '.join(secondary_ids)}.", primary_block)
+            for secondary_id in secondary_ids:
+                self.assertIn(rf"\textbf{{Schuessler {secondary_id}}}", primary_block)
 
     def test_secondary_entries_render_as_cross_references_not_full_duplicates(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
-        for primary_id, secondary_id in [("04-26", "04-29"), ("05-37", "13-74"), ("15-07", "27-20"), ("30-19", "30-20")]:
+        secondary_to_primary = {
+            "04-29": "04-26",
+            "13-74": "05-37",
+            "27-20": "15-07",
+            "30-20": "30-19",
+            "25-13": "23-12",
+            "16-36": "13-71",
+            "36-24": "13-71",
+        }
+        for secondary_id, primary_id in secondary_to_primary.items():
             secondary_block = self.extract_entry_block(rendered, secondary_id)
             self.assertIn("Retained as a Schuessler cross-reference", secondary_block)
             self.assertIn(
@@ -216,6 +237,9 @@ class PilotRegressionTests(unittest.TestCase):
             "13-74": ("05-37", "muk₂"),
             "27-20": ("15-07", "luṅ₄"),
             "30-20": ("30-19", "mut₆"),
+            "25-13": ("23-12", r"q\textoverset{a}{o}n₂"),
+            "16-36": ("13-71", "sam₂"),
+            "36-24": ("13-71", "sam₃"),
         }
         for secondary_id, (primary_id, expected_display_root) in expectations.items():
             source_entry = json.loads((ROOT / "data/entries/curation" / f"{secondary_id}.json").read_text(encoding="utf-8"))
@@ -231,7 +255,21 @@ class PilotRegressionTests(unittest.TestCase):
     def test_grouping_note_language_avoids_disallowed_public_terms(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
         note_text_chunks: list[str] = []
-        for entry_id in ["04-26", "04-29", "05-37", "13-74", "15-07", "27-20", "30-19", "30-20"]:
+        for entry_id in [
+            "04-26",
+            "04-29",
+            "05-37",
+            "13-74",
+            "15-07",
+            "27-20",
+            "30-19",
+            "30-20",
+            "23-12",
+            "25-13",
+            "13-71",
+            "16-36",
+            "36-24",
+        ]:
             block = self.extract_entry_block(rendered, entry_id)
             for line in block.splitlines():
                 if any(
@@ -257,7 +295,21 @@ class PilotRegressionTests(unittest.TestCase):
 
     def test_grouping_notes_contain_citations(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
-        for entry_id in ["04-26", "04-29", "05-37", "13-74", "15-07", "27-20", "30-19", "30-20"]:
+        for entry_id in [
+            "04-26",
+            "04-29",
+            "05-37",
+            "13-74",
+            "15-07",
+            "27-20",
+            "30-19",
+            "30-20",
+            "23-12",
+            "25-13",
+            "13-71",
+            "16-36",
+            "36-24",
+        ]:
             block = self.extract_entry_block(rendered, entry_id)
             grouping_lines = [
                 line for line in block.splitlines()

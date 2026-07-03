@@ -2,12 +2,24 @@
 
 Baseline commit: `6b2fc9784` (`Prepare second Baxter-Sagart grouping shortlist`).
 
-This pass does **not** activate new rendering overrides. The active rendered groupings remain:
+The original research pass did **not** activate new rendering overrides. At that point, active rendered groupings were:
 
 1. `04-26 + 04-29`
 2. `05-37 + 13-74`
 3. `15-07 + 27-20`
 4. `30-19 + 30-20`
+
+## Rendering activation update (2026-07-03)
+
+Using the recommendations in this memo, the rendering layer now activates:
+
+- `draft-bs-gsr-0167` (`23-12 + 25-13`)
+- `draft-bs-gsr-1154` (`13-71 + 16-36 + 36-24`)
+
+So the active rendered grouping count is now **6** in total, while:
+
+- `draft-bs-gsr-1149` remains `still-research-first`
+- `draft-bs-gsr-0013` remains `downgrade-to-root-or-metadata-review`
 
 ## Decision summary (research-first cases only)
 
@@ -185,16 +197,14 @@ This pass does **not** activate new rendering overrides. The active rendered gro
   - Resolve missing `19-22` root metadata from source evidence before any rendering decision.
   - Determine whether this is primarily a root-metadata gap or a genuine crosswalk artifact.
 
-## Second-batch rendering review queue (do not activate yet)
+## Second-batch rendering outcome
 
-The following cases meet the current review threshold for **Nathan review only**:
+Activated in the rendering layer:
 
-1. `draft-bs-gsr-0167` (`23-12 + 25-13`) — `ready-for-rendering-review`
-2. `draft-bs-gsr-1154` (`13-71 + 16-36 + 36-24`) — `ready-for-rendering-review`
+1. `draft-bs-gsr-0167` (`23-12 + 25-13`) — moved from `ready-for-rendering-review` to active rendering.
+2. `draft-bs-gsr-1154` (`13-71 + 16-36 + 36-24`) — moved from `ready-for-rendering-review` to active rendering.
 
-Cases not in queue:
+Still inactive:
 
 - `draft-bs-gsr-1149` — `still-research-first`
 - `draft-bs-gsr-0013` — `downgrade-to-root-or-metadata-review`
-
-No rendering override changes are applied in this pass.

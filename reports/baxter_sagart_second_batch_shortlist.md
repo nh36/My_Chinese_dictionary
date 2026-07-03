@@ -9,7 +9,27 @@ This pass keeps the current rendered set frozen:
 3. `15-07 + 27-20`
 4. `30-19 + 30-20`
 
-No new rendered grouping has been activated in this report pass.
+No new rendered grouping had been activated in that shortlist-only pass.
+
+## Rendering activation update (2026-07-03)
+
+After the second-batch rendering pass, active rendered groupings are now **6**:
+
+1. `04-26 + 04-29`
+2. `05-37 + 13-74`
+3. `15-07 + 27-20`
+4. `30-19 + 30-20`
+5. `23-12 + 25-13` *(newly activated)*
+6. `13-71 + 16-36 + 36-24` *(newly activated)*
+
+Newly activated in this batch: **2**.
+
+Still inactive:
+
+- `16-22 + 16-33` (`still-research-first`)
+- `16-27 + 19-22` (`downgrade-to-root-or-metadata-review`)
+
+No root-changing, overlap, or split cases were activated.
 
 ## Timestamp/report churn check
 

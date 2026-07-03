@@ -1298,7 +1298,11 @@ COLUMN_CONTEXT_PREFIXES = (
     r"\end{multicols*}",
 )
 
-BS_RENDERING_ALLOWED_STATUSES = {"provisional-safe-pilot", "confirmed-safe-pilot"}
+BS_RENDERING_ALLOWED_STATUSES = {
+    "provisional-safe-pilot",
+    "confirmed-safe-pilot",
+    "provisional-rendering-review",
+}
 
 
 def load_curated_entry(path: Path) -> dict[str, Any]:
