@@ -1299,6 +1299,9 @@ COLUMN_GUARDRAIL_MACROS = [
     r"  \endgroup",
     r"  \smallskip",
     r"}",
+    r"% GSC entry hyperlink targets and links.",
+    r"\newcommand{\gsctarget}[1]{\hypertarget{gsc-#1}{}}",
+    r"\newcommand{\gsclink}[1]{\hyperlink{gsc-#1}{#1}}",
 ]
 COLUMN_CONTEXT_PREFIXES = (
     r"\begin{multicols}",
@@ -1394,6 +1397,18 @@ def resolve_entry_head_graph(entry: dict[str, Any]) -> str:
     if graphs:
         return graphs[0]
     return heading.strip() or str(entry.get("id") or "unknown")
+
+
+def format_gsc_label(gsc_id: str, head_graph: str) -> str:
+    """Return a linked GSC series label: 'head_graph~\\gsclink{gsc_id}'.
+
+    Used in Baxter--Sagart notes to identify a series by its head character
+    and provide a live PDF hyperlink to the entry.  Both components are
+    present so the reader can identify the series visually and click through.
+    """
+    if head_graph:
+        return rf"{head_graph}~\gsclink{{{gsc_id}}}"
+    return rf"\gsclink{{{gsc_id}}}"
 
 
 def collect_candidate_visible_graph_inventory(candidate: dict[str, Any]) -> set[str]:
@@ -1576,10 +1591,14 @@ def build_primary_concluding_note(
 ) -> str:
     primary_id = str(merge.get("primary_gsc_id") or primary_entry.get("id") or "")
     secondary_ids = [str(item) for item in (merge.get("secondary_gsc_ids") or []) if str(item)]
-    ids_text = format_id_list([primary_id, *secondary_ids])
-    secondaries_text = format_id_list(secondary_ids)
     copula = "is" if len(secondary_ids) == 1 else "are"
     cross_reference_label = "a cross-reference" if len(secondary_ids) == 1 else "cross-references"
+    primary_head = resolve_entry_head_graph(primary_entry)
+    secondary_heads = [resolve_entry_head_graph(e) for e in secondary_entries]
+    primary_label = format_gsc_label(primary_id, primary_head)
+    secondary_labels = [format_gsc_label(sid, sh) for sid, sh in zip(secondary_ids, secondary_heads)]
+    secondary_label = secondary_labels[0] if secondary_labels else ""
+    secondary_labels_text = format_id_list(secondary_labels) if secondary_labels else ""
     # primary_concluding_note is an explicit curated note with inline citations already embedded.
     # It is returned as-is (no source-locator appended, no head-graph inference).
     template = str(merge.get("primary_concluding_note") or "").strip()
@@ -1589,14 +1608,19 @@ def build_primary_concluding_note(
             primary_gsc_id=primary_id,
             secondary_gsc_id=secondary_ids[0] if secondary_ids else "",
             secondary_gsc_ids=", ".join(secondary_ids),
-            primary_head_graph=resolve_entry_head_graph(primary_entry),
-            secondary_head_graphs=", ".join(resolve_entry_head_graph(entry) for entry in secondary_entries),
+            primary_head_graph=primary_head,
+            secondary_head_graphs=", ".join(secondary_heads),
+            primary_gsc_link=primary_label,
+            secondary_gsc_link=secondary_label,
+            secondary_gsc_links=secondary_labels_text,
         ).strip()
-    # Generic fallback: do not infer shared head graphs; append compact source locator.
+    # Generic fallback: use series labels (head char + link); append compact source locator.
+    sec_list_text = format_id_list(secondary_labels)
+    primary_full = format_id_list([primary_label] + secondary_labels)
     note = (
-        f"Schuessler distinguishes {ids_text} as separate series. "
-        f"In the Baxter--Sagart grouping followed here, the material is treated together under {primary_id}. "
-        f"Schuessler {secondaries_text} {copula} retained as {cross_reference_label}."
+        f"Schuessler lists {primary_full} separately. "
+        f"In the Baxter--Sagart grouping followed here, the material is treated together under {primary_label}. "
+        f"Schuessler {sec_list_text} {copula} retained as {cross_reference_label}."
     ).strip()
     return append_source_locator(note, compact_source_locator_text_for_merge(merge))
 
@@ -1604,10 +1628,14 @@ def build_primary_concluding_note(
 def build_secondary_compact_cross_reference_note(
     entry: dict[str, Any],
     merge: dict[str, Any],
+    primary_entry: dict[str, Any] | None = None,
 ) -> str:
     secondary_id = str(entry.get("id") or "")
     primary_id = str(merge.get("primary_gsc_id") or "")
     secondary_head_graph = resolve_entry_head_graph(entry)
+    primary_head_graph = resolve_entry_head_graph(primary_entry) if primary_entry is not None else ""
+    secondary_label = format_gsc_label(secondary_id, secondary_head_graph)
+    primary_label = format_gsc_label(primary_id, primary_head_graph)
     # secondary_compact_note is an explicit curated note with inline citations already embedded.
     # It is returned as-is (no source-locator appended, no head-graph inference).
     template = str(merge.get("secondary_compact_note") or "").strip()
@@ -1617,11 +1645,14 @@ def build_secondary_compact_cross_reference_note(
             primary_gsc_id=primary_id,
             secondary_gsc_id=secondary_id,
             secondary_head_graph=secondary_head_graph,
+            primary_head_graph=primary_head_graph,
+            primary_gsc_link=primary_label,
+            secondary_gsc_link=secondary_label,
         ).strip()
-    # Generic fallback: do not infer secondary head graph; append compact source locator.
+    # Generic fallback: use series labels (head char + link); append compact source locator.
     note = (
-        f"Schuessler distinguishes {secondary_id} as a separate series. "
-        f"In the Baxter--Sagart grouping followed here, see {primary_id}. "
+        f"Schuessler lists {secondary_label} as a separate series. "
+        f"In the Baxter--Sagart grouping followed here, see {primary_label}. "
         "Retained as a Schuessler cross-reference."
     )
     return append_source_locator(note, compact_source_locator_text_for_merge(merge))
@@ -2385,6 +2416,7 @@ def render_missing_series_entry(entry: dict[str, Any]) -> str:
     resolved_root_data = entry.get("resolved_series_root") or {}
     resolved_root = resolved_root_data.get("display_root") or resolved_root_data.get("root")
     body_lines = [
+        rf"\gsctarget{{{entry['id']}}}",
         f"\\paragraph{{\\textoversetlarge{{{entry['id']}}}{{\\huge{{{heading_character}}}}}}}",
     ]
     if resolved_root:
@@ -2472,16 +2504,17 @@ def render_curated_entry_baseline(entry: dict[str, Any]) -> str:
 
     wrapped_tex_entry = strip_column_context_lines(entry["tex_entry"]["raw_block"]).rstrip()
     addition_block = render_existing_addendum_entry(entry).rstrip()
-    return wrapped_tex_entry + "\n\n" + addition_block
+    return rf"\gsctarget{{{entry['id']}}}" + "\n" + wrapped_tex_entry + "\n\n" + addition_block
 
 
 def render_baxter_sagart_secondary_cross_reference_entry(
     entry: dict[str, Any],
     merge: dict[str, Any],
+    primary_entry: dict[str, Any] | None = None,
 ) -> str:
     entry_id = entry["id"]
-    heading_line = rf"\paragraph{{\textbf{{{entry_id}.}}}}"
-    note_text = build_secondary_compact_cross_reference_note(entry, merge)
+    heading_line = rf"\gsctarget{{{entry_id}}}\paragraph{{\textbf{{{entry_id}.}}}}"
+    note_text = build_secondary_compact_cross_reference_note(entry, merge, primary_entry=primary_entry)
     return "\n".join([heading_line, note_text])
 
 
@@ -2588,9 +2621,14 @@ def render_entry_blocks(
     for entry in entries:
         entry_id = entry["id"]
         if entry_id in secondary_to_merge:
+            merge = secondary_to_merge[entry_id]
+            primary_gsc_id = merge.get("primary_gsc_id") or ""
+            primary_entry = resolved_entry_map.get(primary_gsc_id)
             lines.append(
                 wrap_entry_guardrail(
-                    render_baxter_sagart_secondary_cross_reference_entry(entry, secondary_to_merge[entry_id])
+                    render_baxter_sagart_secondary_cross_reference_entry(
+                        entry, merge, primary_entry=primary_entry
+                    )
                 )
             )
             lines.append("")

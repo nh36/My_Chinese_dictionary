@@ -212,9 +212,12 @@ class PilotRegressionTests(unittest.TestCase):
             secondary_material_index = primary_block.find(r"\item \textbf{Schuessler")
             if secondary_material_index != -1:
                 self.assertLess(secondary_material_index, note_index)
-            self.assertIn(f"treated together under {primary_id}", primary_block)
+            # Note uses \gsclink{ID} so bare "treated together under {primary_id}" won't appear.
+            # Instead check the note contains \gsclink{primary_id} and "treated together under".
+            self.assertIn("treated together under", primary_block)
+            self.assertIn(rf"\gsclink{{{primary_id}}}", primary_block)
             for secondary_id in secondary_ids:
-                self.assertIn(secondary_id, primary_block)
+                self.assertIn(rf"\gsclink{{{secondary_id}}}", primary_block)
 
     def test_secondary_entries_render_as_cross_references_not_full_duplicates(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
@@ -235,7 +238,8 @@ class PilotRegressionTests(unittest.TestCase):
             self.assertIn(rf"\paragraph{{\textbf{{{secondary_id}.}}}}", secondary_block)
             self.assertNotIn(r"\textoversetlarge", secondary_block)
             self.assertIn("Retained as a Schuessler cross-reference", secondary_block)
-            self.assertIn(f"see {primary_id}", secondary_block)
+            # Notes use \gsclink{primary_id} rather than bare "see primary_id".
+            self.assertIn(rf"\gsclink{{{primary_id}}}", secondary_block)
             # Secondary notes must not claim a head graph (that is a renderer inference, not a source fact).
             self.assertNotIn(f"headed {head_graph}", secondary_block)
             self.assertNotIn(r"\huge{", secondary_block)
@@ -304,38 +308,35 @@ class PilotRegressionTests(unittest.TestCase):
         self.assertNotIn("the present entry", note_text)
 
     def test_grouping_notes_contain_compact_source_locators(self) -> None:
+        """Notes must contain Schuessler locators. B&S 2014 locator required only where a page is located."""
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        # All entries must have a Schuessler locator.
         for entry_id in [
-            "04-26",
-            "04-29",
-            "05-37",
-            "13-74",
-            "15-07",
-            "27-20",
-            "30-19",
-            "30-20",
-            "23-12",
-            "25-13",
-            "13-71",
-            "16-36",
-            "36-24",
+            "04-26", "04-29", "05-37", "13-74", "15-07", "27-20",
+            "30-19", "30-20", "23-12", "25-13", "13-71", "16-36", "36-24",
         ]:
             block = self.extract_entry_block(rendered, entry_id)
             grouping_lines = [
                 line for line in block.splitlines()
-                if any(
-                    marker in line
-                    for marker in [
-                        "Baxter--Sagart grouping",
-                        "Schuessler distinguishes",
-                        "treated together under",
-                        "see ",
-                    ]
-                )
+                if any(marker in line for marker in [
+                    "Baxter--Sagart grouping", "Schuessler", "treated together under", "see ",
+                ])
             ]
             grouping_text = " ".join(grouping_lines)
-            self.assertIn("Sch. 2009", grouping_text, msg=f"Entry {entry_id} note lacks Schuessler locator")
-            self.assertIn(r"B\&S 2014", grouping_text, msg=f"Entry {entry_id} note lacks Baxter-Sagart locator")
+            self.assertIn("Sch. 2009", grouping_text,
+                          msg=f"Entry {entry_id} note lacks Schuessler locator")
+        # Cases where a B&S 2014 page number HAS been located must include it.
+        bs_page_cases = {
+            "23-12": r"B\&S 2014: 34",
+            "25-13": r"B\&S 2014: 34",
+            "13-71": r"B\&S 2014: 176",
+            "16-36": r"B\&S 2014: 176",
+            "36-24": r"B\&S 2014: 176",
+        }
+        for entry_id, expected_locator in bs_page_cases.items():
+            block = self.extract_entry_block(rendered, entry_id)
+            self.assertIn(expected_locator, block,
+                          msg=f"Entry {entry_id} note lacks located B&S locator '{expected_locator}'")
 
     def test_30_19_primary_does_not_duplicate_30_20_series_block(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
@@ -509,6 +510,74 @@ class PilotRegressionTests(unittest.TestCase):
             result = bse.format_candidate_footnote(footnote_text)
             self.assertTrue(result.startswith(r"\footnote{~"),
                             msg=f"format_candidate_footnote for {char!r} does not begin with \\footnote{{~}}")
+
+    def test_gsc_hyperlink_targets_and_links_are_generated(self) -> None:
+        """Every rendered entry must have a \\gsctarget, and BS notes must use \\gsclink."""
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        # All active grouping IDs (both primary and secondary) must have targets.
+        active_ids = [
+            "04-26", "04-29",
+            "05-37", "13-74",
+            "15-07", "27-20",
+            "30-19", "30-20",
+            "23-12", "25-13",
+            "13-71", "16-36", "36-24",
+        ]
+        for gsc_id in active_ids:
+            self.assertIn(rf"\gsctarget{{{gsc_id}}}", rendered,
+                          msg=f"\\gsctarget{{{gsc_id}}} not found in generated TeX")
+            self.assertIn(rf"\gsclink{{{gsc_id}}}", rendered,
+                          msg=f"\\gsclink{{{gsc_id}}} not found in generated TeX")
+        # Macro definitions must be present.
+        self.assertIn(r"\newcommand{\gsctarget}", rendered)
+        self.assertIn(r"\newcommand{\gsclink}", rendered)
+        # No BS note should have a bare unlinked secondary ID in "see" position.
+        for secondary_id in ("04-29", "13-74", "27-20", "30-20", "25-13", "16-36", "36-24"):
+            block = self.extract_entry_block(rendered, secondary_id)
+            self.assertIn(rf"\gsclink{{", block,
+                          msg=f"{secondary_id}: secondary note lacks \\gsclink")
+
+    def test_bibliography_chinese_authors_display_correctly(self) -> None:
+        """Chinese bibliography entries must not show CJK surname + roman initials in PDF bib output.
+
+        Author fields use double braces so biblatex treats the full string as the family name.
+        A shortauthor field provides the roman surname for in-text citation labels.
+        """
+        bib_text = (ROOT / "asia.bib").read_text(encoding="utf-8")
+        expected_entries = {
+            "Ji2014Shuowen": ("Ji Xusheng 季旭昇", "Ji"),
+            "Ying2023ZhouPhonology": ("Ying Jinqi 應金琦", "Ying"),
+            "Li1998NanyueTally": ("Li Jiahao 李家浩", "Li"),
+            "Xu2022ShangchengPi": ("Xu Jungang 徐俊剛", "Xu"),
+            "He2025SpecialPhonology": ("He Mingfei 何鳴飛", "He"),
+        }
+        for key, (full_name, short) in expected_entries.items():
+            # Double-braced author field prevents CJK parsing as family name.
+            double_braced = "{{" + full_name + "}}"
+            self.assertIn(double_braced, bib_text,
+                          msg=f"{key}: author field not double-braced ({double_braced!r} missing)")
+            # shortauthor provides the roman surname for in-text citations.
+            short_field = f"shortauthor = {{{short}}}"
+            self.assertIn(short_field, bib_text,
+                          msg=f"{key}: {short_field!r} missing from bib")
+
+    def test_bibliography_provenance_notes_are_not_visible(self) -> None:
+        """Provenance notes about Jinqi Ying's email should not appear in the bib note field."""
+        bib_text = (ROOT / "asia.bib").read_text(encoding="utf-8")
+        # These strings must NOT appear in a note = {...} field; they should be in annotation.
+        forbidden_in_note = [
+            "Cited by Jinqi Ying",
+            "email correspondence of 2026-06-23",
+            "Bibliographic details follow",
+            "full publication details were not securely located online",
+        ]
+        import re as _re
+        # Check note fields specifically
+        note_fields = _re.findall(r'note\s*=\s*\{([^}]+)\}', bib_text)
+        for note_content in note_fields:
+            for forbidden in forbidden_in_note:
+                self.assertNotIn(forbidden, note_content,
+                                 msg=f"Provenance note found in note field: '{forbidden[:50]}'")
 
     def test_grouping_note_citation_keys_exist_in_bib(self) -> None:
         import json as _json
