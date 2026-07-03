@@ -1,102 +1,95 @@
 # Chinese bibliography citation audit
 
 Audit of CJK-containing bibliography entries in `asia.bib` that were characters-only.
+Updated in repair pass after `ceafa4fd0` to conform with Nathan's bibliography guidance.
 
-Baseline commit: `ea6ea426f05aff079d2ee1c1ff9a2edad8f4870d`
-Fix applied in: `Polish Baxter-Sagart note typography and Chinese citations`
+## Policy applied (per Nathan's guidance)
 
-## Policy applied
-
-- Author names: pinyin + characters, Chinese order (surname first), with tone marks (consistent with existing project style in asia.bib).
+- Author names: **no tone marks**; pinyin first, then characters; Chinese order (surname first).
+  Example: `Ji Xusheng 季旭昇` (not `Jì Xùshēng 季旭昇`).
 - Article/book titles: characters + pinyin + English translation in brackets.
-- Journal/publisher: characters + pinyin (no English translation required for journal/publisher names).
-- Book series, edition labels, and thesis type fields: characters + pinyin.
-- Supervisor note: pinyin + characters.
-- Place of publication: English or established romanization (Taipei, Shanghai, Guangzhou).
+  Tone marks in titles are permitted but must be consistent; in this pass tone marks were removed
+  for consistency with the no-tone-marks convention chosen for these entries.
+- Journal titles: characters + pinyin (no English translation required).
+  Example: `出土文獻 Chutu Wenxian` (not `Chūtǔ Wénxiàn 出土文獻 [Excavated Documents]`).
+- Publisher names: characters + pinyin (no English translation required).
+  Example: `廣東人民出版社 Guangdong Renmin Chubanshe`.
+- Place of publication: English/established romanization (`Taipei`, `Shanghai`, `Guangzhou`).
+- Supervisor note: plain prose with characters, no pinyin decoration required.
 
 ## Entries fixed
 
 ### `Ji2014Shuowen` — @Book
 
-**Original problem**: All fields (author, title, edition, publisher, address) were Chinese characters only.
-
-| Field | Before | After |
+| Field | Before (ceafa4f — wrong) | After (repair — correct) |
 |---|---|---|
-| author | 季旭昇 | Jì Xùshēng 季旭昇 |
-| title | 說文新證 | Shuōwén xīnzhèng 說文新證 [New Evidence for the Shuowen] |
-| edition | 修訂本 | Xiūdìng běn 修訂本 [revised edition] |
-| publisher | 藝文印書館 | Yìwén Yìnshūguǎn 藝文印書館 |
-| address | 臺北 | Táiběi 臺北 |
+| author | Jì Xùshēng 季旭昇 | Ji Xusheng 季旭昇 |
+| title | Shuōwén xīnzhèng 說文新證 [New Evidence for the Shuowen] | Shuowen xinzheng 說文新證 [New Evidence for the Shuowen] |
+| edition | Xiūdìng běn 修訂本 [revised edition] | Xiuding ben 修訂本 [revised edition] |
+| publisher | Yìwén Yìnshūguǎn 藝文印書館 | 藝文印書館 Yiwen Yinshuguan |
+| address | Táiběi 臺北 | Taipei |
 
-- Pinyin added: ✓
-- English translation added: ✓ (title and edition)
-- Translation needs human review: no (straightforward bibliographic terms)
+Changes: tone marks removed from author; title pinyin tone marks removed; publisher and address format corrected to characters-first; address simplified to English.
 
 ### `Ying2023ZhouPhonology` — @MastersThesis
 
-**Original problem**: All fields (author, title, institution, type, note) were Chinese characters only.
-
-| Field | Before | After |
+| Field | Before (wrong) | After (correct) |
 |---|---|---|
-| author | 應金琦 | Yīng Jīnqí 應金琦 |
-| title | 西周金文所見周代語音信息考察 | Xī Zhōu jīnwén suǒjiàn Zhōudài yǔyīn xìnxī kǎochá 西周金文所見周代語音信息考察 [An Investigation of Zhou Phonological Evidence in Western Zhou Bronze Inscriptions] |
-| institution | 復旦大學出土文獻與古文字研究中心 | Fùdàn Dàxué Chūtǔ Wénxiàn yǔ Gǔwénzì Yánjiū Zhōngxīn 復旦大學出土文獻與古文字研究中心 [Center for Research in Excavated Documents and Ancient Scripts, Fudan University] |
-| type | 碩士學位論文 | Shuòshì xuéwèi lùnwén 碩士學位論文 [Master's thesis] |
-| note | 指導教師：鄔可晶 | Zhǐdǎo jiàoshī 指導教師: Wū Kějīng 鄔可晶 [Supervisor: Wu Kejing] |
+| author | Yīng Jīnqí 應金琦 | Ying Jinqi 應金琦 |
+| title pinyin | Xī Zhōu jīnwén suǒjiàn... | Xi Zhou jinwen suojian... |
+| institution | Fùdàn Dàxué... 復旦大學... [Center...] | 復旦大學出土文獻與古文字研究中心 Fudan Daxue... [Center...] |
+| type | Shuòshì xuéwèi lùnwén 碩士學位論文 [Master's thesis] | 碩士學位論文 [Master's thesis] |
+| address | Shànghǎi 上海 | Shanghai |
+| note | Zhǐdǎo jiàoshī 指導教師: Wū Kějīng 鄔可晶... | Supervisor: Wu Kejing 鄔可晶 |
 
-- Pinyin added: ✓
-- English translation added: ✓ (title, institution, thesis type, supervisor note)
-- Translation needs human review: no (standard institutional and academic terms)
+Changes: tone marks removed from author; institution format corrected to characters-first; address simplified; supervisor note simplified.
 
 ### `Li1998NanyueTally` — @InCollection
 
-**Original problem**: Author, title, booktitle, publisher, and address were characters only.
-
-| Field | Before | After |
+| Field | Before (wrong) | After (correct) |
 |---|---|---|
-| author | 李家浩 | Lǐ Jiāhào 李家浩 |
-| title | 南越王墓車駟虎節銘文考釋——戰國符節銘文研究之四 | Nányuèwáng mù chēsì hǔjié míngwén kǎoshì---Zhànguó fújié míngwén yánjiū zhī sì 南越王墓車駟虎節銘文考釋——戰國符節銘文研究之四 [Interpretation of the Tiger-Tally Inscription from the Nanyue Royal Tomb: Studies in Warring States Tally Inscriptions, No. 4] |
-| booktitle | 容庚先生百年誕辰紀念文集 | Róng Gēng xiānsheng bǎinián dànchén jìniàn wénjí 容庚先生百年誕辰紀念文集 [Collected Essays in Commemoration of the Centenary of Mr. Rong Geng] |
-| publisher | 廣東人民出版社 | Guǎngdōng Rénmín Chūbǎnshè 廣東人民出版社 |
-| address | 廣州 | Guǎngzhōu 廣州 |
+| author | Lǐ Jiāhào 李家浩 | Li Jiahao 李家浩 |
+| title pinyin | Nányuèwáng mù... | Nanyuewang mu... |
+| booktitle pinyin | Róng Gēng... | Rong Geng... |
+| publisher | Guǎngdōng Rénmín Chūbǎnshè 廣東人民出版社 | 廣東人民出版社 Guangdong Renmin Chubanshe |
+| address | Guǎngzhōu 廣州 | Guangzhou |
 
-- Pinyin added: ✓
-- English translation added: ✓ (title and booktitle)
-- Translation needs human review: minor — "虎節" could be "tiger tally" or "tiger-shaped tally"; interpretation follows Li Jiahao's usage.
+Changes: tone marks removed from author; title/booktitle pinyin tone marks removed; publisher format corrected to characters-first; address simplified.
+
+- Title translation needs human review: the rendering of 虎節 as "Tiger-Tally" is provisional.
 
 ### `Xu2022ShangchengPi` — @Article
 
-**Original problem**: Author, title, and journaltitle were characters only.
-
-| Field | Before | After |
+| Field | Before (wrong) | After (correct) |
 |---|---|---|
-| author | 徐俊剛 | Xú Jùngāng 徐俊剛 |
-| title | 四年上成氏府假令鈹考 | Sì nián shàngchéng shìfǔ jiǎlìng pī kǎo 四年上成氏府假令鈹考 [A Study of the "Fourth-Year Shangcheng Commandery Proxy-Command" Spear Point] |
-| journaltitle | 出土文獻 | Chūtǔ Wénxiàn 出土文獻 [Excavated Documents] |
+| author | Xú Jùngāng 徐俊剛 | Xu Jungang 徐俊剛 |
+| title pinyin | Sì nián shàngchéng... | Si nian shangcheng... |
+| journaltitle | Chūtǔ Wénxiàn 出土文獻 [Excavated Documents] | 出土文獻 Chutu Wenxian |
 
-- Pinyin added: ✓
-- English translation added: ✓ (title and journal)
-- Translation needs human review: yes — the title is a technical epigraphic reading of a bronze inscription; the English translation is provisional and should be checked against how Jinqi Ying or other specialists render this inscription label.
+Changes: tone marks removed; journaltitle corrected to characters-first format without English translation.
+
+- Title translation `[A Study of the "Fourth-Year Shangcheng Commandery Proxy-Command" Spear Point]` is provisional; confirm with specialist.
 
 ### `He2025SpecialPhonology` — @Misc
 
-**Original problem**: Author and title were characters only.
-
-| Field | Before | After |
+| Field | Before (wrong) | After (correct) |
 |---|---|---|
-| author | 何鳴飛 | Hé Míngfēi 何鳴飛 |
-| title | 特殊語音現象與古文字聲符分析 | Tèshū yǔyīn xiànxiàng yǔ gǔwénzì shēngfú fēnxī 特殊語音現象與古文字聲符分析 [Special Phonological Phenomena and Analysis of Phonetic Components in Ancient Scripts] |
+| author | Hé Míngfēi 何鳴飛 | He Mingfei 何鳴飛 |
+| title pinyin | Tèshū yǔyīn xiànxiàng... | Teshu yuyin xianxiang... |
 
-- Pinyin added: ✓
-- English translation added: ✓ (title)
-- Translation needs human review: no (standard descriptive title)
-- Note: full publication details for this item were not securely located (per existing bib note); the author name pinyin is verified, but other bibliographic fields remain provisional.
+Changes: tone marks removed from author and title pinyin.
 
-## Other CJK entries in asia.bib
+- Full publication details still unknown (per existing note).
 
-The broader asia.bib contains many CJK-containing entries (Li1974, Bai1931, Bai2011, etc.) that already follow the project's bilingual format (pinyin + characters). Those were not modified in this pass.
+## Lint enforcement
+
+`test_chinese_author_fields_have_no_tone_marks` in `tests/test_pilot_regressions.py` now checks
+that the five fixed entries have no tone-marked vowels (āáǎàēéěè…) in their author fields.
 
 ## Remaining items needing attention
 
 - `Xu2022ShangchengPi` title translation: confirm with a specialist.
-- `He2025SpecialPhonology` full publication details: still unknown; the bib note already flags this.
+- `He2025SpecialPhonology` full publication details: still unknown.
+- Other CJK entries in asia.bib (Li1974, Bai1931, etc.) already follow the project's mixed-format
+  convention and were not modified. They use tone marks in author names; this is a pre-existing
+  inconsistency that should be addressed in a future bibliography-wide normalisation pass.

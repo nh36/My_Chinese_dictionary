@@ -344,6 +344,10 @@ def format_candidate_footnote(footnote_text: str) -> str:
     The ``~'' inserts a non-breaking space after the superscript marker.
     """
     return rf"\footnote{{~{footnote_text}}}"
+
+
+def dedupe_preserve(values: list[str]) -> list[str]:
+    """Return values with duplicates removed, preserving first-occurrence order."""
     seen: set[str] = set()
     result: list[str] = []
     for value in values:

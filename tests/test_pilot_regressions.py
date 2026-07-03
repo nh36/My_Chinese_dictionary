@@ -368,20 +368,61 @@ class PilotRegressionTests(unittest.TestCase):
             self.assertNotIn("both headed", block, msg=f"{entry_id}: block contains 'both headed'")
 
     def test_grouping_notes_contain_source_specific_wording(self) -> None:
-        """Each active primary grouping note must contain source-specific wording, not just the generic fallback."""
+        """Source-specific primary notes contain their expected terms; neutral notes contain K-numbers only."""
+        import json as _json
+        overrides_path = ROOT / "data/baxter_sagart/rendering_overrides.json"
+        overrides = _json.loads(overrides_path.read_text(encoding="utf-8"))
+        note_status_by_primary = {
+            m["primary_gsc_id"]: m.get("public_note_status", "")
+            for m in (overrides.get("merges") or [])
+        }
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
-        source_claims = {
+        # Source-specific notes must contain their specific scholarly terms.
+        source_specific_claims = {
             "04-26": ["later-added phonetic", "K.961"],
-            "05-37": ["K.1062"],
-            "15-07": ["K.1009"],
-            "30-19": ["K.503"],
             "23-12": ["graphs and rimes", "GSR 167"],
             "13-71": ["K.1154"],
         }
-        for entry_id, expected_terms in source_claims.items():
+        for entry_id, expected_terms in source_specific_claims.items():
             block = self.extract_entry_block(rendered, entry_id)
             for term in expected_terms:
-                self.assertIn(term, block, msg=f"{entry_id}: note lacks expected source term '{term}'")
+                self.assertIn(term, block, msg=f"{entry_id}: source-specific note lacks expected term '{term}'")
+        # Neutral notes must contain the K-number locators but must not assert unverified source mechanisms.
+        neutral_k_numbers = {
+            "05-37": "K.1062",
+            "15-07": "K.1009",
+            "30-19": "K.503",
+        }
+        neutral_forbidden_claims = {
+            "30-19": ["oracle-bone"],
+            "05-37": ["cross-references additional", "rhyme section"],
+            "15-07": ["rhyme section", "蟲/虫"],
+        }
+        for entry_id, k_number in neutral_k_numbers.items():
+            block = self.extract_entry_block(rendered, entry_id)
+            self.assertIn(k_number, block, msg=f"{entry_id}: neutral note should still mention {k_number}")
+            status = note_status_by_primary.get(entry_id, "")
+            self.assertEqual(status, "neutral", msg=f"{entry_id}: expected neutral status, got '{status}'")
+            for forbidden in neutral_forbidden_claims.get(entry_id, []):
+                self.assertNotIn(forbidden, block,
+                                 msg=f"{entry_id}: neutral note must not claim '{forbidden}' (unverified)")
+
+    def test_build_semantic_evidence_core_functions(self) -> None:
+        """Regression test for build_semantic_evidence.py core functions after dedupe_preserve regression."""
+        import sys as _sys
+        _sys.path.insert(0, str(ROOT / "scripts"))
+        import build_semantic_evidence as bse
+        # dedupe_preserve must exist and work correctly.
+        result = bse.dedupe_preserve(["a", "b", "a", "c", "b"])
+        self.assertEqual(result, ["a", "b", "c"])
+        self.assertEqual(bse.dedupe_preserve([]), [])
+        # format_candidate_footnote must produce \footnote{~ prefix.
+        fn = bse.format_candidate_footnote("The suffix test")
+        self.assertTrue(fn.startswith(r"\footnote{~"),
+                        msg=f"format_candidate_footnote output does not start with \\footnote{{~}}: {fn[:40]!r}")
+        # The two functions must both be importable top-level attributes.
+        self.assertTrue(callable(bse.dedupe_preserve))
+        self.assertTrue(callable(bse.format_candidate_footnote))
 
     def test_source_relation_audit_statuses_are_valid(self) -> None:
         """All active merges must use valid audit_status values; 'audited-from-template-evidence' is not acceptable."""
@@ -452,11 +493,19 @@ class PilotRegressionTests(unittest.TestCase):
         sys.path.insert(0, str(ROOT / "scripts"))
         import build_semantic_evidence as bse
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        # Check each special-character footnote individually by looking for its distinctive text prefix.
+        char_to_prefix = {
+            "丕": r"\footnote{~The suffix",
+            "旁": r"\footnote{~Here",
+            "燅": r"\footnote{~Here",
+            "艱": r"\footnote{~Here",
+            "𣬔": r"\footnote{~Here",
+        }
+        for char, prefix in char_to_prefix.items():
+            self.assertIn(prefix, rendered,
+                          msg=f"Footnote for {char!r} does not contain expected '{prefix}' in rendered TeX")
+        # Also verify format_candidate_footnote produces the expected form.
         for char, footnote_text in bse.CHARACTER_FOOTNOTE_OVERRIDES.items():
-            # The footnote in the generated TeX must begin with \footnote{~
-            self.assertIn(r"\footnote{~", rendered,
-                          msg=f"No \\footnote{{~...}} found in rendered TeX (checking footnote for {char!r})")
-            # Also verify format_candidate_footnote produces the expected form
             result = bse.format_candidate_footnote(footnote_text)
             self.assertTrue(result.startswith(r"\footnote{~"),
                             msg=f"format_candidate_footnote for {char!r} does not begin with \\footnote{{~}}")
@@ -507,7 +556,39 @@ class PilotRegressionTests(unittest.TestCase):
                     self.assertIn(f"{{{key},", bib_text,
                                   msg=f"\\parencite key '{key}' in generated TeX not found in asia.bib")
 
-    def test_generated_sample_includes_front_matter_and_book_section_titles(self) -> None:
+    def test_chinese_author_fields_have_no_tone_marks(self) -> None:
+        """Author fields containing CJK characters must not contain tone-marked pinyin vowels.
+
+        Per project bibliography policy: author names use pinyin without tone marks,
+        followed by Chinese characters (e.g. 'Ji Xusheng 季旭昇', not 'Jì Xùshēng 季旭昇').
+        """
+        import re as _re
+        bib_text = (ROOT / "asia.bib").read_text(encoding="utf-8")
+        # Tone-marked vowels (a e i o u with combining diacritics, plus ü variants)
+        tone_vowels = _re.compile(
+            r'[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]',
+            _re.UNICODE,
+        )
+        cjk_char = _re.compile(r'[\u4e00-\u9fff\u3400-\u4dbf]')
+        # Extract author/editor fields from fixed entries
+        fixed_keys = {'Ji2014Shuowen', 'Ying2023ZhouPhonology', 'Li1998NanyueTally',
+                      'Xu2022ShangchengPi', 'He2025SpecialPhonology'}
+        entries_re = _re.compile(r'@\w+\{([^,]+),(.*?)(?=\n@|\Z)', _re.DOTALL)
+        for m in entries_re.finditer(bib_text):
+            key = m.group(1).strip()
+            if key not in fixed_keys:
+                continue
+            body = m.group(2)
+            author_m = _re.search(r'author\s*=\s*\{([^}]+)\}', body)
+            if not author_m:
+                continue
+            author_value = author_m.group(1)
+            if cjk_char.search(author_value):
+                tone_match = tone_vowels.search(author_value)
+                self.assertIsNone(
+                    tone_match,
+                    msg=f"{key}: author field contains a tone-marked character in: {author_value!r}",
+                )
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
         self.assertIn("A Chinese Historical Phonology Dictionary", rendered)
         self.assertIn("Curated Schuessler Series with Old Chinese Reconstructions", rendered)
