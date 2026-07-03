@@ -2,7 +2,7 @@
 
 - Scope: evidence hardening for the four selected safe-pilot candidate pairs only.
 - This report does not move rendered entries, does not change roots, and does not apply numbering changes.
-- Generated at: 2026-07-02T21:11:26.919378+00:00
+- Generated at: 2026-07-03T09:12:22.139544+00:00
 
 ## Case summary
 

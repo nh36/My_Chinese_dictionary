@@ -2,7 +2,7 @@
 
 - This report is a second-stage migration dossier. It classifies merger/split proposals for review without moving entries.
 - GSC IDs remain stable; root changes and numbering changes are flagged but not applied.
-- Generated at: 2026-07-02T21:11:26.919378+00:00
+- Generated at: 2026-07-03T09:12:22.139544+00:00
 
 ## Dossier-level summary
 

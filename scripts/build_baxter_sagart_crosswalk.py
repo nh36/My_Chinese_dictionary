@@ -78,6 +78,71 @@ NOTE_COMBINE_RE = re.compile(r"combine Schuessler's (?P<body>[^.]+)\.", re.IGNOR
 NOTE_BAXTER_RE = re.compile(r"\b(Baxter|Sagart)\b", re.IGNORECASE)
 
 
+def load_previous_retrieved_at_by_url(path: Path) -> dict[str, str]:
+    if not path.exists():
+        return {}
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return {}
+
+    retrieved_at_by_url: dict[str, str] = {}
+    for item in payload.get("external_references") or []:
+        url = item.get("url")
+        retrieved_at = item.get("retrieved_at")
+        if isinstance(url, str) and isinstance(retrieved_at, str) and url not in retrieved_at_by_url:
+            retrieved_at_by_url[url] = retrieved_at
+    for dossier in payload.get("migration_dossiers") or []:
+        for item in dossier.get("online_references") or []:
+            url = item.get("url")
+            retrieved_at = item.get("retrieved_at")
+            if isinstance(url, str) and isinstance(retrieved_at, str) and url not in retrieved_at_by_url:
+                retrieved_at_by_url[url] = retrieved_at
+    return retrieved_at_by_url
+
+
+def resolve_reference_retrieved_at(
+    *,
+    url: str,
+    generated_at: str,
+    previous_retrieved_at_by_url: dict[str, str] | None = None,
+) -> str:
+    if previous_retrieved_at_by_url and url in previous_retrieved_at_by_url:
+        return previous_retrieved_at_by_url[url]
+    return generated_at
+
+
+def apply_reference_retrieved_at(
+    payload: Any,
+    *,
+    generated_at: str,
+    previous_retrieved_at_by_url: dict[str, str] | None = None,
+) -> None:
+    if isinstance(payload, list):
+        for item in payload:
+            apply_reference_retrieved_at(
+                item,
+                generated_at=generated_at,
+                previous_retrieved_at_by_url=previous_retrieved_at_by_url,
+            )
+        return
+    if not isinstance(payload, dict):
+        return
+    url = payload.get("url")
+    if isinstance(url, str) and "retrieved_at" in payload:
+        payload["retrieved_at"] = resolve_reference_retrieved_at(
+            url=url,
+            generated_at=generated_at,
+            previous_retrieved_at_by_url=previous_retrieved_at_by_url,
+        )
+    for value in payload.values():
+        apply_reference_retrieved_at(
+            value,
+            generated_at=generated_at,
+            previous_retrieved_at_by_url=previous_retrieved_at_by_url,
+        )
+
+
 def normalize_gsc_id(raw: str) -> str | None:
     match = GSC_ID_RE.search(raw.strip())
     if not match:
@@ -849,8 +914,11 @@ def build_secondary_literature() -> list[dict[str, str]]:
     ]
 
 
-def build_online_references(generated_at: str) -> list[dict[str, str]]:
-    return [
+def build_online_references(
+    generated_at: str,
+    previous_retrieved_at_by_url: dict[str, str] | None = None,
+) -> list[dict[str, str]]:
+    references = [
         {
             "url": WIKI_REFERENCE_URLS[2],
             "retrieved_at": generated_at,
@@ -870,10 +938,19 @@ def build_online_references(generated_at: str) -> list[dict[str, str]]:
             "summary": "Karlgren/GSR list baseline for cluster membership cross-checking.",
         },
     ]
+    apply_reference_retrieved_at(
+        references,
+        generated_at=generated_at,
+        previous_retrieved_at_by_url=previous_retrieved_at_by_url,
+    )
+    return references
 
 
-def build_safe_pilot_research_overrides(generated_at: str) -> dict[frozenset[str], dict[str, Any]]:
-    return {
+def build_safe_pilot_research_overrides(
+    generated_at: str,
+    previous_retrieved_at_by_url: dict[str, str] | None = None,
+) -> dict[frozenset[str], dict[str, Any]]:
+    overrides = {
         frozenset(("04-26", "04-29")): {
             "recommended_final_status": "provisional-safe-pilot",
             "schuessler_placement_rationale": (
@@ -1362,6 +1439,12 @@ def build_safe_pilot_research_overrides(generated_at: str) -> dict[frozenset[str
             ],
         },
     }
+    apply_reference_retrieved_at(
+        overrides,
+        generated_at=generated_at,
+        previous_retrieved_at_by_url=previous_retrieved_at_by_url,
+    )
+    return overrides
 
 
 def build_open_questions(
@@ -1476,10 +1559,14 @@ def build_migration_dossiers(
     bs_catalog: dict[str, Any],
     local_bs_sources: list[dict[str, str]],
     generated_at: str,
+    previous_retrieved_at_by_url: dict[str, str] | None = None,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     component_by_id = {component["component_id"]: component for component in components}
     component_actions: dict[str, list[str]] = defaultdict(list)
-    safe_pilot_overrides = build_safe_pilot_research_overrides(generated_at)
+    safe_pilot_overrides = build_safe_pilot_research_overrides(
+        generated_at,
+        previous_retrieved_at_by_url=previous_retrieved_at_by_url,
+    )
     dossiers: list[dict[str, Any]] = []
     for group in sorted(
         proposal_groups,
@@ -1589,7 +1676,10 @@ def build_migration_dossiers(
             dominant_bases=dominant_bases,
             local_bs_sources=local_bs_sources,
         )
-        online_references = build_online_references(generated_at)
+        online_references = build_online_references(
+            generated_at,
+            previous_retrieved_at_by_url=previous_retrieved_at_by_url,
+        )
         open_questions = build_open_questions(
             group=group,
             component=component,
@@ -2327,6 +2417,7 @@ def main() -> int:
         summary_by_id=summary_by_id,
     )
     generated_at = datetime.now(timezone.utc).isoformat()
+    previous_retrieved_at_by_url = load_previous_retrieved_at_by_url(out_json)
     local_bs_sources = detect_local_baxter_sagart_sources()
     dossiers, dossier_summary = build_migration_dossiers(
         proposal_groups=proposal_groups,
@@ -2337,6 +2428,7 @@ def main() -> int:
         bs_catalog=bs_catalog,
         local_bs_sources=local_bs_sources,
         generated_at=generated_at,
+        previous_retrieved_at_by_url=previous_retrieved_at_by_url,
     )
 
     metadata = {
@@ -2358,6 +2450,11 @@ def main() -> int:
             "full palaeographic argumentation."
         ),
     }
+    apply_reference_retrieved_at(
+        metadata["external_references"],
+        generated_at=generated_at,
+        previous_retrieved_at_by_url=previous_retrieved_at_by_url,
+    )
     metadata["summary"] = summarize_crosswalk(groups, len(entry_summaries))
     metadata["dossier_summary"] = dossier_summary
 

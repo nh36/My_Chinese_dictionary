@@ -2,7 +2,7 @@
 
 - This is a non-invasive analytic layer. GSC IDs remain the stable reference organization.
 - All groups are draft proposals; no rendered entry movement is applied in this pass.
-- Generated at: 2026-07-02T21:11:26.919378+00:00
+- Generated at: 2026-07-03T09:12:22.139544+00:00
 - GSC series examined from curation packets: 1145
 
 ## Summary

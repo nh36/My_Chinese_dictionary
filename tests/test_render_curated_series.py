@@ -335,6 +335,24 @@ class RenderCuratedSeriesTests(unittest.TestCase):
             self.assertFalse(dossier.get("component_overlap_members"))
             self.assertNotIn("split-schussler-series", dossier.get("component_actions") or [])
 
+    def test_second_batch_shortlist_mergers_are_not_active_overrides(self) -> None:
+        entries = self.load_active_entries()
+        overrides = render_curated_series.load_baxter_sagart_rendering_overrides(
+            ROOT / "data/baxter_sagart/rendering_overrides.json"
+        )
+        plan = render_curated_series.build_baxter_sagart_rendering_plan(entries, overrides)
+        active = {
+            (merge["primary_gsc_id"], tuple(sorted(merge["secondary_gsc_ids"])))
+            for merge in plan["merges"]
+        }
+        second_batch_shortlist = {
+            ("13-71", ("16-36", "36-24")),
+            ("16-22", ("16-33",)),
+            ("16-27", ("19-22",)),
+            ("23-12", ("25-13",)),
+        }
+        self.assertTrue(active.isdisjoint(second_batch_shortlist))
+
     def test_render_document_applies_secondary_cross_reference_overlay(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             main_tex = Path(temp_dir) / "main.tex"
