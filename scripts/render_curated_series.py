@@ -1289,6 +1289,16 @@ COLUMN_GUARDRAIL_MACROS = [
     r"  \usebox{\pilotentrybox}\par",
     r"}",
     r"\makeatother",
+    r"% Baxter--Sagart grouping note: ragged-right, footnotesize, with vertical padding.",
+    r"\newcommand{\baxtersagartnote}[1]{%",
+    r"  \par\smallskip",
+    r"  \begingroup",
+    r"  \footnotesize\raggedright",
+    r"  \emergencystretch=2em",
+    r"  \noindent\textit{Baxter--Sagart grouping.} #1\par",
+    r"  \endgroup",
+    r"  \smallskip",
+    r"}",
 ]
 COLUMN_CONTEXT_PREFIXES = (
     r"\begin{multicols}",
@@ -2537,9 +2547,8 @@ def render_baxter_sagart_primary_grouping_block(
         lines.append(r"\begin{itemize}[noitemsep]")
         lines.extend(secondary_material_lines)
         lines.append(r"\end{itemize}")
-    lines.append(r"\smallskip")
     concluding_note = build_primary_concluding_note(primary_entry, secondary_entries, merge)
-    lines.append(rf"\noindent{{\small\textit{{Baxter--Sagart grouping.}} {concluding_note}}}")
+    lines.append(rf"\baxtersagartnote{{{concluding_note}}}")
     return "\n".join(lines)
 
 

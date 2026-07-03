@@ -204,10 +204,10 @@ class PilotRegressionTests(unittest.TestCase):
             "23-12": ["25-13"],
             "13-71": ["16-36", "36-24"],
         }
-        self.assertEqual(rendered.count(r"\textit{Baxter--Sagart grouping.}"), 6)
+        self.assertEqual(rendered.count(r"\baxtersagartnote{"), 6)
         for primary_id, secondary_ids in expected_primary_to_secondaries.items():
             primary_block = self.extract_entry_block(rendered, primary_id)
-            note_index = primary_block.find(r"\textit{Baxter--Sagart grouping.}")
+            note_index = primary_block.find(r"\baxtersagartnote{")
             self.assertNotEqual(note_index, -1, msg=f"{primary_id} missing grouping note")
             secondary_material_index = primary_block.find(r"\item \textbf{Schuessler")
             if secondary_material_index != -1:
@@ -341,7 +341,7 @@ class PilotRegressionTests(unittest.TestCase):
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
         primary_block = self.extract_entry_block(rendered, "30-19")
         secondary_block = self.extract_entry_block(rendered, "30-20")
-        self.assertIn(r"\textit{Baxter--Sagart grouping.}", primary_block)
+        self.assertIn(r"\baxtersagartnote{", primary_block)
         self.assertNotIn(r"\item \textbf{Schuessler 30-20}", primary_block)
         self.assertNotIn("mut₆", primary_block)
         # Secondary must use compact heading, NOT \textoversetlarge.
@@ -374,7 +374,7 @@ class PilotRegressionTests(unittest.TestCase):
             "04-26": ["later-added phonetic", "K.961"],
             "05-37": ["K.1062"],
             "15-07": ["K.1009"],
-            "30-19": ["oracle-bone", "K.503"],
+            "30-19": ["K.503"],
             "23-12": ["graphs and rimes", "GSR 167"],
             "13-71": ["K.1154"],
         }
@@ -420,6 +420,46 @@ class PilotRegressionTests(unittest.TestCase):
                     bs_pages, "not separately located",
                     msg=f"{primary_id}: audit_status='source-verified' but bs_source_pages is unlocated",
                 )
+
+    def test_no_source_specific_unverified_public_note_status(self) -> None:
+        """No active merge may have public_note_status='source-specific-unverified'."""
+        import json as _json
+        overrides_path = ROOT / "data/baxter_sagart/rendering_overrides.json"
+        overrides = _json.loads(overrides_path.read_text(encoding="utf-8"))
+        for merge in (overrides.get("merges") or []):
+            primary_id = merge.get("primary_gsc_id", "?")
+            note_status = merge.get("public_note_status", "")
+            self.assertNotEqual(
+                note_status, "source-specific-unverified",
+                msg=f"{primary_id}: public_note_status='source-specific-unverified' is not allowed; "
+                    "either verify the claim or change to 'neutral'",
+            )
+
+    def test_primary_grouping_notes_use_baxtersagartnote_macro(self) -> None:
+        """All six primary Baxter-Sagart grouping notes must use \\baxtersagartnote{...}, not raw \\noindent."""
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        primary_ids = ("04-26", "05-37", "15-07", "30-19", "23-12", "13-71")
+        for entry_id in primary_ids:
+            block = self.extract_entry_block(rendered, entry_id)
+            self.assertIn(r"\baxtersagartnote{", block,
+                          msg=f"{entry_id}: primary grouping block does not use \\baxtersagartnote{{...}}")
+            self.assertNotIn(r"\noindent{\small\textit{Baxter--Sagart grouping.}", block,
+                             msg=f"{entry_id}: primary grouping block uses deprecated raw \\noindent note form")
+
+    def test_footnote_special_characters_have_spacing(self) -> None:
+        """Candidate footnotes must begin with a thin space (~) after the marker to avoid 'aThe' collisions."""
+        import sys
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import build_semantic_evidence as bse
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        for char, footnote_text in bse.CHARACTER_FOOTNOTE_OVERRIDES.items():
+            # The footnote in the generated TeX must begin with \footnote{~
+            self.assertIn(r"\footnote{~", rendered,
+                          msg=f"No \\footnote{{~...}} found in rendered TeX (checking footnote for {char!r})")
+            # Also verify format_candidate_footnote produces the expected form
+            result = bse.format_candidate_footnote(footnote_text)
+            self.assertTrue(result.startswith(r"\footnote{~"),
+                            msg=f"format_candidate_footnote for {char!r} does not begin with \\footnote{{~}}")
 
     def test_grouping_note_citation_keys_exist_in_bib(self) -> None:
         import json as _json

@@ -336,7 +336,14 @@ CHARACTER_FOOTNOTE_OVERRIDES = {
 }
 
 
-def dedupe_preserve(values: list[str]) -> list[str]:
+def format_candidate_footnote(footnote_text: str) -> str:
+    """Wrap a candidate footnote with a thin non-breaking space after the marker.
+
+    Without this, PDF output shows the footnote marker immediately adjacent to the
+    first word (e.g. ``aThe suffix'') rather than separated (``a The suffix'').
+    The ``~'' inserts a non-breaking space after the superscript marker.
+    """
+    return rf"\footnote{{~{footnote_text}}}"
     seen: set[str] = set()
     result: list[str] = []
     for value in values:
@@ -1880,7 +1887,7 @@ def synthesize_render_latex(candidate: dict[str, Any]) -> str | None:
     transliteration_lines = transliteration_latex.splitlines()
     footnote_latex = CHARACTER_FOOTNOTE_OVERRIDES.get(candidate["character"])
     if footnote_latex and transliteration_lines:
-        transliteration_lines[0] += rf"\footnote{{{footnote_latex}}}"
+        transliteration_lines[0] += format_candidate_footnote(footnote_latex)
     lines.extend(transliteration_lines)
     for index, mc_form in enumerate(mc_forms):
         suffix = ""

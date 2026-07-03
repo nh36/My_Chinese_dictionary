@@ -412,9 +412,10 @@ class RenderCuratedSeriesTests(unittest.TestCase):
             )
             primary_block = evaluate_pilot_render.extract_entry_block(doc, "04-26") or ""
             secondary_block = evaluate_pilot_render.extract_entry_block(doc, "04-29") or ""
-            self.assertIn(r"\textit{Baxter--Sagart grouping.}", primary_block)
+            self.assertIn(r"\baxtersagartnote{", primary_block)
             self.assertIn("the material is treated together under 04-26", primary_block)
             self.assertIn("Schuessler 04-29 is retained as a cross-reference", primary_block)
+            self.assertNotIn(r"\noindent{\small\textit{Baxter--Sagart grouping.}", primary_block)
             self.assertNotIn(r"\textbf{Schuessler 04-29}", primary_block)
             self.assertNotIn(r"{\large{ty₈}},", primary_block)
             self.assertNotIn(r"\begin{itemize}[noitemsep]", primary_block)
