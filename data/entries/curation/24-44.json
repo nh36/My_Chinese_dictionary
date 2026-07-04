@@ -212,8 +212,8 @@
       },
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
-      "transliteration_latex": "{\\large{\\textsuperscript{carn·}s\\textoverset{a}{a}n₂}},",
-      "render_latex": "散\t%san4 / san3 / sàn / sǎn\n{\\large{\\textsuperscript{carn·}s\\textoverset{a}{a}n₂}},\n\\textit{sanH};\t%0156a\n\\textit{sanX};",
+      "transliteration_latex": "{\\large{\\textsuperscript{carn·}san₃}},",
+      "render_latex": "散\t%san4 / san3 / sàn / sǎn\n{\\large{\\textsuperscript{carn·}san₃}},\n\\textit{sanH};\t%0156a\n\\textit{sanX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "肉",
         "phonetic_component": "𢽳",
@@ -389,8 +389,8 @@
       },
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
-      "transliteration_latex": "{\\large{s\\textoverset{a}{a}n₂}},",
-      "render_latex": "潸\t%shan1\n{\\large{s\\textoverset{a}{a}n₂}},\n\\textit{ṣaen};\t%0156c\n\\textit{ṣaenX};\n\\textit{ṣean};",
+      "transliteration_latex": "{\\large{san₃}},",
+      "render_latex": "潸\t%shan1\n{\\large{san₃}},\n\\textit{ṣaen};\t%0156c\n\\textit{ṣaenX};\n\\textit{ṣean};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -498,8 +498,8 @@
         "source": "packet_family_ids",
         "semantic_component": "雨"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{pluv˸}s\\textoverset{a}{a}n₂}},",
-      "render_latex": "霰\t%xian4 / xiàn\n{\\large{\\textsuperscript{pluv˸}s\\textoverset{a}{a}n₂}},\n\\textit{senH};\t%0156d",
+      "transliteration_latex": "{\\large{\\textsuperscript{pluv˸}san₃}},",
+      "render_latex": "霰\t%xian4 / xiàn\n{\\large{\\textsuperscript{pluv˸}san₃}},\n\\textit{senH};\t%0156d",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -799,37 +799,9 @@
       "head_graph_oc_shengfu",
       "phonetic_component_series_root"
     ],
-    "display_root": "s\\textoverset{a}{a}n₂",
-    "division_class": "a",
-    "division_note": "all extracted forms lack an i-medial after the onset",
-    "mark_required": true,
-    "mc_forms": [
-      "sanH",
-      "sanX",
-      "senH"
-    ],
-    "form_analyses": [
-      {
-        "form": "sanH",
-        "normalized": "san",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "sanX",
-        "normalized": "san",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "senH",
-        "normalized": "sen",
-        "class": "a",
-        "reason": "no_i_medial"
-      }
-    ],
-    "base_root": "s\\textoverset{a}{a}n",
-    "ordinal": 2,
+    "base_root": "san",
+    "ordinal": 3,
+    "display_root": "san₃",
     "numbering_source": "document_order_occurrence"
   }
 }

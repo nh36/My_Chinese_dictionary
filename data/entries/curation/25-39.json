@@ -254,8 +254,8 @@
         "source": "self_phonetic_base",
         "semantic_component": null
       },
-      "transliteration_latex": "{\\large{s\\textoverset{b}{o}n}},",
-      "render_latex": "雋\t%juan4\n{\\large{s\\textoverset{b}{o}n}},\n\\textit{dziwenX};\t%0235a",
+      "transliteration_latex": "{\\large{son₂}},",
+      "render_latex": "雋\t%juan4\n{\\large{son₂}},\n\\textit{dziwenX};\t%0235a",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -430,8 +430,8 @@
         "source": "ids_top_level",
         "semantic_component": "月"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{luna·}s\\textoverset{b}{o}n}},",
-      "render_latex": "臇\t%juan3\n{\\large{\\textsuperscript{luna·}s\\textoverset{b}{o}n}},\n\\textit{tsiwenX};\t%0235b",
+      "transliteration_latex": "{\\large{\\textsuperscript{luna·}son₂}},",
+      "render_latex": "臇\t%juan3\n{\\large{\\textsuperscript{luna·}son₂}},\n\\textit{tsiwenX};\t%0235b",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -551,8 +551,8 @@
         "source": "ids_top_level",
         "semantic_component": "金"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{met·}s\\textoverset{b}{o}n}},",
-      "render_latex": "鐫\t%juan1\n{\\large{\\textsuperscript{met·}s\\textoverset{b}{o}n}},\n\\textit{tsiwen};\t%0235c",
+      "transliteration_latex": "{\\large{\\textsuperscript{met·}son₂}},",
+      "render_latex": "鐫\t%juan1\n{\\large{\\textsuperscript{met·}son₂}},\n\\textit{tsiwen};\t%0235c",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -633,8 +633,8 @@
         "source": "packet_family_ids",
         "semantic_component": "人"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{hom·}s\\textoverset{b}{o}n}},",
-      "render_latex": "儁\t%jun4\n{\\large{\\textsuperscript{hom·}s\\textoverset{b}{o}n}},\n\\textit{tswinH};\t%0235d",
+      "transliteration_latex": "{\\large{\\textsuperscript{hom·}son₂}},",
+      "render_latex": "儁\t%jun4\n{\\large{\\textsuperscript{hom·}son₂}},\n\\textit{tswinH};\t%0235d",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -993,44 +993,9 @@
     "supporting_sources": [
       "head_graph_oc_shengfu"
     ],
-    "display_root": "s\\textoverset{b}{o}n",
-    "division_class": "b",
-    "division_note": "all extracted forms show an i-medial or a dedicated palatal onset",
-    "mark_required": true,
-    "mc_forms": [
-      "dziwenX",
-      "tsiwenX",
-      "tsiwen",
-      "tswinH"
-    ],
-    "form_analyses": [
-      {
-        "form": "dziwenX",
-        "normalized": "dziwen",
-        "class": "b",
-        "reason": "explicit_i_medial"
-      },
-      {
-        "form": "tsiwenX",
-        "normalized": "tsiwen",
-        "class": "b",
-        "reason": "explicit_i_medial"
-      },
-      {
-        "form": "tsiwen",
-        "normalized": "tsiwen",
-        "class": "b",
-        "reason": "explicit_i_medial"
-      },
-      {
-        "form": "tswinH",
-        "normalized": "tswin",
-        "class": "b",
-        "reason": "explicit_i_medial"
-      }
-    ],
-    "base_root": "s\\textoverset{b}{o}n",
-    "ordinal": 1,
+    "base_root": "son",
+    "ordinal": 2,
+    "display_root": "son₂",
     "numbering_source": "document_order_occurrence"
   }
 }

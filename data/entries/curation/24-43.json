@@ -185,8 +185,8 @@
         "source": "ids_top_level",
         "semantic_component": "尸"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{cadaver·}san}},",
-      "render_latex": "孱\t%chan2\n{\\large{\\textsuperscript{cadaver·}san}},\n\\textit{dẓean};\t%0208a\n\\textit{dẓien};",
+      "transliteration_latex": "{\\large{\\textsuperscript{cadaver·}san₂}},",
+      "render_latex": "孱\t%chan2\n{\\large{\\textsuperscript{cadaver·}san₂}},\n\\textit{dẓean};\t%0208a\n\\textit{dẓien};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
       "resolved_node_root": {
@@ -364,8 +364,8 @@
         "source": "ids_top_level",
         "semantic_component": "水"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{aq·}san}},",
-      "render_latex": "潺\t%chan2\n{\\large{\\textsuperscript{aq·}san}},\n\\textit{dẓien};\t%0208b",
+      "transliteration_latex": "{\\large{\\textsuperscript{aq·}san₂}},",
+      "render_latex": "潺\t%chan2\n{\\large{\\textsuperscript{aq·}san₂}},\n\\textit{dẓien};\t%0208b",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -556,8 +556,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "人"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{hom·}san}},",
-      "render_latex": "僝\t%chan2\n{\\large{\\textsuperscript{hom·}san}},\n\\textit{dẓeanX};\t%0208c\n\\textit{dẓiwenH};",
+      "transliteration_latex": "{\\large{\\textsuperscript{hom·}san₂}},",
+      "render_latex": "僝\t%chan2\n{\\large{\\textsuperscript{hom·}san₂}},\n\\textit{dẓeanX};\t%0208c\n\\textit{dẓiwenH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "人",
         "phonetic_component": "孱",
@@ -732,8 +732,8 @@
         "source": "ids_top_level",
         "semantic_component": "車"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{vehic·}san}},",
-      "render_latex": "轏\t%zhan4 / zhàn\n{\\large{\\textsuperscript{vehic·}san}},\n\\textit{dẓaenX};\t%0208e\n\\textit{dẓeanX};",
+      "transliteration_latex": "{\\large{\\textsuperscript{vehic·}san₂}},",
+      "render_latex": "轏\t%zhan4 / zhàn\n{\\large{\\textsuperscript{vehic·}san₂}},\n\\textit{dẓaenX};\t%0208e\n\\textit{dẓeanX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1083,51 +1083,9 @@
       "head_graph_oc_shengfu",
       "phonetic_component_series_root"
     ],
-    "display_root": "san",
-    "division_class": "mixed",
-    "division_note": "the extracted forms point to both type a and type b",
-    "mark_required": false,
-    "mc_forms": [
-      "dẓean",
-      "dẓien",
-      "dẓeanX",
-      "dẓiwenH",
-      "dẓaenX"
-    ],
-    "form_analyses": [
-      {
-        "form": "dẓean",
-        "normalized": "dẓean",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "dẓien",
-        "normalized": "dẓien",
-        "class": "b",
-        "reason": "explicit_i_medial"
-      },
-      {
-        "form": "dẓeanX",
-        "normalized": "dẓean",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "dẓiwenH",
-        "normalized": "dẓiwen",
-        "class": "b",
-        "reason": "explicit_i_medial"
-      },
-      {
-        "form": "dẓaenX",
-        "normalized": "dẓaen",
-        "class": "a",
-        "reason": "no_i_medial"
-      }
-    ],
     "base_root": "san",
-    "ordinal": 1,
+    "ordinal": 2,
+    "display_root": "san₂",
     "numbering_source": "document_order_occurrence"
   }
 }

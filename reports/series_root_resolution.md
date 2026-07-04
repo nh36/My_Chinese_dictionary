@@ -238,7 +238,7 @@
 | `06-18` | 能→ny [*nˤə] (0885a) | `ny` | `head_graph_oc_bs` |
 | `06-19` | 曾→tsyṅ [*dzˤəŋ {*[dz]ˤəŋ}] (0884a) | `tsyṅ` | `head_graph_oc_bs` |
 | `06-20` | 朋→pyṅ [*bˤəŋ {*[b]ˤəŋ}] (0886a) | `pyṅ` | `head_graph_oc_bs` |
-| `06-21` | 冫→  *pyṅ [*p.rəŋ (dial. > *prəŋ)] (0899a) | `  *pyṅ` | `head_graph_oc_bs` |
+| `06-21` | 冫→pyṅ [*p.rəŋ (dial. > *prəŋ)] (0899a) | `pyṅ` | `head_graph_oc_bs` |
 | `06-22` | 凭→pyṅ [*bʳɯŋ] (None) | `pyṅ` | `head_graph_oc_shengfu` |
 | `06-23` | 夢→myṅ [*C.məŋ-s] (0902a) | `myṅ` | `head_graph_oc_bs` |
 | `06-24` | 蠅→ryṅ [*m.rəŋ] (0892a) | `ryṅ` | `head_graph_oc_bs` |
@@ -323,7 +323,7 @@
 | `09-29` | 并→peṅ [*peŋ] (None) | `peṅ` | `head_graph_oc_shengfu` |
 | `09-30` | 冥→meṅ [*mˤeŋ] (0841a) | `meṅ` | `head_graph_oc_bs` |
 | `09-31` | 名→meṅ [*C.meŋ] (0826a) | `meṅ` | `head_graph_oc_bs` |
-| `09-32` | 命→  *meṅ [*mə-riŋ-s (dial. > *mreŋ-s)] (0762a) | `  *meṅ` | `head_graph_oc_bs` |
+| `09-32` | 命→meṅ [*mə-riŋ-s (dial. > *mreŋ-s)] (0762a) | `meṅ` | `head_graph_oc_bs` |
 | `09-33` | 鳴→reṅ [*m.reŋ] (0827a) | `reṅ` | `head_graph_oc_bs` |
 | `10-14` | 𧱓→to [*to̠s] (None); 𧱓→tok [*tʰrok] (None) | `to` | `head_graph_shengfu_head` |
 | `10-15` | 斲→tok [*Cə.tˤrok] (1235b); 斲→rok [*rto̠ɡ] (None); 鬭→to [*to̠s] (None) | `` | `` |
@@ -339,7 +339,7 @@
 | `10-34` | 奏→tso [*tsˤo-s {*tsˤo(ʔ)-s}] (1229a) | `tso` | `head_graph_oc_bs` |
 | `10-35` | 取→tso [*tsʰoʔ-s] (0131a); 最→tsot [*tsˤot-s {*[ts]ˤot-s}] (0325a) | `tso` | `merged_packet_primary_head` |
 | `10-36` | 芻→tso [*tsʰro {*[tsʰ]ro}] (0132a) | `tso` | `head_graph_oc_bs` |
-| `10-37` | 叜→  *su [*s.ruʔ (dial. > *sruʔ > srjuwX > sruwX > suwX)] (None); 叟→su [*sɡˡu̠ʔ] (None) | `  *su` | `head_graph_supported_root` |
+| `10-37` | 叜→su [*s.ruʔ (dial. > *sruʔ > srjuwX > sruwX > suwX)] (None) | `su` | `same_character_series_root` |
 | `10-38` | 裒→pu [*bu̠] (None) | `pu` | `head_graph_oc_shengfu` |
 | `10-39` | 付→po [*pos] (None) | `po` | `head_graph_oc_shengfu` |
 | `10-40` | 鳧→po [*bo] (None) | `po` | `head_graph_oc_shengfu` |
@@ -1122,7 +1122,7 @@
 | `38-16` | 覃→rom [*N.rˤom {*N.rˤ[o]m}] (0646a); 覃→ram [*N-r[a]mʔ] (0646a) | `lim` | `packet_bs_majority` |
 | `38-17` | 尋→sym [*sə-ləm {*sə-l[ə]m} (< *-um ?)] (0662a) | `sym` | `head_graph_oc_bs` |
 | `38-18` | 林→rym [*k.rəm {*k.r[ə]m}] (0655a) | `rym` | `head_graph_oc_bs` |
-| `38-19` | 稟→rim [*p.rimʔ] (0668a); 稟→  *pim [*p.rimʔ (dial. > *primʔ)] (0668a) | `  *pim` | `head_graph_supported_root` |
+| `38-19` | 稟→rim [*p.rimʔ] (0668a); 稟→pim [*p.rimʔ (dial. > *primʔ)] (0668a) | `pim` | `head_graph_supported_root` |
 | `38-20` | 品→pum [*pʰkʳumʔ] (None) | `pum` | `head_graph_oc_shengfu` |
 | `38-21` | 貪→rym [*r̥ˤəm {*r̥ˤ[ə]m}] (0645a) | `rym` | `head_graph_oc_bs` |
 | `38-22` | 男→nym [*nˤəm {*nˤ[ə]m}] (0649a) | `nym` | `head_graph_oc_bs` |

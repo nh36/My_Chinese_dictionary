@@ -1295,7 +1295,7 @@ COLUMN_GUARDRAIL_MACROS = [
     r"  \begingroup",
     r"  \footnotesize\raggedright",
     r"  \emergencystretch=2em",
-    r"  \noindent\textit{Baxter--Sagart grouping.} #1\par",
+    r"  \noindent#1\par",
     r"  \endgroup",
     r"  \smallskip",
     r"}",
@@ -1350,17 +1350,21 @@ def load_baxter_sagart_rendering_overrides(path: Path) -> dict[str, Any]:
 
 def entry_display_root(entry: dict[str, Any]) -> str:
     resolved_root_data = entry.get("resolved_series_root") or {}
-    return str(resolved_root_data.get("display_root") or resolved_root_data.get("root") or "")
+    root = resolved_root_data.get("display_root") or resolved_root_data.get("root") or ""
+    return resolve_series_roots.sanitize_public_root(str(root)) or ""
 
 
 def normalize_root_for_render_policy(root: str) -> str:
-    return re.sub(r"[₀₁₂₃₄₅₆₇₈₉]+$", "", root or "")
+    cleaned = resolve_series_roots.sanitize_public_root(root) or ""
+    return re.sub(r"[₀₁₂₃₄₅₆₇₈₉]+$", "", cleaned)
 
 
 def resolve_entry_heading_character(entry: dict[str, Any]) -> str:
     if entry.get("packet_kind") == "missing_series":
         head_character, head_candidate = resolve_missing_series_head(entry)
-        return render_missing_series_heading_character(head_character, head_candidate)
+        resolved = entry.get("resolved_series_root") or {}
+        display_head_character = resolved.get("display_head_graph") or head_character
+        return render_missing_series_heading_character(display_head_character, head_candidate)
     tex_entry = entry.get("tex_entry") or {}
     head = (tex_entry.get("head") or {}).get("raw")
     if isinstance(head, str) and head.strip():
@@ -2412,9 +2416,10 @@ def render_missing_series_heading_character(
 
 def render_missing_series_entry(entry: dict[str, Any]) -> str:
     head_character, head_candidate = resolve_missing_series_head(entry)
-    heading_character = render_missing_series_heading_character(head_character, head_candidate)
     resolved_root_data = entry.get("resolved_series_root") or {}
-    resolved_root = resolved_root_data.get("display_root") or resolved_root_data.get("root")
+    display_head_character = resolved_root_data.get("display_head_graph") or head_character
+    heading_character = render_missing_series_heading_character(display_head_character, head_candidate)
+    resolved_root = entry_display_root(entry)
     body_lines = [
         rf"\gsctarget{{{entry['id']}}}",
         f"\\paragraph{{\\textoversetlarge{{{entry['id']}}}{{\\huge{{{heading_character}}}}}}}",

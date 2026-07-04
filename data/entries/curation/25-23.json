@@ -296,8 +296,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "殳"
       },
-      "transliteration_latex": "{\\large{t\\textoverset{a}{o}n\\textsuperscript{·hast}}},",
-      "render_latex": "段\t%duan4 / duàn\n{\\large{t\\textoverset{a}{o}n\\textsuperscript{·hast}}},\n\\textit{dwanH};\t%0172a\n\\textit{thwanH};\n\\textit{twanH};",
+      "transliteration_latex": "{\\large{ton₃\\textsuperscript{·hast}}},",
+      "render_latex": "段\t%duan4 / duàn\n{\\large{ton₃\\textsuperscript{·hast}}},\n\\textit{dwanH};\t%0172a\n\\textit{thwanH};\n\\textit{twanH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "殳",
         "phonetic_component": "厂",
@@ -533,8 +533,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "金"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{met·}t\\textoverset{a}{o}n}},",
-      "render_latex": "鍛\t%duan4\n{\\large{\\textsuperscript{met·}t\\textoverset{a}{o}n}},\n\\textit{twanH};\t%0172c",
+      "transliteration_latex": "{\\large{\\textsuperscript{met·}ton₃}},",
+      "render_latex": "鍛\t%duan4\n{\\large{\\textsuperscript{met·}ton₃}},\n\\textit{twanH};\t%0172c",
       "wiktionary_semantic_validation": {
         "semantic_component": "金",
         "phonetic_component": "段",
@@ -682,8 +682,8 @@
         "source": "ids_top_level",
         "semantic_component": "月"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{luna·}t\\textoverset{a}{o}n}},",
-      "render_latex": "腶\t%duan4\n{\\large{\\textsuperscript{luna·}t\\textoverset{a}{o}n}},\n\\textit{twanH};\t%0172d",
+      "transliteration_latex": "{\\large{\\textsuperscript{luna·}ton₃}},",
+      "render_latex": "腶\t%duan4\n{\\large{\\textsuperscript{luna·}ton₃}},\n\\textit{twanH};\t%0172d",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1008,37 +1008,9 @@
       "head_graph_oc_bs",
       "head_graph_oc_shengfu"
     ],
-    "display_root": "t\\textoverset{a}{o}n",
-    "division_class": "a",
-    "division_note": "all extracted forms lack an i-medial after the onset",
-    "mark_required": true,
-    "mc_forms": [
-      "dwanH",
-      "thwanH",
-      "twanH"
-    ],
-    "form_analyses": [
-      {
-        "form": "dwanH",
-        "normalized": "dwan",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "thwanH",
-        "normalized": "thwan",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "twanH",
-        "normalized": "twan",
-        "class": "a",
-        "reason": "no_i_medial"
-      }
-    ],
-    "base_root": "t\\textoverset{a}{o}n",
-    "ordinal": 1,
+    "base_root": "ton",
+    "ordinal": 3,
+    "display_root": "ton₃",
     "numbering_source": "document_order_occurrence"
   }
 }

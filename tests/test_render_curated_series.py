@@ -417,7 +417,7 @@ class RenderCuratedSeriesTests(unittest.TestCase):
             self.assertIn("04-26", primary_block)
             self.assertIn("04-29", primary_block)
             self.assertIn("retained as a cross-reference", primary_block.lower())
-            self.assertNotIn(r"\noindent{\small\textit{Baxter--Sagart grouping.}", primary_block)
+            self.assertNotIn(r"\textit{Baxter--Sagart grouping.}", primary_block)
             self.assertNotIn(r"\textbf{Schuessler 04-29}", primary_block)
             self.assertNotIn(r"{\large{ty₈}},", primary_block)
             self.assertNotIn(r"\begin{itemize}[noitemsep]", primary_block)

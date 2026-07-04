@@ -1,17 +1,17 @@
 # Pilot render readiness
 
 - Overall status: **ready**
-- Curated packet count: 820
-- Proposed additions under review: 5648
+- Curated packet count: 1145
+- Proposed additions under review: 6473
 
 | Check | Ready | Total |
 | --- | ---: | ---: |
-| Semantic assignment present | 5648 | 5648 |
-| Semantic placement present | 5648 | 5648 |
-| Transliteration LaTeX present | 5648 | 5648 |
-| Candidate render LaTeX present | 5648 | 5648 |
-| Relation `:` kept out of baseline text | 5648 | 5648 |
-| Generated subseries heads rendered with `=` root lines | 376 | 376 |
+| Semantic assignment present | 6473 | 6473 |
+| Semantic placement present | 6473 | 6473 |
+| Transliteration LaTeX present | 6473 | 6473 |
+| Candidate render LaTeX present | 6473 | 6473 |
+| Relation `:` kept out of baseline text | 6473 | 6473 |
+| Generated subseries heads rendered with `=` root lines | 413 | 413 |
 
 ## Render markers
 

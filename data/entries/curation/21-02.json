@@ -488,8 +488,8 @@
         "source": "self_phonetic_base",
         "semantic_component": null
       },
-      "transliteration_latex": "{\\large{k\\textoverset{a}{a}t₂}},",
-      "render_latex": "害\t%hai4 / he2 / hài\n{\\large{k\\textoverset{a}{a}t₂}},\n\\textit{hayH};\t%0314a\n\\textit{hat};",
+      "transliteration_latex": "{\\large{kat₄}},",
+      "render_latex": "害\t%hai4 / he2 / hài\n{\\large{kat₄}},\n\\textit{hayH};\t%0314a\n\\textit{hat};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -674,8 +674,8 @@
         "source": "ids_top_level",
         "semantic_component": "牛"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{bos·}k\\textoverset{a}{a}t₂}},",
-      "render_latex": "犗\t%jie4 / jiè\n{\\large{\\textsuperscript{bos·}k\\textoverset{a}{a}t₂}},\n\\textit{kaeyH};\t%0314c",
+      "transliteration_latex": "{\\large{\\textsuperscript{bos·}kat₄}},",
+      "render_latex": "犗\t%jie4 / jiè\n{\\large{\\textsuperscript{bos·}kat₄}},\n\\textit{kaeyH};\t%0314c",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -841,8 +841,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "刀"
       },
-      "transliteration_latex": "{\\large{k\\textoverset{a}{a}t₂\\textsuperscript{·cult}}},",
-      "render_latex": "割\t%ge1 / gē\n{\\large{k\\textoverset{a}{a}t₂\\textsuperscript{·cult}}},\n\\textit{kat};\t%0314d",
+      "transliteration_latex": "{\\large{kat₄\\textsuperscript{·cult}}},",
+      "render_latex": "割\t%ge1 / gē\n{\\large{kat₄\\textsuperscript{·cult}}},\n\\textit{kat};\t%0314d",
       "wiktionary_semantic_validation": {
         "semantic_component": "刀",
         "phonetic_component": "害",
@@ -1055,8 +1055,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "車"
       },
-      "transliteration_latex": "{\\large{k\\textoverset{a}{a}t₂\\textsuperscript{·vehic}}},",
-      "render_latex": "轄\t%xia2 / xiá\n{\\large{k\\textoverset{a}{a}t₂\\textsuperscript{·vehic}}},\n\\textit{ḫaet};\t%0314f",
+      "transliteration_latex": "{\\large{kat₄\\textsuperscript{·vehic}}},",
+      "render_latex": "轄\t%xia2 / xiá\n{\\large{kat₄\\textsuperscript{·vehic}}},\n\\textit{ḫaet};\t%0314f",
       "wiktionary_semantic_validation": {
         "semantic_component": "車",
         "phonetic_component": "害",
@@ -1190,8 +1190,8 @@
         "source": "ids_component_literal_fallback",
         "semantic_component": "谷"
       },
-      "transliteration_latex": "{\\large{k\\textoverset{a}{a}t₂\\textsuperscript{·vall}}},",
-      "render_latex": "豁\t%huo4\n{\\large{k\\textoverset{a}{a}t₂\\textsuperscript{·vall}}},\n\\textit{hwat};\t%0314g",
+      "transliteration_latex": "{\\large{kat₄\\textsuperscript{·vall}}},",
+      "render_latex": "豁\t%huo4\n{\\large{kat₄\\textsuperscript{·vall}}},\n\\textit{hwat};\t%0314g",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1875,58 +1875,9 @@
     "supporting_sources": [
       "head_graph_oc_bs"
     ],
-    "display_root": "k\\textoverset{a}{a}t₂",
-    "division_class": "a",
-    "division_note": "all extracted forms lack an i-medial after the onset",
-    "mark_required": true,
-    "mc_forms": [
-      "hayH",
-      "hat",
-      "kaeyH",
-      "kat",
-      "ḫaet",
-      "hwat"
-    ],
-    "form_analyses": [
-      {
-        "form": "hayH",
-        "normalized": "hay",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "hat",
-        "normalized": "hat",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "kaeyH",
-        "normalized": "kaey",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "kat",
-        "normalized": "kat",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "ḫaet",
-        "normalized": "ḫaet",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "hwat",
-        "normalized": "hwat",
-        "class": "a",
-        "reason": "no_i_medial"
-      }
-    ],
-    "base_root": "k\\textoverset{a}{a}t",
-    "ordinal": 2,
+    "base_root": "kat",
+    "ordinal": 4,
+    "display_root": "kat₄",
     "numbering_source": "document_order_occurrence"
   }
 }

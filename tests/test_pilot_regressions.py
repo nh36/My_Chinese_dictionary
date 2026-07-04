@@ -156,6 +156,9 @@ class PilotRegressionTests(unittest.TestCase):
                 self.assertGreaterEqual(len(lines), 2, msg=f"{character} render block is unexpectedly short")
                 self.assertNotIn(r"\footnote{", lines[0], msg=f"{character} footnote is still attached to the character line")
                 self.assertIn(r"\footnote{", lines[1], msg=f"{character} footnote is not attached to the first transliteration line")
+                if character == "𣬔":
+                    self.assertIn("phonetic element", render_latex)
+                    self.assertNotIn("phonetic line", render_latex)
         self.assertEqual(sorted(seen), sorted(build_semantic_evidence.CHARACTER_FOOTNOTE_OVERRIDES))
 
     def test_generated_sample_retains_semantic_superscripts_without_visible_mc_warning(self) -> None:
@@ -164,6 +167,9 @@ class PilotRegressionTests(unittest.TestCase):
         self.assertIn(r"{\large{\textsuperscript{oryz·}ka}},", rendered)
         self.assertIn(r"{\large{kym}},", rendered)
         self.assertIn(r"{\large{\textsuperscript{lepus˸}ry₇}},", rendered)
+        block_0452 = self.extract_entry_block(rendered, "04-52")
+        self.assertIn("phonetic element", block_0452)
+        self.assertNotIn("phonetic line", block_0452)
         self.assertNotIn(r"\textsuperscript{𭯍˸}", rendered)
         self.assertNotIn("ŋrrar", rendered)
         self.assertRegex(
@@ -205,6 +211,7 @@ class PilotRegressionTests(unittest.TestCase):
             "13-71": ["16-36", "36-24"],
         }
         self.assertEqual(rendered.count(r"\baxtersagartnote{"), 6)
+        self.assertNotIn(r"\textit{Baxter--Sagart grouping.}", rendered)
         for primary_id, secondary_ids in expected_primary_to_secondaries.items():
             primary_block = self.extract_entry_block(rendered, primary_id)
             note_index = primary_block.find(r"\baxtersagartnote{")
@@ -218,6 +225,23 @@ class PilotRegressionTests(unittest.TestCase):
             self.assertIn(rf"\gsclink{{{primary_id}}}", primary_block)
             for secondary_id in secondary_ids:
                 self.assertIn(rf"\gsclink{{{secondary_id}}}", primary_block)
+
+    def test_06_21_uses_unabbreviated_head_graph_in_rendered_block(self) -> None:
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        entry = json.loads((ROOT / "data/entries/curation/06-21.json").read_text(encoding="utf-8"))
+        resolved = entry.get("resolved_series_root") or {}
+        block = self.extract_entry_block(rendered, "06-21")
+        self.assertIn(r"\huge{仌}", block)
+        self.assertNotIn(r"\huge{冫}", block)
+        self.assertNotIn("冫 *pyṅ", block)
+        self.assertNotIn(r"{\large{*pyṅ}}", block)
+        self.assertNotIn("  *pyṅ", block)
+        self.assertNotIn("*pyṅ", block)
+        self.assertIn("pyṅ", block)
+        self.assertEqual(resolved.get("source_head_graph"), "冫")
+        self.assertEqual(resolved.get("display_head_graph"), "仌")
+        self.assertTrue(any(row.get("character") == "冫" for row in entry["proposed_additions"][0].get("bs_gsr_rows", [])))
+        self.assertTrue(any(row.get("character") == "冫" for row in entry["proposed_additions"][0].get("mand2mc_rows", [])))
 
     def test_secondary_entries_render_as_cross_references_not_full_duplicates(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
@@ -485,7 +509,7 @@ class PilotRegressionTests(unittest.TestCase):
             block = self.extract_entry_block(rendered, entry_id)
             self.assertIn(r"\baxtersagartnote{", block,
                           msg=f"{entry_id}: primary grouping block does not use \\baxtersagartnote{{...}}")
-            self.assertNotIn(r"\noindent{\small\textit{Baxter--Sagart grouping.}", block,
+            self.assertNotIn(r"\textit{Baxter--Sagart grouping.}", block,
                              msg=f"{entry_id}: primary grouping block uses deprecated raw \\noindent note form")
 
     def test_footnote_special_characters_have_spacing(self) -> None:

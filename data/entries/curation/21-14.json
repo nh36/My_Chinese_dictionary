@@ -102,8 +102,8 @@
       },
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
-      "transliteration_latex": "{\\large{l\\textoverset{a}{a}t₂}},",
-      "render_latex": "𦍒\t%ta4 / tà\n{\\large{l\\textoverset{a}{a}t₂}},\n\\textit{that};\t%0271a",
+      "transliteration_latex": "{\\large{lat₄}},",
+      "render_latex": "𦍒\t%ta4 / tà\n{\\large{lat₄}},\n\\textit{that};\t%0271a",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -308,8 +308,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "辵"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{amb·}l\\textoverset{a}{a}t₂}},",
-      "render_latex": "達\t%da2 / ta4 / dá\n{\\large{\\textsuperscript{amb·}l\\textoverset{a}{a}t₂}},\n\\textit{dat};\t%0271b\n\\textit{that};",
+      "transliteration_latex": "{\\large{\\textsuperscript{amb·}lat₄}},",
+      "render_latex": "達\t%da2 / ta4 / dá\n{\\large{\\textsuperscript{amb·}lat₄}},\n\\textit{dat};\t%0271b\n\\textit{that};",
       "wiktionary_semantic_validation": {
         "semantic_component": "辵",
         "phonetic_component": "羍",
@@ -352,7 +352,7 @@
         "bs_node_roots": [
           "lat"
         ],
-        "display_root": "l\\textoverset{a}{a}t₃",
+        "display_root": "l\\textoverset{a}{a}t₂",
         "division_class": "a",
         "division_note": "all extracted forms lack an i-medial after the onset",
         "mark_required": true,
@@ -375,7 +375,7 @@
           }
         ],
         "base_root": "l\\textoverset{a}{a}t",
-        "ordinal": 3,
+        "ordinal": 2,
         "numbering_source": "document_order_occurrence"
       }
     },
@@ -460,8 +460,8 @@
         "source": "packet_family_ids",
         "semantic_component": "手"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{man·}l\\textoverset{a}{a}t₃}},",
-      "render_latex": "撻\t%ta4\n{\\large{\\textsuperscript{man·}l\\textoverset{a}{a}t₃}},\n\\textit{that};\t%0271d",
+      "transliteration_latex": "{\\large{\\textsuperscript{man·}l\\textoverset{a}{a}t₂}},",
+      "render_latex": "撻\t%ta4\n{\\large{\\textsuperscript{man·}l\\textoverset{a}{a}t₂}},\n\\textit{that};\t%0271d",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -555,8 +555,8 @@
         "source": "packet_family_ids",
         "semantic_component": "門"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{port˸}l\\textoverset{a}{a}t₃}},",
-      "render_latex": "闥\t%ta4\n{\\large{\\textsuperscript{port˸}l\\textoverset{a}{a}t₃}},\n\\textit{that};\t%0271e",
+      "transliteration_latex": "{\\large{\\textsuperscript{port˸}l\\textoverset{a}{a}t₂}},",
+      "render_latex": "闥\t%ta4\n{\\large{\\textsuperscript{port˸}l\\textoverset{a}{a}t₂}},\n\\textit{that};\t%0271e",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -847,30 +847,9 @@
     "supporting_sources": [
       "head_graph_oc_bs"
     ],
-    "display_root": "l\\textoverset{a}{a}t₂",
-    "division_class": "a",
-    "division_note": "all extracted forms lack an i-medial after the onset",
-    "mark_required": true,
-    "mc_forms": [
-      "that",
-      "dat"
-    ],
-    "form_analyses": [
-      {
-        "form": "that",
-        "normalized": "that",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "dat",
-        "normalized": "dat",
-        "class": "a",
-        "reason": "no_i_medial"
-      }
-    ],
-    "base_root": "l\\textoverset{a}{a}t",
-    "ordinal": 2,
+    "base_root": "lat",
+    "ordinal": 4,
+    "display_root": "lat₄",
     "numbering_source": "document_order_occurrence"
   }
 }

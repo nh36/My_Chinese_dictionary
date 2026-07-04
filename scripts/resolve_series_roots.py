@@ -50,6 +50,16 @@ def dedupe_preserve(values: list[str]) -> list[str]:
     return result
 
 
+PUBLIC_ROOT_PREFIX_RE = re.compile(r"^\s*\*+\s*")
+
+
+def sanitize_public_root(root: str | None) -> str | None:
+    if root is None:
+        return None
+    cleaned = PUBLIC_ROOT_PREFIX_RE.sub("", str(root)).strip()
+    return cleaned or None
+
+
 def extract_primary_oc_form(oc_bs: str | None) -> str | None:
     if not oc_bs:
         return None
@@ -264,7 +274,7 @@ def derive_oc_root(
     normalized_onset = normalize_onset(onset, mode=mode, source=source)
     normalized_vowel, normalized_coda = normalize_rhyme(rhyme, mode=mode, source=source)
     root = normalized_onset + normalized_vowel + normalized_coda
-    return root or None
+    return sanitize_public_root(root)
 
 
 def extract_root_coda(root: str | None) -> str:
@@ -473,7 +483,7 @@ def build_head_supplement_candidate(head_data: dict[str, Any] | None) -> dict[st
         "character": head_data.get("character"),
         "gsr": head_data.get("gsr"),
         "oc_bs": oc_bs,
-        "root": root,
+        "root": sanitize_public_root(root),
         "source": "head_graph_supplement",
     }
 
@@ -554,6 +564,7 @@ def build_component_root_index(entries: list[dict[str, Any]]) -> dict[str, dict[
         source: str | None,
         gsc_id: str | None,
     ) -> None:
+        root = sanitize_public_root(root)
         if not graph or not root:
             return
         hinted_roots.setdefault(graph, []).append(
@@ -1019,13 +1030,13 @@ def resolve_head_graph_lexical_root_conflict(
     )[0]
 
     resolved = {
-        "root": selected["root"],
+        "root": sanitize_public_root(selected["root"]),
         "source": "head_graph_lexical_root_conflicts_with_family_root",
         "character": selected.get("character"),
         "oc_bs": selected.get("oc_bs"),
         "confidence": selected.get("confidence", "provisional-oc"),
         "family_root_source": selected.get("source"),
-        "head_graph_root": head_root,
+        "head_graph_root": sanitize_public_root(head_root),
         "head_graph_candidate_source": head_graph_candidate.get("source"),
         "dominant_mc_coda": dominant_mc_coda,
     }
@@ -1135,17 +1146,45 @@ def resolved_root_from_candidate(
     source: str | None = None,
 ) -> dict[str, Any]:
     resolved = {
-        "root": candidate["root"],
+        "root": sanitize_public_root(candidate["root"]),
         "source": source or candidate["source"],
         "character": candidate["character"],
         "oc_bs": candidate.get("oc_bs"),
         "confidence": "provisional-oc",
     }
+    if candidate.get("display_root"):
+        resolved["display_root"] = sanitize_public_root(candidate.get("display_root"))
     if candidate.get("support_count"):
         resolved["support_count"] = candidate["support_count"]
     if candidate.get("supporting_sources"):
         resolved["supporting_sources"] = candidate["supporting_sources"]
     return resolved
+
+
+def apply_public_display_overrides(entry: dict[str, Any], resolved: dict[str, Any] | None) -> dict[str, Any] | None:
+    if resolved is None:
+        return None
+    adjusted = dict(resolved)
+    for key in ("root", "display_root", "base_root"):
+        if key in adjusted:
+            adjusted[key] = sanitize_public_root(adjusted.get(key))
+            if adjusted[key] is None:
+                adjusted.pop(key, None)
+
+    gsc_id = entry_gsc_id(entry)
+    if gsc_id == "06-21":
+        proposed = entry.get("proposed_additions", [])
+        source_head_graph = ""
+        if proposed:
+            source_head_graph = str(proposed[0].get("character") or "")
+        if not source_head_graph:
+            source_head_graph = str(adjusted.get("character") or "冫")
+        adjusted["source_head_graph"] = source_head_graph
+        adjusted["display_head_graph"] = "仌"
+        adjusted["source_graph_note"] = (
+            "Source rows give 冫; this edition displays 仌 as the unabbreviated phonetic graph."
+        )
+    return adjusted
 
 
 def resolve_root(
@@ -1192,7 +1231,7 @@ def resolve_root(
         and any(candidate.get("root") == existing_root for candidate in candidates)
     ):
         preserved = dict(existing_resolved)
-        preserved["root"] = existing_root
+        preserved["root"] = sanitize_public_root(existing_root)
         preserved["source"] = existing_source
         preserved["character"] = existing_resolved.get("character")
         preserved["oc_bs"] = existing_resolved.get("oc_bs")
@@ -1317,6 +1356,7 @@ def apply_root_resolution(
         component_root_index=component_root_index,
         candidates=candidates,
     )
+    resolved = apply_public_display_overrides(entry, resolved)
     entry["series_root_candidates"] = candidates
     entry["resolved_series_root"] = resolved
     head_data = get_head_supplement(entry, head_supplement)
@@ -1518,11 +1558,12 @@ def render_suspicious_cases_audit_report(entries: list[dict[str, Any]]) -> str:
         for entry in missing_entries
         if (entry.get("resolved_series_root") or {}).get("source") == HUMAN_ROOT_CHOICE_SOURCE
         or (entry.get("id") or "") in SHENGFU_L_CLUSTER_REVIEW_IDS
+        or bool((entry.get("resolved_series_root") or {}).get("display_head_graph"))
     ]
     lines = [
         "# Root resolution suspicious cases audit",
         "",
-        "Rows here keep the provisional human-choice root visible while recording the mixed evidence that still needs editorial adjudication.",
+        "Rows here keep the provisional human-choice root visible while recording the mixed evidence and public-display overrides that still need editorial adjudication.",
         f"- Missing-series packets inspected: {len(missing_entries)}",
         f"- Suspicious rows included: {len(suspicious_entries)}",
         "- Shengfu final -l is mapped to BS-style -y in display roots.",
@@ -1555,6 +1596,10 @@ def render_suspicious_cases_audit_report(entries: list[dict[str, Any]]) -> str:
                 "B&S evidence for the key local forms is L-type. "
                 "The resolver now treats Shengfu g/ɢ/q + l clusters as L-type unless an explicit source override says otherwise. "
                 "The packet is flagged as needs-human-root-choice."
+            )
+        elif gsc_id == "06-21":
+            why_flagged = (
+                "Source rows give 冫; this edition displays 仌 as the unabbreviated phonetic graph."
             )
         else:
             why_flagged = "Mixed packet: provisional human-choice root retained for manual adjudication."

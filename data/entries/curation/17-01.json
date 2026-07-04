@@ -400,8 +400,8 @@
         "source": "self_phonetic_base",
         "semantic_component": null
       },
-      "transliteration_latex": "{\\large{k\\textoverset{a}{a}k₄}},",
-      "render_latex": "隺\t%he4 / hè\n{\\large{k\\textoverset{a}{a}k₄}},\n\\textit{həwk};\t%1117a",
+      "transliteration_latex": "{\\large{kak₆}},",
+      "render_latex": "隺\t%he4 / hè\n{\\large{kak₆}},\n\\textit{həwk};\t%1117a",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -658,8 +658,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "鳥"
       },
-      "transliteration_latex": "{\\large{k\\textoverset{a}{a}k₄\\textsuperscript{·av}}},",
-      "render_latex": "鶴\t%he4 / hè\n{\\large{k\\textoverset{a}{a}k₄\\textsuperscript{·av}}},\n\\textit{haewk};\t%1117b\n\\textit{hak};",
+      "transliteration_latex": "{\\large{kak₆\\textsuperscript{·av}}},",
+      "render_latex": "鶴\t%he4 / hè\n{\\large{kak₆\\textsuperscript{·av}}},\n\\textit{haewk};\t%1117b\n\\textit{hak};",
       "wiktionary_semantic_validation": {
         "semantic_component": "鳥",
         "phonetic_component": "寉",
@@ -819,8 +819,8 @@
         "source": "ids_top_level",
         "semantic_component": "手"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{man·}k\\textoverset{a}{a}k₄}},",
-      "render_latex": "搉\t%que4\n{\\large{\\textsuperscript{man·}k\\textoverset{a}{a}k₄}},\n\\textit{kaewk};\t%1117c",
+      "transliteration_latex": "{\\large{\\textsuperscript{man·}kak₆}},",
+      "render_latex": "搉\t%que4\n{\\large{\\textsuperscript{man·}kak₆}},\n\\textit{kaewk};\t%1117c",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1000,8 +1000,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "石"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{lap·}k\\textoverset{a}{a}k₄}},",
-      "render_latex": "確\t%que4 / què\n{\\large{\\textsuperscript{lap·}k\\textoverset{a}{a}k₄}},\n\\textit{khaewk};\t%1117d",
+      "transliteration_latex": "{\\large{\\textsuperscript{lap·}kak₆}},",
+      "render_latex": "確\t%que4 / què\n{\\large{\\textsuperscript{lap·}kak₆}},\n\\textit{khaewk};\t%1117d",
       "wiktionary_semantic_validation": {
         "semantic_component": "石",
         "phonetic_component": "隺",
@@ -1634,51 +1634,9 @@
     "supporting_sources": [
       "head_graph_oc_bs"
     ],
-    "display_root": "k\\textoverset{a}{a}k₄",
-    "division_class": "a",
-    "division_note": "all extracted forms lack an i-medial after the onset",
-    "mark_required": true,
-    "mc_forms": [
-      "həwk",
-      "haewk",
-      "hak",
-      "kaewk",
-      "khaewk"
-    ],
-    "form_analyses": [
-      {
-        "form": "həwk",
-        "normalized": "həwk",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "haewk",
-        "normalized": "haewk",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "hak",
-        "normalized": "hak",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "kaewk",
-        "normalized": "kaewk",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "khaewk",
-        "normalized": "khaewk",
-        "class": "a",
-        "reason": "no_i_medial"
-      }
-    ],
-    "base_root": "k\\textoverset{a}{a}k",
-    "ordinal": 4,
+    "base_root": "kak",
+    "ordinal": 6,
+    "display_root": "kak₆",
     "numbering_source": "document_order_occurrence"
   }
 }

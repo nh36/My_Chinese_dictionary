@@ -92,6 +92,10 @@ class ResolveSeriesRootsTests(unittest.TestCase):
         )
         # Generic OC normalization remains unchanged for non-shengfu contexts.
         self.assertEqual(resolve_series_roots.derive_oc_root("*k‧rel"), "re")
+        self.assertEqual(
+            resolve_series_roots.derive_oc_root("*p.rəŋ (dial. > *prəŋ)", source="bs"),
+            "pyṅ",
+        )
 
     def test_resolve_root_single_oc_candidate(self) -> None:
         entry = {
@@ -115,12 +119,29 @@ class ResolveSeriesRootsTests(unittest.TestCase):
             "02-01": "kak",
             "04-30": "ly",
             "38-03": "kym",
+            "06-21": "pyṅ",
         }
         for entry_id, expected_root in expectations.items():
             entry = json.loads((ROOT / "data/entries/curation" / f"{entry_id}.json").read_text(encoding="utf-8"))
             resolved = resolve_series_roots.apply_root_resolution(entry)["resolved_series_root"]
             self.assertEqual(resolved["root"], expected_root)
             self.assertEqual(resolved["source"], "head_graph_oc_bs")
+
+    def test_06_21_preserves_source_graph_rows_and_public_head_override(self) -> None:
+        entry = self.resolve_with_live_component_index("06-21")
+        resolved = entry.get("resolved_series_root") or {}
+        candidate = entry["proposed_additions"][0]
+
+        self.assertEqual(resolved.get("root"), "pyṅ")
+        self.assertEqual(resolved.get("source_head_graph"), "冫")
+        self.assertEqual(resolved.get("display_head_graph"), "仌")
+        self.assertEqual(
+            resolved.get("source_graph_note"),
+            "Source rows give 冫; this edition displays 仌 as the unabbreviated phonetic graph.",
+        )
+        self.assertEqual(candidate["character"], "冫")
+        self.assertTrue(any(row.get("character") == "冫" for row in candidate.get("bs_gsr_rows", [])))
+        self.assertTrue(any(row.get("character") == "冫" for row in candidate.get("mand2mc_rows", [])))
 
     def test_packet_root_majority_fallback(self) -> None:
         entry = {
@@ -661,6 +682,15 @@ class ResolveSeriesRootsTests(unittest.TestCase):
         self.assertIn("`06-13`", report_text)
         self.assertIn("needs_human_root_choice", report_text)
         self.assertIn("The rejected 06-13 g- came from undotted Shengfu ɡl rows", report_text)
+
+    def test_suspicious_cases_audit_records_06_21_display_override(self) -> None:
+        entries = self.resolve_entries_with_live_component_index()
+        report_text = resolve_series_roots.render_suspicious_cases_audit_report(entries)
+        self.assertIn("`06-21`", report_text)
+        self.assertIn(
+            "Source rows give 冫; this edition displays 仌 as the unabbreviated phonetic graph.",
+            report_text,
+        )
 
 
 if __name__ == "__main__":

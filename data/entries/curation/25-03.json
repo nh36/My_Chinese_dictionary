@@ -212,8 +212,8 @@
         "source": "ids_top_level",
         "semantic_component": "貝"
       },
-      "transliteration_latex": "{\\large{k\\textoverset{a}{o}n\\textsuperscript{˸conch}}},",
-      "render_latex": "貫\t%guan4 / guàn\n{\\large{k\\textoverset{a}{o}n\\textsuperscript{˸conch}}},\n\\textit{kwaenH};\t%0159a\n\\textit{kwan};\n\\textit{kwanH};",
+      "transliteration_latex": "{\\large{kon\\textsuperscript{˸conch}}},",
+      "render_latex": "貫\t%guan4 / guàn\n{\\large{kon\\textsuperscript{˸conch}}},\n\\textit{kwaenH};\t%0159a\n\\textit{kwan};\n\\textit{kwanH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
       "resolved_node_root": {
@@ -426,8 +426,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "手"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{man·}k\\textoverset{a}{o}n}},",
-      "render_latex": "摜\t%guan4 / guàn\n{\\large{\\textsuperscript{man·}k\\textoverset{a}{o}n}},\n\\textit{kwaenH};\t%0159c",
+      "transliteration_latex": "{\\large{\\textsuperscript{man·}kon}},",
+      "render_latex": "摜\t%guan4 / guàn\n{\\large{\\textsuperscript{man·}kon}},\n\\textit{kwaenH};\t%0159c",
       "wiktionary_semantic_validation": {
         "semantic_component": "手",
         "phonetic_component": "貫",
@@ -637,8 +637,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "心"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{cor·}k\\textoverset{a}{o}n}},",
-      "render_latex": "慣\t%guan4 / guàn\n{\\large{\\textsuperscript{cor·}k\\textoverset{a}{o}n}},\n\\textit{kwaenH};\t%0159d",
+      "transliteration_latex": "{\\large{\\textsuperscript{cor·}kon}},",
+      "render_latex": "慣\t%guan4 / guàn\n{\\large{\\textsuperscript{cor·}kon}},\n\\textit{kwaenH};\t%0159d",
       "wiktionary_semantic_validation": {
         "semantic_component": "心",
         "phonetic_component": "貫",
@@ -820,8 +820,8 @@
         "source": "self_phonetic_base",
         "semantic_component": null
       },
-      "transliteration_latex": "{\\large{k\\textoverset{a}{o}n}},",
-      "render_latex": "串\t%guan4 / guàn\n{\\large{k\\textoverset{a}{o}n}},\n\\textit{kwaenH};\t%0159e",
+      "transliteration_latex": "{\\large{kon}},",
+      "render_latex": "串\t%guan4 / guàn\n{\\large{kon}},\n\\textit{kwaenH};\t%0159e",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
       "resolved_node_root": {
@@ -836,7 +836,7 @@
           "kron",
           "gron"
         ],
-        "display_root": "k\\textoverset{a}{o}n₂",
+        "display_root": "k\\textoverset{a}{o}n",
         "division_class": "a",
         "division_note": "all extracted forms lack an i-medial after the onset",
         "mark_required": true,
@@ -859,7 +859,7 @@
           }
         ],
         "base_root": "k\\textoverset{a}{o}n",
-        "ordinal": 2,
+        "ordinal": 1,
         "numbering_source": "document_order_occurrence"
       }
     },
@@ -1079,8 +1079,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "心"
       },
-      "transliteration_latex": "{\\large{k\\textoverset{a}{o}n₂\\textsuperscript{˸cor}}},",
-      "render_latex": "患\t%huan4 / huàn\n{\\large{k\\textoverset{a}{o}n₂\\textsuperscript{˸cor}}},\n\\textit{hwaenH};\t%0159f",
+      "transliteration_latex": "{\\large{k\\textoverset{a}{o}n\\textsuperscript{˸cor}}},",
+      "render_latex": "患\t%huan4 / huàn\n{\\large{k\\textoverset{a}{o}n\\textsuperscript{˸cor}}},\n\\textit{hwaenH};\t%0159f",
       "wiktionary_semantic_validation": {
         "semantic_component": "心",
         "phonetic_component": "串",
@@ -1594,37 +1594,9 @@
       "head_graph_oc_shengfu",
       "phonetic_component_series_root"
     ],
-    "display_root": "k\\textoverset{a}{o}n",
-    "division_class": "a",
-    "division_note": "all extracted forms lack an i-medial after the onset",
-    "mark_required": true,
-    "mc_forms": [
-      "kwaenH",
-      "kwan",
-      "kwanH"
-    ],
-    "form_analyses": [
-      {
-        "form": "kwaenH",
-        "normalized": "kwaen",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "kwan",
-        "normalized": "kwan",
-        "class": "a",
-        "reason": "no_i_medial"
-      },
-      {
-        "form": "kwanH",
-        "normalized": "kwan",
-        "class": "a",
-        "reason": "no_i_medial"
-      }
-    ],
-    "base_root": "k\\textoverset{a}{o}n",
+    "base_root": "kon",
     "ordinal": 1,
+    "display_root": "kon",
     "numbering_source": "document_order_occurrence"
   }
 }
