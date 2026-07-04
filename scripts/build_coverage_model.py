@@ -20,13 +20,46 @@ DEFAULT_SCHUESSLER_PDF = "key references/Schuessler, Axel 2009/Schuessler 2009.p
 DEFAULT_CHARACTER_COVERAGE = "data/derived/character_coverage.csv"
 DEFAULT_GSC_COVERAGE = "data/derived/gsc_series_coverage.csv"
 DEFAULT_REPORTS_DIR = "reports"
+DEFAULT_SOURCE_OVERRIDES = "data/source_verification/schuessler_series_sequence_overrides.json"
 
 SCHUESSLER_HEADER_RE = re.compile(
     r"^\s*(?P<gsc_id>\d{1,2}-[0-9Il]{1,2})-?\s*=\s*K\.\s*(?P<rest>.+)$"
 )
+# Parenthesized K number: "= K. (1237m)"
+SCHUESSLER_HEADER_PAREN_K_RE = re.compile(
+    r"^\s*(?P<gsc_id>\d{1,2}-[0-9Il]{1,2})-?\s*=\s*K\.\s*\((?P<token>[^)]+)\)"
+)
+# cf. K. variant: "13-63 (cf. K. 647)"
+SCHUESSLER_CF_K_RE = re.compile(
+    r"^\s*(?P<gsc_id>\d{1,2}-[0-9Il]{1,2})-?\s*\(cf\.\s*K\.\s*(?P<rest>[^)]+)\)",
+    re.IGNORECASE,
+)
+# No-K header: "dd-dd    Man d.   MC   LHan   OCM" (no = K.)
+# Requires the column header "LHan" or "OCM" on the same line to discriminate from
+# cross-references and index entries.
+SCHUESSLER_NO_K_HEADER_RE = re.compile(
+    r"^\s*(?P<gsc_id>\d{1,2}-[0-9Il]{1,2})-?\s+(?P<rest>(?:Man\s*d\.|Mand\.)[\s\S]*?(?:LHan|OCM).*)$"
+)
+# GSC ID alone on a line (potential split-line header or no-K ID-only header)
+SCHUESSLER_ID_ALONE_RE = re.compile(r"^\s*(?P<gsc_id>\d{1,2}-[0-9Il]{1,2})\s*$")
+# Following "= K." line for split-line headers
+SCHUESSLER_EQ_K_CONT_RE = re.compile(r"^\s*=\s*K\.\s*(?P<rest>.+)$")
+
 K_TOKEN_BLOB_RE = re.compile(r"^\s*(?P<blob>(?:\d+[a-z]?(?:-[a-z])?(?:')?(?:\s*,\s*|\s+)?)*)")
 K_TOKEN_RANGE_RE = re.compile(r"^(?P<digits>\d+)(?P<start>[a-z])-(?P<end>[a-z])$", re.IGNORECASE)
 GSR_TOKEN_RE = re.compile(r"^(?P<digits>\d+)(?P<suffix>[a-z]?(?:')?)?$", re.IGNORECASE)
+
+# Only repair l→1 substitution within K-token context (first character of a token blob).
+# We do NOT globally replace all 'l' with '1' in arbitrary text.
+_K_BLOB_OCR_L_RE = re.compile(r"^ll(?=\d)")   # 'll' at start → '11'
+_K_BLOB_OCR_L2_RE = re.compile(r"^l(?=[\d\s]|$)")  # 'l' at start before digit, space, or end → '1'
+
+
+def _normalize_k_blob_ocr(blob: str) -> str:
+    """Fix OCR l-for-1 at the very start of a K-token blob."""
+    blob = _K_BLOB_OCR_L_RE.sub("11", blob, count=1)
+    blob = _K_BLOB_OCR_L2_RE.sub("1", blob, count=1)
+    return blob
 
 
 def expand_k_token_blob(blob: str) -> tuple[list[str], bool]:
@@ -72,46 +105,290 @@ def normalize_schuessler_gsc_id(raw_gsc_id: str) -> str:
     return f"{left:02d}-{right:02d}"
 
 
-def parse_schuessler_headers(pdf_path: Path) -> list[dict[str, Any]]:
-    text = extract_schuessler_text(pdf_path)
+def _make_header_record(
+    gsc_id: str,
+    k_tokens: list[str],
+    *,
+    has_explicit_k_range: bool = False,
+    source_remainder_raw: str = "",
+    is_cross_reference_only: bool = False,
+    source_page_number: int,
+    source_line_number: int,
+    source_line_raw: str,
+    has_k_reference: bool = True,
+    k_relation: str = "eq",  # "eq" | "cf" | "none"
+    parse_note: str = "",
+) -> dict[str, Any]:
+    rhyme_section, series_number = [int(part) for part in gsc_id.split("-", 1)]
+    return {
+        "gsc_id": gsc_id,
+        "rhyme_section": rhyme_section,
+        "series_number": series_number,
+        "k_tokens": k_tokens,
+        "has_explicit_k_range": has_explicit_k_range,
+        "source_remainder_raw": source_remainder_raw,
+        "is_cross_reference_only": is_cross_reference_only,
+        "source_page_number": source_page_number,
+        "source_line_number": source_line_number,
+        "source_line_raw": source_line_raw,
+        "has_k_reference": has_k_reference,
+        "k_relation": k_relation,
+        "parse_note": parse_note,
+    }
+
+
+def load_source_overrides(overrides_path: Path | None = None) -> dict[str, Any]:
+    """Load the visual-verification overrides JSON."""
+    if overrides_path is None:
+        overrides_path = Path(DEFAULT_SOURCE_OVERRIDES)
+    if not overrides_path.exists():
+        return {}
+    try:
+        return json.loads(overrides_path.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return {}
+
+
+def parse_schuessler_headers_from_text(text: str) -> list[dict[str, Any]]:
+    """Parse all Schuessler source headers from pre-extracted PDF text.
+
+    This version handles:
+    - Standard ``dd-dd = K. nnn`` headers
+    - OCR l-for-1 repair in K numbers (e.g. ``K.l203`` → K.1203)
+    - Parenthesized K numbers (e.g. ``= K. (1237m)``)
+    - ``cf. K.`` variant headers
+    - No-K headers with ``Man d. / Mand.`` column labels on the same line
+    - Split-line headers where the GSC ID is alone on one line and
+      ``= K.`` appears on a line within 5 lines below
+    """
     headers: list[dict[str, Any]] = []
+    # Track GSC IDs seen so far for split-line lookback
+    seen_ids: set[str] = set()
+    # Maximum dictionary page (pages after this are index/appendix)
+    MAX_DICT_PAGE = 420
 
     for page_number, page_text in enumerate(text.split("\f"), start=1):
-        for line_number, line in enumerate(page_text.splitlines(), start=1):
-            match = SCHUESSLER_HEADER_RE.match(line.rstrip())
-            if not match:
+        lines = page_text.splitlines()
+        used_as_continuation: set[int] = set()  # line indexes already consumed as split-line continuations
+
+        for line_number, line in enumerate(lines, start=1):
+            stripped = line.rstrip()
+            line_idx = line_number - 1  # 0-indexed
+
+            if line_idx in used_as_continuation:
                 continue
 
-            rest = match.group("rest")
-            blob_match = K_TOKEN_BLOB_RE.match(rest)
-            blob = blob_match.group("blob").strip() if blob_match else ""
-            k_tokens, has_explicit_range = expand_k_token_blob(blob)
-            if not k_tokens:
-                continue
-            remainder = rest[blob_match.end() :].strip() if blob_match else ""
+            # ------------------------------------------------------------------
+            # Pattern A: Standard "dd-dd = K. nnn" header (with OCR repair)
+            # ------------------------------------------------------------------
+            m = SCHUESSLER_HEADER_RE.match(stripped)
+            if m:
+                raw_gsc_id = m.group("gsc_id")
+                gsc_id = normalize_schuessler_gsc_id(raw_gsc_id)
+                rest = m.group("rest")
+                # Repair OCR l-for-1 in the rest string BEFORE blob extraction.
+                # This handles cases like "K.l203" where rest starts with "l203".
+                rest_repaired = _normalize_k_blob_ocr(rest)
+                blob_match = K_TOKEN_BLOB_RE.match(rest_repaired)
+                blob_raw = blob_match.group("blob").strip() if blob_match else ""
+                # blob_raw was extracted from rest_repaired, so no second repair needed
+                k_tokens, has_range = expand_k_token_blob(blob_raw)
+                if k_tokens:
+                    remainder = rest_repaired[blob_match.end():].strip() if blob_match else ""
+                    seen_ids.add(gsc_id)
+                    parse_note = "ocr-l-repaired" if rest_repaired != rest else "standard"
+                    headers.append(_make_header_record(
+                        gsc_id, k_tokens,
+                        has_explicit_k_range=has_range,
+                        source_remainder_raw=remainder,
+                        is_cross_reference_only=remainder.lower().startswith("for "),
+                        source_page_number=page_number,
+                        source_line_number=line_number,
+                        source_line_raw=stripped,
+                        parse_note=parse_note,
+                    ))
+                    continue
+                # blob empty after repair: fall through to check other patterns
+                # (e.g. parenthesized K or cf-K)
 
-            raw_gsc_id = match.group("gsc_id")
-            gsc_id = normalize_schuessler_gsc_id(raw_gsc_id)
-            rhyme_section, series_number = [int(part) for part in gsc_id.split("-", 1)]
-            headers.append(
-                {
-                    "gsc_id": gsc_id,
-                    "rhyme_section": rhyme_section,
-                    "series_number": series_number,
-                    "k_tokens": k_tokens,
-                    "has_explicit_k_range": has_explicit_range,
-                    "source_remainder_raw": remainder,
-                    "is_cross_reference_only": remainder.lower().startswith("for "),
-                    "source_page_number": page_number,
-                    "source_line_number": line_number,
-                    "source_line_raw": line.rstrip(),
-                }
-            )
+            # ------------------------------------------------------------------
+            # Pattern B: Parenthesized K number "= K. (nnn)"
+            # ------------------------------------------------------------------
+            m_paren = SCHUESSLER_HEADER_PAREN_K_RE.match(stripped)
+            if m_paren:
+                raw_gsc_id = m_paren.group("gsc_id")
+                gsc_id = normalize_schuessler_gsc_id(raw_gsc_id)
+                raw_token = m_paren.group("token").strip()
+                k_tokens, _ = expand_k_token_blob(raw_token)
+                if k_tokens:
+                    seen_ids.add(gsc_id)
+                    headers.append(_make_header_record(
+                        gsc_id, k_tokens,
+                        source_page_number=page_number,
+                        source_line_number=line_number,
+                        source_line_raw=stripped,
+                        parse_note="parenthesized-k",
+                    ))
+                    continue
 
+            # ------------------------------------------------------------------
+            # Pattern C: cf. K. variant
+            # ------------------------------------------------------------------
+            m_cf = SCHUESSLER_CF_K_RE.match(stripped)
+            if m_cf:
+                raw_gsc_id = m_cf.group("gsc_id")
+                gsc_id = normalize_schuessler_gsc_id(raw_gsc_id)
+                rest = m_cf.group("rest").strip()
+                k_tokens, has_range = expand_k_token_blob(rest)
+                if k_tokens:
+                    seen_ids.add(gsc_id)
+                    headers.append(_make_header_record(
+                        gsc_id, k_tokens,
+                        has_explicit_k_range=has_range,
+                        source_page_number=page_number,
+                        source_line_number=line_number,
+                        source_line_raw=stripped,
+                        has_k_reference=True,
+                        k_relation="cf",
+                        parse_note="cf-k-variant",
+                    ))
+                    continue
+
+            # ------------------------------------------------------------------
+            # Pattern D: No-K header with column labels on same line
+            # e.g. "1-55    Man d.   MC   LHan   OCM"
+            # ------------------------------------------------------------------
+            m_nok = SCHUESSLER_NO_K_HEADER_RE.match(stripped)
+            if m_nok:
+                raw_gsc_id = m_nok.group("gsc_id")
+                try:
+                    gsc_id = normalize_schuessler_gsc_id(raw_gsc_id)
+                except (ValueError, AttributeError):
+                    continue
+                if gsc_id not in seen_ids:
+                    seen_ids.add(gsc_id)
+                    headers.append(_make_header_record(
+                        gsc_id, [],
+                        source_page_number=page_number,
+                        source_line_number=line_number,
+                        source_line_raw=stripped,
+                        has_k_reference=False,
+                        k_relation="none",
+                        parse_note="no-k-header",
+                    ))
+                    continue
+
+            # ------------------------------------------------------------------
+            # Pattern E: Split-line (GSC ID alone, "= K." on a nearby line)
+            # Only apply on dictionary pages; skip if ID already seen
+            # ------------------------------------------------------------------
+            if page_number <= MAX_DICT_PAGE:
+                m_alone = SCHUESSLER_ID_ALONE_RE.match(stripped)
+                if m_alone:
+                    raw_gsc_id = m_alone.group("gsc_id")
+                    try:
+                        gsc_id = normalize_schuessler_gsc_id(raw_gsc_id)
+                    except (ValueError, AttributeError):
+                        pass
+                    else:
+                        if gsc_id not in seen_ids:
+                            # Look for "= K." continuation within 5 lines
+                            for j in range(line_idx + 1, min(line_idx + 6, len(lines))):
+                                m_cont = SCHUESSLER_EQ_K_CONT_RE.match(lines[j].rstrip())
+                                if m_cont:
+                                    rest = m_cont.group("rest")
+                                    blob_match = K_TOKEN_BLOB_RE.match(rest)
+                                    blob_raw = blob_match.group("blob").strip() if blob_match else ""
+                                    blob = _normalize_k_blob_ocr(blob_raw)
+                                    k_tokens, has_range = expand_k_token_blob(blob)
+                                    if k_tokens:
+                                        remainder = rest[blob_match.end():].strip() if blob_match else ""
+                                        used_as_continuation.add(j)
+                                        seen_ids.add(gsc_id)
+                                        combined_raw = stripped + " ↵ " + lines[j].rstrip()
+                                        headers.append(_make_header_record(
+                                            gsc_id, k_tokens,
+                                            has_explicit_k_range=has_range,
+                                            source_remainder_raw=remainder,
+                                            is_cross_reference_only=remainder.lower().startswith("for "),
+                                            source_page_number=page_number,
+                                            source_line_number=line_number,
+                                            source_line_raw=combined_raw,
+                                            parse_note="split-line",
+                                        ))
+                                    break  # stop looking after first non-blank continuation
+
+    return headers
+
+
+def dedupe_schuessler_headers(headers: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Deduplicate headers by GSC ID, keeping the first occurrence."""
     deduped: dict[str, dict[str, Any]] = {}
     for header in headers:
         deduped.setdefault(header["gsc_id"], header)
-    return [deduped[key] for key in sorted(deduped, key=lambda item: tuple(int(part) for part in item.split("-")))]
+    return [
+        deduped[key]
+        for key in sorted(deduped, key=lambda item: tuple(int(part) for part in item.split("-")))
+    ]
+
+
+def apply_source_overrides(
+    headers: list[dict[str, Any]],
+    overrides: dict[str, Any],
+) -> list[dict[str, Any]]:
+    """Add any verified source IDs from the overrides file that were not
+    captured by the parser (e.g. bare-eq-K, dropped headers, one-liners)."""
+    existing_ids = {h["gsc_id"] for h in headers}
+    extra: list[dict[str, Any]] = []
+
+    for gsc_id, info in (overrides.get("verified_source_ids") or {}).items():
+        if gsc_id in existing_ids:
+            continue
+        if info.get("status") != "verified-source-id":
+            continue
+        try:
+            rhyme_section, series_number = [int(p) for p in gsc_id.split("-", 1)]
+        except (ValueError, AttributeError):
+            continue
+        extra.append({
+            "gsc_id": gsc_id,
+            "rhyme_section": rhyme_section,
+            "series_number": series_number,
+            "k_tokens": info.get("k_tokens", []),
+            "has_explicit_k_range": False,
+            "source_remainder_raw": "",
+            "is_cross_reference_only": bool(info.get("is_cross_reference_only")),
+            "source_page_number": info.get("pdf_page", 0),
+            "source_line_number": 0,
+            "source_line_raw": info.get("source_header_raw", ""),
+            "has_k_reference": bool(info.get("k_tokens")),
+            "k_relation": "none",
+            "parse_note": "override:" + str(info.get("extraction_failure_type", "manual")),
+        })
+
+    if not extra:
+        return headers
+    return dedupe_schuessler_headers(headers + extra)
+
+
+def parse_schuessler_headers(
+    pdf_path: Path,
+    *,
+    overrides_path: Path | None = None,
+    apply_overrides: bool = True,
+) -> list[dict[str, Any]]:
+    """Parse Schuessler source headers, with OCR repair and override support.
+
+    This is the primary public API. It returns a deduplicated, sorted list of
+    source headers covering all extraction patterns.
+    """
+    text = extract_schuessler_text(pdf_path)
+    raw = parse_schuessler_headers_from_text(text)
+    deduped = dedupe_schuessler_headers(raw)
+    if apply_overrides:
+        overrides = load_source_overrides(overrides_path)
+        deduped = apply_source_overrides(deduped, overrides)
+    return deduped
 
 
 def load_entries(path: Path) -> list[dict[str, Any]]:

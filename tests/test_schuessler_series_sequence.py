@@ -1,10 +1,13 @@
 """Tests for Schuessler series sequence integrity audit.
 
-These tests check the source-integrity of the Schuessler GSC ID sequence:
-- Every section starts at xx-01 OR the gap is explained by an extraction failure.
-- No duplicate normalised GSC IDs exist.
-- No ID in render/promote DEFAULT_IDS is outside the parsed Schuessler source set.
-- The audit report and CSV exist and are well-formed.
+After the source-verification pass (commit following 1ff5d2f), the corrected
+source inventory produced by parse_schuessler_headers() must satisfy:
+  - Every section is corrected-contiguous OR has a verified true source gap.
+  - No section has unresolved gaps.
+  - No duplicate normalised GSC IDs.
+  - All rendered/default/curation/packet IDs are within the corrected source set.
+  - Specific parser repairs (OCR l-for-1, split-line, cf-K, no-K, parenthesized-K)
+    produce the expected corrected source IDs.
 """
 from __future__ import annotations
 
@@ -27,15 +30,18 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
         cls.audit_json_path = ROOT / "data/derived/schuessler_series_sequence_audit.json"
         cls.audit_csv_path = ROOT / "data/derived/schuessler_series_sequence_audit.csv"
         cls.report_path = ROOT / "reports/schuessler_series_sequence_audit.md"
+        cls.overrides_path = ROOT / "data/source_verification/schuessler_series_sequence_overrides.json"
 
-        # Load audit data (may be absent if script hasn't been run yet)
         cls.audit_data: dict = {}
         cls.csv_rows: list[dict] = []
+        cls.overrides: dict = {}
         if cls.audit_json_path.exists():
             cls.audit_data = json.loads(cls.audit_json_path.read_text(encoding="utf-8"))
         if cls.audit_csv_path.exists():
             with cls.audit_csv_path.open(newline="", encoding="utf-8") as fh:
                 cls.csv_rows = list(csv.DictReader(fh))
+        if cls.overrides_path.exists():
+            cls.overrides = json.loads(cls.overrides_path.read_text(encoding="utf-8"))
 
     # ------------------------------------------------------------------
     # Audit data existence
@@ -44,29 +50,17 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
     def test_audit_json_exists(self) -> None:
         self.assertTrue(
             self.audit_json_path.exists(),
-            msg=(
-                f"Audit JSON not found at {self.audit_json_path}. "
-                "Run python3 scripts/audit_schuessler_series_sequence.py first."
-            ),
+            msg="Run python3 scripts/audit_schuessler_series_sequence.py first.",
         )
 
     def test_audit_csv_exists(self) -> None:
-        self.assertTrue(
-            self.audit_csv_path.exists(),
-            msg=(
-                f"Audit CSV not found at {self.audit_csv_path}. "
-                "Run python3 scripts/audit_schuessler_series_sequence.py first."
-            ),
-        )
+        self.assertTrue(self.audit_csv_path.exists())
 
     def test_audit_report_exists(self) -> None:
-        self.assertTrue(
-            self.report_path.exists(),
-            msg=(
-                f"Audit report not found at {self.report_path}. "
-                "Run python3 scripts/audit_schuessler_series_sequence.py first."
-            ),
-        )
+        self.assertTrue(self.report_path.exists())
+
+    def test_overrides_file_exists(self) -> None:
+        self.assertTrue(self.overrides_path.exists())
 
     # ------------------------------------------------------------------
     # Audit data well-formedness
@@ -75,243 +69,286 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
     def test_audit_json_has_required_keys(self) -> None:
         if not self.audit_data:
             self.skipTest("Audit JSON not yet generated.")
-        for key in ("metadata", "section_summaries", "k_failure_headers", "near_misses"):
-            self.assertIn(key, self.audit_data, msg=f"Audit JSON missing key '{key}'")
+        for key in ("metadata", "section_summaries"):
+            self.assertIn(key, self.audit_data)
 
     def test_audit_csv_has_required_columns(self) -> None:
         if not self.csv_rows:
             self.skipTest("Audit CSV not yet generated.")
-        required_cols = {
-            "gsc_id",
-            "rhyme_section",
-            "series_number",
-            "expected_in_source_sequence",
-            "extracted_from_schuessler_header",
-            "visual_verification_status",
-            "source_page_number",
-            "packet_json_present",
-            "curation_json_present",
+        required = {
+            "gsc_id", "rhyme_section", "series_number",
+            "corrected_source_id", "capture_method",
+            "visual_verification_status", "source_page_number",
+            "packet_json_present", "curation_json_present",
             "rendered_in_generated_tex",
         }
-        actual_cols = set(self.csv_rows[0].keys())
-        missing = required_cols - actual_cols
+        actual = set(self.csv_rows[0].keys())
+        missing = required - actual
         self.assertFalse(missing, msg=f"Audit CSV missing columns: {missing}")
 
     def test_audit_covers_all_38_sections(self) -> None:
-        """Every rhyme section found in gsc_series_coverage.md must appear in audit."""
         if not self.audit_data:
             self.skipTest("Audit JSON not yet generated.")
         coverage_path = ROOT / "reports/gsc_series_coverage.md"
         if not coverage_path.exists():
             self.skipTest("gsc_series_coverage.md not found.")
         coverage_text = coverage_path.read_text(encoding="utf-8")
-        coverage_sections = set()
-        for m in re.finditer(r"^\|\s*(\d{2})\s*\|", coverage_text, re.MULTILINE):
-            coverage_sections.add(int(m.group(1)))
-        audit_sections = {
-            s["rhyme_section"]
-            for s in self.audit_data.get("section_summaries", [])
-        }
+        coverage_sections = {int(m.group(1)) for m in re.finditer(r"^\|\s*(\d{2})\s*\|", coverage_text, re.MULTILINE)}
+        audit_sections = {s["rhyme_section"] for s in self.audit_data.get("section_summaries", [])}
         missing = coverage_sections - audit_sections
+        self.assertFalse(missing, msg=f"Sections in coverage report not in audit: {sorted(missing)}")
+
+    # ------------------------------------------------------------------
+    # Core: no unresolved gaps
+    # ------------------------------------------------------------------
+
+    def test_no_unresolved_source_gaps(self) -> None:
+        """Zero rows should have visual_verification_status = 'unresolved'.
+
+        After the source-verification pass, every previously-unresolved ID must
+        be classified as either corrected-source-id or verified-true-source-gap.
+        """
+        if not self.csv_rows:
+            self.skipTest("Audit CSV not yet generated.")
+        unresolved = [r["gsc_id"] for r in self.csv_rows if r.get("visual_verification_status") == "unresolved"]
         self.assertFalse(
-            missing,
-            msg=f"Sections in gsc_series_coverage.md not covered by audit: {sorted(missing)}",
+            unresolved,
+            msg=f"Unresolved source gaps remain: {unresolved}. Run source verification.",
         )
 
-    def test_audit_has_source_page_for_every_parsed_id(self) -> None:
-        """Every row with extracted_from_schuessler_header=yes must have a source page."""
+    def test_every_section_corrected_contiguous_or_verified_true_gap(self) -> None:
+        """Every section must be either corrected-contiguous or verified-true-source-gap."""
+        if not self.audit_data:
+            self.skipTest("Audit JSON not yet generated.")
+        allowed = {"corrected-contiguous", "verified-true-source-gap"}
+        bad = [
+            f"Section {s['rhyme_section']:02d}: {s['corrected_sequence_status']}"
+            for s in self.audit_data.get("section_summaries", [])
+            if s.get("corrected_sequence_status") not in allowed
+        ]
+        self.assertFalse(
+            bad,
+            msg="Sections with unacceptable sequence status: " + ", ".join(bad),
+        )
+
+    def test_unresolved_section_count_is_zero(self) -> None:
+        if not self.audit_data:
+            self.skipTest("Audit JSON not yet generated.")
+        count = self.audit_data.get("metadata", {}).get("unresolved_section_count", -1)
+        self.assertEqual(count, 0, msg=f"Expected 0 unresolved sections, got {count}")
+
+    def test_no_duplicate_corrected_gsc_ids(self) -> None:
+        if not self.csv_rows:
+            self.skipTest("Audit CSV not yet generated.")
+        from collections import Counter
+        corrected = [r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"]
+        counts = Counter(corrected)
+        dups = {k: v for k, v in counts.items() if v > 1}
+        self.assertFalse(dups, msg=f"Duplicate corrected GSC IDs: {dups}")
+
+    def test_corrected_source_has_source_page_for_standard_headers(self) -> None:
+        """Standard-parsed headers must have source pages; overrides may not."""
         if not self.csv_rows:
             self.skipTest("Audit CSV not yet generated.")
         missing_page = [
-            row["gsc_id"]
-            for row in self.csv_rows
-            if row.get("extracted_from_schuessler_header") == "yes"
-            and not row.get("source_page_number")
-        ]
-        self.assertFalse(
-            missing_page,
-            msg=f"Parsed IDs with no source page number: {missing_page[:20]}",
-        )
-
-    # ------------------------------------------------------------------
-    # Source contiguity
-    # ------------------------------------------------------------------
-
-    def test_no_duplicate_normalised_gsc_ids(self) -> None:
-        """After normalisation, no GSC ID should appear more than once."""
-        if not self.audit_data:
-            self.skipTest("Audit JSON not yet generated.")
-        # Load raw headers from the audit JSON's k_failure_headers + parsed set
-        # The deduplicated count is in the metadata
-        metadata = self.audit_data.get("metadata", {})
-        total_parsed = metadata.get("total_parsed", 0)
-        # If a duplicate existed post-dedup, the CSV would show two rows with the
-        # same gsc_id and extracted_from_schuessler_header=yes.
-        if not self.csv_rows:
-            return
-        from collections import Counter
-        parsed_rows = [
             r["gsc_id"] for r in self.csv_rows
-            if r.get("extracted_from_schuessler_header") == "yes"
+            if r.get("corrected_source_id") == "yes"
+            and r.get("capture_method") == "standard"
+            and not r.get("source_page_number")
         ]
-        counts = Counter(parsed_rows)
-        dups = {k: v for k, v in counts.items() if v > 1}
-        self.assertFalse(
-            dups,
-            msg=f"Duplicate parsed GSC IDs found: {dups}",
-        )
+        self.assertFalse(missing_page, msg=f"Standard headers with no source page: {missing_page[:20]}")
 
-    def test_every_section_starts_at_01_or_has_explanation(self) -> None:
-        """Every section whose min_series_number > 1 must have its missing start IDs
-        documented — either as a confirmed extraction failure or as flagged for
-        visual verification. The test fails only if an ID is completely untracked."""
-        if not self.audit_data:
-            self.skipTest("Audit JSON not yet generated.")
+    # ------------------------------------------------------------------
+    # Specific parser repairs required
+    # ------------------------------------------------------------------
+
+    def test_ocr_l_for_1_ids_present_in_corrected_set(self) -> None:
+        """OCR l-for-1 repairs must produce corrected source IDs."""
         if not self.csv_rows:
             self.skipTest("Audit CSV not yet generated.")
+        corrected_ids = {r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"}
+        required = {"11-01", "11-02", "11-03", "11-04", "16-04", "16-05",
+                    "04-60", "12-17", "13-28", "13-29", "18-01", "24-04", "25-04"}
+        missing = required - corrected_ids
+        self.assertFalse(missing, msg=f"OCR-l-repaired IDs missing from corrected set: {missing}")
 
-        # Build set of IDs that are tracked (extraction failure OR visual review)
-        tracked_ids: set[str] = set()
-        for row in self.csv_rows:
-            vs = row.get("visual_verification_status", "")
-            if vs in ("verified-extraction-failure", "needed"):
-                tracked_ids.add(row["gsc_id"])
+    def test_split_line_headers_in_corrected_set(self) -> None:
+        """Split-line headers must produce corrected source IDs."""
+        if not self.csv_rows:
+            self.skipTest("Audit CSV not yet generated.")
+        corrected_ids = {r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"}
+        required = {"01-11", "01-23", "01-60", "03-53", "05-22", "06-08", "07-01", "08-06", "12-04", "12-06"}
+        missing = required - corrected_ids
+        self.assertFalse(missing, msg=f"Split-line IDs missing from corrected set: {missing}")
 
-        bad_sections = []
-        for s in self.audit_data.get("section_summaries", []):
-            section = s["rhyme_section"]
-            min_n = s["min_series_number"]
-            if min_n == 1:
-                continue
-            # Every missing number from 1..min_n-1 must be tracked
-            for missing_num in range(1, min_n):
-                gid = f"{section:02d}-{missing_num:02d}"
-                if gid not in tracked_ids:
-                    bad_sections.append(f"{gid} (section {section:02d} starts at {min_n}, not tracked in audit)")
-        self.assertFalse(
-            bad_sections,
-            msg=(
-                "Sections with start-gaps not tracked in the audit (neither extraction-failure "
-                "nor flagged for visual verification): "
-                + ", ".join(bad_sections)
-            ),
+    def test_cf_k_header_in_corrected_set(self) -> None:
+        """cf. K. variant header 13-63 must be in the corrected set."""
+        if not self.csv_rows:
+            self.skipTest("Audit CSV not yet generated.")
+        corrected_ids = {r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"}
+        self.assertIn("13-63", corrected_ids, msg="13-63 (cf. K.) missing from corrected set")
+
+    def test_parenthesized_k_in_corrected_set(self) -> None:
+        """Parenthesized K number 29-40 must be in the corrected set."""
+        if not self.csv_rows:
+            self.skipTest("Audit CSV not yet generated.")
+        corrected_ids = {r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"}
+        self.assertIn("29-40", corrected_ids, msg="29-40 (parenthesized K) missing from corrected set")
+
+    def test_no_k_headers_in_corrected_set(self) -> None:
+        """No-K-number headers from visual verification must be present."""
+        if not self.csv_rows:
+            self.skipTest("Audit CSV not yet generated.")
+        corrected_ids = {r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"}
+        # Sample of the 24+ no-K entries verified on the PDF pages
+        sample = {"01-55", "03-51", "04-46", "06-07", "07-17", "07-30",
+                  "07-32", "08-20", "08-23", "13-49", "38-01"}
+        missing = sample - corrected_ids
+        self.assertFalse(missing, msg=f"No-K headers missing from corrected set: {missing}")
+
+    def test_38_01_in_corrected_set(self) -> None:
+        """38-01 (first entry in section 38, no K number) must be present."""
+        if not self.csv_rows:
+            self.skipTest("Audit CSV not yet generated.")
+        corrected_ids = {r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"}
+        self.assertIn("38-01", corrected_ids, msg="38-01 missing from corrected set")
+
+    # ------------------------------------------------------------------
+    # Verified true source gaps
+    # ------------------------------------------------------------------
+
+    def test_19_20_is_verified_true_source_gap(self) -> None:
+        """19-20 must be documented as a verified true source gap, not unresolved."""
+        if not self.overrides:
+            self.skipTest("Overrides file not yet created.")
+        true_gaps = self.overrides.get("verified_true_source_gaps", {})
+        self.assertIn("19-20", true_gaps, msg="19-20 not listed as verified true source gap")
+        self.assertEqual(
+            true_gaps["19-20"].get("status"), "verified-true-source-gap",
+            msg="19-20 status is not 'verified-true-source-gap'",
         )
 
-    def test_sections_with_extraction_failure_only_have_no_unresolved_gaps(self) -> None:
-        """Sections classified as 'extraction-failure-gap' must have zero IDs
-        needing visual verification."""
+    def test_exactly_one_verified_true_source_gap(self) -> None:
+        """After this verification pass, exactly one true source gap is expected."""
         if not self.audit_data:
             self.skipTest("Audit JSON not yet generated.")
-        violations = []
-        for s in self.audit_data.get("section_summaries", []):
-            if s["status"] != "extraction-failure-gap":
-                continue
-            needs_visual = s.get("missing_needs_visual_verification", [])
-            if needs_visual:
-                violations.append(
-                    f"Section {s['rhyme_section']:02d}: classified as extraction-failure-gap "
-                    f"but has unresolved IDs {needs_visual}"
-                )
-        self.assertFalse(violations, msg="\n".join(violations))
+        count = self.audit_data.get("metadata", {}).get("true_gap_count", -1)
+        self.assertEqual(
+            count, 1,
+            msg=f"Expected exactly 1 verified true source gap (19-20), got {count}",
+        )
 
     # ------------------------------------------------------------------
-    # Rendered / default IDs vs source set
+    # Rendered / default IDs vs corrected source set
     # ------------------------------------------------------------------
 
-    def test_rendered_ids_are_within_source_set(self) -> None:
-        """All IDs in generated TeX \\gsctarget must be in the parsed Schuessler source set."""
+    def test_rendered_ids_within_corrected_source_set(self) -> None:
+        """All \\gsctarget IDs in generated TeX must be within corrected source set."""
         if not self.audit_data:
             self.skipTest("Audit JSON not yet generated.")
-        outside = self.audit_data.get("outside_source_rows", [])
+        outside = self.audit_data.get("metadata", {}).get("outside_render_ids", [])
         self.assertFalse(
             outside,
-            msg=(
-                f"Rendered IDs outside the Schuessler source set: "
-                f"{[r['gsc_id'] for r in outside]}"
-            ),
+            msg=f"Rendered IDs outside corrected source set: {outside}",
         )
 
-    def test_render_default_ids_within_source_set(self) -> None:
-        """render_curated_series.DEFAULT_IDS must be a subset of parsed source IDs."""
+    def test_render_default_ids_within_corrected_source_set(self) -> None:
+        """render_curated_series.DEFAULT_IDS must be within corrected source set."""
         try:
             import render_curated_series
         except ImportError:
             self.skipTest("render_curated_series not importable.")
         if not self.csv_rows:
             self.skipTest("Audit CSV not yet generated.")
+        corrected_ids = {r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"}
+        outside = sorted(gid for gid in render_curated_series.DEFAULT_IDS if gid not in corrected_ids)
+        self.assertFalse(outside, msg=f"render DEFAULT_IDS outside corrected source: {outside[:20]}")
 
-        source_ids = {
-            row["gsc_id"]
-            for row in self.csv_rows
-            if row.get("extracted_from_schuessler_header") == "yes"
-        }
-        outside = sorted(
-            gid for gid in render_curated_series.DEFAULT_IDS
-            if gid not in source_ids
-        )
-        self.assertFalse(
-            outside,
-            msg=f"render_curated_series.DEFAULT_IDS contains IDs not in parsed source: {outside[:20]}",
-        )
-
-    def test_promote_default_ids_within_source_set(self) -> None:
-        """promote_series_packets.DEFAULT_IDS must be a subset of parsed source IDs."""
+    def test_promote_default_ids_within_corrected_source_set(self) -> None:
+        """promote_series_packets.DEFAULT_IDS must be within corrected source set."""
         try:
             import promote_series_packets
         except ImportError:
             self.skipTest("promote_series_packets not importable.")
         if not self.csv_rows:
             self.skipTest("Audit CSV not yet generated.")
-
-        source_ids = {
-            row["gsc_id"]
-            for row in self.csv_rows
-            if row.get("extracted_from_schuessler_header") == "yes"
-        }
+        corrected_ids = {r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"}
         promote_ids = getattr(promote_series_packets, "DEFAULT_IDS", [])
-        outside = sorted(gid for gid in promote_ids if gid not in source_ids)
-        self.assertFalse(
-            outside,
-            msg=f"promote_series_packets.DEFAULT_IDS contains IDs not in parsed source: {outside[:20]}",
-        )
+        outside = sorted(gid for gid in promote_ids if gid not in corrected_ids)
+        self.assertFalse(outside, msg=f"promote DEFAULT_IDS outside corrected source: {outside[:20]}")
 
     # ------------------------------------------------------------------
     # Report content integrity
     # ------------------------------------------------------------------
 
     def test_report_mentions_all_sections(self) -> None:
-        """The Markdown report must include a row for every section in the audit."""
-        if not self.report_path.exists():
-            self.skipTest("Audit report not yet generated.")
-        if not self.audit_data:
-            self.skipTest("Audit JSON not yet generated.")
+        if not self.report_path.exists() or not self.audit_data:
+            self.skipTest("Report or audit data not available.")
         report_text = self.report_path.read_text(encoding="utf-8")
         for s in self.audit_data.get("section_summaries", []):
-            section = s["rhyme_section"]
-            self.assertIn(
-                f"| {section:02d} |",
-                report_text,
-                msg=f"Section {section:02d} not found in audit report",
-            )
+            self.assertIn(f"| {s['rhyme_section']:02d} |", report_text)
 
-    def test_report_contains_source_page_information(self) -> None:
-        """The audit report must state which Schuessler PDF is the primary source."""
+    def test_report_contains_source_page_reference(self) -> None:
         if not self.report_path.exists():
-            self.skipTest("Audit report not yet generated.")
+            self.skipTest("Report not generated.")
         report_text = self.report_path.read_text(encoding="utf-8")
-        self.assertIn("Schuessler 2009", report_text)
         self.assertIn("Primary source:", report_text)
+        self.assertIn("Schuessler 2009", report_text)
+
+    def test_report_contains_verified_true_source_gap_section(self) -> None:
+        if not self.report_path.exists():
+            self.skipTest("Report not generated.")
+        report_text = self.report_path.read_text(encoding="utf-8")
+        self.assertIn("verified-true-source-gap", report_text)
+
+    def test_report_remaining_unresolved_says_none(self) -> None:
+        if not self.report_path.exists():
+            self.skipTest("Report not generated.")
+        report_text = self.report_path.read_text(encoding="utf-8")
+        self.assertIn("## Remaining unresolved source gaps", report_text)
+        self.assertIn("None.", report_text)
 
     def test_report_distinguishes_source_gaps_from_render_gaps(self) -> None:
-        """The audit report must use the correct terminology."""
         if not self.report_path.exists():
-            self.skipTest("Audit report not yet generated.")
+            self.skipTest("Report not generated.")
         report_text = self.report_path.read_text(encoding="utf-8")
         self.assertIn("Source gap", report_text)
-        # Forbidden misleading phrase: "missing from source" should not claim
-        # the missing ID is absent from Schuessler without verification.
-        # The required phrase "needs visual verification" flags uncertain gaps.
-        self.assertIn("visual verification", report_text.lower())
+        # Must NOT conflate "not rendered" with "missing from source"
+        self.assertNotIn("missing from source", report_text.lower())
+
+    # ------------------------------------------------------------------
+    # Build coverage model API backward compatibility
+    # ------------------------------------------------------------------
+
+    def test_parse_schuessler_headers_returns_corrected_set(self) -> None:
+        """parse_schuessler_headers() with apply_overrides=True must include repaired IDs."""
+        import build_coverage_model
+        from pathlib import Path as P
+        pdf = ROOT / "key references/Schuessler, Axel 2009/Schuessler 2009.pdf"
+        if not pdf.exists():
+            self.skipTest("Schuessler PDF not available.")
+        headers = build_coverage_model.parse_schuessler_headers(pdf, apply_overrides=True)
+        header_ids = {h["gsc_id"] for h in headers}
+        # Spot-check specific repairs
+        for gid in ("11-01", "11-02", "13-63", "29-40", "38-01", "01-55", "07-01"):
+            self.assertIn(gid, header_ids, msg=f"{gid} missing from parse_schuessler_headers output")
+        # 19-20 should NOT be in the corrected set (it's a verified true source gap)
+        self.assertNotIn("19-20", header_ids, msg="19-20 should not be in corrected source set")
+
+    def test_parse_schuessler_headers_without_overrides_misses_no_k_entries(self) -> None:
+        """Without overrides, no-K and OCR-l entries will be present due to parser improvements."""
+        import build_coverage_model
+        from pathlib import Path as P
+        pdf = ROOT / "key references/Schuessler, Axel 2009/Schuessler 2009.pdf"
+        if not pdf.exists():
+            self.skipTest("Schuessler PDF not available.")
+        # With the new parser, OCR-l and no-K headers are captured even without overrides
+        headers = build_coverage_model.parse_schuessler_headers(pdf, apply_overrides=False)
+        header_ids = {h["gsc_id"] for h in headers}
+        # These are parser-repaired even without overrides
+        self.assertIn("11-01", header_ids, msg="11-01 (OCR-l) missing without overrides")
+        self.assertIn("07-01", header_ids, msg="07-01 (split-line) missing without overrides")
+        self.assertIn("01-55", header_ids, msg="01-55 (no-K) missing without overrides")
 
 
 if __name__ == "__main__":

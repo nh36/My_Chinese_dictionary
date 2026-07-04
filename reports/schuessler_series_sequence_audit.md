@@ -1,172 +1,151 @@
 # Schuessler series sequence audit
 
-> **Terminology note:** "Source gap" means a number missing from the extracted Schuessler source
-> sequence. It does NOT mean the series is missing from the project's rendered dictionary.
-> These are separate questions.
+> **Terminology note:**
+> *Source gap* = a number missing from the extracted Schuessler source sequence.
+> *Corrected source ID* = parsed + parser-repaired + visually-verified extraction failures.
+> *Verified true source gap* = confirmed absent from Schuessler after page inspection.
+> Project render coverage is a separate question from source sequence integrity.
 
 ## Summary
 
-- Total parsed Schuessler source headers: 1246
-- K-token extraction failures (matched regex, no usable K number): 14
-- Split-line / near-miss headers detected: 23
-- Total explained source IDs (parsed + extraction failures + near-misses): 1272
-- Rhyme sections with parsed headers: 38
-- Sections contiguous (all IDs 1..max present): 11
-- Sections with source gaps (unexplained): 21
-- Sections with extraction-failure gaps only: 6
-- Source IDs needing visual verification: 29
+- Raw parsed Schuessler source headers: 1246
+- Parser-repaired headers (OCR fixes, split-line, cf-K, no-K): 58
+- Visual-verification overrides applied: 29
+- Total corrected source IDs: 1304
+- Verified true source gaps: 1 (19-20)
+- Rhyme sections with corrected headers: 38
+- Sections corrected-contiguous: 37
+- Sections with verified true source gaps: 1
+- Sections with unresolved source gaps: 0
 - Rendered IDs (generated TeX \\gsctarget): 1145
-- Rendered IDs outside source set: 0
-- Source IDs not yet rendered: 101
+- Rendered IDs outside corrected source set: 0
+- Source IDs not yet rendered: 159
 
 ## Section summary table
 
-Sections where `status = contiguous` have all series numbers 1..max present in the extracted source headers. Gaps labelled `extraction-failure-gap` are explained by OCR or layout failures detected in the near-miss pass. Gaps labelled `has-gap` require visual verification.
-
-| Section | Parsed | Min | Max | Missing | Extr-fail | Needs-visual | Status |
+| Section | Raw parsed | Corrected IDs | Parser repairs | Corrected missing | True gaps | Unresolved | Corrected status |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 01 | 68 | 1 | 73 | 5 | 3 | 2 | has-gap |
-| 02 | 40 | 1 | 40 | 0 | 0 | 0 | contiguous |
-| 03 | 67 | 1 | 69 | 2 | 1 | 1 | has-gap |
-| 04 | 64 | 1 | 66 | 2 | 1 | 1 | has-gap |
-| 05 | 38 | 1 | 39 | 1 | 1 | 0 | extraction-failure-gap |
-| 06 | 22 | 1 | 24 | 2 | 1 | 1 | has-gap |
-| 07 | 29 | 2 | 33 | 4 | 1 | 3 | starts-after-01 |
-| 08 | 21 | 1 | 24 | 3 | 1 | 2 | has-gap |
-| 09 | 33 | 1 | 33 | 0 | 0 | 0 | contiguous |
-| 10 | 40 | 1 | 40 | 0 | 0 | 0 | contiguous |
-| 11 | 20 | 5 | 24 | 4 | 4 | 0 | starts-after-01 |
-| 12 | 24 | 1 | 27 | 3 | 3 | 0 | extraction-failure-gap |
-| 13 | 74 | 1 | 78 | 4 | 3 | 1 | has-gap |
-| 14 | 24 | 2 | 25 | 1 | 0 | 1 | starts-after-01 |
-| 15 | 15 | 1 | 15 | 0 | 0 | 0 | contiguous |
-| 16 | 42 | 1 | 45 | 3 | 2 | 1 | has-gap |
-| 17 | 14 | 1 | 16 | 2 | 0 | 2 | has-gap |
-| 18 | 17 | 2 | 19 | 2 | 1 | 1 | starts-after-01 |
-| 19 | 22 | 1 | 23 | 1 | 0 | 1 | has-gap |
-| 20 | 19 | 1 | 19 | 0 | 0 | 0 | contiguous |
-| 21 | 37 | 1 | 38 | 1 | 0 | 1 | has-gap |
-| 22 | 18 | 1 | 19 | 1 | 0 | 1 | has-gap |
-| 23 | 31 | 1 | 32 | 1 | 0 | 1 | has-gap |
-| 24 | 56 | 1 | 58 | 2 | 1 | 1 | has-gap |
-| 25 | 43 | 1 | 44 | 1 | 1 | 0 | extraction-failure-gap |
-| 26 | 39 | 1 | 39 | 0 | 0 | 0 | contiguous |
-| 27 | 20 | 1 | 20 | 0 | 0 | 0 | contiguous |
-| 28 | 20 | 1 | 20 | 0 | 0 | 0 | contiguous |
-| 29 | 43 | 1 | 44 | 1 | 1 | 0 | extraction-failure-gap |
-| 30 | 21 | 1 | 22 | 1 | 0 | 1 | has-gap |
-| 31 | 23 | 1 | 24 | 1 | 0 | 1 | has-gap |
-| 32 | 40 | 1 | 40 | 0 | 0 | 0 | contiguous |
-| 33 | 34 | 1 | 36 | 2 | 0 | 2 | has-gap |
-| 34 | 32 | 1 | 32 | 0 | 0 | 0 | contiguous |
-| 35 | 20 | 1 | 21 | 1 | 0 | 1 | has-gap |
-| 36 | 24 | 1 | 27 | 3 | 0 | 3 | has-gap |
-| 37 | 21 | 1 | 21 | 0 | 0 | 0 | contiguous |
-| 38 | 31 | 2 | 32 | 1 | 1 | 0 | starts-after-01 |
+| 01 | 72 | 73 | 5 | 0 | 0 | 0 | corrected-contiguous |
+| 02 | 40 | 40 | 0 | 0 | 0 | 0 | corrected-contiguous |
+| 03 | 69 | 69 | 2 | 0 | 0 | 0 | corrected-contiguous |
+| 04 | 66 | 66 | 2 | 0 | 0 | 0 | corrected-contiguous |
+| 05 | 39 | 39 | 1 | 0 | 0 | 0 | corrected-contiguous |
+| 06 | 23 | 24 | 2 | 0 | 0 | 0 | corrected-contiguous |
+| 07 | 34 | 34 | 5 | 0 | 0 | 0 | corrected-contiguous |
+| 08 | 24 | 24 | 3 | 0 | 0 | 0 | corrected-contiguous |
+| 09 | 33 | 33 | 0 | 0 | 0 | 0 | corrected-contiguous |
+| 10 | 41 | 41 | 1 | 0 | 0 | 0 | corrected-contiguous |
+| 11 | 24 | 24 | 4 | 0 | 0 | 0 | corrected-contiguous |
+| 12 | 27 | 27 | 3 | 0 | 0 | 0 | corrected-contiguous |
+| 13 | 78 | 78 | 4 | 0 | 0 | 0 | corrected-contiguous |
+| 14 | 24 | 25 | 1 | 0 | 0 | 0 | corrected-contiguous |
+| 15 | 15 | 15 | 0 | 0 | 0 | 0 | corrected-contiguous |
+| 16 | 45 | 45 | 3 | 0 | 0 | 0 | corrected-contiguous |
+| 17 | 15 | 16 | 2 | 0 | 0 | 0 | corrected-contiguous |
+| 18 | 19 | 19 | 2 | 0 | 0 | 0 | corrected-contiguous |
+| 19 | 22 | 22 | 0 | 1 | 1 | 0 | verified-true-source-gap |
+| 20 | 19 | 19 | 0 | 0 | 0 | 0 | corrected-contiguous |
+| 21 | 38 | 38 | 1 | 0 | 0 | 0 | corrected-contiguous |
+| 22 | 19 | 19 | 1 | 0 | 0 | 0 | corrected-contiguous |
+| 23 | 32 | 32 | 1 | 0 | 0 | 0 | corrected-contiguous |
+| 24 | 58 | 58 | 2 | 0 | 0 | 0 | corrected-contiguous |
+| 25 | 44 | 44 | 1 | 0 | 0 | 0 | corrected-contiguous |
+| 26 | 39 | 39 | 0 | 0 | 0 | 0 | corrected-contiguous |
+| 27 | 20 | 20 | 0 | 0 | 0 | 0 | corrected-contiguous |
+| 28 | 20 | 20 | 0 | 0 | 0 | 0 | corrected-contiguous |
+| 29 | 44 | 44 | 1 | 0 | 0 | 0 | corrected-contiguous |
+| 30 | 22 | 22 | 1 | 0 | 0 | 0 | corrected-contiguous |
+| 31 | 23 | 24 | 1 | 0 | 0 | 0 | corrected-contiguous |
+| 32 | 40 | 40 | 0 | 0 | 0 | 0 | corrected-contiguous |
+| 33 | 35 | 36 | 2 | 0 | 0 | 0 | corrected-contiguous |
+| 34 | 32 | 32 | 0 | 0 | 0 | 0 | corrected-contiguous |
+| 35 | 21 | 21 | 1 | 0 | 0 | 0 | corrected-contiguous |
+| 36 | 28 | 28 | 4 | 0 | 0 | 0 | corrected-contiguous |
+| 37 | 22 | 22 | 1 | 0 | 0 | 0 | corrected-contiguous |
+| 38 | 31 | 32 | 1 | 0 | 0 | 0 | corrected-contiguous |
 
-## K-token extraction failures
+## Visual verification decisions
 
-These headers matched the GSC ID regex but produced no usable K tokens, typically because
-OCR rendered `1` as `l` (ell) in the K number (e.g., `K.l203` instead of `K.1203`). They are treated as **verified-extraction-failure** gaps.
+| GSC ID | Verified status | PDF page | Extraction failure type | Verification note |
+| --- | --- | ---: | --- | --- |
+| `01-05` | verified-source-id | 72 | bare-eq-k-missing-gsc-id | Page 72: parsed 01-04 (=K.52) on line 13, then bare '=K.56' on line 16 with no G |
+| `01-55` | verified-source-id | 82 | no-k-number-header | Page 82: '1-55' line visible with Man d. MC LHan OCM column headers but no = K.  |
+| `03-51` | verified-source-id | 111 | no-k-number-header | Page 111: '3-51' line with Man d. MC LHan OCM column headers but no = K. number. |
+| `04-46` | verified-source-id | 127 | no-k-number-header | Page 127 (not 126): '4-46' line with Man d. MC LHan OCM column headers but no =  |
+| `06-07` | verified-source-id | 140 | no-k-number-header | Page 140: '6-7' line with 'Man d .' (note OCR space) MC LHan OCM but no = K. num |
+| `07-17` | verified-source-id | 150 | no-k-number-header | Page 150: '7-17' line with Man d. MC LHan OCM but no = K. number. |
+| `07-30` | verified-source-id | 152 | no-k-number-header | Page 152: '7-30' line with Mand. MC LHan OCM but no = K. number. |
+| `07-32` | verified-source-id | 153 | no-k-number-header | Page 153: '7-32' line with Man d. MC LHan OCM but no = K. number. |
+| `08-20` | verified-source-id | 158 | no-k-number-header | Page 158: '8-20' line with Mand. MC LHan OCM but no = K. number. |
+| `08-23` | verified-source-id | 158 | no-k-number-header | Page 158: '8-23' line with Man d. MC LHan OCM but no = K. number. |
+| `13-49` | verified-source-id | 205 | no-k-number-header | Page 205: '13-49' line with Man d. MC LHan OCM but no = K. number. |
+| `14-01` | verified-source-id | 210 | header-line-dropped | Pages 209-210: Section 14 begins with data rows (buc/krfikh etc.) before 14-2 =  |
+| `16-25` | verified-source-id | 225 | no-k-number-header | Page 225: '16-25' line with Man d. MC LHan OCM but no = K. number. |
+| `17-04` | verified-source-id | 231 | no-k-number-header | Page 231: '17-4' appears as a standalone line between 17-3 and 17-5. No = K. fol |
+| `17-10` | verified-source-id | 233 | no-k-number-header | Page 233: '17-10' line with Man d. MC LHan OCM but no = K. number. |
+| `18-14` | verified-source-id | 241 | no-k-number-header | Page 241: '18-14' line with Mand. MC LHan OCM but no = K. number. |
+| `21-32` | verified-source-id | 262 | no-k-number-header | Page 262: '21-32' line with Man d. MC LHan OCM but no = K. number. |
+| `22-15` | verified-source-id | 268 | no-k-number-header | Page 268: '22-15' line with Mand. MC LHan OCM but no = K. number. |
+| `23-30` | verified-source-id | 275 | no-k-number-header | Page 275: '23-30' line with Man d. MC LHan OCM but no = K. number. |
+| `24-06` | verified-source-id | 277 | no-k-number-header | Page 277: '24-6' line with Man d. MC LHan OCM but no = K. number. |
+| `30-15` | verified-source-id | 332 | no-k-number-header | Page 332: '30-15' line with Man d. MC LHan OCM but no = K. number. |
+| `31-13` | verified-source-id | 338 | one-liner-no-header-format | Page 338: '31-13' appears as a single-line entry with character data (not column |
+| `33-21` | verified-source-id | 354 | no-k-number-header | Page 354: '33-21' line with Mand. MC but truncated LHan/OCM columns. No = K. num |
+| `33-31` | verified-source-id | 356 | no-k-number-header | Page 356: '33-31' line with Man d. MC LHan OCM but no = K. number. |
+| `35-08` | verified-source-id | 368 | no-k-number-header | Page 368: '35-8' line with Man d. MC LHan OCM but no = K. number. |
+| `36-08` | verified-source-id | 373 | no-k-number-header | Page 373: '36-8' line with Man d. MC LHan OCM but no = K. number. |
+| `36-15` | verified-source-id | 375 | no-k-number-header | Page 375: '36-15' line with Man d. MC LHan OCM but no = K. number. |
+| `36-20` | verified-source-id | 376 | no-k-number-header | Page 376: '36-20' line with Man d. MC LHan OCM but no = K. number. |
+| `38-01` | verified-source-id | 385 | no-k-number-header | Page 385: First entry in section 38. OCR rendered '38-1' as '38-l'. The entry ha |
+| `19-20` | verified-true-source-gap | 248 | — | Page 248: Section 19 shows 19-18, 19-18A, 19-19 (= K. 354), then directly 19-21  |
 
-| GSC ID | Page | Line | Raw line | Failure reason |
-| --- | ---: | ---: | --- | --- |
-| `04-60` | 129 | 29 | `4-60 = K.l237y Man d.              MC              LHan             OCM` | ocr-l-for-1 |
-| `11-01` | 181 | 14 | `11-1 =K.l203          Man d.       MC             LHan           OCM` | ocr-l-for-1 |
-| `11-02` | 181 | 18 | `11-2 = K.l225 Man d.               MC             LHan           OCM` | ocr-l-for-1 |
-| `11-03` | 181 | 24 | `11-3 = K.l226 Man d.               MC             LHan           OCM` | ocr-l-for-1 |
-| `11-04` | 181 | 45 | `11-4   = K.l213       Man d.       MC             LHan           OCM` | ocr-l-for-1 |
-| `12-17` | 192 | 52 | `12-17    = K.l195      Man d.         MC             LHan            OCM` | ocr-l-for-1 |
-| `13-28` | 200 | 38 | `13-28 =K.l046          Man d.          MC             LHan            OCM` | ocr-l-for-1 |
-| `13-29` | 200 | 41 | `13-29 =K.l047        Man d.      MC         LHan        OCM` | ocr-l-for-1 |
-| `16-04` | 220 | 7 | `16-4 = K.ll62          Man d.          MC            LHan                 OCM` | ocr-l-for-1-double |
-| `16-05` | 220 | 18 | `16-5 = K.ll63          Man d.           MC              LHan              OCM` | ocr-l-for-1-double |
-| `18-01` | 235 | 26 | `18-1 =K.l               Man d.        MC            LHan -a < -ai OCM` | ocr-l-alone |
-| `24-04` | 277 | 35 | `24-4 = K.l42           Man d.       MC              LHan         OCM` | ocr-l-for-1 |
-| `25-04` | 290 | 46 | `25-4 =K.l60          Man d.      MC            LHan             OCM` | ocr-l-for-1 |
-| `29-40` | 328 | 35 | `29-40 = K. (1237m)                   MC            LHan           OCM` | parenthesized-k-number |
+## Parser repairs now integrated
 
-## Unparsed possible Schuessler headers / near misses
+| GSC ID | Repair type | Raw | Corrected | PDF page |
+| --- | --- | --- | --- | ---: |
+| `04-60` | ocr-l-for-1 | `l237y` | `1237y` | 129 |
+| `11-01` | ocr-l-for-1 | `l203` | `1203` | 181 |
+| `11-02` | ocr-l-for-1 | `l225` | `1225` | 181 |
+| `11-03` | ocr-l-for-1 | `l226` | `1226` | 181 |
+| `11-04` | ocr-l-for-1 | `l213` | `1213` | 181 |
+| `12-17` | ocr-l-for-1 | `l195` | `1195` | 192 |
+| `13-28` | ocr-l-for-1 | `l046` | `1046` | 200 |
+| `13-29` | ocr-l-for-1 | `l047` | `1047` | 200 |
+| `16-04` | ocr-l-for-1-double | `ll62` | `1162` | 220 |
+| `16-05` | ocr-l-for-1-double | `ll63` | `1163` | 220 |
+| `18-01` | ocr-l-alone | `l` | `1` | 235 |
+| `24-04` | ocr-l-for-1 | `l42` | `142` | 277 |
+| `25-04` | ocr-l-for-1 | `l60` | `160` | 290 |
+| `29-40` | parenthesized-k-number | `(1237m)` | `1237m` | 328 |
+| `01-11` | split-line | 1-11 |         = K. 32            Mand. MC | 73 |
+| `01-23` | split-line | 1-23 |         = K. 97,43 | 75 |
+| `01-60` | split-line | 1-60 |        =K.87 | 84 |
+| `03-53` | split-line | 3-53 |        = K. 704       Mand. | 112 |
+| `05-22` | split-line | 5-22 |         = K. 944, 932 Mand. | 135 |
+| `06-08` | split-line | 6-8 |        = K. 890 | 140 |
+| `07-01` | split-line | 7-1 |        = K. 876          Man d. | 145 |
+| `08-06` | split-line | 8-6 |       =K. 860 | 155 |
+| `12-04` | split-line | 12-4 |        = K.1184 | 188 |
+| `12-06` | split-line | 12-6 |         = K. 1175      Mand. | 189 |
 
-These lines were not captured by the primary header regex but exhibit header-like structure. They are treated as **verified-extraction-failure** gaps where a GSC ID is identifiable.
+## Rendered IDs outside corrected source set
 
-| GSC ID | Page | Line | Raw line | Reason suspected | Notes |
-| --- | ---: | ---: | --- | --- | --- |
-| `(unknown)` | 72 | 16 | `       =K.56               Man d.   MC          LHan       OCM` | bare-eq-k-missing-gsc-id | Line has = K. without a GSC ID prefix; nearest IDs: ['01-04', '01-06'] |
-| `(unknown)` | 73 | 23 | `        = K. 32            Mand. MC` | bare-eq-k-missing-gsc-id | Line has = K. without a GSC ID prefix; nearest IDs: [] |
-| `(unknown)` | 75 | 19 | `        = K. 97,43` | bare-eq-k-missing-gsc-id | Line has = K. without a GSC ID prefix; nearest IDs: ['01-22'] |
-| `(unknown)` | 84 | 23 | `       =K.87` | bare-eq-k-missing-gsc-id | Line has = K. without a GSC ID prefix; nearest IDs: ['01-59'] |
-| `(unknown)` | 112 | 6 | `       = K. 704       Mand.` | bare-eq-k-missing-gsc-id | Line has = K. without a GSC ID prefix; nearest IDs: [] |
-| `(unknown)` | 135 | 53 | `        = K. 944, 932 Mand.` | bare-eq-k-missing-gsc-id | Line has = K. without a GSC ID prefix; nearest IDs: [] |
-| `(unknown)` | 140 | 21 | `       = K. 890` | bare-eq-k-missing-gsc-id | Line has = K. without a GSC ID prefix; nearest IDs: [] |
-| `(unknown)` | 145 | 5 | `       = K. 876          Man d.` | bare-eq-k-missing-gsc-id | Line has = K. without a GSC ID prefix; nearest IDs: [] |
-| `(unknown)` | 155 | 37 | `      =K. 860` | bare-eq-k-missing-gsc-id | Line has = K. without a GSC ID prefix; nearest IDs: [] |
-| `(unknown)` | 188 | 47 | `       = K.1184` | bare-eq-k-missing-gsc-id | Line has = K. without a GSC ID prefix; nearest IDs: [] |
-| `(unknown)` | 189 | 22 | `        = K. 1175      Mand.` | bare-eq-k-missing-gsc-id | Line has = K. without a GSC ID prefix; nearest IDs: [] |
-| `01-11` | 73 | 21 | `1-11` | split-line-header | GSC ID alone on line 21; = K. on line 23:         = K. 32            Mand. MC |
-| `01-23` | 75 | 17 | `1-23` | split-line-header | GSC ID alone on line 17; = K. on line 19:         = K. 97,43 |
-| `01-60` | 84 | 21 | `1-60` | split-line-header | GSC ID alone on line 21; = K. on line 23:        =K.87 |
-| `03-53` | 112 | 4 | `3-53` | split-line-header | GSC ID alone on line 4; = K. on line 6:        = K. 704       Mand. |
-| `05-22` | 135 | 51 | `5-22` | split-line-header | GSC ID alone on line 51; = K. on line 53:         = K. 944, 932 Mand. |
-| `06-08` | 140 | 16 | `6-8` | split-line-header | GSC ID alone on line 16; = K. on line 21:        = K. 890 |
-| `07-01` | 145 | 3 | `7-1` | split-line-header | GSC ID alone on line 3; = K. on line 5:        = K. 876          Man d. |
-| `08-06` | 155 | 34 | `8-6` | split-line-header | GSC ID alone on line 34; = K. on line 37:       =K. 860 |
-| `12-04` | 188 | 45 | `12-4` | split-line-header | GSC ID alone on line 45; = K. on line 47:        = K.1184 |
-| `12-06` | 189 | 20 | `12-6` | split-line-header | GSC ID alone on line 20; = K. on line 22:         = K. 1175      Mand. |
-| `13-63` | 207 | 15 | `13-63 (cf. K. 647)      Mand.          MC            LHan           OC` | cf-k-variant-header | Uses '(cf. K. nnn)' format instead of '= K. nnn' |
-| `38-01` | 385 | 4 | `38-l` | no-k-number-header | GSC ID alone with no = K. line found; may be an entry with no Karlgren number. |
+None. All IDs in the rendered TeX are present in the corrected Schuessler source set.
 
-## Source gaps needing visual verification
+## Remaining unresolved source gaps
 
-These IDs are missing from the extracted source sequence and could not be explained by any
-known extraction failure pattern. Each must be inspected on the Schuessler PDF pages near
-its neighbors before being classified as a true source gap or an extraction failure.
-
-| GSC ID | Previous parsed ID (approx) | Next parsed ID (approx) | Pages to inspect | Status |
-| --- | --- | --- | --- | --- |
-| `01-05` | `01-04` | `01-06` | inspect p. around neighbors | needed |
-| `01-55` | `01-54` | `01-56` | inspect p. around neighbors | needed |
-| `03-51` | `03-50` | `03-52` | inspect p. around neighbors | needed |
-| `04-46` | `04-45` | `04-47` | inspect p. around neighbors | needed |
-| `06-07` | `06-06` | `06-08` | inspect p. around neighbors | needed |
-| `07-17` | `07-16` | `07-18` | inspect p. around neighbors | needed |
-| `07-30` | `07-29` | `07-31` | inspect p. around neighbors | needed |
-| `07-32` | `07-31` | `07-33` | inspect p. around neighbors | needed |
-| `08-20` | `08-19` | `08-21` | inspect p. around neighbors | needed |
-| `08-23` | `08-22` | `08-24` | inspect p. around neighbors | needed |
-| `13-49` | `13-48` | `13-50` | inspect p. around neighbors | needed |
-| `14-01` | `(section start)` | `14-02` | inspect p. around neighbors | needed |
-| `16-25` | `16-24` | `16-26` | inspect p. around neighbors | needed |
-| `17-04` | `17-03` | `17-05` | inspect p. around neighbors | needed |
-| `17-10` | `17-09` | `17-11` | inspect p. around neighbors | needed |
-| `18-14` | `18-13` | `18-15` | inspect p. around neighbors | needed |
-| `19-20` | `19-19` | `19-21` | inspect p. around neighbors | needed |
-| `21-32` | `21-31` | `21-33` | inspect p. around neighbors | needed |
-| `22-15` | `22-14` | `22-16` | inspect p. around neighbors | needed |
-| `23-30` | `23-29` | `23-31` | inspect p. around neighbors | needed |
-| `24-06` | `24-05` | `24-07` | inspect p. around neighbors | needed |
-| `30-15` | `30-14` | `30-16` | inspect p. around neighbors | needed |
-| `31-13` | `31-12` | `31-14` | inspect p. around neighbors | needed |
-| `33-21` | `33-20` | `33-22` | inspect p. around neighbors | needed |
-| `33-31` | `33-30` | `33-32` | inspect p. around neighbors | needed |
-| `35-08` | `35-07` | `35-09` | inspect p. around neighbors | needed |
-| `36-08` | `36-07` | `36-09` | inspect p. around neighbors | needed |
-| `36-15` | `36-14` | `36-16` | inspect p. around neighbors | needed |
-| `36-20` | `36-19` | `36-21` | inspect p. around neighbors | needed |
-
-## Rendered IDs outside source set
-
-None. All IDs in the rendered TeX are present in the parsed Schuessler source headers.
+None.
 
 ## Project coverage snapshot
 
-- **Complete** (source-extracted + rendered in generated TeX): 1145
-- **Source-only** (extracted but not yet rendered): 101
-- **Extraction failures** (not in parsed set): 55
-- **Source gaps needing visual verification**: 29
+- **Complete** (corrected source + rendered): 1145
+- **Source-only** (corrected source, not yet rendered): 159
+- **Verified true source gaps**: 1
+- **Unresolved source gaps**: 0
 
 For the complete per-ID coverage table see `data/derived/schuessler_series_sequence_audit.csv`.
 
 ---
 Generated by `scripts/audit_schuessler_series_sequence.py`.
 Primary source: `key references/Schuessler, Axel 2009/Schuessler 2009.pdf`.
+Overrides: `data/source_verification/schuessler_series_sequence_overrides.json`.
