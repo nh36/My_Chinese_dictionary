@@ -434,6 +434,34 @@
       "needs_image_check": false,
       "verification_note": "PDF image inspection of p248 confirms '19-20 = K. 1238jk' is present in the printed source between 19-19 and 19-21. pdftotext completely dropped the bold header line; only the data rows (sub-entries jk etc.) appear in the extracted text. The K token '1238jk' is a compact range for K.1238j and K.1238k.",
       "is_cross_reference_only": false
+    },
+    "32-35": {
+      "status": "verified-source-id",
+      "pdf_page": 348,
+      "source_header_raw": "32-35 = K. 383",
+      "k_tokens": [
+        "383"
+      ],
+      "extraction_failure_type": "none",
+      "verification_method": "pdf-image",
+      "confidence": "high",
+      "needs_image_check": false,
+      "verification_note": "PDF image (p348) confirms K. 383. Wikiversity says K.363 (different base) — genuine Schuessler/Wikiversity disagreement, not OCR. Schuessler source is authoritative.",
+      "is_cross_reference_only": false
+    },
+    "33-10": {
+      "status": "verified-source-id",
+      "pdf_page": 352,
+      "source_header_raw": "33-10 = K. 449",
+      "k_tokens": [
+        "449"
+      ],
+      "extraction_failure_type": "none",
+      "verification_method": "pdf-image",
+      "confidence": "high",
+      "needs_image_check": false,
+      "verification_note": "PDF image (p352) confirms K. 449. Wikiversity says K.499 (different base) — genuine Schuessler/Wikiversity disagreement, not OCR. Schuessler source is authoritative.",
+      "is_cross_reference_only": false
     }
   },
   "verified_true_source_gaps": {},
@@ -578,6 +606,50 @@
       "verification_method": "parser-pattern",
       "confidence": "high",
       "needs_image_check": false
+    },
+    "32-11": {
+      "repair_type": "ocr-l-to-1-mid-token",
+      "raw_k": "125lf",
+      "normalized_k": "1251f",
+      "pdf_page": 344,
+      "source_line_raw": "32-11 = K. 125lf",
+      "verification_method": "pdf-image",
+      "confidence": "high",
+      "needs_image_check": false,
+      "verification_note": "PDF image (p344) shows '32-11 = K. 1251f'. pdftotext gave '125lf' — digit 1 before suffix f became l. Fixed by mid-token l→1 OCR rule."
+    },
+    "32-25": {
+      "repair_type": "ocr-l-to-1-trailing",
+      "raw_k": "12511",
+      "normalized_k": "1251l",
+      "pdf_page": 346,
+      "source_line_raw": "32-25 = K. 12511 The MC rime is ambiguous...",
+      "verification_method": "pdf-image",
+      "confidence": "high",
+      "needs_image_check": false,
+      "verification_note": "PDF image (p346) confirms K. 1251l — final 'l' (subletter l) was OCR'd as '1', making '12511'. Wikiversity confirms 1251l."
+    },
+    "32-27": {
+      "repair_type": "ocr-l-to-1-mid-token",
+      "raw_k": "125lij",
+      "normalized_k": "1251ij",
+      "pdf_page": 346,
+      "source_line_raw": "32-27 = K. 125lij",
+      "verification_method": "pdf-image",
+      "confidence": "high",
+      "needs_image_check": false,
+      "verification_note": "PDF image (p346) shows '32-27 = K. 1251ij'. pdftotext gave '125lij' — digit 1 before ij became l. Fixed by mid-token l→1 OCR rule."
+    },
+    "32-34": {
+      "repair_type": "ocr-l-to-1-trailing",
+      "raw_k": "12411",
+      "normalized_k": "1241l",
+      "pdf_page": 348,
+      "source_line_raw": "32-34 = K.12411 Mand...",
+      "verification_method": "pdf-image",
+      "confidence": "high",
+      "needs_image_check": false,
+      "verification_note": "PDF image (p348) confirms K. 1241l — final 'l' (subletter l) was OCR'd as '1', making '12411'. Wikiversity confirms 1241l."
     }
   },
   "split_line_headers": {
@@ -695,5 +767,27 @@
     "wikiversity-secondary: corroborated by Wikiversity CGSR list (secondary source, not primary)",
     "pdf-image: verified by inspecting actual PDF page image (not yet used)",
     "mixed: multiple methods combined"
-  ]
+  ],
+  "k_token_corrections": {
+    "32-25": {
+      "raw_k": "12511",
+      "normalized_k": "1251l",
+      "k_tokens": [
+        "1251l"
+      ],
+      "repair_type": "ocr-trailing-l-to-1",
+      "pdf_page": 346,
+      "verification_method": "pdf-image"
+    },
+    "32-34": {
+      "raw_k": "12411",
+      "normalized_k": "1241l",
+      "k_tokens": [
+        "1241l"
+      ],
+      "repair_type": "ocr-trailing-l-to-1",
+      "pdf_page": 348,
+      "verification_method": "pdf-image"
+    }
+  }
 }

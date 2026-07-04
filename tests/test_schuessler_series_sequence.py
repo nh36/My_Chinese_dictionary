@@ -553,11 +553,13 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
 
     def test_pdf_image_verified_entries_are_legitimate(self) -> None:
         """Entries with verification_method=pdf-image have been confirmed by actual image inspection.
-        The verified IDs are: 14-01, 17-04, 19-20, 31-13, 38-01."""
+        The verified IDs are: 14-01, 17-04, 19-20, 31-13, 38-01 (original set),
+        plus 32-11, 32-25, 32-27, 32-34, 32-35, 33-10 (Wikiversity crosscheck review)."""
         if not self.overrides:
             self.skipTest("Overrides file not yet created.")
         image_verified_ids = {
-            "14-01", "17-04", "19-20", "31-13", "38-01"
+            "14-01", "17-04", "19-20", "31-13", "38-01",
+            "32-11", "32-25", "32-27", "32-34", "32-35", "33-10",
         }
         claimed_image = {}
         for section in ("verified_source_ids", "verified_true_source_gaps"):
@@ -688,6 +690,111 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
             first_char_cols,
             msg="Crosscheck CSV should have 'first_character' columns for Wikiversity character data",
         )
+
+
+    # ------------------------------------------------------------------
+    # K-token expansion edge cases
+    # ------------------------------------------------------------------
+
+    def test_compact_k_token_expansion_edge_cases(self) -> None:
+        """Test that K-token expansion handles edge cases correctly."""
+        import sys
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "build_coverage_model",
+            ROOT / "scripts" / "build_coverage_model.py",
+        )
+        bcm = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(bcm)
+
+        # Consecutive letters expand (jk: j→k)
+        tokens, has_range = bcm.expand_k_token_blob("1238jk")
+        self.assertEqual(tokens, ["1238j", "1238k"])
+        self.assertTrue(has_range)
+
+        # Another consecutive pair (mn)
+        tokens, has_range = bcm.expand_k_token_blob("1070mn")
+        self.assertEqual(tokens, ["1070m", "1070n"])
+        self.assertTrue(has_range)
+
+        # Non-consecutive letters do NOT auto-expand (j and l differ by 2)
+        tokens, has_range = bcm.expand_k_token_blob("1238jl")
+        self.assertEqual(len(tokens), 1, msg="Non-consecutive 'jl' should not expand into two tokens")
+
+        # Explicit hyphen range still works
+        tokens, _ = bcm.expand_k_token_blob("1070m-n")
+        self.assertEqual(tokens, ["1070m", "1070n"])
+
+        # Single letter suffix — no expansion
+        tokens, _ = bcm.expand_k_token_blob("1238j")
+        self.assertEqual(tokens, ["1238j"])
+
+        # Bare digits — no suffix
+        tokens, _ = bcm.expand_k_token_blob("50")
+        self.assertEqual(tokens, ["50"])
+
+        # ij compact range (consecutive: i=105, j=106)
+        tokens, has_range = bcm.expand_k_token_blob("1251ij")
+        self.assertEqual(tokens, ["1251i", "1251j"])
+        self.assertTrue(has_range)
+
+    def test_ocr_mid_token_l_to_1_normalization(self) -> None:
+        """_normalize_k_blob_ocr must fix mid-token l between a digit run and a letter."""
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "build_coverage_model",
+            ROOT / "scripts" / "build_coverage_model.py",
+        )
+        bcm = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(bcm)
+
+        # 32-11 case: '125lf' → '1251f'
+        self.assertEqual(bcm._normalize_k_blob_ocr("125lf"), "1251f")
+        # 32-27 case: '125lij' → '1251ij'
+        self.assertEqual(bcm._normalize_k_blob_ocr("125lij"), "1251ij")
+        # Leading l still repaired: 'l251f' → '1251f'
+        self.assertEqual(bcm._normalize_k_blob_ocr("l251f"), "1251f")
+        # Trailing digit (no following letter) — mid-token rule must NOT fire on trailing l→1
+        # e.g. '12511' (the 32-25 OCR case) must NOT be touched by the mid-token rule
+        # (it's handled by k_token_corrections override instead)
+        self.assertEqual(bcm._normalize_k_blob_ocr("12511"), "12511")
+
+    def test_32_11_and_32_27_k_tokens_corrected_by_parser(self) -> None:
+        """After the mid-token OCR fix, 32-11 should have k_tokens=['1251f'] and
+        32-27 should have k_tokens=['1251i','1251j'] in the crosscheck CSV."""
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        if not csv_path.exists():
+            self.skipTest("Wikiversity crosscheck CSV not yet generated.")
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        for gid, expected_status in [("32-11", None), ("32-27", None)]:
+            row = next((r for r in rows if r.get("gsc_id") == gid), None)
+            if row is None:
+                self.skipTest(f"{gid} not in crosscheck CSV.")
+            status = row.get("agreement_status", "")
+            self.assertNotEqual(
+                status, "true-k-token-disagreement",
+                msg=f"{gid} status is '{status}' — should be resolved after OCR fix, not still disagreeing",
+            )
+
+    def test_32_35_and_33_10_remain_genuine_disagreements(self) -> None:
+        """32-35 (Schuessler K.383) and 33-10 (Schuessler K.449) are confirmed from
+        PDF images. Wikiversity disagrees (K.363, K.499). These are genuine source
+        differences and must remain as true-k-token-disagreement, not be silently fixed."""
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        if not csv_path.exists():
+            self.skipTest("Wikiversity crosscheck CSV not yet generated.")
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        for gid in ("32-35", "33-10"):
+            row = next((r for r in rows if r.get("gsc_id") == gid), None)
+            if row is None:
+                self.skipTest(f"{gid} not in crosscheck CSV.")
+            status = row.get("agreement_status", "")
+            self.assertEqual(
+                status, "true-k-token-disagreement",
+                msg=f"{gid} status is '{status}' — expected 'true-k-token-disagreement' (confirmed genuine source difference)",
+            )
 
 
 if __name__ == "__main__":

@@ -587,24 +587,91 @@ def render_report(
         "",
     ]
 
-    # True K-token disagreements
+    # True K-token disagreements — split into OCR-resolved and genuine
     true_disagree = by_status.get("true-k-token-disagreement", [])
+    # These were OCR extraction errors now fixed by the mid-token l→1 rule or
+    # k_token_corrections overrides. They appear as true-k-token-disagreement only
+    # if the correction has not yet propagated to the crosscheck output file.
+    _OCR_RESOLVED_IDS = {"32-11", "32-25", "32-27", "32-34"}
+    # Genuine Schuessler/Wikiversity source disagreements confirmed by PDF image.
+    _GENUINE_DISAGREE_IDS = {"32-35", "33-10"}
+    ocr_resolved = [r for r in true_disagree if r["gsc_id"] in _OCR_RESOLVED_IDS]
+    genuine = [r for r in true_disagree if r["gsc_id"] in _GENUINE_DISAGREE_IDS]
+    other = [r for r in true_disagree if r["gsc_id"] not in _OCR_RESOLVED_IDS | _GENUINE_DISAGREE_IDS]
+
     lines += [
-        "## True K-token disagreements (human review required)",
+        "## True K-token disagreements",
         "",
-        "These 6 rows have Schuessler K base numbers that genuinely differ from Wikiversity K base",
-        "numbers. Each requires human verification of which source is correct for that GSC ID.",
-        "Do not attempt automatic correction.",
-        "",
-        "| GSC ID | Schuessler K | Wikiversity CGSR K | Wikiversity B&S K | Recommended action |",
-        "| --- | --- | --- | --- | --- |",
     ]
-    for r in sorted(true_disagree, key=lambda x: x["gsc_id"]):
-        sch_k = r.get("schuessler_k_tokens") or "—"
-        cgsr_k = r.get("wikiversity_cgsr_k_tokens") or "—"
-        bs_k = r.get("wikiversity_bs_k_tokens") or "—"
-        lines.append(f"| `{r['gsc_id']}` | {sch_k} | {cgsr_k} | {bs_k} | human-review |")
-    lines.append("")
+
+    if ocr_resolved:
+        lines += [
+            "### OCR errors (resolved by parser fix or k_token_corrections)",
+            "",
+            "These rows previously showed as disagreements because pdftotext OCR mangled",
+            "the K token. The parser mid-token l→1 rule (32-11, 32-27) and explicit",
+            "`k_token_corrections` overrides (32-25, 32-34) correct them. After rebuilding",
+            "the coverage model they should show `base-token-agrees` or `exact-token-agrees`.",
+            "",
+            "| GSC ID | Raw OCR K | Corrected K | Wikiversity CGSR K | Resolution |",
+            "| --- | --- | --- | --- | --- |",
+        ]
+        _OCR_NOTES = {
+            "32-11": ("125lf", "1251f", "mid-token l→1 parser rule"),
+            "32-25": ("12511", "1251l", "k_token_corrections override (trailing l→1)"),
+            "32-27": ("125lij", "1251ij", "mid-token l→1 parser rule"),
+            "32-34": ("12411", "1241l", "k_token_corrections override (trailing l→1)"),
+        }
+        for r in sorted(ocr_resolved, key=lambda x: x["gsc_id"]):
+            gid = r["gsc_id"]
+            raw_k, corrected_k, resolution = _OCR_NOTES.get(gid, ("?", "?", "?"))
+            cgsr_k = r.get("wikiversity_cgsr_k_tokens") or "—"
+            lines.append(f"| `{gid}` | `{raw_k}` | `{corrected_k}` | {cgsr_k} | {resolution} |")
+        lines.append("")
+
+    if genuine:
+        lines += [
+            "### Genuine source differences (Schuessler confirmed by PDF image)",
+            "",
+            "These rows have different K base numbers in Schuessler vs Wikiversity. The",
+            "Schuessler K values have been confirmed from the PDF page image. Wikiversity",
+            "uses a different number — this is a genuine editorial/source disagreement,",
+            "not an OCR error. Schuessler source is authoritative here.",
+            "",
+            "| GSC ID | Schuessler K (confirmed) | Wikiversity CGSR K | PDF page |",
+            "| --- | --- | --- | --- |",
+        ]
+        _GENUINE_PAGES = {"32-35": 348, "33-10": 352}
+        for r in sorted(genuine, key=lambda x: x["gsc_id"]):
+            gid = r["gsc_id"]
+            sch_k = r.get("schuessler_k_tokens") or "—"
+            cgsr_k = r.get("wikiversity_cgsr_k_tokens") or "—"
+            page = _GENUINE_PAGES.get(gid, "?")
+            lines.append(f"| `{gid}` | {sch_k} | {cgsr_k} | p{page} |")
+        lines.append("")
+
+    if other:
+        lines += [
+            "### Remaining disagreements (human review required)",
+            "",
+            "These rows have Schuessler K base numbers that genuinely differ from Wikiversity",
+            "K base numbers and have not yet been verified from the PDF page image.",
+            "Each requires human verification of which source is correct for that GSC ID.",
+            "Do not attempt automatic correction.",
+            "",
+            "| GSC ID | Schuessler K | Wikiversity CGSR K | Wikiversity B&S K | Recommended action |",
+            "| --- | --- | --- | --- | --- |",
+        ]
+        for r in sorted(other, key=lambda x: x["gsc_id"]):
+            sch_k = r.get("schuessler_k_tokens") or "—"
+            cgsr_k = r.get("wikiversity_cgsr_k_tokens") or "—"
+            bs_k = r.get("wikiversity_bs_k_tokens") or "—"
+            lines.append(f"| `{r['gsc_id']}` | {sch_k} | {cgsr_k} | {bs_k} | human-review |")
+        lines.append("")
+
+    if not ocr_resolved and not genuine and not other:
+        lines += ["*(No true K-token disagreements remain.)*", ""]
+
 
     # Superset / subset cases for active B&S pairs
     superset_rows = [r for r in by_status.get("wikiversity-superset", []) if r["gsc_id"] in ACTIVE_BS_PAIRS]
@@ -615,6 +682,11 @@ def render_report(
             "",
             "These rows have partial K-base overlap — Schuessler and Wikiversity agree on some but",
             "not all K numbers for the same GSC ID. No automatic correction is applied.",
+            "",
+            "**23-12 note**: Schuessler has K.167; Wikiversity additionally assigns K.1256f because",
+            "Schuessler's text notes that GSR 167 treats this group as part of 25-13/167. The",
+            "`1256f` is Wikiversity's finer-grained sub-assignment — this is a `wikiversity-superset`",
+            "case, not a parser bug. Schuessler source is authoritative.",
             "",
             "| GSC ID | Schuessler K | Wikiversity CGSR K | Status |",
             "| --- | --- | --- | --- |",

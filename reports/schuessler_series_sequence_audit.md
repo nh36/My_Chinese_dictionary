@@ -3,16 +3,16 @@
 > **Terminology note:**
 > *Source gap* = a number missing from the extracted Schuessler source sequence.
 > *Corrected source ID* = parsed + parser-repaired + source-verified extraction failures.
-> *Verified true source gap* = confirmed absent from Schuessler via pdftotext-extracted text.
+> *Verified true source gap* = confirmed absent from Schuessler after source inspection.
 > Project render coverage is a separate question from source sequence integrity.
 
 ## Summary
 
-- Raw parsed Schuessler source headers: 1246
-- Parser-repaired headers (OCR fixes, split-line, cf-K, no-K): 59
-- Source-verification overrides applied: 30
+- Raw parsed Schuessler source headers: 1243
+- Parser-repaired headers (OCR fixes, split-line, cf-K, no-K): 64
+- Source-verification overrides applied: 32
 - Total corrected source IDs: 1305
-- Verified true source gaps: 0 ()
+- Verified true source gaps: 0
 - Lettered source additions: 23
 - Rhyme sections with corrected headers: 38
 - Sections corrected-contiguous: 38
@@ -41,7 +41,7 @@
 | 13 | 78 | 78 | 4 | 0 | 0 | 0 | corrected-contiguous |
 | 14 | 24 | 25 | 1 | 0 | 0 | 0 | corrected-contiguous |
 | 15 | 15 | 15 | 0 | 0 | 0 | 0 | corrected-contiguous |
-| 16 | 45 | 45 | 3 | 0 | 0 | 0 | corrected-contiguous |
+| 16 | 45 | 45 | 4 | 0 | 0 | 0 | corrected-contiguous |
 | 17 | 15 | 16 | 2 | 0 | 0 | 0 | corrected-contiguous |
 | 18 | 19 | 19 | 2 | 0 | 0 | 0 | corrected-contiguous |
 | 19 | 22 | 23 | 1 | 0 | 0 | 0 | corrected-contiguous |
@@ -57,7 +57,7 @@
 | 29 | 44 | 44 | 1 | 0 | 0 | 0 | corrected-contiguous |
 | 30 | 22 | 22 | 1 | 0 | 0 | 0 | corrected-contiguous |
 | 31 | 23 | 24 | 1 | 0 | 0 | 0 | corrected-contiguous |
-| 32 | 40 | 40 | 0 | 0 | 0 | 0 | corrected-contiguous |
+| 32 | 40 | 40 | 4 | 0 | 0 | 0 | corrected-contiguous |
 | 33 | 35 | 36 | 2 | 0 | 0 | 0 | corrected-contiguous |
 | 34 | 32 | 32 | 0 | 0 | 0 | 0 | corrected-contiguous |
 | 35 | 21 | 21 | 1 | 0 | 0 | 0 | corrected-contiguous |
@@ -65,7 +65,7 @@
 | 37 | 22 | 22 | 1 | 0 | 0 | 0 | corrected-contiguous |
 | 38 | 31 | 32 | 1 | 0 | 0 | 0 | corrected-contiguous |
 
-## Source verification decisions (via pdftotext-extracted text)
+## Source verification decisions
 
 | GSC ID | Verified status | Confidence | Needs image check | PDF page | Extraction failure type | Verification note |
 | --- | --- | --- | --- | ---: | --- | --- |
@@ -92,6 +92,8 @@
 | `24-06` | pdftotext-layout | high | False | 277 | no-k-number-header | Page 277: '24-6' line with Man d. MC LHan OCM but no = K. number. |
 | `30-15` | pdftotext-layout | high | False | 332 | no-k-number-header | Page 332: '30-15' line with Man d. MC LHan OCM but no = K. number. |
 | `31-13` | pdf-image | high | False | 338 | one-liner-no-header-format | PDF image inspection of p338 confirms '31-13 凸  tū, tú  dwəṭ, dieṭ — protrude, c |
+| `32-35` | pdf-image | high | False | 348 | none | PDF image (p348) confirms K. 383. Wikiversity says K.363 (different base) — genu |
+| `33-10` | pdf-image | high | False | 352 | none | PDF image (p352) confirms K. 449. Wikiversity says K.499 (different base) — genu |
 | `33-21` | pdftotext-layout | high | False | 354 | no-k-number-header | Page 354: '33-21' line with Mand. MC but truncated LHan/OCM columns. No = K. num |
 | `33-31` | pdftotext-layout | high | False | 356 | no-k-number-header | Page 356: '33-31' line with Man d. MC LHan OCM but no = K. number. |
 | `35-08` | pdftotext-layout | high | False | 368 | no-k-number-header | Page 368: '35-8' line with Man d. MC LHan OCM but no = K. number. |
@@ -118,6 +120,10 @@
 | `24-04` | ocr-l-for-1 | `l42` | `142` | 277 |
 | `25-04` | ocr-l-for-1 | `l60` | `160` | 290 |
 | `29-40` | parenthesized-k-number | `(1237m)` | `1237m` | 328 |
+| `32-11` | ocr-l-to-1-mid-token | `125lf` | `1251f` | 344 |
+| `32-25` | ocr-l-to-1-trailing | `12511` | `1251l` | 346 |
+| `32-27` | ocr-l-to-1-mid-token | `125lij` | `1251ij` | 346 |
+| `32-34` | ocr-l-to-1-trailing | `12411` | `1241l` | 348 |
 | `01-11` | split-line | 1-11 |         = K. 32            Mand. MC | 73 |
 | `01-23` | split-line | 1-23 |         = K. 97,43 | 75 |
 | `01-60` | split-line | 1-60 |        =K.87 | 84 |

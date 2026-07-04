@@ -6,8 +6,7 @@ without gaps through its final recognized series number.
 Terminology used throughout:
   parsed_source_id         - captured by the standard header parser
   corrected_source_id      - parsed + parser-repaired + source-verified overrides
-                             (via pdftotext-extracted text)
-  verified_true_source_gap - confirmed absent from Schuessler via pdftotext-extracted text
+  verified_true_source_gap - confirmed absent from Schuessler after source inspection
   unresolved               - still requires human/source-text review
 
 The corrected source ID set is what parse_schuessler_headers() returns when
@@ -298,7 +297,7 @@ def render_report(
         "> **Terminology note:**",
         "> *Source gap* = a number missing from the extracted Schuessler source sequence.",
         "> *Corrected source ID* = parsed + parser-repaired + source-verified extraction failures.",
-        "> *Verified true source gap* = confirmed absent from Schuessler via pdftotext-extracted text.",
+        "> *Verified true source gap* = confirmed absent from Schuessler after source inspection.",
         "> Project render coverage is a separate question from source sequence integrity.",
         "",
         "## Summary",
@@ -307,7 +306,7 @@ def render_report(
         f"- Parser-repaired headers (OCR fixes, split-line, cf-K, no-K): {metadata['parser_repaired_count']}",
         f"- Source-verification overrides applied: {metadata['visual_override_count']}",
         f"- Total corrected source IDs: {metadata['corrected_source_id_count']}",
-        f"- Verified true source gaps: {metadata['true_gap_count']} ({metadata['true_gap_ids']})",
+        f"- Verified true source gaps: {metadata['true_gap_count']}" + (f" ({metadata['true_gap_ids']})" if metadata['true_gap_count'] else ""),
         f"- Lettered source additions: {metadata['lettered_addition_count']}",
         f"- Rhyme sections with corrected headers: {metadata['section_count']}",
         f"- Sections corrected-contiguous: {metadata['contiguous_count']}",
@@ -340,7 +339,7 @@ def render_report(
     true_gaps = overrides.get("verified_true_source_gaps") or {}
     if verified or true_gaps:
         lines.extend([
-            "## Source verification decisions (via pdftotext-extracted text)",
+            "## Source verification decisions",
             "",
             "| GSC ID | Verified status | Confidence | Needs image check | PDF page | Extraction failure type | Verification note |",
             "| --- | --- | --- | --- | ---: | --- | --- |",

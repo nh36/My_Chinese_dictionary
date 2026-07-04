@@ -20,14 +20,14 @@
 K-token comparison uses three levels: exact-token, base-number, and true-disagreement.
 A bare Schuessler token such as '50' agrees at base level with Wikiversity '0050a; 0050b'.
 
-- `exact-token-agrees`: 65
+- `exact-token-agrees`: 69
 - `base-token-agrees`: 1146
 - `wikiversity-superset`: 43
 - `wikiversity-subset`: 5
 - `agrees`: 22
 - `wikiversity-confirms-lettered-addition`: 12
 - `schuessler-only`: 29
-- `true-k-token-disagreement`: 6
+- `true-k-token-disagreement`: 2
 
 ## Active B&S pairs cross-check
 
@@ -74,25 +74,29 @@ All three have now been resolved by PDF page-image inspection:
   The K token `1238jk` expands to `1238j; 1238k`. Now `exact-token-agrees` with
   Wikiversity. **This was NOT a true source gap** — it was an extraction failure.
 
-## True K-token disagreements (human review required)
+## True K-token disagreements
 
-These 6 rows have Schuessler K base numbers that genuinely differ from Wikiversity K base
-numbers. Each requires human verification of which source is correct for that GSC ID.
-Do not attempt automatic correction.
+### Genuine source differences (Schuessler confirmed by PDF image)
 
-| GSC ID | Schuessler K | Wikiversity CGSR K | Wikiversity B&S K | Recommended action |
-| --- | --- | --- | --- | --- |
-| `32-11` | 125l | 1251f | 1251f | human-review |
-| `32-25` | 12511 | 1251l | 1251l | human-review |
-| `32-27` | 125l | 1251i; 1251j | 1251i; 1251j | human-review |
-| `32-34` | 12411 | 1241l | 1241l | human-review |
-| `32-35` | 383 | 0363a; 0363b; 0363c; 0363d | 0363a; 0363b; 0363c; 0363d | human-review |
-| `33-10` | 449 | 0499a; 0499b | 0499a; 0499b | human-review |
+These rows have different K base numbers in Schuessler vs Wikiversity. The
+Schuessler K values have been confirmed from the PDF page image. Wikiversity
+uses a different number — this is a genuine editorial/source disagreement,
+not an OCR error. Schuessler source is authoritative here.
+
+| GSC ID | Schuessler K (confirmed) | Wikiversity CGSR K | PDF page |
+| --- | --- | --- | --- |
+| `32-35` | 383 | 0363a; 0363b; 0363c; 0363d | p348 |
+| `33-10` | 449 | 0499a; 0499b | p352 |
 
 ## Superset/subset cases for active B&S pairs
 
 These rows have partial K-base overlap — Schuessler and Wikiversity agree on some but
 not all K numbers for the same GSC ID. No automatic correction is applied.
+
+**23-12 note**: Schuessler has K.167; Wikiversity additionally assigns K.1256f because
+Schuessler's text notes that GSR 167 treats this group as part of 25-13/167. The
+`1256f` is Wikiversity's finer-grained sub-assignment — this is a `wikiversity-superset`
+case, not a parser bug. Schuessler source is authoritative.
 
 | GSC ID | Schuessler K | Wikiversity CGSR K | Status |
 | --- | --- | --- | --- |

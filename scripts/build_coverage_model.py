@@ -60,9 +60,19 @@ _K_BLOB_OCR_L2_RE = re.compile(r"^l(?=[\d\s]|$)")  # 'l' at start before digit, 
 
 
 def _normalize_k_blob_ocr(blob: str) -> str:
-    """Fix OCR l-for-1 at the very start of a K-token blob."""
+    """Fix OCR l-for-1 errors in K-token blobs.
+
+    Handles:
+    - Leading ll→11 (e.g. 'll23' → '1123')
+    - Leading l→1 before a digit (e.g. 'l25f' → '125f')
+    - Mid-token l→1 between a digit and a letter suffix (e.g. '125lf' → '1251f',
+      '125lij' → '1251ij'). This specifically targets the OCR error where the digit
+      '1' before a letter suffix is misread as 'l'.
+    """
     blob = _K_BLOB_OCR_L_RE.sub("11", blob, count=1)
     blob = _K_BLOB_OCR_L2_RE.sub("1", blob, count=1)
+    # Fix mid-token l between digits and a letter suffix: "125lf" → "1251f"
+    blob = re.sub(r'(?<=\d)l(?=[a-z])', '1', blob)
     return blob
 
 
@@ -424,6 +434,37 @@ def dedupe_schuessler_headers(headers: list[dict[str, Any]]) -> list[dict[str, A
     ]
 
 
+def apply_k_token_corrections(
+    headers: list[dict[str, Any]],
+    overrides: dict[str, Any],
+) -> list[dict[str, Any]]:
+    """Apply explicit K-token corrections to already-parsed entries.
+
+    The parser captures these IDs correctly but extracts wrong K tokens due to
+    OCR artefacts that cannot be fixed with a general regex rule (e.g. trailing
+    l→1 where '1251l' becomes '12511' — indistinguishable from a 5-digit number).
+    The overrides JSON ``k_token_corrections`` section provides the authoritative
+    corrected values, verified from the PDF page image.
+    """
+    corrections = overrides.get("k_token_corrections") or {}
+    if not corrections:
+        return headers
+    id_to_index = {h["gsc_id"]: i for i, h in enumerate(headers)}
+    for gsc_id, correction in corrections.items():
+        idx = id_to_index.get(gsc_id)
+        if idx is None:
+            continue
+        fixed_tokens = correction.get("k_tokens")
+        if not fixed_tokens:
+            continue
+        headers[idx] = dict(headers[idx])
+        headers[idx]["k_tokens"] = fixed_tokens
+        headers[idx]["has_k_reference"] = True
+        existing_note = headers[idx].get("parse_note", "")
+        headers[idx]["parse_note"] = (existing_note + ";k-token-corrected").lstrip(";")
+    return headers
+
+
 def apply_source_overrides(
     headers: list[dict[str, Any]],
     overrides: dict[str, Any],
@@ -479,6 +520,7 @@ def parse_schuessler_headers(
     deduped = dedupe_schuessler_headers(raw)
     if apply_overrides:
         overrides = load_source_overrides(overrides_path)
+        deduped = apply_k_token_corrections(deduped, overrides)
         deduped = apply_source_overrides(deduped, overrides)
     return deduped
 
