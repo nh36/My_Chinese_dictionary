@@ -4,6 +4,10 @@
 - Series represented in `main.tex`: 114
 - Missing series: 1132
 
+> **Sequence integrity** is audited separately in
+> [`reports/schuessler_series_sequence_audit.md`](schuessler_series_sequence_audit.md).
+> "Missing" here means not yet in `main.tex`; it does **not** mean absent from Schuessler.
+
 ## Coverage by rhyme section
 
 | Rhyme section | Total series | Represented in TeX | Missing |
