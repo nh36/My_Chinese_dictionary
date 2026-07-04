@@ -44,17 +44,17 @@
 
 - Secondary unique candidate units rendered: 0
 - Secondary duplicate candidate units suppressed: 8
-- Compact source locator: Sch. 2009: 272, 292; B\&S 2014: 34
+- Compact source locator: Sch. 2009: 247, 267; B\&S 2014: 34
 
 ### `13-71 + 16-36`
 
 - Secondary unique candidate units rendered: 0
 - Secondary duplicate candidate units suppressed: 1
-- Compact source locator: Sch. 2009: 207, 228, 377; B\&S 2014: 176
+- Compact source locator: Sch. 2009: 182, 203, 352; B\&S 2014: 176
 
 ### `13-71 + 36-24`
 
 - Secondary unique candidate units rendered: 0
 - Secondary duplicate candidate units suppressed: 1
-- Compact source locator: Sch. 2009: 207, 228, 377; B\&S 2014: 176
+- Compact source locator: Sch. 2009: 182, 203, 352; B\&S 2014: 176
 

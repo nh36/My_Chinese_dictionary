@@ -14,9 +14,9 @@
 | `05-37` | `13-74` | `provisional-safe-pilot` | — | 冒, 媢, 帽, 瑁 | `no` | `compact-cross-reference` | Sch. 2009; B\&S 2014 |
 | `15-07` | `27-20` | `provisional-safe-pilot` | — | 虫, 融, 蟲, 赨, 𢥞 | `no` | `compact-cross-reference` | Sch. 2009; B\&S 2014 |
 | `30-19` | `30-20` | `provisional-safe-pilot` | — | 刎, 勿, 吻, 忽, 惚, 歾, 物, 笏, 脗, 芴 | `no` | `compact-cross-reference` | Sch. 2009; B\&S 2014 |
-| `23-12` | `25-13` | `provisional-rendering-review` | — | 奐, 寏, 換, 敻, 渙, 煥, 瓊, 讂 | `no` | `compact-cross-reference` | Sch. 2009: 272, 292; B\&S 2014: 34 |
-| `13-71` | `16-36` | `provisional-rendering-review` | — | 髟 | `no` | `compact-cross-reference` | Sch. 2009: 207, 228, 377; B\&S 2014: 176 |
-| `13-71` | `36-24` | `provisional-rendering-review` | — | 髟 | `no` | `compact-cross-reference` | Sch. 2009: 207, 228, 377; B\&S 2014: 176 |
+| `23-12` | `25-13` | `provisional-rendering-review` | — | 奐, 寏, 換, 敻, 渙, 煥, 瓊, 讂 | `no` | `compact-cross-reference` | Sch. 2009: 247, 267; B\&S 2014: 34 |
+| `13-71` | `16-36` | `provisional-rendering-review` | — | 髟 | `no` | `compact-cross-reference` | Sch. 2009: 182, 203, 352; B\&S 2014: 176 |
+| `13-71` | `36-24` | `provisional-rendering-review` | — | 髟 | `no` | `compact-cross-reference` | Sch. 2009: 182, 203, 352; B\&S 2014: 176 |
 
 ## Root and numbering checks
 

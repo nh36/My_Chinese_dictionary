@@ -245,6 +245,13 @@ class PilotRegressionTests(unittest.TestCase):
 
     def test_secondary_entries_render_as_cross_references_not_full_duplicates(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        overrides = json.loads((ROOT / "data/baxter_sagart/rendering_overrides.json").read_text(encoding="utf-8"))
+        verification_by_id = {
+            gsc_id: record
+            for merge in (overrides.get("merges") or [])
+            for gsc_id, record in (merge.get("source_head_verification") or {}).items()
+            if isinstance(record, dict)
+        }
         secondary_to_primary = {
             "04-29": "04-26",
             "13-74": "05-37",
@@ -255,8 +262,13 @@ class PilotRegressionTests(unittest.TestCase):
             "36-24": "13-71",
         }
         for secondary_id, primary_id in secondary_to_primary.items():
-            source_entry = json.loads((ROOT / "data/entries/curation" / f"{secondary_id}.json").read_text(encoding="utf-8"))
-            head_graph = source_entry["proposed_additions"][0]["character"]
+            verification = verification_by_id.get(secondary_id) or {}
+            head_graph = str(verification.get("schuessler_source_head_graph") or "").strip()
+            self.assertTrue(
+                verification.get("schuessler_source_head_verified"),
+                msg=f"{secondary_id}: missing verified source head graph for B&S note",
+            )
+            self.assertTrue(head_graph, msg=f"{secondary_id}: missing source head graph in verification data")
             secondary_block = self.extract_entry_block(rendered, secondary_id)
             # Secondary entries must use compact paragraph heading, NOT \textoversetlarge.
             self.assertIn(rf"\paragraph{{\textbf{{{secondary_id}.}}}}", secondary_block)
@@ -264,11 +276,11 @@ class PilotRegressionTests(unittest.TestCase):
             self.assertIn("Retained as a Schuessler cross-reference", secondary_block)
             # Notes use \gsclink{primary_id} rather than bare "see primary_id".
             self.assertIn(rf"\gsclink{{{primary_id}}}", secondary_block)
-            # Secondary notes must not claim a head graph (that is a renderer inference, not a source fact).
-            self.assertNotIn(f"headed {head_graph}", secondary_block)
+            self.assertIn(head_graph, secondary_block)
             self.assertNotIn(r"\huge{", secondary_block)
             self.assertNotRegex(secondary_block, re.compile(r"^\{\\large\{", re.M))
             self.assertNotIn(r"\begin{itemize}[noitemsep]", secondary_block)
+            self.assertNotIn("within K.", secondary_block)
 
     def test_secondary_roots_and_subscripts_are_preserved_in_source_data(self) -> None:
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
@@ -277,7 +289,7 @@ class PilotRegressionTests(unittest.TestCase):
             "13-74": "muk₂",
             "27-20": "luṅ₄",
             "30-20": "mut₆",
-            "25-13": r"q\textoverset{a}{o}n₂",
+            "25-13": "qon₃",
             "16-36": "sam₂",
             "36-24": "sam₃",
         }
@@ -386,6 +398,8 @@ class PilotRegressionTests(unittest.TestCase):
         ]
         for phrase in forbidden_headed_phrases:
             self.assertNotIn(phrase, rendered, msg=f"Rendered TeX contains forbidden phrase: '{phrase}'")
+        self.assertNotIn("within K.", rendered)
+        self.assertNotIn("implicit merge", rendered)
         # Also confirm specific historically problematic entries.
         for entry_id in ("30-19", "30-20", "04-26", "04-29", "23-12", "25-13", "13-71", "16-36", "36-24"):
             block = self.extract_entry_block(rendered, entry_id)
@@ -407,6 +421,7 @@ class PilotRegressionTests(unittest.TestCase):
             "04-26": ["later-added phonetic", "K.961"],
             "23-12": ["graphs and rimes", "GSR 167"],
             "13-71": ["K.1154"],
+            "30-19": ["oracle-bone", "K.503"],
         }
         for entry_id, expected_terms in source_specific_claims.items():
             block = self.extract_entry_block(rendered, entry_id)
@@ -416,10 +431,8 @@ class PilotRegressionTests(unittest.TestCase):
         neutral_k_numbers = {
             "05-37": "K.1062",
             "15-07": "K.1009",
-            "30-19": "K.503",
         }
         neutral_forbidden_claims = {
-            "30-19": ["oracle-bone"],
             "05-37": ["cross-references additional", "rhyme section"],
             "15-07": ["rhyme section", "蟲/虫"],
         }
@@ -431,6 +444,29 @@ class PilotRegressionTests(unittest.TestCase):
             for forbidden in neutral_forbidden_claims.get(entry_id, []):
                 self.assertNotIn(forbidden, block,
                                  msg=f"{entry_id}: neutral note must not claim '{forbidden}' (unverified)")
+        self.assertNotIn("within K.", rendered)
+
+    def test_baxter_sagart_source_head_verification_covers_all_active_merges(self) -> None:
+        overrides = json.loads((ROOT / "data/baxter_sagart/rendering_overrides.json").read_text(encoding="utf-8"))
+        for merge in overrides.get("merges", []):
+            primary_id = str(merge.get("primary_gsc_id") or "")
+            secondary_ids = [str(item) for item in merge.get("secondary_gsc_ids") or [] if str(item)]
+            verification = merge.get("source_head_verification") or {}
+            for gsc_id in [primary_id, *secondary_ids]:
+                record = verification.get(gsc_id)
+                self.assertIsInstance(record, dict, msg=f"{gsc_id}: missing verification record")
+                self.assertTrue(
+                    record.get("schuessler_source_head_verified"),
+                    msg=f"{gsc_id}: source head is not marked verified",
+                )
+                self.assertTrue(
+                    record.get("schuessler_source_head_graph"),
+                    msg=f"{gsc_id}: verification record lacks source head graph",
+                )
+                self.assertTrue(
+                    record.get("source_relation_verified"),
+                    msg=f"{gsc_id}: source relation is not marked verified",
+                )
 
     def test_build_semantic_evidence_core_functions(self) -> None:
         """Regression test for build_semantic_evidence.py core functions after dedupe_preserve regression."""

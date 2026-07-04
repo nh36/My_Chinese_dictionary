@@ -104,6 +104,20 @@ class RenderCuratedSeriesTests(unittest.TestCase):
         self.assertIn("% Proposed additions from imported sources for 01-42", rendered)
         self.assertIn("敘\t%xu4", rendered)
 
+    def test_format_source_verified_gsc_label_requires_verification(self) -> None:
+        self.assertEqual(
+            render_curated_series.format_source_verified_gsc_label("27-20", "虫", True),
+            r"虫~\gsclink{27-20}",
+        )
+        self.assertEqual(
+            render_curated_series.format_source_verified_gsc_label("27-20", "虫", False),
+            r"\gsclink{27-20}",
+        )
+        self.assertEqual(
+            render_curated_series.format_source_verified_gsc_label("27-20", "", True),
+            r"\gsclink{27-20}",
+        )
+
     def test_render_markdown_to_latex_changes_with_source(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             intro_md = Path(temp_dir) / "intro.md"

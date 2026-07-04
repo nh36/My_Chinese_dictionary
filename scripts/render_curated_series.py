@@ -1415,6 +1415,31 @@ def format_gsc_label(gsc_id: str, head_graph: str) -> str:
     return rf"\gsclink{{{gsc_id}}}"
 
 
+def source_head_verification_for_gsc_id(merge: dict[str, Any], gsc_id: str) -> dict[str, Any]:
+    verification = merge.get("source_head_verification") or {}
+    if not isinstance(verification, dict):
+        return {}
+    record = verification.get(gsc_id)
+    return record if isinstance(record, dict) else {}
+
+
+def format_source_verified_gsc_label(
+    gsc_id: str,
+    source_head_graph: str | None,
+    verified: bool,
+) -> str:
+    if verified and source_head_graph:
+        return rf"{source_head_graph}~\gsclink{{{gsc_id}}}"
+    return rf"\gsclink{{{gsc_id}}}"
+
+
+def format_source_verified_gsc_label_for_merge(merge: dict[str, Any], gsc_id: str) -> str:
+    record = source_head_verification_for_gsc_id(merge, gsc_id)
+    source_head_graph = str(record.get("schuessler_source_head_graph") or "").strip()
+    verified = bool(record.get("schuessler_source_head_verified"))
+    return format_source_verified_gsc_label(gsc_id, source_head_graph or None, verified)
+
+
 def collect_candidate_visible_graph_inventory(candidate: dict[str, Any]) -> set[str]:
     graphs: set[str] = set()
     character = str(candidate.get("character") or "").strip()
@@ -1597,10 +1622,8 @@ def build_primary_concluding_note(
     secondary_ids = [str(item) for item in (merge.get("secondary_gsc_ids") or []) if str(item)]
     copula = "is" if len(secondary_ids) == 1 else "are"
     cross_reference_label = "a cross-reference" if len(secondary_ids) == 1 else "cross-references"
-    primary_head = resolve_entry_head_graph(primary_entry)
-    secondary_heads = [resolve_entry_head_graph(e) for e in secondary_entries]
-    primary_label = format_gsc_label(primary_id, primary_head)
-    secondary_labels = [format_gsc_label(sid, sh) for sid, sh in zip(secondary_ids, secondary_heads)]
+    primary_label = format_source_verified_gsc_label_for_merge(merge, primary_id)
+    secondary_labels = [format_source_verified_gsc_label_for_merge(merge, sid) for sid in secondary_ids]
     secondary_label = secondary_labels[0] if secondary_labels else ""
     secondary_labels_text = format_id_list(secondary_labels) if secondary_labels else ""
     # primary_concluding_note is an explicit curated note with inline citations already embedded.
@@ -1612,8 +1635,6 @@ def build_primary_concluding_note(
             primary_gsc_id=primary_id,
             secondary_gsc_id=secondary_ids[0] if secondary_ids else "",
             secondary_gsc_ids=", ".join(secondary_ids),
-            primary_head_graph=primary_head,
-            secondary_head_graphs=", ".join(secondary_heads),
             primary_gsc_link=primary_label,
             secondary_gsc_link=secondary_label,
             secondary_gsc_links=secondary_labels_text,
@@ -1636,10 +1657,21 @@ def build_secondary_compact_cross_reference_note(
 ) -> str:
     secondary_id = str(entry.get("id") or "")
     primary_id = str(merge.get("primary_gsc_id") or "")
-    secondary_head_graph = resolve_entry_head_graph(entry)
-    primary_head_graph = resolve_entry_head_graph(primary_entry) if primary_entry is not None else ""
-    secondary_label = format_gsc_label(secondary_id, secondary_head_graph)
-    primary_label = format_gsc_label(primary_id, primary_head_graph)
+    secondary_label = format_source_verified_gsc_label_for_merge(merge, secondary_id)
+    primary_label = format_source_verified_gsc_label_for_merge(merge, primary_id)
+    per_secondary_relations = merge.get("per_secondary_relations") or {}
+    if isinstance(per_secondary_relations, dict):
+        relation = per_secondary_relations.get(secondary_id) or {}
+        if isinstance(relation, dict):
+            template = str(relation.get("secondary_compact_note") or "").strip()
+            if template:
+                return format_override_note(
+                    template,
+                    primary_gsc_id=primary_id,
+                    secondary_gsc_id=secondary_id,
+                    primary_gsc_link=primary_label,
+                    secondary_gsc_link=secondary_label,
+                ).strip()
     # secondary_compact_note is an explicit curated note with inline citations already embedded.
     # It is returned as-is (no source-locator appended, no head-graph inference).
     template = str(merge.get("secondary_compact_note") or "").strip()
@@ -1648,8 +1680,6 @@ def build_secondary_compact_cross_reference_note(
             template,
             primary_gsc_id=primary_id,
             secondary_gsc_id=secondary_id,
-            secondary_head_graph=secondary_head_graph,
-            primary_head_graph=primary_head_graph,
             primary_gsc_link=primary_label,
             secondary_gsc_link=secondary_label,
         ).strip()
@@ -1982,6 +2012,8 @@ def build_baxter_sagart_rendering_plan(
             "secondary_cross_reference_note": str(raw_merge.get("secondary_cross_reference_note") or "").strip(),
             "primary_concluding_note": str(raw_merge.get("primary_concluding_note") or "").strip(),
             "secondary_compact_note": str(raw_merge.get("secondary_compact_note") or "").strip(),
+            "source_head_verification": raw_merge.get("source_head_verification") or {},
+            "per_secondary_relations": raw_merge.get("per_secondary_relations") or {},
             "roots_changed": False,
             "numbering_changed": False,
         }
@@ -2419,7 +2451,16 @@ def render_missing_series_entry(entry: dict[str, Any]) -> str:
     resolved_root_data = entry.get("resolved_series_root") or {}
     display_head_character = resolved_root_data.get("display_head_graph") or head_character
     heading_character = render_missing_series_heading_character(display_head_character, head_candidate)
-    resolved_root = entry_display_root(entry)
+    resolved_root = ""
+    if head_candidate is not None:
+        candidate_root_data = head_candidate.get("resolved_node_root") or {}
+        resolved_root = (
+            candidate_root_data.get("display_root")
+            or candidate_root_data.get("root")
+            or ""
+        )
+    if not resolved_root:
+        resolved_root = entry_display_root(entry)
     body_lines = [
         rf"\gsctarget{{{entry['id']}}}",
         f"\\paragraph{{\\textoversetlarge{{{entry['id']}}}{{\\huge{{{heading_character}}}}}}}",

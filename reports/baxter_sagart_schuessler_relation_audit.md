@@ -1,127 +1,53 @@
-# Baxter–Sagart Schuessler relation audit
+# Baxter--Sagart / Schuessler relation audit
 
-Repair commit: `Repair Baxter-Sagart polish regressions` (see git log)  
-Previous passes: `ea6ea426f` (Harden), `ceafa4fd0` (Polish — repaired here)
+This report records the current public-note policy after direct Schuessler page verification. The notes no longer infer a source relation from K/GSR token overlap alone.
 
-## Audit status vocabulary
+## Relation groups
 
-| Status | Meaning |
-|---|---|
-| `source-verified` | Both Schuessler and B&S page evidence confirmed; source-specific note in place |
-| `source-verified-but-bs-page-missing` | Schuessler source confirmed; B&S page not separately located |
-| `needs-source-audit` | Source pages listed but not directly verified from print |
-| `render-only-neutral-note` | No source verification; neutral generic note only |
+### 04-26 / 04-29
 
-`audited-from-template-evidence` is **not** a valid status. Enforced by `test_source_relation_audit_statuses_are_valid`.
+- **Verified source heads:** `齒~\gsclink{04-26}`, `止~\gsclink{04-29}`
+- **Relation type:** late-added phonetic
+- **Public note:** 04-26 says to see 04-29; 04-29 says the phonetic was added later.
+- **Status:** source-verified-but-bs-page-missing
 
-## Public note policy
+### 05-37 / 13-74
 
-- `source-specific`: note makes specific, source-grounded historical claims. Evidence must be traceable.
-- `neutral`: note mentions only stable facts (K/GSR numbers, source locators, cross-reference IDs).
-  Must not assert unverified mechanisms (rhyme-section splits, oracle-bone graph distinctions, etc.).
-- `source-specific-unverified`: **banned**. Either verify and upgrade, or downgrade to `neutral`.
+- **Verified source heads:** `冒~\gsclink{05-37}`, `冒~\gsclink{13-74}`
+- **Relation type:** additional-item-same-gsr
+- **Public note:** both entries are associated with K.1062 in the printed headers and reciprocally point to additional GSR 1062 items.
+- **Status:** source-verified-but-bs-page-missing
 
-## Per-pair source-relation audit (one row per primary-secondary relation)
+### 15-07 / 27-20
 
-| Primary | Secondary | Sch. ID form | K/GSR no. | Sch. pages | B&S pages | Relation type | Audit status | Note type |
-|---|---|---|---|---|---|---|---|---|
-| `04-26` | `04-29` | 4-26 / 4-29 | K.961 / K.961-1 | 97–98 | not located | late-added-phonetic | source-verified-but-bs-page-missing | source-specific |
-| `05-37` | `13-74` | 5-37 / 13-74 | K.1062 | 113, 184 | not located | additional-item-same-gsr | needs-source-audit | neutral |
-| `15-07` | `27-20` | 15-7 / 27-20 | K.1009 | 191, 289 | not located | additional-item-same-gsr | needs-source-audit | neutral |
-| `30-19` | `30-20` | 30-19 / 30-20 | K.503 | 309 | not located | same-gsr-ob-graph-distinction | needs-source-audit | neutral |
-| `23-12` | `25-13` | 23-12 / 25-13 | K.167 | 247, 267 | 34 | gsr-includes-but-graphs-and-rimes-differ | needs-source-audit | source-specific |
-| `13-71` | `16-36` | 13-71 / 16-36 | K.1154 | 203 | 176 | see-reference-to-primary | needs-source-audit | source-specific |
-| `13-71` | `36-24` | 13-71 / 36-24 | K.1154 | 352 | 176 | see-reference-to-primary | needs-source-audit | source-specific |
+- **Verified source heads:** `蟲~\gsclink{15-07}`, `虫~\gsclink{27-20}`
+- **Relation type:** additional-item-same-gsr, but with no explicit cross-reference between the two entries
+- **Public note:** the 27-20 page says the graph was probably borrowed later for "snake" and replaced it; 27-20 is retained pending source-relation review.
+- **Status:** source-verified-but-bs-page-missing
 
-## Current public notes
+### 30-19 / 30-20
 
-### 04-26 + 04-29 (`source-verified-but-bs-page-missing`, `source-specific`)
+- **Verified source heads:** `勿~\gsclink{30-19}`, `勿~\gsclink{30-20}`
+- **Relation type:** same-gsr-ob-graph-distinction
+- **Public note:** 30-19 explicitly says the oracle-bone graph for the negative imperative word is different from 30-20.
+- **Status:** source-verified-but-bs-page-missing
 
-"Schuessler separates 04-29 (K.961-1) on the grounds that 齒 treats 止 as a later-added phonetic
-(Sch. 2009: 98). In the Baxter–Sagart grouping followed here, the material is treated together
-under 04-26 (B\&S 2014). Schuessler 04-29 is retained as a cross-reference."
+### 23-12 / 25-13
 
-Action: locate B&S 2014 page to upgrade to `source-verified`.
+- **Verified source heads:** `奐~\gsclink{23-12}`, `奐~\gsclink{25-13}`
+- **Relation type:** gsr-includes-but-graphs-and-rimes-differ
+- **Public note:** 25-13 says GSR 167 includes 23-12 even though the graphs and rimes are distinct.
+- **Status:** source-verified
 
-### 05-37 + 13-74 (`needs-source-audit`, `neutral`)
+### 13-71 / 16-36 / 36-24
 
-"Schuessler lists 05-37 and 13-74 separately within K.1062 (Sch. 2009: 113, 184). In the
-Baxter–Sagart grouping followed here, the K.1062 material is treated together under 05-37
-(B\&S 2014). Schuessler 13-74 is retained as a cross-reference."
+- **Verified source heads:** `髟~\gsclink{13-71}`, `髟~\gsclink{16-36}`, `髟~\gsclink{36-24}`
+- **Relation types:** see-reference-to-primary / synonym-graph-to-primary
+- **Public note:** 16-36 cross-references 13-71 directly; 36-24 says the graph also writes a synonym biao for the K.1154 material.
+- **Status:** source-verified
 
-Action: confirm from print whether Schuessler cross-references additional K.1062 items between
-pp. 113 and 184. If confirmed, upgrade relation type and status; note may then become source-specific.
+## Removed wording
 
-### 15-07 + 27-20 (`needs-source-audit`, `neutral`)
-
-"Schuessler lists 15-07 and 27-20 separately within K.1009 (Sch. 2009: 191, 289). In the
-Baxter–Sagart grouping followed here, the K.1009 material is treated together under 15-07
-(B\&S 2014). Schuessler 27-20 is retained as a cross-reference."
-
-Action: confirm whether this is a rhyme-section split, graphic-variant case (蟲/虫), or
-additional-item same-GSR case. The current neutral note avoids committing to any mechanism.
-
-### 30-19 + 30-20 (`needs-source-audit`, `neutral`)
-
-"Schuessler lists 30-19 and 30-20 separately within K.503 (Sch. 2009: 309). In the Baxter–Sagart
-grouping followed here, the K.503 material is treated together under 30-19 (B\&S 2014). Schuessler
-30-20 is retained as a cross-reference."
-
-Action (highest priority): verify from p. 309 whether Schuessler explicitly notes that the oracle-bone
-graph for the negative imperative differs from the 30-20 graph. If confirmed, add this as source-specific
-wording and upgrade the relation type to `same-gsr-ob-graph-distinction` (already recorded in data).
-
-### 23-12 + 25-13 (`needs-source-audit`, `source-specific`)
-
-"Schuessler distinguishes 25-13 as a separate series and notes that GSR 167 encompasses 23-12 even
-though the graphs and rimes are distinct (Sch. 2009: 272, 292). In the Baxter–Sagart grouping
-followed here, the material is treated together under 23-12 (B\&S 2014: 34). Schuessler 25-13 is
-retained as a cross-reference."
-
-Action: confirm wording from Schuessler pp. 247, 267, 272, 292 and B&S p. 34 from print.
-
-### 13-71 + 16-36 + 36-24 (`needs-source-audit`, `source-specific`)
-
-"Schuessler keeps 16-36 and 36-24 as separate series but cross-references both to the K.1154
-material (Sch. 2009: 207, 228, 377). In the Baxter–Sagart grouping followed here, the material
-is treated together under 13-71 (B\&S 2014: 176). Schuessler 16-36 and 36-24 are retained as
-cross-references."
-
-Per-secondary distinctions (from `per_secondary_relations` in overrides):
-- 16-36: `see-reference-to-primary` (Sch. p. 203). Confirm exact wording from print.
-- 36-24: `see-reference-to-primary` (Sch. p. 352). May involve same-graph synonym usage; confirm
-  from print whether relation type should be `same-graph-synonym-cross-reference`.
-
-Action: confirm whether 16-36 and 36-24 have genuinely different relation types at their entries.
-
-## Source-audit priority order
-
-1. 30-19 + 30-20 — oracle-bone graph distinction is the most specific claim; restore if confirmed.
-2. 05-37 + 13-74 — confirm the cross-referencing mechanism at pp. 113 and 184.
-3. 15-07 + 27-20 — confirm whether rhyme-section split, graphic variant, or additional-item.
-4. 13-71: 36-24 — confirm if relation type differs from 16-36.
-5. 23-12 + 25-13 — cross-check Schuessler pp. 247, 267, B&S p. 34.
-6. 04-26 + 04-29 — locate B&S 2014 page number only.
-
-## Status summary
-
-| Primary | Secondary | Audit status | B&S page located | Note type | Print-verified |
-|---|---|---|---|---|---|
-| `04-26` | `04-29` | `source-verified-but-bs-page-missing` | ✗ | source-specific | partial |
-| `05-37` | `13-74` | `needs-source-audit` | ✗ | neutral | ✗ |
-| `15-07` | `27-20` | `needs-source-audit` | ✗ | neutral | ✗ |
-| `30-19` | `30-20` | `needs-source-audit` | ✗ | neutral | ✗ |
-| `23-12` | `25-13` | `needs-source-audit` | ✓ (p. 34) | source-specific | ✗ |
-| `13-71` | `16-36` | `needs-source-audit` | ✓ (p. 176) | source-specific | ✗ |
-| `13-71` | `36-24` | `needs-source-audit` | ✓ (p. 176) | source-specific | ✗ |
-
-## Confirmed invariants
-
-- Active rendered groupings: exactly six.
-- No new groupings activated.
-- No roots changed. No global subscript numbering changed.
-- No `main.tex` edits. No hand-edits to generated TeX.
-- All secondary cross-reference entries use `\paragraph{\textbf{ID.}}` (compact heading).
-- Public notes do not contain "all headed", "both headed", or the six forbidden head-graph phrases.
-- `audited-from-template-evidence` is banned and enforced by test.
-- `source-specific-unverified` is banned and enforced by test.
+- `within K.` phrasing has been removed from public notes.
+- `implicit merge` phrasing has been removed from the source-note layer.
+- Secondary notes now use verified source heads only when the source head has been explicitly verified.
