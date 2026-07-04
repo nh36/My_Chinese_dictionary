@@ -148,8 +148,8 @@
         "source": "ids_top_level",
         "semantic_component": "廾"
       },
-      "transliteration_latex": "{\\large{kop₂\\textsuperscript{˸biman}}},",
-      "render_latex": "弇\t%yan3\n{\\large{kop₂\\textsuperscript{˸biman}}},\n\\textit{kəm};\t%0615a",
+      "transliteration_latex": "{\\large{qom\\textsuperscript{˸biman}}},",
+      "render_latex": "弇\t%yan3\n{\\large{qom\\textsuperscript{˸biman}}},\n\\textit{kəm};\t%0615a",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -161,13 +161,13 @@
         "phonetic_hint": "弇"
       },
       "resolved_node_root": {
-        "root": "kop",
+        "root": "qom",
         "source": "node_transliteration_fallback",
         "descendant_count": 3,
         "bs_support_count": 0,
         "bs_broad_roots": [],
         "bs_node_roots": [],
-        "display_root": "kop",
+        "display_root": "qom",
         "division_class": "mixed",
         "division_note": "the extracted forms point to both type a and type b",
         "mark_required": false,
@@ -324,8 +324,8 @@
         "source": "ids_top_level",
         "semantic_component": "手"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{man·}kop₂}},",
-      "render_latex": "揜\t%yan3\n{\\large{\\textsuperscript{man·}kop₂}},\n\\textit{qiemX};\t%0615b",
+      "transliteration_latex": "{\\large{\\textsuperscript{man·}qom}},",
+      "render_latex": "揜\t%yan3\n{\\large{\\textsuperscript{man·}qom}},\n\\textit{qiemX};\t%0615b",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -504,8 +504,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "水"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{aq·}kop₂}},",
-      "render_latex": "渰\t%yan3\n{\\large{\\textsuperscript{aq·}kop₂}},\n\\textit{qiaemX};\t%0615c\n\\textit{qiemX};",
+      "transliteration_latex": "{\\large{\\textsuperscript{aq·}qom}},",
+      "render_latex": "渰\t%yan3\n{\\large{\\textsuperscript{aq·}qom}},\n\\textit{qiaemX};\t%0615c\n\\textit{qiemX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "水",
         "phonetic_component": "弇",
@@ -639,8 +639,8 @@
         "source": "ids_top_level",
         "semantic_component": "黑"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{niger·}kop₂}},",
-      "render_latex": "黭\t%yan3\n{\\large{\\textsuperscript{niger·}kop₂}},\n\\textit{qamX};\t%0615d",
+      "transliteration_latex": "{\\large{\\textsuperscript{niger·}qom}},",
+      "render_latex": "黭\t%yan3\n{\\large{\\textsuperscript{niger·}qom}},\n\\textit{qamX};\t%0615d",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -918,7 +918,7 @@
     {
       "character": "弇",
       "gsr": null,
-      "oc_bs": "*m-kˤop",
+      "oc_bs": "*qʳomʔ",
       "root": "kop",
       "source": "phonetic_component_series_root",
       "support_count": 2,
@@ -939,16 +939,21 @@
     }
   ],
   "resolved_series_root": {
-    "root": "kop",
-    "source": "head_graph_supported_root",
+    "root": "qom",
+    "source": "local_shengfu_majority_over_component_cross_series",
     "character": "弇",
-    "oc_bs": "*m-kˤop",
+    "oc_bs": "*qʳomʔ",
     "confidence": "provisional-oc",
-    "support_count": 2,
+    "support_count": 1,
     "supporting_sources": [
+      "head_graph_oc_shengfu"
+    ],
+    "cross_series_component_root": "kop",
+    "cross_series_component_sources": [
       "phonetic_component_series_root"
     ],
-    "display_root": "kop₂",
+    "selection_note": "Local shengfu evidence selected; cross-series component hints are retained as non-selected evidence.",
+    "display_root": "qom",
     "division_class": "mixed",
     "division_note": "the extracted forms point to both type a and type b",
     "mark_required": false,
@@ -984,8 +989,8 @@
         "reason": "no_i_medial"
       }
     ],
-    "base_root": "kop",
-    "ordinal": 2,
+    "base_root": "qom",
+    "ordinal": 1,
     "numbering_source": "document_order_occurrence"
   }
 }

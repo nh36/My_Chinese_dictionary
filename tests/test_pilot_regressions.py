@@ -834,6 +834,27 @@ class PilotRegressionTests(unittest.TestCase):
         self.assertTrue(expected_display_root, msg="14-14 missing resolved display_root in source data")
         self.assertIn(expected_display_root, block)
 
+    def test_07_09_and_07_22_apply_shengfu_l_to_y_roots_in_rendered_blocks(self) -> None:
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+
+        entry_0709 = json.loads((ROOT / "data/entries/curation/07-09.json").read_text(encoding="utf-8"))
+        root_0709 = (entry_0709.get("resolved_series_root") or {}).get("display_root") or (
+            entry_0709.get("resolved_series_root") or {}
+        ).get("root")
+        block_0709 = self.extract_entry_block(rendered, "07-09")
+        self.assertNotIn(r"{\large{ɡu}},", block_0709)
+        self.assertTrue(root_0709, msg="07-09 missing resolved root in source data")
+        self.assertIn(root_0709, block_0709)
+
+        entry_0722 = json.loads((ROOT / "data/entries/curation/07-22.json").read_text(encoding="utf-8"))
+        root_0722 = (entry_0722.get("resolved_series_root") or {}).get("display_root") or (
+            entry_0722.get("resolved_series_root") or {}
+        ).get("root")
+        block_0722 = self.extract_entry_block(rendered, "07-22")
+        self.assertNotIn(r"{\large{lon}},", block_0722)
+        self.assertTrue(root_0722, msg="07-22 missing resolved root in source data")
+        self.assertIn(root_0722, block_0722)
+
     def test_active_curated_entries_have_no_candidate_parent_cycles(self) -> None:
         for entry in self.load_active_entries():
             cycles = build_parent_cycles(entry)

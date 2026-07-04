@@ -68,6 +68,18 @@ class ResolveSeriesRootsTests(unittest.TestCase):
         self.assertEqual(resolve_series_roots.derive_oc_root("*ɡ‧laɡ"), "lak")
         self.assertEqual(resolve_series_roots.derive_oc_root("*ɡ‧leb"), "lep")
 
+    def test_shengfu_final_l_maps_to_bs_style_y(self) -> None:
+        self.assertEqual(
+            resolve_series_roots.derive_oc_root("*ɡu̠l", source="shengfu"),
+            "ɡuy",
+        )
+        self.assertEqual(
+            resolve_series_roots.derive_oc_root("*k‧rel", source="shengfu"),
+            "rey",
+        )
+        # Generic OC normalization remains unchanged for non-shengfu contexts.
+        self.assertEqual(resolve_series_roots.derive_oc_root("*k‧rel"), "re")
+
     def test_resolve_root_single_oc_candidate(self) -> None:
         entry = {
             "packet_kind": "missing_series",
@@ -536,6 +548,28 @@ class ResolveSeriesRootsTests(unittest.TestCase):
             {"head_candidate_node_root_consensus", "packet_bs_consensus", "packet_bs_majority"},
         )
 
+    def test_07_09_uses_shengfu_l_to_y_mapping(self) -> None:
+        entry = self.resolve_with_live_component_index("07-09")
+        resolved = entry.get("resolved_series_root") or {}
+        self.assertNotEqual(resolved.get("root"), "ɡu")
+        self.assertEqual(resolved.get("root"), "ɡuy")
+        self.assertEqual(resolved.get("source"), "packet_shengfu_majority")
+
+    def test_07_22_prefers_local_shengfu_y_root_over_cross_series_component(self) -> None:
+        entry = self.resolve_with_live_component_index("07-22")
+        resolved = entry.get("resolved_series_root") or {}
+        self.assertNotEqual(resolved.get("root"), "lon")
+        self.assertEqual(resolved.get("root"), "rey")
+        self.assertEqual(
+            resolved.get("source"),
+            "head_graph_supported_root",
+        )
+        self.assertEqual(resolved.get("cross_series_component_root"), "lon")
+        self.assertIn(
+            "phonetic_component_series_root",
+            resolved.get("cross_series_component_sources") or [],
+        )
+
     def test_head_graph_shengfu_tie_does_not_survive_coda_conflict_with_family_consensus(self) -> None:
         failures: list[str] = []
         for path in sorted((ROOT / "data/entries/curation").glob("*.json")):
@@ -584,6 +618,14 @@ class ResolveSeriesRootsTests(unittest.TestCase):
     def test_conflict_audit_report_records_14_14_as_auto_corrected(self) -> None:
         entries = self.resolve_entries_with_live_component_index()
         report_text = resolve_series_roots.render_conflict_audit_report(entries)
+        self.assertIn(
+            "Shengfu final -l is mapped to BS-style -y in display roots.",
+            report_text,
+        )
+        self.assertIn("`07-09`", report_text)
+        self.assertIn("Shengfu cue is usable", report_text)
+        self.assertIn("`07-22`", report_text)
+        self.assertIn("local Shengfu evidence points to a -y root", report_text)
         self.assertIn("`14-14`", report_text)
         line_1414 = next(line for line in report_text.splitlines() if "`14-14`" in line)
         self.assertIn("Auto-corrected to packet family root", line_1414)

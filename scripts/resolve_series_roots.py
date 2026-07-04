@@ -25,6 +25,7 @@ OC_BRACED_ALT_RE = re.compile(r"\{([^}]*)\}")
 ZH_SEE_RE = re.compile(r"\{\{zh-see\|([^}|]+)")
 HAN_CHAR_RE = re.compile(r"[\u3400-\u4DBF\u4E00-\u9FFF\U00020000-\U0003134A]")
 PRIORITY_HEAD_GRAPH_CONFLICT_IDS = {"11-07", "13-37", "13-56", "13-60", "13-62", "13-68", "14-14"}
+SHENGFU_L_TO_Y_FOCUS_IDS = {"07-09", "07-22"}
 
 
 def split_gsr(value: str | None) -> tuple[int, str] | None:
@@ -171,7 +172,12 @@ def normalize_onset(onset: str, *, mode: str = "broad") -> str:
     return base
 
 
-def normalize_rhyme(rhyme: str, *, mode: str = "broad") -> tuple[str, str]:
+def normalize_rhyme(
+    rhyme: str,
+    *,
+    mode: str = "broad",
+    source: str = "generic",
+) -> tuple[str, str]:
     broad = rhyme.replace("-", "")
     broad = broad.rstrip("ʔs")
     broad = broad.replace("ˤ", "").replace("̠", "")
@@ -187,6 +193,10 @@ def normalize_rhyme(rhyme: str, *, mode: str = "broad") -> tuple[str, str]:
     elif broad.endswith("w"):
         broad = broad[:-1]
         glide = "w"
+    elif source == "shengfu" and broad.endswith("l"):
+        # Shengfu final -l corresponds to BS-style -y in this project's display roots.
+        broad = broad[:-1]
+        glide = "y"
     else:
         glide = ""
 
@@ -229,7 +239,12 @@ def normalize_rhyme(rhyme: str, *, mode: str = "broad") -> tuple[str, str]:
     return vowel, coda
 
 
-def derive_oc_root(oc_bs: str | None, *, mode: str = "broad") -> str | None:
+def derive_oc_root(
+    oc_bs: str | None,
+    *,
+    mode: str = "broad",
+    source: str = "generic",
+) -> str | None:
     primary = extract_primary_oc_form(oc_bs)
     if primary is None:
         return None
@@ -239,7 +254,7 @@ def derive_oc_root(oc_bs: str | None, *, mode: str = "broad") -> str | None:
         return None
     onset, rhyme = parts
     normalized_onset = normalize_onset(onset, mode=mode)
-    normalized_vowel, normalized_coda = normalize_rhyme(rhyme, mode=mode)
+    normalized_vowel, normalized_coda = normalize_rhyme(rhyme, mode=mode, source=source)
     root = normalized_onset + normalized_vowel + normalized_coda
     return root or None
 
@@ -438,7 +453,8 @@ def build_head_supplement_candidate(head_data: dict[str, Any] | None) -> dict[st
     oc_bs = head_data.get("oc_bs")
     if not oc_bs and head_data.get("oc_syllable"):
         oc_bs = f"*{head_data['oc_syllable']}"
-    root = head_data.get("root") or derive_oc_root(oc_bs, mode="broad")
+    oc_source = "shengfu" if (head_data.get("oc_syllable") and not head_data.get("oc_bs")) else "generic"
+    root = head_data.get("root") or derive_oc_root(oc_bs, mode="broad", source=oc_source)
     if not root:
         return None
     return {
@@ -660,7 +676,7 @@ def derive_root_candidates(
                 target_candidates = fallback_candidates
 
             oc_bs = row.get("oc_bs")
-            root = derive_oc_root(oc_bs, mode="broad")
+            root = derive_oc_root(oc_bs, mode="broad", source="bs")
             if not root:
                 continue
             target_candidates.append(
@@ -680,7 +696,7 @@ def derive_root_candidates(
             oc_syllable = row.get("oc_syllable")
             if not oc_syllable:
                 continue
-            root = derive_oc_root(f"*{oc_syllable}", mode="broad")
+            root = derive_oc_root(f"*{oc_syllable}", mode="broad", source="shengfu")
             if not root:
                 continue
             target_candidates.append(
@@ -762,7 +778,7 @@ def derive_packet_root_consensus(entry: dict[str, Any]) -> dict[str, Any] | None
     for candidate in entry.get("proposed_additions", []):
         values: list[tuple[str | None, str]] = []
         for row in candidate.get("bs_gsr_rows", []):
-            root = derive_oc_root(row.get("oc_bs"), mode="broad")
+            root = derive_oc_root(row.get("oc_bs"), mode="broad", source="bs")
             if root:
                 values.append((row.get("oc_bs"), root))
         if values:
@@ -812,7 +828,7 @@ def derive_packet_shengfu_consensus(entry: dict[str, Any]) -> dict[str, Any] | N
             oc_syllable = row.get("oc_syllable")
             if not oc_syllable:
                 continue
-            root = derive_oc_root(f"*{oc_syllable}", mode="broad")
+            root = derive_oc_root(f"*{oc_syllable}", mode="broad", source="shengfu")
             if root:
                 roots.add(root)
         if roots:
@@ -1015,6 +1031,57 @@ def resolve_head_graph_lexical_root_conflict(
     return resolved
 
 
+def resolve_local_shengfu_component_conflict(
+    entry: dict[str, Any],
+    *,
+    candidates: list[dict[str, Any]],
+    packet_root_consensus: dict[str, Any] | None,
+    packet_shengfu_consensus: dict[str, Any] | None,
+) -> dict[str, Any] | None:
+    if packet_root_consensus is not None or packet_shengfu_consensus is None:
+        return None
+    if any(candidate.get("source") == "head_graph_oc_bs" for candidate in candidates):
+        return None
+    shengfu_root = packet_shengfu_consensus.get("root")
+    if not shengfu_root:
+        return None
+    if int(packet_shengfu_consensus.get("supporting_characters") or 0) < 2:
+        return None
+
+    shengfu_candidate = next(
+        (
+            candidate
+            for candidate in candidates
+            if candidate.get("root") == shengfu_root and candidate.get("source") == "head_graph_oc_shengfu"
+        ),
+        None,
+    )
+    if shengfu_candidate is None:
+        return None
+
+    ranked = sorted(
+        candidates,
+        key=lambda item: (-item.get("support_count", 1), item["root"]),
+    )
+    top_candidate = ranked[0]
+    if top_candidate.get("root") == shengfu_root:
+        return None
+    top_sources = set(top_candidate.get("supporting_sources") or [top_candidate.get("source")])
+    if not top_sources or not top_sources.issubset({"phonetic_component_series_root", "same_character_series_root"}):
+        return None
+
+    resolved = resolved_root_from_candidate(
+        shengfu_candidate,
+        source="local_shengfu_majority_over_component_cross_series",
+    )
+    resolved["cross_series_component_root"] = top_candidate.get("root")
+    resolved["cross_series_component_sources"] = sorted(source for source in top_sources if source)
+    resolved["selection_note"] = (
+        "Local shengfu evidence selected; cross-series component hints are retained as non-selected evidence."
+    )
+    return resolved
+
+
 def resolved_root_from_candidate(
     candidate: dict[str, Any],
     *,
@@ -1132,6 +1199,14 @@ def resolve_root(
             if conflict_resolution is not None:
                 return conflict_resolution
             return resolved_root_from_candidate(shengfu_candidates[0], source="head_graph_shengfu_head")
+    local_shengfu_resolution = resolve_local_shengfu_component_conflict(
+        entry,
+        candidates=candidates,
+        packet_root_consensus=packet_root_consensus,
+        packet_shengfu_consensus=packet_shengfu_consensus,
+    )
+    if local_shengfu_resolution is not None:
+        return local_shengfu_resolution
     ranked = sorted(
         candidates,
         key=lambda item: (-item.get("support_count", 1), item["root"]),
@@ -1139,7 +1214,28 @@ def resolve_root(
     top_support = ranked[0].get("support_count", 1)
     next_support = ranked[1].get("support_count", 1) if len(ranked) > 1 else 0
     if top_support > 1 and top_support > next_support:
-        return resolved_root_from_candidate(ranked[0], source="head_graph_supported_root")
+        resolved = resolved_root_from_candidate(ranked[0], source="head_graph_supported_root")
+        if ranked[0].get("source") == "head_graph_oc_shengfu":
+            cross_series_candidates = [
+                candidate
+                for candidate in ranked[1:]
+                if candidate.get("root") != ranked[0].get("root")
+                and set(candidate.get("supporting_sources") or [candidate.get("source")]).issubset(
+                    {"phonetic_component_series_root", "same_character_series_root"}
+                )
+            ]
+            if cross_series_candidates:
+                chosen = cross_series_candidates[0]
+                resolved["cross_series_component_root"] = chosen.get("root")
+                resolved["cross_series_component_sources"] = sorted(
+                    source
+                    for source in (chosen.get("supporting_sources") or [chosen.get("source")])
+                    if source
+                )
+                resolved["selection_note"] = (
+                    "Local shengfu-supported root selected; conflicting component-derived root retained as non-selected evidence."
+                )
+        return resolved
     if len({candidate.get("character") for candidate in candidates if candidate.get("character")}) == 1:
         mc_onset_hints = derive_head_mc_onset_hints(entry, candidates)
         if mc_onset_hints:
@@ -1188,6 +1284,7 @@ def render_report(entries: list[dict[str, Any]]) -> str:
         f"- Missing-series packets inspected: {len(missing_entries)}",
         f"- Packets with at least one root candidate: {sum(1 for entry in missing_entries if entry.get('series_root_candidates'))}",
         f"- Packets with a single resolved provisional root: {sum(1 for entry in missing_entries if entry.get('resolved_series_root'))}",
+        "- Shengfu final -l is mapped to BS-style -y in display roots.",
         "",
         "| GSC | Root candidates | Resolved root | Source |",
         "| --- | --- | --- | --- |",
@@ -1297,14 +1394,25 @@ def render_conflict_audit_report(entries: list[dict[str, Any]]) -> str:
         is_head_graph_shengfu_tie = resolved_source == "head_graph_shengfu_head"
         changed_automatically = resolved_source == "head_graph_lexical_root_conflicts_with_family_root"
         is_priority = gsc_id in PRIORITY_HEAD_GRAPH_CONFLICT_IDS
+        is_l_to_y_focus = gsc_id in SHENGFU_L_TO_Y_FOCUS_IDS
         include = changed_automatically or (
             is_head_graph_shengfu_tie
             and (coda_conflict_with_competing_consensus or has_consensus_disagreement or is_priority)
-        )
+        ) or is_l_to_y_focus
         if not include:
             continue
 
-        if changed_automatically:
+        if gsc_id == "07-09":
+            recommended_action = (
+                "The Shengfu cue is usable, but the normalizer was dropping final -l. "
+                "Since Shengfu -l corresponds to BS-style -y, the root is corrected from bare ɡu to ɡuy."
+            )
+        elif gsc_id == "07-22":
+            recommended_action = (
+                "The local Shengfu evidence points to a -y root after applying the Shengfu -l -> BS -y mapping. "
+                "The former lon value came from cross-series 彖 evidence and is retained as non-selected component evidence."
+            )
+        elif changed_automatically:
             recommended_action = "Auto-corrected to packet family root (retain and monitor)."
             auto_changed_rows += 1
         elif coda_conflict_with_competing_consensus:
@@ -1339,6 +1447,7 @@ def render_conflict_audit_report(entries: list[dict[str, Any]]) -> str:
         f"- Missing-series packets inspected: {len(missing_entries)}",
         f"- Conflict/priority rows included: {included_rows}",
         f"- Automatically changed by resolver: {auto_changed_rows}",
+        "- Shengfu final -l is mapped to BS-style -y in display roots.",
         "",
     ]
     return "\n".join(lines) + "\n"

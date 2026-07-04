@@ -3,6 +3,7 @@
 - Missing-series packets inspected: 1129
 - Packets with at least one root candidate: 1125
 - Packets with a single resolved provisional root: 1123
+- Shengfu final -l is mapped to BS-style -y in display roots.
 
 | GSC | Root candidates | Resolved root | Source |
 | --- | --- | --- | --- |
@@ -248,7 +249,7 @@
 | `07-06` | 氏→te [*k.deʔ] (0867a) | `te` | `head_graph_oc_bs` |
 | `07-07` | 解→ke [*N.kˤreʔ {*N-kˤreʔ}] (0861a) | `ke` | `head_graph_oc_bs` |
 | `07-08` | 圭→kue [*kʷˤe {*[k]ʷˤe}] (0879a) | `kue` | `head_graph_oc_bs` |
-| `07-09` | 巂→so [*sqʰolʔ] (None); 巂→qu [*ɢu̠l] (None) | `ɡu` | `packet_shengfu_majority` |
+| `07-09` | 巂→soy [*sqʰolʔ] (None); 巂→quy [*ɢu̠l] (None) | `ɡuy` | `packet_shengfu_majority` |
 | `07-10` | 規→kue [*kʷe] (0875a) | `kue` | `head_graph_oc_bs` |
 | `07-11` | 兒→ṅe [*ŋe] (0873a) | `ṅe` | `head_graph_oc_bs` |
 | `07-12` | 帝→tek [*tˤek-s] (0877a) | `tek` | `head_graph_oc_bs` |
@@ -257,18 +258,18 @@
 | `07-15` | 卮→te [*tje] (None) | `te` | `same_character_series_root` |
 | `07-16` | 豸→te [*dreʔ {*[d]reʔ}] (1238b); 豸→ɡle [*ɡleʔ] (None) | `te` | `head_graph_bs_head` |
 | `07-18` | 咶→ɡot [*ɡʳo̠d] (None); 咶→kot [*kod] (None); 咶→qot [*qʰʳo̠ds] (None) | `kot` | `head_graph_supported_root` |
-| `07-19` | 豕→lay [*l̥ajʔ] (1238f); 豕→le [*l̥elʔ] (None) | `lay` | `head_graph_bs_head` |
+| `07-19` | 豕→lay [*l̥ajʔ] (1238f); 豕→ley [*l̥elʔ] (None) | `lay` | `head_graph_bs_head` |
 | `07-20` | 爾→ne [*nˤeʔ {*nˤe(j)ʔ}] (0359a) | `ne` | `head_graph_oc_bs` |
 | `07-21` | 麗→re [*rˤe-s {*[r]ˤe-s}] (0878a) | `re` | `head_graph_oc_bs` |
-| `07-22` | 蠡→re [*k‧rel] (None); 蠡→lon [*l̥ˤon-s {*l̥ˤo[n]-s}] (None); 蠡→ro [*ɡ‧ro̠l] (None) | `lon` | `head_graph_supported_root` |
-| `07-23` | 荔→re [*ɡ‧rels] (None) | `re` | `head_graph_oc_shengfu` |
+| `07-22` | 蠡→rey [*k‧rel] (None); 蠡→roy [*ɡ‧ro̠l] (None); 蠡→lon [*k‧rel] (None) | `rey` | `head_graph_supported_root` |
+| `07-23` | 荔→rey [*ɡ‧rels] (None) | `rey` | `head_graph_oc_shengfu` |
 | `07-24` | 詈→ray [*C.raj-s] (0872a) | `ray` | `head_graph_oc_bs` |
 | `07-25` | 此→tse [*tsʰeʔ {*[tsʰ]e(j)ʔ}] (0358a) | `tse` | `head_graph_oc_bs` |
 | `07-26` | 斯→se [*se {*[s]e}] (0869a) | `se` | `head_graph_oc_bs` |
 | `07-27` | 虒→le [*s.le] (0870a) | `le` | `head_graph_oc_bs` |
 | `07-28` | 徙→say [*sajʔ {*[s]ajʔ}] (0871a) | `say` | `head_graph_oc_bs` |
 | `07-29` | 卑→pe [*pe] (0874a) | `pe` | `head_graph_oc_bs` |
-| `07-31` | 弭→me [*melʔ] (None); 弭→ny [*C.nəʔ] (None) | `me` | `head_graph_shengfu_head` |
+| `07-31` | 弭→mey [*melʔ] (None); 弭→ny [*C.nəʔ] (None) | `mey` | `head_graph_shengfu_head` |
 | `07-33` | 買→may [*mˤrajʔ] (1240c); 買→me [*mʳe̠ʔ] (None); 買→ray [*C.raj-s] (None) | `` | `` |
 | `08-01` | 毄→kek [*ke̠ɡ] (None); 毄→kik [*ki̠ɡs] (None) | `kek` | `head_graph_supported_root` |
 | `08-02` | 鬲→qik [*C.qˤ<r>ik] (0855a); 鬲→rek [*k.rˤek] (0855a) | `rek` | `head_graph_supported_root` |
@@ -388,7 +389,7 @@
 | `12-27` | 蒙→moṅ [*mˤoŋ] (1181a) | `moṅ` | `head_graph_oc_bs` |
 | `13-01` | 皐→ku₄ [*kˤu {*[k]ˤu}] (None) | `ku₄` | `same_character_series_root` |
 | `13-02` | 杲→ku [*ku̠ʔ] (None) | `ku` | `head_graph_oc_shengfu` |
-| `13-03` | 丂→ku [*kʰu̠ʔ] (None); 苛→ɡa [*ɡa̠l] (None) | `ku` | `head_graph_supported_root` |
+| `13-03` | 丂→ku [*kʰu̠ʔ] (None); 苛→ɡay [*ɡa̠l] (None) | `ku` | `head_graph_supported_root` |
 | `13-04` | 昊→ɡu [*ɡu̠ʔ] (None) | `ɡu` | `head_graph_oc_shengfu` |
 | `13-05` | 顥→ɡu [*ɡu̠ʔ] (None) | `ɡu` | `head_graph_oc_shengfu` |
 | `13-06` | 韭→ku [*s.kuʔ {*s.[k](r)uʔ}] (1065a) | `ku` | `head_graph_oc_bs` |
@@ -503,7 +504,7 @@
 | `16-03` | 喬→kaw [*N-kaw {*[N-k](r)aw}] (1138a) | `kaw` | `head_graph_oc_bs` |
 | `16-06` | 交→kaw [*kˤraw {*[k]ˤraw}] (1166a) | `kaw` | `head_graph_oc_bs` |
 | `16-07` | 爻→kaw [*N-kˤraw] (1167a) | `kaw` | `head_graph_oc_bs` |
-| `16-08` | 号→ku [*ku̠] (None); 號→kaw [*C.gˤaw {*[C.g]ˤaw}] (1041q); 號→qu [*ɢu̠] (None); 呺→qiw [*qʰʳiw] (None); 鴞→quaw [*ɢʷaw {*[ɢ]ʷ(r)aw}] (1041t); 𧴪→so [*sˡo̠lʔ] (None); 鎖→soy [*sˤojʔ {*[s]ˤojʔ}] (13) | `ku` | `head_graph_supported_root` |
+| `16-08` | 号→ku [*ku̠] (None); 號→kaw [*C.gˤaw {*[C.g]ˤaw}] (1041q); 號→qu [*ɢu̠] (None); 呺→qiw [*qʰʳiw] (None); 鴞→quaw [*ɢʷaw {*[ɢ]ʷ(r)aw}] (1041t); 𧴪→soy [*sˡo̠lʔ] (None) | `ku` | `head_graph_supported_root` |
 | `16-09` | 孝→qu [*qʰˤ<r>u-s {*qʰˤ<r>uʔ-s}] (1168a); 沙→say [*sˤraj {*[s]ˤraj}] (0016a) | `qu` | `merged_packet_primary_head` |
 | `16-10` | 夭→ʔaw [*ʔaw {*[ʔ](r)aw}] (1141a) | `ʔaw` | `head_graph_oc_bs` |
 | `16-11` | 要→ʔew [*ʔew-s] (1142a) | `ʔew` | `head_graph_oc_bs` |
@@ -521,7 +522,7 @@
 | `16-23` | 勞→raw [*rˤaw {*[r]ˤaw}] (1135a) | `raw` | `head_graph_oc_bs` |
 | `16-24` | 𤋯→rew [*ɡ‧re̠w] (None) | `rew` | `same_character_series_root` |
 | `16-26` | 窅→qew [*qʳe̠w] (None) | `qew` | `head_graph_oc_shengfu` |
-| `16-27` | 擾→miw [*mɡlʲiwʔ] (None); 𧴪→so [*sˡo̠lʔ] (None) | `miw` | `head_graph_supported_root` |
+| `16-27` | 擾→miw [*mɡlʲiwʔ] (None); 𧴪→soy [*sˡo̠lʔ] (None) | `miw` | `head_graph_supported_root` |
 | `16-28` | 羔→ku [*ku̠] (None) | `ku` | `head_graph_oc_shengfu` |
 | `16-29` | 羔→ku [*ku̠] (None) | `ku` | `head_graph_oc_shengfu` |
 | `16-30` | 喿→saw [*sˡa̠ws] (None) | `saw` | `head_graph_oc_shengfu` |
@@ -556,7 +557,7 @@
 | `17-16` | 豹→pek [*pʳe̠ɡʷs] (None) | `pek` | `head_graph_oc_shengfu` |
 | `18-02` | 个→kar [*kˤar-s {*kˤa[r]-s}] (0349a) | `kar` | `head_graph_oc_bs` |
 | `18-10` | 羅→ray [*rˤaj] (0006a) | `ray` | `head_graph_oc_bs` |
-| `18-12` | 那→na [*na̠l] (None); 那→nam [*nʲam] (None) | `na` | `head_graph_shengfu_head` |
+| `18-12` | 那→nay [*na̠l] (None); 那→nam [*nʲam] (None) | `nay` | `head_graph_shengfu_head` |
 | `18-17` | 罷→pay [*bˤrajʔ {*[b]ˤrajʔ}] (0026a) | `pay` | `head_graph_oc_bs` |
 | `18-19` | 毀→may [*m̥ajʔ {*[m̥](r)ajʔ}] (0356a) | `may` | `head_graph_oc_bs` |
 | `19-02` | 果→kor [*kˤorʔ {*[k]ˤo[r]ʔ}] (0351a) | `kor` | `head_graph_oc_bs` |
@@ -672,7 +673,7 @@
 | `23-32` | 丏→men [*mbe̠nʔ] (None) | `men` | `head_graph_oc_shengfu` |
 | `24-01` | 干→kar [*kˤar {*kˤa[r]}] (0139a) | `kar` | `head_graph_oc_bs` |
 | `24-02` | 倝→kan [*ka̠ns] (None) | `kan` | `head_graph_oc_shengfu` |
-| `24-03` | 侃→kan [*kʰa̠nʔ] (None); 𩱡→qan [*C.qan {*C.qa[n]}] (141) | `qan` | `head_graph_bs_head` |
+| `24-03` | 侃→kan [*kʰa̠nʔ] (None); 侃→qan [*C.qan {*C.qa[n]}] (None) | `qan` | `head_graph_bs_head` |
 | `24-05` | 寒→kan [*Cə.gˤan {*Cə.[g]ˤa[n]}] (0143a) | `kan` | `head_graph_oc_bs` |
 | `24-07` | 虔→kan [*gran {*[g]ra[n]}] (0198a) | `kan` | `head_graph_oc_bs` |
 | `24-08` | 建→kan [*kan-s {*[k]a[n]-s}] (0249a) | `kan` | `head_graph_oc_bs` |
@@ -698,7 +699,7 @@
 | `24-28` | 廛→tan [*dran {*[d]ra[n]}] (0204a) | `tan` | `head_graph_oc_bs` |
 | `24-29` | 衍→qan [*N-qanʔ {*N-q(r)anʔ}] (0197a) | `qan` | `head_graph_oc_bs` |
 | `24-30` | 延→lan [*lan {*la[n]}] (0203a) | `lan` | `head_graph_oc_bs` |
-| `24-31` | 羨→qar [*s-N-qar-s {*s-N-[q]a[r]-s}] (0207a) | `qar` | `head_graph_oc_bs` |
+| `24-31` | 羨→qan [*s-ɢan-s {*s-[ɢ]a[n]-s}] (0207a) | `qan` | `head_graph_oc_bs` |
 | `24-32` | 連→ren [*k‧ren] (None); 僆→ran [*k.ran-s {*k.r[a]n-s}] (213) | `ran` | `head_graph_bs_head` |
 | `24-33` | 聯→ron [*k‧ron] (None) | `ron` | `head_graph_oc_shengfu` |
 | `24-34` | 輦→ran [*ranʔ {*[r][a][n]ʔ}] (0215a) | `ran` | `head_graph_oc_bs` |
@@ -732,7 +733,7 @@
 | `25-05` | 盥→kon [*ko̠nʔ] (None) | `kon` | `head_graph_oc_shengfu` |
 | `25-06` | 款→kon [*kʰo̠nʔ] (None) | `kon` | `head_graph_oc_shengfu` |
 | `25-07` | 萈→ɡon [*ɡo̠n] (None) | `ɡon` | `head_graph_oc_shengfu` |
-| `25-08` | 萑→ku [*klʲul] (None); 萑→tur [*tur] (None) | `ku` | `head_graph_shengfu_head` |
+| `25-08` | 萑→kuy [*klʲul] (None); 萑→tur [*tur] (None) | `kuy` | `head_graph_shengfu_head` |
 | `25-09` | 丱→kon [*kʳo̠ns] (None) | `kon` | `head_graph_oc_shengfu` |
 | `25-10` | 宦→kuan [*gʷˤran-s {*[g]ʷˤr[a][n]-s}] (0188a) | `kuan` | `head_graph_oc_bs` |
 | `25-11` | 卷→kuen [*gʷren {*[g]ʷren}] (0226a); 卷→kor [*krorʔ {*[k]rorʔ}] (0226a) | `kuen` | `head_graph_mc_coda` |
@@ -768,7 +769,7 @@
 | `25-41` | 縓→ṅon [*sŋ̊on] (None); 縓→ṅar [*ŋʷar {*[ŋ]ʷar} (< uvular)] (None) | `ṅon` | `head_graph_mc_coda` |
 | `25-42` | 筭→son [*skˡo̠ns] (None) | `son` | `head_graph_oc_shengfu` |
 | `25-43` | 算→son [*skˡo̠nʔ] (None) | `son` | `head_graph_oc_shengfu` |
-| `25-44` | 祘→son [*skˡo̠ns] (None); 祘→lut [*s-lut-s] (None) | `son` | `head_graph_mc_coda` |
+| `25-44` | 祘→son [*skˡo̠ns] (None) | `son` | `head_graph_mc_coda` |
 | `26-01` | 笄→ker [*kˤer {*[k]ˤe[r]} (dial. *-r > *-j)] (0586a) | `ker` | `head_graph_oc_bs` |
 | `26-02` | 卟→ki [*ki̠] (None) | `ki` | `head_graph_oc_shengfu` |
 | `26-03` | 計→kiy [*kˤij-s] (1241a) | `kiy` | `head_graph_oc_bs` |
@@ -793,7 +794,7 @@
 | `26-22` | 履→riy [*rijʔ {*[r]ijʔ}] (0562a) | `riy` | `head_graph_oc_bs` |
 | `26-23` | 豊→ri [*ri̠ʔ] (None) | `ri` | `head_graph_oc_shengfu` |
 | `26-24` | 利→rit [*C.rit-s {*C.ri[t]-s}] (0519a) | `rit` | `head_graph_oc_bs` |
-| `26-25` | 尼→nyr [*nˤər-s] (0563a); 尼→ny [*nrəj {*nr[əj]}] (0563a) | `ni` | `packet_shengfu_majority` |
+| `26-25` | 尼→nyr [*nˤər-s] (0563a); 尼→ny [*nrəj {*nr[əj]}] (0563a) | `niy` | `packet_shengfu_majority` |
 | `26-26` | 妻→tsy [*tsʰˤəj {*[tsʰ]ˤəj}] (0592a) | `tsy` | `head_graph_oc_bs` |
 | `26-27` | 齊→tsy [*dzˤəj {*[dz]ˤəj}] (0593a) | `tsy` | `head_graph_oc_bs` |
 | `26-28` | 𠂔→sy [*srɯʔ] (0554a) | `sy` | `head_graph_supplement` |
@@ -802,7 +803,7 @@
 | `26-31` | 西→nyr [*s-nˤər] (0594a) | `nyr` | `head_graph_oc_bs` |
 | `26-32` | 屖→ly [*s-lˤəj] (0595a) | `ly` | `head_graph_oc_bs` |
 | `26-33` | 犀→ly [*s.lˤəj] (0596a) | `ly` | `head_graph_oc_bs` |
-| `26-34` | 厶→si [*sˡil] (None) | `si` | `head_graph_oc_shengfu` |
+| `26-34` | 厶→siy [*sˡil] (None) | `siy` | `head_graph_oc_shengfu` |
 | `26-35` | 死→siy [*sijʔ] (0558a) | `siy` | `head_graph_oc_bs` |
 | `26-36` | 師→siy [*srij] (0559a) | `siy` | `head_graph_oc_bs` |
 | `26-37` | 匕→piy [*pijʔ] (0565a) | `piy` | `head_graph_oc_bs` |
@@ -830,23 +831,23 @@
 | `27-20` | 蟲→luṅ [*C.lruŋ] (1009a) | `luṅ` | `head_graph_oc_bs` |
 | `28-01` | 鬼→ʔuy [*k-ʔujʔ] (0569a) | `ʔuy` | `head_graph_oc_bs` |
 | `28-02` | 歸→kuy [*kʷəj {*[k]ʷəj}] (0570a) | `kuy` | `head_graph_oc_bs` |
-| `28-03` | 夔→ɡu [*ɡʳul] (None) | `ɡu` | `head_graph_oc_shengfu` |
+| `28-03` | 夔→ɡuy [*ɡʳul] (None) | `ɡuy` | `head_graph_oc_shengfu` |
 | `28-04` | 回→quy [*ɢʷˤəj {*[ɢ]ʷˤəj}] (0542a) | `quy` | `head_graph_oc_bs` |
 | `28-05` | 韋→quy [*ɢʷəj {*[ɢ]ʷə[j]}] (0571a); 衛→quat [*ɢʷat-s {*[ɢ]ʷ(r)a[t]-s}] (0342a) | `quy` | `merged_packet_primary_head` |
-| `28-06` | 褱→ɡu [*ɡʳu̠l] (None) | `ɡu` | `head_graph_oc_shengfu` |
-| `28-07` | 乖→kuy [*kʷˤrəj] (1240h); 乖→kui [*kʷʳi̠l] (None) | `kuy` | `head_graph_bs_head` |
-| `28-08` | 卉→mu [*m̥ʰulʔ] (None) | `mu` | `head_graph_oc_shengfu` |
+| `28-06` | 褱→ɡuy [*ɡʳu̠l] (None) | `ɡuy` | `head_graph_oc_shengfu` |
+| `28-07` | 乖→kuy [*kʷˤrəj] (1240h); 乖→kuiy [*kʷʳi̠l] (None) | `kuy` | `head_graph_bs_head` |
+| `28-08` | 卉→muy [*m̥ʰulʔ] (None) | `muy` | `head_graph_oc_shengfu` |
 | `28-09` | 畏→ʔuy [*ʔuj-s] (0573a) | `ʔuy` | `head_graph_oc_bs` |
 | `28-10` | 威→ʔuy [*ʔuj] (0574a) | `ʔuy` | `head_graph_oc_bs` |
 | `28-11` | 隹→tur [*tur] (0575a) | `tur` | `head_graph_oc_bs` |
 | `28-12` | 𠂤→tuy [*C.tˤuj] (0543a) | `tuy` | `head_graph_oc_bs` |
 | `28-13` | 隤→ruy [*N-rˤuj] (0544a) | `ruy` | `head_graph_oc_bs` |
 | `28-14` | 水→tay [*s.turʔ (E dialect *-r > *-j)] (0576a) | `tay` | `head_graph_oc_bs` |
-| `28-15` | 畾→ru [*ru̠l] (None); 螺→roy [*k.rˤoj] (577); 螺→ro [*ro̠l] (None); 螺→ruy [*rujʔ {*[r]ujʔ}] (None) | `ruy` | `packet_bs_majority` |
+| `28-15` | 畾→ruy [*ru̠l] (None); 螺→roy [*k.rˤoj] (577) | `roy` | `head_graph_bs_head` |
 | `28-16` | 磊→ruy [*rujʔ {*[r]ujʔ}] (None) | `ruy` | `same_character_series_root` |
-| `28-17` | 耒→ru [*rulʔ] (None) | `ru` | `head_graph_oc_shengfu` |
-| `28-18` | 蕤→nu [*nʲul] (None) | `nu` | `head_graph_oc_shengfu` |
-| `28-19` | 夊→su [*sˡul] (None) | `su` | `head_graph_oc_shengfu` |
+| `28-17` | 耒→ruy [*rulʔ] (None) | `ruy` | `head_graph_oc_shengfu` |
+| `28-18` | 蕤→nuy [*nʲul] (None) | `nuy` | `head_graph_oc_shengfu` |
+| `28-19` | 夊→suy [*sˡul] (None) | `suy` | `head_graph_oc_shengfu` |
 | `28-20` | 罪→tsuy [*Cə.dzˤujʔ] (0513a) | `tsuy` | `head_graph_oc_bs` |
 | `29-01` | 吉→kit [*kid] (None) | `kit` | `head_graph_oc_shengfu` |
 | `29-02` | 鞂→kit [*kʳi̠d] (None); 鞂→kyk [*kˤrək] (None) | `kit` | `head_graph_mc_coda` |
@@ -1058,7 +1059,7 @@
 | `35-18` | 扱→syp [*skʰrɯ̠b] (None); 扱→ryp [*m-k-rəp {*[m-k-]rəp}] (None) | `syp` | `head_graph_shengfu_head` |
 | `35-19` | 燮→sep [*sˡe̠b] (None) | `sep` | `head_graph_oc_shengfu` |
 | `35-20` | 乏→pop [*bop {*[b](r)[o]p}] (0641a) | `pop` | `head_graph_oc_bs` |
-| `35-21` | 劫→kap [*kap {*k(r)ap}] (0642h); 劫→kop [*kob] (None); 法→pap [*pkab] (None); 盍→ɡap [*ɡa̠b] (None); 盇→k\textoverset{b}{a}p\textsuperscript{˸vas} [*kap {*k(r)ap}] (None); 磕→kat [*kʰa̠d] (None); 饁→qap [*ɢʳab] (None) | `kap` | `head_graph_supported_root` |
+| `35-21` | 劫→kap [*kap {*k(r)ap}] (0642h); 劫→kop [*kob] (None); 法→pap [*pkab] (None); 盍→ɡap [*ɡa̠b] (None); 磕→kat [*kʰa̠d] (None); 饁→qap [*ɢʳab] (None) | `kap` | `head_graph_supported_root` |
 | `36-01` | 甘→kam [*kˤam {*[k]ˤ[a]m}] (0606a) | `kam` | `head_graph_oc_bs` |
 | `36-02` | 敢→kam [*kˤamʔ {*[k]ˤamʔ}] (0607a); 夏→ka [*gˤraʔ {*[g]ˤraʔ} ~ [g]ˤraʔ-s] (0036a); 夏→qa [*ɢˤraʔ {*[ɢ]ˤraʔ}] (0036a) | `kam` | `merged_packet_primary_head` |
 | `36-03` | 銜→kam [*Cə.gˤram {*Cə.[g]ˤr[a]m}] (0608a) | `kam` | `head_graph_oc_bs` |
@@ -1066,7 +1067,7 @@
 | `36-05` | 監→kam [*kˤram {*[k]ˤram}] (0609a) | `kam` | `head_graph_oc_bs` |
 | `36-06` | 僉→som [*skʰlom] (None) | `som` | `head_graph_oc_shengfu` |
 | `36-07` | 兼→kem [*kˤem {*[k]ˤem}] (0627a) | `kem` | `head_graph_oc_bs` |
-| `36-09` | 弇→kom [*ko̠m] (None); 弇→kop [*m-kˤop] (None); 弇→qom [*qʳomʔ] (None) | `kop` | `head_graph_supported_root` |
+| `36-09` | 弇→kom [*ko̠m] (None); 弇→kop [*qʳomʔ] (None); 弇→qom [*qʳomʔ] (None) | `qom` | `local_shengfu_majority_over_component_cross_series` |
 | `36-10` | 猒→ʔem [*qem] (None) | `ʔem` | `same_character_series_root` |
 | `36-11` | 詹→tam [*tam {*[t]am}] (0619a) | `tam` | `head_graph_oc_bs` |
 | `36-12` | 占→tem [*tem] (0618a) | `tem` | `head_graph_oc_bs` |

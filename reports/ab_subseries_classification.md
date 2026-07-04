@@ -1,9 +1,9 @@
 # a/b subseries classification
 
 - Generated subgroup heads inspected: 1093
-- Subgroups newly marked with `a`: 137
-- Subgroups newly marked with `b`: 116
-- Uniform subgroups left unmarked because the root already signals the quality clearly: 385
+- Subgroups newly marked with `a`: 136
+- Subgroups newly marked with `b`: 115
+- Uniform subgroups left unmarked because the root already signals the quality clearly: 387
 - Mixed subgroups left unmarked: 451
 - Unresolved subgroups left unmarked: 4
 
@@ -283,7 +283,7 @@
 | `07-08` | 洼 | `kue` | `kue₂` | `a` | no | `qwey, qwae` | all extracted forms lack an i-medial after the onset |
 | `07-08` | 厓 | `ŋrar` | `ŋr\textoverset{a}{a}r` | `a` | yes | `kweaH, ṅea, ṅeaH` | all extracted forms lack an i-medial after the onset |
 | `07-08` | 卦 | `kue` | `kue₃` | `a` | no | `kweaH` | all extracted forms lack an i-medial after the onset |
-| `07-09` | 巂 | `ɡu` | `ɡu` | `mixed` | no | `ḫwey, hiwie, hwey` | the extracted forms point to both type a and type b |
+| `07-09` | 巂 | `ɡuy` | `ɡuy` | `mixed` | no | `ḫwey, hiwie, hwey` | the extracted forms point to both type a and type b |
 | `07-10` | 規 | `kue` | `kue` | `b` | no | `kiwie, khiwie` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `07-11` | 兒 | `ṅe` | `ṅe` | `mixed` | no | `ñie, ṅey, ṅeyH, ṅeyX, ṅet, mey, myie, ṅek, xek` | the extracted forms point to both type a and type b |
 | `07-12` | 帝 | `tek` | `tek` | `mixed` | no | `teyH, theyH, dey, deyH, śieH, dek, śiek, ciek, ḍiek, ḍeak, ṭeak` | the extracted forms point to both type a and type b |
@@ -294,14 +294,14 @@
 | `07-20` | 爾 | `ne` | `ne` | `mixed` | no | `neyX, ñieX, net, sieX, sienX, myie, myieX, meyX` | the extracted forms point to both type a and type b |
 | `07-20` | 彌 | `ne` | `ne₂` | `mixed` | no | `myie, myieX, meyX` | the extracted forms point to both type a and type b |
 | `07-21` | 麗 | `re` | `re` | `mixed` | no | `leyH, ley, lie, ṣeaX, ṣieX, ṣie, ṣiə, ṣeaH` | the extracted forms point to both type a and type b |
-| `07-22` | 蠡 | `lon` | `lon` | `mixed` | no | `leyX, lwaX, leyH, lie` | the extracted forms point to both type a and type b |
+| `07-22` | 蠡 | `rey` | `rey` | `mixed` | no | `leyX, lwaX, leyH, lie` | the extracted forms point to both type a and type b |
 | `07-25` | 此 | `tse` | `tse` | `mixed` | no | `tshieX, tshieH, tshie, tsheyX, tsieX, tsie, zie, dzie, dzieH, dzeyH, tsiwe, dẓea, tsieH` | the extracted forms point to both type a and type b |
 | `07-26` | 斯 | `se` | `se` | `mixed` | no | `sie, sieH, sey` | the extracted forms point to both type a and type b |
 | `07-27` | 虒 | `le` | `le` | `mixed` | no | `sie, ḍie, ḍieX, ṭhieX, dey, deyH, deyX` | the extracted forms point to both type a and type b |
 | `07-28` | 徙 | `say` | `s\textoverset{b}{a}y` | `b` | yes | `sieX, ṣieX` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `07-29` | 卑 | `pe` | `pe` | `mixed` | no | `pyie, pyieX, pie, byie, beyX, bek, byiek, byit, byieX, beaṅX, pheyX, bey, peaX, beaH, bea, peṅX` | the extracted forms point to both type a and type b |
 | `07-29` | 庳 | `pe` | `pe₂` | `mixed` | no | `byieX, beaṅX, byie` | the extracted forms point to both type a and type b |
-| `07-31` | 弭 | `me` | `me` | `mixed` | no | `myieX, mey` | the extracted forms point to both type a and type b |
+| `07-31` | 弭 | `mey` | `mey` | `mixed` | no | `myieX, mey` | the extracted forms point to both type a and type b |
 | `08-02` | 鬲 | `rek` | `rek` | `a` | no | `keak, lek, heak, ṅek` | all extracted forms lack an i-medial after the onset |
 | `08-04` | 戹 | `qik` | `qik` | `a` | no | `qeak, qeaH` | all extracted forms lack an i-medial after the onset |
 | `08-04` | 厄 | `qrik` | `qrik` | `a` | no | `qeak, qeaH` | all extracted forms lack an i-medial after the onset |
@@ -698,7 +698,7 @@
 | `24-16` | 言 | `ṅan` | `ṅ\textoverset{b}{a}n` | `b` | yes | `ṅiɨn, ṅiən, ṅienH, ṅin` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `24-17` | 鬳 | `ṅar` | `ṅar` | `mixed` | no | `ṅiənH, ṅienH, ṅiən, hiənH, ṅienX, ṅiənX, ṅiet, ṅat` | the extracted forms point to both type a and type b |
 | `24-17` | 獻 | `ṅar` | `ṅar₂` | `mixed` | no | `hiənH, ṅienX, ṅiənX, ṅienH, ṅiet, ṅat` | the extracted forms point to both type a and type b |
-| `24-18` | 憲 | `qan` | `q\textoverset{b}{a}n` | `b` | yes | `hiənH` | all extracted forms show an i-medial or a dedicated palatal onset |
+| `24-18` | 憲 | `\textsuperscript{cor˸}q\textoverset{b}{a}n` | `\textsuperscript{cor˸}q\textoverset{b}{a}n` | `b` | no | `hiənH` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `24-19` | 彥 | `ṅen` | `ṅen` | `mixed` | no | `ṅienH, ṅaen` | the extracted forms point to both type a and type b |
 | `24-20` | 丹 | `tan` | `tan` | `mixed` | no | `tan, cien` | the extracted forms point to both type a and type b |
 | `24-21` | 單 | `tar` | `tar` | `mixed` | no | `tan, tanX, jienX, jienH, cie, cieH, da, dan, ten, taH, than, chienX, danH, ṭhean, cienH, cienX, jien` | the extracted forms point to both type a and type b |
@@ -744,7 +744,7 @@
 | `25-03` | 串 | `kon` | `k\textoverset{a}{o}n₂` | `a` | yes | `kwaenH, hwaenH` | all extracted forms lack an i-medial after the onset |
 | `25-07` | 萈 | `ɡon` | `ɡ\textoverset{a}{o}n` | `a` | yes | `ḫwan, khwan` | all extracted forms lack an i-medial after the onset |
 | `25-11` | 卷 | `kuen` | `kuen` | `b` | no | `giwen, kiwenX, kiwenH, khiwen, giwenH, giwenX, giwənH, khiwənX, kiwənX, khiwənH, qiwənX` | all extracted forms show an i-medial or a dedicated palatal onset |
-| `25-11` | 豢 | `kuen` | `kuen₃` | `a` | no | `ḫwaenH, ḫwanH` | all extracted forms lack an i-medial after the onset |
+| `25-11` | 豢 | `kuen₂` | `kuen₃` | `a` | no | `ḫwaenH, ḫwanH` | all extracted forms lack an i-medial after the onset |
 | `25-12` | 亘 | `quar` | `quar` | `mixed` | no | `hwan, kəṅH, siwen, ḫwan, hiwən, ḫiwən, hiwənX, hiweX` | the extracted forms point to both type a and type b |
 | `25-12` | 宣 | `quar` | `qu\textoverset{b}{a}r` | `b` | yes | `siwen, hiwənX, hiwən` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `25-13` | 奐 | `qon` | `q\textoverset{a}{o}n` | `a` | yes | `hwanH, ḫwan, ḫwanH` | all extracted forms lack an i-medial after the onset |
@@ -768,7 +768,7 @@
 | `25-39` | 雋 | `son` | `s\textoverset{b}{o}n` | `b` | yes | `dziwenX, tsiwenX, tsiwen, tswinH` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `25-40` | 泉 | `qua` | `qu\textoverset{b}{a}` | `b` | yes | `dziwen, sienH` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `25-43` | 算 | `son` | `s\textoverset{a}{o}n` | `a` | yes | `swanH, swanX` | all extracted forms lack an i-medial after the onset |
-| `25-44` | 祘 | `son` | `s\textoverset{a}{o}n` | `a` | yes | `swanH` | all extracted forms lack an i-medial after the onset |
+| `25-44` | 祘 | `s\textoverset{a}{o}n₂` | `s\textoverset{a}{o}n₂` | `a` | no | `swanH` | all extracted forms lack an i-medial after the onset |
 | `26-04` | 启 | `kiy` | `kiy` | `a` | no | `kheyX` | all extracted forms lack an i-medial after the onset |
 | `26-04` | 啟 | `kiy` | `kiy₉` | `a` | no | `kheyX` | all extracted forms lack an i-medial after the onset |
 | `26-05` | 兮 | `kiy` | `kiy₂` | `a` | no | `ḫey, ḫeyH, ṅeyH` | all extracted forms lack an i-medial after the onset |
@@ -793,17 +793,17 @@
 | `26-24` | 利 | `rit` | `rit` | `mixed` | no | `liyH, liy, ley` | the extracted forms point to both type a and type b |
 | `26-24` | 𥝢 | `rit` | `rit₂` | `mixed` | no | `liyH, liy, ley` | the extracted forms point to both type a and type b |
 | `26-24` | 黎 | `rit` | `rit₃` | `mixed` | no | `ley, liy` | the extracted forms point to both type a and type b |
-| `26-25` | 尼 | `ni` | `ni` | `mixed` | no | `neyH, ṇiy, ṇiyH, ṇiyX, ney, ṇieX, ṇit` | the extracted forms point to both type a and type b |
+| `26-25` | 尼 | `niy` | `niy` | `mixed` | no | `neyH, ṇiy, ṇiyH, ṇiyX, ney, ṇieX, ṇit` | the extracted forms point to both type a and type b |
 | `26-26` | 妻 | `tsy` | `tsy` | `a` | no | `tshey, tsheyH, tsey, tseyH, sey` | all extracted forms lack an i-medial after the onset |
 | `26-27` | 齊 | `tsy` | `tsy` | `mixed` | no | `dzey, tsiy, dzeyH, dzeyX, tseyH, tsey, tseyX, tṣeay, dẓeay` | the extracted forms point to both type a and type b |
 | `26-28` | 姊 | `sy` | `sy` | `mixed` | no | `tsiyX, tsey` | the extracted forms point to both type a and type b |
 | `26-29` | 次 | `niy` | `niy` | `mixed` | no | `tshiyH, tsiy, tsiyH, dzeyH, dziy` | the extracted forms point to both type a and type b |
 | `26-29` | 咨 | `tsiy` | `tsiy` | `b` | no | `tsiy` | all extracted forms show an i-medial or a dedicated palatal onset |
-| `26-29` | 資 | `niy` | `niy₂` | `b` | no | `tsiy, dziy` | all extracted forms show an i-medial or a dedicated palatal onset |
+| `26-29` | 資 | `niy` | `niy₃` | `b` | no | `tsiy, dziy` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `26-31` | 西 | `nyr` | `nyr` | `mixed` | no | `sey, seyX, senX, ṣeayX, śinX` | the extracted forms point to both type a and type b |
 | `26-32` | 屖 | `ly` | `ly` | `mixed` | no | `sey, ḍiy, ḍiyH` | the extracted forms point to both type a and type b |
 | `26-33` | 犀 | `ly` | `ly` | `mixed` | no | `sey, ḍiy, ḍiyH` | the extracted forms point to both type a and type b |
-| `26-34` | 厶 | `si` | `si` | `b` | no | `siy` | all extracted forms show an i-medial or a dedicated palatal onset |
+| `26-34` | 厶 | `siy` | `siy` | `b` | no | `siy` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `26-37` | 匕 | `piy` | `piy` | `b` | no | `pyiyX` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `26-38` | 匕 | `piy` | `piy` | `b` | no | `pyiyH, byiyX, byinX, phyieX, phyiyX, pyiyX` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `26-38` | 𣬉 | `piy` | `piy₃` | `b` | no | `byiy` | all extracted forms show an i-medial or a dedicated palatal onset |
@@ -830,7 +830,7 @@
 | `28-04` | 回 | `gy` | `gy` | `a` | no | `ḫwəy` | all extracted forms lack an i-medial after the onset |
 | `28-05` | 韋 | `gy` | `gy` | `b` | no | `hiwɨy, hiwɨyX, hwiɨyX, qie, hiwɨyH` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `28-05` | 衛 | `quat` | `quat₅` | `mixed` | no | `ḫiweyH, hwaeyH` | the extracted forms point to both type a and type b |
-| `28-06` | 褱 | `ɡu` | `ɡu` | `a` | no | `hweay, hweayH, hwəyX, kweayH, kwəy` | all extracted forms lack an i-medial after the onset |
+| `28-06` | 褱 | `ɡuy` | `ɡuy` | `a` | no | `hweay, hweayH, hwəyX, kweayH, kwəy` | all extracted forms lack an i-medial after the onset |
 | `28-09` | 畏 | `quy` | `quy` | `mixed` | no | `qiwɨyH, qiwɨyX, qwəyX, qwəy` | the extracted forms point to both type a and type b |
 | `28-10` | 威 | `ʔuy` | `ʔuy` | `mixed` | no | `qiwɨy, qweay` | the extracted forms point to both type a and type b |
 | `28-11` | 隹 | `tur` | `tur` | `mixed` | no | `ciwiy, thwəy, chiwiy, dwəyX, dzwəy, tshwəy, tshwəyX, tshwiyX, yiwiy, yiwiyX, yiwiyH, hwiy, swiy, lwiyX, ḍwiy, jiwiy, ḍiyH, twəy` | the extracted forms point to both type a and type b |
@@ -841,9 +841,9 @@
 | `28-12` | 追 | `tuy` | `tuy₃` | `b` | no | `ṭwiy, ḍiweH` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `28-12` | 𠂤 | `tuy` | `tuy₂` | `mixed` | no | `twoj, ṭwiy, ḍiweH` | the extracted forms point to both type a and type b |
 | `28-15` | 畾 | `ruy` | `ruy` | `mixed` | no | `lwiyX, lwəy, lwiy, lwəyH, lwa, lwəyX` | the extracted forms point to both type a and type b |
-| `28-15` | 纍 | `ruy` | `ruy₂` | `mixed` | no | `lwiy, lwiyX, lwəyH, lwa` | the extracted forms point to both type a and type b |
-| `28-15` | 累 | `roy` | `roy` | `mixed` | no | `liweH, liweX, lwaX, lwiy, lwa` | the extracted forms point to both type a and type b |
-| `28-17` | 耒 | `ru` | `ru` | `mixed` | no | `lwiyX, lwəyH` | the extracted forms point to both type a and type b |
+| `28-15` | 纍 | `roy` | `roy₂` | `mixed` | no | `lwiy, lwiyX, lwəyH, lwa` | the extracted forms point to both type a and type b |
+| `28-15` | 累 | `roy` | `roy₃` | `mixed` | no | `liweH, liweX, lwaX, lwiy, lwa` | the extracted forms point to both type a and type b |
+| `28-17` | 耒 | `ruy` | `ruy` | `mixed` | no | `lwiyX, lwəyH` | the extracted forms point to both type a and type b |
 | `28-20` | 辠 | `tsuy` | `tsuy₃` | `a` | no | `dzwəyX` | all extracted forms lack an i-medial after the onset |
 | `29-01` | 吉 | `kit` | `kit` | `mixed` | no | `kyit, khyit, git, ket, keat, ḫet, keyH, ḫeat, kheat` | the extracted forms point to both type a and type b |
 | `29-01` | 頡 | `kit` | `kit₂` | `a` | no | `ḫet` | all extracted forms lack an i-medial after the onset |
@@ -866,8 +866,8 @@
 | `29-26` | 日 | `nit` | `nit` | `mixed` | no | `ñit, ṇit, net` | the extracted forms point to both type a and type b |
 | `29-26` | 圼 | `nit` | `nit₂` | `a` | no | `net` | all extracted forms lack an i-medial after the onset |
 | `29-28` | 二 | `niy` | `niy` | `b` | no | `ñiyH, ṇiyH` | all extracted forms show an i-medial or a dedicated palatal onset |
-| `29-28` | 弍 | `niy` | `niy₄` | `b` | no | `ñiyH, ṇiyH` | all extracted forms show an i-medial or a dedicated palatal onset |
-| `29-28` | 貳 | `niy` | `niy₅` | `b` | no | `ñiyH, ṇiyH` | all extracted forms show an i-medial or a dedicated palatal onset |
+| `29-28` | 弍 | `niy` | `niy₅` | `b` | no | `ñiyH, ṇiyH` | all extracted forms show an i-medial or a dedicated palatal onset |
+| `29-28` | 貳 | `niy` | `niy₆` | `b` | no | `ñiyH, ṇiyH` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `29-29` | 疾 | `tsit` | `tsit` | `b` | no | `dzit, dziyH` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `29-30` | 節 | `tsik` | `tsik₅` | `mixed` | no | `dzet, tset, tṣit` | the extracted forms point to both type a and type b |
 | `29-30` | 即 | `tsik` | `tsik₄` | `mixed` | no | `tsik, tṣit, dzet, tset, tsit, tsiek` | the extracted forms point to both type a and type b |
@@ -1003,7 +1003,7 @@
 | `34-27` | 寸 | `tshun` | `tshun` | `a` | no | `tshwənH, tshwənX` | all extracted forms lack an i-medial after the onset |
 | `34-28` | 孫 | `sun` | `sun` | `a` | no | `swən, swənH` | all extracted forms lack an i-medial after the onset |
 | `34-30` | 巽 | `sun` | `sun` | `mixed` | no | `swənH, swinX, tswin, siwenH, siwenX, dẓiwenX, dẓiwenH, tshiwen` | the extracted forms point to both type a and type b |
-| `34-31` | 隼 | `sun` | `sun` | `b` | no | `swinX, ñiwinX` | all extracted forms show an i-medial or a dedicated palatal onset |
+| `34-31` | 隼 | `sun₄` | `sun₄` | `b` | no | `swinX, ñiwinX` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `35-02` | 甲 | `kap` | `k\textoverset{a}{a}p` | `a` | yes | `kaep, ḫaep, qaep` | all extracted forms lack an i-medial after the onset |
 | `35-03` | 夾 | `kep` | `kep` | `a` | no | `keap, kep, heap, kaep, khep, hep, tsep` | all extracted forms lack an i-medial after the onset |
 | `35-03` | 匧 | `kep` | `kep₄` | `a` | no | `khep` | all extracted forms lack an i-medial after the onset |
@@ -1034,7 +1034,7 @@
 | `36-06` | 僉 | `som` | `s\textoverset{b}{o}m` | `b` | yes | `tshiem, siem, tshiemX, kiemX, giemX, hiaemX, hiemX, ṅiemH, kiaemH, kiəmH, liem, liemH, liemX` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `36-06` | 斂 | `ram` | `r\textoverset{b}{a}m` | `b` | yes | `liemH, liemX, liem` | all extracted forms show an i-medial or a dedicated palatal onset |
 | `36-07` | 兼 | `kem` | `kem` | `mixed` | no | `kem, kemH, hemX, khemX, khep, kheamH, kheamX, khem, lem, ṇiem, liem, hem` | the extracted forms point to both type a and type b |
-| `36-09` | 弇 | `kop` | `kop` | `mixed` | no | `kəm, qiemX, qiaemX, qamX` | the extracted forms point to both type a and type b |
+| `36-09` | 弇 | `qom` | `qom` | `mixed` | no | `kəm, qiemX, qiaemX, qamX` | the extracted forms point to both type a and type b |
 | `36-10` | 猒 | `ʔem` | `ʔem` | `mixed` | no | `qyiem, qyiemH, qeamX, qyiep, qiemH, qyiemX, qaep` | the extracted forms point to both type a and type b |
 | `36-10` | 厭 | `ʔem` | `ʔem₂` | `mixed` | no | `qeamX, qyiem, qyiep, qiemH, qyiemX, qaep` | the extracted forms point to both type a and type b |
 | `36-11` | 詹 | `tam` | `tam₃` | `mixed` | no | `ciem, chiem, chiemH, jiemH, yiem, tam, jiem, tamH, tamX, damH, damX` | the extracted forms point to both type a and type b |
