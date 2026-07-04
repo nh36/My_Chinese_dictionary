@@ -208,7 +208,7 @@ class PilotRegressionTests(unittest.TestCase):
         rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
         block = self.extract_entry_block(rendered, "28-01")
 
-        self.assertIn("public root ʔuy", block)
+        self.assertIn("public root remains ʔuy", block)
         self.assertIn("*k-ʔujʔ", block)
 
     def test_generated_sample_orders_entries_by_schuessler_id(self) -> None:

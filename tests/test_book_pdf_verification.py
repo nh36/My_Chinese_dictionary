@@ -152,8 +152,30 @@ class BookPdfVerificationTests(unittest.TestCase):
         )
         self.assertIsNotNone(match, msg="Missing 28-01 block in build/book.tex.")
         block = match.group(0)
-        self.assertIn("public root ʔuy", block)
+        self.assertIn("public root remains ʔuy", block)
         self.assertIn("*k-ʔujʔ", block)
+
+    def test_book_tex_29_12_29_13_visible_order_controls_subscripts(self) -> None:
+        if not self.book_tex:
+            self.skipTest("build/book.tex not generated.")
+        block_2912_match = re.search(
+            r"\\gsctarget\{29-12\}.*?(?=\\pilotentry\{%|\\end\{spacing\})",
+            self.book_tex,
+            re.DOTALL,
+        )
+        block_2913_match = re.search(
+            r"\\gsctarget\{29-13\}.*?(?=\\pilotentry\{%|\\end\{spacing\})",
+            self.book_tex,
+            re.DOTALL,
+        )
+        self.assertIsNotNone(block_2912_match, msg="Missing 29-12 block in build/book.tex.")
+        self.assertIsNotNone(block_2913_match, msg="Missing 29-13 block in build/book.tex.")
+        block_2912 = block_2912_match.group(0)
+        block_2913 = block_2913_match.group(0)
+        self.assertIn(r"{\large{ʔit}},", block_2912)
+        self.assertNotIn(r"{\large{ʔit₂}},", block_2912)
+        self.assertIn(r"{\large{ʔit₂}},", block_2913)
+        self.assertLess(block_2912_match.start(), block_2913_match.start())
 
 
 if __name__ == "__main__":

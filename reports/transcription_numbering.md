@@ -2,7 +2,7 @@
 
 - Ordering source: integrated_render_order
 - Mutable series/subseries roots inspected: 1555
-- Roots whose display label changed after document-wide renumbering: 718
+- Roots whose display label changed after document-wide renumbering: 2
 - Duplicate phonetic bases encountered in document order: 356
 
 | GSC | Kind | Character | Base root | Ordinal | Display root | Mutable |
@@ -1146,7 +1146,8 @@
 | `29-09` | `subseries-root` | 遂 | `sut` | 2 | `sut₂` | yes |
 | `29-09` | `subseries-root` | 隊 | `lut` | 1 | `lut` | yes |
 | `29-11` | `series-root` | 矞 | `qut` | 1 | `qut` | yes |
-| `29-13` | `series-root` | 壹 | `ʔit` | 1 | `ʔit` | yes |
+| `29-12` | `series-root` | 一 | `ʔit` | 1 | `ʔit` | yes |
+| `29-13` | `series-root` | 壹 | `ʔit` | 2 | `ʔit₂` | yes |
 | `29-15` | `series-root` | 至 | `tit` | 1 | `tit` | yes |
 | `29-17` | `series-root` | 失 | `lit` | 1 | `lit` | yes |
 | `29-26` | `series-root` | 日 | `nit` | 1 | `nit` | yes |
@@ -1458,7 +1459,6 @@
 | `29-07` | `series-root` | 血 | `mik` | 4 | `mik₄` | yes |
 | `29-10` | `series-root` | 彗 | `quet` | 1 | `quet` | yes |
 | `29-10` | `subseries-root` | 慧 | `quet` | 2 | `quet₂` | yes |
-| `29-12` | `series-root` | 一 | `ʔit` | 2 | `ʔit₂` | yes |
 | `29-14` | `series-root` | 替 | `nit` | 3 | `nit₃` | yes |
 | `29-16` | `series-root` | 疐 | `lit` | 2 | `lit₂` | yes |
 | `29-18` | `series-root` | 實 | `lit` | 3 | `lit₃` | yes |

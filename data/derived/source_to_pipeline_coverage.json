@@ -5,10 +5,10 @@
       "hand_with_generated_addenda": 16,
       "hand_only": 104,
       "cross_reference_only_unrendered": 3,
-      "generated_missing_series": 804,
+      "generated_missing_series": 805,
       "no_k_source_id_unrendered": 29,
       "source_only_no_packet": 24,
-      "stale_or_inconsistent_report_state": 325
+      "stale_or_inconsistent_report_state": 324
     },
     "section_counts": {
       "01": 73,
@@ -50,7 +50,7 @@
       "37": 22,
       "38": 32
     },
-    "absent_from_integrated_count": 381,
+    "absent_from_integrated_count": 380,
     "rendered_curated_tex_count": 1145,
     "rendered_integrated_tex_count": 924,
     "rendered_any_generated_tex_count": 1249,
@@ -25458,10 +25458,10 @@
       "rendered_in_generated_integrated_tex": "no",
       "rendered_in_any_generated_tex": "yes",
       "integrated_pdf_verified": "n/a",
-      "present_in_integrated_series_json": "no",
-      "integrated_render_mode": "",
-      "current_pipeline_status": "stale_or_inconsistent_report_state",
-      "proposed_action": "Pipeline artifacts are inconsistent; regenerate integrated series and refresh reports."
+      "present_in_integrated_series_json": "yes",
+      "integrated_render_mode": "generated_missing_series",
+      "current_pipeline_status": "generated_missing_series",
+      "proposed_action": "Generated candidate exists; review curation output and decide hand-checked acceptance."
     },
     {
       "gsc_id": "29-13",

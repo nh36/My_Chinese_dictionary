@@ -128,6 +128,32 @@ class RenderCuratedSeriesTests(unittest.TestCase):
         self.assertIn(r"{\large{ṅat₂}},", rendered)
         self.assertIn(r"= {\large{ṅat₂}},", rendered)
 
+    def test_normalize_transliteration_surface_line_does_not_mutate_footnote_sources(self) -> None:
+        line = (
+            r"{\large{ŋuy₂}},\footnote{Source analysis keeps *k-ʔujʔ and raw ŋ in quotation.}"
+        )
+        normalized = render_curated_series.normalize_transliteration_surface_line(
+            line,
+            strip_member_ordinals=False,
+        )
+        self.assertIn(r"{\large{ṅuy₂}},", normalized)
+        self.assertIn("raw ŋ in quotation", normalized)
+        self.assertIn("*k-ʔujʔ", normalized)
+
+    def test_normalize_candidate_surface_lines_preserves_mc_lines(self) -> None:
+        lines = [
+            r"鬼	%gui3",
+            r"{\large{ŋuy₂}},",
+            r"\textit{ŋiəyH};	%0569a",
+        ]
+        normalized = render_curated_series.normalize_candidate_surface_lines(
+            lines,
+            strip_member_ordinals=True,
+        )
+        self.assertEqual(normalized[0], lines[0])
+        self.assertIn(r"{\large{ṅuy}},", normalized[1])
+        self.assertEqual(normalized[2], lines[2])
+
     def test_render_existing_addendum_entry_does_not_repeat_heading(self) -> None:
         entry = {
             "id": "01-42",

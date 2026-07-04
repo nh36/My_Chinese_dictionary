@@ -1359,17 +1359,26 @@ SUBSCRIPT_DIGIT_TRANSLATION = str.maketrans("", "", SUBSCRIPT_DIGIT_CHARS)
 SUBSCRIPT_SUFFIX_RE = re.compile(rf"([{SUBSCRIPT_DIGIT_CHARS}]+)$")
 ENTRY_HEADING_FOOTNOTE_OVERRIDES = {
     "28-01": (
-        r"This series is rendered with public root ʔuy. For 鬼 (K.~569 / GSR~0569a), "
-        r"Baxter--Sagart reconstruct *k-ʔujʔ; the pre-initial *k- analysis is tracked as "
-        r"source evidence while the public transcription keeps the project's series-level abstraction. "
-        r"\parencite[151]{baxter-sagart-2014}; \parencite[316]{schuessler-2009}"
+        r"For 鬼 (K.~569 / GSR~0569a), Schuessler flags this series to Intro.~5.2.3 "
+        r"(pp.~46--47) and Rime~28 discussion (p.~316) for Div.~3/3 treatment of OCB medial *r. "
+        r"Baxter--Sagart reconstruct 鬼 as *k-ʔujʔ and discuss the *k.ʔ- analysis in this context "
+        r"(p.~151; note~79 on p.~391). The public root remains ʔuy here, while the prefixed *k- "
+        r"is retained as comparative source evidence rather than rendered as the public series onset. "
+        r"\parencite[151, 391 n.~79]{baxter-sagart-2014}; \parencite[46--47, 316]{schuessler-2009}"
     ),
 }
 
 
+def normalize_public_surface_token(surface: str, *, strip_member_ordinals: bool) -> str:
+    normalized = surface.replace("ŋ", "ṅ")
+    if strip_member_ordinals:
+        normalized = normalized.translate(SUBSCRIPT_DIGIT_TRANSLATION)
+    return normalized
+
+
 def normalize_public_root_surface(root: str) -> str:
     cleaned = resolve_series_roots.sanitize_public_root(root) or ""
-    return cleaned.replace("ŋ", "ṅ")
+    return normalize_public_surface_token(cleaned, strip_member_ordinals=False)
 
 
 def extract_subscript_suffix(root: str) -> str:
@@ -1391,10 +1400,29 @@ def is_mc_or_no_mc_line(line: str) -> bool:
 
 
 def normalize_transliteration_surface_line(line: str, *, strip_member_ordinals: bool) -> str:
-    normalized = line.replace("ŋ", "ṅ")
-    if strip_member_ordinals:
-        normalized = normalized.translate(SUBSCRIPT_DIGIT_TRANSLATION)
-    return normalized
+    marker = r"{\large{"
+    start = line.find(marker)
+    if start == -1:
+        return line
+
+    content_start = start + len(marker)
+    depth = 1
+    index = content_start
+    while index < len(line):
+        char = line[index]
+        if char == "{":
+            depth += 1
+        elif char == "}":
+            depth -= 1
+            if depth == 0:
+                surface = line[content_start:index]
+                normalized_surface = normalize_public_surface_token(
+                    surface,
+                    strip_member_ordinals=strip_member_ordinals,
+                )
+                return line[:content_start] + normalized_surface + line[index:]
+        index += 1
+    return line
 
 
 def normalize_candidate_surface_lines(
@@ -1405,7 +1433,10 @@ def normalize_candidate_surface_lines(
     normalized_lines: list[str] = []
     for index, line in enumerate(lines):
         stripped = line.strip()
-        if index == 0 or not stripped or is_mc_or_no_mc_line(stripped):
+        if index == 0 or not stripped or stripped.startswith("%") or is_mc_or_no_mc_line(stripped):
+            normalized_lines.append(line)
+            continue
+        if r"{\large{" not in stripped:
             normalized_lines.append(line)
             continue
         normalized_lines.append(
