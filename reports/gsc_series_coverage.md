@@ -1,12 +1,16 @@
-# GSC series coverage
+# GSC series coverage (main.tex coverage only)
 
-- Total GSC series headers extracted from Schuessler PDF: 1304
-- Series represented in `main.tex`: 120
-- Missing series: 1184
+> This report tracks representation in current `main.tex`.
+> It is not the authoritative Schuessler source-inventory audit.
+> For source-anchored pipeline accounting see `reports/source_to_pipeline_coverage.md`.
+
+- Corrected Schuessler source inventory (`apply_overrides=True`): 1305
+- Series represented in current `main.tex`: 120
+- Source IDs missing from current `main.tex`: 1185
 
 ## Coverage by rhyme section
 
-| Rhyme section | Total series | Represented in TeX | Missing |
+| Rhyme section | Corrected source IDs | Represented in current main.tex | Missing from main.tex |
 | ---: | ---: | ---: | ---: |
 | 01 | 73 | 65 | 8 |
 | 02 | 40 | 2 | 38 |
@@ -26,7 +30,7 @@
 | 16 | 45 | 0 | 45 |
 | 17 | 16 | 0 | 16 |
 | 18 | 19 | 13 | 6 |
-| 19 | 22 | 16 | 6 |
+| 19 | 23 | 16 | 7 |
 | 20 | 19 | 0 | 19 |
 | 21 | 38 | 0 | 38 |
 | 22 | 19 | 0 | 19 |

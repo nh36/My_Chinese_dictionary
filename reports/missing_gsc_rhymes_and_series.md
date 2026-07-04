@@ -1,9 +1,9 @@
-# Missing GSC rhymes and series
+# GSC source IDs missing from current main.tex
 
-- Missing GSC series: 1184
+- Source IDs missing from current `main.tex`: 1185
 - Rhyme sections missing entirely from `main.tex`: 03, 05, 06, 07, 08, 09, 11, 12, 14, 15, 16, 17, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38
 
-## Missing series with strongest imported-source evidence
+## Source IDs missing from current main.tex with strongest imported-source evidence
 
 | GSC | K tokens | Mand2MC chars | BS/GSR chars | Combined source chars | Sample characters |
 | --- | --- | ---: | ---: | ---: | --- |
@@ -189,9 +189,11 @@
 | `04-15` | `1066` | 11 | 5 | 11 | 求; 裘; 球; 捄; 絿; 觩; 賕; 逑; 銶; 救 |
 | `07-20` | `359` | 11 | 6 | 11 | 爾; 邇; 嬭; 濔; 禰; 薾; 璽; 𤣔; 獮; 彌 |
 | `13-73` | `1233` | 11 | 2 | 11 | 孚; 俘; 莩; 郛; 垺; 殍; 罦; 桴; 浮; 蜉 |
+| `14-01` | `1039` | 11 | 5 | 11 | 告; 誥; 郜; 皓; 晧; 浩; 梏; 牿; 酷; 鵠 |
 | `16-02` | `1244` | 11 | 3 | 11 | 羔; 䅵; 杲; 薅; 媼; 腦; 𠜶; 饕; 呶; 怓 |
 | `16-28` | `1244` | 11 | 3 | 11 | 羔; 䅵; 杲; 薅; 媼; 腦; 𠜶; 饕; 呶; 怓 |
 | `16-29` | `1244` | 11 | 3 | 11 | 羔; 䅵; 杲; 薅; 媼; 腦; 𠜶; 饕; 呶; 怓 |
+| `17-04` | `1126` | 10 | 5 | 11 | 卓; 倬; 逴; 趠; 踔; 綽; 罩; 淖; 悼; 掉 |
 | `17-08` | `1125` | 11 | 8 | 11 | 樂; 轢; 𧭥; 濼; 櫟; 礫; 躒; 䟏; 爍; 鑠 |
 | `20-01` | `279` | 11 | 5 | 11 | 㓞; 契; 挈; 絜; 齧; 鍥; 瘈; 喫; 楔; 潔 |
 | `20-03` | `312` | 11 | 6 | 11 | 夬; 決; 玦; 袂; 訣; 趹; 鴃; 缺; 吷; 抉 |
@@ -205,12 +207,10 @@
 | `22-10` | `295` | 11 | 3 | 11 | 叕; 綴; 啜; 惙; 輟; 畷; 剟; 掇; 歠; 錣 |
 | `24-02` | `140` | 11 | 4 | 11 | 倝; 乾; 幹; 榦; 翰; 𩏑; 韓; 鶾; 簳; 斡 |
 | `24-39` | `153` | 11 | 2 | 11 | 贊; 賛; 讚; 瓚; 瓉; 纘; 酇; 鑽; 欑; 櫕 |
-| `24-56` | `266` | 11 | 5 | 11 | 曼; 蔓; 嫚; 僈; 慢; 墁; 幔; 縵; 鄤; 漫 |
-| `25-01` | `157` | 11 | 4 | 11 | 官; 棺; 涫; 痯; 管; 琯; 錧; 館; 倌; 逭 |
 
-## Missing-series counts by rhyme section
+## Missing-from-main.tex counts by rhyme section
 
-| Rhyme section | Missing series |
+| Rhyme section | Source IDs missing from current main.tex |
 | ---: | ---: |
 | 01 | 8 |
 | 02 | 38 |
@@ -230,7 +230,7 @@
 | 16 | 45 |
 | 17 | 16 |
 | 18 | 6 |
-| 19 | 6 |
+| 19 | 7 |
 | 20 | 19 |
 | 21 | 38 |
 | 22 | 19 |

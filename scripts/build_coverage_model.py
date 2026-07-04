@@ -888,7 +888,11 @@ def write_csv_rows(rows: list[dict[str, Any]], output_path: Path) -> None:
     spreadsheet_import.write_csv(frame, output_path)
 
 
-def render_gsc_series_coverage_report(gsc_rows: list[dict[str, Any]]) -> str:
+def render_gsc_series_coverage_report(
+    gsc_rows: list[dict[str, Any]],
+    *,
+    corrected_source_total: int | None = None,
+) -> str:
     section_counter: dict[int, dict[str, int]] = defaultdict(lambda: {"total": 0, "represented": 0})
     for row in gsc_rows:
         section = int(row["rhyme_section"])
@@ -896,16 +900,24 @@ def render_gsc_series_coverage_report(gsc_rows: list[dict[str, Any]]) -> str:
         if row["in_tex"] == "yes":
             section_counter[section]["represented"] += 1
 
+    source_total = corrected_source_total if corrected_source_total is not None else len(gsc_rows)
+    represented_total = sum(1 for row in gsc_rows if row["in_tex"] == "yes")
+    missing_from_main_total = source_total - represented_total
+
     lines = [
-        "# GSC series coverage",
+        "# GSC series coverage (main.tex coverage only)",
         "",
-        f"- Total GSC series headers extracted from Schuessler PDF: {len(gsc_rows)}",
-        f"- Series represented in `main.tex`: {sum(1 for row in gsc_rows if row['in_tex'] == 'yes')}",
-        f"- Missing series: {sum(1 for row in gsc_rows if row['in_tex'] == 'no')}",
+        "> This report tracks representation in current `main.tex`.",
+        "> It is not the authoritative Schuessler source-inventory audit.",
+        "> For source-anchored pipeline accounting see `reports/source_to_pipeline_coverage.md`.",
+        "",
+        f"- Corrected Schuessler source inventory (`apply_overrides=True`): {source_total}",
+        f"- Series represented in current `main.tex`: {represented_total}",
+        f"- Source IDs missing from current `main.tex`: {missing_from_main_total}",
         "",
         "## Coverage by rhyme section",
         "",
-        "| Rhyme section | Total series | Represented in TeX | Missing |",
+        "| Rhyme section | Corrected source IDs | Represented in current main.tex | Missing from main.tex |",
         "| ---: | ---: | ---: | ---: |",
     ]
 
@@ -927,12 +939,12 @@ def render_missing_gsc_report(gsc_rows: list[dict[str, Any]]) -> str:
     ]
 
     lines = [
-        "# Missing GSC rhymes and series",
+        "# GSC source IDs missing from current main.tex",
         "",
-        f"- Missing GSC series: {len(missing_rows)}",
+        f"- Source IDs missing from current `main.tex`: {len(missing_rows)}",
         f"- Rhyme sections missing entirely from `main.tex`: {', '.join(f'{section:02d}' for section in sections_missing_entirely) if sections_missing_entirely else 'None'}",
         "",
-        "## Missing series with strongest imported-source evidence",
+        "## Source IDs missing from current main.tex with strongest imported-source evidence",
         "",
         "| GSC | K tokens | Mand2MC chars | BS/GSR chars | Combined source chars | Sample characters |",
         "| --- | --- | ---: | ---: | ---: | --- |",
@@ -951,9 +963,9 @@ def render_missing_gsc_report(gsc_rows: list[dict[str, Any]]) -> str:
     lines.extend(
         [
             "",
-            "## Missing-series counts by rhyme section",
+            "## Missing-from-main.tex counts by rhyme section",
             "",
-            "| Rhyme section | Missing series |",
+            "| Rhyme section | Source IDs missing from current main.tex |",
             "| ---: | ---: |",
         ]
     )
@@ -973,9 +985,9 @@ def render_expansion_work_queue_report(
         "# Expansion work queue",
         "",
         "- This queue is aimed at expanding the project beyond the current hand-written LaTeX.",
-        "- It distinguishes between whole missing GSC series, new characters for already represented series, and missing phonetic components from the Shengfu table.",
+        "- It distinguishes between source IDs missing from current main.tex, new characters for already represented series, and missing phonetic components from the Shengfu table.",
         "",
-        "## A. Missing GSC series with source evidence",
+        "## A. GSC source IDs missing from current main.tex with source evidence",
         "",
         "| Priority | GSC | K tokens | Combined source chars | Sample characters |",
         "| ---: | --- | --- | ---: | --- |",
@@ -1030,6 +1042,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--shengfu", default=DEFAULT_SHENGFU)
     parser.add_argument("--bs-gsr", default=DEFAULT_BS_GSR)
     parser.add_argument("--schuessler-pdf", default=DEFAULT_SCHUESSLER_PDF)
+    parser.add_argument("--source-overrides", default=DEFAULT_SOURCE_OVERRIDES)
     parser.add_argument("--character-coverage-out", default=DEFAULT_CHARACTER_COVERAGE)
     parser.add_argument("--gsc-coverage-out", default=DEFAULT_GSC_COVERAGE)
     parser.add_argument("--reports-dir", default=DEFAULT_REPORTS_DIR)
@@ -1043,7 +1056,11 @@ def main() -> int:
     mand_rows = load_csv_records(Path(args.mand2mc))
     shengfu_rows = load_csv_records(Path(args.shengfu))
     bs_rows = load_csv_records(Path(args.bs_gsr))
-    schuessler_headers = parse_schuessler_headers(Path(args.schuessler_pdf))
+    schuessler_headers = parse_schuessler_headers(
+        Path(args.schuessler_pdf),
+        overrides_path=Path(args.source_overrides),
+        apply_overrides=True,
+    )
 
     character_rows = build_character_coverage(entries, mand_rows, shengfu_rows, bs_rows)
     gsc_rows = build_gsc_series_coverage(entries, schuessler_headers, mand_rows, bs_rows)
@@ -1054,7 +1071,10 @@ def main() -> int:
     write_csv_rows(gsc_rows, Path(args.gsc_coverage_out))
     reports_dir = Path(args.reports_dir)
     spreadsheet_import.write_markdown_report(
-        render_gsc_series_coverage_report(gsc_rows),
+        render_gsc_series_coverage_report(
+            gsc_rows,
+            corrected_source_total=len(schuessler_headers),
+        ),
         reports_dir / "gsc_series_coverage.md",
     )
     spreadsheet_import.write_markdown_report(

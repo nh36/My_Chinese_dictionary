@@ -56,19 +56,18 @@ pdftoppm -r 200 -f {page} -l {page} -png "{pdf_path}" output
 
 ---
 
-## Wikiversity crosscheck review (added in K-token disagreement investigation)
+## Wikiversity crosscheck review (K-token discrepancy follow-up)
 
-The following six entries were investigated as part of reviewing the six
-`true-k-token-disagreement` rows in the Wikiversity crosscheck.
+The following six entries were reviewed from Schuessler page images during the
+Wikiversity K-token discrepancy pass.
 
 ### 32-11 (p344) — OCR fix applied
 
 - **Printed header**: `32-11 = K. 1251f`
 - **pdftotext extraction**: `32-11 = K. 125lf` — digit `1` before suffix `f` became `l`
 - **K tokens confirmed**: `1251f`
-- **Decision**: mid-token `l→1` OCR rule added to `_normalize_k_blob_ocr`. Crosscheck
-  status should change from `true-k-token-disagreement` to `base-token-agrees` or
-  `exact-token-agrees`.
+- **Decision**: mid-token `l→1` OCR rule added to `_normalize_k_blob_ocr`; row is now
+  resolved as agreement after normalization.
 
 ### 32-25 (p346) — explicit k_token_corrections override
 
@@ -83,8 +82,7 @@ The following six entries were investigated as part of reviewing the six
 - **Printed header**: `32-27 = K. 1251ij`
 - **pdftotext extraction**: `32-27 = K. 125lij` — digit `1` before `ij` suffix became `l`
 - **K tokens confirmed**: `1251i`, `1251j` (compact range `1251ij` expands to both)
-- **Decision**: mid-token `l→1` OCR rule fixes the extraction. Crosscheck status should
-  change from `true-k-token-disagreement`.
+- **Decision**: mid-token `l→1` OCR rule fixes the extraction; row is now resolved.
 
 ### 32-34 (p348) — explicit k_token_corrections override
 
@@ -94,25 +92,27 @@ The following six entries were investigated as part of reviewing the six
 - **Decision**: cannot fix with a general regex. Added to `k_token_corrections` override.
   Wikiversity confirms `1241l`.
 
-### 32-35 (p348) — genuine Schuessler/Wikiversity disagreement
+### 32-35 (p348) — Wikiversity CGSR digit-swap typo; Schuessler confirmed
 
 - **Printed header**: `32-35 = K. 383`
 - **pdftotext extraction**: correct (`383`)
 - **K tokens confirmed**: `383`
-- **Wikiversity says**: K.363 (different base number)
-- **Decision**: genuine source disagreement. Both `383` and `363` are different K base
-  numbers, not OCR variants of the same number. Schuessler source is authoritative.
-  Remains as `true-k-token-disagreement` in the crosscheck.
+- **Wikiversity CGSR says**: K.363 (`0363a; 0363b; 0363c; 0363d`)
+- **Karlgren page check**: K.0383 heading aligns with Schuessler/K.383 character set
+- **Decision**: Wikiversity CGSR number is a digit-swap typo (`383`↔`363`), not a
+  Schuessler disagreement. Crosscheck class: `wikiversity-cgsr-digit-swap-typo`.
 
-### 33-10 (p352) — genuine Schuessler/Wikiversity disagreement
+### 33-10 (p352) — Wikiversity CGSR digit-swap typo; Schuessler confirmed
 
 - **Printed header**: `33-10 = K. 449`
 - **pdftotext extraction**: correct (`449`)
 - **K tokens confirmed**: `449`
-- **Wikiversity says**: K.499 (different base number)
-- **Decision**: genuine source disagreement. Both `449` and `499` are different K base
-  numbers, not OCR variants. Schuessler source is authoritative. Remains as
-  `true-k-token-disagreement` in the crosscheck.
+- **Wikiversity CGSR says**: K.499 (`0499a; 0499b`)
+- **Karlgren page check**: K.0449 heading aligns with Schuessler/K.449 character set
+- **Decision**: Wikiversity CGSR number is a digit-swap typo (`449`↔`499`), not a
+  Schuessler disagreement. Crosscheck class: `wikiversity-cgsr-digit-swap-typo`.
+
+Current crosscheck state after these fixes: zero `true-k-token-disagreement` rows.
 
 ---
 

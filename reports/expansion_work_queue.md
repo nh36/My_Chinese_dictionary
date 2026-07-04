@@ -1,9 +1,9 @@
 # Expansion work queue
 
 - This queue is aimed at expanding the project beyond the current hand-written LaTeX.
-- It distinguishes between whole missing GSC series, new characters for already represented series, and missing phonetic components from the Shengfu table.
+- It distinguishes between source IDs missing from current main.tex, new characters for already represented series, and missing phonetic components from the Shengfu table.
 
-## A. Missing GSC series with source evidence
+## A. GSC source IDs missing from current main.tex with source evidence
 
 | Priority | GSC | K tokens | Combined source chars | Sample characters |
 | ---: | --- | --- | ---: | --- |
