@@ -9,18 +9,18 @@
 ## Summary
 
 - Raw parsed Schuessler source headers: 1246
-- Parser-repaired headers (OCR fixes, split-line, cf-K, no-K): 58
-- Source-verification overrides applied: 29
-- Total corrected source IDs: 1304
-- Verified true source gaps: 1 (19-20)
+- Parser-repaired headers (OCR fixes, split-line, cf-K, no-K): 59
+- Source-verification overrides applied: 30
+- Total corrected source IDs: 1305
+- Verified true source gaps: 0 ()
 - Lettered source additions: 23
 - Rhyme sections with corrected headers: 38
-- Sections corrected-contiguous: 37
-- Sections with verified true source gaps: 1
+- Sections corrected-contiguous: 38
+- Sections with verified true source gaps: 0
 - Sections with unresolved source gaps: 0
 - Rendered IDs (generated TeX \\gsctarget): 1145
 - Rendered IDs outside corrected source set: 0
-- Source IDs not yet rendered: 159
+- Source IDs not yet rendered: 160
 
 ## Section summary table
 
@@ -44,7 +44,7 @@
 | 16 | 45 | 45 | 3 | 0 | 0 | 0 | corrected-contiguous |
 | 17 | 15 | 16 | 2 | 0 | 0 | 0 | corrected-contiguous |
 | 18 | 19 | 19 | 2 | 0 | 0 | 0 | corrected-contiguous |
-| 19 | 22 | 22 | 0 | 1 | 1 | 0 | verified-true-source-gap |
+| 19 | 22 | 23 | 1 | 0 | 0 | 0 | corrected-contiguous |
 | 20 | 19 | 19 | 0 | 0 | 0 | 0 | corrected-contiguous |
 | 21 | 38 | 38 | 1 | 0 | 0 | 0 | corrected-contiguous |
 | 22 | 19 | 19 | 1 | 0 | 0 | 0 | corrected-contiguous |
@@ -80,25 +80,25 @@
 | `08-20` | pdftotext-layout | high | False | 158 | no-k-number-header | Page 158: '8-20' line with Mand. MC LHan OCM but no = K. number. |
 | `08-23` | pdftotext-layout | high | False | 158 | no-k-number-header | Page 158: '8-23' line with Man d. MC LHan OCM but no = K. number. |
 | `13-49` | pdftotext-layout | high | False | 205 | no-k-number-header | Page 205: '13-49' line with Man d. MC LHan OCM but no = K. number. |
-| `14-01` | inferred-from-sequence | medium | True | 210 | header-line-dropped | Pages 209-210: Section 14 begins with data rows (buc/krfikh etc.) before 14-2 =  |
+| `14-01` | pdf-image | high | False | 210 | header-line-dropped-by-pdftotext | PDF image inspection of p210 confirms '14-1 = K. 1039  In the OB, the element ab |
 | `16-25` | pdftotext-layout | high | False | 225 | no-k-number-header | Page 225: '16-25' line with Man d. MC LHan OCM but no = K. number. |
-| `17-04` | pdftotext-layout | medium | False | 231 | no-k-number-header | Page 231: '17-4' appears as a standalone line between 17-3 and 17-5. No = K. fol |
+| `17-04` | pdf-image | high | False | 231 | k-number-dropped-by-pdftotext | PDF image inspection of p231 confirms '17-4 = K. 1126  The default rime in this  |
 | `17-10` | pdftotext-layout | high | False | 233 | no-k-number-header | Page 233: '17-10' line with Man d. MC LHan OCM but no = K. number. |
 | `18-14` | pdftotext-layout | high | False | 241 | no-k-number-header | Page 241: '18-14' line with Mand. MC LHan OCM but no = K. number. |
+| `19-20` | pdf-image | high | False | 248 | header-line-dropped-by-pdftotext | PDF image inspection of p248 confirms '19-20 = K. 1238jk' is present in the prin |
 | `21-32` | pdftotext-layout | high | False | 262 | no-k-number-header | Page 262: '21-32' line with Man d. MC LHan OCM but no = K. number. |
 | `22-15` | pdftotext-layout | high | False | 268 | no-k-number-header | Page 268: '22-15' line with Mand. MC LHan OCM but no = K. number. |
 | `23-30` | pdftotext-layout | high | False | 275 | no-k-number-header | Page 275: '23-30' line with Man d. MC LHan OCM but no = K. number. |
 | `24-06` | pdftotext-layout | high | False | 277 | no-k-number-header | Page 277: '24-6' line with Man d. MC LHan OCM but no = K. number. |
 | `30-15` | pdftotext-layout | high | False | 332 | no-k-number-header | Page 332: '30-15' line with Man d. MC LHan OCM but no = K. number. |
-| `31-13` | pdftotext-layout | high | False | 338 | one-liner-no-header-format | Page 338: '31-13' appears as a single-line entry with character data (not column |
+| `31-13` | pdf-image | high | False | 338 | one-liner-no-header-format | PDF image inspection of p338 confirms '31-13 凸  tū, tú  dwəṭ, dieṭ — protrude, c |
 | `33-21` | pdftotext-layout | high | False | 354 | no-k-number-header | Page 354: '33-21' line with Mand. MC but truncated LHan/OCM columns. No = K. num |
 | `33-31` | pdftotext-layout | high | False | 356 | no-k-number-header | Page 356: '33-31' line with Man d. MC LHan OCM but no = K. number. |
 | `35-08` | pdftotext-layout | high | False | 368 | no-k-number-header | Page 368: '35-8' line with Man d. MC LHan OCM but no = K. number. |
 | `36-08` | pdftotext-layout | high | False | 373 | no-k-number-header | Page 373: '36-8' line with Man d. MC LHan OCM but no = K. number. |
 | `36-15` | pdftotext-layout | high | False | 375 | no-k-number-header | Page 375: '36-15' line with Man d. MC LHan OCM but no = K. number. |
 | `36-20` | pdftotext-layout | high | False | 376 | no-k-number-header | Page 376: '36-20' line with Man d. MC LHan OCM but no = K. number. |
-| `38-01` | pdftotext-layout | high | False | 385 | no-k-number-header | Page 385: First entry in section 38. OCR rendered '38-1' as '38-l'. The entry ha |
-| `19-20` | pdftotext-layout | high | False | 248 | — | Page 248: Section 19 shows 19-18, 19-18A, 19-19 (= K. 354), then directly 19-21  |
+| `38-01` | pdf-image | high | False | 385 | no-k-number-header | PDF image inspection of p385 confirms entry 38-1 (character 棄 'God of the West') |
 
 ## Parser repairs now integrated
 
@@ -145,10 +145,10 @@ in the contiguity audit.
 | `04-45A` | `04-45` | 1240b | 127 | supplement to `04-45` |
 | `05-20A` | `05-20` | 1260b | 135 | supplement to `05-20` |
 | `05-32A` | `05-32` | — | 137 | supplement to `05-32` |
-| `07-07A` | `07-07` | 1240f | 147 | supplement to `07-07` |
+| `07-07A` | `07-07` | 1240f; 1240g | 147 | supplement to `07-07` |
 | `07-20A` | `07-20` | — | 151 | supplement to `07-20` |
 | `12-10A` | `12-10` | 1186 | 191 | supplement to `12-10` |
-| `13-07A` | `13-07` | 1070m | 196 | supplement to `13-07` |
+| `13-07A` | `13-07` | 1070m; 1070n | 196 | supplement to `13-07` |
 | `13-20A` | `13-20` | 1087 | 198 | supplement to `13-20` |
 | `16-28A` | `16-28` | 1244g | 226 | supplement to `16-28` |
 | `19-18A` | `19-18` | 1236b | 248 | supplement to `19-18` |
@@ -172,8 +172,8 @@ None.
 ## Project coverage snapshot
 
 - **Complete** (corrected source + rendered): 1145
-- **Source-only** (corrected source, not yet rendered): 159
-- **Verified true source gaps**: 1
+- **Source-only** (corrected source, not yet rendered): 160
+- **Verified true source gaps**: 0
 - **Unresolved source gaps**: 0
 
 For the complete per-ID coverage table see `data/derived/schuessler_series_sequence_audit.csv`.

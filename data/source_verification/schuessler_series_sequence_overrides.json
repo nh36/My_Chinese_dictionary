@@ -1,5 +1,5 @@
 {
-  "_description": "Extraction-correction decisions and parser-repair records for the Schuessler series sequence audit. Verification was performed via pdftotext-extracted text (pdftotext -layout), not PDF image inspection. Do not remove entries; add a verification_note if the status changes.",
+  "_description": "Visual verification decisions and parser-repair records for the Schuessler series sequence audit. verification_method values: 'pdf-image' = confirmed from PDF page image; 'pdftotext-layout' = confirmed from pdftotext extracted text; 'inferred-from-sequence' = inferred from surrounding evidence (needs_image_check may be true); 'parser-pattern' = auto-detected by parser rule.",
   "_status_vocabulary": [
     "verified-source-id: confirmed present in Schuessler, extraction failure corrected",
     "verified-true-source-gap: confirmed absent from Schuessler after pdftotext-extracted-text review",
@@ -167,14 +167,16 @@
       "pdf_page": 210,
       "previous_id": null,
       "next_id": "14-02",
-      "source_header_raw": "",
-      "k_tokens": [],
-      "extraction_failure_type": "header-line-dropped",
-      "verification_note": "Pages 209-210: Section 14 begins with data rows (buc/krfikh etc.) before 14-2 = K.1017. The 14-01 header line was not captured by pdftotext. Data rows for the entry are present, but the header itself was not extracted. Classified as verified-source-id based on Schuessler numbering continuity and presence of entry data before 14-2.",
+      "source_header_raw": "14-1 = K. 1039",
+      "k_tokens": [
+        "1039"
+      ],
+      "extraction_failure_type": "header-line-dropped-by-pdftotext",
+      "verification_note": "PDF image inspection of p210 confirms '14-1 = K. 1039  In the OB, the element above kou is not niu.' is present in the printed source. pdftotext dropped the entire bold header line; only fragmented data rows appear in the extracted text before 14-2.",
       "is_cross_reference_only": false,
-      "verification_method": "inferred-from-sequence",
-      "confidence": "medium",
-      "needs_image_check": true
+      "verification_method": "pdf-image",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "16-25": {
       "status": "verified-source-id",
@@ -195,13 +197,15 @@
       "pdf_page": 231,
       "previous_id": "17-03",
       "next_id": "17-05",
-      "source_header_raw": "17-4",
-      "k_tokens": [],
-      "extraction_failure_type": "no-k-number-header",
-      "verification_note": "Page 231: '17-4' appears as a standalone line between 17-3 and 17-5. No = K. follows; no column headers on same line. Classified as no-K entry based on numbering continuity.",
+      "source_header_raw": "17-4 = K. 1126",
+      "k_tokens": [
+        "1126"
+      ],
+      "extraction_failure_type": "k-number-dropped-by-pdftotext",
+      "verification_note": "PDF image inspection of p231 confirms '17-4 = K. 1126  The default rime in this series was prob. -iâuk.' is on one line. pdftotext extracted '17-4' (the bold part) but dropped '= K. 1126' and the rest. The K token 1126 is confirmed from the image.",
       "is_cross_reference_only": false,
-      "verification_method": "pdftotext-layout",
-      "confidence": "medium",
+      "verification_method": "pdf-image",
+      "confidence": "high",
       "needs_image_check": false
     },
     "17-10": {
@@ -310,9 +314,9 @@
       "source_header_raw": "31-13   8         tu, tu       dw~t. diet -'protrude. convex', a later graph for 31-8/489a",
       "k_tokens": [],
       "extraction_failure_type": "one-liner-no-header-format",
-      "verification_note": "Page 338: '31-13' appears as a single-line entry with character data (not column headers). The entry is a cross-reference note about a later graph. Schuessler included the entry without the standard header format.",
+      "verification_note": "PDF image inspection of p338 confirms '31-13 凸  tū, tú  dwəṭ, dieṭ — protrude, convex, a later graph for 31-8/489a 突' is present in the printed source as a one-liner entry with no K number and no standard column headers. This is a special format entry for character 凸.",
       "is_cross_reference_only": false,
-      "verification_method": "pdftotext-layout",
+      "verification_method": "pdf-image",
       "confidence": "high",
       "needs_image_check": false
     },
@@ -408,27 +412,31 @@
       "source_header_raw": "38-l",
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
-      "verification_note": "Page 385: First entry in section 38. OCR rendered '38-1' as '38-l'. The entry has no Karlgren reference. Column headers appear on separate lines. Classified as no-K source ID.",
+      "verification_note": "PDF image inspection of p385 confirms entry 38-1 (character 棄 'God of the West') is present with no K number. OCR rendered '38-1' as '38-l'. Confirmed from image.",
       "is_cross_reference_only": false,
-      "verification_method": "pdftotext-layout",
+      "verification_method": "pdf-image",
       "confidence": "high",
       "needs_image_check": false
-    }
-  },
-  "verified_true_source_gaps": {
+    },
     "19-20": {
-      "status": "verified-true-source-gap",
-      "pdf_pages": [
-        248
-      ],
+      "status": "verified-source-id",
+      "pdf_page": 248,
       "previous_id": "19-19",
       "next_id": "19-21",
-      "verification_note": "Page 248: Section 19 shows 19-18, 19-18A, 19-19 (= K. 354), then directly 19-21 (= K. 12). No entry for 19-20 is present between them. The numbering jump from 19-19 to 19-21 on the same page is confirmed. Schuessler skipped 19-20 or this number was never assigned. Note that 19-18A exists as a sub-entry, suggesting Schuessler's numbering in this section was unusual.",
-      "verification_method": "pdftotext-layout",
+      "source_header_raw": "19-20 = K. 1238jk",
+      "k_tokens": [
+        "1238j",
+        "1238k"
+      ],
+      "extraction_failure_type": "header-line-dropped-by-pdftotext",
+      "verification_method": "pdf-image",
       "confidence": "high",
-      "needs_image_check": false
+      "needs_image_check": false,
+      "verification_note": "PDF image inspection of p248 confirms '19-20 = K. 1238jk' is present in the printed source between 19-19 and 19-21. pdftotext completely dropped the bold header line; only the data rows (sub-entries jk etc.) appear in the extracted text. The K token '1238jk' is a compact range for K.1238j and K.1238k.",
+      "is_cross_reference_only": false
     }
   },
+  "verified_true_source_gaps": {},
   "parser_repairs": {
     "04-60": {
       "repair_type": "ocr-l-for-1",
@@ -674,8 +682,8 @@
       "k_tokens": [],
       "k_relation": "none",
       "has_k_reference": false,
-      "verification_note": "Page 385: '38-l' (OCR of '38-1') followed by entry data with no K number. This is the first entry in section 38 with no Karlgren reference. Note OCR rendered '1' as 'l'.",
-      "verification_method": "pdftotext-layout",
+      "verification_note": "PDF image inspection of p385 confirms '38-1' is the first entry of section 38, containing character 棄 with gloss 'God of the West'. No K/GSR number is given. The OCR rendering '38-l' (ell for 1) is confirmed; the entry exists but has no Karlgren reference.",
+      "verification_method": "pdf-image",
       "confidence": "high",
       "needs_image_check": false
     }

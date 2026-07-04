@@ -45,8 +45,12 @@ SCHUESSLER_ID_ALONE_RE = re.compile(r"^\s*(?P<gsc_id>\d{1,2}-[0-9Il]{1,2})\s*$")
 # Following "= K." line for split-line headers
 SCHUESSLER_EQ_K_CONT_RE = re.compile(r"^\s*=\s*K\.\s*(?P<rest>.+)$")
 
-K_TOKEN_BLOB_RE = re.compile(r"^\s*(?P<blob>(?:\d+[a-z]?(?:-[a-z])?(?:')?(?:\s*,\s*|\s+)?)*)")
+K_TOKEN_BLOB_RE = re.compile(r"^\s*(?P<blob>(?:\d+[a-z]{0,2}(?:-[a-z])?(?:')?(?:\s*,\s*|\s+)?)*)")
 K_TOKEN_RANGE_RE = re.compile(r"^(?P<digits>\d+)(?P<start>[a-z])-(?P<end>[a-z])$", re.IGNORECASE)
+# Compact two-consecutive-letter suffix like '1238jk' (= 1238j + 1238k)
+K_TOKEN_COMPACT_RANGE_RE = re.compile(
+    r"^(?P<digits>\d+)(?P<first>[a-z])(?P<second>[a-z])$", re.IGNORECASE
+)
 GSR_TOKEN_RE = re.compile(r"^(?P<digits>\d+)(?P<suffix>[a-z]?(?:')?)?$", re.IGNORECASE)
 
 # Only repair l→1 substitution within K-token context (first character of a token blob).
@@ -77,6 +81,18 @@ def expand_k_token_blob(blob: str) -> tuple[list[str], bool]:
             for codepoint in range(ord(start), ord(end) + 1):
                 tokens.append(f"{digits}{chr(codepoint)}")
             continue
+        # Compact two-consecutive-letter suffix: "1238jk" → "1238j", "1238k"
+        compact_match = K_TOKEN_COMPACT_RANGE_RE.match(raw_token)
+        if compact_match:
+            digits = compact_match.group("digits")
+            first = compact_match.group("first").lower()
+            second = compact_match.group("second").lower()
+            if ord(second) == ord(first) + 1:
+                # Consecutive letters: treat as a two-entry range
+                tokens.append(f"{digits}{first}")
+                tokens.append(f"{digits}{second}")
+                has_explicit_range = True
+                continue
         token_match = re.match(r"\d+[a-z]?(?:')?", raw_token, flags=re.IGNORECASE)
         if token_match:
             tokens.append(token_match.group(0).lower())

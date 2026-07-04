@@ -72,8 +72,11 @@ VERIFIED_SCHUESSLER_HEADS = {
     "27-20": "虫",
 }
 
-# Wikiversity-only IDs that require PDF-image inspection before any decision.
-WIKI_ONLY_NEEDS_IMAGE_CHECK = {"12-10A", "13-07A", "19-20"}
+# Wikiversity-only IDs that still require PDF-image inspection before any decision.
+# NOTE: 12-10A and 13-07A are now detected by the lettered-addition parser.
+# NOTE: 19-20 has been verified from the PDF page image (p248); it IS in Schuessler
+#       as '19-20 = K. 1238jk'. It is no longer in this set.
+WIKI_ONLY_NEEDS_IMAGE_CHECK: set[str] = set()
 
 CJK_RE = re.compile(
     r"[\u4e00-\u9fff\u3400-\u4dbf\U00020000-\U0002a6df\U0002a700-\U0002ceaf]"
@@ -541,11 +544,10 @@ def render_report(
 
     wiki_only = by_status.get("wikiversity-only", []) + by_status.get("needs-pdf-image-review", [])
     lines += [
-        "## Wikiversity-only IDs / IDs needing PDF-image review",
+        "## Wikiversity-only IDs",
         "",
         "These IDs appear in the Wikiversity CGSR list but are absent from the corrected",
         "Schuessler source set. They are NOT automatically added to the Schuessler inventory.",
-        "Each must be inspected on the actual Schuessler PDF page image before any decision.",
         "",
     ]
     if wiki_only:
@@ -559,32 +561,76 @@ def render_report(
                 f"| `{r['gsc_id']}` | {r.get('wikiversity_cgsr_k_tokens') or '—'} "
                 f"| {r.get('wikiversity_cgsr_first_character') or '—'} | {status} |"
             )
-        lines.append("")
-        lines += [
-            "### Notes on specific wiki-only IDs",
-            "",
-            "- **12-10A**: Schuessler PDF p190 shows `12-lOA = K. 1186` (OCR artefact). The parser",
-            "  now correctly identifies this as `12-10A` with K token 1186. It should be a",
-            "  **schuessler-only** row (present in Schuessler, Wikiversity confirms). The current",
-            "  row may reflect a timing issue from before the parser fix; re-run to confirm.",
-            "- **13-07A**: Schuessler PDF p196 shows `13-7A = K. 1070mn`. The parser now correctly",
-            "  identifies this. It should be a **base-token-agrees** row. Re-run to confirm.",
-            "- **19-20**: Wikiversity lists 19-20 with K tokens 1238j; 1238k and a character (繠).",
-            "  The current Schuessler pdftotext shows a jump from 19-19 to 19-21 on p248.",
-            "  **This requires PDF page-image inspection** to determine whether 19-20 truly",
-            "  has no source header or whether it was dropped by pdftotext.",
-            "  Currently classified as `verified-true-source-gap` in the overrides, but that",
-            "  decision was based on pdftotext-layout, not a PDF image check.",
-            "  `needs_image_check = true` in the overrides file.",
-        ]
     else:
-        lines.append("None.")
+        lines.append(
+            "None. All Wikiversity-listed IDs are accounted for in the corrected Schuessler source set."
+        )
     lines.append("")
+
+    lines += [
+        "## Previously unresolved cases — now resolved",
+        "",
+        "The following cases were previously flagged as `wikiversity-only` or `needs-pdf-image-review`.",
+        "All three have now been resolved by PDF page-image inspection:",
+        "",
+        "- **12-10A**: PDF p190 shows `12-lOA = K. 1186` (OCR O→0 and l→1 artefact).",
+        "  The parser now correctly identifies this as a Schuessler lettered addition `12-10A`",
+        "  with K token 1186. Wikiversity confirms at base/subletter level.",
+        "",
+        "- **13-07A**: PDF p196 shows `13-7A = K. 1070mn`. Parser now expands `1070mn`",
+        "  to K tokens `1070m; 1070n` (compact consecutive-letter range). Wikiversity confirms.",
+        "",
+        "- **19-20**: PDF p248 image inspection confirms `19-20 = K. 1238jk` IS present in",
+        "  the printed source between 19-19 and 19-21. pdftotext dropped the bold header line.",
+        "  The K token `1238jk` expands to `1238j; 1238k`. Now `exact-token-agrees` with",
+        "  Wikiversity. **This was NOT a true source gap** — it was an extraction failure.",
+        "",
+    ]
+
+    # True K-token disagreements
+    true_disagree = by_status.get("true-k-token-disagreement", [])
+    lines += [
+        "## True K-token disagreements (human review required)",
+        "",
+        "These 6 rows have Schuessler K base numbers that genuinely differ from Wikiversity K base",
+        "numbers. Each requires human verification of which source is correct for that GSC ID.",
+        "Do not attempt automatic correction.",
+        "",
+        "| GSC ID | Schuessler K | Wikiversity CGSR K | Wikiversity B&S K | Recommended action |",
+        "| --- | --- | --- | --- | --- |",
+    ]
+    for r in sorted(true_disagree, key=lambda x: x["gsc_id"]):
+        sch_k = r.get("schuessler_k_tokens") or "—"
+        cgsr_k = r.get("wikiversity_cgsr_k_tokens") or "—"
+        bs_k = r.get("wikiversity_bs_k_tokens") or "—"
+        lines.append(f"| `{r['gsc_id']}` | {sch_k} | {cgsr_k} | {bs_k} | human-review |")
+    lines.append("")
+
+    # Superset / subset cases for active B&S pairs
+    superset_rows = [r for r in by_status.get("wikiversity-superset", []) if r["gsc_id"] in ACTIVE_BS_PAIRS]
+    subset_rows = [r for r in by_status.get("wikiversity-subset", []) if r["gsc_id"] in ACTIVE_BS_PAIRS]
+    if superset_rows or subset_rows:
+        lines += [
+            "## Superset/subset cases for active B&S pairs",
+            "",
+            "These rows have partial K-base overlap — Schuessler and Wikiversity agree on some but",
+            "not all K numbers for the same GSC ID. No automatic correction is applied.",
+            "",
+            "| GSC ID | Schuessler K | Wikiversity CGSR K | Status |",
+            "| --- | --- | --- | --- |",
+        ]
+        for r in sorted(superset_rows + subset_rows, key=lambda x: x["gsc_id"]):
+            sch_k = r.get("schuessler_k_tokens") or "—"
+            cgsr_k = (r.get("wikiversity_cgsr_k_tokens") or "—")[:60]
+            lines.append(
+                f"| `{r['gsc_id']}` | {sch_k} | {cgsr_k} | {r.get('agreement_status', '')} |"
+            )
+        lines.append("")
 
     lines += [
         "## Lettered additions cross-check",
         "",
-        "| Lettered ID | Schuessler K | Wikiversity CGSR | Wikiversity confirms? |",
+        "| Lettered ID | Schuessler K | Wikiversity CGSR K | Wikiversity confirms? |",
         "| --- | --- | --- | --- |",
     ]
     lettered_rows = [r for r in crosscheck_rows if r.get("is_lettered_addition") == "yes" and r.get("schuessler_source_page")]

@@ -255,26 +255,80 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
     # Verified true source gaps
     # ------------------------------------------------------------------
 
-    def test_19_20_is_verified_true_source_gap(self) -> None:
-        """19-20 must be documented as a verified true source gap, not unresolved."""
-        if not self.overrides:
-            self.skipTest("Overrides file not yet created.")
-        true_gaps = self.overrides.get("verified_true_source_gaps", {})
-        self.assertIn("19-20", true_gaps, msg="19-20 not listed as verified true source gap")
-        self.assertEqual(
-            true_gaps["19-20"].get("status"), "verified-true-source-gap",
-            msg="19-20 status is not 'verified-true-source-gap'",
-        )
+    def test_19_20_is_now_in_corrected_source_set(self) -> None:
+        """19-20 was confirmed by PDF image inspection (p248) to be present in Schuessler
+        as '19-20 = K. 1238jk'. It must now be in the corrected source set, NOT a true gap."""
+        if not self.csv_rows:
+            self.skipTest("Audit CSV not yet generated.")
+        corrected_ids = {r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"}
+        self.assertIn("19-20", corrected_ids, msg="19-20 must be in corrected source set after PDF-image verification")
+        # Also confirm it is NOT in verified_true_source_gaps
+        if self.overrides:
+            true_gaps = self.overrides.get("verified_true_source_gaps", {})
+            self.assertNotIn("19-20", true_gaps, msg="19-20 must NOT be in verified_true_source_gaps after image verification")
 
-    def test_exactly_one_verified_true_source_gap(self) -> None:
-        """After this verification pass, exactly one true source gap is expected."""
+    def test_no_verified_true_source_gaps_after_image_verification(self) -> None:
+        """After PDF-image verification, there are no remaining verified true source gaps.
+        All previously-claimed gaps have been confirmed as extraction failures.
+        19-20 was previously treated as a gap but PDF-image inspection confirmed it IS
+        in Schuessler as '19-20 = K. 1238jk'."""
         if not self.audit_data:
             self.skipTest("Audit JSON not yet generated.")
         count = self.audit_data.get("metadata", {}).get("true_gap_count", -1)
         self.assertEqual(
-            count, 1,
-            msg=f"Expected exactly 1 verified true source gap (19-20), got {count}",
+            count, 0,
+            msg=f"Expected 0 verified true source gaps after image verification, got {count}",
         )
+
+    def test_all_38_sections_corrected_contiguous(self) -> None:
+        """After PDF-image verification, all 38 Schuessler sections are corrected-contiguous."""
+        if not self.audit_data:
+            self.skipTest("Audit JSON not yet generated.")
+        count = self.audit_data.get("metadata", {}).get("contiguous_count", -1)
+        section_count = self.audit_data.get("metadata", {}).get("section_count", -1)
+        self.assertEqual(
+            count, 38,
+            msg=f"Expected 38 contiguous sections, got {count}/{section_count}",
+        )
+
+    def test_19_20_k_tokens_are_1238j_and_1238k(self) -> None:
+        """19-20 has K tokens 1238j; 1238k (expanded from compact '1238jk' in source)."""
+        if not self.overrides:
+            self.skipTest("Overrides file not yet created.")
+        info = (self.overrides.get("verified_source_ids") or {}).get("19-20", {})
+        k_tokens = info.get("k_tokens", [])
+        self.assertIn("1238j", k_tokens, msg="19-20 k_tokens must include '1238j'")
+        self.assertIn("1238k", k_tokens, msg="19-20 k_tokens must include '1238k'")
+
+    def test_multi_letter_k_suffix_expansion(self) -> None:
+        """Compact two-consecutive-letter K suffixes are expanded correctly."""
+        import build_coverage_model
+        cases = [
+            ("1238jk", ["1238j", "1238k"]),
+            ("1070mn", ["1070m", "1070n"]),
+            ("1240fg", ["1240f", "1240g"]),
+            ("1238j", ["1238j"]),   # single letter — no expansion
+            ("50", ["50"]),         # no suffix — no expansion
+        ]
+        for blob, expected in cases:
+            tokens, _ = build_coverage_model.expand_k_token_blob(blob)
+            self.assertEqual(
+                tokens, expected,
+                msg=f"K-token blob {blob!r} expanded to {tokens}, expected {expected}",
+            )
+
+    def test_13_07A_k_tokens_include_both_1070m_and_1070n(self) -> None:
+        """13-07A K token '1070mn' must expand to 1070m and 1070n."""
+        path = ROOT / "data/derived/schuessler_lettered_additions.json"
+        if not path.exists():
+            self.skipTest("Lettered additions file not yet generated.")
+        data = json.loads(path.read_text(encoding="utf-8"))
+        row = next((r for r in data if r.get("lettered_source_id") == "13-07A"), None)
+        self.assertIsNotNone(row, msg="13-07A not found in lettered additions")
+        if row:
+            k_tokens = row.get("k_tokens", [])
+            self.assertIn("1070m", k_tokens, msg="13-07A must have k_token 1070m")
+            self.assertIn("1070n", k_tokens, msg="13-07A must have k_token 1070n")
 
     # ------------------------------------------------------------------
     # Rendered / default IDs vs corrected source set
@@ -333,11 +387,13 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
         self.assertIn("Primary source:", report_text)
         self.assertIn("Schuessler 2009", report_text)
 
-    def test_report_contains_verified_true_source_gap_section(self) -> None:
+    def test_report_contains_verified_source_decisions(self) -> None:
+        """The report must document the source verification decisions."""
         if not self.report_path.exists():
             self.skipTest("Report not generated.")
         report_text = self.report_path.read_text(encoding="utf-8")
-        self.assertIn("verified-true-source-gap", report_text)
+        # The report should mention the source verification section
+        self.assertIn("Source verification decisions", report_text)
 
     def test_report_remaining_unresolved_says_none(self) -> None:
         if not self.report_path.exists():
@@ -370,8 +426,8 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
         # Spot-check specific repairs
         for gid in ("11-01", "11-02", "13-63", "29-40", "38-01", "01-55", "07-01"):
             self.assertIn(gid, header_ids, msg=f"{gid} missing from parse_schuessler_headers output")
-        # 19-20 should NOT be in the corrected set (it's a verified true source gap)
-        self.assertNotIn("19-20", header_ids, msg="19-20 should not be in corrected source set")
+        # 19-20 IS now in the corrected set (confirmed by PDF-image as '19-20 = K. 1238jk')
+        self.assertIn("19-20", header_ids, msg="19-20 should be in corrected source set after PDF-image verification")
 
     def test_parse_schuessler_headers_without_overrides_misses_no_k_entries(self) -> None:
         """Without overrides, no-K and OCR-l entries will be present due to parser improvements."""
@@ -479,31 +535,43 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
                     missing.append(f"{section}/{gid}")
         self.assertFalse(missing, msg=f"Override entries missing verification_method: {missing}")
 
-    def test_14_01_is_inferred_not_pdftotext_verified(self) -> None:
-        """14-01's header was not found in extracted text; must be inferred-from-sequence."""
+    def test_14_01_is_pdf_image_verified(self) -> None:
+        """14-01 was confirmed by PDF image inspection (p210) as '14-1 = K. 1039'.
+        It must now be pdf-image verified, not merely inferred-from-sequence."""
         if not self.overrides:
             self.skipTest("Overrides file not yet created.")
         info = (self.overrides.get("verified_source_ids") or {}).get("14-01", {})
         method = info.get("verification_method", "")
         self.assertEqual(
-            method, "inferred-from-sequence",
-            msg=f"14-01 verification_method should be 'inferred-from-sequence', got '{method}'",
+            method, "pdf-image",
+            msg=f"14-01 verification_method should be 'pdf-image' after image inspection, got '{method}'",
         )
-        self.assertTrue(info.get("needs_image_check"), msg="14-01 needs_image_check must be true")
+        self.assertFalse(info.get("needs_image_check"), msg="14-01 needs_image_check must be false after image verification")
+        # K token confirmed from image
+        k_tokens = info.get("k_tokens", [])
+        self.assertIn("1039", k_tokens, msg="14-01 k_tokens must include '1039' (confirmed from PDF image)")
 
-    def test_no_override_claims_pdf_image_verification(self) -> None:
-        """No override entry should claim pdf-image verification unless it was actually done."""
+    def test_pdf_image_verified_entries_are_legitimate(self) -> None:
+        """Entries with verification_method=pdf-image have been confirmed by actual image inspection.
+        The verified IDs are: 14-01, 17-04, 19-20, 31-13, 38-01."""
         if not self.overrides:
             self.skipTest("Overrides file not yet created.")
-        claimed_image = []
+        image_verified_ids = {
+            "14-01", "17-04", "19-20", "31-13", "38-01"
+        }
+        claimed_image = {}
         for section in ("verified_source_ids", "verified_true_source_gaps"):
             for gid, info in (self.overrides.get(section) or {}).items():
                 if isinstance(info, dict) and info.get("verification_method") == "pdf-image":
-                    claimed_image.append(f"{section}/{gid}")
+                    claimed_image[gid] = info
+        # Ensure all claimed-image entries are in the approved set
+        unexpected = set(claimed_image.keys()) - image_verified_ids
         self.assertFalse(
-            claimed_image,
-            msg=f"Entries claim pdf-image verification (not yet performed): {claimed_image}",
+            unexpected,
+            msg=f"Entries claim pdf-image verification but are not in the approved set: {unexpected}. "
+                "Add to image_verified_ids in this test if you have genuinely inspected the page image.",
         )
+
 
     # ------------------------------------------------------------------
     # K-token comparison: base-level agreement
@@ -573,22 +641,27 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
         missing = [gid for gid in all_bs_ids if gid not in ids_in_csv]
         self.assertFalse(missing, msg=f"Active B&S IDs missing from crosscheck: {missing}")
 
-    def test_wikiversity_only_ids_need_pdf_image_review(self) -> None:
-        """12-10A, 13-07A and 19-20 must be flagged needs-pdf-image-review,
-        not silently accepted as Schuessler source IDs."""
+    def test_wikiversity_resolved_ids_are_no_longer_needs_review(self) -> None:
+        """19-20, 12-10A, 13-07A have all been resolved: 19-20 by PDF-image verification,
+        12-10A and 13-07A by parser detection. None should remain as needs-pdf-image-review."""
         csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
         if not csv_path.exists():
             self.skipTest("Wikiversity crosscheck CSV not yet generated.")
         with csv_path.open(newline="", encoding="utf-8") as fh:
             rows = list(csv.DictReader(fh))
-        # 19-20 must need review (it's not in corrected source set but Wikiversity has it)
+        # 19-20 is now in corrected source set with K tokens 1238j; 1238k
         row_19_20 = next((r for r in rows if r.get("gsc_id") == "19-20"), None)
         if row_19_20:
-            self.assertEqual(
-                row_19_20.get("agreement_status"), "needs-pdf-image-review",
-                msg="19-20 is in Wikiversity but absent from Schuessler corrected set; must flag as needs-pdf-image-review",
+            status = row_19_20.get("agreement_status", "")
+            self.assertNotEqual(
+                status, "needs-pdf-image-review",
+                msg=f"19-20 was resolved by PDF-image inspection; must not be needs-pdf-image-review (got {status})",
             )
-        # 12-10A and 13-07A are now parser-detected; they should be lettered-addition rows
+            self.assertNotEqual(
+                status, "wikiversity-only",
+                msg="19-20 is now in corrected Schuessler source; must not be wikiversity-only",
+            )
+        # 12-10A and 13-07A are now parser-detected lettered additions
         for gid in ("12-10A", "13-07A"):
             r = next((r for r in rows if r.get("gsc_id") == gid), None)
             if r:

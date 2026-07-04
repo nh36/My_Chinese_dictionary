@@ -12,7 +12,7 @@
 ## Summary
 
 - Total cross-check rows: 1328
-- Schuessler corrected source IDs cross-checked: 1327
+- Schuessler corrected source IDs cross-checked: 1328
 - Lettered Schuessler additions cross-checked: 23
 
 ### K-token agreement breakdown
@@ -20,15 +20,14 @@
 K-token comparison uses three levels: exact-token, base-number, and true-disagreement.
 A bare Schuessler token such as '50' agrees at base level with Wikiversity '0050a; 0050b'.
 
-- `exact-token-agrees`: 60
-- `base-token-agrees`: 1148
+- `exact-token-agrees`: 65
+- `base-token-agrees`: 1146
 - `wikiversity-superset`: 43
 - `wikiversity-subset`: 5
-- `agrees`: 24
+- `agrees`: 22
 - `wikiversity-confirms-lettered-addition`: 12
 - `schuessler-only`: 29
 - `true-k-token-disagreement`: 6
-- `needs-pdf-image-review`: 1
 
 ## Active B&S pairs cross-check
 
@@ -51,35 +50,57 @@ Wikiversity first_character is the first CJK in the parsed section (not necessar
 | `16-36` | — | 1154 | 髟 | — | agrees |
 | `36-24` | — | 1154 | 髟 | 髟 | base-token-agrees |
 
-## Wikiversity-only IDs / IDs needing PDF-image review
+## Wikiversity-only IDs
 
 These IDs appear in the Wikiversity CGSR list but are absent from the corrected
 Schuessler source set. They are NOT automatically added to the Schuessler inventory.
-Each must be inspected on the actual Schuessler PDF page image before any decision.
 
-| GSC ID | Wikiversity CGSR K tokens | Wiki CGSR first char | Review status |
+None. All Wikiversity-listed IDs are accounted for in the corrected Schuessler source set.
+
+## Previously unresolved cases — now resolved
+
+The following cases were previously flagged as `wikiversity-only` or `needs-pdf-image-review`.
+All three have now been resolved by PDF page-image inspection:
+
+- **12-10A**: PDF p190 shows `12-lOA = K. 1186` (OCR O→0 and l→1 artefact).
+  The parser now correctly identifies this as a Schuessler lettered addition `12-10A`
+  with K token 1186. Wikiversity confirms at base/subletter level.
+
+- **13-07A**: PDF p196 shows `13-7A = K. 1070mn`. Parser now expands `1070mn`
+  to K tokens `1070m; 1070n` (compact consecutive-letter range). Wikiversity confirms.
+
+- **19-20**: PDF p248 image inspection confirms `19-20 = K. 1238jk` IS present in
+  the printed source between 19-19 and 19-21. pdftotext dropped the bold header line.
+  The K token `1238jk` expands to `1238j; 1238k`. Now `exact-token-agrees` with
+  Wikiversity. **This was NOT a true source gap** — it was an extraction failure.
+
+## True K-token disagreements (human review required)
+
+These 6 rows have Schuessler K base numbers that genuinely differ from Wikiversity K base
+numbers. Each requires human verification of which source is correct for that GSC ID.
+Do not attempt automatic correction.
+
+| GSC ID | Schuessler K | Wikiversity CGSR K | Wikiversity B&S K | Recommended action |
+| --- | --- | --- | --- | --- |
+| `32-11` | 125l | 1251f | 1251f | human-review |
+| `32-25` | 12511 | 1251l | 1251l | human-review |
+| `32-27` | 125l | 1251i; 1251j | 1251i; 1251j | human-review |
+| `32-34` | 12411 | 1241l | 1241l | human-review |
+| `32-35` | 383 | 0363a; 0363b; 0363c; 0363d | 0363a; 0363b; 0363c; 0363d | human-review |
+| `33-10` | 449 | 0499a; 0499b | 0499a; 0499b | human-review |
+
+## Superset/subset cases for active B&S pairs
+
+These rows have partial K-base overlap — Schuessler and Wikiversity agree on some but
+not all K numbers for the same GSC ID. No automatic correction is applied.
+
+| GSC ID | Schuessler K | Wikiversity CGSR K | Status |
 | --- | --- | --- | --- |
-| `19-20` | 1238j; 1238k | 繠 | needs-pdf-image-review |
-
-### Notes on specific wiki-only IDs
-
-- **12-10A**: Schuessler PDF p190 shows `12-lOA = K. 1186` (OCR artefact). The parser
-  now correctly identifies this as `12-10A` with K token 1186. It should be a
-  **schuessler-only** row (present in Schuessler, Wikiversity confirms). The current
-  row may reflect a timing issue from before the parser fix; re-run to confirm.
-- **13-07A**: Schuessler PDF p196 shows `13-7A = K. 1070mn`. The parser now correctly
-  identifies this. It should be a **base-token-agrees** row. Re-run to confirm.
-- **19-20**: Wikiversity lists 19-20 with K tokens 1238j; 1238k and a character (繠).
-  The current Schuessler pdftotext shows a jump from 19-19 to 19-21 on p248.
-  **This requires PDF page-image inspection** to determine whether 19-20 truly
-  has no source header or whether it was dropped by pdftotext.
-  Currently classified as `verified-true-source-gap` in the overrides, but that
-  decision was based on pdftotext-layout, not a PDF image check.
-  `needs_image_check = true` in the overrides file.
+| `23-12` | 167 | 0167g; 0167h; 0167i; 1256f | wikiversity-superset |
 
 ## Lettered additions cross-check
 
-| Lettered ID | Schuessler K | Wikiversity CGSR | Wikiversity confirms? |
+| Lettered ID | Schuessler K | Wikiversity CGSR K | Wikiversity confirms? |
 | --- | --- | --- | --- |
 | `01-45A` | — | — | no |
 | `02-07A` | 783 | 0783a | yes |
@@ -89,10 +110,10 @@ Each must be inspected on the actual Schuessler PDF page image before any decisi
 | `04-45A` | 1240b | 1240b | yes |
 | `05-20A` | 1260b | 1260b | yes |
 | `05-32A` | — | — | no |
-| `07-07A` | 1240f | 1240f; 1240g | yes |
+| `07-07A` | 1240f; 1240g | 1240f; 1240g | yes |
 | `07-20A` | — | — | no |
 | `12-10A` | 1186 | 1186a | yes |
-| `13-07A` | 1070m | 1070m; 1070n | yes |
+| `13-07A` | 1070m; 1070n | 1070m; 1070n | yes |
 | `13-20A` | 1087 | 1087a; 1087e | yes |
 | `16-28A` | 1244g | 1244g | yes |
 | `19-18A` | 1236b | 1236b | yes |
