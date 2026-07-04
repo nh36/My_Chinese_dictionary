@@ -27,7 +27,7 @@ A bare Schuessler token such as '50' agrees at base level with Wikiversity '0050
 - `agrees`: 22
 - `wikiversity-confirms-lettered-addition`: 12
 - `schuessler-only`: 29
-- `true-k-token-disagreement`: 2
+- `wikiversity-cgsr-digit-swap-typo`: 2
 
 ## Active B&S pairs cross-check
 
@@ -76,17 +76,18 @@ All three have now been resolved by PDF page-image inspection:
 
 ## True K-token disagreements
 
-### Genuine source differences (Schuessler confirmed by PDF image)
+### Wikiversity CGSR digit-swap typos (Schuessler confirmed correct)
 
-These rows have different K base numbers in Schuessler vs Wikiversity. The
-Schuessler K values have been confirmed from the PDF page image. Wikiversity
-uses a different number — this is a genuine editorial/source disagreement,
-not an OCR error. Schuessler source is authoritative here.
+These rows were previously labelled `true-k-token-disagreement`. PDF-image
+inspection of the Schuessler pages confirmed the Schuessler K numbers.
+Cross-checking against the Wikiversity Karlgren page headings confirmed that
+the Karlgren heading agrees with Schuessler — the Wikiversity CGSR page has
+a digit-swap typo (e.g. 383↔363, 449↔499). Schuessler is correct.
 
-| GSC ID | Schuessler K (confirmed) | Wikiversity CGSR K | PDF page |
-| --- | --- | --- | --- |
-| `32-35` | 383 | 0363a; 0363b; 0363c; 0363d | p348 |
-| `33-10` | 449 | 0499a; 0499b | p352 |
+| GSC ID | Schuessler K (confirmed) | Wikiversity CGSR K (typo) | Karlgren heading | Note |
+| --- | --- | --- | --- | --- |
+| `32-35` | 383 | 0363a–d | K.0383 | Karlgren K.383 heading contains 卂/迅/訊/䒖 |
+| `33-10` | 449 | 0499a–b | K.0449 | Karlgren K.449 heading contains 隱/檃 |
 
 ## Superset/subset cases for active B&S pairs
 

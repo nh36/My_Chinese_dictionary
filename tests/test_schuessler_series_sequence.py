@@ -777,10 +777,15 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
                 msg=f"{gid} status is '{status}' — should be resolved after OCR fix, not still disagreeing",
             )
 
-    def test_32_35_and_33_10_remain_genuine_disagreements(self) -> None:
-        """32-35 (Schuessler K.383) and 33-10 (Schuessler K.449) are confirmed from
-        PDF images. Wikiversity disagrees (K.363, K.499). These are genuine source
-        differences and must remain as true-k-token-disagreement, not be silently fixed."""
+    def test_32_35_and_33_10_are_wikiversity_digit_swap_typos(self) -> None:
+        """32-35 and 33-10 were initially classified as genuine K-token disagreements.
+        Further investigation confirmed these are Wikiversity CGSR digit-swap typos:
+        - 32-35: Schuessler K.383; Wikiversity CGSR has K.363 (3↔6 typo). Karlgren
+          page heading K.0383 contains the same characters as 32-35 — confirming Schuessler.
+        - 33-10: Schuessler K.449; Wikiversity CGSR has K.499 (4↔9 typo). Karlgren
+          page heading K.0449 contains the same characters as 33-10 — confirming Schuessler.
+        Both must now show 'wikiversity-cgsr-digit-swap-typo', not 'true-k-token-disagreement'.
+        """
         csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
         if not csv_path.exists():
             self.skipTest("Wikiversity crosscheck CSV not yet generated.")
@@ -792,9 +797,28 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
                 self.skipTest(f"{gid} not in crosscheck CSV.")
             status = row.get("agreement_status", "")
             self.assertEqual(
-                status, "true-k-token-disagreement",
-                msg=f"{gid} status is '{status}' — expected 'true-k-token-disagreement' (confirmed genuine source difference)",
+                status, "wikiversity-cgsr-digit-swap-typo",
+                msg=f"{gid} status is '{status}' — expected 'wikiversity-cgsr-digit-swap-typo' "
+                    "(Wikiversity CGSR has a digit-swap typo; Schuessler confirmed correct from PDF image + Karlgren heading)",
             )
+            self.assertNotEqual(
+                status, "true-k-token-disagreement",
+                msg=f"{gid} must no longer be classified as a genuine disagreement",
+            )
+
+    def test_zero_true_k_token_disagreements_after_all_reviews(self) -> None:
+        """After OCR repair and Wikiversity-typo identification, there should be
+        zero true-k-token-disagreement rows in the crosscheck."""
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        if not csv_path.exists():
+            self.skipTest("Wikiversity crosscheck CSV not yet generated.")
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        genuine = [r for r in rows if r.get("agreement_status") == "true-k-token-disagreement"]
+        self.assertFalse(
+            genuine,
+            msg=f"Expected 0 true-k-token-disagreement rows; got: {[r['gsc_id'] for r in genuine]}",
+        )
 
 
 if __name__ == "__main__":
