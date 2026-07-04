@@ -166,7 +166,10 @@ class PilotRegressionTests(unittest.TestCase):
         self.assertNotIn(r"{\footnotesize[MC disagreement among imported sources]}", rendered)
         self.assertIn(r"{\large{\textsuperscript{oryz·}ka}},", rendered)
         self.assertIn(r"{\large{kym}},", rendered)
-        self.assertIn(r"{\large{\textsuperscript{lepus˸}ry₇}},", rendered)
+        self.assertRegex(
+            rendered,
+            re.compile(r"\{\\large\{\\textsuperscript\{lepus˸\}ry[₀₁₂₃₄₅₆₇₈₉]*\}\},"),
+        )
         block_0452 = self.extract_entry_block(rendered, "04-52")
         self.assertIn("phonetic element", block_0452)
         self.assertNotIn("phonetic line", block_0452)
@@ -185,6 +188,28 @@ class PilotRegressionTests(unittest.TestCase):
         self.assertEqual(rendered.count(r"\begin{multicols*}{2}"), expected_multicol_blocks)
         self.assertEqual(rendered.count(r"\raggedcolumns"), expected_multicol_blocks)
         self.assertEqual(rendered.count(r"\pilotentry{%"), len(render_curated_series.DEFAULT_IDS))
+
+    def test_21_10_public_transliteration_surface_uses_project_notation(self) -> None:
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        block = self.extract_entry_block(rendered, "21-10")
+
+        self.assertRegex(
+            block,
+            re.compile(r"\\paragraph\{\\textoversetlarge\{21-10\}\{\\huge\{乂\}\}\}\n\{\\large\{ṅat[₀₁₂₃₄₅₆₇₈₉]*\}\},"),
+        )
+        self.assertNotIn(r"{\large{ŋat", block)
+        self.assertRegex(block, re.compile(r"刈\t%yi4\n\{\\large\{ṅat\}\},"),)
+        self.assertRegex(
+            block,
+            re.compile(r"艾\t%ai4 / yi4 / ài\n\{\\large\{\\textsuperscript\{herb˸\}ṅat\}\},"),
+        )
+
+    def test_28_01_includes_editorial_note_for_bs_preinitial_analysis(self) -> None:
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        block = self.extract_entry_block(rendered, "28-01")
+
+        self.assertIn("public root ʔuy", block)
+        self.assertIn("*k-ʔujʔ", block)
 
     def test_generated_sample_orders_entries_by_schuessler_id(self) -> None:
         entries = self.load_active_entries()

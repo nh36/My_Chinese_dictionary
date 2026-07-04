@@ -67,6 +67,10 @@ def resolve_candidate_display_character(candidate: dict[str, Any]) -> str:
     return character
 
 
+def normalize_render_surface_root_token(root: str | None) -> str:
+    return str(root or "").replace("ŋ", "ṅ")
+
+
 def evaluate_entries(entries: list[dict[str, Any]], rendered_tex: str) -> dict[str, Any]:
     proposed_additions = [
         candidate
@@ -114,7 +118,7 @@ def evaluate_entries(entries: list[dict[str, Any]], rendered_tex: str) -> dict[s
                 continue
             generated_subseries_heads.append(candidate["character"])
             item_token = rf"\item {{\Large{{{resolve_candidate_display_character(candidate)}}}"
-            equals_token = rf"= {{\large{{{resolved_node_root}}}}},"
+            equals_token = rf"= {{\large{{{normalize_render_surface_root_token(resolved_node_root)}}}}},"
             position = entry_block.find(item_token)
             if position != -1 and equals_token in entry_block[position : position + 500]:
                 rendered_subseries_heads += 1

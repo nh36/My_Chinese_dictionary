@@ -132,6 +132,38 @@ class NumberPhoneticTranscriptionsTests(unittest.TestCase):
         self.assertEqual(covered["resolved_series_root"]["display_root"], "pen")
         self.assertEqual(uncovered["resolved_series_root"]["display_root"], "pen₂")
 
+    def test_29_12_29_13_numbering_uses_integrated_visible_order(self) -> None:
+        entry_2912 = self.make_entry("29-12", "ʔit")
+        entry_2913 = self.make_entry("29-13", "ʔit")
+        integrated_records = [
+            self.make_integrated_record("29-13", render_mode="generated_missing_series"),
+        ]
+
+        number_phonetic_transcriptions.apply_numbering(
+            [entry_2912, entry_2913],
+            integrated_records=integrated_records,
+        )
+
+        # 29-13 is the first visible integrated headword occurrence, so it stays unmarked.
+        self.assertEqual(entry_2913["resolved_series_root"]["display_root"], "ʔit")
+        self.assertEqual(entry_2912["resolved_series_root"]["display_root"], "ʔit₂")
+
+    def test_29_12_29_13_numbering_is_independent_of_input_entry_order(self) -> None:
+        entry_2912 = self.make_entry("29-12", "ʔit")
+        entry_2913 = self.make_entry("29-13", "ʔit")
+        integrated_records = [
+            self.make_integrated_record("29-13", render_mode="generated_missing_series"),
+            self.make_integrated_record("29-12", render_mode="generated_missing_series"),
+        ]
+
+        number_phonetic_transcriptions.apply_numbering(
+            [entry_2913, entry_2912],
+            integrated_records=integrated_records,
+        )
+
+        self.assertEqual(entry_2912["resolved_series_root"]["display_root"], "ʔit")
+        self.assertEqual(entry_2913["resolved_series_root"]["display_root"], "ʔit₂")
+
     def test_numbering_updates_descendant_transliteration_from_numbered_parent(self) -> None:
         entry = self.make_entry("02-01", "ka")
         child = {

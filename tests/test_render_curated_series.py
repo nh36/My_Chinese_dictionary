@@ -77,6 +77,57 @@ class RenderCuratedSeriesTests(unittest.TestCase):
         self.assertNotIn("\\begin{multicols}{2}", rendered)
         self.assertIn("\\textit{kak};", rendered)
 
+    def test_render_missing_series_heading_uses_public_entry_root(self) -> None:
+        entry = self.make_missing_entry(
+            "21-10",
+            heading_character="乂",
+            root="ṅat",
+            display_root="ṅat₂",
+        )
+        entry["proposed_additions"] = [
+            {
+                "character": "乂",
+                "render_latex": "乂\t%yi4\n{\\large{ṅat₂}},\n\\textit{ṅiəyH};\t%0347a",
+                "transliteration_latex": "{\\large{ṅat₂}},",
+                "mc_resolution": {"display_forms": ["ṅiəyH"]},
+                "mand2mc_rows": [{"pinyin": "yi4", "gsr": "0347a"}],
+                "bs_gsr_rows": [],
+                "hierarchy_assignment": {"status": "assigned-to-top-level", "parent_character": "乂"},
+                "resolved_node_root": {"root": "ŋat", "display_root": "ŋat"},
+                "semantic_assignment": {"abbreviation": None, "position": "none"},
+            }
+        ]
+
+        rendered = render_curated_series.render_missing_series_entry(entry)
+
+        self.assertIn(r"{\large{ṅat₂}},", rendered)
+        self.assertNotIn(r"{\large{ŋat}},", rendered)
+
+    def test_render_candidate_group_lines_strip_ordinals_for_ordinary_members(self) -> None:
+        ordinary_candidate = {
+            "character": "刈",
+            "render_latex": "刈\t%yi4\n{\\large{ŋat₂}},\n\\textit{ṅiəyH};\t%0347b",
+        }
+        rendered_lines = render_curated_series.render_candidate_group_lines([ordinary_candidate], {})
+        rendered = "\n".join(rendered_lines)
+
+        self.assertIn(r"{\large{ṅat}},", rendered)
+        self.assertNotIn("ŋat", rendered)
+        self.assertNotIn("₂", rendered)
+
+    def test_render_candidate_node_keeps_ordinals_for_subentry_headwords(self) -> None:
+        parent_candidate = {
+            "character": "父",
+            "render_latex": "父\t%fu4\n{\\large{ŋat₂}},\n\\textit{fuH};\t%9999a",
+            "mand2mc_rows": [],
+            "bs_gsr_rows": [],
+            "resolved_node_root": {"root": "ŋat₂", "display_root": "ŋat₂"},
+        }
+        rendered = "\n".join(render_curated_series.render_candidate_node(parent_candidate, {"父": []}))
+
+        self.assertIn(r"{\large{ṅat₂}},", rendered)
+        self.assertIn(r"= {\large{ṅat₂}},", rendered)
+
     def test_render_existing_addendum_entry_does_not_repeat_heading(self) -> None:
         entry = {
             "id": "01-42",

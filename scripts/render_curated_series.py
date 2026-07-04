@@ -1351,7 +1351,74 @@ def load_baxter_sagart_rendering_overrides(path: Path) -> dict[str, Any]:
 def entry_display_root(entry: dict[str, Any]) -> str:
     resolved_root_data = entry.get("resolved_series_root") or {}
     root = resolved_root_data.get("display_root") or resolved_root_data.get("root") or ""
-    return resolve_series_roots.sanitize_public_root(str(root)) or ""
+    return normalize_public_root_surface(str(root))
+
+
+SUBSCRIPT_DIGIT_CHARS = "₀₁₂₃₄₅₆₇₈₉"
+SUBSCRIPT_DIGIT_TRANSLATION = str.maketrans("", "", SUBSCRIPT_DIGIT_CHARS)
+SUBSCRIPT_SUFFIX_RE = re.compile(rf"([{SUBSCRIPT_DIGIT_CHARS}]+)$")
+ENTRY_HEADING_FOOTNOTE_OVERRIDES = {
+    "28-01": (
+        r"This series is rendered with public root ʔuy. For 鬼 (K.~569 / GSR~0569a), "
+        r"Baxter--Sagart reconstruct *k-ʔujʔ; the pre-initial *k- analysis is tracked as "
+        r"source evidence while the public transcription keeps the project's series-level abstraction. "
+        r"\parencite[151]{baxter-sagart-2014}; \parencite[316]{schuessler-2009}"
+    ),
+}
+
+
+def normalize_public_root_surface(root: str) -> str:
+    cleaned = resolve_series_roots.sanitize_public_root(root) or ""
+    return cleaned.replace("ŋ", "ṅ")
+
+
+def extract_subscript_suffix(root: str) -> str:
+    match = SUBSCRIPT_SUFFIX_RE.search(root)
+    return match.group(1) if match else ""
+
+
+def append_subscript_suffix_if_missing(root: str, suffix: str) -> str:
+    if not root or not suffix:
+        return root
+    if SUBSCRIPT_SUFFIX_RE.search(root):
+        return root
+    return root + suffix
+
+
+def is_mc_or_no_mc_line(line: str) -> bool:
+    stripped = line.strip()
+    return stripped.startswith(r"\textit{") or stripped.startswith(r"% no MC")
+
+
+def normalize_transliteration_surface_line(line: str, *, strip_member_ordinals: bool) -> str:
+    normalized = line.replace("ŋ", "ṅ")
+    if strip_member_ordinals:
+        normalized = normalized.translate(SUBSCRIPT_DIGIT_TRANSLATION)
+    return normalized
+
+
+def normalize_candidate_surface_lines(
+    lines: list[str],
+    *,
+    strip_member_ordinals: bool,
+) -> list[str]:
+    normalized_lines: list[str] = []
+    for index, line in enumerate(lines):
+        stripped = line.strip()
+        if index == 0 or not stripped or is_mc_or_no_mc_line(stripped):
+            normalized_lines.append(line)
+            continue
+        normalized_lines.append(
+            normalize_transliteration_surface_line(
+                line,
+                strip_member_ordinals=strip_member_ordinals,
+            )
+        )
+    return normalized_lines
+
+
+def format_entry_heading_footnote(footnote_text: str) -> str:
+    return rf"\footnote{{~{footnote_text}}}"
 
 
 def normalize_root_for_render_policy(root: str) -> str:
@@ -2282,14 +2349,22 @@ def collect_candidate_gsr_values(candidate: dict[str, Any]) -> list[str]:
     )
 
 
-def render_candidate_lines(candidate: dict[str, Any]) -> list[str]:
+def render_candidate_lines(
+    candidate: dict[str, Any],
+    *,
+    strip_member_ordinals: bool = False,
+) -> list[str]:
     render_latex = candidate.get("render_latex")
     if render_latex:
-        return [
+        lines = [
             line.rstrip()
             for line in render_latex.splitlines()
             if line.strip() and "[MC disagreement among imported sources]" not in line
         ]
+        return normalize_candidate_surface_lines(
+            lines,
+            strip_member_ordinals=strip_member_ordinals,
+        )
 
     character = candidate["character"]
     pinyins = collect_candidate_pinyins(candidate)
@@ -2314,7 +2389,10 @@ def render_candidate_lines(candidate: dict[str, Any]) -> list[str]:
     elif gsr_values:
         lines.append("% no MC extracted\t%" + ", ".join(gsr_values))
 
-    return lines
+    return normalize_candidate_surface_lines(
+        lines,
+        strip_member_ordinals=strip_member_ordinals,
+    )
 
 
 def resolve_candidate_display_character(candidate: dict[str, Any]) -> str:
@@ -2329,8 +2407,15 @@ def resolve_candidate_display_character(candidate: dict[str, Any]) -> str:
     return character
 
 
-def render_candidate_body_lines(candidate: dict[str, Any]) -> list[str]:
-    lines = render_candidate_lines(candidate)
+def render_candidate_body_lines(
+    candidate: dict[str, Any],
+    *,
+    strip_member_ordinals: bool = False,
+) -> list[str]:
+    lines = render_candidate_lines(
+        candidate,
+        strip_member_ordinals=strip_member_ordinals,
+    )
     return lines[1:] if len(lines) > 1 else []
 
 
@@ -2359,6 +2444,7 @@ def render_candidate_node(
     root_data = candidate.get("resolved_node_root") or {}
     resolved_node_root = root_data.get("display_root") or root_data.get("root")
     if resolved_node_root:
+        resolved_node_root = normalize_public_root_surface(resolved_node_root)
         lines.append(rf"= {{\large{{{resolved_node_root}}}}},")
     lines.extend(mc_lines)
     children = candidate_children.get(candidate["character"], [])
@@ -2377,7 +2463,12 @@ def render_candidate_group_lines(
         if candidate_children.get(candidate["character"]):
             parent_candidates.append(candidate)
             continue
-        lines.extend(render_candidate_lines(candidate))
+        lines.extend(
+            render_candidate_lines(
+                candidate,
+                strip_member_ordinals=True,
+            )
+        )
 
     if parent_candidates:
         lines.append(r"\begin{itemize}[noitemsep]")
@@ -2451,22 +2542,32 @@ def render_missing_series_entry(entry: dict[str, Any]) -> str:
     resolved_root_data = entry.get("resolved_series_root") or {}
     display_head_character = resolved_root_data.get("display_head_graph") or head_character
     heading_character = render_missing_series_heading_character(display_head_character, head_candidate)
-    resolved_root = ""
+    entry_root = entry_display_root(entry)
+    candidate_root = ""
     if head_candidate is not None:
         candidate_root_data = head_candidate.get("resolved_node_root") or {}
-        resolved_root = (
+        candidate_root = normalize_public_root_surface(
             candidate_root_data.get("display_root")
             or candidate_root_data.get("root")
             or ""
         )
-    if not resolved_root:
-        resolved_root = entry_display_root(entry)
+    if candidate_root:
+        resolved_root = append_subscript_suffix_if_missing(
+            candidate_root,
+            extract_subscript_suffix(entry_root),
+        )
+    else:
+        resolved_root = entry_root
     body_lines = [
         rf"\gsctarget{{{entry['id']}}}",
         f"\\paragraph{{\\textoversetlarge{{{entry['id']}}}{{\\huge{{{heading_character}}}}}}}",
     ]
     if resolved_root:
-        body_lines.append(rf"{{\large{{{resolved_root}}}}},")
+        root_line = rf"{{\large{{{resolved_root}}}}},"
+        entry_note = ENTRY_HEADING_FOOTNOTE_OVERRIDES.get(entry["id"])
+        if entry_note:
+            root_line += format_entry_heading_footnote(entry_note)
+        body_lines.append(root_line)
     if head_candidate is not None:
         body_lines.extend(render_head_mc_lines(head_candidate))
 
@@ -2586,7 +2687,12 @@ def render_baxter_sagart_secondary_series_under_primary(
         rf"\item \textbf{{Schuessler {secondary_gsc_id}}} ({heading_graph})",
     ]
     for candidate in unique_candidates:
-        lines.extend(render_candidate_lines(candidate))
+        lines.extend(
+            render_candidate_lines(
+                candidate,
+                strip_member_ordinals=True,
+            )
+        )
     return {
         "rendered": True,
         "lines": lines,

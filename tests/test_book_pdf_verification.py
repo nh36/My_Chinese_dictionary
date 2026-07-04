@@ -123,6 +123,38 @@ class BookPdfVerificationTests(unittest.TestCase):
             positions.append(index)
         self.assertEqual(positions, sorted(positions))
 
+    def test_book_tex_21_10_public_surface_policy(self) -> None:
+        if not self.book_tex:
+            self.skipTest("build/book.tex not generated.")
+        match = re.search(
+            r"\\gsctarget\{21-10\}.*?(?=\\pilotentry\{%|\\end\{spacing\})",
+            self.book_tex,
+            re.DOTALL,
+        )
+        self.assertIsNotNone(match, msg="Missing 21-10 block in build/book.tex.")
+        block = match.group(0)
+
+        self.assertIn(r"{\large{ṅat", block)
+        self.assertNotIn(r"{\large{ŋat", block)
+        self.assertRegex(block, re.compile(r"刈\t%yi4\n\{\\large\{ṅat\}\},"),)
+        self.assertRegex(
+            block,
+            re.compile(r"艾\t%ai4 / yi4 / ài\n\{\\large\{\\textsuperscript\{herb˸\}ṅat\}\},"),
+        )
+
+    def test_book_tex_28_01_has_bs_editorial_note(self) -> None:
+        if not self.book_tex:
+            self.skipTest("build/book.tex not generated.")
+        match = re.search(
+            r"\\gsctarget\{28-01\}.*?(?=\\pilotentry\{%|\\end\{spacing\})",
+            self.book_tex,
+            re.DOTALL,
+        )
+        self.assertIsNotNone(match, msg="Missing 28-01 block in build/book.tex.")
+        block = match.group(0)
+        self.assertIn("public root ʔuy", block)
+        self.assertIn("*k-ʔujʔ", block)
+
 
 if __name__ == "__main__":
     unittest.main()
