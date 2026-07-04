@@ -53,13 +53,16 @@ def build_review_pdf(repo_root: Path, tex_path: Path) -> None:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Build the generated review PDFs and sync them into build/."
+        description=(
+            "Build review/debug PDFs only and sync them into build/. "
+            "For the canonical book run python3 scripts/build_book.py."
+        )
     )
     parser.add_argument(
         "--tex",
         nargs="+",
         default=DEFAULT_TEX_PATHS,
-        help="Generated TeX review files to compile.",
+        help="Review/debug TeX files to compile (not the canonical book).",
     )
     return parser
 
@@ -67,6 +70,10 @@ def build_parser() -> argparse.ArgumentParser:
 def main() -> int:
     args = build_parser().parse_args()
     repo_root = Path(__file__).resolve().parents[1]
+    print(
+        "Building review/debug PDFs only. "
+        "For the canonical book use python3 scripts/build_book.py."
+    )
     for tex in args.tex:
         build_review_pdf(repo_root, repo_root / tex)
     return 0

@@ -44,5 +44,10 @@ The checked-in PNG glyph assets are currently stored in `hard-character-images/`
 ## Current repository-state notes
 
 - `main.tex` is the current source of truth.
-- `My_Chinese_dictionary.pdf` is a legacy prebuilt artifact/reference; the generated review PDF to inspect for rhyme-section breaks is `build/generated_curated_series_sample.pdf` (or open it with `python3 scripts/open_review_pdf.py`).
+- Canonical generated book artifact:
+  - build with `python3 scripts/build_book.py`
+  - open with `python3 scripts/open_book_pdf.py`
+  - output paths: `build/book.tex` and `build/book.pdf`
+- `build/generated_curated_series_sample.pdf` and `build/generated_integrated_dictionary.pdf` are review/debug PDFs only; open them explicitly with `python3 scripts/open_review_pdf.py --kind curated` or `--kind integrated`.
+- `My_Chinese_dictionary.pdf` is a legacy prebuilt artifact/reference.
 - The spreadsheet inputs are now present under `key references/`, and the import/comparison scripts have been run against them.

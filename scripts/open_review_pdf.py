@@ -9,7 +9,10 @@ from pathlib import Path
 import build_review_pdfs
 
 
-DEFAULT_KIND = "integrated"
+DEBUG_WARNING = (
+    "WARNING: Review/debug PDFs only, not the canonical book. "
+    "Use python3 scripts/open_book_pdf.py to open build/book.pdf."
+)
 
 
 def resolve_review_pdf_paths(repo_root: Path, kind: str) -> tuple[Path, Path]:
@@ -54,13 +57,16 @@ def open_pdf(pdf_path: Path) -> None:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Open a generated review PDF from build/ after refreshing it if needed."
+        description=(
+            "Open review/debug PDFs only (curated or integrated diagnostics). "
+            "For the canonical book PDF use python3 scripts/open_book_pdf.py."
+        )
     )
     parser.add_argument(
         "--kind",
         choices=sorted(build_review_pdfs.REVIEW_PDF_TARGETS),
-        default=DEFAULT_KIND,
-        help="Which generated review PDF to open.",
+        required=True,
+        help="Which review/debug PDF to open (not the canonical book).",
     )
     parser.add_argument(
         "--no-refresh",
@@ -73,11 +79,7 @@ def build_parser() -> argparse.ArgumentParser:
 def main() -> int:
     args = build_parser().parse_args()
     repo_root = Path(__file__).resolve().parents[1]
-    if args.kind == "curated":
-        print(
-            "WARNING: Opening curated sample PDF, not integrated dictionary PDF. "
-            "Use --kind integrated for the full integrated dictionary."
-        )
+    print(DEBUG_WARNING)
     tex_path, pdf_path = resolve_review_pdf_paths(repo_root, args.kind)
     if not args.no_refresh and review_pdf_is_stale(tex_path, pdf_path):
         refresh_review_pdf(repo_root, tex_path)

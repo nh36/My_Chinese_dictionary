@@ -1,0 +1,487 @@
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import shlex
+import shutil
+import subprocess
+import sys
+from collections import defaultdict
+from pathlib import Path
+from typing import Any
+
+import render_curated_series
+
+
+DEFAULT_MAIN_TEX = "main.tex"
+DEFAULT_SEMANTIC_JSON = "data/semantic_components/integrated_semantic_components.json"
+DEFAULT_INTEGRATED_SERIES_DIR = "data/entries/integrated_series"
+DEFAULT_BS_RENDERING_OVERRIDES = render_curated_series.DEFAULT_BS_RENDERING_OVERRIDES
+DEFAULT_INTRODUCTION_SOURCE = render_curated_series.DEFAULT_INTRODUCTION_SOURCE
+DEFAULT_INTRODUCTION_OUTPUT = render_curated_series.DEFAULT_INTRODUCTION_OUTPUT
+DEFAULT_OUTPUT_TEX = "build/book.tex"
+DEFAULT_OUTPUT_PDF = "build/book.pdf"
+DEFAULT_REPORT_OUT = "reports/book_build_report.md"
+DEFAULT_REFRESH_SCRIPTS = (
+    "scripts/build_integrated_semantic_components.py",
+    "scripts/build_integrated_series.py",
+)
+SECTION_01_REQUIRED_IDS = [
+    "01-01",
+    "01-02",
+    "01-03",
+    "01-04",
+    "01-05",
+    "01-06",
+    "01-07",
+    "01-09",
+]
+ROOT_ARTIFACT_SUFFIXES = [
+    ".aux",
+    ".bbl",
+    ".bcf",
+    ".blg",
+    ".fdb_latexmk",
+    ".fls",
+    ".log",
+    ".out",
+    ".pdf",
+    ".run.xml",
+    ".synctex.gz",
+    ".xdv",
+]
+TEX_ENTRY_ID_RE = re.compile(r"\\paragraph\{\\textoversetlarge\{(\d{2}-\d{2})\}")
+
+
+def resolve_repo_path(repo_root: Path, raw_path: str) -> Path:
+    path = Path(raw_path)
+    if path.is_absolute():
+        return path
+    return (repo_root / path).resolve()
+
+
+def relpath_display(repo_root: Path, path: Path) -> str:
+    try:
+        return str(path.relative_to(repo_root))
+    except ValueError:
+        return str(path)
+
+
+def parse_gsc_id(gsc_id: str) -> tuple[int, int]:
+    left, _, right = gsc_id.partition("-")
+    return int(left), int(right)
+
+
+def integrated_record_sort_key(record: dict[str, Any]) -> tuple[int, int, str]:
+    schuessler = record.get("schuessler") or {}
+    section = schuessler.get("rhyme_section")
+    series = schuessler.get("series_number")
+    record_id = str(record.get("id", ""))
+    if section is not None and series is not None:
+        return int(section), int(series), record_id
+    try:
+        left, right = parse_gsc_id(record_id)
+        return left, right, record_id
+    except ValueError:
+        return 9999, 9999, record_id
+
+
+def load_integrated_records(path: Path) -> list[dict[str, Any]]:
+    records: list[dict[str, Any]] = []
+    for record_path in sorted(path.glob("*.json")):
+        record_id = record_path.stem
+        if not re.fullmatch(r"\d{2}-\d{2}", record_id):
+            continue
+        payload = json.loads(record_path.read_text(encoding="utf-8"))
+        records.append(payload)
+    records.sort(key=integrated_record_sort_key)
+    return records
+
+
+def group_records_by_rhyme_section(records: list[dict[str, Any]]) -> list[tuple[int, list[dict[str, Any]]]]:
+    grouped: dict[int, list[dict[str, Any]]] = defaultdict(list)
+    for record in records:
+        record_id = str(record.get("id", ""))
+        schuessler = record.get("schuessler") or {}
+        section = schuessler.get("rhyme_section")
+        if section is None:
+            section, _ = parse_gsc_id(record_id)
+        grouped[int(section)].append(record)
+    return [(section, sorted(group, key=integrated_record_sort_key)) for section, group in sorted(grouped.items())]
+
+
+def cleanup_root_artifacts(repo_root: Path, stem: str) -> None:
+    for suffix in ROOT_ARTIFACT_SUFFIXES:
+        path = repo_root / f"{stem}{suffix}"
+        if path.exists():
+            path.unlink()
+
+
+def sanitize_hand_entry(raw_block: str) -> str:
+    filtered = render_curated_series.strip_column_context_lines(raw_block)
+    lines: list[str] = []
+    for line in filtered.splitlines():
+        stripped = line.strip()
+        if not stripped:
+            continue
+        if stripped in {r"\begin{document}", r"\end{document}"}:
+            continue
+        lines.append(line.rstrip())
+    return "\n".join(lines).rstrip()
+
+
+def ensure_gsc_target(entry_id: str, rendered_entry: str) -> str:
+    target = rf"\gsctarget{{{entry_id}}}"
+    body = rendered_entry.rstrip()
+    if target in body:
+        return body
+    return target + "\n" + body
+
+
+def render_policy_stub(record: dict[str, Any], policy_note: str) -> str:
+    entry_id = str(record.get("id", "unknown"))
+    heading = rf"\paragraph{{\textoversetlarge{{{entry_id}}}{{\textbf{{{entry_id}.}}}}}}"
+    return ensure_gsc_target(
+        entry_id,
+        "\n".join(
+            [
+                heading,
+                rf"\textit{{{policy_note}}}",
+            ]
+        ),
+    )
+
+
+def render_integrated_record(
+    record: dict[str, Any],
+    *,
+    bs_rendering_plan: dict[str, Any],
+    curated_entry_by_id: dict[str, dict[str, Any]],
+) -> str:
+    entry_id = str(record.get("id", ""))
+    render_mode = str(record.get("render_mode") or "").strip()
+    curated_entry = record.get("curated_entry")
+    hand_entry = record.get("preferred_hand_entry") or record.get("pilot_entry")
+
+    if render_mode in {"hand_with_generated_additions", "generated_missing_series"}:
+        if isinstance(curated_entry, dict):
+            rendered = render_curated_series.render_curated_entry(
+                curated_entry,
+                bs_rendering_plan=bs_rendering_plan,
+                entry_by_id=curated_entry_by_id,
+            )
+            return ensure_gsc_target(entry_id, rendered)
+        if isinstance(hand_entry, dict) and isinstance(hand_entry.get("raw_block"), str):
+            return ensure_gsc_target(entry_id, sanitize_hand_entry(str(hand_entry["raw_block"])))
+        return render_policy_stub(
+            record,
+            "Integrated record has no renderable curated or hand entry. Manual review required.",
+        )
+
+    if render_mode == "hand_only":
+        if isinstance(hand_entry, dict) and isinstance(hand_entry.get("raw_block"), str):
+            return ensure_gsc_target(entry_id, sanitize_hand_entry(str(hand_entry["raw_block"])))
+        return render_policy_stub(
+            record,
+            "Hand-only mode has no hand raw block. Manual review required.",
+        )
+
+    if render_mode == "cross_reference_only_unrendered":
+        return render_policy_stub(
+            record,
+            "Source cross-reference-only record. Kept as an editorial stub in the canonical book.",
+        )
+
+    if render_mode == "no_k_source_id_unrendered":
+        return render_policy_stub(
+            record,
+            "No-K source record. Kept as an editorial stub pending explicit editorial decision.",
+        )
+
+    return render_policy_stub(
+        record,
+        f"Render mode `{render_mode or 'missing'}` is unresolved. Manual review required.",
+    )
+
+
+def heading_entry_hint(record: dict[str, Any]) -> dict[str, Any]:
+    hint: dict[str, Any] = {"id": record.get("id", "")}
+    if isinstance(record.get("schuessler"), dict):
+        hint["schuessler"] = record["schuessler"]
+    return hint
+
+
+def render_book_document(
+    records: list[dict[str, Any]],
+    *,
+    main_tex_path: Path,
+    semantic_data: dict[str, Any],
+    introduction_source_path: Path,
+    introduction_output_path: Path,
+    bs_rendering_overrides_path: Path,
+) -> str:
+    curated_entries = [
+        entry
+        for entry in (record.get("curated_entry") for record in records)
+        if isinstance(entry, dict) and str(entry.get("id", "")).strip()
+    ]
+    curated_entry_by_id = {entry["id"]: entry for entry in curated_entries}
+    bs_overrides = render_curated_series.load_baxter_sagart_rendering_overrides(bs_rendering_overrides_path)
+    bs_plan = render_curated_series.build_baxter_sagart_rendering_plan(curated_entries, bs_overrides)
+
+    body: list[str] = [
+        r"\begin{document}",
+        r"% GENERATED FILE - DO NOT EDIT BY HAND.",
+    ]
+    body.extend(render_curated_series.COLUMN_GUARDRAIL_MACROS)
+    body.append("")
+    body.extend(render_curated_series.render_running_header_setup())
+    body.extend(render_curated_series.render_title_page())
+    body.extend(render_curated_series.render_introduction(introduction_source_path, introduction_output_path))
+    body.extend(
+        render_curated_series.render_centered_section_heading(
+            render_curated_series.SEMANTIC_COMPONENTS_TITLE,
+            mark_text=render_curated_series.SEMANTIC_COMPONENTS_TITLE,
+        )
+    )
+    body.extend(render_curated_series.render_semantic_section(semantic_data))
+    body.extend(
+        render_curated_series.render_centered_section_heading(
+            render_curated_series.DICTIONARY_SECTION_TITLE,
+            mark_text=render_curated_series.DICTIONARY_SECTION_TITLE,
+        )
+    )
+
+    for section, section_records in group_records_by_rhyme_section(records):
+        heading = render_curated_series.format_rhyme_section_heading(
+            section,
+            [heading_entry_hint(record) for record in section_records],
+        )
+        body.extend(render_curated_series.render_right_hand_page_break())
+        body.extend(render_curated_series.render_centered_section_heading(heading, mark_text=heading))
+        body.extend(
+            [
+                r"\begin{multicols*}{2}",
+                r"\raggedcolumns",
+                r"\begin{spacing}{0.7}",
+            ]
+        )
+        for record in section_records:
+            rendered_entry = render_integrated_record(
+                record,
+                bs_rendering_plan=bs_plan,
+                curated_entry_by_id=curated_entry_by_id,
+            )
+            body.append(render_curated_series.wrap_entry_guardrail(rendered_entry))
+            body.append("")
+        body.extend(
+            [
+                r"\end{spacing}",
+                r"\end{multicols*}",
+                "",
+            ]
+        )
+
+    body.extend(render_curated_series.render_bibliography())
+    body.append(r"\end{document}")
+    return render_curated_series.extract_preamble(main_tex_path) + "\n".join(body) + "\n"
+
+
+def count_heading_occurrences(tex_text: str, title: str) -> int:
+    pattern = re.compile(r"\{\\Large\\bfseries\s+" + re.escape(title) + r"\\par\}")
+    return len(pattern.findall(tex_text))
+
+
+def section_01_order_in_tex(tex_text: str) -> tuple[bool, list[str]]:
+    positions: list[int] = []
+    missing: list[str] = []
+    for entry_id in SECTION_01_REQUIRED_IDS:
+        marker = rf"\paragraph{{\textoversetlarge{{{entry_id}}}"
+        index = tex_text.find(marker)
+        if index == -1:
+            missing.append(entry_id)
+        positions.append(index)
+    if missing:
+        return False, missing
+    for left, right in zip(positions, positions[1:]):
+        if left >= right:
+            return False, []
+    return True, []
+
+
+def render_book_build_report(
+    *,
+    repo_root: Path,
+    tex_path: Path,
+    pdf_path: Path,
+    records: list[dict[str, Any]],
+    commands_run: list[str],
+) -> str:
+    tex_text = tex_path.read_text(encoding="utf-8")
+    intro_present = r"\markright{Introduction}" in tex_text
+    semantic_count = count_heading_occurrences(tex_text, render_curated_series.SEMANTIC_COMPONENTS_TITLE)
+    dictionary_count = count_heading_occurrences(tex_text, render_curated_series.DICTIONARY_SECTION_TITLE)
+    bibliography_present = r"\printbibliography" in tex_text
+    section_01_ok, section_01_missing = section_01_order_in_tex(tex_text)
+    tex_entry_count = len(TEX_ENTRY_ID_RE.findall(tex_text))
+    pdf_exists = pdf_path.exists()
+
+    lines: list[str] = [
+        "# Canonical book build report",
+        "",
+        f"- Canonical TeX path: `{relpath_display(repo_root, tex_path)}`",
+        f"- Canonical PDF path: `{relpath_display(repo_root, pdf_path)}`",
+        f"- Canonical PDF exists: {'yes' if pdf_exists else 'no'}",
+        "",
+        "## Build commands run",
+        "",
+    ]
+    for command in commands_run:
+        lines.append(f"- `{command}`")
+    if not commands_run:
+        lines.append("- (none recorded)")
+    lines.extend(
+        [
+            "",
+            "## Content checks",
+            "",
+            f"- Introduction present: {'yes' if intro_present else 'no'}",
+            f"- Semantic component section present: {'yes' if semantic_count > 0 else 'no'} (count: {semantic_count})",
+            f"- Dictionary section present: {'yes' if dictionary_count > 0 else 'no'} (count: {dictionary_count})",
+            f"- Number of integrated entries rendered: {len(records)}",
+            f"- Paragraph entry IDs in canonical TeX: {tex_entry_count}",
+            (
+                "- Section 01 order (01-01, 01-02, 01-03, 01-04, 01-05, 01-06, 01-07, 01-09): "
+                + ("in-order" if section_01_ok else "not verified")
+            ),
+            (
+                "- Section 01 missing IDs from canonical TeX: "
+                + (", ".join(f"`{entry_id}`" for entry_id in section_01_missing) if section_01_missing else "none")
+            ),
+            f"- Bibliography command/section present: {'yes' if bibliography_present else 'no'}",
+            "",
+            "## Legacy and debug PDF artifact roles",
+            "",
+            "| Artifact | Role |",
+            "| --- | --- |",
+            "| `main.pdf` | Legacy hand-authored build artifact (important source reference, not canonical generated book). |",
+            "| `build/generated_curated_series_sample.pdf` | Review/debug artifact for curated packet rendering only. |",
+            "| `build/generated_integrated_dictionary.pdf` | Review/debug artifact for integrated ordering/pipeline checks only. |",
+            "| `build/book.pdf` | Canonical generated book output. |",
+            "",
+            "---",
+            "Generated by `scripts/build_book.py`.",
+            "",
+        ]
+    )
+    return "\n".join(lines)
+
+
+def run_command(repo_root: Path, command: list[str], commands_run: list[str]) -> None:
+    subprocess.run(command, cwd=repo_root, check=True)
+    commands_run.append(shlex.join(command))
+
+
+def compile_book_pdf(repo_root: Path, tex_path: Path, pdf_path: Path, commands_run: list[str]) -> None:
+    try:
+        tex_arg = str(tex_path.relative_to(repo_root))
+    except ValueError:
+        tex_arg = str(tex_path)
+    latexmk_command = ["latexmk", "-xelatex", tex_arg]
+    run_command(repo_root, latexmk_command, commands_run)
+
+    root_pdf = repo_root / f"{tex_path.stem}.pdf"
+    if not root_pdf.exists():
+        raise FileNotFoundError(f"Expected built PDF {root_pdf} was not created.")
+    pdf_path.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(root_pdf, pdf_path)
+    cleanup_root_artifacts(repo_root, tex_path.stem)
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        description="Build the canonical generated book (build/book.tex and build/book.pdf)."
+    )
+    parser.add_argument("--main-tex", default=DEFAULT_MAIN_TEX)
+    parser.add_argument("--semantic-json", default=DEFAULT_SEMANTIC_JSON)
+    parser.add_argument("--integrated-series-dir", default=DEFAULT_INTEGRATED_SERIES_DIR)
+    parser.add_argument("--bs-rendering-overrides", default=DEFAULT_BS_RENDERING_OVERRIDES)
+    parser.add_argument("--introduction-source", default=DEFAULT_INTRODUCTION_SOURCE)
+    parser.add_argument("--introduction-output", default=DEFAULT_INTRODUCTION_OUTPUT)
+    parser.add_argument("--output-tex", default=DEFAULT_OUTPUT_TEX)
+    parser.add_argument("--output-pdf", default=DEFAULT_OUTPUT_PDF)
+    parser.add_argument("--report-out", default=DEFAULT_REPORT_OUT)
+    parser.add_argument(
+        "--refresh-integrated",
+        action="store_true",
+        help="Rebuild integrated semantic/components and integrated-series inputs before rendering.",
+    )
+    parser.add_argument(
+        "--no-compile",
+        action="store_true",
+        help="Render build/book.tex and report only; skip LaTeX compilation.",
+    )
+    return parser
+
+
+def main() -> int:
+    args = build_parser().parse_args()
+    repo_root = Path(__file__).resolve().parents[1]
+    commands_run: list[str] = []
+
+    main_tex_path = resolve_repo_path(repo_root, args.main_tex)
+    semantic_json_path = resolve_repo_path(repo_root, args.semantic_json)
+    integrated_series_dir = resolve_repo_path(repo_root, args.integrated_series_dir)
+    bs_rendering_overrides_path = resolve_repo_path(repo_root, args.bs_rendering_overrides)
+    introduction_source_path = resolve_repo_path(repo_root, args.introduction_source)
+    introduction_output_path = resolve_repo_path(repo_root, args.introduction_output)
+    output_tex_path = resolve_repo_path(repo_root, args.output_tex)
+    output_pdf_path = resolve_repo_path(repo_root, args.output_pdf)
+    report_out_path = resolve_repo_path(repo_root, args.report_out)
+
+    if args.refresh_integrated:
+        for script in DEFAULT_REFRESH_SCRIPTS:
+            run_command(repo_root, [sys.executable, script], commands_run)
+
+    records = load_integrated_records(integrated_series_dir)
+    if not records:
+        print(f"ERROR: No integrated records found in {integrated_series_dir}", file=sys.stderr)
+        return 1
+
+    semantic_data = render_curated_series.load_semantic_items(semantic_json_path)
+    output_tex_path.parent.mkdir(parents=True, exist_ok=True)
+    output_tex_path.write_text(
+        render_book_document(
+            records,
+            main_tex_path=main_tex_path,
+            semantic_data=semantic_data,
+            introduction_source_path=introduction_source_path,
+            introduction_output_path=introduction_output_path,
+            bs_rendering_overrides_path=bs_rendering_overrides_path,
+        ),
+        encoding="utf-8",
+    )
+    print(f"Wrote canonical book TeX: {output_tex_path}")
+
+    if not args.no_compile:
+        compile_book_pdf(repo_root, output_tex_path, output_pdf_path, commands_run)
+        print(f"Wrote canonical book PDF: {output_pdf_path}")
+
+    report_out_path.parent.mkdir(parents=True, exist_ok=True)
+    report_out_path.write_text(
+        render_book_build_report(
+            repo_root=repo_root,
+            tex_path=output_tex_path,
+            pdf_path=output_pdf_path,
+            records=records,
+            commands_run=commands_run,
+        ),
+        encoding="utf-8",
+    )
+    print(f"Wrote report: {report_out_path}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

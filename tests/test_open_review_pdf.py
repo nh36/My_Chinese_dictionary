@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import contextlib
+import io
 import os
 import sys
 import tempfile
@@ -16,9 +18,15 @@ import open_review_pdf  # noqa: E402
 
 
 class OpenReviewPdfTests(unittest.TestCase):
-    def test_default_kind_is_integrated(self) -> None:
-        args = open_review_pdf.build_parser().parse_args([])
-        self.assertEqual(args.kind, "integrated")
+    def test_kind_argument_is_required(self) -> None:
+        with contextlib.redirect_stderr(io.StringIO()):
+            with self.assertRaises(SystemExit):
+                open_review_pdf.build_parser().parse_args([])
+
+    def test_parser_description_marks_debug_only(self) -> None:
+        parser = open_review_pdf.build_parser()
+        self.assertIn("review/debug", parser.description or "")
+        self.assertIn("open_book_pdf.py", parser.description or "")
 
     def test_resolve_review_pdf_paths_uses_build_outputs(self) -> None:
         curated_tex, curated_pdf = open_review_pdf.resolve_review_pdf_paths(ROOT, "curated")
@@ -67,7 +75,7 @@ class OpenReviewPdfTests(unittest.TestCase):
 
     @patch("open_review_pdf.open_pdf")
     @patch("open_review_pdf.review_pdf_is_stale", return_value=False)
-    def test_main_warns_when_curated_kind_is_requested(
+    def test_main_warns_debug_only_when_kind_is_requested(
         self,
         stale_mock: object,
         open_mock: object,
@@ -76,10 +84,7 @@ class OpenReviewPdfTests(unittest.TestCase):
             with patch("builtins.print") as print_mock:
                 rc = open_review_pdf.main()
         self.assertEqual(rc, 0)
-        print_mock.assert_any_call(
-            "WARNING: Opening curated sample PDF, not integrated dictionary PDF. "
-            "Use --kind integrated for the full integrated dictionary."
-        )
+        print_mock.assert_any_call(open_review_pdf.DEBUG_WARNING)
         open_mock.assert_called_once()
 
 

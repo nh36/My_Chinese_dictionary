@@ -12,30 +12,56 @@ This repository currently centers on a hand-edited XeLaTeX source, `main.tex`, f
 
 ## Build
 
-The document is intended to be built with XeLaTeX via `latexmk`:
+### Canonical book (normal workflow)
+
+Build the canonical generated book:
 
 ```sh
-latexmk -xelatex main.tex
+python3 scripts/build_book.py
 ```
 
-Rebuild the generated review PDFs in place with:
+To refresh integrated-series inputs before rendering the book:
+
+```sh
+python3 scripts/build_book.py --refresh-integrated
+```
+
+Open the canonical generated book:
+
+```sh
+python3 scripts/open_book_pdf.py
+```
+
+The canonical output contract is:
+
+- `build/book.tex`
+- `build/book.pdf`
+
+### Review/debug PDFs (secondary diagnostics only)
+
+Build review/debug PDFs:
 
 ```sh
 python3 scripts/build_review_pdfs.py
 ```
 
-This helper compiles the generated review TeX from the repository root and then syncs the fresh PDFs back into `build/`, so `build/generated_curated_series_sample.pdf` and `build/generated_integrated_dictionary.pdf` do not go stale.
-
-The curated review renderer also converts `content/introduction.md` with Pandoc into `build/generated_introduction.tex` before embedding the introduction into the generated book.
-
-Open the generated review PDFs with:
+Open specific review/debug PDFs:
 
 ```sh
-python3 scripts/open_review_pdf.py
+python3 scripts/open_review_pdf.py --kind curated
 python3 scripts/open_review_pdf.py --kind integrated
 ```
 
-The tracked `My_Chinese_dictionary.pdf` file is a legacy prebuilt artifact/reference; it is not the current review PDF for chapter-break checks.
+These review/debug artifacts are **not** the canonical book:
+
+- `build/generated_curated_series_sample.tex/pdf` (curated packet review/debug)
+- `build/generated_integrated_dictionary.tex/pdf` (integrated order/pipeline review/debug)
+
+Artifact roles:
+
+- `main.tex` / `main.pdf`: legacy hand-authored source/build artifact (authoritative editorial source, not the canonical generated book).
+- `My_Chinese_dictionary.pdf`: legacy prebuilt artifact/reference.
+- `build/book.tex` / `build/book.pdf`: canonical generated book.
 
 The curated renderer also writes `reports/rhyme_section_headings.md` with the section-label evidence table.
 
