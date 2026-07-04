@@ -16,6 +16,10 @@ import open_review_pdf  # noqa: E402
 
 
 class OpenReviewPdfTests(unittest.TestCase):
+    def test_default_kind_is_integrated(self) -> None:
+        args = open_review_pdf.build_parser().parse_args([])
+        self.assertEqual(args.kind, "integrated")
+
     def test_resolve_review_pdf_paths_uses_build_outputs(self) -> None:
         curated_tex, curated_pdf = open_review_pdf.resolve_review_pdf_paths(ROOT, "curated")
         integrated_tex, integrated_pdf = open_review_pdf.resolve_review_pdf_paths(ROOT, "integrated")
@@ -60,6 +64,23 @@ class OpenReviewPdfTests(unittest.TestCase):
             cwd=ROOT,
             check=True,
         )
+
+    @patch("open_review_pdf.open_pdf")
+    @patch("open_review_pdf.review_pdf_is_stale", return_value=False)
+    def test_main_warns_when_curated_kind_is_requested(
+        self,
+        stale_mock: object,
+        open_mock: object,
+    ) -> None:
+        with patch.object(sys, "argv", ["open_review_pdf.py", "--kind", "curated"]):
+            with patch("builtins.print") as print_mock:
+                rc = open_review_pdf.main()
+        self.assertEqual(rc, 0)
+        print_mock.assert_any_call(
+            "WARNING: Opening curated sample PDF, not integrated dictionary PDF. "
+            "Use --kind integrated for the full integrated dictionary."
+        )
+        open_mock.assert_called_once()
 
 
 if __name__ == "__main__":

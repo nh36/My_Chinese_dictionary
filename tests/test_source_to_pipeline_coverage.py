@@ -22,6 +22,8 @@ class SourceToPipelineCoverageTests(unittest.TestCase):
         cls.section_01_report_path = ROOT / "reports/section_01_pipeline_status.md"
         cls.gsc_coverage_report_path = ROOT / "reports/gsc_series_coverage.md"
         cls.pdf_log_path = ROOT / "reports/schuessler_pdf_image_verification_log.md"
+        cls.integrated_tex_path = ROOT / "build/generated_integrated_dictionary.tex"
+        cls.integrated_pdf_verify_json_path = ROOT / "data/derived/integrated_pdf_order_verification.json"
         cls.overrides_path = ROOT / "data/source_verification/schuessler_series_sequence_overrides.json"
         cls.schuessler_pdf_path = (
             ROOT / "key references/Schuessler, Axel 2009/Schuessler 2009.pdf"
@@ -33,6 +35,8 @@ class SourceToPipelineCoverageTests(unittest.TestCase):
         cls.section_01_report_text = ""
         cls.gsc_coverage_report_text = ""
         cls.pdf_log_text = ""
+        cls.integrated_tex_text = ""
+        cls.integrated_pdf_verify_json: dict = {}
         cls.corrected_source_ids: set[str] = set()
 
         if cls.csv_path.exists():
@@ -48,6 +52,12 @@ class SourceToPipelineCoverageTests(unittest.TestCase):
             cls.gsc_coverage_report_text = cls.gsc_coverage_report_path.read_text(encoding="utf-8")
         if cls.pdf_log_path.exists():
             cls.pdf_log_text = cls.pdf_log_path.read_text(encoding="utf-8")
+        if cls.integrated_tex_path.exists():
+            cls.integrated_tex_text = cls.integrated_tex_path.read_text(encoding="utf-8")
+        if cls.integrated_pdf_verify_json_path.exists():
+            cls.integrated_pdf_verify_json = json.loads(
+                cls.integrated_pdf_verify_json_path.read_text(encoding="utf-8")
+            )
 
         if cls.schuessler_pdf_path.exists():
             headers = build_coverage_model.parse_schuessler_headers(
@@ -92,6 +102,9 @@ class SourceToPipelineCoverageTests(unittest.TestCase):
             "in_promote_default_ids",
             "in_render_default_ids",
             "rendered_in_generated_curated_tex",
+            "rendered_in_generated_integrated_tex",
+            "rendered_in_any_generated_tex",
+            "integrated_pdf_verified",
             "present_in_integrated_series_json",
             "integrated_render_mode",
             "current_pipeline_status",
@@ -167,6 +180,72 @@ class SourceToPipelineCoverageTests(unittest.TestCase):
         self.assertIn("`01-08`", self.section_01_report_text)
         for gsc_id in ("01-09", "01-20", "01-40", "01-41", "01-46", "01-47", "01-51"):
             self.assertIn(f"`{gsc_id}`", self.section_01_report_text)
+
+    def test_section_01_report_distinguishes_curated_and_integrated_render_fields(self) -> None:
+        if not self.section_01_report_text:
+            self.skipTest("section_01_pipeline_status.md not yet generated.")
+        self.assertIn("Curated TeX", self.section_01_report_text)
+        self.assertIn("Integrated TeX", self.section_01_report_text)
+        self.assertIn("Any generated TeX", self.section_01_report_text)
+        self.assertIn("Integrated PDF verified", self.section_01_report_text)
+
+    def test_section_01_hand_baseline_ids_are_rendered_in_integrated_tex(self) -> None:
+        if not self.rows:
+            self.skipTest("source_to_pipeline_coverage.csv not yet generated.")
+        by_id = {row["gsc_id"]: row for row in self.rows}
+        for gsc_id in ("01-02", "01-03", "01-04", "01-05", "01-06", "01-07"):
+            row = by_id.get(gsc_id)
+            self.assertIsNotNone(row, msg=f"{gsc_id} must be present in source-to-pipeline coverage.")
+            if row:
+                self.assertEqual(
+                    row.get("rendered_in_generated_integrated_tex"),
+                    "yes",
+                    msg=f"{gsc_id} should be rendered in generated integrated TeX.",
+                )
+                self.assertEqual(
+                    row.get("rendered_in_any_generated_tex"),
+                    "yes",
+                    msg=f"{gsc_id} should be marked rendered in any generated TeX.",
+                )
+
+    def test_integrated_tex_contains_section_01_hand_entries_before_01_09(self) -> None:
+        if not self.integrated_tex_text:
+            self.skipTest("build/generated_integrated_dictionary.tex not found.")
+        order = [
+            "01-01",
+            "01-02",
+            "01-03",
+            "01-04",
+            "01-05",
+            "01-06",
+            "01-07",
+            "01-09",
+        ]
+        positions = []
+        for gsc_id in order:
+            marker = rf"\paragraph{{\textoversetlarge{{{gsc_id}}}"
+            index = self.integrated_tex_text.find(marker)
+            self.assertNotEqual(index, -1, msg=f"Missing {gsc_id} in integrated TeX.")
+            positions.append(index)
+        self.assertEqual(
+            positions,
+            sorted(positions),
+            msg="Integrated TeX should list section 01 hand entries in expected order before 01-09.",
+        )
+
+    def test_integrated_pdf_verification_accounts_for_section_01_hand_entries(self) -> None:
+        if not self.integrated_pdf_verify_json:
+            self.skipTest("integrated_pdf_order_verification.json not generated.")
+        visible_ids = set(self.integrated_pdf_verify_json.get("pdf_visible_ids", []))
+        required = {"01-01", "01-02", "01-03", "01-04", "01-05", "01-06", "01-07", "01-09"}
+        missing = sorted(required - visible_ids)
+        self.assertFalse(
+            missing,
+            msg=(
+                "Integrated PDF verification should account for section 01 hand entries. "
+                f"Missing from extraction: {missing}"
+            ),
+        )
 
     def test_gsc_coverage_report_uses_corrected_inventory_total(self) -> None:
         if not self.gsc_coverage_report_text:

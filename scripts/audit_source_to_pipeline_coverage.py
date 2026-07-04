@@ -34,7 +34,9 @@ DEFAULT_EARLIER_PILOT_TEX = "key references/My_Chinese_dictionary/main.tex"
 DEFAULT_SERIES_PACKETS_DIR = "data/series_packets"
 DEFAULT_CURATION_DIR = "data/entries/curation"
 DEFAULT_GENERATED_CURATED_TEX = "build/generated_curated_series_sample.tex"
+DEFAULT_GENERATED_INTEGRATED_TEX = "build/generated_integrated_dictionary.tex"
 DEFAULT_INTEGRATED_SERIES_DIR = "data/entries/integrated_series"
+DEFAULT_INTEGRATED_PDF_VERIFICATION_JSON = "data/derived/integrated_pdf_order_verification.json"
 DEFAULT_JSON_OUT = "data/derived/source_to_pipeline_coverage.json"
 DEFAULT_CSV_OUT = "data/derived/source_to_pipeline_coverage.csv"
 DEFAULT_REPORT_OUT = "reports/source_to_pipeline_coverage.md"
@@ -51,6 +53,8 @@ BOOL_COLUMNS = (
     "in_promote_default_ids",
     "in_render_default_ids",
     "rendered_in_generated_curated_tex",
+    "rendered_in_generated_integrated_tex",
+    "rendered_in_any_generated_tex",
     "present_in_integrated_series_json",
 )
 
@@ -101,7 +105,9 @@ def collect_generated_tex_ids(path: Path) -> set[str]:
     if not path.exists():
         return set()
     text = path.read_text(encoding="utf-8", errors="replace")
-    return set(re.findall(r"\\gsctarget\{(\d{2}-\d{2})\}", text))
+    ids = set(re.findall(r"\\gsctarget\{(\d{2}-\d{2})\}", text))
+    ids.update(re.findall(r"\\paragraph\{\\textoversetlarge\{(\d{2}-\d{2})\}", text))
+    return ids
 
 
 def collect_render_default_ids() -> set[str]:
@@ -138,6 +144,29 @@ def collect_integrated_records(integrated_dir: Path) -> dict[str, dict[str, Any]
             continue
         records[gsc_id] = payload
     return records
+
+
+def load_integrated_pdf_visibility(
+    verification_json_path: Path,
+) -> tuple[set[str], set[str], bool]:
+    if not verification_json_path.exists():
+        return set(), set(), False
+    try:
+        payload = json.loads(verification_json_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return set(), set(), False
+
+    visible = {
+        str(gsc_id)
+        for gsc_id in payload.get("pdf_visible_ids", [])
+        if re.fullmatch(r"\d{2}-\d{2}", str(gsc_id))
+    }
+    missing = {
+        str(gsc_id)
+        for gsc_id in payload.get("tex_ids_missing_from_pdf_extraction", [])
+        if re.fullmatch(r"\d{2}-\d{2}", str(gsc_id))
+    }
+    return visible, missing, True
 
 
 def collect_verification_methods(overrides: dict[str, Any]) -> dict[str, str]:
@@ -187,7 +216,7 @@ def classify_pipeline_status(
     in_curation: bool,
     in_promote_default: bool,
     in_render_default: bool,
-    rendered: bool,
+    rendered_any: bool,
     in_integrated: bool,
     integrated_render_mode: str,
 ) -> str:
@@ -200,19 +229,19 @@ def classify_pipeline_status(
             return "generated_missing_series"
         return "stale_or_inconsistent_report_state"
 
-    if is_cross_reference_only and not rendered and not in_curation and not in_main and not in_pilot:
+    if is_cross_reference_only and not rendered_any and not in_curation and not in_main and not in_pilot:
         return "cross_reference_only_unrendered"
 
-    if (not has_k_reference) and not rendered and not in_curation and not in_main and not in_pilot:
+    if (not has_k_reference) and not rendered_any and not in_curation and not in_main and not in_pilot:
         return "no_k_source_id_unrendered"
 
     if in_packet and not in_curation:
         return "packet_exists_not_curated"
 
-    if in_curation and not rendered:
+    if in_curation and not rendered_any:
         return "curation_exists_not_rendered"
 
-    if in_curation and rendered:
+    if in_curation and rendered_any:
         if in_render_default or in_promote_default:
             return "stale_or_inconsistent_report_state"
         return "generated_candidate_rendered"
@@ -232,7 +261,7 @@ def determine_proposed_action(
     in_main: bool,
     in_pilot: bool,
     in_curation: bool,
-    rendered: bool,
+    rendered_any: bool,
 ) -> str:
     if status == "cross_reference_only_unrendered":
         return "Keep as source cross-reference unless editorial policy chooses an explicit reference stub."
@@ -256,7 +285,7 @@ def determine_proposed_action(
         return "Pipeline artifacts are inconsistent; regenerate integrated series and refresh reports."
     if status == "source_only_needs_triage":
         return "Source ID is not yet fully represented in pipeline artifacts; triage manually."
-    if in_main or in_pilot or in_curation or rendered:
+    if in_main or in_pilot or in_curation or rendered_any:
         return "Review representation path and ensure integrated status is explicit."
     return "Triage this source-only ID."
 
@@ -292,7 +321,10 @@ def build_rows(
     curation_ids: set[str],
     promote_default_ids: set[str],
     render_default_ids: set[str],
-    generated_tex_ids: set[str],
+    generated_curated_tex_ids: set[str],
+    generated_integrated_tex_ids: set[str],
+    integrated_pdf_visible_ids: set[str],
+    integrated_pdf_available: bool,
     integrated_records: dict[str, dict[str, Any]],
 ) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
@@ -310,10 +342,20 @@ def build_rows(
         in_curation = gsc_id in curation_ids
         in_promote_default = gsc_id in promote_default_ids
         in_render_default = gsc_id in render_default_ids
-        rendered = gsc_id in generated_tex_ids
+        rendered_curated = gsc_id in generated_curated_tex_ids
+        rendered_integrated = gsc_id in generated_integrated_tex_ids
+        rendered_any = rendered_curated or rendered_integrated
         in_integrated = integrated_record is not None
         is_cross_reference_only = bool(header.get("is_cross_reference_only"))
         has_k_reference = bool(header.get("has_k_reference"))
+        if not integrated_pdf_available:
+            integrated_pdf_verified = "unknown"
+        elif not rendered_integrated:
+            integrated_pdf_verified = "n/a"
+        elif gsc_id in integrated_pdf_visible_ids:
+            integrated_pdf_verified = "yes"
+        else:
+            integrated_pdf_verified = "no"
 
         verification_method = determine_verification_method(
             header,
@@ -333,7 +375,7 @@ def build_rows(
             in_curation=in_curation,
             in_promote_default=in_promote_default,
             in_render_default=in_render_default,
-            rendered=rendered,
+            rendered_any=rendered_any,
             in_integrated=in_integrated,
             integrated_render_mode=integrated_mode,
         )
@@ -342,7 +384,7 @@ def build_rows(
             in_main=in_main,
             in_pilot=in_pilot,
             in_curation=in_curation,
-            rendered=rendered,
+            rendered_any=rendered_any,
         )
 
         rows.append(
@@ -362,7 +404,10 @@ def build_rows(
                 "curation_json_present": bool_text(in_curation),
                 "in_promote_default_ids": bool_text(in_promote_default),
                 "in_render_default_ids": bool_text(in_render_default),
-                "rendered_in_generated_curated_tex": bool_text(rendered),
+                "rendered_in_generated_curated_tex": bool_text(rendered_curated),
+                "rendered_in_generated_integrated_tex": bool_text(rendered_integrated),
+                "rendered_in_any_generated_tex": bool_text(rendered_any),
+                "integrated_pdf_verified": integrated_pdf_verified,
                 "present_in_integrated_series_json": bool_text(in_integrated),
                 "integrated_render_mode": integrated_mode,
                 "current_pipeline_status": status,
@@ -377,15 +422,30 @@ def render_main_report(rows: list[dict[str, Any]]) -> str:
     total = len(rows)
     status_counts = Counter(row["current_pipeline_status"] for row in rows)
     section_counts: dict[int, dict[str, int]] = defaultdict(
-        lambda: {"source": 0, "integrated": 0, "rendered": 0, "main": 0, "curation": 0}
+        lambda: {
+            "source": 0,
+            "integrated_model": 0,
+            "curated_tex": 0,
+            "integrated_tex": 0,
+            "any_generated_tex": 0,
+            "integrated_pdf_verified_yes": 0,
+            "main": 0,
+            "curation": 0,
+        }
     )
     for row in rows:
         section = int(row["rhyme_section"])
         section_counts[section]["source"] += 1
         if row["present_in_integrated_series_json"] == "yes":
-            section_counts[section]["integrated"] += 1
+            section_counts[section]["integrated_model"] += 1
         if row["rendered_in_generated_curated_tex"] == "yes":
-            section_counts[section]["rendered"] += 1
+            section_counts[section]["curated_tex"] += 1
+        if row["rendered_in_generated_integrated_tex"] == "yes":
+            section_counts[section]["integrated_tex"] += 1
+        if row["rendered_in_any_generated_tex"] == "yes":
+            section_counts[section]["any_generated_tex"] += 1
+        if row["integrated_pdf_verified"] == "yes":
+            section_counts[section]["integrated_pdf_verified_yes"] += 1
         if row["present_in_current_main_tex"] == "yes":
             section_counts[section]["main"] += 1
         if row["curation_json_present"] == "yes":
@@ -406,7 +466,7 @@ def render_main_report(rows: list[dict[str, Any]]) -> str:
     rendered_not_integrated = [
         row
         for row in rows
-        if row["rendered_in_generated_curated_tex"] == "yes"
+        if row["rendered_in_any_generated_tex"] == "yes"
         and row["present_in_integrated_series_json"] == "no"
     ]
     cross_reference_unrendered = [
@@ -416,9 +476,14 @@ def render_main_report(rows: list[dict[str, Any]]) -> str:
         row
         for row in rows
         if row["has_k_reference"] == "no"
-        and row["rendered_in_generated_curated_tex"] == "no"
+        and row["rendered_in_any_generated_tex"] == "no"
         and row["present_in_current_main_tex"] == "no"
         and row["present_in_earlier_pilot_tex"] == "no"
+    ]
+    integrated_tex_missing_from_pdf = [
+        row
+        for row in rows
+        if row["rendered_in_generated_integrated_tex"] == "yes" and row["integrated_pdf_verified"] == "no"
     ]
 
     lines: list[str] = []
@@ -434,6 +499,9 @@ def render_main_report(rows: list[dict[str, Any]]) -> str:
             f"- Total corrected Schuessler source IDs: {total}",
             f"- IDs absent from integrated model: {len(absent_integrated)}",
             f"- IDs rendered in generated curated TeX: {sum(1 for r in rows if r['rendered_in_generated_curated_tex'] == 'yes')}",
+            f"- IDs rendered in generated integrated TeX: {sum(1 for r in rows if r['rendered_in_generated_integrated_tex'] == 'yes')}",
+            f"- IDs rendered in any generated TeX: {sum(1 for r in rows if r['rendered_in_any_generated_tex'] == 'yes')}",
+            f"- IDs integrated-PDF-verified by extraction: {sum(1 for r in rows if r['integrated_pdf_verified'] == 'yes')}",
             f"- IDs represented in current `main.tex`: {sum(1 for r in rows if r['present_in_current_main_tex'] == 'yes')}",
             "",
             "### Done-criteria framing",
@@ -459,14 +527,16 @@ def render_main_report(rows: list[dict[str, Any]]) -> str:
         [
             "## Count by rhyme section",
             "",
-            "| Section | Corrected source IDs | In integrated model | Rendered in generated TeX | In current `main.tex` | In curation JSON |",
-            "| ---: | ---: | ---: | ---: | ---: | ---: |",
+            "| Section | Corrected source IDs | In integrated model | Curated TeX | Integrated TeX | Any generated TeX | Integrated PDF verified | In current `main.tex` | In curation JSON |",
+            "| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
         ]
     )
     for section in sorted(section_counts):
         stats = section_counts[section]
         lines.append(
-            f"| {section:02d} | {stats['source']} | {stats['integrated']} | {stats['rendered']} | {stats['main']} | {stats['curation']} |"
+            f"| {section:02d} | {stats['source']} | {stats['integrated_model']} | {stats['curated_tex']} | "
+            f"{stats['integrated_tex']} | {stats['any_generated_tex']} | {stats['integrated_pdf_verified_yes']} | "
+            f"{stats['main']} | {stats['curation']} |"
         )
     lines.append("")
 
@@ -474,15 +544,17 @@ def render_main_report(rows: list[dict[str, Any]]) -> str:
         [
             "## Section 01 detailed table",
             "",
-            "| GSC ID | K tokens | Source page | Cross-ref only | Main | Pilot | Curation | Rendered | Integrated mode | Pipeline status |",
-            "| --- | --- | ---: | --- | --- | --- | --- | --- | --- | --- |",
+            "| GSC ID | K tokens | Source page | Cross-ref only | Main | Pilot | Curation | Curated TeX | Integrated TeX | Any generated TeX | Integrated PDF verified | Integrated mode | Pipeline status |",
+            "| --- | --- | ---: | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
         ]
     )
     for row in section_01_rows:
         lines.append(
             f"| `{row['gsc_id']}` | `{row['k_tokens'] or '—'}` | {row['source_page_number']} | {row['is_cross_reference_only']} | "
             f"{row['present_in_current_main_tex']} | {row['present_in_earlier_pilot_tex']} | {row['curation_json_present']} | "
-            f"{row['rendered_in_generated_curated_tex']} | `{row['integrated_render_mode'] or '—'}` | `{row['current_pipeline_status']}` |"
+            f"{row['rendered_in_generated_curated_tex']} | {row['rendered_in_generated_integrated_tex']} | "
+            f"{row['rendered_in_any_generated_tex']} | {row['integrated_pdf_verified']} | "
+            f"`{row['integrated_render_mode'] or '—'}` | `{row['current_pipeline_status']}` |"
         )
     lines.append("")
 
@@ -512,6 +584,10 @@ def render_main_report(rows: list[dict[str, Any]]) -> str:
         row_id_list(rendered_not_integrated),
     )
     add_grouped_ids_section(
+        f"## IDs in integrated TeX missing from integrated PDF extraction ({len(integrated_tex_missing_from_pdf)})",
+        row_id_list(integrated_tex_missing_from_pdf),
+    )
+    add_grouped_ids_section(
         f"## Cross-reference-only IDs intentionally unrendered ({len(cross_reference_unrendered)})",
         row_id_list(cross_reference_unrendered),
     )
@@ -524,13 +600,15 @@ def render_main_report(rows: list[dict[str, Any]]) -> str:
         [
             "## Full per-ID status index",
             "",
-            "| GSC ID | Source page | Verification method | Pipeline status | Integrated mode |",
-            "| --- | ---: | --- | --- | --- |",
+            "| GSC ID | Source page | Verification method | Curated TeX | Integrated TeX | Any generated TeX | Integrated PDF verified | Pipeline status | Integrated mode |",
+            "| --- | ---: | --- | --- | --- | --- | --- | --- | --- |",
         ]
     )
     for row in rows:
         lines.append(
             f"| `{row['gsc_id']}` | {row['source_page_number']} | `{row['verification_method']}` | "
+            f"{row['rendered_in_generated_curated_tex']} | {row['rendered_in_generated_integrated_tex']} | "
+            f"{row['rendered_in_any_generated_tex']} | {row['integrated_pdf_verified']} | "
             f"`{row['current_pipeline_status']}` | `{row['integrated_render_mode'] or '—'}` |"
         )
     lines.append("")
@@ -571,20 +649,19 @@ def render_section_01_report(rows: list[dict[str, Any]]) -> str:
         [
             "## Per-ID table",
             "",
-            "| Source ID | K tokens | Source page | Main status | Pilot status | Curation status | Generated/render status | Integrated render mode | Proposed action |",
-            "| --- | --- | ---: | --- | --- | --- | --- | --- | --- |",
+            "| Source ID | K tokens | Source page | Main status | Pilot status | Curation status | Curated TeX | Integrated TeX | Any generated TeX | Integrated PDF verified | Integrated render mode | Proposed action |",
+            "| --- | --- | ---: | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
         ]
     )
     for row in section_rows:
         main_status = "present" if row["present_in_current_main_tex"] == "yes" else "absent"
         pilot_status = "present" if row["present_in_earlier_pilot_tex"] == "yes" else "absent"
         curation_status = "present" if row["curation_json_present"] == "yes" else "absent"
-        generated_status = "rendered" if row["rendered_in_generated_curated_tex"] == "yes" else "not-rendered"
-        if row["is_cross_reference_only"] == "yes":
-            generated_status = generated_status + " (cross-reference-only source)"
         lines.append(
             f"| `{row['gsc_id']}` | `{row['k_tokens'] or '—'}` | {row['source_page_number']} | {main_status} | {pilot_status} | "
-            f"{curation_status} | {generated_status} | `{row['integrated_render_mode'] or '—'}` / `{row['current_pipeline_status']}` | {row['proposed_action']} |"
+            f"{curation_status} | {row['rendered_in_generated_curated_tex']} | {row['rendered_in_generated_integrated_tex']} | "
+            f"{row['rendered_in_any_generated_tex']} | {row['integrated_pdf_verified']} | "
+            f"`{row['integrated_render_mode'] or '—'}` / `{row['current_pipeline_status']}` | {row['proposed_action']} |"
         )
     lines.append("")
 
@@ -595,7 +672,7 @@ def render_section_01_report(rows: list[dict[str, Any]]) -> str:
             "",
             f"- `01-08`: `{highlighted.get('01-08', {}).get('current_pipeline_status', 'missing')}` — cross-reference-only source ID; editorial decision needed on keeping it unrendered versus adding a reference stub.",
             f"- `01-09`, `01-20`, `01-40`, `01-41`, `01-46`, `01-47`, `01-51`: currently represented as generated candidates because they are absent from hand/pilot `main.tex` but present in curation/render artifacts.",
-            "- `01-02` through `01-07` are hand-authored baselines (`hand_only`) and should be reviewed for whether curation-JSON parity is required by project policy.",
+            "- `01-02` through `01-07` are hand-authored baselines (`hand_only`) and render in the integrated dictionary even though they do not appear in the curated sample.",
             "",
             "---",
             "Generated by `scripts/audit_source_to_pipeline_coverage.py`.",
@@ -622,7 +699,12 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--series-packets-dir", default=DEFAULT_SERIES_PACKETS_DIR)
     parser.add_argument("--curation-dir", default=DEFAULT_CURATION_DIR)
     parser.add_argument("--generated-curated-tex", default=DEFAULT_GENERATED_CURATED_TEX)
+    parser.add_argument("--generated-integrated-tex", default=DEFAULT_GENERATED_INTEGRATED_TEX)
     parser.add_argument("--integrated-series-dir", default=DEFAULT_INTEGRATED_SERIES_DIR)
+    parser.add_argument(
+        "--integrated-pdf-verification-json",
+        default=DEFAULT_INTEGRATED_PDF_VERIFICATION_JSON,
+    )
     parser.add_argument("--json-out", default=DEFAULT_JSON_OUT)
     parser.add_argument("--csv-out", default=DEFAULT_CSV_OUT)
     parser.add_argument("--report-out", default=DEFAULT_REPORT_OUT)
@@ -653,7 +735,11 @@ def main() -> int:
     curation_ids = collect_file_stem_ids(Path(args.curation_dir))
     promote_default_ids = collect_promote_default_ids()
     render_default_ids = collect_render_default_ids()
-    generated_tex_ids = collect_generated_tex_ids(Path(args.generated_curated_tex))
+    generated_curated_tex_ids = collect_generated_tex_ids(Path(args.generated_curated_tex))
+    generated_integrated_tex_ids = collect_generated_tex_ids(Path(args.generated_integrated_tex))
+    integrated_pdf_visible_ids, integrated_pdf_missing_ids, integrated_pdf_available = (
+        load_integrated_pdf_visibility(Path(args.integrated_pdf_verification_json))
+    )
     integrated_records = collect_integrated_records(Path(args.integrated_series_dir))
 
     rows = build_rows(
@@ -665,7 +751,10 @@ def main() -> int:
         curation_ids,
         promote_default_ids,
         render_default_ids,
-        generated_tex_ids,
+        generated_curated_tex_ids,
+        generated_integrated_tex_ids,
+        integrated_pdf_visible_ids,
+        integrated_pdf_available,
         integrated_records,
     )
     if not rows:
@@ -682,9 +771,21 @@ def main() -> int:
         "absent_from_integrated_count": sum(
             1 for row in rows if row["present_in_integrated_series_json"] == "no"
         ),
-        "rendered_count": sum(
+        "rendered_curated_tex_count": sum(
             1 for row in rows if row["rendered_in_generated_curated_tex"] == "yes"
         ),
+        "rendered_integrated_tex_count": sum(
+            1 for row in rows if row["rendered_in_generated_integrated_tex"] == "yes"
+        ),
+        "rendered_any_generated_tex_count": sum(
+            1 for row in rows if row["rendered_in_any_generated_tex"] == "yes"
+        ),
+        "integrated_pdf_verification_available": integrated_pdf_available,
+        "integrated_pdf_verified_count": sum(
+            1 for row in rows if row["integrated_pdf_verified"] == "yes"
+        ),
+        "integrated_pdf_missing_count": len(integrated_pdf_missing_ids),
+        "integrated_pdf_missing_ids": sort_gsc_ids(integrated_pdf_missing_ids),
     }
 
     csv_path = Path(args.csv_out)

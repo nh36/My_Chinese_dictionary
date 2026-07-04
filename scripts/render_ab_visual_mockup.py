@@ -8,8 +8,8 @@ DEFAULT_SOURCE_PATH = "main.tex"
 DEFAULT_OUTPUT_PATH = "build/ab_visual_mockup.tex"
 DEFAULT_VARIANT = "overlay-balanced"
 BODY_SNIPPETS = [
-    ("18-01", 385, 450),
-    ("01-67", 3036, 3152),
+    ("18-01", 455, 560),
+    ("01-67", 3105, 3190),
 ]
 
 VARIANT_MACROS = {

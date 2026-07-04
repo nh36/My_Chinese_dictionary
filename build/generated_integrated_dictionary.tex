@@ -1,6 +1,6 @@
 \clubpenalty100000000
 \widowpenalty100000000
-\documentclass[xetex, svgnames, 12pt]{scrartcl}
+\documentclass[twoside, xetex, svgnames, 12pt]{scrartcl}
 
 \usepackage{xeCJK}
 \setCJKmainfont{BabelStone Han}
@@ -90,7 +90,7 @@
 \cfoot{\pagemark}
 \ofoot{}
 
-\bibliography{asia}
+\addbibresource{asia.bib}
 \usepackage{setspace}
 \usepackage{tabularx}
 \usepackage{adjustbox}
@@ -178,8 +178,19 @@
   \usebox{\pilotentrybox}\par
 }
 \makeatother
-
-\section*{Integrated semantic components}
+% Baxter--Sagart grouping note: ragged-right, footnotesize, with vertical padding.
+\newcommand{\baxtersagartnote}[1]{%
+  \par\smallskip
+  \begingroup
+  \footnotesize\raggedright
+  \emergencystretch=2em
+  \noindent#1\par
+  \endgroup
+  \smallskip
+}
+% GSC entry hyperlink targets and links.
+\newcommand{\gsctarget}[1]{\hypertarget{gsc-#1}{}}
+\newcommand{\gsclink}[1]{\hyperlink{gsc-#1}{#1}}
 
 \begin{multicols*}{2}
 \raggedcolumns
@@ -414,6 +425,105 @@
 \item 士 \textbf{vir}
 \item 力 \textbf{virt} virt(us)
 \item 面 \textbf{vult} vult(us)
+\item 㗊 \textbf{clam} clam(or)
+\item 㢟 \textbf{extens} extens(us)
+\item 㱃 \textbf{bib} bib(it)
+\item 丂 \textbf{halit} halit(us)
+\item 丌 \textbf{pedest} pedest(al)
+\item 丵 \textbf{caesp} caesp(es)
+\item 凡 \textbf{lanx}
+\item 䀠 \textbf{binoc} binoc(ulus)
+\item 䇂 \textbf{falx}
+\item 厶 \textbf{priv} priv(atus)
+\item 匕 \textbf{cyath} cyath(us)
+\item 兔 \textbf{lepus}
+\item 二 \textbf{duo}
+\item 十 \textbf{iung} iung(o)
+\item 𠨍 \textbf{coram}
+\item 𠩺 \textbf{fiss} fiss(ura)
+\item 𭚧 \textbf{emiss} emiss(io)
+\item 覀 \textbf{velam} velam(en)
+\item 豈 \textbf{perc} perc(ussio)
+\item 告 \textbf{nunt} nunt(io)
+\item 囧 \textbf{fenestr} fenestr(a)
+\item 壺 \textbf{urn} urn(a)
+\item 几 \textbf{sell} sell(a)
+\item 勻 \textbf{aequ} aequ(us)
+\item 北 \textbf{dors} dors(um)
+\item 卪 \textbf{nod} nod(us)
+\item 危 \textbf{peril} peril(um)
+\item 冖 \textbf{velum}
+\item 向 \textbf{echo}
+\item 文 \textbf{script} script(um)
+\item 彣 \textbf{vari} vari(us)
+\item 昱 \textbf{luc} luc(em)
+\item 旦 \textbf{auror} auror(a)
+\item 夕 \textbf{nox}
+\item 朩 \textbf{lign} lign(um)
+\item 谷 \textbf{vall} vall(is)
+\item 皀 \textbf{cib} cib(us)
+\item 香 \textbf{fragr} fragr(ans)
+\item 正 \textbf{rect} rect(us)
+\item 比 \textbf{comp} comp(ar)
+\item 瓜 \textbf{cucur} cucur(bita)
+\item 柬 \textbf{leg} leg(o)
+\item 殸 \textbf{cymb} cymb(alum)
+\item 爿 \textbf{lect} lect(us)
+\item 異 \textbf{divers} divers(us)
+\item 盾 \textbf{scut} scut(um)
+\item 習 \textbf{exerc} exerc(itium)
+\item 舁 \textbf{elev} elev(are)
+\item 色 \textbf{color}
+\item 生 \textbf{nasc} nasc(i)
+\item 臼 \textbf{mortar} mortar(ium)
+\item 閃 \textbf{fulg} fulg(or)
+\item 華 \textbf{flor}
+\item 雈 \textbf{strix}
+\item 麥 \textbf{trit} trit(icum)
+\item 麻 \textbf{cann} cann(abis)
+\item 㕣 \textbf{palud} palud(is)
+\item 㣇 \textbf{fasc} fasc(is)
+\item 丷 \textbf{furc} furc(a)
+\item 丿 \textbf{obliq} obliq(uus)
+\item 乚 \textbf{unc} unc(us)
+\item 乙 \textbf{uncin} uncin(us)
+\item 倠 \textbf{avis}
+\item 儿 \textbf{crur} crur(a)
+\item 共 \textbf{commun} commun(is)
+\item 卂 \textbf{celer} celer(is)
+\item 吅 \textbf{bivoc} bivoc(is)
+\item 呂 \textbf{spina}
+\item 喦 \textbf{sax} sax(um)
+\item 夸 \textbf{glor} glor(ia)
+\item 委 \textbf{genuf} genuf(lectere)
+\item 室 \textbf{cella}
+\item 尋 \textbf{brach} brach(ium)
+\item 尺 \textbf{regul} regul(a)
+\item 巜 \textbf{riv} riv(us)
+\item 弋 \textbf{clav} clav(us)
+\item 引 \textbf{tract} tract(us)
+\item 恣 \textbf{cupi} cupi(dus)
+\item 是 \textbf{ver} ver(us)
+\item 桀 \textbf{hero} heros
+\item 皃 \textbf{spec} spec(ies)
+\item 縣 \textbf{susp} susp(ensus)
+\item 臥 \textbf{procumb} procumb(ere)
+\item 至 \textbf{adven} adven(ire)
+\item 蜀 \textbf{bombyx}
+\item 豐 \textbf{abund} abund(ans)
+\item 重 \textbf{grav} grav(is)
+\item 镸 \textbf{long} long(us)
+\item 龴 \textbf{curv} curv(us)
+\item 𠂇 \textbf{laev} laev(us)
+\item 𠌵 \textbf{anser}
+\item 𠚕 \textbf{odont} odont(us)
+\item 𠬜 \textbf{preh} preh(endere)
+\item 𠬪 \textbf{carp} carp(ere)
+\item 𬅟 \textbf{desid} desid(erium)
+\item 㚣 \textbf{mulier} mulier(es)
+\item 丶 \textbf{punct} punct(um)
+\item 叹 \textbf{suspir} suspir(are)
+\item 吂 \textbf{vict} vict(or)
 \end{itemize}
 \end{spacing}
 \end{multicols*}
@@ -424,6 +534,7 @@
 \raggedcolumns
 \begin{spacing}{0.7}
 \pilotentry{%
+\gsctarget{01-01}
 \paragraph{\textoversetlarge{01-01}{\huge{古}}}
 %古	%gu3
 {\large{ka}},
@@ -630,8 +741,9 @@
 }
 
 \pilotentry{%
+\gsctarget{01-09}
 \paragraph{\textoversetlarge{01-09}{\huge{豦}}}
-{\large{r\textoverset{b}{a}}},
+{\large{k\textoverset{b}{a}}},
 \textit{giə};	%0803a
 \textit{giəH};
 醵	%ju4
@@ -793,6 +905,7 @@
 }
 
 \pilotentry{%
+\gsctarget{01-18}
 \paragraph{\textoversetlarge{01-18}{\huge{處}}}
 %處	%chu4
 \textit{chiəH},	%tsyhoH	0085a
@@ -803,6 +916,7 @@
 }
 
 \pilotentry{%
+\gsctarget{01-19}
 \paragraph{\textoversetlarge{01-19}{\huge{巨}}}
 {\large{k\textoverset{b}{a}}},
 %巨	%ju4
@@ -851,6 +965,7 @@ I do not see how ka and kua can mix in one XS series.
 }
 
 \pilotentry{%
+\gsctarget{01-20}
 \paragraph{\textoversetlarge{01-20}{\huge{䀠}}}
 {\large{ku\textoverset{b}{a}k}},
 \textit{kiuH};	%0096a
@@ -1278,6 +1393,7 @@ I do not see how ka and kua can mix in one XS series.
 }
 
 \pilotentry{%
+\gsctarget{01-38}
 \paragraph{\textoversetlarge{01-38}{\huge{者}}}
 %者	%zhe3
 {\large{ta}},
@@ -1417,18 +1533,21 @@ I do not see how ka and kua can mix in one XS series.
 }
 
 \pilotentry{%
+\gsctarget{01-40}
 \paragraph{\textoversetlarge{01-40}{\huge{樗}}}
 {\large{kua}},
 \textit{ṭhiə};	%1242b
 }
 
 \pilotentry{%
+\gsctarget{01-41}
 \paragraph{\textoversetlarge{01-41}{\huge{杵}}}
 {\large{qa₂}},
 \textit{chiəX};	%0086a
 }
 
 \pilotentry{%
+\gsctarget{01-42}
 \paragraph{\textoversetlarge{01-42}{\huge{余}}}
 {\large{la}},
  %yu2
@@ -1505,6 +1624,7 @@ I do not see how ka and kua can mix in one XS series.
 }
 
 \pilotentry{%
+\gsctarget{01-43}
 \paragraph{\textoversetlarge{01-43}{\huge{予}}}
 {\large{la}},
 %予	%yu2
@@ -1609,8 +1729,9 @@ I find this a hard one, because I do not see how we can decide between l- or q-,
 }
 
 \pilotentry{%
+\gsctarget{01-46}
 \paragraph{\textoversetlarge{01-46}{\huge{兔}}}
-{\large{l\textoverset{a}{a}₂}},
+{\large{l\textoverset{a}{a}}},
 \textit{thuH};	%0063a
 菟	%tu2
 {\large{\textsuperscript{herb˸}l\textoverset{a}{a}₂}},
@@ -1618,6 +1739,7 @@ I find this a hard one, because I do not see how we can decide between l- or q-,
 }
 
 \pilotentry{%
+\gsctarget{01-47}
 \paragraph{\textoversetlarge{01-47}{\huge{邪}}}
 {\large{qa₃}},
 \textit{yae};	%0047a
@@ -1656,6 +1778,7 @@ I find this a hard one, because I do not see how we can decide between l- or q-,
 }
 
 \pilotentry{%
+\gsctarget{01-51}
 \paragraph{\textoversetlarge{01-51}{\huge{𧆨}}}
 {\large{ra}},
 \textit{lu};	%0069a
@@ -1865,6 +1988,7 @@ I find this a hard one, because I do not see how we can decide between l- or q-,
 }
 
 \pilotentry{%
+\gsctarget{01-57}
 \paragraph{\textoversetlarge{01-57}{\huge{且}}}
 {\large{tsa}},
 \textit{tshiaeX},
@@ -2020,6 +2144,7 @@ not a XS character
 }
 
 \pilotentry{%
+\gsctarget{01-62}
 \paragraph{\textoversetlarge{01-62}{\huge{疋}}}
 {\large{sr\textoverset{b}{a}}},
 %疋	%shu1
@@ -2343,6 +2468,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-01}
 \paragraph{\textoversetlarge{02-01}{\huge{各}}}
 {\large{kak}},
 \textit{kak};	%0766a
@@ -2473,6 +2599,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-02}
 \paragraph{\textoversetlarge{02-02}{\huge{𧮫}}}
 {\large{ɡak}},
 \textit{giak};	%0776a
@@ -2507,6 +2634,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-03}
 \paragraph{\textoversetlarge{02-03}{\huge{𢧢}}}
 {\large{kak₂}},
 \textit{kiaek};	%0785a
@@ -2516,14 +2644,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-04}
 \paragraph{\textoversetlarge{02-04}{\huge{丮}}}
 {\large{kak₃}},
 \textit{kiaek};	%0786a
 }
 
 \pilotentry{%
+\gsctarget{02-05}
 \paragraph{\textoversetlarge{02-05}{\huge{𡭴}}}
-{\large{k\textoverset{b}{a}k₂}},
+{\large{k\textoverset{b}{a}k}},
 \textit{khiaek};	%0787a
 𡭽	%xi4
 {\large{k\textoverset{b}{a}k₂}},
@@ -2537,6 +2667,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-06}
 \paragraph{\textoversetlarge{02-06}{\huge{郭}}}
 {\large{ku\textoverset{a}{a}k}},
 \textit{kwak};	%0774a
@@ -2585,6 +2716,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-08}
 \paragraph{\textoversetlarge{02-08}{\huge{蒦}}}
 {\large{quak}},
 \textit{hweak};	%0784a
@@ -2622,14 +2754,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-09}
 \paragraph{\textoversetlarge{02-09}{\huge{壑}}}
 {\large{qak}},
 \textit{xak};	%0767a
 }
 
 \pilotentry{%
+\gsctarget{02-10}
 \paragraph{\textoversetlarge{02-10}{\huge{赫}}}
-{\large{q\textoverset{a}{a}k}},
+{\large{qhr\textoverset{a}{a}k}},
 \textit{xaek};	%0779a
 嚇	%xia4 / he4 / xià / hè
 {\large{\textsuperscript{or·}q\textoverset{a}{a}k}},
@@ -2638,12 +2772,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-11}
 \paragraph{\textoversetlarge{02-11}{\huge{覤}}}
 {\large{kak₄}},
 \textit{xiaek};	%0789a
 }
 
 \pilotentry{%
+\gsctarget{02-12}
 \paragraph{\textoversetlarge{02-12}{\huge{霍}}}
 {\large{qu\textoverset{a}{o}k}},
 \textit{xwak};	%0775a
@@ -2659,6 +2795,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-13}
 \paragraph{\textoversetlarge{02-13}{\huge{亞}}}
 {\large{ʔ\textoverset{a}{a}k}},
 \textit{qaeH};	%0805a
@@ -2677,6 +2814,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-14}
 \paragraph{\textoversetlarge{02-14}{\huge{屰}}}
 {\large{ṅak}},
 \textit{ṅiaek};	%0788a
@@ -2717,8 +2855,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-15}
 \paragraph{\textoversetlarge{02-15}{\huge{噩}}}
-{\large{ṅ\textoverset{a}{a}k₃}},
+{\large{ṅ\textoverset{a}{a}k}},
 \textit{ṅak};	%0768a
 蘁	%e4 / wu4
 {\large{\textsuperscript{herb˸}ṅ\textoverset{a}{a}k₃}},
@@ -2727,6 +2866,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-16}
 \paragraph{\textoversetlarge{02-16}{\huge{度}}}
 {\large{t\textoverset{a}{a}k}},
 \textit{dak};	%0801a
@@ -2740,8 +2880,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-17}
 \paragraph{\textoversetlarge{02-17}{\huge{石}}}
-{\large{tak₂}},
+{\large{tak}},
 \textit{jiek};	%0795a
 祏	%shi2
 {\large{\textsuperscript{spirit·}tak₂}},
@@ -2785,6 +2926,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-18}
 \paragraph{\textoversetlarge{02-18}{\huge{庶}}}
 {\large{t\textoverset{b}{a}k}},
 \textit{śiəH};	%0804a
@@ -2801,6 +2943,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-19}
 \paragraph{\textoversetlarge{02-19}{\huge{炙}}}
 {\large{tak₃}},
 \textit{ciaeH};	%0791a
@@ -2808,20 +2951,23 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-20}
 \paragraph{\textoversetlarge{02-20}{\huge{尺}}}
 {\large{tak₄}},
 \textit{chiek};	%0794a
 }
 
 \pilotentry{%
+\gsctarget{02-21}
 \paragraph{\textoversetlarge{02-21}{\huge{辵}}}
 {\large{tak₅}},
 \textit{ṭhiaek};	%1258b
 }
 
 \pilotentry{%
+\gsctarget{02-22}
 \paragraph{\textoversetlarge{02-22}{\huge{乇}}}
-{\large{t\textoverset{a}{a}k₃}},
+{\large{t\textoverset{a}{a}k}},
 \textit{ṭaek};	%0780a
 秅	%cha2 / chá
 {\large{\textsuperscript{gran·}t\textoverset{a}{a}k₃}},
@@ -2852,8 +2998,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-23}
 \paragraph{\textoversetlarge{02-23}{\huge{㡿}}}
-{\large{qak₂}},
+{\large{qak}},
 \textit{chiek};	%0792a
 厈	%chi4? / chì
 {\large{qak₂}},
@@ -2885,8 +3032,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-24}
 \paragraph{\textoversetlarge{02-24}{\huge{赤}}}
-{\large{q\textoverset{b}{a}k}},
+{\large{qh\textoverset{b}{a}k}},
 \textit{tshiek};	%0793a
 \textit{chiek};
 \begin{itemize}[noitemsep]
@@ -2901,6 +3049,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-25}
 \paragraph{\textoversetlarge{02-25}{\huge{睪}}}
 {\large{lak}},
 \textit{yiek};	%0790a
@@ -2963,6 +3112,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-26}
 \paragraph{\textoversetlarge{02-26}{\huge{射}}}
 {\large{l\textoverset{b}{a}k}},
 \textit{jiek};	%0807a
@@ -2981,8 +3131,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-27}
 \paragraph{\textoversetlarge{02-27}{\huge{亦}}}
-{\large{q\textoverset{b}{a}k₂}},
+{\large{q\textoverset{b}{a}k}},
 \textit{yiek};	%0800a
 奕	%yi4
 {\large{q\textoverset{b}{a}k₂\textsuperscript{˸magn}}},
@@ -3017,8 +3168,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-28}
 \paragraph{\textoversetlarge{02-28}{\huge{夕}}}
-{\large{r\textoverset{b}{a}k₂}},
+{\large{r\textoverset{b}{a}k}},
 \textit{ziek};	%0796a
 穸	%xi1
 {\large{\textsuperscript{cav˸}r\textoverset{b}{a}k₂}},
@@ -3026,8 +3178,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-29}
 \paragraph{\textoversetlarge{02-29}{\huge{席}}}
-{\large{t\textoverset{b}{a}k₂}},
+{\large{t\textoverset{b}{a}k}},
 \textit{ziek};	%0797a
 蓆	%xi2
 {\large{\textsuperscript{herb˸}t\textoverset{b}{a}k₂}},
@@ -3065,6 +3218,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-31}
 \paragraph{\textoversetlarge{02-31}{\huge{乍}}}
 {\large{ts\textoverset{a}{a}k}},
 \textit{dẓaeH};	%0806a
@@ -3115,6 +3269,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-32}
 \paragraph{\textoversetlarge{02-32}{\huge{昔}}}
 {\large{sak}},
 \textit{siek};	%0798a
@@ -3188,6 +3343,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-33}
 \paragraph{\textoversetlarge{02-33}{\huge{索}}}
 {\large{sak₂}},
 \textit{sak};	%0770a
@@ -3195,8 +3351,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-34}
 \paragraph{\textoversetlarge{02-34}{\huge{朔}}}
-{\large{ṅ\textoverset{a}{a}k₄}},
+{\large{ṅ\textoverset{a}{a}k}},
 \textit{ṣaewk};	%0769a
 愬	%su4 / sù
 {\large{ṅ\textoverset{a}{a}k₄\textsuperscript{˸cor}}},
@@ -3210,8 +3367,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-35}
 \paragraph{\textoversetlarge{02-35}{\huge{舄}}}
-{\large{q\textoverset{b}{a}k₃}},
+{\large{q\textoverset{b}{a}k}},
 \textit{siek};	%0799a
 潟	%xi4 / xì
 {\large{\textsuperscript{aq·}q\textoverset{b}{a}k₃}},
@@ -3228,12 +3386,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-36}
 \paragraph{\textoversetlarge{02-36}{\huge{亳}}}
 {\large{pak}},
 \textit{bak};	%0773a
 }
 
 \pilotentry{%
+\gsctarget{02-37}
 \paragraph{\textoversetlarge{02-37}{\huge{百}}}
 {\large{p\textoverset{a}{a}k}},
 \textit{paek};	%0781a
@@ -3246,8 +3406,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-38}
 \paragraph{\textoversetlarge{02-38}{\huge{白}}}
-{\large{p\textoverset{a}{a}k₂}},
+{\large{p\textoverset{a}{a}k}},
 \textit{baek};	%0782a
 帛	%bo2 / bó
 {\large{p\textoverset{a}{a}k₂\textsuperscript{˸lint}}},
@@ -3287,6 +3448,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-39}
 \paragraph{\textoversetlarge{02-39}{\huge{霸}}}
 {\large{pak₂}},
 \textit{paeH};	%0772b
@@ -3294,6 +3456,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{02-40}
 \paragraph{\textoversetlarge{02-40}{\huge{莫}}}
 {\large{m\textoverset{a}{a}k}},
 \textit{maek};	%0802a
@@ -3350,6 +3513,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-01}
 \paragraph{\textoversetlarge{03-01}{\huge{亢}}}
 {\large{ṅ\textoverset{a}{a}ṅ}},
 \textit{kaṅ};	%0698a
@@ -3385,6 +3549,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-02}
 \paragraph{\textoversetlarge{03-02}{\huge{岡}}}
 {\large{k\textoverset{a}{a}ṅ}},
 \textit{kaṅ};	%0697a
@@ -3404,6 +3569,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-03}
 \paragraph{\textoversetlarge{03-03}{\huge{畺}}}
 {\large{k\textoverset{b}{a}ṅ}},
 \textit{kiaṅ};	%0710a
@@ -3431,8 +3597,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-04}
 \paragraph{\textoversetlarge{03-04}{\huge{强}}}
-{\large{k\textoverset{b}{a}ṅ₃}},
+{\large{k\textoverset{b}{a}ṅ}},
 \textit{giaṅ};	%0713a
 \textit{giaṅX};
 襁	%jiang3
@@ -3451,12 +3618,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-05}
 \paragraph{\textoversetlarge{03-05}{\huge{姜}}}
 {\large{qaṅ}},
 \textit{kiaṅ};	%0711a
 }
 
 \pilotentry{%
+\gsctarget{03-06}
 \paragraph{\textoversetlarge{03-06}{\huge{羌}}}
 {\large{q\textoverset{b}{a}ṅ}},
 \textit{khiaṅ};	%0712a
@@ -3466,8 +3635,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-07}
 \paragraph{\textoversetlarge{03-07}{\huge{竟}}}
-{\large{k\textoverset{b}{a}ṅ₅}},
+{\large{k\textoverset{b}{a}ṅ}},
 \textit{kiaeṅH};	%0752a
 \textit{kiaeṅX};
 境	%jing3 / jǐng
@@ -3482,20 +3652,23 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-08}
 \paragraph{\textoversetlarge{03-08}{\huge{慶}}}
 {\large{kaṅ}},
 \textit{khiaeṅH};	%0753a
 }
 
 \pilotentry{%
+\gsctarget{03-09}
 \paragraph{\textoversetlarge{03-09}{\huge{競}}}
 {\large{kaṅ₂}},
 \textit{giaeṅH};	%0754a
 }
 
 \pilotentry{%
+\gsctarget{03-10}
 \paragraph{\textoversetlarge{03-10}{\huge{京}}}
-{\large{k\textoverset{b}{a}ṅ₆}},
+{\large{k\textoverset{b}{a}ṅ}},
 \textit{kiaeṅ};	%0755a
 勍	%qing2
 {\large{k\textoverset{b}{a}ṅ₆\textsuperscript{·virt}}},
@@ -3534,8 +3707,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-11}
 \paragraph{\textoversetlarge{03-11}{\huge{更}}}
-{\large{kaṅ₃}},
+{\large{kraṅ}},
 \textit{kaeṅ};	%0745a
 \textit{kaeṅH};
 哽	%geng3
@@ -3554,8 +3728,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-12}
 \paragraph{\textoversetlarge{03-12}{\huge{庚}}}
-{\large{k\textoverset{a}{a}ṅ₂}},
+{\large{k\textoverset{a}{a}ṅ}},
 \textit{kaeṅ};	%0746a
 賡	%geng1
 {\large{k\textoverset{a}{a}ṅ₂\textsuperscript{·conch}}},
@@ -3595,14 +3770,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-13}
 \paragraph{\textoversetlarge{03-13}{\huge{羹}}}
 {\large{kaṅ₄}},
 \textit{kaeṅ};	%0747a
 }
 
 \pilotentry{%
+\gsctarget{03-14}
 \paragraph{\textoversetlarge{03-14}{\huge{行}}}
-{\large{k\textoverset{a}{a}ṅ₄}},
+{\large{k\textoverset{a}{a}ṅ}},
 \textit{ḫaeṅ};	%0748a
 \textit{ḫaeṅH};
 \textit{ḫaṅ};
@@ -3629,12 +3806,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-15}
 \paragraph{\textoversetlarge{03-15}{\huge{杏}}}
 {\large{kaṅ₅}},
 \textit{ḫaeṅX};	%0749a
 }
 
 \pilotentry{%
+\gsctarget{03-16}
 \paragraph{\textoversetlarge{03-16}{\huge{皀}}}
 {\large{qaṅ₂}},
 \textit{xiaṅ};	%0714a
@@ -3673,6 +3852,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-17}
 \paragraph{\textoversetlarge{03-17}{\huge{享}}}
 {\large{qaṅ₃}},
 \textit{haeṅ};	%0716a
@@ -3684,8 +3864,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-18}
 \paragraph{\textoversetlarge{03-18}{\huge{向}}}
-{\large{q\textoverset{b}{a}ṅ₃}},
+{\large{q\textoverset{b}{a}ṅ}},
 \textit{hiaṅH};	%0715a
 餉	%shang4 / shàng
 {\large{\textsuperscript{ed·}q\textoverset{b}{a}ṅ₃}},
@@ -3693,12 +3874,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-19}
 \paragraph{\textoversetlarge{03-19}{\huge{香}}}
 {\large{qaṅ₄}},
 \textit{hiaṅ};	%0717a
 }
 
 \pilotentry{%
+\gsctarget{03-20}
 \paragraph{\textoversetlarge{03-20}{\huge{央}}}
 {\large{ʔaṅ}},
 \textit{qiaeṅ};	%0718a
@@ -3732,12 +3915,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-21}
 \paragraph{\textoversetlarge{03-21}{\huge{影}}}
 {\large{qaṅ₅}},
 \textit{qiaeṅX};	%0756a
 }
 
 \pilotentry{%
+\gsctarget{03-22}
 \paragraph{\textoversetlarge{03-22}{\huge{光}}}
 {\large{ku\textoverset{a}{a}ṅ}},
 \textit{kwaṅ};	%0706a
@@ -3760,8 +3945,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-23}
 \paragraph{\textoversetlarge{03-23}{\huge{黃}}}
-{\large{ku\textoverset{a}{a}ṅ₂}},
+{\large{ku\textoverset{a}{a}ṅ}},
 \textit{ḫwaṅ};	%0707a
 璜	%huang2
 {\large{\textsuperscript{gem·}ku\textoverset{a}{a}ṅ₂}},
@@ -3809,8 +3995,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-24}
 \paragraph{\textoversetlarge{03-24}{\huge{皇}}}
-{\large{qu\textoverset{a}{a}ṅ}},
+{\large{g\textoverset{a}{a}ṅ}},
 \textit{hwaṅ};	%0708a
 徨	%huang2 / huáng
 {\large{\textsuperscript{eo·}qu\textoverset{a}{a}ṅ}},
@@ -3850,6 +4037,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-25}
 \paragraph{\textoversetlarge{03-25}{\huge{冏}}}
 {\large{kuaṅ}},
 \textit{kiwaeṅX};	%0763a
@@ -3865,6 +4053,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-26}
 \paragraph{\textoversetlarge{03-26}{\huge{王}}}
 {\large{quaṅ}},
 \textit{hiwaṅ};	%0739a
@@ -3918,8 +4107,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-27}
 \paragraph{\textoversetlarge{03-27}{\huge{永}}}
-{\large{qu\textoverset{b}{a}ṅ₂}},
+{\large{gr\textoverset{b}{a}ṅ}},
 \textit{ḫiwaeṅX};	%0764a
 咏	%yong3 / yǒng
 {\large{\textsuperscript{or·}qu\textoverset{b}{a}ṅ₂}},
@@ -3933,6 +4123,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-28}
 \paragraph{\textoversetlarge{03-28}{\huge{兄}}}
 {\large{m\textoverset{b}{a}ṅ}},
 \textit{hiwaeṅ};	%0765a
@@ -3951,6 +4142,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-29}
 \paragraph{\textoversetlarge{03-29}{\huge{卬}}}
 {\large{ṅaṅ}},
 \textit{ṅaṅ};	%0699a
@@ -3968,12 +4160,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-30}
 \paragraph{\textoversetlarge{03-30}{\huge{宕}}}
 {\large{ɡlaṅ}},
 \textit{daṅH};	%0701a
 }
 
 \pilotentry{%
+\gsctarget{03-31}
 \paragraph{\textoversetlarge{03-31}{\huge{章}}}
 {\large{t\textoverset{b}{a}ṅ}},
 \textit{ciaṅ};	%0723a
@@ -3999,6 +4193,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-32}
 \paragraph{\textoversetlarge{03-32}{\huge{尚}}}
 {\large{taṅ}},
 \textit{jiaṅH};	%0725a
@@ -4089,6 +4284,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-33}
 \paragraph{\textoversetlarge{03-33}{\huge{上}}}
 {\large{taṅ₂}},
 \textit{jiaṅH};	%0726a
@@ -4096,8 +4292,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-34}
 \paragraph{\textoversetlarge{03-34}{\huge{昌}}}
-{\large{k\textoverset{b}{a}ṅ₈}},
+{\large{k\textoverset{b}{a}ṅ}},
 \textit{chiaṅ};	%0724a
 倡	%chang4 / chàng
 {\large{\textsuperscript{hom·}k\textoverset{b}{a}ṅ₈}},
@@ -4118,8 +4315,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-35}
 \paragraph{\textoversetlarge{03-35}{\huge{長}}}
-{\large{taṅ₃}},
+{\large{taṅ}},
 \textit{ḍiaṅ};	%0721a
 \textit{ḍiaṅH};
 \textit{ṭiaṅX};
@@ -4155,8 +4353,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-36}
 \paragraph{\textoversetlarge{03-36}{\huge{丈}}}
-{\large{t\textoverset{b}{a}ṅ₅}},
+{\large{t\textoverset{b}{a}ṅ}},
 \textit{ḍiaṅX};	%0722a
 杖	%zhang4
 {\large{\textsuperscript{arb·}t\textoverset{b}{a}ṅ₅}},
@@ -4165,12 +4364,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-37}
 \paragraph{\textoversetlarge{03-37}{\huge{鬯}}}
 {\large{taṅ₄}},
 \textit{ṭhiaṅH};	%0719a
 }
 
 \pilotentry{%
+\gsctarget{03-38}
 \paragraph{\textoversetlarge{03-38}{\huge{昜}}}
 {\large{laṅ}},
 \textit{yaṅ};	%0720a
@@ -4264,8 +4465,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-39}
 \paragraph{\textoversetlarge{03-39}{\huge{羊}}}
-{\large{q\textoverset{b}{a}ṅ₄}},
+{\large{q\textoverset{b}{a}ṅ}},
 \textit{yaṅ};	%0732a
 佯	%yang2
 {\large{\textsuperscript{hom·}q\textoverset{b}{a}ṅ₄}},
@@ -4316,6 +4518,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-40}
 \paragraph{\textoversetlarge{03-40}{\huge{商}}}
 {\large{taṅ₅}},
 \textit{śiaṅ};	%0734a
@@ -4325,8 +4528,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-41}
 \paragraph{\textoversetlarge{03-41}{\huge{象}}}
-{\large{t\textoverset{b}{a}ṅ₆}},
+{\large{t\textoverset{b}{a}ṅ}},
 \textit{ziaṅX};	%0728a
 像	%xiang4
 {\large{\textsuperscript{hom·}t\textoverset{b}{a}ṅ₆}},
@@ -4337,6 +4541,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-42}
 \paragraph{\textoversetlarge{03-42}{\huge{襄}}}
 {\large{naṅ}},
 \textit{siaṅ};	%0730a
@@ -4381,6 +4586,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-43}
 \paragraph{\textoversetlarge{03-43}{\huge{良}}}
 {\large{raṅ}},
 \textit{liaṅ};	%0735a
@@ -4435,6 +4641,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-44}
 \paragraph{\textoversetlarge{03-44}{\huge{兩}}}
 {\large{r\textoverset{b}{a}ṅ}},
 \textit{liaṅH};	%0736a
@@ -4448,8 +4655,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-45}
 \paragraph{\textoversetlarge{03-45}{\huge{量}}}
-{\large{r\textoverset{b}{a}ṅ₂}},
+{\large{r\textoverset{b}{a}ṅ}},
 \textit{liaṅ};	%0737a
 \textit{liaṅH};
 糧	%liang2 / liáng
@@ -4458,6 +4666,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-46}
 \paragraph{\textoversetlarge{03-46}{\huge{梁}}}
 {\large{raṅ₂}},
 \textit{liaṅ};	%0738a
@@ -4467,14 +4676,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-47}
 \paragraph{\textoversetlarge{03-47}{\huge{葬}}}
 {\large{tsaṅ}},
 \textit{tsaṅH};	%0702a
 }
 
 \pilotentry{%
+\gsctarget{03-48}
 \paragraph{\textoversetlarge{03-48}{\huge{倉}}}
-{\large{tsaṅ₂}},
+{\large{tsaṅ}},
 \textit{tshaṅ};	%0703a
 凔	%cang1 / cāng
 {\large{\textsuperscript{glac·}tsaṅ₂}},
@@ -4520,8 +4731,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-49}
 \paragraph{\textoversetlarge{03-49}{\huge{爿}}}
-{\large{saṅ}},
+{\large{tsaṅ}},
 \textit{tshiaṅ};	%0727a
 斨	%qiang1
 {\large{saṅ\textsuperscript{·libra}}},
@@ -4614,18 +4826,21 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-50}
 \paragraph{\textoversetlarge{03-50}{\huge{廧}}}
 {\large{saṅ₂}},
 \textit{dziaṅ};	%0727m
 }
 
 \pilotentry{%
+\gsctarget{03-52}
 \paragraph{\textoversetlarge{03-52}{\huge{匠}}}
 {\large{paṅ}},
 \textit{dziaṅH};	%0729a
 }
 
 \pilotentry{%
+\gsctarget{03-54}
 \paragraph{\textoversetlarge{03-54}{\huge{喪}}}
 {\large{maṅ}},
 \textit{saṅ};	%0705a
@@ -4633,8 +4848,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-55}
 \paragraph{\textoversetlarge{03-55}{\huge{相}}}
-{\large{s\textoverset{b}{a}ṅ₄}},
+{\large{s\textoverset{b}{a}ṅ}},
 \textit{siaṅ};	%0731a
 \textit{siaṅH};
 想	%xiang3 / xiǎng
@@ -4658,14 +4874,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-56}
 \paragraph{\textoversetlarge{03-56}{\huge{𡙁}}}
 {\large{saṅ₃}},
 \textit{ṣiaṅX};	%0733a
 }
 
 \pilotentry{%
+\gsctarget{03-57}
 \paragraph{\textoversetlarge{03-57}{\huge{方}}}
-{\large{paṅ₂}},
+{\large{paṅ}},
 \textit{baṅ};	%0740a
 \textit{piaṅ};
 \textit{piaṅX};
@@ -4776,14 +4994,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-58}
 \paragraph{\textoversetlarge{03-58}{\huge{匚}}}
 {\large{paṅ₃}},
 \textit{piaṅ};	%0741a
 }
 
 \pilotentry{%
+\gsctarget{03-59}
 \paragraph{\textoversetlarge{03-59}{\huge{彭}}}
-{\large{p\textoverset{a}{a}ṅ₂}},
+{\large{p\textoverset{a}{a}ṅ}},
 \textit{baeṅ};	%0750a
 \textit{baṅ};
 \textit{paṅ};
@@ -4793,14 +5013,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-60}
 \paragraph{\textoversetlarge{03-60}{\huge{烹}}}
 {\large{qaṅ₆}},
 \textit{phaeṅ};	%0751a
 }
 
 \pilotentry{%
+\gsctarget{03-61}
 \paragraph{\textoversetlarge{03-61}{\huge{丙}}}
-{\large{p\textoverset{b}{a}ṅ₂}},
+{\large{pr\textoverset{b}{a}ṅ}},
 \textit{piaeṅX};	%0757a
 怲	%bing3
 {\large{\textsuperscript{cor·}p\textoverset{b}{a}ṅ₂}},
@@ -4821,8 +5043,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-62}
 \paragraph{\textoversetlarge{03-62}{\huge{秉}}}
-{\large{p\textoverset{b}{a}ṅ₃}},
+{\large{pr\textoverset{b}{a}ṅ}},
 \textit{piaeṅX};	%0758a
 棅	%bing4 / bìng
 {\large{\textsuperscript{arb·}p\textoverset{b}{a}ṅ₃}},
@@ -4830,20 +5053,23 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-63}
 \paragraph{\textoversetlarge{03-63}{\huge{兵}}}
 {\large{paṅ₄}},
 \textit{piaeṅ};	%0759a
 }
 
 \pilotentry{%
+\gsctarget{03-64}
 \paragraph{\textoversetlarge{03-64}{\huge{莽}}}
 {\large{maṅ₂}},
 \textit{maṅX};	%0709a
 }
 
 \pilotentry{%
+\gsctarget{03-65}
 \paragraph{\textoversetlarge{03-65}{\huge{亡}}}
-{\large{maṅ₃}},
+{\large{maṅ}},
 \textit{miaṅ};	%0742a
 詤	%huang3 / huǎng
 {\large{\textsuperscript{dic·}maṅ₃}},
@@ -4935,6 +5161,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-66}
 \paragraph{\textoversetlarge{03-66}{\huge{𦣠}}}
 {\large{maṅ₅}},
 \textit{miaṅH};	%0743a
@@ -4953,8 +5180,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-67}
 \paragraph{\textoversetlarge{03-67}{\huge{网}}}
-{\large{m\textoverset{b}{a}ṅ₄}},
+{\large{m\textoverset{b}{a}ṅ}},
 \textit{miaṅX};	%0744a
 蛧	%wang3
 {\large{\textsuperscript{serp·}m\textoverset{b}{a}ṅ₄}},
@@ -4962,8 +5190,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-68}
 \paragraph{\textoversetlarge{03-68}{\huge{明}}}
-{\large{maṅ₆}},
+{\large{maṅ}},
 \textit{miaeṅ};	%0760a
 盟	%meng2 / méng
 {\large{\textsuperscript{囧˸}maṅ₆}},
@@ -4974,8 +5203,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{03-69}
 \paragraph{\textoversetlarge{03-69}{\huge{皿}}}
-{\large{maṅ₇}},
+{\large{maṅ}},
 \textit{miaeṅX};	%0761a
 \begin{itemize}[noitemsep]
 \item {\Large{孟}}	%meng4 / mèng
@@ -4989,12 +5219,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-01}
 \paragraph{\textoversetlarge{04-01}{\huge{改}}}
 {\large{qy}},
 \textit{kəyX};	%0936a
 }
 
 \pilotentry{%
+\gsctarget{04-02}
 \paragraph{\textoversetlarge{04-02}{\huge{亥}}}
 {\large{ky}},
 \textit{həyX};	%0937a
@@ -5065,8 +5297,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-03}
 \paragraph{\textoversetlarge{04-03}{\huge{戒}}}
-{\large{kyk}},
+{\large{kryk}},
 \textit{keayH};	%0990a
 誡	%jie4 / jiè
 {\large{\textsuperscript{dic·}kyk}},
@@ -5084,8 +5317,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-04}
 \paragraph{\textoversetlarge{04-04}{\huge{其}}}
-{\large{ky₂}},
+{\large{ky}},
 \textit{gi};	%0952a
 \textit{ki};
 \textit{kiH};
@@ -5168,8 +5402,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-05}
 \paragraph{\textoversetlarge{04-05}{\huge{己}}}
-{\large{ky₅}},
+{\large{ky}},
 \textit{kiX};	%0953a
 妀	%ji3
 {\large{ky₅\textsuperscript{·fem}}},
@@ -5211,6 +5446,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-06}
 \paragraph{\textoversetlarge{04-06}{\huge{龜}}}
 {\large{kuy}},
 \textit{kiuw};	%0985a
@@ -5218,12 +5454,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-07}
 \paragraph{\textoversetlarge{04-07}{\huge{簋}}}
 {\large{kuu}},
 \textit{kwiyX};	%0986a
 }
 
 \pilotentry{%
+\gsctarget{04-08}
 \paragraph{\textoversetlarge{04-08}{\huge{𣪘}}}
 {\large{kuu₂}},
 \textit{kwiyX};	%0987a
@@ -5242,6 +5480,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-09}
 \paragraph{\textoversetlarge{04-09}{\huge{頯}}}
 {\large{kuy₂}},
 \textit{gwiy};	%0988a
@@ -5252,18 +5491,21 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-10}
 \paragraph{\textoversetlarge{04-10}{\huge{逵}}}
 {\large{ɡy}},
 \textit{gwiy};	%0989a
 }
 
 \pilotentry{%
+\gsctarget{04-11}
 \paragraph{\textoversetlarge{04-11}{\huge{怪}}}
 {\large{kut}},
 \textit{kweayH};	%0991a
 }
 
 \pilotentry{%
+\gsctarget{04-12}
 \paragraph{\textoversetlarge{04-12}{\huge{九}}}
 {\large{ku}},
 \textit{kiuwX};	%0992a
@@ -5321,8 +5563,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-13}
 \paragraph{\textoversetlarge{04-13}{\huge{久}}}
-{\large{kuy₃}},
+{\large{kuy}},
 \textit{kiuwX};	%0993a
 灸	%jiu3 / jiǔ
 {\large{\textsuperscript{ign˸}kuy₃}},
@@ -5346,8 +5589,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-14}
 \paragraph{\textoversetlarge{04-14}{\huge{丘}}}
-{\large{kuy₄}},
+{\large{kuy}},
 \textit{khiuw};	%0994a
 蚯	%qiu1 / qiū
 {\large{\textsuperscript{serp·}kuy₄}},
@@ -5355,8 +5599,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-15}
 \paragraph{\textoversetlarge{04-15}{\huge{求}}}
-{\large{ku₃}},
+{\large{ku}},
 \textit{giuw};	%1066a
 裘	%qiu2 / qiú
 {\large{ku₃\textsuperscript{˸vest}}},
@@ -5391,8 +5636,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-16}
 \paragraph{\textoversetlarge{04-16}{\huge{臼}}}
-{\large{kuy₅}},
+{\large{kuy}},
 \textit{giuwX};	%1067a
 舅	%jiu4 / jiù
 {\large{kuy₅\textsuperscript{˸masc}}},
@@ -5409,8 +5655,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-17}
 \paragraph{\textoversetlarge{04-17}{\huge{又}}}
-{\large{quy}},
+{\large{gy}},
 \textit{ḫiuwH};	%0995a
 友	%you3 / yǒu
 {\large{\textsuperscript{𠂇·}quy}},
@@ -5461,8 +5708,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-18}
 \paragraph{\textoversetlarge{04-18}{\huge{尤}}}
-{\large{quy₄}},
+{\large{gy}},
 \textit{ḫiuw};	%0996a
 訧	%you2 / yóu
 {\large{\textsuperscript{dic·}quy₄}},
@@ -5476,14 +5724,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-19}
 \paragraph{\textoversetlarge{04-19}{\huge{郵}}}
 {\large{quy₅}},
 \textit{ḫiuw};	%0997a
 }
 
 \pilotentry{%
+\gsctarget{04-20}
 \paragraph{\textoversetlarge{04-20}{\huge{灰}}}
-{\large{quy₆}},
+{\large{quy}},
 \textit{hwəy};	%0950a
 恢	%hui1
 {\large{\textsuperscript{cor·}quy₆}},
@@ -5495,8 +5745,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-21}
 \paragraph{\textoversetlarge{04-21}{\huge{喜}}}
-{\large{qy₂}},
+{\large{qhy}},
 \textit{xiX};	%0955a
 憘	%xi3
 {\large{\textsuperscript{cor·}qy₂}},
@@ -5528,12 +5779,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-22}
 \paragraph{\textoversetlarge{04-22}{\huge{醫}}}
 {\large{qy₃}},
 \textit{qi};	%0958a
 }
 
 \pilotentry{%
+\gsctarget{04-23}
 \paragraph{\textoversetlarge{04-23}{\huge{疑}}}
 {\large{ṅy}},
 \textit{ṅi};	%0956a
@@ -5564,18 +5817,21 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-24}
 \paragraph{\textoversetlarge{04-24}{\huge{牛}}}
 {\large{ṅy₂}},
 \textit{ṅiuw};	%0998a
 }
 
 \pilotentry{%
+\gsctarget{04-25}
 \paragraph{\textoversetlarge{04-25}{\huge{臺}}}
 {\large{ly}},
 \textit{dəy};	%0939a
 }
 
 \pilotentry{%
+\gsctarget{04-26}
 \paragraph{\textoversetlarge{04-26}{\huge{止}}}
 {\large{ty}},
 \textit{ciX};	%0961a
@@ -5662,8 +5918,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-27}
 \paragraph{\textoversetlarge{04-27}{\huge{之}}}
-{\large{ty₅}},
+{\large{ty}},
 \textit{ci};	%0962a
 芝	%zhi1
 {\large{\textsuperscript{herb˸}ty₅}},
@@ -5683,14 +5940,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-28}
 \paragraph{\textoversetlarge{04-28}{\huge{市}}}
 {\large{ty₇}},
 \textit{jiX};	%0963a
 }
 
 \pilotentry{%
+\gsctarget{04-29}
 \paragraph{\textoversetlarge{04-29}{\huge{止}}}
-{\large{ty₈}},
+{\large{ty}},
 \textit{ciX};	%0961a
 旹	%shi2
 {\large{ty₈\textsuperscript{˸sol}}},
@@ -5775,8 +6034,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-30}
 \paragraph{\textoversetlarge{04-30}{\huge{㠯}}}
-{\large{ly₂}},
+{\large{ly}},
 \textit{yiX};	%0976a
 苢	%yi3
 {\large{\textsuperscript{herb˸}ly₂}},
@@ -5897,6 +6157,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-31}
 \paragraph{\textoversetlarge{04-31}{\huge{已}}}
 {\large{qy₅}},
 \textit{yiX};	%0977a
@@ -5906,8 +6167,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-32}
 \paragraph{\textoversetlarge{04-32}{\huge{巳}}}
-{\large{qy₆}},
+{\large{sy}},
 \textit{ziX};	%0967a
 祀	%si4 / sì
 {\large{\textsuperscript{spirit·}qy₆}},
@@ -5921,6 +6183,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-33}
 \paragraph{\textoversetlarge{04-33}{\huge{辭}}}
 {\large{ly₇}},
 \textit{zi};	%0968a
@@ -5928,6 +6191,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-34}
 \paragraph{\textoversetlarge{04-34}{\huge{頤}}}
 {\large{qy₇}},
 \textit{yi};	%0960c
@@ -5965,6 +6229,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-35}
 \paragraph{\textoversetlarge{04-35}{\huge{里}}}
 {\large{ry}},
 \textit{liX};	%0978a
@@ -6001,6 +6266,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-36}
 \paragraph{\textoversetlarge{04-36}{\huge{𠭰}}}
 {\large{ry₃}},
 \textit{li};	%0979c
@@ -6025,12 +6291,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-37}
 \paragraph{\textoversetlarge{04-37}{\huge{李}}}
 {\large{ry₄}},
 \textit{liX};	%0980a
 }
 
 \pilotentry{%
+\gsctarget{04-38}
 \paragraph{\textoversetlarge{04-38}{\huge{乃}}}
 {\large{ny}},
 \textit{nəyX};	%0945a
@@ -6058,14 +6326,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-39}
 \paragraph{\textoversetlarge{04-39}{\huge{迺}}}
 {\large{ny₃}},
 \textit{nəyX};	%0946a
 }
 
 \pilotentry{%
+\gsctarget{04-40}
 \paragraph{\textoversetlarge{04-40}{\huge{耳}}}
-{\large{ny₄}},
+{\large{ny}},
 \textit{ñiX};	%0981a
 刵	%er4
 {\large{ny₄\textsuperscript{·cult}}},
@@ -6096,8 +6366,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-41}
 \paragraph{\textoversetlarge{04-41}{\huge{而}}}
-{\large{ny₅}},
+{\large{ny}},
 \textit{ñi};	%0982a
 栭	%er2
 {\large{\textsuperscript{arb·}ny₅}},
@@ -6128,6 +6399,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-42}
 \paragraph{\textoversetlarge{04-42}{\huge{災}}}
 {\large{tsy}},
 \textit{tsəy};	%0940a
@@ -6137,12 +6409,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-43}
 \paragraph{\textoversetlarge{04-43}{\huge{再}}}
 {\large{tsy₂}},
 \textit{tsəyH};	%0941a
 }
 
 \pilotentry{%
+\gsctarget{04-44}
 \paragraph{\textoversetlarge{04-44}{\huge{彩}}}
 {\large{sy}},
 \textit{tshəyX};	%0942a
@@ -6164,8 +6438,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-45}
 \paragraph{\textoversetlarge{04-45}{\huge{才}}}
-{\large{tsy₃}},
+{\large{tsy}},
 \textit{dzəy};	%0943a
 材	%cai2 / cái
 {\large{\textsuperscript{arb·}tsy₃}},
@@ -6221,8 +6496,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-47}
 \paragraph{\textoversetlarge{04-47}{\huge{子}}}
-{\large{tsy₅}},
+{\large{tsy}},
 \textit{tsiX};	%0964a
 𢀇	%zi3
 {\large{tsy₅}},
@@ -6243,6 +6519,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-48}
 \paragraph{\textoversetlarge{04-48}{\huge{梓}}}
 {\large{tsy₆}},
 \textit{tsiX};	%0965a
@@ -6258,6 +6535,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-49}
 \paragraph{\textoversetlarge{04-49}{\huge{玆}}}
 {\large{ɡin}},
 \textit{tsi};	%0966a
@@ -6285,8 +6563,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-50}
 \paragraph{\textoversetlarge{04-50}{\huge{甾}}}
-{\large{sy₂}},
+{\large{sy}},
 \textit{tṣi};	%0969a
 菑	%zi1
 {\large{\textsuperscript{herb˸}sy₂}},
@@ -6316,8 +6595,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-51}
 \paragraph{\textoversetlarge{04-51}{\huge{士}}}
-{\large{ry₅}},
+{\large{sry}},
 \textit{dẓiX};	%0970a
 仕	%shi4 / shì
 {\large{\textsuperscript{hom·}ry₅}},
@@ -6325,6 +6605,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-52}
 \paragraph{\textoversetlarge{04-52}{\huge{史}}}
 {\large{ry₆}},
 \textit{ṣiX};	%0975a
@@ -6353,8 +6634,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-53}
 \paragraph{\textoversetlarge{04-53}{\huge{司}}}
-{\large{ly₈}},
+{\large{ly}},
 \textit{si};	%0972a
 伺	%si4
 {\large{\textsuperscript{hom·}ly₈}},
@@ -6378,8 +6660,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-54}
 \paragraph{\textoversetlarge{04-54}{\huge{思}}}
-{\large{sy₄}},
+{\large{sy}},
 \textit{si};	%0973a
 \textit{siH};
 \textit{səy};
@@ -6401,12 +6684,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-55}
 \paragraph{\textoversetlarge{04-55}{\huge{絲}}}
 {\large{sy₅}},
 \textit{si};	%0974a
 }
 
 \pilotentry{%
+\gsctarget{04-56}
 \paragraph{\textoversetlarge{04-56}{\huge{佩}}}
 {\large{pyk}},
 \textit{bwəyH};	%0951a
@@ -6416,6 +6701,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-57}
 \paragraph{\textoversetlarge{04-57}{\huge{啚}}}
 {\large{py}},
 \textit{piyX};	%0983a
@@ -6425,10 +6711,12 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-58}
 \paragraph{\textoversetlarge{04-58}{\huge{04-58}}}
 }
 
 \pilotentry{%
+\gsctarget{04-59}
 \paragraph{\textoversetlarge{04-59}{\huge{奰}}}
 {\large{pit}},
 \textit{biH};	%1237r
@@ -6436,8 +6724,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-61}
 \paragraph{\textoversetlarge{04-61}{\huge{不}}}
-{\large{py₂}},
+{\large{py}},
 \textit{piuw};	%0999a
 \textit{piuwX};
 紑	%fou2
@@ -6533,8 +6822,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-62}
 \paragraph{\textoversetlarge{04-62}{\huge{負}}}
-{\large{py₆}},
+{\large{py}},
 \textit{biuwX};	%1000a
 偩	%fu4
 {\large{\textsuperscript{hom·}py₆}},
@@ -6545,6 +6835,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-63}
 \paragraph{\textoversetlarge{04-63}{\huge{婦}}}
 {\large{py₇}},
 \textit{biuwX};	%1001a
@@ -6557,6 +6848,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-65}
 \paragraph{\textoversetlarge{04-65}{\huge{某}}}
 {\large{my}},
 \textit{muwX};	%0948a
@@ -6575,14 +6867,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{04-66}
 \paragraph{\textoversetlarge{04-66}{\huge{畝}}}
 {\large{my₂}},
 \textit{muwX};	%0949a
 }
 
 \pilotentry{%
+\gsctarget{05-01}
 \paragraph{\textoversetlarge{05-01}{\huge{克}}}
-{\large{kyk₂}},
+{\large{kyk}},
 \textit{khək};	%0903a
 尅	%ke4
 {\large{kyk₂\textsuperscript{·digit}}},
@@ -6593,8 +6887,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-02}
 \paragraph{\textoversetlarge{05-02}{\huge{革}}}
-{\large{kyk₃}},
+{\large{kyk}},
 \textit{keak};	%0931a
 愅	%ge2
 {\large{\textsuperscript{cor·}kyk₃}},
@@ -6602,14 +6897,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-03}
 \paragraph{\textoversetlarge{05-03}{\huge{覈}}}
 {\large{kyk₄}},
 \textit{ḫeak};	%1260a
 }
 
 \pilotentry{%
+\gsctarget{05-04}
 \paragraph{\textoversetlarge{05-04}{\huge{亟}}}
-{\large{kyk₅}},
+{\large{kyk}},
 \textit{khiH};	%0910a
 \textit{kik};
 㥛	%ji2
@@ -6624,8 +6921,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-05}
 \paragraph{\textoversetlarge{05-05}{\huge{棘}}}
-{\large{kyk₆}},
+{\large{kyk}},
 \textit{kik};	%0911a
 襋	%ji2
 {\large{\textsuperscript{vest·}kyk₆}},
@@ -6633,6 +6931,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-06}
 \paragraph{\textoversetlarge{05-06}{\huge{或}}}
 {\large{quyk}},
 \textit{ḫwik};	%0929a
@@ -6691,6 +6990,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-07}
 \paragraph{\textoversetlarge{05-07}{\huge{洫}}}
 {\large{mik}},
 \textit{hwik};	%0930a
@@ -6705,20 +7005,23 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-08}
 \paragraph{\textoversetlarge{05-08}{\huge{衋}}}
 {\large{qyk}},
 \textit{hik};	%0914a
 }
 
 \pilotentry{%
+\gsctarget{05-09}
 \paragraph{\textoversetlarge{05-09}{\huge{抑}}}
 {\large{qik}},
 \textit{qik};	%0915a
 }
 
 \pilotentry{%
+\gsctarget{05-10}
 \paragraph{\textoversetlarge{05-10}{\huge{意}}}
-{\large{ʔyk}},
+{\large{qryk}},
 \textit{qiH};	%0957a
 噫	%yi1
 {\large{\textsuperscript{or·}ʔyk}},
@@ -6749,14 +7052,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-11}
 \paragraph{\textoversetlarge{05-11}{\huge{得}}}
 {\large{tyk}},
 \textit{tək};	%0905d
 }
 
 \pilotentry{%
+\gsctarget{05-12}
 \paragraph{\textoversetlarge{05-12}{\huge{直}}}
-{\large{tyk₂}},
+{\large{tyk}},
 \textit{ḍiH};	%0919a
 \textit{ḍik};
 稙	%zhi2 / zhí
@@ -6788,8 +7093,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-13}
 \paragraph{\textoversetlarge{05-13}{\huge{戠}}}
-{\large{tyk₃}},
+{\large{tyk}},
 \textit{cik};	%0920a
 樴	%zhi2 / zhí
 {\large{\textsuperscript{arb·}tyk₃}},
@@ -6819,14 +7125,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-14}
 \paragraph{\textoversetlarge{05-14}{\huge{陟}}}
 {\large{tyk₄}},
 \textit{ṭik};	%0916a
 }
 
 \pilotentry{%
+\gsctarget{05-15}
 \paragraph{\textoversetlarge{05-15}{\huge{敕}}}
-{\large{tyk₅}},
+{\large{tyk}},
 \textit{ṭhik};	%0917a
 勅	%chi4 / chì
 {\large{tyk₅}},
@@ -6834,6 +7142,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-16}
 \paragraph{\textoversetlarge{05-16}{\huge{弋}}}
 {\large{lyk}},
 \textit{yik};	%0918a
@@ -6896,8 +7205,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-17}
 \paragraph{\textoversetlarge{05-17}{\huge{異}}}
-{\large{qyk₂}},
+{\large{qyk}},
 \textit{yiH};	%0954a
 廙	%yi4
 {\large{\textsuperscript{lax·}qyk₂}},
@@ -6918,6 +7228,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-18}
 \paragraph{\textoversetlarge{05-18}{\huge{翊}}}
 {\large{ryk}},
 \textit{yik};	%0912a
@@ -6927,6 +7238,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-19}
 \paragraph{\textoversetlarge{05-19}{\huge{食}}}
 {\large{lyk₅}},
 \textit{ziyH};	%0921a
@@ -6949,8 +7261,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-20}
 \paragraph{\textoversetlarge{05-20}{\huge{奭}}}
-{\large{q\textoverset{b}{a}k₄}},
+{\large{q\textoverset{b}{a}k}},
 \textit{hik};	%0913a
 襫	%shi4 / shì
 {\large{\textsuperscript{vest·}q\textoverset{b}{a}k₄}},
@@ -6958,8 +7271,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-21}
 \paragraph{\textoversetlarge{05-21}{\huge{力}}}
-{\large{ryk₂}},
+{\large{ryk}},
 \textit{lik};	%0928a
 仂	%le4
 {\large{\textsuperscript{hom·}ryk₂}},
@@ -6983,14 +7297,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-23}
 \paragraph{\textoversetlarge{05-23}{\huge{賊}}}
 {\large{tsyk}},
 \textit{dzək};	%0907a
 }
 
 \pilotentry{%
+\gsctarget{05-24}
 \paragraph{\textoversetlarge{05-24}{\huge{則}}}
-{\large{tsyk₂}},
+{\large{tsyk}},
 \textit{tsək};	%0906a
 側	%ce4 / cè
 {\large{\textsuperscript{hom·}tsyk₂}},
@@ -7007,6 +7323,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-25}
 \paragraph{\textoversetlarge{05-25}{\huge{畟}}}
 {\large{syk}},
 \textit{tsik};	%0922a
@@ -7020,6 +7337,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-26}
 \paragraph{\textoversetlarge{05-26}{\huge{即}}}
 {\large{tsik}},
 \textit{tsik};	%0923a
@@ -7036,8 +7354,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-27}
 \paragraph{\textoversetlarge{05-27}{\huge{夨}}}
-{\large{tsyk₃}},
+{\large{tsryk}},
 \textit{tṣik};	%0924a
 𣅔	%ze4 / zè
 {\large{tsyk₃\textsuperscript{·sol}}},
@@ -7060,6 +7379,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-28}
 \paragraph{\textoversetlarge{05-28}{\huge{塞}}}
 {\large{syk₂}},
 \textit{səyH};	%0908a
@@ -7070,8 +7390,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-29}
 \paragraph{\textoversetlarge{05-29}{\huge{息}}}
-{\large{syk₃}},
+{\large{syk}},
 \textit{sik};	%0925a
 熄	%xi1 / xī
 {\large{\textsuperscript{ign·}syk₃}},
@@ -7079,8 +7400,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-30}
 \paragraph{\textoversetlarge{05-30}{\huge{嗇}}}
-{\large{syk₄}},
+{\large{sryk}},
 \textit{ṣik};	%0926a
 穡	%se4 / sè
 {\large{\textsuperscript{gran·}syk₄}},
@@ -7088,14 +7410,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-31}
 \paragraph{\textoversetlarge{05-31}{\huge{色}}}
 {\large{syk₅}},
 \textit{ṣik};	%0927a
 }
 
 \pilotentry{%
+\gsctarget{05-32}
 \paragraph{\textoversetlarge{05-32}{\huge{北}}}
-{\large{pyk₂}},
+{\large{pyk}},
 \textit{pək};	%0909a
 \begin{itemize}[noitemsep]
 \item {\Large{背}}	%bei4 / bèi
@@ -7110,8 +7434,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-33}
 \paragraph{\textoversetlarge{05-33}{\huge{畐}}}
-{\large{pyk₄}},
+{\large{pyk}},
 \textit{biuwk};	%0933a
 福	%fu2 / fú
 {\large{\textsuperscript{spirit·}pyk₄}},
@@ -7157,8 +7482,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-34}
 \paragraph{\textoversetlarge{05-34}{\huge{備}}}
-{\large{pyk₅}},
+{\large{pyk}},
 \textit{biyH};	%0984d
 犕	%bei4
 {\large{\textsuperscript{bos·}pyk₅}},
@@ -7169,8 +7495,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-35}
 \paragraph{\textoversetlarge{05-35}{\huge{𠬝}}}
-{\large{pyk₆}},
+{\large{pyk}},
 \textit{biuwk};	%0934a
 \begin{itemize}[noitemsep]
 \item {\Large{服}}	%fu2 / gu2 / fu4 / fù / fú
@@ -7185,6 +7512,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-36}
 \paragraph{\textoversetlarge{05-36}{\huge{伏}}}
 {\large{pyk₈}},
 \textit{biuwH};	%0935a
@@ -7192,6 +7520,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-37}
 \paragraph{\textoversetlarge{05-37}{\huge{冒}}}
 {\large{muk}},
 \textit{mawH};	%1062a
@@ -7208,6 +7537,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-38}
 \paragraph{\textoversetlarge{05-38}{\huge{黑}}}
 {\large{myk}},
 \textit{hək};	%0904a
@@ -7229,12 +7559,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{05-39}
 \paragraph{\textoversetlarge{05-39}{\huge{牧}}}
 {\large{myk₃}},
 \textit{miuwk};	%1037a
 }
 
 \pilotentry{%
+\gsctarget{06-01}
 \paragraph{\textoversetlarge{06-01}{\huge{亙}}}
 {\large{kyṅ}},
 \textit{kəṅH};	%0881a
@@ -7256,6 +7588,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-02}
 \paragraph{\textoversetlarge{06-02}{\huge{肎}}}
 {\large{kyṅ₃}},
 \textit{khəṅX};	%0882a
@@ -7271,6 +7604,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-03}
 \paragraph{\textoversetlarge{06-03}{\huge{兢}}}
 {\large{kyṅ₅}},
 \textit{giṅ};	%0888a
@@ -7278,6 +7612,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-04}
 \paragraph{\textoversetlarge{06-04}{\huge{弓}}}
 {\large{kuyṅ}},
 \textit{kiuwṅ};	%0901a
@@ -7287,8 +7622,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-05}
 \paragraph{\textoversetlarge{06-05}{\huge{厷}}}
-{\large{kuyṅ₂}},
+{\large{kuyṅ}},
 \textit{kwəṅ};	%0887b
 肱	%gong1 / gōng
 {\large{\textsuperscript{carn·}kuyṅ₂}},
@@ -7324,6 +7660,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-06}
 \paragraph{\textoversetlarge{06-06}{\huge{興}}}
 {\large{qyṅ}},
 \textit{xiṅ};	%0889a
@@ -7331,6 +7668,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-09}
 \paragraph{\textoversetlarge{06-09}{\huge{豋}}}
 {\large{tyṅ}},
 \textit{təṅ};	%0883a
@@ -7367,8 +7705,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-10}
 \paragraph{\textoversetlarge{06-10}{\huge{氶}}}
-{\large{kyṅ₆}},
+{\large{kyṅ}},
 \textit{jiṅ};	%0896a
 㞼	%cheng2
 {\large{kyṅ₆\textsuperscript{˸mon}}},
@@ -7400,8 +7739,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-11}
 \paragraph{\textoversetlarge{06-11}{\huge{徵}}}
-{\large{tyṅ₅}},
+{\large{tryṅ}},
 \textit{ḍiṅ};	%0891a
 \textit{ṭiṅ};
 \textit{ṭiX};
@@ -7411,8 +7751,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-12}
 \paragraph{\textoversetlarge{06-12}{\huge{爯}}}
-{\large{tyṅ₆}},
+{\large{tyṅ}},
 \textit{chiṅ};	%0894a
 偁	%cheng1
 {\large{\textsuperscript{hom·}tyṅ₆}},
@@ -7424,6 +7765,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-13}
 \paragraph{\textoversetlarge{06-13}{\huge{灷}}}
 {\large{ɡlum}},
 \textit{yiṅH};	%0893a
@@ -7469,12 +7811,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-14}
 \paragraph{\textoversetlarge{06-14}{\huge{孕}}}
 {\large{liṅ}},
 \textit{yiṅH};	%0945j
 }
 
 \pilotentry{%
+\gsctarget{06-15}
 \paragraph{\textoversetlarge{06-15}{\huge{乘}}}
 {\large{lyṅ}},
 \textit{jiṅ};	%0895a
@@ -7485,8 +7829,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-16}
 \paragraph{\textoversetlarge{06-16}{\huge{升}}}
-{\large{tyṅ₇}},
+{\large{tyṅ}},
 \textit{śiṅ};	%0897a
 昇	%sheng1
 {\large{\textsuperscript{sol˸}tyṅ₇}},
@@ -7501,6 +7846,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-17}
 \paragraph{\textoversetlarge{06-17}{\huge{夌}}}
 {\large{ryṅ}},
 \textit{liṅ};	%0898a
@@ -7528,8 +7874,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-18}
 \paragraph{\textoversetlarge{06-18}{\huge{能}}}
-{\large{ny₆}},
+{\large{ny}},
 \textit{nəy};	%0885a
 \textit{nəṅ};
 態	%tai4 / tài
@@ -7538,6 +7885,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-19}
 \paragraph{\textoversetlarge{06-19}{\huge{曾}}}
 {\large{tsyṅ}},
 \textit{dzəṅ};	%0884a
@@ -7573,6 +7921,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-20}
 \paragraph{\textoversetlarge{06-20}{\huge{朋}}}
 {\large{pyṅ}},
 \textit{bəṅ};	%0886a
@@ -7609,6 +7958,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-21}
 \paragraph{\textoversetlarge{06-21}{\huge{冫}}}
 {\large{  *pyṅ}},
 \textit{piṅ};	%0899a
@@ -7631,6 +7981,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-22}
 \paragraph{\textoversetlarge{06-22}{\huge{凭}}}
 {\large{pyṅ₅}},
 \textit{biṅ};	%0900a
@@ -7638,8 +7989,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-23}
 \paragraph{\textoversetlarge{06-23}{\huge{夢}}}
-{\large{myṅ}},
+{\large{myṅ₃}},
 \textit{miuwṅH};	%0902a
 \textit{muwṅ};
 㝱	%meng4
@@ -7675,6 +8027,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{06-24}
 \paragraph{\textoversetlarge{06-24}{\huge{蠅}}}
 {\large{ryṅ₃}},
 \textit{yiṅ};	%0892a
@@ -7694,12 +8047,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-02}
 \paragraph{\textoversetlarge{07-02}{\huge{繼}}}
 {\large{kek}},
 \textit{keyH};	%1241b
 }
 
 \pilotentry{%
+\gsctarget{07-03}
 \paragraph{\textoversetlarge{07-03}{\huge{支}}}
 {\large{ke}},
 \textit{cie};	%0864a
@@ -7744,6 +8099,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-04}
 \paragraph{\textoversetlarge{07-04}{\huge{企}}}
 {\large{ke₂}},
 \textit{khyieH};	%0862a
@@ -7751,8 +8107,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-05}
 \paragraph{\textoversetlarge{07-05}{\huge{只}}}
-{\large{ke₃}},
+{\large{ke}},
 \textit{cieX};	%0865a
 胑	%zhi1 / zhī
 {\large{\textsuperscript{carn·}ke₃}},
@@ -7770,6 +8127,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-06}
 \paragraph{\textoversetlarge{07-06}{\huge{氏}}}
 {\large{te}},
 \textit{jieX};	%0867a
@@ -7801,8 +8159,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-07}
 \paragraph{\textoversetlarge{07-07}{\huge{解}}}
-{\large{ke₄}},
+{\large{ke}},
 \textit{ḫeaX};	%0861a
 \textit{keaH};
 \textit{keaX};
@@ -7821,6 +8180,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-08}
 \paragraph{\textoversetlarge{07-08}{\huge{圭}}}
 {\large{kue}},
 \textit{kwey};	%0879a
@@ -7918,6 +8278,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-09}
 \paragraph{\textoversetlarge{07-09}{\huge{巂}}}
 {\large{ɡu}},
 \textit{ḫwey};	%0880a
@@ -7941,8 +8302,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-10}
 \paragraph{\textoversetlarge{07-10}{\huge{規}}}
-{\large{kue₄}},
+{\large{kue}},
 \textit{kiwie};	%0875a
 瞡	%ji4
 {\large{\textsuperscript{ocul·}kue₄}},
@@ -7956,6 +8318,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-11}
 \paragraph{\textoversetlarge{07-11}{\huge{兒}}}
 {\large{ṅe}},
 \textit{ñie};	%0873a
@@ -8003,6 +8366,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-12}
 \paragraph{\textoversetlarge{07-12}{\huge{帝}}}
 {\large{tek}},
 \textit{teyH};	%0877a
@@ -8070,8 +8434,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-13}
 \paragraph{\textoversetlarge{07-13}{\huge{知}}}
-{\large{te₂}},
+{\large{tre}},
 \textit{ṭie};	%0863a
 智	%zhi4
 {\large{te₂\textsuperscript{˸sol}}},
@@ -8085,8 +8450,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-14}
 \paragraph{\textoversetlarge{07-14}{\huge{是}}}
-{\large{te₃}},
+{\large{te}},
 \textit{jieX};	%0866a
 諟	%shi4
 {\large{\textsuperscript{dic·}te₃}},
@@ -8154,30 +8520,35 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-15}
 \paragraph{\textoversetlarge{07-15}{\huge{卮}}}
 {\large{te₄}},
 \textit{cie};	%1238d
 }
 
 \pilotentry{%
+\gsctarget{07-16}
 \paragraph{\textoversetlarge{07-16}{\huge{豸}}}
 {\large{te₅}},
 \textit{ḍieX};	%1238b
 }
 
 \pilotentry{%
+\gsctarget{07-18}
 \paragraph{\textoversetlarge{07-18}{\huge{咶}}}
 {\large{kot}},
 \textit{źieX};	%1238e
 }
 
 \pilotentry{%
+\gsctarget{07-19}
 \paragraph{\textoversetlarge{07-19}{\huge{豕}}}
 {\large{lay}},
 \textit{śieX};	%1238f
 }
 
 \pilotentry{%
+\gsctarget{07-20}
 \paragraph{\textoversetlarge{07-20}{\huge{爾}}}
 {\large{ne}},
 \textit{neyX};	%0359a
@@ -8221,6 +8592,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-21}
 \paragraph{\textoversetlarge{07-21}{\huge{麗}}}
 {\large{re}},
 \textit{leyH};	%0878a
@@ -8256,8 +8628,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-22}
 \paragraph{\textoversetlarge{07-22}{\huge{蠡}}}
-{\large{re₂}},
+{\large{re}},
 \textit{leyX};	%1241o
 \textit{lwaX};
 劙	%li2
@@ -8272,6 +8645,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-23}
 \paragraph{\textoversetlarge{07-23}{\huge{荔}}}
 {\large{re₃}},
 \textit{leyH};	%1241r
@@ -8279,12 +8653,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-24}
 \paragraph{\textoversetlarge{07-24}{\huge{詈}}}
 {\large{ray}},
 \textit{lieH};	%0872a
 }
 
 \pilotentry{%
+\gsctarget{07-25}
 \paragraph{\textoversetlarge{07-25}{\huge{此}}}
 {\large{tse}},
 \textit{tshieX};	%0358a
@@ -8365,6 +8741,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-26}
 \paragraph{\textoversetlarge{07-26}{\huge{斯}}}
 {\large{se}},
 \textit{sie};	%0869a
@@ -8384,6 +8761,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-27}
 \paragraph{\textoversetlarge{07-27}{\huge{虒}}}
 {\large{le}},
 \textit{sie};	%0870a
@@ -8405,6 +8783,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-28}
 \paragraph{\textoversetlarge{07-28}{\huge{徙}}}
 {\large{s\textoverset{b}{a}y}},
 \textit{sieX};	%0871a
@@ -8423,6 +8802,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-29}
 \paragraph{\textoversetlarge{07-29}{\huge{卑}}}
 {\large{pe}},
 \textit{pyie};	%0874a
@@ -8497,6 +8877,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-31}
 \paragraph{\textoversetlarge{07-31}{\huge{弭}}}
 {\large{me}},
 \textit{myieX};	%0360a
@@ -8509,11 +8890,13 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{07-33}
 \paragraph{\textoversetlarge{07-33}{\huge{買}}}
 \textit{meaX};	%1240c
 }
 
 \pilotentry{%
+\gsctarget{08-01}
 \paragraph{\textoversetlarge{08-01}{\huge{毄}}}
 {\large{kek₂}},
 \textit{khek};	%0854a
@@ -8530,6 +8913,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-02}
 \paragraph{\textoversetlarge{08-02}{\huge{鬲}}}
 {\large{rek}},
 \textit{keak};	%0855a
@@ -8552,14 +8936,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-03}
 \paragraph{\textoversetlarge{08-03}{\huge{覡}}}
 {\large{ɡek}},
 \textit{ḫek};	%1260d
 }
 
 \pilotentry{%
+\gsctarget{08-04}
 \paragraph{\textoversetlarge{08-04}{\huge{戹}}}
-{\large{qik₂}},
+{\large{qik}},
 \textit{qeak};	%0844a
 軶	%e4
 {\large{\textsuperscript{vehic·}qik₂}},
@@ -8587,6 +8973,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-05}
 \paragraph{\textoversetlarge{08-05}{\huge{益}}}
 {\large{ek}},
 \textit{qyiek};	%0849a
@@ -8616,6 +9003,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-07}
 \paragraph{\textoversetlarge{08-07}{\huge{砉}}}
 {\large{quek}},
 \textit{hwaek};	%1260f
@@ -8623,8 +9011,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-08}
 \paragraph{\textoversetlarge{08-08}{\huge{役}}}
-{\large{quek₂}},
+{\large{quek}},
 \textit{yiwek};	%0851a
 垼	%yi4
 {\large{quek₂\textsuperscript{˸terr}}},
@@ -8635,6 +9024,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-09}
 \paragraph{\textoversetlarge{08-09}{\huge{畫}}}
 {\large{kuek}},
 \textit{ḫweaH};	%0847a
@@ -8646,6 +9036,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-10}
 \paragraph{\textoversetlarge{08-10}{\huge{狄}}}
 {\large{lek}},
 \textit{dek};	%0856a
@@ -8661,14 +9052,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-11}
 \paragraph{\textoversetlarge{08-11}{\huge{隻}}}
 {\large{tek₄}},
 \textit{ciek};	%1260c
 }
 
 \pilotentry{%
+\gsctarget{08-12}
 \paragraph{\textoversetlarge{08-12}{\huge{易}}}
-{\large{lek₂}},
+{\large{lek}},
 \textit{yieH};	%0850a
 \textit{yiek};
 蜴	%yi4 / yì
@@ -8715,8 +9108,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-13}
 \paragraph{\textoversetlarge{08-13}{\huge{秝}}}
-{\large{rek₂}},
+{\large{rek}},
 \textit{lek};	%0858a
 \begin{itemize}[noitemsep]
 \item {\Large{厤}}	%li4
@@ -8736,6 +9130,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-14}
 \paragraph{\textoversetlarge{08-14}{\huge{朿}}}
 {\large{tsek}},
 \textit{tshieH};	%0868a
@@ -8800,8 +9195,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-15}
 \paragraph{\textoversetlarge{08-15}{\huge{册}}}
-{\large{tsek₃}},
+{\large{tshrek}},
 \textit{tṣheak};	%0845a
 栅	%ce4 / cè
 {\large{\textsuperscript{arb·}tsek₃}},
@@ -8809,14 +9205,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-16}
 \paragraph{\textoversetlarge{08-16}{\huge{筴}}}
 {\large{kep}},
 \textit{tṣheak};	%0846a
 }
 
 \pilotentry{%
+\gsctarget{08-17}
 \paragraph{\textoversetlarge{08-17}{\huge{脊}}}
-{\large{tsek₄}},
+{\large{tsek}},
 \textit{dziek};	%0852a
 \textit{tsiek};
 蹐	%ji2
@@ -8831,6 +9229,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-18}
 \paragraph{\textoversetlarge{08-18}{\huge{析}}}
 {\large{sek}},
 \textit{sek};	%0857a
@@ -8846,6 +9245,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-19}
 \paragraph{\textoversetlarge{08-19}{\huge{辟}}}
 {\large{pek}},
 \textit{bek};	%0853a
@@ -8903,20 +9303,23 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{08-21}
 \paragraph{\textoversetlarge{08-21}{\huge{鼏}}}
 {\large{mek}},
 \textit{mek};	%0859a
 }
 
 \pilotentry{%
+\gsctarget{08-22}
 \paragraph{\textoversetlarge{08-22}{\huge{簚}}}
 {\large{mek₂}},
 \textit{mek};	%1260e
 }
 
 \pilotentry{%
+\gsctarget{08-24}
 \paragraph{\textoversetlarge{08-24}{\huge{脈}}}
-{\large{mik₂}},
+{\large{mik}},
 \textit{meak};	%0848a
 脉	%mai4 / mài
 {\large{mik₂}},
@@ -8931,6 +9334,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-01}
 \paragraph{\textoversetlarge{09-01}{\huge{巠}}}
 {\large{leṅ}},
 \textit{keṅ};	%0831a
@@ -8998,6 +9402,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-02}
 \paragraph{\textoversetlarge{09-02}{\huge{殸}}}
 {\large{qeṅ}},
 \textit{kheṅH};	%0832a
@@ -9019,8 +9424,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-03}
 \paragraph{\textoversetlarge{09-03}{\huge{敬}}}
-{\large{keṅ}},
+{\large{kreṅ}},
 \textit{kiaeṅH};	%0813a
 驚	%jing1 / jīng
 {\large{keṅ\textsuperscript{˸equ}}},
@@ -9049,6 +9455,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-04}
 \paragraph{\textoversetlarge{09-04}{\huge{耕}}}
 {\large{keṅ₂}},
 \textit{keaṅ};	%0808a
@@ -9079,8 +9486,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-05}
 \paragraph{\textoversetlarge{09-05}{\huge{幸}}}
-{\large{keṅ₄}},
+{\large{keṅ}},
 \textit{ḫeaṅX};	%0810a
 倖	%xing4
 {\large{\textsuperscript{hom·}keṅ₄}},
@@ -9094,8 +9502,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-06}
 \paragraph{\textoversetlarge{09-06}{\huge{耿}}}
-{\large{keṅ₅}},
+{\large{keṅ}},
 \textit{keaṅX};	%0809a
 褧	%jiong3 / jiǒng
 {\large{keṅ₅\textsuperscript{˸vest}}},
@@ -9103,6 +9512,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-07}
 \paragraph{\textoversetlarge{09-07}{\huge{頃}}}
 {\large{kueṅ}},
 \textit{khiwieṅ};	%0828a
@@ -9124,6 +9534,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-08}
 \paragraph{\textoversetlarge{09-08}{\huge{冋}}}
 {\large{ɡeṅ}},
 \textit{kweṅ};	%0842a
@@ -9146,6 +9557,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-09}
 \paragraph{\textoversetlarge{09-09}{\huge{熒}}}
 {\large{queṅ}},
 \textit{ḫweṅ};	%0843a
@@ -9200,8 +9612,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-10}
 \paragraph{\textoversetlarge{09-10}{\huge{嬰}}}
-{\large{ʔeṅ}},
+{\large{qeṅ}},
 \textit{qyieṅ};	%0814a
 攖	%ying1
 {\large{\textsuperscript{man·}ʔeṅ}},
@@ -9224,6 +9637,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-11}
 \paragraph{\textoversetlarge{09-11}{\huge{丁}}}
 {\large{teṅ}},
 \textit{teṅ};	%0833a
@@ -9277,6 +9691,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-12}
 \paragraph{\textoversetlarge{09-12}{\huge{鼎}}}
 {\large{teṅ₄}},
 \textit{teṅX};	%0834a
@@ -9303,6 +9718,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-13}
 \paragraph{\textoversetlarge{09-13}{\huge{奠}}}
 {\large{tiṅ}},
 \textit{deṅ};	%0363a
@@ -9320,8 +9736,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-14}
 \paragraph{\textoversetlarge{09-14}{\huge{成}}}
-{\large{teṅ₆}},
+{\large{teṅ}},
 \textit{jieṅ};	%0818a
 城	%cheng2 / chéng
 {\large{\textsuperscript{terr·}teṅ₆}},
@@ -9336,8 +9753,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-15}
 \paragraph{\textoversetlarge{09-15}{\huge{盈}}}
-{\large{qeṅ₂}},
+{\large{qeṅ}},
 \textit{yieṅ};	%0815a
 楹	%ying2 / yíng
 {\large{\textsuperscript{arb·}qeṅ₂}},
@@ -9345,8 +9763,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-16}
 \paragraph{\textoversetlarge{09-16}{\huge{嬴}}}
-{\large{leṅ₃}},
+{\large{leṅ}},
 \textit{yieṅ};	%0816a
 瀛	%ying2
 {\large{\textsuperscript{aq·}leṅ₃}},
@@ -9357,6 +9776,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-17}
 \paragraph{\textoversetlarge{09-17}{\huge{𡈼}}}
 {\large{leṅ₄}},
 \textit{theṅX};	%0835a
@@ -9443,6 +9863,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-18}
 \paragraph{\textoversetlarge{09-18}{\huge{霝}}}
 {\large{reṅ}},
 \textit{leṅ};	%0836a
@@ -9461,6 +9882,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-19}
 \paragraph{\textoversetlarge{09-19}{\huge{令}}}
 {\large{riṅ}},
 \textit{lieṅ};	%0823a
@@ -9513,8 +9935,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-20}
 \paragraph{\textoversetlarge{09-20}{\huge{寧}}}
-{\large{neṅ}},
+{\large{neṅ₃}},
 \textit{neṅ};	%0837a
 𡨴	%ning2
 {\large{neṅ}},
@@ -9546,14 +9969,16 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-21}
 \paragraph{\textoversetlarge{09-21}{\huge{晶}}}
 {\large{tseṅ}},
 \textit{tsieṅ};	%0820a
 }
 
 \pilotentry{%
+\gsctarget{09-22}
 \paragraph{\textoversetlarge{09-22}{\huge{井}}}
-{\large{tseṅ₂}},
+{\large{tseṅ}},
 \textit{tsieṅX};	%0819a
 妌	%jing4
 {\large{\textsuperscript{fem·}tseṅ₂}},
@@ -9573,8 +9998,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-23}
 \paragraph{\textoversetlarge{09-23}{\huge{爭}}}
-{\large{tseṅ₄}},
+{\large{tseṅ}},
 \textit{tṣeaṅ};	%0811a
 崢	%zheng1
 {\large{\textsuperscript{mon·}tseṅ₄}},
@@ -9588,6 +10014,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-24}
 \paragraph{\textoversetlarge{09-24}{\huge{觲}}}
 {\large{seṅ}},
 \textit{sieṅ};	%0821a
@@ -9600,6 +10027,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-25}
 \paragraph{\textoversetlarge{09-25}{\huge{晴}}}
 {\large{tseṅ₅}},
 \textit{dzieṅ};	%812
@@ -9709,6 +10137,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-26}
 \paragraph{\textoversetlarge{09-26}{\huge{平}}}
 {\large{peṅ}},
 \textit{beanH};	%0825a
@@ -9733,8 +10162,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-27}
 \paragraph{\textoversetlarge{09-27}{\huge{甹}}}
-{\large{leṅ₈}},
+{\large{leṅ}},
 \textit{pheṅ};	%0839a
 娉	%ping1 / pīng
 {\large{\textsuperscript{fem·}leṅ₈}},
@@ -9748,6 +10178,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-28}
 \paragraph{\textoversetlarge{09-28}{\huge{竝}}}
 {\large{peṅ₂}},
 \textit{beṅX};	%0840a
@@ -9757,8 +10188,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-29}
 \paragraph{\textoversetlarge{09-29}{\huge{并}}}
-{\large{peṅ₃}},
+{\large{peṅ}},
 \textit{pyieṅ};	%0824a, 0824b
 \textit{pyieṅH};
 併	%bing4
@@ -9816,6 +10248,7 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-30}
 \paragraph{\textoversetlarge{09-30}{\huge{冥}}}
 {\large{meṅ}},
 \textit{meṅ};	%0841a
@@ -9843,8 +10276,9 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-31}
 \paragraph{\textoversetlarge{09-31}{\huge{名}}}
-{\large{meṅ₂}},
+{\large{meṅ}},
 \textit{myieṅ};	%0826a
 銘	%ming2 / míng
 {\large{\textsuperscript{met·}meṅ₂}},
@@ -9852,12 +10286,14 @@ Relevant article by Boltz.
 }
 
 \pilotentry{%
+\gsctarget{09-32}
 \paragraph{\textoversetlarge{09-32}{\huge{命}}}
-{\large{  *meṅ}},
+{\large{meṅ}},
 \textit{miaeṅH};	%0762a
 }
 
 \pilotentry{%
+\gsctarget{09-33}
 \paragraph{\textoversetlarge{09-33}{\huge{鳴}}}
 {\large{reṅ₂}},
 \textit{miaeṅ};	%0827a
@@ -10232,13 +10668,16 @@ I have left off at GSR 100
 }
 
 \pilotentry{%
+\gsctarget{10-14}
 \paragraph{\textoversetlarge{10-14}{\huge{𧱓}}}
 {\large{to}},
 \textit{tuwH};	%1246a
 }
 
 \pilotentry{%
+\gsctarget{10-15}
 \paragraph{\textoversetlarge{10-15}{\huge{斲}}}
+{\large{t\textoverset{a}{o}k}},
 \textit{ṭaewk};	%1235b
 鬭	%dou4
 {\large{\textsuperscript{pugn˸}t\textoverset{a}{o}k}},
@@ -10264,6 +10703,7 @@ I have left off at GSR 100
 }
 
 \pilotentry{%
+\gsctarget{10-17}
 \paragraph{\textoversetlarge{10-17}{\huge{鬥}}}
 {\large{to₂}},
 \textit{tuwH};	%1234a
@@ -10332,14 +10772,16 @@ thuwX	thuwX	0129i
 }
 
 \pilotentry{%
+\gsctarget{10-20}
 \paragraph{\textoversetlarge{10-20}{\huge{馵}}}
 {\large{tok}},
 \textit{ciuH};	%1232a
 }
 
 \pilotentry{%
+\gsctarget{10-21}
 \paragraph{\textoversetlarge{10-21}{\huge{殳}}}
-{\large{to₃}},
+{\large{to}},
 \textit{jiu};	%0130a
 投	%tou2 / tóu
 {\large{\textsuperscript{man·}to₃}},
@@ -10433,12 +10875,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{10-25}
 \paragraph{\textoversetlarge{10-25}{\huge{窳}}}
 {\large{lo}},
 \textit{yuX};	%1243b
 }
 
 \pilotentry{%
+\gsctarget{10-26}
 \paragraph{\textoversetlarge{10-26}{\huge{戍}}}
 {\large{no}},
 \textit{śiuH};	%1243c
@@ -10451,6 +10895,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{10-28}
 \paragraph{\textoversetlarge{10-28}{\huge{陋}}}
 {\large{ro}},
 \textit{luwH};	%1246b
@@ -10519,6 +10964,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{10-30}
 \paragraph{\textoversetlarge{10-30}{\huge{須}}}
 {\large{n\textoverset{b}{o}}},
 \textit{siu};	%0133a
@@ -10534,8 +10980,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{10-31}
 \paragraph{\textoversetlarge{10-31}{\huge{需}}}
-{\large{so}},
+{\large{no}},
 \textit{siu};	%0134a
 繻	%ru2 / xu1
 {\large{\textsuperscript{ser·}so}},
@@ -10570,6 +11017,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{10-32}
 \paragraph{\textoversetlarge{10-32}{\huge{乳}}}
 {\large{no₂}},
 \textit{ñiuX};	%0135a
@@ -10582,6 +11030,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{10-34}
 \paragraph{\textoversetlarge{10-34}{\huge{奏}}}
 {\large{ts\textoverset{a}{o}}},
 \textit{tsuwH};	%1229a
@@ -10594,6 +11043,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{10-35}
 \paragraph{\textoversetlarge{10-35}{\huge{取}}}
 {\large{tso}},
 \textit{tshiuH};	%0131a
@@ -10658,8 +11108,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{10-36}
 \paragraph{\textoversetlarge{10-36}{\huge{芻}}}
-{\large{ts\textoverset{b}{o}₂}},
+{\large{tshr\textoverset{b}{o}}},
 \textit{tṣhiu};	%0132a
 趨	%qu1 / qū
 {\large{\textsuperscript{curr·}ts\textoverset{b}{o}₂}},
@@ -10683,6 +11134,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{10-37}
 \paragraph{\textoversetlarge{10-37}{\huge{叜}}}
 {\large{  *su}},
 \textit{suwX};	%1097a
@@ -10732,12 +11184,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{10-38}
 \paragraph{\textoversetlarge{10-38}{\huge{裒}}}
 {\large{pu}},
 \textit{buw};	%1230a
 }
 
 \pilotentry{%
+\gsctarget{10-39}
 \paragraph{\textoversetlarge{10-39}{\huge{付}}}
 {\large{po}},
 \textit{piuH};	%0136a
@@ -10797,12 +11251,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{10-40}
 \paragraph{\textoversetlarge{10-40}{\huge{鳧}}}
 {\large{po₂}},
 \textit{biu};	%0137a
 }
 
 \pilotentry{%
+\gsctarget{11-05}
 \paragraph{\textoversetlarge{11-05}{\huge{局}}}
 {\large{k\textoverset{b}{o}k}},
 \textit{giəwk};	%1214a
@@ -10818,6 +11274,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-06}
 \paragraph{\textoversetlarge{11-06}{\huge{屋}}}
 {\large{q\textoverset{a}{o}k}},
 \textit{quwk};	%1204a
@@ -10846,18 +11303,21 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-07}
 \paragraph{\textoversetlarge{11-07}{\huge{勖}}}
 {\large{mok}},
 \textit{hiəwk};	%1217a
 }
 
 \pilotentry{%
+\gsctarget{11-08}
 \paragraph{\textoversetlarge{11-08}{\huge{岳}}}
 {\large{ṅok}},
 \textit{ṅaewk};	%1227a
 }
 
 \pilotentry{%
+\gsctarget{11-09}
 \paragraph{\textoversetlarge{11-09}{\huge{玉}}}
 {\large{ṅok₂}},
 \textit{ṅiəwk};	%1216a
@@ -10867,8 +11327,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-10}
 \paragraph{\textoversetlarge{11-10}{\huge{獄}}}
-{\large{ṅok₃}},
+{\large{ŋrok}},
 \textit{ṅiəwk};	%1215a
 嶽	%yue4 / yuè
 {\large{\textsuperscript{mon˸}ṅok₃}},
@@ -10879,14 +11340,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-11}
 \paragraph{\textoversetlarge{11-11}{\huge{禿}}}
 {\large{tok₂}},
 \textit{thuwk};	%1205a
 }
 
 \pilotentry{%
+\gsctarget{11-12}
 \paragraph{\textoversetlarge{11-12}{\huge{蜀}}}
-{\large{tok₃}},
+{\large{tok}},
 \textit{jiəwk};	%1224a
 蠋	%zhu2
 {\large{\textsuperscript{serp·}tok₃}},
@@ -10958,8 +11421,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-13}
 \paragraph{\textoversetlarge{11-13}{\huge{豖}}}
-{\large{tok₄}},
+{\large{tok}},
 \textit{ṭhiəwk};	%1218a
 啄	%zhuo2 / zhuó
 {\large{\textsuperscript{or·}tok₄}},
@@ -10989,6 +11453,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-14}
 \paragraph{\textoversetlarge{11-14}{\huge{谷}}}
 {\large{qok}},
 \textit{kuwk};	%1202a
@@ -11016,6 +11481,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-15}
 \paragraph{\textoversetlarge{11-15}{\huge{彔}}}
 {\large{rok}},
 \textit{luwk};	%1208a
@@ -11049,8 +11515,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-16}
 \paragraph{\textoversetlarge{11-16}{\huge{鹿}}}
-{\large{myk₄}},
+{\large{myk}},
 \textit{luwk};	%1209a
 摝	%lu4
 {\large{\textsuperscript{man·}myk₄}},
@@ -11064,6 +11531,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-17}
 \paragraph{\textoversetlarge{11-17}{\huge{辱}}}
 {\large{nok}},
 \textit{ñiəwk};	%1223a
@@ -11085,6 +11553,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-18}
 \paragraph{\textoversetlarge{11-18}{\huge{族}}}
 {\large{ts\textoverset{a}{o}k}},
 \textit{dzuwk};	%1206a
@@ -11104,6 +11573,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-19}
 \paragraph{\textoversetlarge{11-19}{\huge{足}}}
 {\large{tsok}},
 \textit{tsiəwk};	%1219a
@@ -11120,14 +11590,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-20}
 \paragraph{\textoversetlarge{11-20}{\huge{粟}}}
 {\large{sok}},
 \textit{siəwk};	%1221a
 }
 
 \pilotentry{%
+\gsctarget{11-21}
 \paragraph{\textoversetlarge{11-21}{\huge{束}}}
-{\large{tok₅}},
+{\large{tok}},
 \textit{śiəwk};	%1222a
 誎	%cu4
 {\large{\textsuperscript{dic·}tok₅}},
@@ -11172,6 +11644,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-22}
 \paragraph{\textoversetlarge{11-22}{\huge{卜}}}
 {\large{pok}},
 \textit{puwk};	%1210a
@@ -11196,6 +11669,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-23}
 \paragraph{\textoversetlarge{11-23}{\huge{菐}}}
 {\large{p\textoverset{a}{o}k}},
 \textit{buwk};	%1211a
@@ -11225,6 +11699,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{11-24}
 \paragraph{\textoversetlarge{11-24}{\huge{木}}}
 {\large{m\textoverset{a}{o}k}},
 \textit{muwk};	%1212a
@@ -11240,6 +11715,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-01}
 \paragraph{\textoversetlarge{12-01}{\huge{工}}}
 {\large{koṅ}},
 \textit{kuwṅ};	%1172a
@@ -11328,14 +11804,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-02}
 \paragraph{\textoversetlarge{12-02}{\huge{孔}}}
 {\large{koṅ₂}},
 \textit{khuwṅX};	%1174a
 }
 
 \pilotentry{%
+\gsctarget{12-03}
 \paragraph{\textoversetlarge{12-03}{\huge{廾}}}
-{\large{k\textoverset{b}{o}ṅ₂}},
+{\large{k\textoverset{b}{o}ṅ}},
 \textit{kiəwṅX};	%1182a
 𠬞	%gong3 / gǒng
 {\large{k\textoverset{b}{o}ṅ₂}},
@@ -11394,8 +11872,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-05}
 \paragraph{\textoversetlarge{12-05}{\huge{凶}}}
-{\large{q\textoverset{b}{o}ṅ}},
+{\large{qh\textoverset{b}{o}ṅ}},
 \textit{hiəwṅ};	%1183a
 兇	%xiong1
 {\large{q\textoverset{b}{o}ṅ\textsuperscript{˸儿}}},
@@ -11422,12 +11901,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-07}
 \paragraph{\textoversetlarge{12-07}{\huge{妐}}}
 {\large{qoṅ}},
 \textit{ciəwṅ};	%1189a
 }
 
 \pilotentry{%
+\gsctarget{12-08}
 \paragraph{\textoversetlarge{12-08}{\huge{重}}}
 {\large{toṅ}},
 \textit{ḍiəwṅ};	%1188a
@@ -11516,6 +11997,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-09}
 \paragraph{\textoversetlarge{12-09}{\huge{同}}}
 {\large{l\textoverset{a}{o}ṅ}},
 \textit{duwṅ};	%1176a
@@ -11547,6 +12029,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-10}
 \paragraph{\textoversetlarge{12-10}{\huge{用}}}
 {\large{loṅ}},
 \textit{yiəwṅH};	%1185a
@@ -11612,8 +12095,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-11}
 \paragraph{\textoversetlarge{12-11}{\huge{容}}}
-{\large{q\textoverset{b}{o}ṅ₃}},
+{\large{q\textoverset{b}{o}ṅ}},
 \textit{yiəwṅ};	%1187a
 溶	%rong2
 {\large{\textsuperscript{aq·}q\textoverset{b}{o}ṅ₃}},
@@ -11624,8 +12108,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-12}
 \paragraph{\textoversetlarge{12-12}{\huge{舂}}}
-{\large{toṅ₃}},
+{\large{toṅ}},
 \textit{śiəwṅ};	%1192a
 摏	%chong1
 {\large{\textsuperscript{man·}toṅ₃}},
@@ -11638,8 +12123,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-13}
 \paragraph{\textoversetlarge{12-13}{\huge{公}}}
-{\large{qoṅ₂}},
+{\large{qoṅ}},
 \textit{kuwṅ};	%1173a
 瓮	%weng4 / wèng
 {\large{qoṅ₂\textsuperscript{˸teg}}},
@@ -11663,14 +12149,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-14}
 \paragraph{\textoversetlarge{12-14}{\huge{弄}}}
 {\large{roṅ}},
 \textit{luwṅH};	%1180a
 }
 
 \pilotentry{%
+\gsctarget{12-15}
 \paragraph{\textoversetlarge{12-15}{\huge{龍}}}
-{\large{roṅ₂}},
+{\large{roṅ}},
 \textit{liəwṅ};	%1193a
 \textit{maewṅ};
 壟	%long3
@@ -11706,6 +12194,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-16}
 \paragraph{\textoversetlarge{12-16}{\huge{茸}}}
 {\large{noṅ}},
 \textit{ñiəwṅ};	%1194a
@@ -11713,12 +12202,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-18}
 \paragraph{\textoversetlarge{12-18}{\huge{宂}}}
 {\large{noṅ₂}},
 \textit{ñiəwṅX};	%1196a
 }
 
 \pilotentry{%
+\gsctarget{12-19}
 \paragraph{\textoversetlarge{12-19}{\huge{囱}}}
 {\large{s\textoverset{a}{o}ṅ}},
 \textit{tṣhaewṅ};	%1199a
@@ -11770,8 +12261,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-20}
 \paragraph{\textoversetlarge{12-20}{\huge{㚇}}}
-{\large{s\textoverset{a}{o}ṅ₅}},
+{\large{s\textoverset{a}{o}ṅ}},
 \textit{tsuwṅ};	%1177a
 \textit{tsuwṅH};
 惾	%zong1
@@ -11789,14 +12281,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-21}
 \paragraph{\textoversetlarge{12-21}{\huge{叢}}}
 {\large{soṅ}},
 \textit{dzuwṅ};	%1178a
 }
 
 \pilotentry{%
+\gsctarget{12-22}
 \paragraph{\textoversetlarge{12-22}{\huge{从}}}
-{\large{soṅ₂}},
+{\large{tsoṅ}},
 \textit{dziəwṅ};	%1191a
 \begin{itemize}[noitemsep]
 \item {\Large{從}}	%cong2 / zong4 / cong1 / zong1 / zong3 / cóng
@@ -11825,18 +12319,21 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-23}
 \paragraph{\textoversetlarge{12-23}{\huge{送}}}
 {\large{soṅ₃}},
 \textit{suwṅH};	%1179a
 }
 
 \pilotentry{%
+\gsctarget{12-24}
 \paragraph{\textoversetlarge{12-24}{\huge{雙}}}
 {\large{soṅ₄}},
 \textit{ṣaewṅ};	%1200a
 }
 
 \pilotentry{%
+\gsctarget{12-25}
 \paragraph{\textoversetlarge{12-25}{\huge{丰}}}
 {\large{poṅ}},
 \textit{phiəwṅ};	%1197a
@@ -11923,6 +12420,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-26}
 \paragraph{\textoversetlarge{12-26}{\huge{尨}}}
 {\large{m\textoverset{a}{o}ṅ}},
 \textit{maewṅ};	%1201a
@@ -11938,8 +12436,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{12-27}
 \paragraph{\textoversetlarge{12-27}{\huge{蒙}}}
-{\large{m\textoverset{a}{o}ṅ₂}},
+{\large{m\textoverset{a}{o}ṅ}},
 \textit{muwṅ};	%1181a
 幪	%meng3
 {\large{\textsuperscript{lint·}m\textoverset{a}{o}ṅ₂}},
@@ -11960,8 +12459,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-01}
 \paragraph{\textoversetlarge{13-01}{\huge{皐}}}
-{\large{ku₄}},
+{\large{ku₆}},
 \textit{kaw};	%1040a
 槹	%gao1
 {\large{\textsuperscript{arb·}ku₄}},
@@ -12017,14 +12517,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-02}
 \paragraph{\textoversetlarge{13-02}{\huge{杲}}}
 {\large{ku₈}},
 \textit{kawX};	%1244c
 }
 
 \pilotentry{%
+\gsctarget{13-03}
 \paragraph{\textoversetlarge{13-03}{\huge{丂}}}
-{\large{ku₉}},
+{\large{ku}},
 \textit{khawX};	%1041a
 攷	%kao3
 {\large{ku₉\textsuperscript{·fer}}},
@@ -12057,20 +12559,23 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-04}
 \paragraph{\textoversetlarge{13-04}{\huge{昊}}}
 {\large{ɡu₂}},
 \textit{ḫawX};	%1042a
 }
 
 \pilotentry{%
+\gsctarget{13-05}
 \paragraph{\textoversetlarge{13-05}{\huge{顥}}}
 {\large{ɡu₃}},
 \textit{ḫawX};	%1043a
 }
 
 \pilotentry{%
+\gsctarget{13-06}
 \paragraph{\textoversetlarge{13-06}{\huge{韭}}}
-{\large{ku₁₁}},
+{\large{ku}},
 \textit{kiuwX};	%1065a
 韮	%jiu3
 {\large{\textsuperscript{herb˸}ku₁₁}},
@@ -12078,8 +12583,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-07}
 \paragraph{\textoversetlarge{13-07}{\huge{咎}}}
-{\large{ku₁₂}},
+{\large{ku}},
 \textit{giuwX};	%1068a
 \textit{kaw};
 𣓌	%gao1 / gao3
@@ -12095,6 +12601,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-08}
 \paragraph{\textoversetlarge{13-08}{\huge{丩}}}
 {\large{kiw}},
 \textit{kyiw};	%1064a
@@ -12131,6 +12638,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-09}
 \paragraph{\textoversetlarge{13-09}{\huge{好}}}
 {\large{qu}},
 \textit{hawH};	%1044a
@@ -12138,14 +12646,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-10}
 \paragraph{\textoversetlarge{13-10}{\huge{薅}}}
 {\large{qu₂}},
 \textit{haw};	%1244d
 }
 
 \pilotentry{%
+\gsctarget{13-11}
 \paragraph{\textoversetlarge{13-11}{\huge{休}}}
-{\large{qu₃}},
+{\large{qu}},
 \textit{hiuw};	%1070a
 咻	%xiu1
 {\large{\textsuperscript{or·}qu₃}},
@@ -12177,8 +12687,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-12}
 \paragraph{\textoversetlarge{13-12}{\huge{臭}}}
-{\large{qu₅}},
+{\large{qhu}},
 \textit{chiuwH};	%1088a
 嗅	%xiu4 / xiù
 {\large{\textsuperscript{or·}qu₅}},
@@ -12189,14 +12700,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-13}
 \paragraph{\textoversetlarge{13-13}{\huge{醜}}}
 {\large{qu₆}},
 \textit{chiuwX};	%1089a
 }
 
 \pilotentry{%
+\gsctarget{13-14}
 \paragraph{\textoversetlarge{13-14}{\huge{憂}}}
-{\large{qu₇}},
+{\large{qu}},
 \textit{qiuw};	%1071a
 優	%you1 / yōu
 {\large{\textsuperscript{hom·}qu₇}},
@@ -12216,12 +12729,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-15}
 \paragraph{\textoversetlarge{13-15}{\huge{麀}}}
 {\large{qu₈}},
 \textit{qiuw};	%1072a
 }
 
 \pilotentry{%
+\gsctarget{13-16}
 \paragraph{\textoversetlarge{13-16}{\huge{幺}}}
 {\large{ʔiw}},
 \textit{qew};	%1115a
@@ -12254,18 +12769,21 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-17}
 \paragraph{\textoversetlarge{13-17}{\huge{窅}}}
 {\large{qew}},
 \textit{qewX};	%1245a
 }
 
 \pilotentry{%
+\gsctarget{13-18}
 \paragraph{\textoversetlarge{13-18}{\huge{饕}}}
 {\large{ku₁₃}},
 \textit{thaw};	%1244h
 }
 
 \pilotentry{%
+\gsctarget{13-19}
 \paragraph{\textoversetlarge{13-19}{\huge{舟}}}
 {\large{tu}},
 \textit{ciuw};	%1084a
@@ -12290,8 +12808,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-20}
 \paragraph{\textoversetlarge{13-20}{\huge{州}}}
-{\large{tu₃}},
+{\large{tu}},
 \textit{ciuw};	%1086a
 洲	%zhou1 / zhōu
 {\large{\textsuperscript{aq·}tu₃}},
@@ -12302,8 +12821,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-21}
 \paragraph{\textoversetlarge{13-21}{\huge{讎}}}
-{\large{tu₄}},
+{\large{tu}},
 \textit{jiuw};	%1091a
 犨	%chou1
 {\large{tu₄\textsuperscript{˸bos}}},
@@ -12317,6 +12837,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-22}
 \paragraph{\textoversetlarge{13-22}{\huge{鑄}}}
 {\large{ɡlu}},
 \textit{ciuH};	%1090a'
@@ -12389,6 +12910,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-23}
 \paragraph{\textoversetlarge{13-23}{\huge{肘}}}
 {\large{ku₁₄}},
 \textit{ṭiuwX};	%1073a
@@ -12407,12 +12929,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-24}
 \paragraph{\textoversetlarge{13-24}{\huge{盩}}}
 {\large{tu₇}},
 \textit{ṭiuw};	%1074a
 }
 
 \pilotentry{%
+\gsctarget{13-25}
 \paragraph{\textoversetlarge{13-25}{\huge{鳥}}}
 {\large{tiw}},
 \textit{tewX};	%1116a
@@ -12509,6 +13033,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-27}
 \paragraph{\textoversetlarge{13-27}{\huge{舀}}}
 {\large{lu}},
 \textit{yiewX};	%1078a
@@ -12539,8 +13064,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-30}
 \paragraph{\textoversetlarge{13-30}{\huge{由}}}
-{\large{lu₂}},
+{\large{lu}},
 \textit{yuw};	%1079a
 柚	%zhou2 / you4
 {\large{\textsuperscript{arb·}lu₂}},
@@ -12590,12 +13116,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-31}
 \paragraph{\textoversetlarge{13-31}{\huge{牖}}}
 {\large{lu₃}},
 \textit{yuwX};	%1082a
 }
 
 \pilotentry{%
+\gsctarget{13-32}
 \paragraph{\textoversetlarge{13-32}{\huge{攸}}}
 {\large{liw}},
 \textit{yuw};	%1077a
@@ -12665,8 +13193,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-33}
 \paragraph{\textoversetlarge{13-33}{\huge{斿}}}
-{\large{lu₄}},
+{\large{lu}},
 \textit{yuw};	%1080a
 游	%you2 / yóu
 {\large{\textsuperscript{aq·}lu₄}},
@@ -12680,8 +13209,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-34}
 \paragraph{\textoversetlarge{13-34}{\huge{卣}}}
-{\large{lu₅}},
+{\large{lu}},
 \textit{yuw};	%1081a
 \textit{yuwX};
 逌	%you2
@@ -12690,8 +13220,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-35}
 \paragraph{\textoversetlarge{13-35}{\huge{囚}}}
-{\large{lu₆}},
+{\large{lu}},
 \textit{ziuw};	%1094a
 泅	%qiu2 / qiú
 {\large{\textsuperscript{aq·}lu₆}},
@@ -12699,6 +13230,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-36}
 \paragraph{\textoversetlarge{13-36}{\huge{酉}}}
 {\large{ru}},
 \textit{yuwX};	%1096a
@@ -12753,14 +13285,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-37}
 \paragraph{\textoversetlarge{13-37}{\huge{狖}}}
 {\large{lu₇}},
 \textit{yuwH};	%1246c
 }
 
 \pilotentry{%
+\gsctarget{13-38}
 \paragraph{\textoversetlarge{13-38}{\huge{首}}}
-{\large{lu₈}},
+{\large{lu}},
 \textit{śiuwH};	%1102a
 \textit{śiuwX};
 \begin{itemize}[noitemsep]
@@ -12776,8 +13310,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-39}
 \paragraph{\textoversetlarge{13-39}{\huge{秀}}}
-{\large{lu₁₀}},
+{\large{lu}},
 \textit{siuwH};	%1095a
 琇	%xiu4
 {\large{\textsuperscript{gem·}lu₁₀}},
@@ -12792,8 +13327,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-40}
 \paragraph{\textoversetlarge{13-40}{\huge{守}}}
-{\large{tu₈}},
+{\large{tsu}},
 \textit{śiuwH};	%1099a
 \textit{śiuwX};
 狩	%shou4 / shòu
@@ -12802,30 +13338,35 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-41}
 \paragraph{\textoversetlarge{13-41}{\huge{獸}}}
 {\large{tu₉}},
 \textit{śiuwH};	%1100a
 }
 
 \pilotentry{%
+\gsctarget{13-42}
 \paragraph{\textoversetlarge{13-42}{\huge{手}}}
 {\large{nu}},
 \textit{śiuwX};	%1101a
 }
 
 \pilotentry{%
+\gsctarget{13-43}
 \paragraph{\textoversetlarge{13-43}{\huge{老}}}
 {\large{ru₃}},
 \textit{lawX};	%1055a
 }
 
 \pilotentry{%
+\gsctarget{13-44}
 \paragraph{\textoversetlarge{13-44}{\huge{牢}}}
 {\large{ru₄}},
 \textit{law};	%1056a
 }
 
 \pilotentry{%
+\gsctarget{13-45}
 \paragraph{\textoversetlarge{13-45}{\huge{翏}}}
 {\large{riw}},
 \textit{liewH};	%1069a
@@ -12898,6 +13439,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-46}
 \paragraph{\textoversetlarge{13-46}{\huge{流}}}
 {\large{ru₅}},
 \textit{liuw};	%1104a
@@ -12910,6 +13452,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-47}
 \paragraph{\textoversetlarge{13-47}{\huge{卯}}}
 {\large{mu}},
 \textit{maewX};	%1114a
@@ -12981,8 +13524,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-48}
 \paragraph{\textoversetlarge{13-48}{\huge{柔}}}
-{\large{nu₂}},
+{\large{nu}},
 \textit{ñiuw};	%1105a
 揉	%rou2
 {\large{\textsuperscript{man·}nu₂}},
@@ -13009,8 +13553,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-50}
 \paragraph{\textoversetlarge{13-50}{\huge{丑}}}
-{\large{nu₃}},
+{\large{nu}},
 \textit{ṭhiuwX};	%1076a
 杻	%niu3
 {\large{\textsuperscript{arb·}nu₃}},
@@ -13030,6 +13575,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-51}
 \paragraph{\textoversetlarge{13-51}{\huge{早}}}
 {\large{tsu}},
 \textit{tsawX};	%1049a
@@ -13039,6 +13585,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-52}
 \paragraph{\textoversetlarge{13-52}{\huge{屮}}}
 {\large{kat}},
 \textit{tshawX};	%1052a
@@ -13048,14 +13595,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-53}
 \paragraph{\textoversetlarge{13-53}{\huge{棗}}}
 {\large{tsu₂}},
 \textit{tsawX};	%1050a
 }
 
 \pilotentry{%
+\gsctarget{13-54}
 \paragraph{\textoversetlarge{13-54}{\huge{造}}}
-{\large{tsu₃}},
+{\large{tsu}},
 \textit{dzawX};	%1051a
 \textit{tshawH};
 慥	%zao4
@@ -13067,8 +13616,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-55}
 \paragraph{\textoversetlarge{13-55}{\huge{曹}}}
-{\large{tsu₄}},
+{\large{tsu}},
 \textit{dzaw};	%1053a
 螬	%cao2
 {\large{\textsuperscript{serp·}tsu₄}},
@@ -13089,6 +13639,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-56}
 \paragraph{\textoversetlarge{13-56}{\huge{皂}}}
 {\large{su}},
 \textit{dzawX};	%1054a
@@ -13098,6 +13649,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-57}
 \paragraph{\textoversetlarge{13-57}{\huge{秋}}}
 {\large{tsiw}},
 \textit{tshiuw};	%1092a
@@ -13133,6 +13685,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-58}
 \paragraph{\textoversetlarge{13-58}{\huge{就}}}
 {\large{tsuk}},
 \textit{dziuwH};	%1093a
@@ -13148,8 +13701,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-59}
 \paragraph{\textoversetlarge{13-59}{\huge{爪}}}
-{\large{tsu₅}},
+{\large{tsru}},
 \textit{tṣaewX};	%1111a
 抓	%zhua1 / zhuā
 {\large{\textsuperscript{man·}tsu₅}},
@@ -13159,6 +13713,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-60}
 \paragraph{\textoversetlarge{13-60}{\huge{㕚}}}
 {\large{su₂}},
 \textit{tṣaewX};	%1112a
@@ -13188,8 +13743,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-61}
 \paragraph{\textoversetlarge{13-61}{\huge{帚}}}
-{\large{py₈}},
+{\large{py}},
 \textit{ciuwX};	%1087a
 箒	%zhou3
 {\large{\textsuperscript{bamb˸}py₈}},
@@ -13205,14 +13761,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-62}
 \paragraph{\textoversetlarge{13-62}{\huge{蒐}}}
 {\large{su₄}},
 \textit{ṣiuw};	%1098a
 }
 
 \pilotentry{%
+\gsctarget{13-64}
 \paragraph{\textoversetlarge{13-64}{\huge{保}}}
-{\large{pu₂}},
+{\large{pu}},
 \textit{pawX};	%1057a
 葆	%bao3
 {\large{\textsuperscript{herb˸}pu₂}},
@@ -13230,32 +13788,37 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-65}
 \paragraph{\textoversetlarge{13-65}{\huge{報}}}
 {\large{puk}},
 \textit{pawH};	%1058a
 }
 
 \pilotentry{%
+\gsctarget{13-66}
 \paragraph{\textoversetlarge{13-66}{\huge{寶}}}
 {\large{pu₃}},
 \textit{pawX};	%1059a
 }
 
 \pilotentry{%
+\gsctarget{13-67}
 \paragraph{\textoversetlarge{13-67}{\huge{鴇}}}
 {\large{pu₄}},
 \textit{pawX};	%1060b
 }
 
 \pilotentry{%
+\gsctarget{13-68}
 \paragraph{\textoversetlarge{13-68}{\huge{虣}}}
 {\large{pok₂}},
 \textit{bawH};	%1061a
 }
 
 \pilotentry{%
+\gsctarget{13-69}
 \paragraph{\textoversetlarge{13-69}{\huge{缶}}}
-{\large{pu₅}},
+{\large{pu}},
 \textit{piuwX};	%1107a
 㯱	%pao1
 {\large{pu₅\textsuperscript{˸arb}}},
@@ -13263,12 +13826,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-70}
 \paragraph{\textoversetlarge{13-70}{\huge{阜}}}
 {\large{pu₆}},
 \textit{biuwX};	%1108a
 }
 
 \pilotentry{%
+\gsctarget{13-71}
 \paragraph{\textoversetlarge{13-71}{\huge{髟}}}
 {\large{sam}},
 \textit{pyiew};	%1154a
@@ -13286,8 +13851,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-72}
 \paragraph{\textoversetlarge{13-72}{\huge{包}}}
-{\large{pu₇}},
+{\large{pu}},
 \textit{paew};	%1113a
 胞	%bao1 / bāo
 {\large{\textsuperscript{carn·}pu₇}},
@@ -13337,8 +13903,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-73}
 \paragraph{\textoversetlarge{13-73}{\huge{孚}}}
-{\large{pu₈}},
+{\large{pu}},
 \textit{phiu};	%1233a
 俘	%fu2
 {\large{\textsuperscript{hom·}pu₈}},
@@ -13377,8 +13944,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-74}
 \paragraph{\textoversetlarge{13-74}{\huge{冒}}}
-{\large{muk₂}},
+{\large{muk}},
 \textit{mawH};	%1062a
 \textit{mək};
 媢	%mao4 / mào
@@ -13393,14 +13961,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-75}
 \paragraph{\textoversetlarge{13-75}{\huge{牡}}}
 {\large{mu₅}},
 \textit{muwX};	%1063a
 }
 
 \pilotentry{%
+\gsctarget{13-76}
 \paragraph{\textoversetlarge{13-76}{\huge{矛}}}
-{\large{mu₆}},
+{\large{mu}},
 \textit{miuw};	%1109a
 \textit{muw};
 茅	%mao2 / máo
@@ -13460,8 +14030,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-77}
 \paragraph{\textoversetlarge{13-77}{\huge{牟}}}
-{\large{mu₁₀}},
+{\large{mu}},
 \textit{miuw};	%1110a
 恈	%mou2
 {\large{\textsuperscript{cor·}mu₁₀}},
@@ -13479,8 +14050,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{13-78}
 \paragraph{\textoversetlarge{13-78}{\huge{戊}}}
-{\large{mu₁₁}},
+{\large{mu}},
 \textit{muwH};	%1231a
 茂	%mao4
 {\large{\textsuperscript{herb˸}mu₁₁}},
@@ -13488,6 +14060,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-02}
 \paragraph{\textoversetlarge{14-02}{\huge{匊}}}
 {\large{kuk}},
 \textit{kiuwk};	%1017a
@@ -13525,8 +14098,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-03}
 \paragraph{\textoversetlarge{14-03}{\huge{學}}}
-{\large{kuk₄}},
+{\large{kuk}},
 \textit{haewk};	%1038a
 斆	%xiao4
 {\large{kuk₄\textsuperscript{·fer}}},
@@ -13551,6 +14125,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-04}
 \paragraph{\textoversetlarge{14-04}{\huge{奧}}}
 {\large{ʔuk}},
 \textit{qawH};	%1045a
@@ -13571,6 +14146,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-05}
 \paragraph{\textoversetlarge{14-05}{\huge{毒}}}
 {\large{tuk}},
 \textit{dəwk};	%1016a
@@ -13581,6 +14157,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-06}
 \paragraph{\textoversetlarge{14-06}{\huge{祝}}}
 {\large{tuk₂}},
 \textit{ciuwH};	%1025a
@@ -13592,8 +14169,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-07}
 \paragraph{\textoversetlarge{14-07}{\huge{孰}}}
-{\large{tuk₃}},
+{\large{tuk}},
 \textit{jiuwk};	%1026a
 熟	%shu2 / shú
 {\large{tuk₃\textsuperscript{˸ign}}},
@@ -13604,8 +14182,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-08}
 \paragraph{\textoversetlarge{14-08}{\huge{竹}}}
-{\large{tuk₄}},
+{\large{tuk}},
 \textit{ṭiuwk};	%1019a
 𥲒	%zhu4
 {\large{tuk₄\textsuperscript{˸arb}}},
@@ -13628,12 +14207,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-09}
 \paragraph{\textoversetlarge{14-09}{\huge{晝}}}
 {\large{tu₁₀}},
 \textit{ṭiuwH};	%1075a
 }
 
 \pilotentry{%
+\gsctarget{14-10}
 \paragraph{\textoversetlarge{14-10}{\huge{粥}}}
 {\large{quk}},
 \textit{ciuwk};	%1024a
@@ -13644,18 +14225,21 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-11}
 \paragraph{\textoversetlarge{14-11}{\huge{育}}}
 {\large{quk₂}},
 \textit{yuwk};	%1020a
 }
 
 \pilotentry{%
+\gsctarget{14-12}
 \paragraph{\textoversetlarge{14-12}{\huge{毓}}}
 {\large{quk₃}},
 \textit{yuwk};	%1021a
 }
 
 \pilotentry{%
+\gsctarget{14-13}
 \paragraph{\textoversetlarge{14-13}{\huge{逐}}}
 {\large{lik}},
 \textit{ḍiuwk};	%1022a
@@ -13669,8 +14253,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-14}
 \paragraph{\textoversetlarge{14-14}{\huge{賣}}}
-{\large{me₂}},
+{\large{lok}},
 \textit{yuwk};	%1023a
 儥	%yu4
 {\large{\textsuperscript{hom·}me₂}},
@@ -13729,8 +14314,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-15}
 \paragraph{\textoversetlarge{14-15}{\huge{畜}}}
-{\large{quk₄}},
+{\large{quk}},
 \textit{ṭhiuwH};	%1018a
 \textit{ṭhiuwk};
 \textit{hiuwH};
@@ -13752,6 +14338,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-16}
 \paragraph{\textoversetlarge{14-16}{\huge{六}}}
 {\large{ruk}},
 \textit{liuwk};	%1032a
@@ -13773,6 +14360,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-17}
 \paragraph{\textoversetlarge{14-17}{\huge{肉}}}
 {\large{nuk}},
 \textit{ñiuwH};	%1033a
@@ -13780,8 +14368,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-18}
 \paragraph{\textoversetlarge{14-18}{\huge{尗}}}
-{\large{tuk₆}},
+{\large{tuk}},
 \textit{śiuwk};	%1031a
 蔋	%di2
 {\large{\textsuperscript{herb˸}tuk₆}},
@@ -13848,6 +14437,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-19}
 \paragraph{\textoversetlarge{14-19}{\huge{鼀}}}
 {\large{suk}},
 \textit{tshiuwk};	%1027a
@@ -13863,8 +14453,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-20}
 \paragraph{\textoversetlarge{14-20}{\huge{宿}}}
-{\large{suk₃}},
+{\large{suk}},
 \textit{siuwH};	%1029a
 \textit{siuwk};
 縮	%suo1
@@ -13876,12 +14467,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-21}
 \paragraph{\textoversetlarge{14-21}{\huge{夙}}}
 {\large{suk₄}},
 \textit{siuwk};	%1030a
 }
 
 \pilotentry{%
+\gsctarget{14-22}
 \paragraph{\textoversetlarge{14-22}{\huge{肅}}}
 {\large{sik}},
 \textit{siuwk};	%1028a
@@ -13920,8 +14513,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-23}
 \paragraph{\textoversetlarge{14-23}{\huge{复}}}
-{\large{puk₂}},
+{\large{puk}},
 \textit{biuwk};	%1034a
 輹	%fu4 / fù
 {\large{\textsuperscript{vehic·}puk₂}},
@@ -13952,18 +14546,21 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{14-24}
 \paragraph{\textoversetlarge{14-24}{\huge{目}}}
 {\large{muk₃}},
 \textit{miuwk};	%1036a
 }
 
 \pilotentry{%
+\gsctarget{14-25}
 \paragraph{\textoversetlarge{14-25}{\huge{穆}}}
 {\large{mik₃}},
 \textit{miuwk};	%1035a
 }
 
 \pilotentry{%
+\gsctarget{15-01}
 \paragraph{\textoversetlarge{15-01}{\huge{宮}}}
 {\large{kuṅ}},
 \textit{kiuwṅ};	%1006a
@@ -13986,6 +14583,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{15-02}
 \paragraph{\textoversetlarge{15-02}{\huge{降}}}
 {\large{kum}},
 \textit{haewṅ};	%1015a
@@ -14018,6 +14616,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{15-03}
 \paragraph{\textoversetlarge{15-03}{\huge{冬}}}
 {\large{tuṅ}},
 \textit{təwṅ};	%1002a
@@ -14030,6 +14629,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{15-04}
 \paragraph{\textoversetlarge{15-04}{\huge{眾}}}
 {\large{tuṅ₂}},
 \textit{ciuwṅH};	%1010a
@@ -14044,8 +14644,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{15-05}
 \paragraph{\textoversetlarge{15-05}{\huge{充}}}
-{\large{tuṅ₃}},
+{\large{tuṅ}},
 \textit{chiuwṅ};	%1011a
 統	%tong3
 {\large{\textsuperscript{ser·}tuṅ₃}},
@@ -14053,8 +14654,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{15-06}
 \paragraph{\textoversetlarge{15-06}{\huge{中}}}
-{\large{tuṅ₄}},
+{\large{tuṅ}},
 \textit{ṭiuwṅ};	%1007a
 \textit{ṭiuwṅH};
 仲	%zhong4 / zhòng
@@ -14079,8 +14681,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{15-07}
 \paragraph{\textoversetlarge{15-07}{\huge{蟲}}}
-{\large{luṅ}},
+{\large{luṅ₃}},
 \textit{ḍiuwṅ};	%1009a
 𢥞	%chong1
 {\large{\textsuperscript{cor·}luṅ}},
@@ -14109,6 +14712,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{15-08}
 \paragraph{\textoversetlarge{15-08}{\huge{肜}}}
 {\large{ruṅ}},
 \textit{yuwṅ};	%1008a
@@ -14130,8 +14734,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{15-09}
 \paragraph{\textoversetlarge{15-09}{\huge{農}}}
-{\large{noṅ₃}},
+{\large{noṅ}},
 \textit{nəwṅ};	%1005a
 辳	%nong2
 {\large{noṅ₃}},
@@ -14161,6 +14766,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{15-10}
 \paragraph{\textoversetlarge{15-10}{\huge{戎}}}
 {\large{nuṅ}},
 \textit{ñiuwṅ};	%1013a
@@ -14170,18 +14776,21 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{15-11}
 \paragraph{\textoversetlarge{15-11}{\huge{嵩}}}
 {\large{suṅ}},
 \textit{siuwṅ};	%1012a
 }
 
 \pilotentry{%
+\gsctarget{15-12}
 \paragraph{\textoversetlarge{15-12}{\huge{宋}}}
 {\large{sum}},
 \textit{səwṅH};	%1004a
 }
 
 \pilotentry{%
+\gsctarget{15-13}
 \paragraph{\textoversetlarge{15-13}{\huge{宗}}}
 {\large{tsuṅ}},
 \textit{tsəwṅ};	%1003a
@@ -14197,6 +14806,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{15-14}
 \paragraph{\textoversetlarge{15-14}{\huge{豐}}}
 {\large{p\textoverset{b}{o}ṅ}},
 \textit{phiuwṅ};	%1014a
@@ -14206,12 +14816,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{15-15}
 \paragraph{\textoversetlarge{15-15}{\huge{賵}}}
 {\large{muṅ}},
 \textit{phiuwṅH};	%1253a
 }
 
 \pilotentry{%
+\gsctarget{16-01}
 \paragraph{\textoversetlarge{16-01}{\huge{高}}}
 {\large{k\textoverset{a}{a}w}},
 \textit{kaw};	%1129a
@@ -14304,8 +14916,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-02}
 \paragraph{\textoversetlarge{16-02}{\huge{羔}}}
-{\large{ku₁₅}},
+{\large{ku}},
 \textit{kaw};	%1244a
 䅵	%zhuo2
 {\large{\textsuperscript{gran·}ku₁₅}},
@@ -14341,6 +14954,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-03}
 \paragraph{\textoversetlarge{16-03}{\huge{喬}}}
 {\large{k\textoverset{b}{a}w}},
 \textit{giew};	%1138a
@@ -14401,8 +15015,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-06}
 \paragraph{\textoversetlarge{16-06}{\huge{交}}}
-{\large{k\textoverset{a}{a}w₅}},
+{\large{k\textoverset{a}{a}w}},
 \textit{kaew};	%1166a
 窔	%yao4
 {\large{\textsuperscript{cav˸}k\textoverset{a}{a}w₅}},
@@ -14486,8 +15101,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-07}
 \paragraph{\textoversetlarge{16-07}{\huge{爻}}}
-{\large{k\textoverset{a}{a}w₇}},
+{\large{k\textoverset{a}{a}w}},
 \textit{ḫaew};	%1167a
 𢼂	%jiao4
 {\large{k\textoverset{a}{a}w₇\textsuperscript{·fer}}},
@@ -14513,8 +15129,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-08}
 \paragraph{\textoversetlarge{16-08}{\huge{号}}}
-{\large{ku₁₆}},
+{\large{gaw}},
 \textit{ḫawH};	%1041p
 號	%hao2 / háo
 {\large{ku₁₆\textsuperscript{·tigr}}},
@@ -14544,8 +15161,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-09}
 \paragraph{\textoversetlarge{16-09}{\huge{孝}}}
-{\large{qu₉}},
+{\large{qu}},
 \textit{haewH};	%1168a
 哮	%xiao1 / xiao4
 {\large{\textsuperscript{or·}qu₉}},
@@ -14570,6 +15188,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-10}
 \paragraph{\textoversetlarge{16-10}{\huge{夭}}}
 {\large{ʔaw}},
 \textit{qawX};	%1141a
@@ -14615,8 +15234,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-11}
 \paragraph{\textoversetlarge{16-11}{\huge{要}}}
-{\large{ʔew}},
+{\large{qew}},
 \textit{qyiew};	%1142a
 \textit{qyiewH};
 腰	%yao1 / yāo
@@ -14631,12 +15251,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-12}
 \paragraph{\textoversetlarge{16-12}{\huge{囂}}}
 {\large{ṅow}},
 \textit{hiew};	%1140a
 }
 
 \pilotentry{%
+\gsctarget{16-13}
 \paragraph{\textoversetlarge{16-13}{\huge{敖}}}
 {\large{ṅ\textoverset{a}{o}w}},
 \textit{ṅaw};	%1130a
@@ -14679,6 +15301,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-14}
 \paragraph{\textoversetlarge{16-14}{\huge{堯}}}
 {\large{ṅew}},
 \textit{ṅew};	%1164a
@@ -14749,6 +15372,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-15}
 \paragraph{\textoversetlarge{16-15}{\huge{刀}}}
 {\large{taw}},
 \textit{taw};	%1131a
@@ -14830,14 +15454,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-16}
 \paragraph{\textoversetlarge{16-16}{\huge{盜}}}
 {\large{taw₃}},
 \textit{dawH};	%1133a
 }
 
 \pilotentry{%
+\gsctarget{16-17}
 \paragraph{\textoversetlarge{16-17}{\huge{朝}}}
-{\large{t\textoverset{b}{a}w₂}},
+{\large{tr\textoverset{b}{a}w}},
 \textit{ḍiew};	%1143a
 \textit{ṭiew};
 潮	%chao2 / cháo
@@ -14846,20 +15472,23 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-18}
 \paragraph{\textoversetlarge{16-18}{\huge{肇}}}
 {\large{law}},
 \textit{ḍiewX};	%1146a
 }
 
 \pilotentry{%
+\gsctarget{16-19}
 \paragraph{\textoversetlarge{16-19}{\huge{鼂}}}
 {\large{tew}},
 \textit{ḍiew};	%1147a
 }
 
 \pilotentry{%
+\gsctarget{16-20}
 \paragraph{\textoversetlarge{16-20}{\huge{兆}}}
-{\large{law₂}},
+{\large{law}},
 \textit{ḍiewX};	%1145a
 垗	%zhao4
 {\large{\textsuperscript{terr·}law₂}},
@@ -14939,6 +15568,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-21}
 \paragraph{\textoversetlarge{16-21}{\huge{䍃}}}
 {\large{l\textoverset{b}{a}w}},
 \textit{yiew};	%1144a
@@ -14991,6 +15621,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-22}
 \paragraph{\textoversetlarge{16-22}{\huge{少}}}
 {\large{sew}},
 \textit{śiewH};	%1149e
@@ -15002,6 +15633,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-23}
 \paragraph{\textoversetlarge{16-23}{\huge{勞}}}
 {\large{raw}},
 \textit{law};	%1135a
@@ -15012,6 +15644,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-24}
 \paragraph{\textoversetlarge{16-24}{\huge{𤋯}}}
 {\large{rew}},
 \textit{liew};	%1151a
@@ -15080,6 +15713,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-26}
 \paragraph{\textoversetlarge{16-26}{\huge{窅}}}
 {\large{qew₂}},
 \textit{qewX};	%1245a
@@ -15096,6 +15730,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-27}
 \paragraph{\textoversetlarge{16-27}{\huge{擾}}}
 {\large{miw}},
 \textit{ñiewX};	%1152a
@@ -15114,8 +15749,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-28}
 \paragraph{\textoversetlarge{16-28}{\huge{羔}}}
-{\large{ku₁₇}},
+{\large{ku}},
 \textit{kaw};	%1244a
 䅵	%zhuo2
 {\large{\textsuperscript{gran·}ku₁₇}},
@@ -15151,8 +15787,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-29}
 \paragraph{\textoversetlarge{16-29}{\huge{羔}}}
-{\large{ku₁₈}},
+{\large{ku}},
 \textit{kaw};	%1244a
 䅵	%zhuo2
 {\large{\textsuperscript{gran·}ku₁₈}},
@@ -15188,6 +15825,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-30}
 \paragraph{\textoversetlarge{16-30}{\huge{喿}}}
 {\large{s\textoverset{a}{a}w}},
 \textit{sawH};	%1134a
@@ -15235,8 +15873,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-31}
 \paragraph{\textoversetlarge{16-31}{\huge{焦}}}
-{\large{sew₂}},
+{\large{sew}},
 \textit{tsiew};	%1148a
 燋	%jiao1 / zhuo2
 {\large{\textsuperscript{ign·}sew₂}},
@@ -15281,6 +15920,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-32}
 \paragraph{\textoversetlarge{16-32}{\huge{巢}}}
 {\large{tsaw}},
 \textit{dẓaew};	%1169a
@@ -15307,8 +15947,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-33}
 \paragraph{\textoversetlarge{16-33}{\huge{小}}}
-{\large{sew₃}},
+{\large{sew}},
 \textit{siewX};	%1149a
 少	%shao4 / shao3 / shào / shǎo
 {\large{sew₃\textsuperscript{˸丿}}},
@@ -15397,18 +16038,21 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-34}
 \paragraph{\textoversetlarge{16-34}{\huge{笑}}}
 {\large{law₃}},
 \textit{siewH};	%1150a
 }
 
 \pilotentry{%
+\gsctarget{16-35}
 \paragraph{\textoversetlarge{16-35}{\huge{表}}}
 {\large{paw}},
 \textit{piewX};	%1153a
 }
 
 \pilotentry{%
+\gsctarget{16-36}
 \paragraph{\textoversetlarge{16-36}{\huge{髟}}}
 {\large{sam₂}},
 \textit{pyiew};	%1154a
@@ -15417,12 +16061,14 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-37}
 \paragraph{\textoversetlarge{16-37}{\huge{猋}}}
 {\large{pew}},
 \textit{pyiew};	%1155a
 }
 
 \pilotentry{%
+\gsctarget{16-38}
 \paragraph{\textoversetlarge{16-38}{\huge{驫}}}
 {\large{piw}},
 \textit{pyiew};	%1156a
@@ -15430,8 +16076,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-39}
 \paragraph{\textoversetlarge{16-39}{\huge{𤐫}}}
-{\large{pew₂}},
+{\large{pew₄}},
 \textit{phyiew};	%1157a
 \textit{phyiewH};
 𤒾	%biao1
@@ -15490,8 +16137,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-40}
 \paragraph{\textoversetlarge{16-40}{\huge{麃}}}
-{\large{pew₅}},
+{\large{pew}},
 \textit{baew};	%1170a
 \textit{piew};
 儦	%biao1
@@ -15515,6 +16163,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-41}
 \paragraph{\textoversetlarge{16-41}{\huge{毛}}}
 {\large{m\textoverset{a}{a}w}},
 \textit{maw};	%1137a
@@ -15544,8 +16193,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-42}
 \paragraph{\textoversetlarge{16-42}{\huge{皃}}}
-{\large{mek₃}},
+{\large{mek}},
 \textit{maewH};	%1171a
 \begin{itemize}[noitemsep]
 \item {\Large{貌}}	%mao4 / mào
@@ -15562,6 +16212,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-43}
 \paragraph{\textoversetlarge{16-43}{\huge{苗}}}
 {\large{maw}},
 \textit{miew};	%1159a
@@ -15575,8 +16226,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-44}
 \paragraph{\textoversetlarge{16-44}{\huge{眇}}}
-{\large{mew}},
+{\large{mew₃}},
 \textit{myiewX};	%1158a
 鈔	%miao3
 {\large{\textsuperscript{met·}mew}},
@@ -15605,14 +16257,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{16-45}
 \paragraph{\textoversetlarge{16-45}{\huge{淼}}}
 {\large{mew₄}},
 \textit{myiewX};	%1161a
 }
 
 \pilotentry{%
+\gsctarget{17-01}
 \paragraph{\textoversetlarge{17-01}{\huge{隺}}}
-{\large{k\textoverset{a}{a}k₄}},
+{\large{k\textoverset{a}{a}k}},
 \textit{həwk};	%1117a
 鶴	%he4 / hè
 {\large{k\textoverset{a}{a}k₄\textsuperscript{·av}}},
@@ -15627,8 +16281,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{17-02}
 \paragraph{\textoversetlarge{17-02}{\huge{虐}}}
-{\large{ṅ\textoverset{b}{a}k}},
+{\large{ŋ\textoverset{b}{a}k}},
 \textit{ṅiak};	%1118a
 瘧	%nüe4
 {\large{\textsuperscript{infirm·}ṅ\textoverset{b}{a}k}},
@@ -15639,8 +16294,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{17-03}
 \paragraph{\textoversetlarge{17-03}{\huge{弔}}}
-{\large{tek₅}},
+{\large{tek}},
 \textit{tek};	%1165a
 \textit{tewH};
 盄	%zhao1
@@ -15649,6 +16305,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{17-05}
 \paragraph{\textoversetlarge{17-05}{\huge{勺}}}
 {\large{qek}},
 \textit{jiak};	%1120a
@@ -15700,8 +16357,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{17-06}
 \paragraph{\textoversetlarge{17-06}{\huge{龠}}}
-{\large{lek₃}},
+{\large{lek}},
 \textit{yak};	%1119a
 瀹	%yue4
 {\large{\textsuperscript{aq·}lek₃}},
@@ -15727,8 +16385,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{17-07}
 \paragraph{\textoversetlarge{17-07}{\huge{翟}}}
-{\large{lek₅}},
+{\large{lek}},
 \textit{dek};	%1124a
 糴	%di2
 {\large{\textsuperscript{intro·}lek₅}},
@@ -15774,8 +16433,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{17-08}
 \paragraph{\textoversetlarge{17-08}{\huge{樂}}}
-{\large{rek₄}},
+{\large{rek}},
 \textit{lak};	%1125a
 \textit{liewH};
 \textit{ṅaewH};
@@ -15814,6 +16474,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{17-09}
 \paragraph{\textoversetlarge{17-09}{\huge{弱}}}
 {\large{nek}},
 \textit{ñiak};	%1123a
@@ -15833,6 +16494,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{17-11}
 \paragraph{\textoversetlarge{17-11}{\huge{鑿}}}
 {\large{tsak}},
 \textit{dzak};	%1128a
@@ -15848,8 +16510,9 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{17-12}
 \paragraph{\textoversetlarge{17-12}{\huge{爵}}}
-{\large{tsek₅}},
+{\large{tsek}},
 \textit{tsiak};	%1121a
 爝	%jue2
 {\large{\textsuperscript{ign·}tsek₅}},
@@ -15866,14 +16529,16 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{17-13}
 \paragraph{\textoversetlarge{17-13}{\huge{雀}}}
 {\large{tsek₆}},
 \textit{tsiak};	%1122a
 }
 
 \pilotentry{%
+\gsctarget{17-14}
 \paragraph{\textoversetlarge{17-14}{\huge{暴}}}
-{\large{p\textoverset{a}{a}k₃}},
+{\large{p\textoverset{a}{a}k}},
 \textit{bawH};	%1136a
 \textit{buwk};
 曝	%bao4 / pù
@@ -15892,6 +16557,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{17-15}
 \paragraph{\textoversetlarge{17-15}{\huge{駁}}}
 {\large{puk₄}},
 \textit{paewk};	%1127a
@@ -15901,6 +16567,7 @@ yiuX.	%yuX	0126g
 }
 
 \pilotentry{%
+\gsctarget{17-16}
 \paragraph{\textoversetlarge{17-16}{\huge{豹}}}
 {\large{pek₂}},
 \textit{paewH};	%1244k
@@ -16034,6 +16701,7 @@ qay}},
 }
 
 \pilotentry{%
+\gsctarget{18-02}
 \paragraph{\textoversetlarge{18-02}{\huge{个}}}
 {\large{kar}},
 \textit{kaH};	%0349a
@@ -16258,6 +16926,7 @@ Acc. to Wiktionary to be united with 虍 xu
 }
 
 \pilotentry{%
+\gsctarget{18-09}
 \paragraph{\textoversetlarge{18-09}{\huge{它}}}
 {\large{lay}},
 \textit{tha};		%0004a
@@ -16392,6 +17061,7 @@ Acc. to Wiktionary to be united with 虍 xu
 }
 
 \pilotentry{%
+\gsctarget{18-10}
 \paragraph{\textoversetlarge{18-10}{\huge{羅}}}
 {\large{r\textoverset{a}{a}y}},
 \textit{la};	%0006a
@@ -16434,6 +17104,7 @@ Acc. to Wiktionary to be united with 虍 xu
 }
 
 \pilotentry{%
+\gsctarget{18-12}
 \paragraph{\textoversetlarge{18-12}{\huge{那}}}
 {\large{na₃}},
 \textit{na};	%0350a
@@ -16579,6 +17250,7 @@ Acc. to Wiktionary to be united with 虍 xu
 }
 
 \pilotentry{%
+\gsctarget{18-17}
 \paragraph{\textoversetlarge{18-17}{\huge{罷}}}
 {\large{pay₂}},
 \textit{beaX};	%0026a
@@ -16589,6 +17261,7 @@ Acc. to Wiktionary to be united with 虍 xu
 }
 
 \pilotentry{%
+\gsctarget{18-18}
 \paragraph{\textoversetlarge{18-18}{\huge{麻}}}
 {\large{may}},
 \textit{mae},	%kae	%0015a
@@ -16653,6 +17326,7 @@ Acc. to Wiktionary to be united with 虍 xu
 }
 
 \pilotentry{%
+\gsctarget{18-19}
 \paragraph{\textoversetlarge{18-19}{\huge{毀}}}
 {\large{may₂}},
 \textit{hiweX};	%0356a
@@ -16662,6 +17336,7 @@ Acc. to Wiktionary to be united with 虍 xu
 }
 
 \pilotentry{%
+\gsctarget{19-01}
 \paragraph{\textoversetlarge{19-01}{\huge{戈}}}
 %ge1
 {\large{kuay}},
@@ -16679,6 +17354,7 @@ Acc. to Wiktionary to be united with 虍 xu
 }
 
 \pilotentry{%
+\gsctarget{19-02}
 \paragraph{\textoversetlarge{19-02}{\huge{果}}}
 {\large{k\textoverset{a}{o}r}},
 \textit{khwaX};	%0351a
@@ -16724,12 +17400,14 @@ Acc. to Wiktionary to be united with 虍 xu
 }
 
 \pilotentry{%
+\gsctarget{19-03}
 \paragraph{\textoversetlarge{19-03}{\huge{𩰬}}}
 {\large{kuay₂}},
 \textit{kwa};	%0352a
 }
 
 \pilotentry{%
+\gsctarget{19-04}
 \paragraph{\textoversetlarge{19-04}{\huge{咼}}}
 {\large{kuay}},
 %咼	%wai1
@@ -16782,6 +17460,7 @@ Acc. to Wiktionary to be united with 虍 xu
 }
 
 \pilotentry{%
+\gsctarget{19-06}
 \paragraph{\textoversetlarge{19-06}{\huge{為}}}	%wei2
 {\large{quay}},
 \textit{ḫiwe},	%hjwe	0027a
@@ -16847,6 +17526,7 @@ Acc. to Wiktionary to be united with 虍 xu
 }
 
 \pilotentry{%
+\gsctarget{19-09}
 \paragraph{\textoversetlarge{19-09}{\huge{隓}}}
 {\large{loy}},
 \textit{dwaX};	%0011a
@@ -16897,8 +17577,9 @@ Acc. to Wiktionary to be united with 虍 xu
 }
 
 \pilotentry{%
+\gsctarget{19-10}
 \paragraph{\textoversetlarge{19-10}{\huge{委}}}
-{\large{qoy₂}},
+{\large{qoy}},
 \textit{qiwe};	%0357a
 \textit{qiweH};
 \textit{qiweX};
@@ -17081,6 +17762,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{19-18}
 \paragraph{\textoversetlarge{19-18}{\includegraphics[width=9mm]{U+26760.png}}}
 	%luo3
 {\large{r\textoverset{a}{o}y}},
@@ -17097,6 +17779,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{19-19}
 \paragraph{\textoversetlarge{19-19}{\huge{妥}}}
 {\large{noy}},
 \textit{thwaX};	%0354a
@@ -17117,6 +17800,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{19-21}
 \paragraph{\textoversetlarge{19-21}{\huge{坐}}}
 {\large{tsoy}},
  %zuo4
@@ -17155,6 +17839,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{19-22}
 \paragraph{\textoversetlarge{19-22}{\includegraphics[width=9mm]{U+27D2A.png}}}
 	%suo3
 {\large{s\textoverset{a}{o}y}},
@@ -17172,6 +17857,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{19-23}
 \paragraph{\textoversetlarge{19-23}{\huge{衰}}}
 {\large{suy}},
 \textit{ṣwiy};	%0355a
@@ -17193,6 +17879,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{20-01}
 \paragraph{\textoversetlarge{20-01}{\huge{㓞}}}
 {\large{ket}},
 \textit{kheat};	%0279a
@@ -17238,8 +17925,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{20-02}
 \paragraph{\textoversetlarge{20-02}{\huge{介}}}
-{\large{kep₂}},
+{\large{kep}},
 \textit{keayH};	%0327a
 \textit{keat};
 价	%jie4
@@ -17267,6 +17955,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{20-03}
 \paragraph{\textoversetlarge{20-03}{\huge{夬}}}
 {\large{kuet}},
 \textit{kwaeyH};	%0312a
@@ -17308,6 +17997,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{20-04}
 \paragraph{\textoversetlarge{20-04}{\huge{軋}}}
 {\large{qyt}},
 \textit{qeat};	%0280a
@@ -17318,20 +18008,23 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{20-05}
 \paragraph{\textoversetlarge{20-05}{\huge{隉}}}
 {\large{ṅet}},
 \textit{ṅet};	%1256a
 }
 
 \pilotentry{%
+\gsctarget{20-06}
 \paragraph{\textoversetlarge{20-06}{\huge{帠}}}
 {\large{ṅy₃}},
 \textit{ṅieyH};	%0331a
 }
 
 \pilotentry{%
+\gsctarget{20-07}
 \paragraph{\textoversetlarge{20-07}{\huge{臬}}}
-{\large{ṅet₂}},
+{\large{ṅet}},
 \textit{ṅet};	%0285a
 闑	%nie4 / niè
 {\large{\textsuperscript{port˸}ṅet₂}},
@@ -17346,12 +18039,14 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{20-08}
 \paragraph{\textoversetlarge{20-08}{\huge{設}}}
 {\large{ṅet₃}},
 \textit{śiet};	%0290a
 }
 
 \pilotentry{%
+\gsctarget{20-09}
 \paragraph{\textoversetlarge{20-09}{\huge{隉}}}
 {\large{ṅet₄}},
 \textit{ṅet};	%1256a
@@ -17377,18 +18072,21 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{20-10}
 \paragraph{\textoversetlarge{20-10}{\huge{舌}}}
 {\large{lat}},
 \textit{źiet};	%0288a
 }
 
 \pilotentry{%
+\gsctarget{20-11}
 \paragraph{\textoversetlarge{20-11}{\huge{竊}}}
 {\large{tset}},
 \textit{tshet};	%0309a
 }
 
 \pilotentry{%
+\gsctarget{20-12}
 \paragraph{\textoversetlarge{20-12}{\huge{𢧵}}}
 {\large{set}},
 \textit{dzet};	%0310a
@@ -17398,8 +18096,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{20-13}
 \paragraph{\textoversetlarge{20-13}{\huge{埶}}}
-{\large{ṅet₆}},
+{\large{ṅet}},
 \textit{ṅieyH};	%0330a
 \textit{śieyH};
 摰	%nie4
@@ -17442,12 +18141,14 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{20-14}
 \paragraph{\textoversetlarge{20-14}{\huge{八}}}
 {\large{pet}},
 \textit{peat};	%0281a
 }
 
 \pilotentry{%
+\gsctarget{20-15}
 \paragraph{\textoversetlarge{20-15}{\huge{別}}}
 {\large{pet₂}},
 \textit{biet};	%0292a
@@ -17455,8 +18156,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{20-16}
 \paragraph{\textoversetlarge{20-16}{\huge{敝}}}
-{\large{pet₃}},
+{\large{pet}},
 \textit{byieyH};	%0341a
 幣	%bi4 / bì
 {\large{pet₃\textsuperscript{˸lint}}},
@@ -17492,12 +18194,14 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{20-17}
 \paragraph{\textoversetlarge{20-17}{\huge{拜}}}
 {\large{pot}},
 \textit{peayH};	%0328a
 }
 
 \pilotentry{%
+\gsctarget{20-18}
 \paragraph{\textoversetlarge{20-18}{\huge{蔑}}}
 {\large{met}},
 \textit{met};	%0311a
@@ -17525,8 +18229,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{20-19}
 \paragraph{\textoversetlarge{20-19}{\huge{烕}}}
-{\large{met₂}},
+{\large{met}},
 \textit{hyiwet};	%0294a
 滅	%mie4 / miè
 {\large{\textsuperscript{aq·}met₂}},
@@ -17537,8 +18242,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-01}
 \paragraph{\textoversetlarge{21-01}{\huge{匃}}}
-{\large{kat₂}},
+{\large{kat}},
 \textit{kayH};	%0313a
 \textit{kat};
 \begin{itemize}[noitemsep]
@@ -17632,8 +18338,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-02}
 \paragraph{\textoversetlarge{21-02}{\huge{害}}}
-{\large{k\textoverset{a}{a}t₂}},
+{\large{k\textoverset{a}{a}t}},
 \textit{hayH};	%0314a
 \textit{hat};
 犗	%jie4 / jiè
@@ -17651,20 +18358,23 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-03}
 \paragraph{\textoversetlarge{21-03}{\huge{舝}}}
 {\large{ɡat}},
 \textit{ḫaet};	%0282a
 }
 
 \pilotentry{%
+\gsctarget{21-04}
 \paragraph{\textoversetlarge{21-04}{\huge{孑}}}
 {\large{ket₄}},
 \textit{kiet};	%0283a
 }
 
 \pilotentry{%
+\gsctarget{21-05}
 \paragraph{\textoversetlarge{21-05}{\huge{桀}}}
-{\large{k\textoverset{b}{a}t}},
+{\large{kr\textoverset{b}{a}t}},
 \textit{giet};	%0284a
 \textit{kiet};
 傑	%jie2 / jié
@@ -17673,24 +18383,28 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-06}
 \paragraph{\textoversetlarge{21-06}{\huge{憩}}}
 {\large{kat₄}},
 \textit{khieyH};	%0329a
 }
 
 \pilotentry{%
+\gsctarget{21-07}
 \paragraph{\textoversetlarge{21-07}{\huge{瘞}}}
 {\large{qep}},
 \textit{qieyH};	%0332a
 }
 
 \pilotentry{%
+\gsctarget{21-08}
 \paragraph{\textoversetlarge{21-08}{\huge{枿}}}
 {\large{ṅat}},
 \textit{ṅat};	%0268a
 }
 
 \pilotentry{%
+\gsctarget{21-09}
 \paragraph{\textoversetlarge{21-09}{\huge{歺}}}
 {\large{ṅ\textoverset{a}{a}t}},
 \textit{ṅat};	%0269b
@@ -17700,8 +18414,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-10}
 \paragraph{\textoversetlarge{21-10}{\huge{乂}}}
-{\large{ṅat₂}},
+{\large{ŋat}},
 \textit{ṅiəyH};	%0347a
 刈	%yi4
 {\large{ṅat₂}},
@@ -17713,8 +18428,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-11}
 \paragraph{\textoversetlarge{21-11}{\huge{辥}}}
-{\large{ṅet₈}},
+{\large{ṅet}},
 \textit{siet};	%0289a
 𧀼	%xue1
 {\large{ṅet₈}},
@@ -17744,8 +18460,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-12}
 \paragraph{\textoversetlarge{21-12}{\huge{大}}}
-{\large{lat₂}},
+{\large{lat}},
 \textit{daH};	%0317a
 \textit{dayH};
 汏	%tai4 / tuo2
@@ -17781,14 +18498,16 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-13}
 \paragraph{\textoversetlarge{21-13}{\huge{泰}}}
 {\large{lat₃}},
 \textit{thayH};	%0316a
 }
 
 \pilotentry{%
+\gsctarget{21-14}
 \paragraph{\textoversetlarge{21-14}{\huge{𦍒}}}
-{\large{l\textoverset{a}{a}t₂}},
+{\large{l\textoverset{a}{a}t}},
 \textit{that};	%0271a
 \begin{itemize}[noitemsep]
 \item {\Large{達}}	%da2 / ta4 / dá
@@ -17806,6 +18525,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-15}
 \paragraph{\textoversetlarge{21-15}{\huge{帶}}}
 {\large{tat}},
 \textit{tayH};	%0315a
@@ -17832,6 +18552,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-16}
 \paragraph{\textoversetlarge{21-16}{\huge{筮}}}
 {\large{tet}},
 \textit{jieyH};	%0336a
@@ -17847,8 +18568,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-17}
 \paragraph{\textoversetlarge{21-17}{\huge{制}}}
-{\large{tet₂}},
+{\large{tet}},
 \textit{cieyH};	%0335a
 製	%zhi4 / zhì
 {\large{tet₂\textsuperscript{˸vest}}},
@@ -17863,14 +18585,16 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-18}
 \paragraph{\textoversetlarge{21-18}{\huge{彘}}}
 {\large{lat₄}},
 \textit{ḍieyH};	%0334a
 }
 
 \pilotentry{%
+\gsctarget{21-19}
 \paragraph{\textoversetlarge{21-19}{\huge{折}}}
-{\large{tet₃}},
+{\large{tet}},
 \textit{dey};	%0287a
 \textit{jiet};
 \textit{ciet};
@@ -17909,6 +18633,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-20}
 \paragraph{\textoversetlarge{21-20}{\huge{撤}}}
 {\large{tet₄}},
 \textit{ḍiet};	%0286b
@@ -17936,6 +18661,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-21}
 \paragraph{\textoversetlarge{21-21}{\huge{曳}}}
 {\large{let}},
 \textit{yieyH};	%0338a
@@ -17948,12 +18674,14 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-22}
 \paragraph{\textoversetlarge{21-22}{\huge{裔}}}
 {\large{let₂}},
 \textit{yieyH};	%0333a
 }
 
 \pilotentry{%
+\gsctarget{21-23}
 \paragraph{\textoversetlarge{21-23}{\huge{世}}}
 {\large{l\textoverset{b}{a}p}},
 \textit{śieyH};	%0339a
@@ -17994,6 +18722,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-24}
 \paragraph{\textoversetlarge{21-24}{\huge{剌}}}
 {\large{ra₅}},
 \textit{lat};	%0272a
@@ -18023,6 +18752,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-25}
 \paragraph{\textoversetlarge{21-25}{\huge{列}}}
 {\large{ret}},
 \textit{liet};	%0291a
@@ -18054,6 +18784,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-26}
 \paragraph{\textoversetlarge{21-26}{\huge{蠆}}}
 {\large{myt}},
 \textit{ṭhaeyH};	%0326a
@@ -18101,6 +18832,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-27}
 \paragraph{\textoversetlarge{21-27}{\huge{柰}}}
 {\large{nat}},
 \textit{nayH};	%0318a
@@ -18110,8 +18842,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-28}
 \paragraph{\textoversetlarge{21-28}{\huge{祭}}}
-{\large{tset₂}},
+{\large{tset}},
 \textit{tsieyH};	%0337a
 \textit{tṣeayH};
 穄	%ji4 / jì
@@ -18135,6 +18868,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-29}
 \paragraph{\textoversetlarge{21-29}{\huge{杀}}}
 {\large{sat}},
 \textit{tshayH};	%0319a
@@ -18158,6 +18892,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-30}
 \paragraph{\textoversetlarge{21-30}{\huge{癶}}}
 {\large{pat}},
 \textit{pat};	%0275a
@@ -18187,8 +18922,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-31}
 \paragraph{\textoversetlarge{21-31}{\huge{犮}}}
-{\large{pot₂}},
+{\large{pot}},
 \textit{bat};	%0276a
 跋	%ba2
 {\large{\textsuperscript{ped·}pot₂}},
@@ -18239,8 +18975,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-33}
 \paragraph{\textoversetlarge{21-33}{\huge{伐}}}
-{\large{pat₄}},
+{\large{pat}},
 \textit{biət};	%0307a
 茷	%pei4 / pèi
 {\large{\textsuperscript{herb˸}pat₄}},
@@ -18248,12 +18985,14 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-34}
 \paragraph{\textoversetlarge{21-34}{\huge{罰}}}
 {\large{pat₅}},
 \textit{biət};	%0308a
 }
 
 \pilotentry{%
+\gsctarget{21-35}
 \paragraph{\textoversetlarge{21-35}{\huge{貝}}}
 {\large{p\textoverset{a}{a}t}},
 \textit{payH};	%0320a
@@ -18267,12 +19006,14 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-36}
 \paragraph{\textoversetlarge{21-36}{\huge{吠}}}
 {\large{pot₃}},
 \textit{biəyH};	%0348a
 }
 
 \pilotentry{%
+\gsctarget{21-37}
 \paragraph{\textoversetlarge{21-37}{\huge{末}}}
 {\large{m\textoverset{a}{a}t}},
 \textit{mat};	%0277a
@@ -18286,10 +19027,12 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{21-38}
 \paragraph{\textoversetlarge{21-38}{\huge{21-38}}}
 }
 
 \pilotentry{%
+\gsctarget{22-01}
 \paragraph{\textoversetlarge{22-01}{\huge{氒}}}
 {\large{kot₂}},
 \textit{kiwət};	%0302a
@@ -18336,6 +19079,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-02}
 \paragraph{\textoversetlarge{22-02}{\huge{欮}}}
 {\large{k\textoverset{b}{o}t}},
 \textit{kiwət};	%0301a
@@ -18379,6 +19123,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-03}
 \paragraph{\textoversetlarge{22-03}{\huge{會}}}
 {\large{k\textoverset{a}{o}p}},
 \textit{hwayH};	%0321a
@@ -18424,6 +19169,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-04}
 \paragraph{\textoversetlarge{22-04}{\huge{曰}}}
 {\large{quat}},
 \textit{ḫiwət};	%0304a
@@ -18441,8 +19187,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-05}
 \paragraph{\textoversetlarge{22-05}{\huge{戉}}}
-{\large{quat₂}},
+{\large{gat}},
 \textit{hiwət};	%0303a
 鉞	%yue4 / yuè
 {\large{\textsuperscript{met·}quat₂}},
@@ -18484,12 +19231,14 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-06}
 \paragraph{\textoversetlarge{22-06}{\huge{粵}}}
 {\large{quat₄}},
 \textit{hiwət};	%0305a
 }
 
 \pilotentry{%
+\gsctarget{22-07}
 \paragraph{\textoversetlarge{22-07}{\huge{𥄗}}}
 {\large{q\textoverset{a}{o}t}},
 \textit{qwat};	%0273a
@@ -18499,8 +19248,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-08}
 \paragraph{\textoversetlarge{22-08}{\huge{月}}}
-{\large{ṅat₃}},
+{\large{ṅat}},
 \textit{ṅiwət};	%0306a
 抈	%yue4
 {\large{\textsuperscript{man·}ṅat₃}},
@@ -18518,6 +19268,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-09}
 \paragraph{\textoversetlarge{22-09}{\huge{奪}}}
 {\large{lot}},
 \textit{dwayH};	%0274a
@@ -18525,6 +19276,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-10}
 \paragraph{\textoversetlarge{22-10}{\huge{叕}}}
 {\large{tot}},
 \textit{ṭiweyH};	%0295a
@@ -18568,20 +19320,23 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-11}
 \paragraph{\textoversetlarge{22-11}{\huge{贅}}}
 {\large{kot₃}},
 \textit{cweyH};	%0343a
 }
 
 \pilotentry{%
+\gsctarget{22-12}
 \paragraph{\textoversetlarge{22-12}{\huge{叡}}}
 {\large{qot}},
 \textit{yiweyH};	%0344a
 }
 
 \pilotentry{%
+\gsctarget{22-13}
 \paragraph{\textoversetlarge{22-13}{\huge{兌}}}
-{\large{lot₂}},
+{\large{lot}},
 \textit{dwayH};	%0324a
 \textit{thwayH};
 駾	%tui4
@@ -18635,6 +19390,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-14}
 \paragraph{\textoversetlarge{22-14}{\huge{寽}}}
 {\large{rut}},
 \textit{lwit};	%0299a
@@ -18650,6 +19406,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-16}
 \paragraph{\textoversetlarge{22-16}{\huge{絕}}}
 {\large{tsot}},
 \textit{dziwet};	%0296a
@@ -18666,6 +19423,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-17}
 \paragraph{\textoversetlarge{22-17}{\huge{毳}}}
 {\large{ts\textoverset{b}{o}p}},
 \textit{tshiweyH};	%0345a
@@ -18681,12 +19439,14 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{22-18}
 \paragraph{\textoversetlarge{22-18}{\huge{雪}}}
 {\large{sot}},
 \textit{siwet};	%0297a
 }
 
 \pilotentry{%
+\gsctarget{22-19}
 \paragraph{\textoversetlarge{22-19}{\huge{刷}}}
 {\large{sot₂}},
 \textit{ṣiwet};	%0298a
@@ -18694,6 +19454,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-01}
 \paragraph{\textoversetlarge{23-01}{\huge{肩}}}
 {\large{ken}},
 \textit{ḫen};	%0240a
@@ -18712,8 +19473,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-02}
 \paragraph{\textoversetlarge{23-02}{\huge{見}}}
-{\large{ken₂}},
+{\large{ken}},
 \textit{ḫenH};	%0241a
 \textit{keanH};
 \textit{kenH};
@@ -18737,6 +19499,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-03}
 \paragraph{\textoversetlarge{23-03}{\huge{幵}}}
 {\large{ker}},
 \textit{ken};	%0239a
@@ -18769,8 +19532,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-04}
 \paragraph{\textoversetlarge{23-04}{\huge{遣}}}
-{\large{ken₃}},
+{\large{ken}},
 \textit{khienH};	%0196b
 \textit{khienX};
 繾	%qian3
@@ -18782,8 +19546,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-05}
 \paragraph{\textoversetlarge{23-05}{\huge{閒}}}
-{\large{ken₄}},
+{\large{ken}},
 \textit{ḫean};	%0191a
 蕑	%jian1 / jiān
 {\large{\textsuperscript{herb˸}ken₄}},
@@ -18813,12 +19578,14 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-06}
 \paragraph{\textoversetlarge{23-06}{\huge{閑}}}
 {\large{kan}},
 \textit{ḫean};	%0192a
 }
 
 \pilotentry{%
+\gsctarget{23-07}
 \paragraph{\textoversetlarge{23-07}{\huge{柬}}}
 {\large{k\textoverset{a}{a}n}},
 \textit{keanX};	%0185a
@@ -18869,12 +19636,14 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-08}
 \paragraph{\textoversetlarge{23-08}{\huge{蠲}}}
 {\large{kuiṅ}},
 \textit{kiwen};	%1250f
 }
 
 \pilotentry{%
+\gsctarget{23-09}
 \paragraph{\textoversetlarge{23-09}{\huge{縣}}}
 {\large{kuen}},
 \textit{ḫwen};	%0248a
@@ -18885,6 +19654,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-10}
 \paragraph{\textoversetlarge{23-10}{\huge{員}}}
 {\large{qun}},
 \textit{ḫiun};	%0227a
@@ -18916,6 +19686,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-11}
 \paragraph{\textoversetlarge{23-11}{\huge{瞏}}}
 {\large{kueṅ₂}},
 \textit{giwieṅ};	%0829a
@@ -18937,6 +19708,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-12}
 \paragraph{\textoversetlarge{23-12}{\huge{奐}}}
 {\large{q\textoverset{a}{o}n}},
 \textit{hwanH};	%0167a
@@ -18968,14 +19740,16 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-13}
 \paragraph{\textoversetlarge{23-13}{\huge{幻}}}
 {\large{ɡin₂}},
 \textit{ḫweanH};	%1248c
 }
 
 \pilotentry{%
+\gsctarget{23-14}
 \paragraph{\textoversetlarge{23-14}{\huge{旋}}}
-{\large{quen₂}},
+{\large{quen}},
 \textit{ziwen};	%0236a
 嫙	%xuan2
 {\large{\textsuperscript{fem·}quen₂}},
@@ -18989,6 +19763,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-15}
 \paragraph{\textoversetlarge{23-15}{\huge{燕}}}
 {\large{ʔen}},
 \textit{qen};	%0243a
@@ -19005,6 +19780,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-16}
 \paragraph{\textoversetlarge{23-16}{\huge{顯}}}
 {\large{qen}},
 \textit{henX};	%0242a
@@ -19014,8 +19790,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-17}
 \paragraph{\textoversetlarge{23-17}{\huge{肙}}}
-{\large{quen₃}},
+{\large{quen}},
 \textit{qwen};	%0228a
 蜎	%yuan1 / juan4? / yuān
 {\large{\textsuperscript{serp·}quen₃}},
@@ -19057,12 +19834,14 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-18}
 \paragraph{\textoversetlarge{23-18}{\huge{靦}}}
 {\large{tyn}},
 \textit{thenX};	%0244a
 }
 
 \pilotentry{%
+\gsctarget{23-19}
 \paragraph{\textoversetlarge{23-19}{\huge{晛}}}
 {\large{ken}},
 \textit{ḫenH};	%1250e
@@ -19070,6 +19849,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-20}
 \paragraph{\textoversetlarge{23-20}{\huge{前}}}
 {\large{tsen}},
 \textit{dzen};	%0245a
@@ -19098,6 +19878,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-21}
 \paragraph{\textoversetlarge{23-21}{\huge{鮮}}}
 {\large{ser}},
 \textit{sien};	%0209a
@@ -19108,18 +19889,21 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{23-22}
 \paragraph{\textoversetlarge{23-22}{\huge{鱻}}}
 {\large{len}},
 \textit{sien};	%0211a
 }
 
 \pilotentry{%
+\gsctarget{23-23}
 \paragraph{\textoversetlarge{23-23}{\huge{尟}}}
 {\large{sen}},
 \textit{sienX};	%0210a
 }
 
 \pilotentry{%
+\gsctarget{23-27}
 \paragraph{\textoversetlarge{23-27}{\huge{扁}}}
 {\large{pen}},
 \textit{penX};	%0246a
@@ -19168,8 +19952,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-01}
 \paragraph{\textoversetlarge{24-01}{\huge{干}}}
-{\large{kar₂}},
+{\large{kar}},
 \textit{kan};	%0139a
 馯	%han4
 {\large{\textsuperscript{equ·}kar₂}},
@@ -19269,6 +20054,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-02}
 \paragraph{\textoversetlarge{24-02}{\huge{倝}}}
 {\large{kan₂}},
 \textit{kanH};	%0140a
@@ -19311,6 +20097,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-05}
 \paragraph{\textoversetlarge{24-05}{\huge{寒}}}
 {\large{kan₃}},
 \textit{han};	%0143a
@@ -19340,8 +20127,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-08}
 \paragraph{\textoversetlarge{24-08}{\huge{建}}}
-{\large{k\textoverset{b}{a}n₂}},
+{\large{k\textoverset{b}{a}n}},
 \textit{kiənH};	%0249a
 揵	%jian4 / jian3
 {\large{\textsuperscript{man·}k\textoverset{b}{a}n₂}},
@@ -19371,6 +20159,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-11}
 \paragraph{\textoversetlarge{24-11}{\huge{安}}}
 {\large{ʔ\textoverset{a}{a}n}},
 \textit{qan};	%0146a
@@ -19406,6 +20195,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-12}
 \paragraph{\textoversetlarge{24-12}{\huge{妟}}}
 {\large{qen}},
 \textit{qaenH};	%0253a
@@ -19437,6 +20227,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-17}
 \paragraph{\textoversetlarge{24-17}{\huge{鬳}}}
 {\large{ṅar}},
 \textit{ṅiənH};	%0252a
@@ -19464,6 +20255,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-21}
 \paragraph{\textoversetlarge{24-21}{\huge{單}}}
 {\large{tar}},
 \textit{tan};	%0147a
@@ -19556,6 +20348,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-22}
 \paragraph{\textoversetlarge{24-22}{\huge{旦}}}
 {\large{t\textoverset{a}{a}n}},
 \textit{tanH};	%0149a
@@ -19577,6 +20370,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-23}
 \paragraph{\textoversetlarge{24-23}{\huge{亶}}}
 {\large{tan}},
 \textit{tanX};	%0148a
@@ -19646,6 +20440,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-30}
 \paragraph{\textoversetlarge{24-30}{\huge{延}}}
 {\large{lan}},
 \textit{yien};	%0203a
@@ -19670,6 +20465,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-35}
 \paragraph{\textoversetlarge{24-35}{\huge{嘆}}}
 {\large{n\textoverset{a}{a}r}},
 \textit{than};	%0152a
@@ -19707,6 +20503,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-39}
 \paragraph{\textoversetlarge{24-39}{\huge{贊}}}
 {\large{ts\textoverset{a}{a}r}},
 \textit{tsanH};	%0153a
@@ -19747,6 +20544,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-41}
 \paragraph{\textoversetlarge{24-41}{\huge{戔}}}
 {\large{tsan}},
 \textit{dzan};	%0155a
@@ -19813,6 +20611,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-47}
 \paragraph{\textoversetlarge{24-47}{\huge{半}}}
 {\large{pan}},
 \textit{panH};	%0181a
@@ -19858,8 +20657,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-49}
 \paragraph{\textoversetlarge{24-49}{\huge{反}}}
-{\large{pan₂}},
+{\large{pan}},
 \textit{piənX};	%0262a
 返	%fan3 / fǎn
 {\large{\textsuperscript{amb·}pan₂}},
@@ -19894,6 +20694,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-54}
 \paragraph{\textoversetlarge{24-54}{\huge{釆}}}
 {\large{per}},
 \textit{beanH};	%0195a
@@ -19958,8 +20759,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-56}
 \paragraph{\textoversetlarge{24-56}{\huge{曼}}}
-{\large{man₂}},
+{\large{man}},
 \textit{manH};	%0266a
 \textit{miənH};
 蔓	%wan4 / wàn
@@ -19999,6 +20801,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{24-58}
 \paragraph{\textoversetlarge{24-58}{\huge{免}}}
 {\large{mor}},
 \textit{mienX};	%0222a
@@ -20041,6 +20844,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-01}
 \paragraph{\textoversetlarge{25-01}{\huge{官}}}
 {\large{ku\textoverset{a}{a}n}},
 \textit{kwan};	%0157a
@@ -20080,6 +20884,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-02}
 \paragraph{\textoversetlarge{25-02}{\huge{雚}}}
 {\large{quar}},
 \textit{kwanH};	%0158a
@@ -20132,8 +20937,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-11}
 \paragraph{\textoversetlarge{25-11}{\huge{卷}}}
-{\large{kuen₂}},
+{\large{kuen}},
 \textit{giwen};	%0226a
 \textit{kiwenX};
 睠	%juan4 / juàn
@@ -20194,8 +21000,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-12}
 \paragraph{\textoversetlarge{25-12}{\huge{亘}}}
-{\large{quar₂}},
+{\large{quar}},
 \textit{hwan};	%0164a
 \textit{kəṅH};
 \textit{siwen};
@@ -20247,6 +21054,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-14}
 \paragraph{\textoversetlarge{25-14}{\huge{爰}}}
 {\large{quan}},
 \textit{ḫiwən};	%0255a
@@ -20287,8 +21095,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-15}
 \paragraph{\textoversetlarge{25-15}{\huge{袁}}}
-{\large{qu\textoverset{b}{a}n}},
+{\large{g\textoverset{b}{a}n}},
 \textit{ḫiwən};	%0256a
 園	%yuan2 / yuán
 {\large{\textsuperscript{cla˸}qu\textoverset{b}{a}n}},
@@ -20358,8 +21167,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-17}
 \paragraph{\textoversetlarge{25-17}{\huge{宛}}}
-{\large{ʔor}},
+{\large{qor₂}},
 \textit{qiwənX};	%0260b
 惌	%wan3
 {\large{ʔor\textsuperscript{˸cor}}},
@@ -20445,6 +21255,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-19}
 \paragraph{\textoversetlarge{25-19}{\huge{元}}}
 {\large{ṅon}},
 \textit{ṅiwən};	%0257a
@@ -20514,8 +21325,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-20}
 \paragraph{\textoversetlarge{25-20}{\huge{原}}}
-{\large{ṅar₃}},
+{\large{ṅar}},
 \textit{ṅiwən};	%0258a
 源	%yuan2
 {\large{\textsuperscript{aq·}ṅar₃}},
@@ -20538,6 +21350,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-24}
 \paragraph{\textoversetlarge{25-24}{\huge{耑}}}
 {\large{tor}},
 \textit{twan};	%0168a
@@ -20585,6 +21398,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-25}
 \paragraph{\textoversetlarge{25-25}{\huge{專}}}
 {\large{ton}},
 \textit{ciwen};	%0231a
@@ -20635,6 +21449,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-28}
 \paragraph{\textoversetlarge{25-28}{\huge{彖}}}
 {\large{lon}},
 \textit{thwanH};	%0171a
@@ -20666,6 +21481,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-31}
 \paragraph{\textoversetlarge{25-31}{\huge{䜌}}}
 {\large{ron}},
 \textit{lwan};	%0178a
@@ -20710,6 +21526,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{25-38}
 \paragraph{\textoversetlarge{25-38}{\huge{全}}}
 {\large{ts\textoverset{b}{o}n}},
 \textit{dziwen};	%0234a
@@ -20737,6 +21554,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-05}
 \paragraph{\textoversetlarge{26-05}{\huge{計}}}
 {\large{kiy}},
 \textit{keyH};	%1241a
@@ -20782,8 +21600,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-06}
 \paragraph{\textoversetlarge{26-06}{\huge{旨}}}
-{\large{kiy₄}},
+{\large{kiy}},
 \textit{ciyX};	%0552a
 指	%zhi3 / zhǐ
 {\large{\textsuperscript{man·}kiy₄}},
@@ -20825,8 +21644,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-09}
 \paragraph{\textoversetlarge{26-09}{\huge{皆}}}
-{\large{kiy₆}},
+{\large{kiy}},
 \textit{keay};	%0599a
 偕	%xie2 / xié
 {\large{\textsuperscript{hom·}kiy₆}},
@@ -20852,6 +21672,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-14}
 \paragraph{\textoversetlarge{26-14}{\huge{氐}}}
 {\large{tiy}},
 \textit{tey};	%0590a
@@ -20915,8 +21736,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-15}
 \paragraph{\textoversetlarge{26-15}{\huge{弟}}}
-{\large{ly₉}},
+{\large{ly}},
 \textit{deyH};	%0591a
 \textit{deyX};
 娣	%di4 / dì
@@ -20958,8 +21780,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-17}
 \paragraph{\textoversetlarge{26-17}{\huge{夷}}}
-{\large{ly₁₀}},
+{\large{ly}},
 \textit{yiy};	%0551a
 侇	%yi2
 {\large{\textsuperscript{hom·}ly₁₀}},
@@ -20987,6 +21810,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-19}
 \paragraph{\textoversetlarge{26-19}{\huge{矢}}}
 {\large{liy}},
 \textit{śiy};	%0560a
@@ -21017,6 +21841,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-24}
 \paragraph{\textoversetlarge{26-24}{\huge{利}}}
 {\large{rit}},
 \textit{liyH};	%0519a
@@ -21054,6 +21879,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-25}
 \paragraph{\textoversetlarge{26-25}{\huge{尼}}}
 {\large{ni}},
 \textit{neyH};	%0563a
@@ -21077,8 +21903,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-27}
 \paragraph{\textoversetlarge{26-27}{\huge{齊}}}
-{\large{tsy₉}},
+{\large{tsy}},
 \textit{dzey};	%0593a
 \textit{tsiy};
 臍	%qi2
@@ -21148,6 +21975,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-28}
 \paragraph{\textoversetlarge{26-28}{\huge{𠂔}}}
 {\large{sy₆}},
 秭	%zi3
@@ -21180,6 +22008,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-29}
 \paragraph{\textoversetlarge{26-29}{\huge{次}}}
 {\large{niy}},
 \textit{tshiyH};	%0555a
@@ -21224,6 +22053,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-38}
 \paragraph{\textoversetlarge{26-38}{\huge{匕}}}
 {\large{piy}},
 \textit{pyiyH};	%0566a
@@ -21320,6 +22150,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{26-39}
 \paragraph{\textoversetlarge{26-39}{\huge{米}}}
 {\large{miy}},
 \textit{meyX};	%0598a
@@ -21353,8 +22184,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{27-02}
 \paragraph{\textoversetlarge{27-02}{\huge{豈}}}
-{\large{qy₁₁}},
+{\large{qy}},
 \textit{khiɨyX};	%0548a
 \textit{khəyX};
 凱	%kai3 / kǎi
@@ -21386,8 +22218,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{27-04}
 \paragraph{\textoversetlarge{27-04}{\huge{幾}}}
-{\large{ky₇}},
+{\large{ky}},
 \textit{giɨy};	%0547a
 \textit{kiɨy};
 \textit{kiɨyX};
@@ -21425,8 +22258,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{27-06}
 \paragraph{\textoversetlarge{27-06}{\huge{希}}}
-{\large{qy₁₂}},
+{\large{qhy}},
 \textit{xiɨy};	%0549a
 悕	%xi1
 {\large{\textsuperscript{cor·}qy₁₂}},
@@ -21451,8 +22285,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{27-08}
 \paragraph{\textoversetlarge{27-08}{\huge{非}}}
-{\large{py₉}},
+{\large{py}},
 \textit{piɨy};	%0579a
 扉	%fei1 / fēi
 {\large{\textsuperscript{ost·}py₉}},
@@ -21529,6 +22364,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{28-01}
 \paragraph{\textoversetlarge{28-01}{\huge{鬼}}}
 {\large{ʔuy}},
 \textit{kiwɨyX};	%0569a
@@ -21583,8 +22419,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{28-04}
 \paragraph{\textoversetlarge{28-04}{\huge{回}}}
-{\large{quy₇}},
+{\large{gy}},
 \textit{ḫwəy};	%0542a
 廻	%hui2
 {\large{\textsuperscript{progred·}quy₇}},
@@ -21604,8 +22441,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{28-05}
 \paragraph{\textoversetlarge{28-05}{\huge{韋}}}
-{\large{quy₈}},
+{\large{gy}},
 \textit{hiwɨy};	%0571a
 違	%wei2 / wéi
 {\large{\textsuperscript{amb·}quy₈}},
@@ -21665,6 +22503,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{28-11}
 \paragraph{\textoversetlarge{28-11}{\huge{隹}}}
 {\large{tur}},
 \textit{ciwiy};	%0575a
@@ -21759,6 +22598,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{28-15}
 \paragraph{\textoversetlarge{28-15}{\huge{畾}}}
 {\large{ruy}},
 \textit{lwiyX};	%0577a
@@ -21824,6 +22664,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{29-01}
 \paragraph{\textoversetlarge{29-01}{\huge{吉}}}
 {\large{kit}},
 \textit{kyit};	%0393a
@@ -21881,8 +22722,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{29-08}
 \paragraph{\textoversetlarge{29-08}{\huge{惠}}}
-{\large{quiy₃}},
+{\large{quiy₅}},
 \textit{hweyH};	%0533a
 蟪	%hui4
 {\large{\textsuperscript{serp·}quiy₃}},
@@ -21929,6 +22771,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{29-09}
 \paragraph{\textoversetlarge{29-09}{\huge{㒸}}}
 {\large{sut}},
 \textit{zwiyH};	%0526a
@@ -21973,6 +22816,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{29-11}
 \paragraph{\textoversetlarge{29-11}{\huge{矞}}}
 {\large{qut}},
 \textit{yiwit};	%0507a
@@ -22020,6 +22864,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{29-13}
 \paragraph{\textoversetlarge{29-13}{\huge{壹}}}
 {\large{ʔit}},
 \textit{qyit};	%0395a
@@ -22047,6 +22892,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{29-15}
 \paragraph{\textoversetlarge{29-15}{\huge{至}}}
 {\large{tit}},
 \textit{ciyH};	%0413a
@@ -22092,6 +22938,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{29-17}
 \paragraph{\textoversetlarge{29-17}{\huge{失}}}
 {\large{lit}},
 \textit{śit};	%0402a
@@ -22134,6 +22981,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{29-26}
 \paragraph{\textoversetlarge{29-26}{\huge{日}}}
 {\large{nit}},
 \textit{ñit};	%0404a
@@ -22158,6 +23006,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{29-33}
 \paragraph{\textoversetlarge{29-33}{\huge{溢}}}
 {\large{qik₃}},
 \textit{yit};	%1257a
@@ -22193,8 +23042,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{29-41}
 \paragraph{\textoversetlarge{29-41}{\huge{必}}}
-{\large{pit₂}},
+{\large{pit}},
 \textit{pyit};	%0405a
 珌	%bi4
 {\large{\textsuperscript{gem·}pit₂}},
@@ -22261,8 +23111,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{29-42}
 \paragraph{\textoversetlarge{29-42}{\huge{畢}}}
-{\large{pit₃}},
+{\large{pit}},
 \textit{pyit};	%0407a
 罼	%bi4
 {\large{\textsuperscript{nass˸}pit₃}},
@@ -22288,6 +23139,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{30-01}
 \paragraph{\textoversetlarge{30-01}{\huge{气}}}
 {\large{qyp}},
 \textit{khiɨyH};	%0517a
@@ -22342,6 +23194,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{30-02}
 \paragraph{\textoversetlarge{30-02}{\huge{旡}}}
 {\large{kyt}},
 \textit{kiɨyH};	%0515a
@@ -22385,6 +23238,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{30-11}
 \paragraph{\textoversetlarge{30-11}{\huge{隶}}}
 {\large{ryp}},
 \textit{dəyH};	%0509a
@@ -22426,6 +23280,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{30-14}
 \paragraph{\textoversetlarge{30-14}{\huge{弗}}}
 {\large{put}},
 \textit{biut};	%0500a
@@ -22482,8 +23337,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{30-21}
 \paragraph{\textoversetlarge{30-21}{\huge{未}}}
-{\large{myt₂}},
+{\large{myt}},
 \textit{miɨyH};	%0531a
 味	%wei4 / wèi
 {\large{\textsuperscript{or·}myt₂}},
@@ -22510,6 +23366,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{31-02}
 \paragraph{\textoversetlarge{31-02}{\huge{㬰}}}
 {\large{kuy₇}},
 \textit{gwiyH};	%0540a
@@ -22570,6 +23427,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{31-09}
 \paragraph{\textoversetlarge{31-09}{\huge{㷉}}}
 {\large{ʔut}},
 \textit{qiwɨyH};	%0525a
@@ -22603,8 +23461,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{31-16}
 \paragraph{\textoversetlarge{31-16}{\huge{出}}}
-{\large{kut₂}},
+{\large{kut}},
 \textit{chiwiyH};	%0496a
 \textit{chiwit};
 黜	%chu4 / chù
@@ -22658,6 +23517,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{31-17}
 \paragraph{\textoversetlarge{31-17}{\huge{朮}}}
 {\large{lut₂}},
 \textit{źiwit};	%0497a
@@ -22682,6 +23542,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{31-20}
 \paragraph{\textoversetlarge{31-20}{\huge{卒}}}
 {\large{tsut}},
 \textit{tshwət};	%0490a
@@ -22741,8 +23602,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-01}
 \paragraph{\textoversetlarge{32-01}{\huge{臤}}}
-{\large{kin}},
+{\large{kin₃}},
 \textit{ḫen};	%0368a
 \textit{khanH};
 \textit{khean};
@@ -22802,8 +23664,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-05}
 \paragraph{\textoversetlarge{32-05}{\huge{玄}}}
-{\large{quin}},
+{\large{gin}},
 \textit{ḫwen};	%0366a
 泫	%xuan4
 {\large{\textsuperscript{aq·}quin}},
@@ -22846,6 +23709,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-07}
 \paragraph{\textoversetlarge{32-07}{\huge{勻}}}
 {\large{quiṅ}},
 \textit{yiwin};	%0391a
@@ -22882,8 +23746,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-08}
 \paragraph{\textoversetlarge{32-08}{\huge{旬}}}
-{\large{quin₃}},
+{\large{sin}},
 \textit{zwin};	%0392a
 徇	%xun2 / xun4 / xùn
 {\large{\textsuperscript{eo·}quin₃}},
@@ -22947,6 +23812,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-09}
 \paragraph{\textoversetlarge{32-09}{\huge{因}}}
 {\large{ʔin}},
 \textit{qyin};	%0370a
@@ -22978,6 +23844,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-10}
 \paragraph{\textoversetlarge{32-10}{\huge{垔}}}
 {\large{qin}},
 \textit{qin};	%0483a
@@ -23002,6 +23869,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-16}
 \paragraph{\textoversetlarge{32-16}{\huge{真}}}
 {\large{tin}},
 \textit{cin};	%0375a
@@ -23085,6 +23953,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-22}
 \paragraph{\textoversetlarge{32-22}{\huge{申}}}
 {\large{lin}},
 \textit{śin};	%0385a
@@ -23109,6 +23978,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-26}
 \paragraph{\textoversetlarge{32-26}{\huge{粦}}}
 {\large{ryn}},
 \textit{lin};	%0387a
@@ -23151,6 +24021,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-31}
 \paragraph{\textoversetlarge{32-31}{\huge{秦}}}
 {\large{tsin}},
 \textit{dzin};	%0380a
@@ -23172,8 +24043,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-32}
 \paragraph{\textoversetlarge{32-32}{\huge{盡}}}
-{\large{tsin₂}},
+{\large{tsin}},
 \textit{dzinX};	%0381a
 \textit{tsinX};
 燼	%jin4 / jìn
@@ -23194,6 +24066,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-33}
 \paragraph{\textoversetlarge{32-33}{\huge{辛}}}
 {\large{sin}},
 \textit{sin};	%0382a
@@ -23228,6 +24101,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-38}
 \paragraph{\textoversetlarge{32-38}{\huge{賔}}}
 {\large{pin}},
 \textit{pyin};	%0389a
@@ -23279,6 +24153,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{32-40}
 \paragraph{\textoversetlarge{32-40}{\huge{民}}}
 {\large{miṅ}},
 \textit{min};	%0457a
@@ -23354,6 +24229,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{33-01}
 \paragraph{\textoversetlarge{33-01}{\huge{艮}}}
 {\large{kyn}},
 \textit{kənH};	%0416a
@@ -23394,6 +24270,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{33-02}
 \paragraph{\textoversetlarge{33-02}{\huge{斤}}}
 {\large{kyr}},
 \textit{kiɨn};	%0443a
@@ -23455,6 +24332,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{33-05}
 \paragraph{\textoversetlarge{33-05}{\huge{𡏳}}}
 {\large{kyr₃}},
 \textit{kean};	%0480a
@@ -23517,6 +24395,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{33-13}
 \paragraph{\textoversetlarge{33-13}{\huge{辰}}}
 {\large{tyr}},
 \textit{jin};	%0455a
@@ -23568,6 +24447,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{33-15}
 \paragraph{\textoversetlarge{33-15}{\huge{㐱}}}
 {\large{tyn}},
 \textit{cinX};	%0453a
@@ -23618,6 +24498,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{33-20}
 \paragraph{\textoversetlarge{33-20}{\huge{刃}}}
 {\large{nyn}},
 \textit{ñinH};	%0456a
@@ -23655,6 +24536,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{33-25}
 \paragraph{\textoversetlarge{33-25}{\huge{先}}}
 {\large{syr}},
 \textit{sen};	%0478a
@@ -23691,6 +24573,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{33-29}
 \paragraph{\textoversetlarge{33-29}{\huge{賁}}}
 {\large{pur}},
 \textit{biun};	%0437a
@@ -23747,6 +24630,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{33-30}
 \paragraph{\textoversetlarge{33-30}{\huge{分}}}
 {\large{pyn}},
 \textit{biunH};	%0471a
@@ -23818,6 +24702,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{33-35}
 \paragraph{\textoversetlarge{33-35}{\huge{門}}}
 {\large{myn}},
 \textit{mwən};	%0441a
@@ -23841,8 +24726,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{33-36}
 \paragraph{\textoversetlarge{33-36}{\huge{文}}}
-{\large{myn₂}},
+{\large{myn}},
 \textit{miun};	%0475a
 抆	%wen4 / wen3
 {\large{\textsuperscript{man·}myn₂}},
@@ -23885,6 +24771,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-01}
 \paragraph{\textoversetlarge{34-01}{\huge{昆}}}
 {\large{kun}},
 \textit{kwən};	%0417a
@@ -23924,8 +24811,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-11}
 \paragraph{\textoversetlarge{34-11}{\huge{囷}}}
-{\large{kun₂}},
+{\large{kun}},
 \textit{khwin};	%0485a
 箘	%jun4 / qun1
 {\large{\textsuperscript{bamb˸}kun₂}},
@@ -23955,6 +24843,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-12}
 \paragraph{\textoversetlarge{34-12}{\huge{君}}}
 {\large{qur}},
 \textit{kiun};	%0459a
@@ -23983,6 +24872,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-13}
 \paragraph{\textoversetlarge{34-13}{\huge{軍}}}
 {\large{kuyr}},
 \textit{kiun};	%0458a
@@ -24030,6 +24920,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-14}
 \paragraph{\textoversetlarge{34-14}{\huge{云}}}
 {\large{quyr}},
 \textit{ḫiun};	%0460a
@@ -24055,8 +24946,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-15}
 \paragraph{\textoversetlarge{34-15}{\huge{熏}}}
-{\large{qun₂}},
+{\large{qun}},
 \textit{hiun};	%0461a
 燻	%xun1
 {\large{\textsuperscript{ign·}qun₂}},
@@ -24082,6 +24974,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-16}
 \paragraph{\textoversetlarge{34-16}{\huge{溫}}}
 {\large{ʔun}},
 \textit{qwən};	%0426c
@@ -24123,6 +25016,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-17}
 \paragraph{\textoversetlarge{34-17}{\huge{屯}}}
 {\large{tun}},
 \textit{dwən};	%0427a
@@ -24170,6 +25064,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-18}
 \paragraph{\textoversetlarge{34-18}{\huge{𦎧}}}
 {\large{tun₂}},
 \textit{jiwin};	%0464a
@@ -24236,6 +25131,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-20}
 \paragraph{\textoversetlarge{34-20}{\huge{川}}}
 {\large{lun}},
 \textit{chiwen};	%0462a
@@ -24258,8 +25154,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-21}
 \paragraph{\textoversetlarge{34-21}{\huge{盾}}}
-{\large{lun₂}},
+{\large{lun}},
 \textit{dwənX};	%0465a
 \textit{źiwinX};
 楯	%dun4 / shun3 / shǔn
@@ -24287,6 +25184,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-23}
 \paragraph{\textoversetlarge{34-23}{\huge{允}}}
 {\large{lur}},
 \textit{yiwinX};	%0468a
@@ -24371,6 +25269,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-24}
 \paragraph{\textoversetlarge{34-24}{\huge{侖}}}
 {\large{run}},
 \textit{lwin};	%0470a
@@ -24406,6 +25305,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-26}
 \paragraph{\textoversetlarge{34-26}{\huge{尊}}}
 {\large{tsun}},
 \textit{tswən};	%0430a
@@ -24441,6 +25341,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{34-30}
 \paragraph{\textoversetlarge{34-30}{\huge{巽}}}
 {\large{sun}},
 \textit{swənH};	%0433a
@@ -24471,8 +25372,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{35-03}
 \paragraph{\textoversetlarge{35-03}{\huge{夾}}}
-{\large{kep₃}},
+{\large{kep}},
 \textit{keap};	%0630a
 \textit{kep};
 郟	%jia2
@@ -24518,6 +25420,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{35-10}
 \paragraph{\textoversetlarge{35-10}{\huge{枼}}}
 {\large{lep}},
 \textit{yiep};	%0633a
@@ -24563,6 +25466,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{35-12}
 \paragraph{\textoversetlarge{35-12}{\huge{巤}}}
 {\large{rap}},
 \textit{liep};	%0637a
@@ -24590,8 +25494,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{35-21}
 \paragraph{\textoversetlarge{35-21}{\huge{劫}}}
-{\large{k\textoverset{b}{a}p}},
+{\large{k\textoverset{b}{a}p₂}},
 \textit{kiaep};	%0642h
 刧	%jie2
 {\large{k\textoverset{b}{a}p}},
@@ -24655,6 +25560,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{36-01}
 \paragraph{\textoversetlarge{36-01}{\huge{甘}}}
 {\large{kam}},
 \textit{kam};	%0606a
@@ -24692,6 +25598,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{36-05}
 \paragraph{\textoversetlarge{36-05}{\huge{監}}}
 {\large{k\textoverset{a}{a}m}},
 \textit{kaem};	%0609a
@@ -24744,6 +25651,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{36-06}
 \paragraph{\textoversetlarge{36-06}{\huge{僉}}}
 {\large{s\textoverset{b}{o}m}},
 \textit{tshiem};	%0613a
@@ -24796,6 +25704,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{36-07}
 \paragraph{\textoversetlarge{36-07}{\huge{兼}}}
 {\large{kem}},
 \textit{kem};	%0627a
@@ -24846,8 +25755,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{36-11}
 \paragraph{\textoversetlarge{36-11}{\huge{詹}}}
-{\large{tam}},
+{\large{tam₃}},
 \textit{ciem};	%0619a
 噡	%zhan1 / zhān
 {\large{\textsuperscript{or·}tam}},
@@ -24950,6 +25860,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{36-12}
 \paragraph{\textoversetlarge{36-12}{\huge{占}}}
 {\large{tem}},
 \textit{ciem};	%0618a
@@ -25011,8 +25922,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{36-14}
 \paragraph{\textoversetlarge{36-14}{\huge{炎}}}
-{\large{qam}},
+{\large{ram}},
 \textit{dam};	%0617a
 \textit{hiem};
 \textit{yiemH};
@@ -25066,6 +25978,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{36-18}
 \paragraph{\textoversetlarge{36-18}{\huge{冄}}}
 {\large{nam}},
 \textit{ñiemX};	%0622a
@@ -25110,6 +26023,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{36-22}
 \paragraph{\textoversetlarge{36-22}{\huge{斬}}}
 {\large{tsam}},
 \textit{tṣeamX};	%0611a
@@ -25139,6 +26053,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{36-26}
 \paragraph{\textoversetlarge{36-26}{\huge{凡}}}
 {\large{pom}},
 \textit{biəm};	%0625a
@@ -25183,6 +26098,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{37-01}
 \paragraph{\textoversetlarge{37-01}{\huge{合}}}
 {\large{kop}},
 \textit{həp};	%0675a
@@ -25244,8 +26160,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{37-02}
 \paragraph{\textoversetlarge{37-02}{\huge{及}}}
-{\large{ryp₄}},
+{\large{ryp}},
 \textit{gip};	%0681a
 彶	%ji2
 {\large{\textsuperscript{eo·}ryp₄}},
@@ -25277,6 +26194,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{37-08}
 \paragraph{\textoversetlarge{37-08}{\huge{執}}}
 {\large{tip}},
 \textit{cip};	%0685a
@@ -25312,8 +26230,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{37-15}
 \paragraph{\textoversetlarge{37-15}{\huge{立}}}
-{\large{ryp₅}},
+{\large{ryp}},
 \textit{lip};	%0694a
 笠	%li4 / lì
 {\large{\textsuperscript{bamb˸}ryp₅}},
@@ -25351,6 +26270,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{37-16}
 \paragraph{\textoversetlarge{37-16}{\huge{入}}}
 {\large{nyp}},
 \textit{ñip};	%0695a
@@ -25404,6 +26324,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{37-19}
 \paragraph{\textoversetlarge{37-19}{\huge{咠}}}
 {\large{sip}},
 \textit{tship};	%0688a
@@ -25440,6 +26361,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{38-03}
 \paragraph{\textoversetlarge{38-03}{\huge{今}}}
 {\large{kym}},
 \textit{kim};	%0651a
@@ -25574,8 +26496,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{38-04}
 \paragraph{\textoversetlarge{38-04}{\huge{咸}}}
-{\large{kym₈}},
+{\large{kym}},
 \textit{heam};	%0671a
 諴	%xian2
 {\large{\textsuperscript{dic·}kym₈}},
@@ -25616,6 +26539,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{38-05}
 \paragraph{\textoversetlarge{38-05}{\huge{臽}}}
 {\large{kom}},
 \textit{heamH};	%0672a
@@ -25666,6 +26590,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{38-07}
 \paragraph{\textoversetlarge{38-07}{\huge{音}}}
 {\large{qym}},
 \textit{qim};	%0653a
@@ -25694,8 +26619,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{38-11}
 \paragraph{\textoversetlarge{38-11}{\huge{甚}}}
-{\large{qym₂}},
+{\large{qym}},
 \textit{jimH};	%0658a
 \textit{jimX};
 煁	%chen2 / chén
@@ -25752,6 +26678,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{38-14}
 \paragraph{\textoversetlarge{38-14}{\huge{冘}}}
 {\large{lum}},
 \textit{yim};	%0656a
@@ -25799,6 +26726,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{38-16}
 \paragraph{\textoversetlarge{38-16}{\huge{覃}}}
 {\large{lim}},
 \textit{dəm};	%0646a
@@ -25841,6 +26769,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{38-18}
 \paragraph{\textoversetlarge{38-18}{\huge{林}}}
 {\large{rym}},
 \textit{lim};	%0655a
@@ -25876,6 +26805,7 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{38-25}
 \paragraph{\textoversetlarge{38-25}{\huge{壬}}}
 {\large{nym}},
 \textit{ñim};	%0667a
@@ -25922,8 +26852,9 @@ Baxter and Sagart reconstruct with -r.
 }
 
 \pilotentry{%
+\gsctarget{38-28}
 \paragraph{\textoversetlarge{38-28}{\huge{兓}}}
-{\large{sum₂}},
+{\large{sum}},
 \textit{tsim};	%0660a
 鬵	%qin2 / qian2 / qín
 {\large{sum₂\textsuperscript{˸olla}}},

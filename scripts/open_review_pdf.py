@@ -9,7 +9,7 @@ from pathlib import Path
 import build_review_pdfs
 
 
-DEFAULT_KIND = "curated"
+DEFAULT_KIND = "integrated"
 
 
 def resolve_review_pdf_paths(repo_root: Path, kind: str) -> tuple[Path, Path]:
@@ -73,6 +73,11 @@ def build_parser() -> argparse.ArgumentParser:
 def main() -> int:
     args = build_parser().parse_args()
     repo_root = Path(__file__).resolve().parents[1]
+    if args.kind == "curated":
+        print(
+            "WARNING: Opening curated sample PDF, not integrated dictionary PDF. "
+            "Use --kind integrated for the full integrated dictionary."
+        )
     tex_path, pdf_path = resolve_review_pdf_paths(repo_root, args.kind)
     if not args.no_refresh and review_pdf_is_stale(tex_path, pdf_path):
         refresh_review_pdf(repo_root, tex_path)

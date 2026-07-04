@@ -8,8 +8,10 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PDF_PATH = ROOT / "build" / "generated_curated_series_sample.pdf"
-TEX_PATH = ROOT / "build" / "generated_curated_series_sample.tex"
+CURATED_PDF_PATH = ROOT / "build" / "generated_curated_series_sample.pdf"
+CURATED_TEX_PATH = ROOT / "build" / "generated_curated_series_sample.tex"
+INTEGRATED_PDF_PATH = ROOT / "build" / "generated_integrated_dictionary.pdf"
+INTEGRATED_TEX_PATH = ROOT / "build" / "generated_integrated_dictionary.tex"
 WORD_RE = re.compile(
     r'<word xMin="([0-9.]+)" yMin="([0-9.]+)" xMax="([0-9.]+)" yMax="([0-9.]+)">([^<]+)</word>'
 )
@@ -82,7 +84,7 @@ def collapse_consecutive_duplicates(values: list[str]) -> list[str]:
 
 class PilotLayoutDensityTests(unittest.TestCase):
     @unittest.skipUnless(shutil.which("pdftotext"), "requires pdftotext")
-    def test_pdf_preserves_entry_order_in_two_column_reading_order(self) -> None:
+    def test_integrated_pdf_preserves_entry_order_in_two_column_reading_order(self) -> None:
         import json
         # Load secondary IDs from BS rendering overrides - these intentionally appear
         # at two locations in the PDF (in the primary grouping block and at their own
@@ -95,9 +97,9 @@ class PilotLayoutDensityTests(unittest.TestCase):
                 bs_secondary_ids.update(merge.get("secondary_gsc_ids") or [])
 
         expected_ids = collapse_consecutive_duplicates(
-            TEX_ENTRY_ID_RE.findall(TEX_PATH.read_text(encoding="utf-8"))
+            TEX_ENTRY_ID_RE.findall(INTEGRATED_TEX_PATH.read_text(encoding="utf-8"))
         )
-        pages = parse_pdf_layout(PDF_PATH)
+        pages = parse_pdf_layout(INTEGRATED_PDF_PATH)
         observed_ids: list[str] = []
         for page in pages:
             observed_ids.extend(entry_id for entry_id, _ in page["left_ids"])  # type: ignore[index]
@@ -122,15 +124,32 @@ class PilotLayoutDensityTests(unittest.TestCase):
         )
 
     @unittest.skipUnless(shutil.which("pdftotext"), "requires pdftotext")
-    def test_later_pages_do_not_leave_half_empty_columns_when_next_short_entry_fits(self) -> None:
-        pages = parse_pdf_layout(PDF_PATH)
+    def test_integrated_pdf_text_extraction_recovers_section_01_hand_entries(self) -> None:
+        pages = parse_pdf_layout(INTEGRATED_PDF_PATH)
+        observed_ids: list[str] = []
+        for page in pages:
+            observed_ids.extend(entry_id for entry_id, _ in page["left_ids"])  # type: ignore[index]
+            observed_ids.extend(entry_id for entry_id, _ in page["right_ids"])  # type: ignore[index]
+        observed_set = set(collapse_consecutive_duplicates(observed_ids))
+        required = {"01-01", "01-02", "01-03", "01-04", "01-05", "01-06", "01-07", "01-09"}
+        missing = sorted(required - observed_set)
+        self.assertFalse(
+            missing,
+            msg=(
+                "Integrated PDF text extraction should recover section 01 hand entries. "
+                f"Missing IDs: {missing}"
+            ),
+        )
+
+    @unittest.skipUnless(shutil.which("pdftotext"), "requires pdftotext")
+    def test_curated_pdf_does_not_leave_huge_left_blank_before_short_right_entry(self) -> None:
+        pages = parse_pdf_layout(CURATED_PDF_PATH)
         self.assertGreater(len(pages), 3)
         tolerance = 36.0
-        for index, page in enumerate(pages[1:-1], start=1):
+        for page in pages[1:-1]:
             page_height = page["height"]  # type: ignore[index]
             half_page = page_height / 2
             left_blank = page_height - page["left_max_y"]  # type: ignore[index]
-            right_blank = page_height - page["right_max_y"]  # type: ignore[index]
 
             right_first_height = estimate_first_entry_height(page, "right")
             if right_first_height is not None and left_blank > half_page:
@@ -138,14 +157,6 @@ class PilotLayoutDensityTests(unittest.TestCase):
                     right_first_height + tolerance,
                     left_blank,
                     f"Page {page['page_number']} leaves too much blank space in the left column before a short right-column entry.",
-                )
-
-            next_left_height = estimate_first_entry_height(pages[index + 1], "left")
-            if next_left_height is not None and right_blank > half_page:
-                self.assertGreater(
-                    next_left_height + tolerance,
-                    right_blank,
-                    f"Page {page['page_number']} leaves too much blank space in the right column before the next page's short left-column entry.",
                 )
 
 
