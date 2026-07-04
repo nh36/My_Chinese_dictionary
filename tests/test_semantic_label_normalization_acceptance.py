@@ -258,12 +258,22 @@ class SemanticLabelNormalizationAcceptanceTests(unittest.TestCase):
             item.get("abbreviation"): item for item in integrated["items"] if item.get("abbreviation")
         }
 
-        usage = {item["abbreviation"]: [] for item in supplement["items"] if item.get("abbreviation")}
+        usage: dict[str, list[tuple[str, str]]] = {}
+        usage_policy_by_abbreviation: dict[str, str] = {}
         for item in supplement["items"]:
-            abbreviation = item["abbreviation"]
+            abbreviation = item.get("abbreviation")
+            if not abbreviation:
+                continue
+            usage_policy = item.get("usage_policy", "require_live_usage")
+            usage[abbreviation] = []
+            usage_policy_by_abbreviation[abbreviation] = usage_policy
+
             self.assertIn(abbreviation, by_abbreviation)
-            self.assertEqual(by_abbreviation[abbreviation]["graph_raw"], item["graph_raw"])
-            self.assertTrue(by_abbreviation[abbreviation]["used_in_integrated_dictionary"])
+            integrated_item = by_abbreviation[abbreviation]
+            self.assertEqual(integrated_item["graph_raw"], item["graph_raw"])
+            self.assertEqual(integrated_item.get("usage_policy", "require_live_usage"), usage_policy)
+            if usage_policy == "require_live_usage":
+                self.assertTrue(integrated_item["used_in_integrated_dictionary"])
 
         for path in (ROOT / "data/entries/curation").glob("*.json"):
             entry = json.loads(path.read_text(encoding="utf-8"))
@@ -273,7 +283,17 @@ class SemanticLabelNormalizationAcceptanceTests(unittest.TestCase):
                     usage[abbreviation].append((entry["id"], candidate["character"]))
 
         for abbreviation, hits in usage.items():
-            self.assertTrue(hits, msg=f"{abbreviation} is listed in the supplement but unused in curation data")
+            usage_policy = usage_policy_by_abbreviation[abbreviation]
+            integrated_item = by_abbreviation[abbreviation]
+            if usage_policy == "require_live_usage":
+                self.assertTrue(hits, msg=f"{abbreviation} is listed in the supplement but unused in curation data")
+                continue
+            self.assertEqual(usage_policy, "prospective", msg=f"Unknown usage_policy for {abbreviation}: {usage_policy}")
+            if not hits:
+                self.assertFalse(
+                    integrated_item["used_in_integrated_dictionary"],
+                    msg=f"{abbreviation} is prospective but marked used without curation usage",
+                )
 
     def test_audit_output_confirms_bos_review_and_no_live_blocked_or_placeholder_usage(self) -> None:
         audit = json.loads(

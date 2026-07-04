@@ -29,11 +29,13 @@ def load_inventory(source_path: Path) -> dict[str, Any]:
 def supplement_item_to_inventory_item(item: dict[str, Any], supplement_path: str) -> dict[str, Any]:
     abbreviation = item.get("abbreviation")
     graph_raw = item.get("graph_raw")
+    usage_policy = item.get("usage_policy") or "require_live_usage"
     return {
         "graph_raw": graph_raw,
         "abbreviation": abbreviation,
         "expanded_latin": item.get("label_token") or abbreviation,
         "notes": item.get("notes"),
+        "usage_policy": usage_policy,
         "scope": item.get("scope", "general"),
         "only_in": list(item.get("only_in") or []),
         "duplicate_graph_status": item.get("duplicate_graph_status"),
@@ -47,6 +49,7 @@ def supplement_item_to_inventory_item(item: dict[str, Any], supplement_path: str
                 "end_line": None,
                 "label_token": item.get("label_token"),
                 "label_notes": item.get("label_notes"),
+                "usage_policy": usage_policy,
                 "scope": item.get("scope", "general"),
                 "only_in": list(item.get("only_in") or []),
                 "duplicate_graph_status": item.get("duplicate_graph_status"),
@@ -105,6 +108,7 @@ def build_usage_placeholder(
         "abbreviation": abbreviation,
         "expanded_latin": None,
         "notes": note,
+        "usage_policy": "require_live_usage",
         "scope": "general",
         "only_in": [],
         "duplicate_graph_status": None,
@@ -176,6 +180,7 @@ def merge_inventories(
                     "abbreviation": item.get("abbreviation"),
                     "expanded_latin": item.get("label_token"),
                     "notes": item.get("label_notes"),
+                    "usage_policy": "require_live_usage",
                     "scope": item.get("scope", "general"),
                     "only_in": list(item.get("only_in") or []),
                     "duplicate_graph_status": item.get("duplicate_graph_status"),
@@ -246,6 +251,7 @@ def merge_inventories(
                 "abbreviation": record.get("abbreviation"),
                 "expanded_latin": record.get("expanded_latin"),
                 "notes": record.get("notes"),
+                "usage_policy": record.get("usage_policy", "require_live_usage"),
                 "scope": record.get("scope", "general"),
                 "only_in": record.get("only_in") or [],
                 "duplicate_graph_status": record.get("duplicate_graph_status"),
@@ -621,8 +627,8 @@ def render_report(data: dict[str, Any]) -> str:
         [
             "## Integrated inventory",
             "",
-            "| Graph | Abbr. | Expanded Latin | Notes | Scope | Only in | Duplicate graph | Note | Entry-form aliases | Used in dictionary | Provenance |",
-            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "| Graph | Abbr. | Expanded Latin | Notes | Usage policy | Scope | Only in | Duplicate graph | Note | Entry-form aliases | Used in dictionary | Provenance |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
         ]
     )
     for item in data["items"]:
@@ -635,6 +641,7 @@ def render_report(data: dict[str, Any]) -> str:
             f"`{item.get('abbreviation') or ''}` | "
             f"`{item.get('expanded_latin') or ''}` | "
             f"{notes.replace('|', '\\|')} | "
+            f"{item.get('usage_policy', 'require_live_usage')} | "
             f"{item.get('scope', 'general')} | "
             f"{', '.join(item.get('only_in') or []).replace('|', '\\|')} | "
             f"{(item.get('duplicate_graph_status') or '').replace('|', '\\|')} | "
