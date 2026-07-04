@@ -13,7 +13,7 @@
 - Source-verification overrides applied: 29
 - Total corrected source IDs: 1304
 - Verified true source gaps: 1 (19-20)
-- Lettered source additions: 20
+- Lettered source additions: 23
 - Rhyme sections with corrected headers: 38
 - Sections corrected-contiguous: 37
 - Sections with verified true source gaps: 1
@@ -131,7 +131,7 @@
 
 ## Lettered source additions
 
-Schuessler contains 20 lettered entries of the form dd-ddA, dd-ddB, etc.
+Schuessler contains 23 lettered entries of the form dd-ddA, dd-ddB, etc.
 These are distinct from the main numeric sequence and are not counted
 in the contiguity audit.
 
@@ -147,6 +147,8 @@ in the contiguity audit.
 | `05-32A` | `05-32` | — | 137 | supplement to `05-32` |
 | `07-07A` | `07-07` | 1240f | 147 | supplement to `07-07` |
 | `07-20A` | `07-20` | — | 151 | supplement to `07-20` |
+| `12-10A` | `12-10` | 1186 | 191 | supplement to `12-10` |
+| `13-07A` | `13-07` | 1070m | 196 | supplement to `13-07` |
 | `13-20A` | `13-20` | 1087 | 198 | supplement to `13-20` |
 | `16-28A` | `16-28` | 1244g | 226 | supplement to `16-28` |
 | `19-18A` | `19-18` | 1236b | 248 | supplement to `19-18` |
@@ -154,6 +156,7 @@ in the contiguity audit.
 | `21-05B` | `21-05` | — | 257 | supplement to `21-05` |
 | `24-07A` | `24-07` | — | 278 | supplement to `24-07` |
 | `24-44A` | `24-44` | — | 285 | supplement to `24-44` |
+| `25-11A` | `25-11` | — | 292 | supplement to `25-11` |
 | `25-11B` | `25-11` | — | 292 | supplement to `25-11` |
 | `25-15A` | `25-15` | — | 293 | supplement to `25-15` |
 | `26-18A` | `26-18` | — | 304 | supplement to `26-18` |

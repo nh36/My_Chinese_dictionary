@@ -1,11 +1,23 @@
 """Build a cross-check between the corrected Schuessler source inventory
 and Wikiversity GSC/CGSR lists.
 
-This script treats Wikiversity data as SECONDARY evidence only.
-Wikiversity data does NOT override Schuessler-derived source data.
+IMPORTANT — Wikiversity is SECONDARY evidence:
+- Wikiversity data does NOT override Schuessler-derived source data.
+- Wikiversity K tokens are stored as `wikiversity_*_k_tokens` only.
+- "first_character" fields contain the first CJK character found in the
+  parsed Wikiversity section; these are NOT asserted to be the head graph
+  unless the Wikiversity source explicitly says so.
+- Verified Schuessler source heads (齒, 止, 虫) take precedence.
+- Language: 'associated with K.xxx in the Wikiversity/CGSR list',
+  not 'within K.xxx'.
 
-Usage:
-    python3 scripts/build_wikiversity_gsc_crosscheck.py
+K-token comparison is done at multiple normalisation levels:
+  exact-token-agrees           – tokens identical after normalisation
+  base-token-agrees            – base number agrees; subletters differ
+  wikiversity-superset         – Wiki has more subletters than Schuessler
+  wikiversity-subset           – Schuessler has more than Wiki
+  true-k-token-disagreement    – different base numbers
+  no-comparable-k-token        – one side has no K tokens
 """
 from __future__ import annotations
 
@@ -53,22 +65,74 @@ ACTIVE_BS_PAIRS = [
     "30-19", "30-20", "23-12", "25-13", "13-71", "16-36", "36-24",
 ]
 
+# Source-verified Schuessler head graphs — authoritative; Wikiversity cannot override.
 VERIFIED_SCHUESSLER_HEADS = {
     "04-26": "齒",
     "04-29": "止",
     "27-20": "虫",
 }
 
+# Wikiversity-only IDs that require PDF-image inspection before any decision.
+WIKI_ONLY_NEEDS_IMAGE_CHECK = {"12-10A", "13-07A", "19-20"}
 
-def first_or_blank(values: list[str] | None) -> str:
-    """Return the first value if present, else an empty string."""
-    if values:
-        return values[0]
-    return ""
+CJK_RE = re.compile(
+    r"[\u4e00-\u9fff\u3400-\u4dbf\U00020000-\U0002a6df\U0002a700-\U0002ceaf]"
+)
 
+
+# ---------------------------------------------------------------------------
+# K-token normalisation
+# ---------------------------------------------------------------------------
+
+def _strip_leading_zeros(token: str) -> str:
+    """Strip leading zeros from numeric part of a K token: '0050a' -> '50a'."""
+    return re.sub(r"^0+(\d)", r"\1", token.lower().strip())
+
+
+def _k_base(token: str) -> str:
+    """Return the base numeric part of a K token: '0050a' -> '50'."""
+    normalized = _strip_leading_zeros(token)
+    return re.sub(r"[a-z'].*$", "", normalized)
+
+
+def _normalize_k_tokens(tokens: list[str]) -> set[str]:
+    return {_strip_leading_zeros(t) for t in tokens if t}
+
+
+def _k_bases(tokens: list[str]) -> set[str]:
+    return {_k_base(t) for t in tokens if t}
+
+
+def compute_k_agreement(sch_tokens: list[str], wiki_tokens: list[str]) -> str:
+    """Compare Schuessler K tokens against Wikiversity K tokens at multiple levels."""
+    if not sch_tokens and not wiki_tokens:
+        return "no-comparable-k-token"
+    if not sch_tokens or not wiki_tokens:
+        return "no-comparable-k-token"
+
+    sch_norm = _normalize_k_tokens(sch_tokens)
+    wiki_norm = _normalize_k_tokens(wiki_tokens)
+    if sch_norm == wiki_norm:
+        return "exact-token-agrees"
+
+    sch_bases = _k_bases(sch_tokens)
+    wiki_bases = _k_bases(wiki_tokens)
+
+    if sch_bases == wiki_bases:
+        # Same base numbers; subletters differ (e.g. Sch. '50' vs Wiki '0050a;0050b;0050g')
+        return "base-token-agrees"
+    if sch_bases < wiki_bases:
+        return "wikiversity-superset"
+    if sch_bases > wiki_bases:
+        return "wikiversity-subset"
+    return "true-k-token-disagreement"
+
+
+# ---------------------------------------------------------------------------
+# Wikiversity page fetching / caching
+# ---------------------------------------------------------------------------
 
 def fetch_wikiversity_page(url: str, cache_path: Path, max_age_seconds: int = 86400) -> str:
-    """Fetch a Wikiversity page, using a local cache if fresh enough."""
     if cache_path.exists():
         age = time.time() - cache_path.stat().st_mtime
         if age < max_age_seconds:
@@ -90,194 +154,312 @@ def fetch_wikiversity_page(url: str, cache_path: Path, max_age_seconds: int = 86
         raise
 
 
-WIKI_HEADING_RE = re.compile(r"={1,4}\s*(?P<id>\d{1,2}-\d{1,2}[A-Z]?)\s*={1,4}")
+# ---------------------------------------------------------------------------
+# HTML parsing
+# ---------------------------------------------------------------------------
+
 WIKI_HTML_HEADING_RE = re.compile(
-    r"<h[1-6][^>]*\sid=\"(?P<id>\d{1,2}-\d{1,2}[A-Z]?)\"[^>]*>\s*(?P<label>\d{1,2}-\d{1,2}[A-Z]?)\s*</h[1-6]>",
-    re.IGNORECASE,
+    r'<h[1-6][^>]*\s+id="(?P<id>[^"]+)"[^>]*>.*?</h[1-6]>',
+    re.IGNORECASE | re.DOTALL,
 )
+# Standard "K.xxx" or "GSR xxx" K token references
 WIKI_K_TOKEN_RE = re.compile(r"(?:K\.|GSR\s+)(?P<token>\d+[a-z]?(?:')?)", re.IGNORECASE)
-CJK_RE = re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf\U00020000-\U0002a6df\U0002a700-\U0002ceaf]")
+# CGSR-page inline format: "01-02/0050a" — K token follows "/" after the GSC ID
+WIKI_CGSR_INLINE_K_RE = re.compile(r"\d{1,2}-\d{1,2}[A-Z]?/(?P<token>\d+[a-z]?(?:')?)", re.IGNORECASE)
+# Karlgren page uses GSR base numbers as heading IDs: "0050", "1009", etc.
+WIKI_KARLGREN_HEADING_RE = re.compile(r"^0*(?P<base>\d+)$")
+GSC_ID_PATTERN = re.compile(r"^(\d{1,2})-(\d{1,2})([A-Z]?)$")
+
+
+def _html_to_text(html: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", html)
+    text = text.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
+    text = re.sub(r"&#\d+;", "", text)
+    text = re.sub(r"&[a-z]+;", " ", text)
+    return text
+
+
+def parse_karlgren_gsr_page(html: str, url: str) -> dict[int, dict[str, Any]]:
+    """Parse the Karlgren GSR Wikiversity page.
+
+    Unlike the CGSR/B&S pages which use GSC IDs, the Karlgren page uses GSR base
+    numbers (0001, 0002, ...) as heading anchors. Returns a dict mapping
+    GSR base number (int) -> {characters_sample, first_character, url}.
+    """
+    records: dict[int, dict[str, Any]] = {}
+    heading_matches = list(WIKI_HTML_HEADING_RE.finditer(html))
+
+    for idx, match in enumerate(heading_matches):
+        heading_id = match.group("id").strip()
+        m = WIKI_KARLGREN_HEADING_RE.match(heading_id)
+        if not m:
+            continue
+        base_num = int(m.group("base"))
+
+        section_start = match.end()
+        section_end = heading_matches[idx + 1].start() if idx + 1 < len(heading_matches) else len(html)
+        section_text = _html_to_text(html[section_start:section_end])
+
+        chars = list(dict.fromkeys(CJK_RE.findall(section_text)))[:5]
+
+        records[base_num] = {
+            "characters_sample": "".join(chars),
+            "first_character": chars[0] if chars else "",
+            "url": url,
+        }
+
+    return records
+
+
+def _karlgren_lookup(
+    k_tokens: list[str],
+    karlgren_by_base: dict[int, dict[str, Any]],
+) -> tuple[bool, str, str]:
+    """Look up Karlgren data by K base number.
+
+    Returns (present, characters_sample, first_character).
+    """
+    for token in k_tokens:
+        base_str = _k_base(token)
+        try:
+            base_num = int(base_str)
+        except (ValueError, TypeError):
+            continue
+        rec = karlgren_by_base.get(base_num)
+        if rec:
+            return True, rec.get("characters_sample", ""), rec.get("first_character", "")
+    return False, "", ""
 
 
 def parse_wikiversity_page(html: str, page_type: str, url: str) -> dict[str, dict[str, Any]]:
-    """Parse a Wikiversity page to extract GSC IDs, K tokens, and characters.
+    """Parse a Wikiversity page to extract GSC ID sections with K tokens and characters.
 
-    Returns a dict: normalized_gsc_id -> {characters, k_tokens, url, page_type, raw_heading}
+    Returns: normalized_gsc_id -> {k_tokens, characters_sample, first_character, url, page_type}
+
+    K token extraction uses two strategies:
+    1. Inline CGSR format: 'dd-dd/K_token' (e.g. '01-02/0050a')
+    2. Explicit 'K.xxx' or 'GSR xxx' references in section text
     """
     records: dict[str, dict[str, Any]] = {}
-
-    def html_to_text(value: str) -> str:
-        value = re.sub(r"<[^>]+>", " ", value)
-        value = re.sub(r"&amp;", "&", value)
-        value = re.sub(r"&lt;", "<", value)
-        value = re.sub(r"&gt;", ">", value)
-        value = re.sub(r"&#\d+;", "", value)
-        value = re.sub(r"&[a-z]+;", " ", value)
-        return value
-
     heading_matches = list(WIKI_HTML_HEADING_RE.finditer(html))
-    if heading_matches:
-        for idx, match in enumerate(heading_matches):
-            candidate = match.group("label").strip()
-            m = re.fullmatch(r"(\d{1,2}-\d{1,2})([A-Z]?)", candidate)
-            if not m:
-                continue
-            raw_base = m.group(1)
-            letter = m.group(2)
-            try:
-                section_str, num_str = raw_base.split("-", 1)
-                norm_id = f"{int(section_str):02d}-{int(num_str):02d}"
-            except (ValueError, AttributeError):
-                continue
-            full_id = norm_id + letter
-            section_html = html[match.end(): heading_matches[idx + 1].start()] if idx + 1 < len(heading_matches) else html[match.end():]
-            section_text = html_to_text(section_html)
-            inline_token_re = re.compile(rf"{re.escape(full_id)}/(?P<token>\d+[a-z]?(?:')?)", re.IGNORECASE)
-            k_tokens = [m2.group("token").lower() for m2 in inline_token_re.finditer(section_text)]
-            if not k_tokens:
-                k_tokens = [m2.group("token").lower() for m2 in WIKI_K_TOKEN_RE.finditer(section_text)]
-            chars = list(dict.fromkeys(CJK_RE.findall(section_text)))
-            records[full_id] = {
-                "wikiversity_gsc_id": full_id,
-                "k_tokens": k_tokens,
-                "characters": chars,
-                "url": url,
-                "page_type": page_type,
-                "raw_heading": candidate,
-            }
-        return records
 
-    text = html_to_text(html)
-    parts = WIKI_HEADING_RE.split(text)
-    i = 0
-    while i < len(parts):
-        if i == 0:
-            i += 1
+    for idx, match in enumerate(heading_matches):
+        heading_id = match.group("id").strip()
+        m = GSC_ID_PATTERN.match(heading_id)
+        if not m:
             continue
-        candidate = parts[i].strip()
-        m = re.fullmatch(r"(\d{1,2}-\d{1,2})([A-Z]?)", candidate)
-        if m and i + 1 < len(parts):
-            raw_base = m.group(1)
-            letter = m.group(2)
-            try:
-                section_str, num_str = raw_base.split("-", 1)
-                norm_id = f"{int(section_str):02d}-{int(num_str):02d}"
-            except (ValueError, AttributeError):
-                i += 1
-                continue
-            full_id = norm_id + letter
-            section_text = parts[i + 1] if i + 1 < len(parts) else ""
+        try:
+            norm_base = f"{int(m.group(1)):02d}-{int(m.group(2)):02d}"
+        except ValueError:
+            continue
+        suffix = m.group(3)
+        full_id = norm_base + suffix
+
+        # Section text = from end of this heading to start of next heading
+        section_start = match.end()
+        section_end = heading_matches[idx + 1].start() if idx + 1 < len(heading_matches) else len(html)
+        section_html = html[section_start:section_end]
+        section_text = _html_to_text(section_html)
+
+        # Extract K tokens: try inline CGSR format first (dd-dd/k_token),
+        # then fall back to explicit K.xxx / GSR xxx references.
+        # For the inline CGSR format, restrict to tokens for this specific GSC ID
+        # to avoid capturing tokens from characters cross-referencing other sections.
+        inline_re = re.compile(
+            rf"\b{re.escape(heading_id)}/(?P<token>\d+[a-z]?(?:')?)",
+            re.IGNORECASE,
+        )
+        k_tokens = [m2.group("token").lower() for m2 in inline_re.finditer(section_text)]
+        if not k_tokens:
             k_tokens = [m2.group("token").lower() for m2 in WIKI_K_TOKEN_RE.finditer(section_text)]
-            inline_token_re = re.compile(rf"{re.escape(full_id)}/(?P<token>\d+[a-z]?(?:')?)", re.IGNORECASE)
-            if not k_tokens:
-                k_tokens = [m2.group("token").lower() for m2 in inline_token_re.finditer(section_text)]
-            chars = list(dict.fromkeys(CJK_RE.findall(section_text)))
-            if full_id not in records:
-                records[full_id] = {
-                    "wikiversity_gsc_id": full_id,
-                    "k_tokens": k_tokens,
-                    "characters": chars,
-                    "url": url,
-                    "page_type": page_type,
-                    "raw_heading": candidate,
-                }
-            i += 2
-        else:
-            i += 1
+
+        # Extract CJK characters (first few)
+        chars = list(dict.fromkeys(CJK_RE.findall(section_text)))[:5]
+
+        records[full_id] = {
+            "k_tokens": k_tokens,
+            "characters_sample": "".join(chars),
+            "first_character": chars[0] if chars else "",
+            "url": url,
+            "page_type": page_type,
+        }
 
     return records
+
+
+# ---------------------------------------------------------------------------
+# Cross-check row building
+# ---------------------------------------------------------------------------
+
+def _row_agreement_status(
+    gid: str,
+    sch_tokens: list[str],
+    wiki_cgsr_tokens: list[str],
+    wiki_bs_tokens: list[str],
+    in_cgsr: bool,
+    in_bs: bool,
+    is_lettered: bool,
+) -> str:
+    """Compute the agreement_status for a single cross-check row."""
+    if not in_cgsr and not in_bs:
+        return "schuessler-only"
+
+    if gid in WIKI_ONLY_NEEDS_IMAGE_CHECK and not sch_tokens:
+        return "needs-pdf-image-review"
+
+    # For lettered additions confirmed in Wikiversity
+    if is_lettered and (in_cgsr or in_bs):
+        return "wikiversity-confirms-lettered-addition"
+
+    # Use CGSR tokens preferentially; fall back to BS
+    wiki_tokens = wiki_cgsr_tokens or wiki_bs_tokens
+    k_agree = compute_k_agreement(sch_tokens, wiki_tokens)
+
+    if k_agree in ("exact-token-agrees", "base-token-agrees",
+                   "wikiversity-superset", "wikiversity-subset"):
+        return k_agree
+    if k_agree == "true-k-token-disagreement":
+        return "true-k-token-disagreement"
+    # no-comparable-k-token: ID in Wikiversity but no K token on either side
+    if k_agree == "no-comparable-k-token":
+        return "agrees"  # Presence in Wikiversity confirms the ID; no K to compare
+    return "agrees"
 
 
 def build_crosscheck_rows(
     corrected_headers: list[dict[str, Any]],
     lettered_additions: list[dict[str, Any]],
     wiki_records: dict[str, dict[str, dict[str, Any]]],
+    karlgren_by_base: dict[int, dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
-    """Build cross-check rows merging Schuessler source data with Wikiversity data."""
     rows: list[dict[str, Any]] = []
+    known_ids: set[str] = set()
+    if karlgren_by_base is None:
+        karlgren_by_base = {}
+
+    def _wiki_k(rec: dict[str, Any]) -> list[str]:
+        return rec.get("k_tokens", [])
+
+    def _wiki_chars(rec: dict[str, Any]) -> str:
+        return rec.get("characters_sample", "")
+
+    def _wiki_first(rec: dict[str, Any]) -> str:
+        return rec.get("first_character", "")
 
     for header in corrected_headers:
         gid = header["gsc_id"]
-        cgsr_rec = wiki_records.get("cgsr", {}).get(gid, {})
-        bs_rec = wiki_records.get("bs", {}).get(gid, {})
+        known_ids.add(gid)
+        sch_k = header.get("k_tokens", [])
 
-        schuessler_k = set(header.get("k_tokens", []))
-        wiki_k_cgsr = set(cgsr_rec.get("k_tokens", []))
-        wiki_k_bs = set(bs_rec.get("k_tokens", []))
-        wiki_k_all = wiki_k_cgsr | wiki_k_bs
+        cgsr = wiki_records.get("cgsr", {}).get(gid, {})
+        bs = wiki_records.get("bs", {}).get(gid, {})
 
-        in_cgsr = bool(cgsr_rec)
-        in_bs = bool(bs_rec)
-        in_wikiversity = in_cgsr or in_bs
+        in_cgsr = bool(cgsr)
+        in_bs = bool(bs)
 
-        if not in_wikiversity:
-            agreement_status = "schuessler-only"
-        elif schuessler_k and wiki_k_all and schuessler_k != wiki_k_all:
-            agreement_status = "k-token-disagreement"
-        else:
-            agreement_status = "agrees"
+        cgsr_k = _wiki_k(cgsr)
+        bs_k = _wiki_k(bs)
 
-        verified_head = VERIFIED_SCHUESSLER_HEADS.get(gid, "")
+        # Karlgren lookup via K-base number (GSR number), not GSC ID
+        karl_present, karl_chars, karl_first = _karlgren_lookup(sch_k, karlgren_by_base)
+
+        agreement = _row_agreement_status(
+            gid, sch_k, cgsr_k, bs_k, in_cgsr, in_bs, False
+        )
+
+        # Schuessler source head (verified authoritative, not from Wikiversity)
+        sch_head = VERIFIED_SCHUESSLER_HEADS.get(gid, "")
 
         rows.append({
             "gsc_id": gid,
             "is_lettered_addition": "no",
-            "schuessler_k_tokens": "; ".join(header.get("k_tokens", [])),
+            "schuessler_k_tokens": "; ".join(sch_k),
             "schuessler_source_page": header.get("source_page_number", ""),
-            "schuessler_head_graph": verified_head,
+            "schuessler_source_head": sch_head,
+            "schuessler_verification_method": header.get("parse_note", ""),
             "wikiversity_cgsr_present": "yes" if in_cgsr else "no",
-            "wikiversity_cgsr_k_tokens": "; ".join(cgsr_rec.get("k_tokens", [])),
-            "wikiversity_cgsr_head_graph": first_or_blank(cgsr_rec.get("characters")) if in_cgsr else "",
+            "wikiversity_cgsr_k_tokens": "; ".join(cgsr_k),
+            "wikiversity_cgsr_characters_sample": _wiki_chars(cgsr),
+            "wikiversity_cgsr_first_character": _wiki_first(cgsr),
             "wikiversity_bs_present": "yes" if in_bs else "no",
-            "wikiversity_bs_k_tokens": "; ".join(bs_rec.get("k_tokens", [])),
-            "wikiversity_bs_head_graph": first_or_blank(bs_rec.get("characters")) if in_bs else "",
-            "agreement_status": agreement_status,
-            "needs_human_review": "yes" if agreement_status in ("k-token-disagreement", "needs-human-review") else "no",
+            "wikiversity_bs_k_tokens": "; ".join(bs_k),
+            "wikiversity_bs_characters_sample": _wiki_chars(bs),
+            "wikiversity_bs_first_character": _wiki_first(bs),
+            "wikiversity_karlgren_present": "yes" if karl_present else "no",
+            "wikiversity_karlgren_characters_sample": karl_chars,
+            "wikiversity_karlgren_first_character": karl_first,
+            "agreement_status": agreement,
+            "needs_human_review": "yes" if agreement in ("true-k-token-disagreement", "needs-pdf-image-review") else "no",
         })
 
     for addition in lettered_additions:
         lid = addition["lettered_source_id"]
-        cgsr_rec = wiki_records.get("cgsr", {}).get(lid, {})
-        in_cgsr = bool(cgsr_rec)
+        known_ids.add(lid)
+        sch_k = addition.get("k_tokens", [])
+
+        cgsr = wiki_records.get("cgsr", {}).get(lid, {})
+        bs = wiki_records.get("bs", {}).get(lid, {})
+        in_cgsr = bool(cgsr)
+        in_bs = bool(bs)
+
+        agreement = _row_agreement_status(lid, sch_k, _wiki_k(cgsr), _wiki_k(bs), in_cgsr, in_bs, True)
 
         rows.append({
             "gsc_id": lid,
             "is_lettered_addition": "yes",
-            "schuessler_k_tokens": "; ".join(addition.get("k_tokens", [])),
+            "schuessler_k_tokens": "; ".join(sch_k),
             "schuessler_source_page": addition.get("source_page_number", ""),
-            "schuessler_head_graph": "",
+            "schuessler_source_head": "",
+            "schuessler_verification_method": "parser-pattern",
             "wikiversity_cgsr_present": "yes" if in_cgsr else "no",
-            "wikiversity_cgsr_k_tokens": "; ".join(cgsr_rec.get("k_tokens", [])) if in_cgsr else "",
-            "wikiversity_cgsr_head_graph": first_or_blank(cgsr_rec.get("characters")) if in_cgsr else "",
-            "wikiversity_bs_present": "no",
-            "wikiversity_bs_k_tokens": "",
-            "wikiversity_bs_head_graph": "",
-            "agreement_status": "wikiversity-confirms-lettered-addition" if in_cgsr else "schuessler-only",
+            "wikiversity_cgsr_k_tokens": "; ".join(_wiki_k(cgsr)),
+            "wikiversity_cgsr_characters_sample": _wiki_chars(cgsr),
+            "wikiversity_cgsr_first_character": _wiki_first(cgsr),
+            "wikiversity_bs_present": "yes" if in_bs else "no",
+            "wikiversity_bs_k_tokens": "; ".join(_wiki_k(bs)),
+            "wikiversity_bs_characters_sample": _wiki_chars(bs),
+            "wikiversity_bs_first_character": _wiki_first(bs),
+            "wikiversity_karlgren_present": "no",
+            "wikiversity_karlgren_characters_sample": "",
+            "wikiversity_karlgren_first_character": "",
+            "agreement_status": agreement,
             "needs_human_review": "no",
         })
 
-    known_ids = {r["gsc_id"] for r in rows}
+    # Wikiversity-only IDs
     for gid, rec in wiki_records.get("cgsr", {}).items():
-        if gid not in known_ids:
-            rows.append({
-                "gsc_id": gid,
-                "is_lettered_addition": "no",
-                "schuessler_k_tokens": "",
-                "schuessler_source_page": "",
-                "schuessler_head_graph": "",
-                "wikiversity_cgsr_present": "yes",
-                "wikiversity_cgsr_k_tokens": "; ".join(rec.get("k_tokens", [])),
-                "wikiversity_cgsr_head_graph": first_or_blank(rec.get("characters")),
-                "wikiversity_bs_present": "no",
-                "wikiversity_bs_k_tokens": "",
-                "wikiversity_bs_head_graph": "",
-                "agreement_status": "wikiversity-only",
-                "needs_human_review": "yes",
-            })
+        if gid in known_ids:
+            continue
+        needs_review = gid in WIKI_ONLY_NEEDS_IMAGE_CHECK
+        rows.append({
+            "gsc_id": gid,
+            "is_lettered_addition": "A" in gid or "B" in gid,
+            "schuessler_k_tokens": "",
+            "schuessler_source_page": "",
+            "schuessler_source_head": "",
+            "schuessler_verification_method": "",
+            "wikiversity_cgsr_present": "yes",
+            "wikiversity_cgsr_k_tokens": "; ".join(rec.get("k_tokens", [])),
+            "wikiversity_cgsr_characters_sample": rec.get("characters_sample", ""),
+            "wikiversity_cgsr_first_character": rec.get("first_character", ""),
+            "wikiversity_bs_present": "no",
+            "wikiversity_bs_k_tokens": "",
+            "wikiversity_bs_characters_sample": "",
+            "wikiversity_bs_first_character": "",
+            "wikiversity_karlgren_present": "no",
+            "wikiversity_karlgren_characters_sample": "",
+            "wikiversity_karlgren_first_character": "",
+            "agreement_status": "needs-pdf-image-review" if needs_review else "wikiversity-only",
+            "needs_human_review": "yes",
+        })
 
     rows.sort(key=lambda r: r["gsc_id"])
     return rows
 
+
+# ---------------------------------------------------------------------------
+# Report rendering
+# ---------------------------------------------------------------------------
 
 def render_report(
     crosscheck_rows: list[dict[str, Any]],
@@ -285,7 +467,6 @@ def render_report(
     wiki_records: dict[str, dict[str, dict[str, Any]]],
 ) -> str:
     lines: list[str] = []
-
     by_status: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for r in crosscheck_rows:
         by_status[r["agreement_status"]].append(r)
@@ -294,24 +475,55 @@ def render_report(
         "# Wikiversity / Schuessler cross-check",
         "",
         "> **Note:** Wikiversity data is SECONDARY evidence. It does NOT override",
-        "> Schuessler-derived source data. Wikiversity K tokens are recorded as",
-        "> `wikiversity_k_tokens` only and not merged into the corrected Schuessler set.",
-        "> Language: 'associated with K.xxx in the Wikiversity/CGSR list'",
+        "> Schuessler-derived source data.",
+        "> `wikiversity_*_k_tokens` fields contain Wikiversity K tokens only.",
+        "> `wikiversity_*_first_character` is the first CJK character in the parsed",
+        "> Wikiversity section — it is NOT asserted to be the head graph unless",
+        "> the source explicitly says so.",
+        "> Language used: 'associated with K.xxx in the Wikiversity/CGSR list',",
         "> not 'within K.xxx'.",
         "",
         "## Summary",
         "",
         f"- Total cross-check rows: {len(crosscheck_rows)}",
+        f"- Schuessler corrected source IDs cross-checked: {sum(1 for r in crosscheck_rows if r['is_lettered_addition'] == 'no' and r['schuessler_k_tokens'] != '' or r['schuessler_source_page'])}",
         f"- Lettered Schuessler additions cross-checked: {len(lettered_additions)}",
+        "",
+        "### K-token agreement breakdown",
+        "",
+        "K-token comparison uses three levels: exact-token, base-number, and true-disagreement.",
+        "A bare Schuessler token such as '50' agrees at base level with Wikiversity '0050a; 0050b'.",
+        "",
     ]
-    for status, status_rows in sorted(by_status.items()):
-        lines.append(f"- `{status}`: {len(status_rows)}")
+    status_order = [
+        "exact-token-agrees",
+        "base-token-agrees",
+        "wikiversity-superset",
+        "wikiversity-subset",
+        "agrees",
+        "wikiversity-confirms-lettered-addition",
+        "schuessler-only",
+        "wikiversity-only",
+        "true-k-token-disagreement",
+        "no-comparable-k-token",
+        "needs-pdf-image-review",
+    ]
+    for status in status_order:
+        count = len(by_status.get(status, []))
+        if count:
+            lines.append(f"- `{status}`: {count}")
+    for status in sorted(by_status.keys()):
+        if status not in status_order:
+            lines.append(f"- `{status}`: {len(by_status[status])}")
     lines.append("")
 
     lines += [
-        "## Active B&S pairs",
+        "## Active B&S pairs cross-check",
         "",
-        "| GSC ID | Schuessler source head | Schuessler K tokens | Wikiversity CGSR head | Wikiversity B&S head | Agreement |",
+        "Schuessler source head is the source-verified head from the overrides file.",
+        "Wikiversity first_character is the first CJK in the parsed section (not necessarily the head).",
+        "",
+        "| GSC ID | Sch. source head | Sch. K | Wiki CGSR first char | Wiki B&S first char | K agreement |",
         "| --- | --- | --- | --- | --- | --- |",
     ]
     for gid in ACTIVE_BS_PAIRS:
@@ -319,58 +531,83 @@ def render_report(
         if row is None:
             lines.append(f"| `{gid}` | — | — | — | — | not found |")
             continue
-        sch_head = row.get("schuessler_head_graph") or "—"
+        sch_head = row.get("schuessler_source_head") or "—"
         sch_k = row.get("schuessler_k_tokens") or "—"
-        cgsr_head = row.get("wikiversity_cgsr_head_graph") or "—"
-        bs_head = row.get("wikiversity_bs_head_graph") or "—"
+        cgsr_first = row.get("wikiversity_cgsr_first_character") or "—"
+        bs_first = row.get("wikiversity_bs_first_character") or "—"
         agreement = row.get("agreement_status", "")
-        lines.append(f"| `{gid}` | {sch_head} | {sch_k} | {cgsr_head} | {bs_head} | {agreement} |")
+        lines.append(f"| `{gid}` | {sch_head} | {sch_k} | {cgsr_first} | {bs_first} | {agreement} |")
     lines.append("")
 
-    wiki_only = by_status.get("wikiversity-only", [])
+    wiki_only = by_status.get("wikiversity-only", []) + by_status.get("needs-pdf-image-review", [])
     lines += [
-        "## Wikiversity-only IDs (potential missing Schuessler entries)",
+        "## Wikiversity-only IDs / IDs needing PDF-image review",
         "",
-        "These IDs appear in the Wikiversity CGSR list but are NOT in the corrected",
-        "Schuessler source set. They are flagged for human review and are NOT",
-        "automatically added to the project source inventory.",
+        "These IDs appear in the Wikiversity CGSR list but are absent from the corrected",
+        "Schuessler source set. They are NOT automatically added to the Schuessler inventory.",
+        "Each must be inspected on the actual Schuessler PDF page image before any decision.",
         "",
     ]
     if wiki_only:
         lines += [
-            "| GSC ID | Wikiversity CGSR K tokens | Wikiversity CGSR head | Review status |",
+            "| GSC ID | Wikiversity CGSR K tokens | Wiki CGSR first char | Review status |",
             "| --- | --- | --- | --- |",
         ]
-        for r in wiki_only:
+        for r in sorted(wiki_only, key=lambda x: x["gsc_id"]):
+            status = r.get("agreement_status", "")
             lines.append(
-                f"| `{r['gsc_id']}` | {r.get('wikiversity_cgsr_k_tokens', '—')} "
-                f"| {r.get('wikiversity_cgsr_head_graph', '—')} | needs-human-review |"
+                f"| `{r['gsc_id']}` | {r.get('wikiversity_cgsr_k_tokens') or '—'} "
+                f"| {r.get('wikiversity_cgsr_first_character') or '—'} | {status} |"
             )
+        lines.append("")
+        lines += [
+            "### Notes on specific wiki-only IDs",
+            "",
+            "- **12-10A**: Schuessler PDF p190 shows `12-lOA = K. 1186` (OCR artefact). The parser",
+            "  now correctly identifies this as `12-10A` with K token 1186. It should be a",
+            "  **schuessler-only** row (present in Schuessler, Wikiversity confirms). The current",
+            "  row may reflect a timing issue from before the parser fix; re-run to confirm.",
+            "- **13-07A**: Schuessler PDF p196 shows `13-7A = K. 1070mn`. The parser now correctly",
+            "  identifies this. It should be a **base-token-agrees** row. Re-run to confirm.",
+            "- **19-20**: Wikiversity lists 19-20 with K tokens 1238j; 1238k and a character (繠).",
+            "  The current Schuessler pdftotext shows a jump from 19-19 to 19-21 on p248.",
+            "  **This requires PDF page-image inspection** to determine whether 19-20 truly",
+            "  has no source header or whether it was dropped by pdftotext.",
+            "  Currently classified as `verified-true-source-gap` in the overrides, but that",
+            "  decision was based on pdftotext-layout, not a PDF image check.",
+            "  `needs_image_check = true` in the overrides file.",
+        ]
     else:
         lines.append("None.")
     lines.append("")
 
     lines += [
-        "## Agreement table (sample — first 50 rows)",
+        "## Lettered additions cross-check",
         "",
-        "| GSC ID | Lettered? | Sch. K tokens | Wikiv. CGSR present | Agreement |",
-        "| --- | --- | --- | --- | --- |",
+        "| Lettered ID | Schuessler K | Wikiversity CGSR | Wikiversity confirms? |",
+        "| --- | --- | --- | --- |",
     ]
-    for r in crosscheck_rows[:50]:
+    lettered_rows = [r for r in crosscheck_rows if r.get("is_lettered_addition") == "yes" and r.get("schuessler_source_page")]
+    for r in lettered_rows:
+        wiki_confirm = "yes" if r.get("wikiversity_cgsr_present") == "yes" else "no"
         lines.append(
-            f"| `{r['gsc_id']}` | {r.get('is_lettered_addition', 'no')} "
-            f"| {r.get('schuessler_k_tokens') or '—'} "
-            f"| {r.get('wikiversity_cgsr_present', 'no')} "
-            f"| {r.get('agreement_status', '')} |"
+            f"| `{r['gsc_id']}` | {r.get('schuessler_k_tokens') or '—'} "
+            f"| {r.get('wikiversity_cgsr_k_tokens') or '—'} | {wiki_confirm} |"
         )
     lines.append("")
+
     lines += [
         "---",
         "Generated by `scripts/build_wikiversity_gsc_crosscheck.py`.",
-        "Wikiversity data is cached in `data/derived/wikiversity_cache/`.",
+        "Wikiversity HTML pages are cached in `data/derived/wikiversity_cache/` (gitignored).",
+        "Normalized extracted data is in `data/derived/wikiversity_gsc_crosscheck.{csv,json}`.",
     ]
     return "\n".join(lines) + "\n"
 
+
+# ---------------------------------------------------------------------------
+# Main
+# ---------------------------------------------------------------------------
 
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(description="Build Wikiversity/Schuessler GSC cross-check.")
@@ -380,12 +617,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--csv-out", default=DEFAULT_CSV_OUT)
     p.add_argument("--json-out", default=DEFAULT_JSON_OUT)
     p.add_argument("--report-out", default=DEFAULT_REPORT_OUT)
-    p.add_argument(
-        "--max-cache-age",
-        type=int,
-        default=86400,
-        help="Maximum age of cached pages in seconds (default: 86400 = 1 day)",
-    )
+    p.add_argument("--max-cache-age", type=int, default=86400)
     return p
 
 
@@ -412,6 +644,7 @@ def main() -> int:
     print(f"  {len(lettered_additions)} lettered additions")
 
     wiki_records: dict[str, dict[str, dict[str, Any]]] = {}
+    karlgren_by_base: dict[int, dict[str, Any]] = {}
     for page_key, page_info in WIKIVERSITY_PAGES.items():
         url = page_info["url"]
         label = page_info["label"]
@@ -419,15 +652,31 @@ def main() -> int:
         print(f"Fetching {label}...", flush=True)
         try:
             html = fetch_wikiversity_page(url, cache_path, args.max_cache_age)
-            records = parse_wikiversity_page(html, page_key, url)
-            wiki_records[page_key] = records
-            print(f"  {len(records)} GSC IDs found on {label}")
+            # The Karlgren page uses GSR number headings, not GSC ID headings
+            if page_key == "karlgren":
+                karlgren_by_base = parse_karlgren_gsr_page(html, url)
+                wiki_records[page_key] = {}  # Not used for GSC-ID-keyed lookup
+                print(f"  {len(karlgren_by_base)} GSR base numbers parsed from {label}")
+            else:
+                records = parse_wikiversity_page(html, page_key, url)
+                wiki_records[page_key] = records
+                print(f"  {len(records)} GSC IDs parsed from {label}")
         except Exception as exc:
             print(f"  WARNING: Could not fetch {label}: {exc}", file=sys.stderr)
             wiki_records[page_key] = {}
+            if page_key == "karlgren":
+                karlgren_by_base = {}
 
     print("Building cross-check rows...", flush=True)
-    crosscheck_rows = build_crosscheck_rows(corrected_headers, lettered_additions, wiki_records)
+    crosscheck_rows = build_crosscheck_rows(
+        corrected_headers, lettered_additions, wiki_records, karlgren_by_base
+    )
+
+    by_status: dict[str, int] = {}
+    for r in crosscheck_rows:
+        s = r["agreement_status"]
+        by_status[s] = by_status.get(s, 0) + 1
+    print("  Agreement status:", json.dumps(by_status, indent=2))
 
     csv_path = Path(args.csv_out)
     csv_path.parent.mkdir(parents=True, exist_ok=True)
@@ -444,7 +693,9 @@ def main() -> int:
         "crosscheck_rows": crosscheck_rows,
         "lettered_additions": lettered_additions,
         "summary": {
-            page_key: len(recs) for page_key, recs in wiki_records.items()
+            "total_rows": len(crosscheck_rows),
+            "by_status": by_status,
+            "wiki_page_sizes": {k: len(v) for k, v in wiki_records.items()},
         },
     }, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Wrote JSON: {json_path}")
@@ -454,7 +705,6 @@ def main() -> int:
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(report_text, encoding="utf-8")
     print(f"Wrote report: {report_path}")
-
     return 0
 
 

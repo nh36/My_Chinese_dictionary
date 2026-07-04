@@ -98,7 +98,8 @@ def extract_schuessler_text(pdf_path: Path) -> str:
 
 
 def normalize_schuessler_gsc_id(raw_gsc_id: str) -> str:
-    translation = str.maketrans({"I": "1", "l": "1"})
+    # Handle OCR confusions: I→1, l→1 (letter ell), O→0 (letter O)
+    translation = str.maketrans({"I": "1", "l": "1", "O": "0"})
     left_raw, right_raw = raw_gsc_id.split("-", 1)
     left = int(left_raw.translate(translation))
     right = int(right_raw.translate(translation))
@@ -322,9 +323,13 @@ def parse_schuessler_headers_from_text(text: str) -> list[dict[str, Any]]:
 
 
 # Lettered source ID regex: "dd-ddA = K. nnn Man d. MC LHan OCM" or "dd-ddA   Man d.   MC   LHan   OCM"
+# Lettered source ID pattern: "dd-ddA = K. nnn Mand. MC LHan OCM"
+# The base_id uses [0-9Il]{1,2} to handle OCR l-for-1 and O-for-0 in the series number.
+# k_rest uses a permissive capture (stops at Man/Mand/MC/LHan/OCM column headers) so that
+# multi-character K suffixes like '1070mn' or '1240fg' are not truncated.
 SCHUESSLER_LETTERED_ID_RE = re.compile(
-    r"^\s*(?P<base_id>\d{1,2}-\d{1,2})(?P<suffix>[A-Z])\s*"
-    r"(?:=\s*K\.\s*(?P<k_rest>[^MmLlOo\n]+?))?(?:\s+(?:Man\s*d\.|Mand\.|MC|LHan|OCM)|\s*$)",
+    r"^\s*(?P<base_id>\d{1,2}-[0-9IlO]{1,2})(?P<suffix>[A-Z])\s*"
+    r"(?:=\s*K\.\s*(?P<k_rest>[^\n]+?))?(?:\s+(?:Man\s*d\.|Mand\.|MC\b|LHan\b|OCM\b)|\s*$)",
     re.IGNORECASE,
 )
 

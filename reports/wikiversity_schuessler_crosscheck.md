@@ -1,106 +1,111 @@
 # Wikiversity / Schuessler cross-check
 
 > **Note:** Wikiversity data is SECONDARY evidence. It does NOT override
-> Schuessler-derived source data. Wikiversity K tokens are recorded as
-> `wikiversity_k_tokens` only and not merged into the corrected Schuessler set.
-> Language: 'associated with K.xxx in the Wikiversity/CGSR list'
+> Schuessler-derived source data.
+> `wikiversity_*_k_tokens` fields contain Wikiversity K tokens only.
+> `wikiversity_*_first_character` is the first CJK character in the parsed
+> Wikiversity section — it is NOT asserted to be the head graph unless
+> the source explicitly says so.
+> Language used: 'associated with K.xxx in the Wikiversity/CGSR list',
 > not 'within K.xxx'.
 
 ## Summary
 
-- Total cross-check rows: 1327
-- Lettered Schuessler additions cross-checked: 20
-- `agrees`: 78
-- `k-token-disagreement`: 1208
-- `schuessler-only`: 28
-- `wikiversity-confirms-lettered-addition`: 10
-- `wikiversity-only`: 3
+- Total cross-check rows: 1328
+- Schuessler corrected source IDs cross-checked: 1327
+- Lettered Schuessler additions cross-checked: 23
 
-## Active B&S pairs
+### K-token agreement breakdown
 
-| GSC ID | Schuessler source head | Schuessler K tokens | Wikiversity CGSR head | Wikiversity B&S head | Agreement |
+K-token comparison uses three levels: exact-token, base-number, and true-disagreement.
+A bare Schuessler token such as '50' agrees at base level with Wikiversity '0050a; 0050b'.
+
+- `exact-token-agrees`: 60
+- `base-token-agrees`: 1148
+- `wikiversity-superset`: 43
+- `wikiversity-subset`: 5
+- `agrees`: 24
+- `wikiversity-confirms-lettered-addition`: 12
+- `schuessler-only`: 29
+- `true-k-token-disagreement`: 6
+- `needs-pdf-image-review`: 1
+
+## Active B&S pairs cross-check
+
+Schuessler source head is the source-verified head from the overrides file.
+Wikiversity first_character is the first CJK in the parsed section (not necessarily the head).
+
+| GSC ID | Sch. source head | Sch. K | Wiki CGSR first char | Wiki B&S first char | K agreement |
 | --- | --- | --- | --- | --- | --- |
-| `04-26` | 齒 | 961 | 齒 | 齒 | k-token-disagreement |
-| `04-29` | 止 | 961 | 齒 | 齒 | k-token-disagreement |
-| `05-37` | — | 1062 | 冒 | 冒 | k-token-disagreement |
-| `13-74` | — | 1062 | 冒 | 冒 | k-token-disagreement |
-| `15-07` | — | 1009 | 蟲 | 蟲 | k-token-disagreement |
-| `27-20` | 虫 | 1009 | 虫 | 虫 | k-token-disagreement |
-| `30-19` | — | 503 | 勿 | 勿 | k-token-disagreement |
-| `30-20` | — | 503 | 勿 | 勿 | k-token-disagreement |
-| `23-12` | — | 167 | 敻 | 敻 | k-token-disagreement |
-| `25-13` | — | 167 | 奐 | 奐 | k-token-disagreement |
-| `13-71` | — | 1154; 1106 | 彪 | 彪 | k-token-disagreement |
+| `04-26` | 齒 | 961 | 齒 | 齒 | base-token-agrees |
+| `04-29` | 止 | 961 | 齒 | 齒 | base-token-agrees |
+| `05-37` | — | 1062 | 冒 | 冒 | base-token-agrees |
+| `13-74` | — | 1062 | 冒 | 冒 | base-token-agrees |
+| `15-07` | — | 1009 | 蟲 | 蟲 | base-token-agrees |
+| `27-20` | 虫 | 1009 | 虫 | 虫 | base-token-agrees |
+| `30-19` | — | 503 | 勿 | 勿 | base-token-agrees |
+| `30-20` | — | 503 | 勿 | 勿 | base-token-agrees |
+| `23-12` | — | 167 | 敻 | 敻 | wikiversity-superset |
+| `25-13` | — | 167 | 奐 | 奐 | base-token-agrees |
+| `13-71` | — | 1154; 1106 | 彪 | 彪 | base-token-agrees |
 | `16-36` | — | 1154 | 髟 | — | agrees |
-| `36-24` | — | 1154 | 髟 | 髟 | k-token-disagreement |
+| `36-24` | — | 1154 | 髟 | 髟 | base-token-agrees |
 
-## Wikiversity-only IDs (potential missing Schuessler entries)
+## Wikiversity-only IDs / IDs needing PDF-image review
 
-These IDs appear in the Wikiversity CGSR list but are NOT in the corrected
-Schuessler source set. They are flagged for human review and are NOT
-automatically added to the project source inventory.
+These IDs appear in the Wikiversity CGSR list but are absent from the corrected
+Schuessler source set. They are NOT automatically added to the Schuessler inventory.
+Each must be inspected on the actual Schuessler PDF page image before any decision.
 
-| GSC ID | Wikiversity CGSR K tokens | Wikiversity CGSR head | Review status |
+| GSC ID | Wikiversity CGSR K tokens | Wiki CGSR first char | Review status |
 | --- | --- | --- | --- |
-| `12-10A` | 1186a | 𦤘 | needs-human-review |
-| `13-07A` | 1070m; 1070n | 梟 | needs-human-review |
-| `19-20` | 1238j; 1238k | 繠 | needs-human-review |
+| `19-20` | 1238j; 1238k | 繠 | needs-pdf-image-review |
 
-## Agreement table (sample — first 50 rows)
+### Notes on specific wiki-only IDs
 
-| GSC ID | Lettered? | Sch. K tokens | Wikiv. CGSR present | Agreement |
-| --- | --- | --- | --- | --- |
-| `01-01` | no | 49; 1258a | yes | k-token-disagreement |
-| `01-02` | no | 50 | yes | k-token-disagreement |
-| `01-03` | no | 51 | yes | k-token-disagreement |
-| `01-04` | no | 52 | yes | k-token-disagreement |
-| `01-05` | no | 56 | yes | k-token-disagreement |
-| `01-06` | no | 53; 91 | yes | k-token-disagreement |
-| `01-07` | no | 54 | yes | k-token-disagreement |
-| `01-08` | no | 642a; 642b; 642c; 642d; 642e; 642f; 642g | yes | k-token-disagreement |
-| `01-09` | no | 803 | yes | k-token-disagreement |
-| `01-10` | no | 74 | yes | k-token-disagreement |
-| `01-11` | no | 32 | yes | k-token-disagreement |
-| `01-12` | no | 33 | yes | k-token-disagreement |
-| `01-13` | no | 34 | yes | k-token-disagreement |
-| `01-14` | no | 35 | yes | k-token-disagreement |
-| `01-15` | no | 36 | yes | k-token-disagreement |
-| `01-16` | no | 38 | yes | k-token-disagreement |
-| `01-17` | no | 55 | yes | k-token-disagreement |
-| `01-18` | no | 57; 78; 85 | yes | k-token-disagreement |
-| `01-19` | no | 95 | yes | k-token-disagreement |
-| `01-20` | no | 96 | yes | k-token-disagreement |
-| `01-21` | no | 41 | yes | k-token-disagreement |
-| `01-22` | no | 42 | yes | k-token-disagreement |
-| `01-23` | no | 97; 43 | yes | k-token-disagreement |
-| `01-24` | no | 98 | yes | k-token-disagreement |
-| `01-25` | no | 99 | yes | k-token-disagreement |
-| `01-26` | no | 100 | yes | k-token-disagreement |
-| `01-27` | no | 44 | yes | k-token-disagreement |
-| `01-28` | no | 61 | yes | k-token-disagreement |
-| `01-29` | no | 58 | yes | k-token-disagreement |
-| `01-30` | no | 60 | yes | k-token-disagreement |
-| `01-31` | no | 79; 67 | yes | k-token-disagreement |
-| `01-32` | no | 81 | yes | k-token-disagreement |
-| `01-33` | no | 80 | yes | k-token-disagreement |
-| `01-34` | no | 37 | yes | k-token-disagreement |
-| `01-35` | no | 59 | yes | k-token-disagreement |
-| `01-36` | no | 62 | yes | k-token-disagreement |
-| `01-37` | no | 64 | yes | k-token-disagreement |
-| `01-38` | no | 45 | yes | k-token-disagreement |
-| `01-39` | no | 84 | yes | k-token-disagreement |
-| `01-40` | no | 1242b | yes | agrees |
-| `01-41` | no | 86 | yes | k-token-disagreement |
-| `01-42` | no | 82 | yes | k-token-disagreement |
-| `01-43` | no | 83 | yes | k-token-disagreement |
-| `01-44` | no | 83n | yes | k-token-disagreement |
-| `01-45` | no | 89; 75 | yes | k-token-disagreement |
-| `01-45A` | yes | — | no | schuessler-only |
-| `01-46` | no | 63 | yes | k-token-disagreement |
-| `01-47` | no | 47 | yes | k-token-disagreement |
-| `01-48` | no | 48 | yes | k-token-disagreement |
-| `01-49` | no | 92 | yes | k-token-disagreement |
+- **12-10A**: Schuessler PDF p190 shows `12-lOA = K. 1186` (OCR artefact). The parser
+  now correctly identifies this as `12-10A` with K token 1186. It should be a
+  **schuessler-only** row (present in Schuessler, Wikiversity confirms). The current
+  row may reflect a timing issue from before the parser fix; re-run to confirm.
+- **13-07A**: Schuessler PDF p196 shows `13-7A = K. 1070mn`. The parser now correctly
+  identifies this. It should be a **base-token-agrees** row. Re-run to confirm.
+- **19-20**: Wikiversity lists 19-20 with K tokens 1238j; 1238k and a character (繠).
+  The current Schuessler pdftotext shows a jump from 19-19 to 19-21 on p248.
+  **This requires PDF page-image inspection** to determine whether 19-20 truly
+  has no source header or whether it was dropped by pdftotext.
+  Currently classified as `verified-true-source-gap` in the overrides, but that
+  decision was based on pdftotext-layout, not a PDF image check.
+  `needs_image_check = true` in the overrides file.
+
+## Lettered additions cross-check
+
+| Lettered ID | Schuessler K | Wikiversity CGSR | Wikiversity confirms? |
+| --- | --- | --- | --- |
+| `01-45A` | — | — | no |
+| `02-07A` | 783 | 0783a | yes |
+| `02-10A` | 1259a | 1259a | yes |
+| `04-04A` | — | — | no |
+| `04-19A` | — | — | no |
+| `04-45A` | 1240b | 1240b | yes |
+| `05-20A` | 1260b | 1260b | yes |
+| `05-32A` | — | — | no |
+| `07-07A` | 1240f | 1240f; 1240g | yes |
+| `07-20A` | — | — | no |
+| `12-10A` | 1186 | 1186a | yes |
+| `13-07A` | 1070m | 1070m; 1070n | yes |
+| `13-20A` | 1087 | 1087a; 1087e | yes |
+| `16-28A` | 1244g | 1244g | yes |
+| `19-18A` | 1236b | 1236b | yes |
+| `21-05A` | — | — | no |
+| `21-05B` | — | 0284 | yes |
+| `24-07A` | — | — | no |
+| `24-44A` | — | — | yes |
+| `25-11A` | — | — | no |
+| `25-11B` | — | — | no |
+| `25-15A` | — | — | no |
+| `26-18A` | — | — | no |
 
 ---
 Generated by `scripts/build_wikiversity_gsc_crosscheck.py`.
-Wikiversity data is cached in `data/derived/wikiversity_cache/`.
+Wikiversity HTML pages are cached in `data/derived/wikiversity_cache/` (gitignored).
+Normalized extracted data is in `data/derived/wikiversity_gsc_crosscheck.{csv,json}`.

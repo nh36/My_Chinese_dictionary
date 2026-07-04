@@ -430,10 +430,11 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
         row_27_20 = next((r for r in rows if r.get("gsc_id") == "27-20"), None)
         if row_27_20 is None:
             self.skipTest("27-20 not in crosscheck CSV.")
-        schuessler_head = row_27_20.get("schuessler_head_graph", "")
+        # The Schuessler source head is 虫 (verified from pdftotext, p289)
+        schuessler_head = row_27_20.get("schuessler_source_head", "")
         self.assertNotEqual(
             schuessler_head, "蟲",
-            msg="27-20 schuessler_head_graph must not be 蟲 (it should be 虫, verified from source)",
+            msg="27-20 schuessler_source_head must not be 蟲 (it should be 虫, verified from source)",
         )
 
     def test_wikiversity_only_ids_are_reported_not_silently_added(self) -> None:
@@ -462,6 +463,158 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
                 r["gsc_id"], corrected_ids,
                 msg=f"Wikiversity-only ID {r['gsc_id']} must not be silently added to corrected source set",
             )
+
+    # ------------------------------------------------------------------
+    # Provenance: verification method is pdftotext-layout, not pdf-image
+    # ------------------------------------------------------------------
+
+    def test_overrides_have_verification_method_fields(self) -> None:
+        """Every override entry must declare a verification_method."""
+        if not self.overrides:
+            self.skipTest("Overrides file not yet created.")
+        missing = []
+        for section in ("verified_source_ids", "verified_true_source_gaps"):
+            for gid, info in (self.overrides.get(section) or {}).items():
+                if not isinstance(info, dict) or "verification_method" not in info:
+                    missing.append(f"{section}/{gid}")
+        self.assertFalse(missing, msg=f"Override entries missing verification_method: {missing}")
+
+    def test_14_01_is_inferred_not_pdftotext_verified(self) -> None:
+        """14-01's header was not found in extracted text; must be inferred-from-sequence."""
+        if not self.overrides:
+            self.skipTest("Overrides file not yet created.")
+        info = (self.overrides.get("verified_source_ids") or {}).get("14-01", {})
+        method = info.get("verification_method", "")
+        self.assertEqual(
+            method, "inferred-from-sequence",
+            msg=f"14-01 verification_method should be 'inferred-from-sequence', got '{method}'",
+        )
+        self.assertTrue(info.get("needs_image_check"), msg="14-01 needs_image_check must be true")
+
+    def test_no_override_claims_pdf_image_verification(self) -> None:
+        """No override entry should claim pdf-image verification unless it was actually done."""
+        if not self.overrides:
+            self.skipTest("Overrides file not yet created.")
+        claimed_image = []
+        for section in ("verified_source_ids", "verified_true_source_gaps"):
+            for gid, info in (self.overrides.get(section) or {}).items():
+                if isinstance(info, dict) and info.get("verification_method") == "pdf-image":
+                    claimed_image.append(f"{section}/{gid}")
+        self.assertFalse(
+            claimed_image,
+            msg=f"Entries claim pdf-image verification (not yet performed): {claimed_image}",
+        )
+
+    # ------------------------------------------------------------------
+    # K-token comparison: base-level agreement
+    # ------------------------------------------------------------------
+
+    def test_bare_schuessler_token_agrees_at_base_level_with_wiki_subletters(self) -> None:
+        """A bare Schuessler K token like '50' must agree at base level with
+        Wikiversity '0050a; 0050b; 0050g', not show as k-token-disagreement."""
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        if not csv_path.exists():
+            self.skipTest("Wikiversity crosscheck CSV not yet generated.")
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        row_01_02 = next((r for r in rows if r.get("gsc_id") == "01-02"), None)
+        if row_01_02 is None:
+            self.skipTest("01-02 not in crosscheck CSV.")
+        status = row_01_02.get("agreement_status", "")
+        self.assertNotEqual(
+            status, "true-k-token-disagreement",
+            msg=(
+                f"01-02 status is '{status}' — bare token '50' vs '0050a;0050b;0050g' "
+                "must not be classified as true-k-token-disagreement"
+            ),
+        )
+        # It should agree at base level or exact level
+        self.assertIn(
+            status,
+            {"exact-token-agrees", "base-token-agrees", "wikiversity-superset",
+             "wikiversity-subset", "agrees", "schuessler-only"},
+            msg=f"01-02 status '{status}' is not a positive-agreement status",
+        )
+
+    def test_04_29_schuessler_head_is_止_not_齒(self) -> None:
+        """04-29 Schuessler source head is 止 (verified). Wikiversity first character
+        should not override this."""
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        if not csv_path.exists():
+            self.skipTest("Wikiversity crosscheck CSV not yet generated.")
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        row = next((r for r in rows if r.get("gsc_id") == "04-29"), None)
+        if row is None:
+            self.skipTest("04-29 not in crosscheck CSV.")
+        sch_head = row.get("schuessler_source_head", "")
+        if sch_head:  # only check if a source head is recorded
+            self.assertEqual(
+                sch_head, "止",
+                msg=f"04-29 schuessler_source_head should be '止', got '{sch_head}'",
+            )
+        self.assertNotEqual(
+            sch_head, "齒",
+            msg="04-29 schuessler_source_head must not be 齒 (that is 04-26's head)",
+        )
+
+    def test_all_bs_active_pairs_have_crosscheck_rows(self) -> None:
+        """All 13 active B&S GSC IDs must have rows in the Wikiversity crosscheck."""
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        if not csv_path.exists():
+            self.skipTest("Wikiversity crosscheck CSV not yet generated.")
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        ids_in_csv = {r["gsc_id"] for r in rows}
+        all_bs_ids = [
+            "04-26", "04-29", "05-37", "13-74", "15-07", "27-20",
+            "30-19", "30-20", "23-12", "25-13", "13-71", "16-36", "36-24",
+        ]
+        missing = [gid for gid in all_bs_ids if gid not in ids_in_csv]
+        self.assertFalse(missing, msg=f"Active B&S IDs missing from crosscheck: {missing}")
+
+    def test_wikiversity_only_ids_need_pdf_image_review(self) -> None:
+        """12-10A, 13-07A and 19-20 must be flagged needs-pdf-image-review,
+        not silently accepted as Schuessler source IDs."""
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        if not csv_path.exists():
+            self.skipTest("Wikiversity crosscheck CSV not yet generated.")
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        # 19-20 must need review (it's not in corrected source set but Wikiversity has it)
+        row_19_20 = next((r for r in rows if r.get("gsc_id") == "19-20"), None)
+        if row_19_20:
+            self.assertEqual(
+                row_19_20.get("agreement_status"), "needs-pdf-image-review",
+                msg="19-20 is in Wikiversity but absent from Schuessler corrected set; must flag as needs-pdf-image-review",
+            )
+        # 12-10A and 13-07A are now parser-detected; they should be lettered-addition rows
+        for gid in ("12-10A", "13-07A"):
+            r = next((r for r in rows if r.get("gsc_id") == gid), None)
+            if r:
+                self.assertNotEqual(
+                    r.get("agreement_status"), "wikiversity-only",
+                    msg=f"{gid} is now parsed from Schuessler; it should not be wikiversity-only",
+                )
+
+    def test_fields_use_first_character_not_head_graph(self) -> None:
+        """Crosscheck CSV must use 'first_character' language, not 'head_graph'."""
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        if not csv_path.exists():
+            self.skipTest("Wikiversity crosscheck CSV not yet generated.")
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            reader = csv.DictReader(fh)
+            columns = reader.fieldnames or []
+        head_graph_cols = [c for c in columns if "head_graph" in c and "wikiversity" in c]
+        self.assertFalse(
+            head_graph_cols,
+            msg=f"Crosscheck CSV has wikiversity head_graph columns (should be first_character): {head_graph_cols}",
+        )
+        first_char_cols = [c for c in columns if "first_character" in c]
+        self.assertTrue(
+            first_char_cols,
+            msg="Crosscheck CSV should have 'first_character' columns for Wikiversity character data",
+        )
 
 
 if __name__ == "__main__":
