@@ -69,6 +69,19 @@ class ResolveSeriesRootsTests(unittest.TestCase):
         self.assertEqual(resolve_series_roots.derive_oc_root("*ɡ‧leb"), "lep")
 
     def test_shengfu_final_l_maps_to_bs_style_y(self) -> None:
+        for source_form in (
+            "*ɡlumʔ",
+            "*ɡlu̠m",
+            "*ɢlʲums",
+            "*qʰlum",
+            "*qʰlums",
+            "*ɡ‧lums",
+            "*ɢ‧lums",
+        ):
+            root = resolve_series_roots.derive_oc_root(source_form, source="shengfu")
+            self.assertIsNotNone(root, msg=f"{source_form} did not resolve")
+            self.assertNotEqual(root, "ɡlum", msg=f"{source_form} incorrectly resolved to ɡlum")
+            self.assertTrue(str(root).startswith("l"), msg=f"{source_form} should stay L-type, got {root}")
         self.assertEqual(
             resolve_series_roots.derive_oc_root("*ɡu̠l", source="shengfu"),
             "ɡuy",
@@ -570,6 +583,14 @@ class ResolveSeriesRootsTests(unittest.TestCase):
             resolved.get("cross_series_component_sources") or [],
         )
 
+    def test_06_13_marks_mixed_shengfu_l_cluster_as_human_choice(self) -> None:
+        entry = self.resolve_with_live_component_index("06-13")
+        resolved = entry.get("resolved_series_root") or {}
+        self.assertNotEqual(resolved.get("root"), "ɡlum")
+        self.assertEqual(resolved.get("source"), "needs_human_root_choice")
+        self.assertTrue(str(resolved.get("root") or "").startswith("l"))
+        self.assertIn("needs-human-root-choice", str(resolved.get("selection_note") or "").lower())
+
     def test_head_graph_shengfu_tie_does_not_survive_coda_conflict_with_family_consensus(self) -> None:
         failures: list[str] = []
         for path in sorted((ROOT / "data/entries/curation").glob("*.json")):
@@ -622,6 +643,9 @@ class ResolveSeriesRootsTests(unittest.TestCase):
             "Shengfu final -l is mapped to BS-style -y in display roots.",
             report_text,
         )
+        self.assertIn("`06-13`", report_text)
+        self.assertIn("needs-human-root-choice", report_text)
+        self.assertIn("g/ɢ/q + l clusters as L-type", report_text)
         self.assertIn("`07-09`", report_text)
         self.assertIn("Shengfu cue is usable", report_text)
         self.assertIn("`07-22`", report_text)
@@ -630,6 +654,13 @@ class ResolveSeriesRootsTests(unittest.TestCase):
         line_1414 = next(line for line in report_text.splitlines() if "`14-14`" in line)
         self.assertIn("Auto-corrected to packet family root", line_1414)
         self.assertTrue(line_1414.rstrip().endswith("| yes |"), msg=f"Unexpected 14-14 audit row: {line_1414}")
+
+    def test_suspicious_cases_audit_records_06_13_human_choice(self) -> None:
+        entries = self.resolve_entries_with_live_component_index()
+        report_text = resolve_series_roots.render_suspicious_cases_audit_report(entries)
+        self.assertIn("`06-13`", report_text)
+        self.assertIn("needs_human_root_choice", report_text)
+        self.assertIn("The rejected 06-13 g- came from undotted Shengfu ɡl rows", report_text)
 
 
 if __name__ == "__main__":

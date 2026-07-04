@@ -186,8 +186,8 @@
         "source": "self_phonetic_base",
         "semantic_component": null
       },
-      "transliteration_latex": "{\\large{q\\textoverset{b}{a}k₄}},",
-      "render_latex": "奭\t%shi4 / shì\n{\\large{q\\textoverset{b}{a}k₄}},\n\\textit{hik};\t%0913a",
+      "transliteration_latex": "{\\large{l\\textoverset{b}{a}k₂}},",
+      "render_latex": "奭\t%shi4 / shì\n{\\large{l\\textoverset{b}{a}k₂}},\n\\textit{hik};\t%0913a",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -199,7 +199,7 @@
         "phonetic_hint": "奭"
       },
       "resolved_node_root": {
-        "root": "qak",
+        "root": "lak",
         "source": "node_inherit_parent",
         "descendant_count": 1,
         "bs_support_count": 2,
@@ -213,7 +213,7 @@
           "qhyk",
           "qhek"
         ],
-        "display_root": "q\\textoverset{b}{a}k",
+        "display_root": "l\\textoverset{b}{a}k",
         "division_class": "b",
         "division_note": "all extracted forms show an i-medial or a dedicated palatal onset",
         "mark_required": true,
@@ -358,8 +358,8 @@
         "source": "ids_top_level",
         "semantic_component": "衣"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{vest·}q\\textoverset{b}{a}k₄}},",
-      "render_latex": "襫\t%shi4 / shì\n{\\large{\\textsuperscript{vest·}q\\textoverset{b}{a}k₄}},\n\\textit{śiek};\t%0913b",
+      "transliteration_latex": "{\\large{\\textsuperscript{vest·}l\\textoverset{b}{a}k₂}},",
+      "render_latex": "襫\t%shi4 / shì\n{\\large{\\textsuperscript{vest·}l\\textoverset{b}{a}k₂}},\n\\textit{śiek};\t%0913b",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -581,10 +581,9 @@
       "oc_bs": "*qʰak {*[qʰ](r)Ak}",
       "root": "qak",
       "source": "head_graph_oc_bs",
-      "support_count": 3,
+      "support_count": 1,
       "supporting_sources": [
-        "head_graph_oc_bs",
-        "head_graph_oc_shengfu"
+        "head_graph_oc_bs"
       ]
     },
     {
@@ -600,17 +599,13 @@
     }
   ],
   "resolved_series_root": {
-    "root": "qak",
-    "source": "head_graph_supported_root",
-    "character": "奭",
-    "oc_bs": "*qʰak {*[qʰ](r)Ak}",
+    "root": "lak",
+    "source": "packet_shengfu_majority",
+    "character": null,
+    "oc_bs": null,
     "confidence": "provisional-oc",
-    "support_count": 3,
-    "supporting_sources": [
-      "head_graph_oc_bs",
-      "head_graph_oc_shengfu"
-    ],
-    "display_root": "q\\textoverset{b}{a}k₄",
+    "supporting_characters": 2,
+    "display_root": "l\\textoverset{b}{a}k₂",
     "division_class": "b",
     "division_note": "all extracted forms show an i-medial or a dedicated palatal onset",
     "mark_required": true,
@@ -632,8 +627,8 @@
         "reason": "palatal_initial"
       }
     ],
-    "base_root": "q\\textoverset{b}{a}k",
-    "ordinal": 4,
+    "base_root": "l\\textoverset{b}{a}k",
+    "ordinal": 2,
     "numbering_source": "document_order_occurrence"
   }
 }

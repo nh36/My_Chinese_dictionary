@@ -855,6 +855,21 @@ class PilotRegressionTests(unittest.TestCase):
         self.assertTrue(root_0722, msg="07-22 missing resolved root in source data")
         self.assertIn(root_0722, block_0722)
 
+    def test_06_13_does_not_render_glum_after_shengfu_l_cluster_fix(self) -> None:
+        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+
+        entry_0613 = json.loads((ROOT / "data/entries/curation/06-13.json").read_text(encoding="utf-8"))
+        root_0613 = (entry_0613.get("resolved_series_root") or {}).get("display_root") or (
+            entry_0613.get("resolved_series_root") or {}
+        ).get("root")
+        block_0613 = self.extract_entry_block(rendered, "06-13")
+        self.assertNotIn(r"{\large{ɡlum}},", block_0613)
+        self.assertNotIn("ɡlum₂", block_0613)
+        self.assertNotIn("朕 ɡlum", block_0613)
+        self.assertNotIn("灷 ɡlum", block_0613)
+        self.assertTrue(root_0613, msg="06-13 missing resolved root in source data")
+        self.assertIn(root_0613, block_0613)
+
     def test_active_curated_entries_have_no_candidate_parent_cycles(self) -> None:
         for entry in self.load_active_entries():
             cycles = build_parent_cycles(entry)

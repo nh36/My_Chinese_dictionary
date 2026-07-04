@@ -13,6 +13,7 @@ import mc_resolution
 DEFAULT_INPUT_DIR = "data/entries/curation"
 DEFAULT_REPORT_OUT = "reports/series_root_resolution.md"
 DEFAULT_CONFLICT_REPORT_OUT = "reports/series_root_conflict_audit.md"
+DEFAULT_SUSPICIOUS_REPORT_OUT = "reports/root_resolution_suspicious_cases_audit.md"
 DEFAULT_HEAD_SUPPLEMENT = "data/series_root_head_supplement.json"
 WIKTIONARY_CACHE_DIR = Path("data/raw/wiktionary")
 
@@ -26,6 +27,8 @@ ZH_SEE_RE = re.compile(r"\{\{zh-see\|([^}|]+)")
 HAN_CHAR_RE = re.compile(r"[\u3400-\u4DBF\u4E00-\u9FFF\U00020000-\U0003134A]")
 PRIORITY_HEAD_GRAPH_CONFLICT_IDS = {"11-07", "13-37", "13-56", "13-60", "13-62", "13-68", "14-14"}
 SHENGFU_L_TO_Y_FOCUS_IDS = {"07-09", "07-22"}
+HUMAN_ROOT_CHOICE_SOURCE = "needs_human_root_choice"
+SHENGFU_L_CLUSTER_REVIEW_IDS = {"06-13"}
 
 
 def split_gsr(value: str | None) -> tuple[int, str] | None:
@@ -92,7 +95,7 @@ def split_onset_rhyme(oc_form: str) -> tuple[str, str] | None:
     return oc_form[: match.start()], oc_form[match.start() :]
 
 
-def normalize_onset(onset: str, *, mode: str = "broad") -> str:
+def normalize_onset(onset: str, *, mode: str = "broad", source: str = "generic") -> str:
     if not onset:
         return ""
     original = onset
@@ -110,6 +113,11 @@ def normalize_onset(onset: str, *, mode: str = "broad") -> str:
         onset = onset[0] + onset[1:].replace("r", "")
 
     s_prefix_affricate = False
+    if mode != "node" and source == "shengfu":
+        if onset.startswith("l"):
+            return "l"
+        if onset[0] in {"ɡ", "g", "ɢ", "q"} and "l" in onset[1:]:
+            return "l"
     if mode == "node":
         s_prefix_affricate = onset.startswith(("st", "sd"))
         if onset.startswith("ŋ"):
@@ -253,7 +261,7 @@ def derive_oc_root(
     if parts is None:
         return None
     onset, rhyme = parts
-    normalized_onset = normalize_onset(onset, mode=mode)
+    normalized_onset = normalize_onset(onset, mode=mode, source=source)
     normalized_vowel, normalized_coda = normalize_rhyme(rhyme, mode=mode, source=source)
     root = normalized_onset + normalized_vowel + normalized_coda
     return root or None
@@ -285,6 +293,10 @@ def extract_root_onset(root: str | None) -> str:
     if match is None:
         return root
     return root[: match.start()]
+
+
+def root_is_l_type(root: str | None) -> bool:
+    return extract_root_onset(root).startswith("l")
 
 
 def normalize_root_onset(onset: str) -> str:
@@ -1082,6 +1094,41 @@ def resolve_local_shengfu_component_conflict(
     return resolved
 
 
+def resolve_mixed_packet_root_choice(
+    entry: dict[str, Any],
+    packet_root_consensus: dict[str, Any] | None,
+    packet_shengfu_consensus: dict[str, Any] | None,
+) -> dict[str, Any] | None:
+    if (entry_gsc_id(entry) or "") not in SHENGFU_L_CLUSTER_REVIEW_IDS:
+        return None
+    if not packet_root_consensus or not packet_shengfu_consensus:
+        return None
+
+    bs_root = packet_root_consensus.get("root")
+    shengfu_root = packet_shengfu_consensus.get("root")
+    if not bs_root or not shengfu_root or bs_root == shengfu_root:
+        return None
+
+    bs_support = int(packet_root_consensus.get("supporting_characters") or 0)
+    shengfu_support = int(packet_shengfu_consensus.get("supporting_characters") or 0)
+    selected_consensus = packet_shengfu_consensus if shengfu_support >= bs_support else packet_root_consensus
+    if not root_is_l_type(selected_consensus.get("root")):
+        return None
+
+    resolved = resolved_root_from_candidate(selected_consensus, source=HUMAN_ROOT_CHOICE_SOURCE)
+    resolved["packet_bs_consensus_root"] = bs_root
+    resolved["packet_bs_consensus_source"] = packet_root_consensus.get("source")
+    resolved["packet_bs_consensus_supporting_characters"] = bs_support
+    resolved["packet_shengfu_consensus_root"] = shengfu_root
+    resolved["packet_shengfu_consensus_source"] = packet_shengfu_consensus.get("source")
+    resolved["packet_shengfu_consensus_supporting_characters"] = shengfu_support
+    resolved["selection_note"] = (
+        "Mixed packet: Shengfu L-type evidence is retained as the provisional display root; "
+        "B&S consensus conflicts and needs-human-root-choice."
+    )
+    return resolved
+
+
 def resolved_root_from_candidate(
     candidate: dict[str, Any],
     *,
@@ -1213,6 +1260,9 @@ def resolve_root(
     )
     top_support = ranked[0].get("support_count", 1)
     next_support = ranked[1].get("support_count", 1) if len(ranked) > 1 else 0
+    mixed_packet_choice = resolve_mixed_packet_root_choice(entry, packet_root_consensus, packet_shengfu_consensus)
+    if mixed_packet_choice is not None:
+        return mixed_packet_choice
     if top_support > 1 and top_support > next_support:
         resolved = resolved_root_from_candidate(ranked[0], source="head_graph_supported_root")
         if ranked[0].get("source") == "head_graph_oc_shengfu":
@@ -1392,13 +1442,14 @@ def render_conflict_audit_report(entries: list[dict[str, Any]]) -> str:
                     break
 
         is_head_graph_shengfu_tie = resolved_source == "head_graph_shengfu_head"
+        is_human_choice = resolved_source == HUMAN_ROOT_CHOICE_SOURCE
         changed_automatically = resolved_source == "head_graph_lexical_root_conflicts_with_family_root"
         is_priority = gsc_id in PRIORITY_HEAD_GRAPH_CONFLICT_IDS
         is_l_to_y_focus = gsc_id in SHENGFU_L_TO_Y_FOCUS_IDS
         include = changed_automatically or (
             is_head_graph_shengfu_tie
             and (coda_conflict_with_competing_consensus or has_consensus_disagreement or is_priority)
-        ) or is_l_to_y_focus
+        ) or is_l_to_y_focus or is_human_choice
         if not include:
             continue
 
@@ -1411,6 +1462,13 @@ def render_conflict_audit_report(entries: list[dict[str, Any]]) -> str:
             recommended_action = (
                 "The local Shengfu evidence points to a -y root after applying the Shengfu -l -> BS -y mapping. "
                 "The former lon value came from cross-series 彖 evidence and is retained as non-selected component evidence."
+            )
+        elif gsc_id == "06-13" or is_human_choice:
+            recommended_action = (
+                "The rejected 06-13 g- came from undotted Shengfu ɡl rows, not from B&S. "
+                "B&S evidence for the key local forms is L-type. "
+                "The resolver now treats Shengfu g/ɢ/q + l clusters as L-type unless an explicit source override says otherwise. "
+                "The packet is flagged as needs-human-root-choice."
             )
         elif changed_automatically:
             recommended_action = "Auto-corrected to packet family root (retain and monitor)."
@@ -1453,11 +1511,79 @@ def render_conflict_audit_report(entries: list[dict[str, Any]]) -> str:
     return "\n".join(lines) + "\n"
 
 
+def render_suspicious_cases_audit_report(entries: list[dict[str, Any]]) -> str:
+    missing_entries = [entry for entry in entries if entry.get("packet_kind") == "missing_series"]
+    suspicious_entries = [
+        entry
+        for entry in missing_entries
+        if (entry.get("resolved_series_root") or {}).get("source") == HUMAN_ROOT_CHOICE_SOURCE
+        or (entry.get("id") or "") in SHENGFU_L_CLUSTER_REVIEW_IDS
+    ]
+    lines = [
+        "# Root resolution suspicious cases audit",
+        "",
+        "Rows here keep the provisional human-choice root visible while recording the mixed evidence that still needs editorial adjudication.",
+        f"- Missing-series packets inspected: {len(missing_entries)}",
+        f"- Suspicious rows included: {len(suspicious_entries)}",
+        "- Shengfu final -l is mapped to BS-style -y in display roots.",
+        "- Shengfu g/ɢ/q + l clusters are normalized as L-type evidence before packet comparison.",
+        "",
+        "| GSC ID | Head graph | Provisional root | Source | Packet BS consensus root | Packet Shengfu consensus root | Why flagged |",
+        "| --- | --- | --- | --- | --- | --- | --- |",
+    ]
+
+    for entry in suspicious_entries:
+        gsc_id = entry_gsc_id(entry) or ""
+        resolved = entry.get("resolved_series_root") or {}
+        head_graph = (entry.get("proposed_additions") or [{}])[0].get("character") or resolved.get("character") or "—"
+        bs_consensus = derive_packet_root_consensus(entry)
+        shengfu_consensus = derive_packet_shengfu_consensus(entry)
+        provisional_root = resolved.get("display_root") or resolved.get("root") or "—"
+        bs_consensus_text = (
+            f"{bs_consensus.get('root')} ({bs_consensus.get('source')})"
+            if bs_consensus and bs_consensus.get("root")
+            else "—"
+        )
+        shengfu_consensus_text = (
+            f"{shengfu_consensus.get('root')} ({shengfu_consensus.get('source')})"
+            if shengfu_consensus and shengfu_consensus.get("root")
+            else "—"
+        )
+        if gsc_id == "06-13":
+            why_flagged = (
+                "The rejected 06-13 g- came from undotted Shengfu ɡl rows, not from B&S. "
+                "B&S evidence for the key local forms is L-type. "
+                "The resolver now treats Shengfu g/ɢ/q + l clusters as L-type unless an explicit source override says otherwise. "
+                "The packet is flagged as needs-human-root-choice."
+            )
+        else:
+            why_flagged = "Mixed packet: provisional human-choice root retained for manual adjudication."
+
+        lines.append(
+            "| "
+            + " | ".join(
+                [
+                    f"`{gsc_id}`" if gsc_id else "—",
+                    head_graph or "—",
+                    f"`{provisional_root}`" if provisional_root else "—",
+                    f"`{resolved.get('source')}`" if resolved.get("source") else "—",
+                    bs_consensus_text,
+                    shengfu_consensus_text,
+                    why_flagged,
+                ]
+            )
+            + " |"
+        )
+
+    return "\n".join(lines) + "\n"
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Build provisional root candidates for missing GSC series.")
     parser.add_argument("--input-dir", default=DEFAULT_INPUT_DIR)
     parser.add_argument("--report-out", default=DEFAULT_REPORT_OUT)
     parser.add_argument("--conflict-report-out", default=DEFAULT_CONFLICT_REPORT_OUT)
+    parser.add_argument("--suspicious-report-out", default=DEFAULT_SUSPICIOUS_REPORT_OUT)
     parser.add_argument("--head-supplement", default=DEFAULT_HEAD_SUPPLEMENT)
     return parser
 
@@ -1509,6 +1635,9 @@ def main() -> int:
     conflict_report_path = Path(args.conflict_report_out)
     conflict_report_path.parent.mkdir(parents=True, exist_ok=True)
     conflict_report_path.write_text(render_conflict_audit_report(entries), encoding="utf-8")
+    suspicious_report_path = Path(args.suspicious_report_out)
+    suspicious_report_path.parent.mkdir(parents=True, exist_ok=True)
+    suspicious_report_path.write_text(render_suspicious_cases_audit_report(entries), encoding="utf-8")
     return 0
 
 

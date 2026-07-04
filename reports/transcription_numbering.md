@@ -2,8 +2,8 @@
 
 - Ordering source: integrated_render_order
 - Mutable series/subseries roots inspected: 1555
-- Roots whose display label changed after document-wide renumbering: 936
-- Duplicate phonetic bases encountered in document order: 364
+- Roots whose display label changed after document-wide renumbering: 937
+- Duplicate phonetic bases encountered in document order: 366
 
 | GSC | Kind | Character | Base root | Ordinal | Display root | Mutable |
 | --- | --- | --- | --- | ---: | --- | --- |
@@ -168,7 +168,7 @@
 | `03-16` | `series-root` | 皀 | `qaṅ` | 2 | `qaṅ₂` | yes |
 | `03-16` | `subseries-root` | 鄉 | `q\textoverset{b}{a}ṅ` | 2 | `q\textoverset{b}{a}ṅ₂` | yes |
 | `03-17` | `series-root` | 享 | `qaṅ` | 3 | `qaṅ₃` | yes |
-| `03-18` | `series-root` | 向 | `q\textoverset{b}{a}ṅ` | 3 | `q\textoverset{b}{a}ṅ₃` | yes |
+| `03-18` | `series-root` | 向 | `l\textoverset{b}{a}ṅ` | 1 | `l\textoverset{b}{a}ṅ` | yes |
 | `03-19` | `series-root` | 香 | `qaṅ` | 4 | `qaṅ₄` | yes |
 | `03-20` | `series-root` | 央 | `ʔaṅ` | 1 | `ʔaṅ` | yes |
 | `03-21` | `series-root` | 影 | `qaṅ` | 5 | `qaṅ₅` | yes |
@@ -184,7 +184,7 @@
 | `03-27` | `series-root` | 永 | `qu\textoverset{b}{a}ṅ` | 2 | `qu\textoverset{b}{a}ṅ₂` | yes |
 | `03-28` | `series-root` | 兄 | `m\textoverset{b}{a}ṅ` | 1 | `m\textoverset{b}{a}ṅ` | yes |
 | `03-29` | `series-root` | 卬 | `ṅaṅ` | 1 | `ṅaṅ` | yes |
-| `03-30` | `series-root` | 宕 | `ɡlaṅ` | 1 | `ɡlaṅ` | yes |
+| `03-30` | `series-root` | 宕 | `laṅ` | 1 | `laṅ` | yes |
 | `03-31` | `series-root` | 章 | `t\textoverset{b}{a}ṅ` | 1 | `t\textoverset{b}{a}ṅ` | yes |
 | `03-32` | `series-root` | 尚 | `taṅ` | 1 | `taṅ` | yes |
 | `03-32` | `subseries-root` | 嘗 | `t\textoverset{b}{a}ṅ` | 2 | `t\textoverset{b}{a}ṅ₂` | yes |
@@ -197,12 +197,12 @@
 | `03-35` | `series-root` | 長 | `taṅ` | 3 | `taṅ₃` | yes |
 | `03-36` | `series-root` | 丈 | `t\textoverset{b}{a}ṅ` | 5 | `t\textoverset{b}{a}ṅ₅` | yes |
 | `03-37` | `series-root` | 鬯 | `taṅ` | 4 | `taṅ₄` | yes |
-| `03-38` | `series-root` | 昜 | `laṅ` | 1 | `laṅ` | yes |
-| `03-38` | `subseries-root` | 傷 | `l\textoverset{b}{a}ṅ` | 1 | `l\textoverset{b}{a}ṅ` | yes |
-| `03-38` | `subseries-root` | 湯 | `laṅ` | 2 | `laṅ₂` | yes |
-| `03-39` | `series-root` | 羊 | `q\textoverset{b}{a}ṅ` | 4 | `q\textoverset{b}{a}ṅ₄` | yes |
+| `03-38` | `series-root` | 昜 | `laṅ` | 2 | `laṅ₂` | yes |
+| `03-38` | `subseries-root` | 傷 | `l\textoverset{b}{a}ṅ` | 2 | `l\textoverset{b}{a}ṅ₂` | yes |
+| `03-38` | `subseries-root` | 湯 | `laṅ` | 3 | `laṅ₃` | yes |
+| `03-39` | `series-root` | 羊 | `q\textoverset{b}{a}ṅ` | 3 | `q\textoverset{b}{a}ṅ₃` | yes |
 | `03-39` | `subseries-root` | 養 | `g\textoverset{b}{a}ṅ` | 1 | `g\textoverset{b}{a}ṅ` | yes |
-| `03-39` | `subseries-root` | 羕 | `q\textoverset{b}{a}ṅ` | 5 | `q\textoverset{b}{a}ṅ₅` | yes |
+| `03-39` | `subseries-root` | 羕 | `q\textoverset{b}{a}ṅ` | 4 | `q\textoverset{b}{a}ṅ₄` | yes |
 | `03-40` | `series-root` | 商 | `taṅ` | 5 | `taṅ₅` | yes |
 | `03-41` | `series-root` | 象 | `t\textoverset{b}{a}ṅ` | 6 | `t\textoverset{b}{a}ṅ₆` | yes |
 | `03-42` | `series-root` | 襄 | `naṅ` | 1 | `naṅ` | yes |
@@ -370,7 +370,7 @@
 | `05-18` | `series-root` | 翊 | `ryk` | 1 | `ryk` | yes |
 | `05-19` | `series-root` | 食 | `lyk` | 5 | `lyk₅` | yes |
 | `05-19` | `subseries-root` | 飤 | `lyk` | 6 | `lyk₆` | yes |
-| `05-20` | `series-root` | 奭 | `q\textoverset{b}{a}k` | 4 | `q\textoverset{b}{a}k₄` | yes |
+| `05-20` | `series-root` | 奭 | `l\textoverset{b}{a}k` | 2 | `l\textoverset{b}{a}k₂` | yes |
 | `05-21` | `series-root` | 力 | `ryk` | 2 | `ryk₂` | yes |
 | `05-21` | `subseries-root` | 阞 | `ryk` | 3 | `ryk₃` | yes |
 | `05-23` | `series-root` | 賊 | `tsyk` | 1 | `tsyk` | yes |
@@ -410,8 +410,8 @@
 | `06-10` | `subseries-root` | 烝 | `tyṅ` | 4 | `tyṅ₄` | yes |
 | `06-11` | `series-root` | 徵 | `tyṅ` | 5 | `tyṅ₅` | yes |
 | `06-12` | `series-root` | 爯 | `tyṅ` | 6 | `tyṅ₆` | yes |
-| `06-13` | `series-root` | 㑞 | `ɡlum` | 1 | `ɡlum` | yes |
-| `06-13` | `subseries-root` | 朕 | `ɡlum` | 2 | `ɡlum₂` | yes |
+| `06-13` | `series-root` | 灷 | `lum` | 1 | `lum` | yes |
+| `06-13` | `subseries-root` | 朕 | `lum` | 2 | `lum₂` | yes |
 | `06-14` | `series-root` | 孕 | `liṅ` | 1 | `liṅ` | yes |
 | `06-15` | `series-root` | 乘 | `lyṅ` | 1 | `lyṅ` | yes |
 | `06-16` | `series-root` | 升 | `tyṅ` | 7 | `tyṅ₇` | yes |
@@ -511,12 +511,12 @@
 | `09-13` | `series-root` | 奠 | `tiṅ` | 1 | `tiṅ` | yes |
 | `09-13` | `subseries-root` | 鄭 | `tiṅ` | 2 | `tiṅ₂` | yes |
 | `09-14` | `series-root` | 成 | `teṅ` | 6 | `teṅ₆` | yes |
-| `09-15` | `series-root` | 盈 | `qeṅ` | 2 | `qeṅ₂` | yes |
-| `09-16` | `series-root` | 嬴 | `leṅ` | 3 | `leṅ₃` | yes |
-| `09-17` | `series-root` | 𡈼 | `leṅ` | 4 | `leṅ₄` | yes |
-| `09-17` | `subseries-root` | 廷 | `leṅ` | 5 | `leṅ₅` | yes |
-| `09-17` | `subseries-root` | 呈 | `leṅ` | 6 | `leṅ₆` | yes |
-| `09-17` | `subseries-root` | 聖 | `leṅ` | 7 | `leṅ₇` | yes |
+| `09-15` | `series-root` | 盈 | `leṅ` | 3 | `leṅ₃` | yes |
+| `09-16` | `series-root` | 嬴 | `leṅ` | 4 | `leṅ₄` | yes |
+| `09-17` | `series-root` | 𡈼 | `leṅ` | 5 | `leṅ₅` | yes |
+| `09-17` | `subseries-root` | 廷 | `leṅ` | 6 | `leṅ₆` | yes |
+| `09-17` | `subseries-root` | 呈 | `leṅ` | 7 | `leṅ₇` | yes |
+| `09-17` | `subseries-root` | 聖 | `leṅ` | 8 | `leṅ₈` | yes |
 | `09-18` | `series-root` | 霝 | `reṅ` | 1 | `reṅ` | yes |
 | `09-19` | `series-root` | 令 | `riṅ` | 1 | `riṅ` | yes |
 | `09-20` | `series-root` | 寧 | `neṅ` | 1 | `neṅ` | yes |
@@ -533,7 +533,7 @@
 | `09-25` | `subseries-root` | 青 | `tseṅ` | 8 | `tseṅ₈` | yes |
 | `09-25` | `subseries-root` | 星 | `tseṅ` | 9 | `tseṅ₉` | yes |
 | `09-26` | `series-root` | 平 | `peṅ` | 1 | `peṅ` | yes |
-| `09-27` | `series-root` | 甹 | `leṅ` | 8 | `leṅ₈` | yes |
+| `09-27` | `series-root` | 甹 | `leṅ` | 9 | `leṅ₉` | yes |
 | `09-28` | `series-root` | 竝 | `peṅ` | 2 | `peṅ₂` | yes |
 | `09-29` | `series-root` | 并 | `peṅ` | 3 | `peṅ₃` | yes |
 | `09-29` | `subseries-root` | 屏 | `peṅ` | 4 | `peṅ₄` | yes |
@@ -656,8 +656,8 @@
 | `13-11` | `subseries-root` | 梟 | `qu` | 4 | `qu₄` | yes |
 | `13-12` | `series-root` | 臭 | `qu` | 5 | `qu₅` | yes |
 | `13-13` | `series-root` | 醜 | `qu` | 6 | `qu₆` | yes |
-| `13-14` | `series-root` | 憂 | `qu` | 7 | `qu₇` | yes |
-| `13-15` | `series-root` | 麀 | `qu` | 8 | `qu₈` | yes |
+| `13-14` | `series-root` | 憂 | `lu` | 1 | `lu` | yes |
+| `13-15` | `series-root` | 麀 | `qu` | 7 | `qu₇` | yes |
 | `13-16` | `series-root` | 幺 | `ʔiw` | 1 | `ʔiw` | yes |
 | `13-16` | `subseries-root` | 𢆶 | `ʔiw` | 2 | `ʔiw₂` | yes |
 | `13-16` | `subseries-root` | 幼 | `ʔiw` | 3 | `ʔiw₃` | yes |
@@ -674,22 +674,22 @@
 | `13-24` | `series-root` | 盩 | `tu` | 7 | `tu₇` | yes |
 | `13-25` | `series-root` | 鳥 | `tiw` | 1 | `tiw` | yes |
 | `13-26` | `baseline-series-root` | 周 | `tiw` | 2 | `tiw` | no |
-| `13-27` | `series-root` | 舀 | `lu` | 1 | `lu` | yes |
-| `13-30` | `series-root` | 由 | `lu` | 2 | `lu₂` | yes |
-| `13-31` | `series-root` | 牖 | `lu` | 3 | `lu₃` | yes |
+| `13-27` | `series-root` | 舀 | `lu` | 2 | `lu₂` | yes |
+| `13-30` | `series-root` | 由 | `lu` | 3 | `lu₃` | yes |
+| `13-31` | `series-root` | 牖 | `lu` | 4 | `lu₄` | yes |
 | `13-32` | `series-root` | 攸 | `liw` | 1 | `liw` | yes |
 | `13-32` | `subseries-root` | 悠 | `liw` | 2 | `liw₂` | yes |
 | `13-32` | `subseries-root` | 脩 | `liw` | 3 | `liw₃` | yes |
 | `13-32` | `subseries-root` | 條 | `liw` | 4 | `liw₄` | yes |
-| `13-33` | `series-root` | 斿 | `lu` | 4 | `lu₄` | yes |
-| `13-34` | `series-root` | 卣 | `lu` | 5 | `lu₅` | yes |
-| `13-35` | `series-root` | 囚 | `lu` | 6 | `lu₆` | yes |
+| `13-33` | `series-root` | 斿 | `lu` | 5 | `lu₅` | yes |
+| `13-34` | `series-root` | 卣 | `lu` | 6 | `lu₆` | yes |
+| `13-35` | `series-root` | 囚 | `lu` | 7 | `lu₇` | yes |
 | `13-36` | `series-root` | 酉 | `ru` | 1 | `ru` | yes |
 | `13-36` | `subseries-root` | 酋 | `ru` | 2 | `ru₂` | yes |
-| `13-37` | `series-root` | 狖 | `lu` | 7 | `lu₇` | yes |
-| `13-38` | `series-root` | 首 | `lu` | 8 | `lu₈` | yes |
-| `13-38` | `subseries-root` | 道 | `lu` | 9 | `lu₉` | yes |
-| `13-39` | `series-root` | 秀 | `lu` | 10 | `lu₁₀` | yes |
+| `13-37` | `series-root` | 狖 | `lu` | 8 | `lu₈` | yes |
+| `13-38` | `series-root` | 首 | `lu` | 9 | `lu₉` | yes |
+| `13-38` | `subseries-root` | 道 | `lu` | 10 | `lu₁₀` | yes |
+| `13-39` | `series-root` | 秀 | `lu` | 11 | `lu₁₁` | yes |
 | `13-40` | `series-root` | 守 | `tu` | 8 | `tu₈` | yes |
 | `13-41` | `series-root` | 獸 | `tu` | 9 | `tu₉` | yes |
 | `13-42` | `series-root` | 手 | `nu` | 1 | `nu` | yes |
@@ -802,7 +802,7 @@
 | `16-07` | `subseries-root` | 肴 | `k\textoverset{a}{a}w` | 8 | `k\textoverset{a}{a}w₈` | yes |
 | `16-08` | `series-root` | 号 | `ku` | 16 | `ku₁₆` | yes |
 | `16-08` | `subseries-root` | 𧴪 | `s\textoverset{a}{o}y` | 1 | `s\textoverset{a}{o}y` | yes |
-| `16-09` | `series-root` | 孝 | `qu` | 9 | `qu₉` | yes |
+| `16-09` | `series-root` | 孝 | `qu` | 8 | `qu₈` | yes |
 | `16-09` | `subseries-root` | 沙 | `s\textoverset{a}{a}y` | 1 | `s\textoverset{a}{a}y` | yes |
 | `16-10` | `series-root` | 夭 | `ʔaw` | 1 | `ʔaw` | yes |
 | `16-10` | `subseries-root` | 沃 | `ʔ\textoverset{a}{a}w` | 1 | `ʔ\textoverset{a}{a}w` | yes |
@@ -1295,7 +1295,7 @@
 | `38-07` | `series-root` | 音 | `qym` | 1 | `qym` | yes |
 | `38-11` | `series-root` | 甚 | `qym` | 2 | `qym₂` | yes |
 | `38-11` | `subseries-root` | 戡 | `qym` | 3 | `qym₃` | yes |
-| `38-14` | `series-root` | 冘 | `lum` | 1 | `lum` | yes |
+| `38-14` | `series-root` | 冘 | `lum` | 3 | `lum₃` | yes |
 | `38-16` | `series-root` | 覃 | `lim` | 1 | `lim` | yes |
 | `38-18` | `series-root` | 林 | `rym` | 1 | `rym` | yes |
 | `38-18` | `subseries-root` | 禁 | `rym` | 2 | `rym₂` | yes |
@@ -1329,7 +1329,7 @@
 | `24-27` | `series-root` | 蕆 | `tan` | 4 | `tan₄` | yes |
 | `24-28` | `series-root` | 廛 | `t\textoverset{b}{a}n` | 1 | `t\textoverset{b}{a}n` | yes |
 | `24-29` | `series-root` | 衍 | `q\textoverset{b}{a}n` | 2 | `q\textoverset{b}{a}n₂` | yes |
-| `24-31` | `series-root` | 羨 | `qan` | 3 | `qan₃` | yes |
+| `24-31` | `series-root` | 羨 | `qar` | 2 | `qar₂` | yes |
 | `24-32` | `series-root` | 僆 | `ran` | 1 | `ran` | yes |
 | `24-33` | `series-root` | 聯 | `ron` | 2 | `ron₂` | yes |
 | `24-34` | `series-root` | 輦 | `ran` | 2 | `ran₂` | yes |

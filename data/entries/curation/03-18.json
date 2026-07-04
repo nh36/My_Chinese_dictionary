@@ -218,8 +218,8 @@
         "source": "self_phonetic_base",
         "semantic_component": null
       },
-      "transliteration_latex": "{\\large{q\\textoverset{b}{a}ṅ₃}},",
-      "render_latex": "向\t%xiang4\n{\\large{q\\textoverset{b}{a}ṅ₃}},\n\\textit{hiaṅH};\t%0715a",
+      "transliteration_latex": "{\\large{l\\textoverset{b}{a}ṅ}},",
+      "render_latex": "向\t%xiang4\n{\\large{l\\textoverset{b}{a}ṅ}},\n\\textit{hiaṅH};\t%0715a",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -231,7 +231,7 @@
         "phonetic_hint": "向"
       },
       "resolved_node_root": {
-        "root": "qaṅ",
+        "root": "laṅ",
         "source": "node_inherit_parent",
         "descendant_count": 1,
         "bs_support_count": 1,
@@ -241,7 +241,7 @@
         "bs_node_roots": [
           "naṅ"
         ],
-        "display_root": "q\\textoverset{b}{a}ṅ",
+        "display_root": "l\\textoverset{b}{a}ṅ",
         "division_class": "b",
         "division_note": "all extracted forms show an i-medial or a dedicated palatal onset",
         "mark_required": true,
@@ -432,8 +432,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "食"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{ed·}q\\textoverset{b}{a}ṅ₃}},",
-      "render_latex": "餉\t%shang4 / shàng\n{\\large{\\textsuperscript{ed·}q\\textoverset{b}{a}ṅ₃}},\n\\textit{śiaṅH};\t%0715e",
+      "transliteration_latex": "{\\large{\\textsuperscript{ed·}l\\textoverset{b}{a}ṅ}},",
+      "render_latex": "餉\t%shang4 / shàng\n{\\large{\\textsuperscript{ed·}l\\textoverset{b}{a}ṅ}},\n\\textit{śiaṅH};\t%0715e",
       "wiktionary_semantic_validation": {
         "semantic_component": "食",
         "phonetic_component": "向",
@@ -679,23 +679,31 @@
       "oc_bs": "*qʰaŋs",
       "root": "qaṅ",
       "source": "head_graph_oc_shengfu",
-      "support_count": 2,
+      "support_count": 1,
+      "supporting_sources": [
+        "head_graph_oc_shengfu"
+      ]
+    },
+    {
+      "character": "向",
+      "gsr": null,
+      "oc_bs": "*qʰlaŋs",
+      "root": "laṅ",
+      "source": "head_graph_oc_shengfu",
+      "support_count": 1,
       "supporting_sources": [
         "head_graph_oc_shengfu"
       ]
     }
   ],
   "resolved_series_root": {
-    "root": "qaṅ",
-    "source": "head_graph_oc_shengfu",
-    "character": "向",
-    "oc_bs": "*qʰaŋs",
+    "root": "laṅ",
+    "source": "packet_shengfu_majority",
+    "character": null,
+    "oc_bs": null,
     "confidence": "provisional-oc",
-    "support_count": 2,
-    "supporting_sources": [
-      "head_graph_oc_shengfu"
-    ],
-    "display_root": "q\\textoverset{b}{a}ṅ₃",
+    "supporting_characters": 2,
+    "display_root": "l\\textoverset{b}{a}ṅ",
     "division_class": "b",
     "division_note": "all extracted forms show an i-medial or a dedicated palatal onset",
     "mark_required": true,
@@ -717,8 +725,8 @@
         "reason": "palatal_initial"
       }
     ],
-    "base_root": "q\\textoverset{b}{a}ṅ",
-    "ordinal": 3,
+    "base_root": "l\\textoverset{b}{a}ṅ",
+    "ordinal": 1,
     "numbering_source": "document_order_occurrence"
   }
 }
