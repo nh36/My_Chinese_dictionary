@@ -138,7 +138,7 @@ def _make_header_record(
 
 
 def load_source_overrides(overrides_path: Path | None = None) -> dict[str, Any]:
-    """Load the visual-verification overrides JSON."""
+    """Load the source-verification overrides JSON."""
     if overrides_path is None:
         overrides_path = Path(DEFAULT_SOURCE_OVERRIDES)
     if not overrides_path.exists():
@@ -319,6 +319,77 @@ def parse_schuessler_headers_from_text(text: str) -> list[dict[str, Any]]:
                                     break  # stop looking after first non-blank continuation
 
     return headers
+
+
+# Lettered source ID regex: "dd-ddA = K. nnn Man d. MC LHan OCM" or "dd-ddA   Man d.   MC   LHan   OCM"
+SCHUESSLER_LETTERED_ID_RE = re.compile(
+    r"^\s*(?P<base_id>\d{1,2}-\d{1,2})(?P<suffix>[A-Z])\s*"
+    r"(?:=\s*K\.\s*(?P<k_rest>[^MmLlOo\n]+?))?(?:\s+(?:Man\s*d\.|Mand\.|MC|LHan|OCM)|\s*$)",
+    re.IGNORECASE,
+)
+
+
+def parse_lettered_source_ids_from_text(text: str) -> list[dict[str, Any]]:
+    """Parse lettered Schuessler source IDs (e.g. 01-45A, 02-07A, 21-05B).
+
+    These are distinct from the numeric sequence and are NOT counted in the
+    contiguity audit. They appear in the PDF as supplementary entries under a
+    base series ID with an appended capital letter.
+
+    Returns a list of dicts with:
+      base_gsc_id, suffix, lettered_source_id, k_tokens, has_k_reference,
+      source_page_number, source_line_number, source_line_raw
+    """
+    results: list[dict[str, Any]] = []
+    seen_lettered: set[str] = set()
+    MAX_DICT_PAGE = 420
+
+    for page_number, page_text in enumerate(text.split("\f"), start=1):
+        if page_number > MAX_DICT_PAGE:
+            break
+        lines = page_text.splitlines()
+        for line_number, line in enumerate(lines, start=1):
+            stripped = line.rstrip()
+            m = SCHUESSLER_LETTERED_ID_RE.match(stripped)
+            if not m:
+                continue
+            raw_base = m.group("base_id")
+            suffix = m.group("suffix").upper()
+            k_rest = (m.group("k_rest") or "").strip()
+            try:
+                base_gsc_id = normalize_schuessler_gsc_id(raw_base)
+            except (ValueError, AttributeError):
+                continue
+            lettered_id = f"{base_gsc_id}{suffix}"
+            if lettered_id in seen_lettered:
+                continue
+            seen_lettered.add(lettered_id)
+            k_tokens: list[str] = []
+            has_k = False
+            if k_rest:
+                k_rest_repaired = _normalize_k_blob_ocr(k_rest)
+                blob_match = K_TOKEN_BLOB_RE.match(k_rest_repaired)
+                blob = blob_match.group("blob").strip() if blob_match else ""
+                k_tokens, _ = expand_k_token_blob(blob)
+                has_k = bool(k_tokens)
+            results.append({
+                "base_gsc_id": base_gsc_id,
+                "suffix": suffix,
+                "lettered_source_id": lettered_id,
+                "k_tokens": k_tokens,
+                "has_k_reference": has_k,
+                "source_page_number": page_number,
+                "source_line_number": line_number,
+                "source_line_raw": stripped,
+            })
+
+    return results
+
+
+def parse_lettered_source_ids(pdf_path: Path) -> list[dict[str, Any]]:
+    """Parse all lettered Schuessler source IDs from the PDF."""
+    text = extract_schuessler_text(pdf_path)
+    return parse_lettered_source_ids_from_text(text)
 
 
 def dedupe_schuessler_headers(headers: list[dict[str, Any]]) -> list[dict[str, Any]]:

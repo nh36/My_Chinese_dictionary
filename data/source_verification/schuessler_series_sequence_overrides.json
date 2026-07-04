@@ -1,8 +1,8 @@
 {
-  "_description": "Visual verification decisions and parser-repair records for the Schuessler series sequence audit. Entries in this file upgrade gaps from 'unresolved' to a verified status. Do not remove entries; add a verification_note if the status changes.",
+  "_description": "Extraction-correction decisions and parser-repair records for the Schuessler series sequence audit. Verification was performed via pdftotext-extracted text (pdftotext -layout), not PDF image inspection. Do not remove entries; add a verification_note if the status changes.",
   "_status_vocabulary": [
     "verified-source-id: confirmed present in Schuessler, extraction failure corrected",
-    "verified-true-source-gap: confirmed absent from Schuessler after page inspection",
+    "verified-true-source-gap: confirmed absent from Schuessler after pdftotext-extracted-text review",
     "verified-extraction-failure: confirmed parse failure, ID exists in source"
   ],
   "verified_source_ids": {
@@ -12,10 +12,15 @@
       "previous_id": "01-04",
       "next_id": "01-06",
       "source_header_raw": "       =K.56               Man d.   MC          LHan       OCM",
-      "k_tokens": ["56"],
+      "k_tokens": [
+        "56"
+      ],
       "extraction_failure_type": "bare-eq-k-missing-gsc-id",
       "verification_note": "Page 72: parsed 01-04 (=K.52) on line 13, then bare '=K.56' on line 16 with no GSC ID prefix, then 01-06 (= K. 53,91) on line 19. The bare =K.56 is 01-05; the GSC ID was lost by OCR.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "01-55": {
       "status": "verified-source-id",
@@ -26,7 +31,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 82: '1-55' line visible with Man d. MC LHan OCM column headers but no = K. number. Schuessler entry with no Karlgren reference.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "03-51": {
       "status": "verified-source-id",
@@ -37,7 +45,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 111: '3-51' line with Man d. MC LHan OCM column headers but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "04-46": {
       "status": "verified-source-id",
@@ -48,7 +59,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 127 (not 126): '4-46' line with Man d. MC LHan OCM column headers but no = K. number. Located after '4-45A = K. 1240b'.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "06-07": {
       "status": "verified-source-id",
@@ -59,7 +73,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 140: '6-7' line with 'Man d .' (note OCR space) MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "07-17": {
       "status": "verified-source-id",
@@ -70,7 +87,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 150: '7-17' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "07-30": {
       "status": "verified-source-id",
@@ -81,7 +101,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 152: '7-30' line with Mand. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "07-32": {
       "status": "verified-source-id",
@@ -92,7 +115,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 153: '7-32' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "08-20": {
       "status": "verified-source-id",
@@ -103,7 +129,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 158: '8-20' line with Mand. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "08-23": {
       "status": "verified-source-id",
@@ -114,7 +143,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 158: '8-23' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "13-49": {
       "status": "verified-source-id",
@@ -125,7 +157,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 205: '13-49' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "14-01": {
       "status": "verified-source-id",
@@ -136,7 +171,10 @@
       "k_tokens": [],
       "extraction_failure_type": "header-line-dropped",
       "verification_note": "Pages 209-210: Section 14 begins with data rows (buc/krfikh etc.) before 14-2 = K.1017. The 14-01 header line was not captured by pdftotext. Data rows for the entry are present, but the header itself was not extracted. Classified as verified-source-id based on Schuessler numbering continuity and presence of entry data before 14-2.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "inferred-from-sequence",
+      "confidence": "medium",
+      "needs_image_check": true
     },
     "16-25": {
       "status": "verified-source-id",
@@ -147,7 +185,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 225: '16-25' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "17-04": {
       "status": "verified-source-id",
@@ -158,7 +199,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 231: '17-4' appears as a standalone line between 17-3 and 17-5. No = K. follows; no column headers on same line. Classified as no-K entry based on numbering continuity.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "medium",
+      "needs_image_check": false
     },
     "17-10": {
       "status": "verified-source-id",
@@ -169,7 +213,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 233: '17-10' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "18-14": {
       "status": "verified-source-id",
@@ -180,7 +227,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 241: '18-14' line with Mand. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "21-32": {
       "status": "verified-source-id",
@@ -191,7 +241,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 262: '21-32' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "22-15": {
       "status": "verified-source-id",
@@ -202,7 +255,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 268: '22-15' line with Mand. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "23-30": {
       "status": "verified-source-id",
@@ -213,7 +269,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 275: '23-30' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "24-06": {
       "status": "verified-source-id",
@@ -224,7 +283,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 277: '24-6' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "30-15": {
       "status": "verified-source-id",
@@ -235,7 +297,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 332: '30-15' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "31-13": {
       "status": "verified-source-id",
@@ -246,7 +311,10 @@
       "k_tokens": [],
       "extraction_failure_type": "one-liner-no-header-format",
       "verification_note": "Page 338: '31-13' appears as a single-line entry with character data (not column headers). The entry is a cross-reference note about a later graph. Schuessler included the entry without the standard header format.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "33-21": {
       "status": "verified-source-id",
@@ -257,7 +325,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 354: '33-21' line with Mand. MC but truncated LHan/OCM columns. No = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "33-31": {
       "status": "verified-source-id",
@@ -268,7 +339,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 356: '33-31' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "35-08": {
       "status": "verified-source-id",
@@ -279,7 +353,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 368: '35-8' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "36-08": {
       "status": "verified-source-id",
@@ -290,7 +367,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 373: '36-8' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "36-15": {
       "status": "verified-source-id",
@@ -301,7 +381,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 375: '36-15' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "36-20": {
       "status": "verified-source-id",
@@ -312,7 +395,10 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 376: '36-20' line with Man d. MC LHan OCM but no = K. number.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "38-01": {
       "status": "verified-source-id",
@@ -323,16 +409,24 @@
       "k_tokens": [],
       "extraction_failure_type": "no-k-number-header",
       "verification_note": "Page 385: First entry in section 38. OCR rendered '38-1' as '38-l'. The entry has no Karlgren reference. Column headers appear on separate lines. Classified as no-K source ID.",
-      "is_cross_reference_only": false
+      "is_cross_reference_only": false,
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     }
   },
   "verified_true_source_gaps": {
     "19-20": {
       "status": "verified-true-source-gap",
-      "pdf_pages": [248],
+      "pdf_pages": [
+        248
+      ],
       "previous_id": "19-19",
       "next_id": "19-21",
-      "verification_note": "Page 248: Section 19 shows 19-18, 19-18A, 19-19 (= K. 354), then directly 19-21 (= K. 12). No entry for 19-20 is present between them. The numbering jump from 19-19 to 19-21 on the same page is confirmed. Schuessler skipped 19-20 or this number was never assigned. Note that 19-18A exists as a sub-entry, suggesting Schuessler's numbering in this section was unusual."
+      "verification_note": "Page 248: Section 19 shows 19-18, 19-18A, 19-19 (= K. 354), then directly 19-21 (= K. 12). No entry for 19-20 is present between them. The numbering jump from 19-19 to 19-21 on the same page is confirmed. Schuessler skipped 19-20 or this number was never assigned. Note that 19-18A exists as a sub-entry, suggesting Schuessler's numbering in this section was unusual.",
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     }
   },
   "parser_repairs": {
@@ -341,70 +435,100 @@
       "raw_k": "l237y",
       "normalized_k": "1237y",
       "pdf_page": 129,
-      "source_line_raw": "4-60 = K.l237y Man d.              MC              LHan             OCM"
+      "source_line_raw": "4-60 = K.l237y Man d.              MC              LHan             OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "11-01": {
       "repair_type": "ocr-l-for-1",
       "raw_k": "l203",
       "normalized_k": "1203",
       "pdf_page": 181,
-      "source_line_raw": "11-1 =K.l203          Man d.       MC             LHan           OCM"
+      "source_line_raw": "11-1 =K.l203          Man d.       MC             LHan           OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "11-02": {
       "repair_type": "ocr-l-for-1",
       "raw_k": "l225",
       "normalized_k": "1225",
       "pdf_page": 181,
-      "source_line_raw": "11-2 = K.l225 Man d.               MC             LHan           OCM"
+      "source_line_raw": "11-2 = K.l225 Man d.               MC             LHan           OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "11-03": {
       "repair_type": "ocr-l-for-1",
       "raw_k": "l226",
       "normalized_k": "1226",
       "pdf_page": 181,
-      "source_line_raw": "11-3 = K.l226 Man d.               MC             LHan           OCM"
+      "source_line_raw": "11-3 = K.l226 Man d.               MC             LHan           OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "11-04": {
       "repair_type": "ocr-l-for-1",
       "raw_k": "l213",
       "normalized_k": "1213",
       "pdf_page": 181,
-      "source_line_raw": "11-4   = K.l213       Man d.       MC             LHan           OCM"
+      "source_line_raw": "11-4   = K.l213       Man d.       MC             LHan           OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "12-17": {
       "repair_type": "ocr-l-for-1",
       "raw_k": "l195",
       "normalized_k": "1195",
       "pdf_page": 192,
-      "source_line_raw": "12-17    = K.l195      Man d.         MC             LHan            OCM"
+      "source_line_raw": "12-17    = K.l195      Man d.         MC             LHan            OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "13-28": {
       "repair_type": "ocr-l-for-1",
       "raw_k": "l046",
       "normalized_k": "1046",
       "pdf_page": 200,
-      "source_line_raw": "13-28 =K.l046          Man d.          MC             LHan            OCM"
+      "source_line_raw": "13-28 =K.l046          Man d.          MC             LHan            OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "13-29": {
       "repair_type": "ocr-l-for-1",
       "raw_k": "l047",
       "normalized_k": "1047",
       "pdf_page": 200,
-      "source_line_raw": "13-29 =K.l047        Man d.      MC         LHan        OCM"
+      "source_line_raw": "13-29 =K.l047        Man d.      MC         LHan        OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "16-04": {
       "repair_type": "ocr-l-for-1-double",
       "raw_k": "ll62",
       "normalized_k": "1162",
       "pdf_page": 220,
-      "source_line_raw": "16-4 = K.ll62          Man d.          MC            LHan                 OCM"
+      "source_line_raw": "16-4 = K.ll62          Man d.          MC            LHan                 OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "16-05": {
       "repair_type": "ocr-l-for-1-double",
       "raw_k": "ll63",
       "normalized_k": "1163",
       "pdf_page": 220,
-      "source_line_raw": "16-5 = K.ll63          Man d.           MC              LHan              OCM"
+      "source_line_raw": "16-5 = K.ll63          Man d.           MC              LHan              OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "18-01": {
       "repair_type": "ocr-l-alone",
@@ -412,48 +536,135 @@
       "normalized_k": "1",
       "pdf_page": 235,
       "source_line_raw": "18-1 =K.l               Man d.        MC            LHan -a < -ai OCM",
-      "notes": "K number is just 'l' (likely K.1). This is the first entry in section 18."
+      "notes": "K number is just 'l' (likely K.1). This is the first entry in section 18.",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "24-04": {
       "repair_type": "ocr-l-for-1",
       "raw_k": "l42",
       "normalized_k": "142",
       "pdf_page": 277,
-      "source_line_raw": "24-4 = K.l42           Man d.       MC              LHan         OCM"
+      "source_line_raw": "24-4 = K.l42           Man d.       MC              LHan         OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "25-04": {
       "repair_type": "ocr-l-for-1",
       "raw_k": "l60",
       "normalized_k": "160",
       "pdf_page": 290,
-      "source_line_raw": "25-4 =K.l60          Man d.      MC            LHan             OCM"
+      "source_line_raw": "25-4 =K.l60          Man d.      MC            LHan             OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     },
     "29-40": {
       "repair_type": "parenthesized-k-number",
       "raw_k": "(1237m)",
       "normalized_k": "1237m",
       "pdf_page": 328,
-      "source_line_raw": "29-40 = K. (1237m)                   MC            LHan           OCM"
+      "source_line_raw": "29-40 = K. (1237m)                   MC            LHan           OCM",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
     }
   },
   "split_line_headers": {
-    "01-11": {"pdf_page": 73, "id_line": "1-11", "k_line": "        = K. 32            Mand. MC"},
-    "01-23": {"pdf_page": 75, "id_line": "1-23", "k_line": "        = K. 97,43"},
-    "01-60": {"pdf_page": 84, "id_line": "1-60", "k_line": "       =K.87"},
-    "03-53": {"pdf_page": 112, "id_line": "3-53", "k_line": "       = K. 704       Mand."},
-    "05-22": {"pdf_page": 135, "id_line": "5-22", "k_line": "        = K. 944, 932 Mand."},
-    "06-08": {"pdf_page": 140, "id_line": "6-8", "k_line": "       = K. 890"},
-    "07-01": {"pdf_page": 145, "id_line": "7-1", "k_line": "       = K. 876          Man d."},
-    "08-06": {"pdf_page": 155, "id_line": "8-6", "k_line": "      =K. 860"},
-    "12-04": {"pdf_page": 188, "id_line": "12-4", "k_line": "       = K.1184"},
-    "12-06": {"pdf_page": 189, "id_line": "12-6", "k_line": "        = K. 1175      Mand."}
+    "01-11": {
+      "pdf_page": 73,
+      "id_line": "1-11",
+      "k_line": "        = K. 32            Mand. MC",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
+    },
+    "01-23": {
+      "pdf_page": 75,
+      "id_line": "1-23",
+      "k_line": "        = K. 97,43",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
+    },
+    "01-60": {
+      "pdf_page": 84,
+      "id_line": "1-60",
+      "k_line": "       =K.87",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
+    },
+    "03-53": {
+      "pdf_page": 112,
+      "id_line": "3-53",
+      "k_line": "       = K. 704       Mand.",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
+    },
+    "05-22": {
+      "pdf_page": 135,
+      "id_line": "5-22",
+      "k_line": "        = K. 944, 932 Mand.",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
+    },
+    "06-08": {
+      "pdf_page": 140,
+      "id_line": "6-8",
+      "k_line": "       = K. 890",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
+    },
+    "07-01": {
+      "pdf_page": 145,
+      "id_line": "7-1",
+      "k_line": "       = K. 876          Man d.",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
+    },
+    "08-06": {
+      "pdf_page": 155,
+      "id_line": "8-6",
+      "k_line": "      =K. 860",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
+    },
+    "12-04": {
+      "pdf_page": 188,
+      "id_line": "12-4",
+      "k_line": "       = K.1184",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
+    },
+    "12-06": {
+      "pdf_page": 189,
+      "id_line": "12-6",
+      "k_line": "        = K. 1175      Mand.",
+      "verification_method": "parser-pattern",
+      "confidence": "high",
+      "needs_image_check": false
+    }
   },
   "cf_k_headers": {
     "13-63": {
       "pdf_page": 207,
       "source_line_raw": "13-63 (cf. K. 647)      Mand.          MC            LHan           OCM",
-      "k_tokens": ["647"],
-      "k_relation": "cf"
+      "k_tokens": [
+        "647"
+      ],
+      "k_relation": "cf",
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     }
   },
   "no_k_number_headers": {
@@ -463,7 +674,18 @@
       "k_tokens": [],
       "k_relation": "none",
       "has_k_reference": false,
-      "verification_note": "Page 385: '38-l' (OCR of '38-1') followed by entry data with no K number. This is the first entry in section 38 with no Karlgren reference. Note OCR rendered '1' as 'l'."
+      "verification_note": "Page 385: '38-l' (OCR of '38-1') followed by entry data with no K number. This is the first entry in section 38 with no Karlgren reference. Note OCR rendered '1' as 'l'.",
+      "verification_method": "pdftotext-layout",
+      "confidence": "high",
+      "needs_image_check": false
     }
-  }
+  },
+  "_verification_method_vocabulary": [
+    "pdftotext-layout: verified by inspecting pdftotext -layout extracted text",
+    "inferred-from-sequence: header line not found in extracted text; presence inferred from surrounding data rows and sequence continuity",
+    "parser-pattern: automatically repaired by a parser rule (OCR correction, split-line detection, cf-K, etc.)",
+    "wikiversity-secondary: corroborated by Wikiversity CGSR list (secondary source, not primary)",
+    "pdf-image: verified by inspecting actual PDF page image (not yet used)",
+    "mixed: multiple methods combined"
+  ]
 }

@@ -196,7 +196,7 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
         self.assertIn("29-40", corrected_ids, msg="29-40 (parenthesized K) missing from corrected set")
 
     def test_no_k_headers_in_corrected_set(self) -> None:
-        """No-K-number headers from visual verification must be present."""
+        """No-K-number headers from source verification must be present."""
         if not self.csv_rows:
             self.skipTest("Audit CSV not yet generated.")
         corrected_ids = {r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"}
@@ -212,6 +212,44 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
             self.skipTest("Audit CSV not yet generated.")
         corrected_ids = {r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"}
         self.assertIn("38-01", corrected_ids, msg="38-01 missing from corrected set")
+
+    def test_lettered_additions_file_exists(self) -> None:
+        path = ROOT / "data/derived/schuessler_lettered_additions.json"
+        self.assertTrue(path.exists(), "Run audit_schuessler_series_sequence.py first.")
+
+    def test_lettered_additions_detected(self) -> None:
+        path = ROOT / "data/derived/schuessler_lettered_additions.json"
+        if not path.exists():
+            self.skipTest("Lettered additions file not yet generated.")
+        data = json.loads(path.read_text(encoding="utf-8"))
+        ids = [r["lettered_source_id"] for r in data]
+        self.assertIn("19-18A", ids, msg="19-18A not found in lettered additions")
+
+    def test_lettered_additions_not_in_numeric_sequence(self) -> None:
+        if not self.csv_rows:
+            self.skipTest("Audit CSV not yet generated.")
+        numeric_ids = {r["gsc_id"] for r in self.csv_rows}
+        self.assertNotIn("19-18A", numeric_ids, msg="19-18A should not appear as a numeric source ID")
+
+    def test_section_19_has_lettered_addition_reported(self) -> None:
+        if not self.report_path.exists():
+            self.skipTest("Report not generated.")
+        report_text = self.report_path.read_text(encoding="utf-8")
+        self.assertIn("19-18A", report_text, msg="Report should mention 19-18A as a lettered addition")
+
+    def test_numeric_contiguity_separate_from_lettered(self) -> None:
+        if not self.audit_data:
+            self.skipTest("Audit JSON not yet generated.")
+        sec19 = next(
+            (s for s in self.audit_data.get("section_summaries", []) if s["rhyme_section"] == 19),
+            None,
+        )
+        if sec19 is None:
+            self.skipTest("Section 19 not found in audit data.")
+        self.assertEqual(
+            sec19.get("unresolved_count"), 0,
+            msg=f"Section 19 should have 0 unresolved gaps; got {sec19.get('unresolved_count')}",
+        )
 
     # ------------------------------------------------------------------
     # Verified true source gaps
@@ -349,6 +387,81 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
         self.assertIn("11-01", header_ids, msg="11-01 (OCR-l) missing without overrides")
         self.assertIn("07-01", header_ids, msg="07-01 (split-line) missing without overrides")
         self.assertIn("01-55", header_ids, msg="01-55 (no-K) missing without overrides")
+
+    def test_wikiversity_crosscheck_files_exist(self) -> None:
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        json_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.json"
+        self.assertTrue(csv_path.exists(), "Run build_wikiversity_gsc_crosscheck.py first (CSV missing).")
+        self.assertTrue(json_path.exists(), "Run build_wikiversity_gsc_crosscheck.py first (JSON missing).")
+
+    def test_wikiversity_crosscheck_has_required_columns(self) -> None:
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        if not csv_path.exists():
+            self.skipTest("Wikiversity crosscheck CSV not yet generated.")
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        if not rows:
+            self.skipTest("Wikiversity crosscheck CSV is empty.")
+        required = {
+            "gsc_id", "is_lettered_addition", "schuessler_k_tokens",
+            "wikiversity_cgsr_present", "agreement_status",
+        }
+        actual = set(rows[0].keys())
+        missing = required - actual
+        self.assertFalse(missing, msg=f"Wikiversity crosscheck CSV missing columns: {missing}")
+
+    def test_bs_active_pairs_have_crosscheck_rows(self) -> None:
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        if not csv_path.exists():
+            self.skipTest("Wikiversity crosscheck CSV not yet generated.")
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        ids_in_csv = {r["gsc_id"] for r in rows}
+        active_bs = ["04-26", "04-29", "05-37", "27-20"]
+        for gid in active_bs:
+            self.assertIn(gid, ids_in_csv, msg=f"Active B&S pair {gid} not in crosscheck CSV")
+
+    def test_27_20_wikiversity_head_is_not_蟲(self) -> None:
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        if not csv_path.exists():
+            self.skipTest("Wikiversity crosscheck CSV not yet generated.")
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        row_27_20 = next((r for r in rows if r.get("gsc_id") == "27-20"), None)
+        if row_27_20 is None:
+            self.skipTest("27-20 not in crosscheck CSV.")
+        schuessler_head = row_27_20.get("schuessler_head_graph", "")
+        self.assertNotEqual(
+            schuessler_head, "蟲",
+            msg="27-20 schuessler_head_graph must not be 蟲 (it should be 虫, verified from source)",
+        )
+
+    def test_wikiversity_only_ids_are_reported_not_silently_added(self) -> None:
+        csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
+        if not csv_path.exists():
+            self.skipTest("Wikiversity crosscheck CSV not yet generated.")
+        report_path = ROOT / "reports/wikiversity_schuessler_crosscheck.md"
+        if not report_path.exists():
+            self.skipTest("Wikiversity crosscheck report not yet generated.")
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh))
+        wiki_only = [r for r in rows if r.get("agreement_status") == "wikiversity-only"]
+        if not wiki_only:
+            return
+        report_text = report_path.read_text(encoding="utf-8")
+        self.assertIn(
+            "Wikiversity-only IDs",
+            report_text,
+            msg="Report must have a 'Wikiversity-only IDs' section",
+        )
+        if not self.csv_rows:
+            return
+        corrected_ids = {r["gsc_id"] for r in self.csv_rows if r.get("corrected_source_id") == "yes"}
+        for r in wiki_only:
+            self.assertNotIn(
+                r["gsc_id"], corrected_ids,
+                msg=f"Wikiversity-only ID {r['gsc_id']} must not be silently added to corrected source set",
+            )
 
 
 if __name__ == "__main__":

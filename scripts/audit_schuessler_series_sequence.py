@@ -5,9 +5,10 @@ without gaps through its final recognized series number.
 
 Terminology used throughout:
   parsed_source_id         - captured by the standard header parser
-  corrected_source_id      - parsed + parser-repaired + visually-verified overrides
-  verified_true_source_gap - confirmed absent from Schuessler after page inspection
-  unresolved               - still requires human/source-page review
+  corrected_source_id      - parsed + parser-repaired + source-verified overrides
+                             (via pdftotext-extracted text)
+  verified_true_source_gap - confirmed absent from Schuessler via pdftotext-extracted text
+  unresolved               - still requires human/source-text review
 
 The corrected source ID set is what parse_schuessler_headers() returns when
 apply_overrides=True. True source gaps are listed in the overrides JSON under
@@ -38,6 +39,8 @@ DEFAULT_TEX_ENTRIES = "data/current_tex_entries.json"
 DEFAULT_CSV_OUT = "data/derived/schuessler_series_sequence_audit.csv"
 DEFAULT_JSON_OUT = "data/derived/schuessler_series_sequence_audit.json"
 DEFAULT_REPORT_OUT = "reports/schuessler_series_sequence_audit.md"
+DEFAULT_LETTERED_JSON_OUT = "data/derived/schuessler_lettered_additions.json"
+DEFAULT_LETTERED_CSV_OUT = "data/derived/schuessler_lettered_additions.csv"
 
 
 # ---------------------------------------------------------------------------
@@ -179,6 +182,20 @@ def build_detail_rows(
     parser_repairs = set((overrides.get("parser_repairs") or {}).keys())
     split_line = set((overrides.get("split_line_headers") or {}).keys())
     cf_k = set((overrides.get("cf_k_headers") or {}).keys())
+    no_k = set((overrides.get("no_k_number_headers") or {}).keys())
+    verification_lookup: dict[str, str] = {}
+    for section_name in (
+        "verified_source_ids",
+        "verified_true_source_gaps",
+        "parser_repairs",
+        "split_line_headers",
+        "cf_k_headers",
+        "no_k_number_headers",
+    ):
+        for gid, info in (overrides.get(section_name) or {}).items():
+            method = str(info.get("verification_method", "")).strip()
+            if method:
+                verification_lookup[gid] = method
 
     rows = []
     for section in sorted(by_section):
@@ -208,7 +225,8 @@ def build_detail_rows(
                 if gid in parser_repairs:
                     capture_method = "parser-repair-override"
                 else:
-                    capture_method = "visual-verification-override"
+                    method = verification_lookup.get(gid, "source-verification")
+                    capture_method = f"{method}-override"
             elif parse_note == "standard":
                 capture_method = "standard"
             elif is_true_gap:
@@ -216,10 +234,14 @@ def build_detail_rows(
             else:
                 capture_method = "unresolved" if not is_corrected else "standard"
 
-            verification_status = (
-                "verified-true-source-gap" if is_true_gap
-                else ("corrected" if is_corrected else "unresolved")
-            )
+            if is_true_gap:
+                verification_status = verification_lookup.get(gid, "verified-true-source-gap")
+            elif gid in verification_lookup:
+                verification_status = verification_lookup[gid]
+            elif gid in parser_repairs or gid in split_line or gid in cf_k or gid in no_k:
+                verification_status = "parser-pattern"
+            else:
+                verification_status = "corrected" if is_corrected else "unresolved"
 
             # Determine project coverage status
             if is_true_gap:
@@ -266,6 +288,7 @@ def render_report(
     detail_rows: list[dict[str, Any]],
     overrides: dict[str, Any],
     metadata: dict[str, Any],
+    lettered_additions: list[dict[str, Any]],
 ) -> str:
     lines: list[str] = []
 
@@ -274,17 +297,18 @@ def render_report(
         "",
         "> **Terminology note:**",
         "> *Source gap* = a number missing from the extracted Schuessler source sequence.",
-        "> *Corrected source ID* = parsed + parser-repaired + visually-verified extraction failures.",
-        "> *Verified true source gap* = confirmed absent from Schuessler after page inspection.",
+        "> *Corrected source ID* = parsed + parser-repaired + source-verified extraction failures.",
+        "> *Verified true source gap* = confirmed absent from Schuessler via pdftotext-extracted text.",
         "> Project render coverage is a separate question from source sequence integrity.",
         "",
         "## Summary",
         "",
         f"- Raw parsed Schuessler source headers: {metadata['raw_parsed_count']}",
         f"- Parser-repaired headers (OCR fixes, split-line, cf-K, no-K): {metadata['parser_repaired_count']}",
-        f"- Visual-verification overrides applied: {metadata['visual_override_count']}",
+        f"- Source-verification overrides applied: {metadata['visual_override_count']}",
         f"- Total corrected source IDs: {metadata['corrected_source_id_count']}",
         f"- Verified true source gaps: {metadata['true_gap_count']} ({metadata['true_gap_ids']})",
+        f"- Lettered source additions: {metadata['lettered_addition_count']}",
         f"- Rhyme sections with corrected headers: {metadata['section_count']}",
         f"- Sections corrected-contiguous: {metadata['contiguous_count']}",
         f"- Sections with verified true source gaps: {metadata['true_gap_section_count']}",
@@ -311,26 +335,28 @@ def render_report(
         )
     lines.append("")
 
-    # Visual verification decisions
+    # Source verification decisions
     verified = overrides.get("verified_source_ids") or {}
     true_gaps = overrides.get("verified_true_source_gaps") or {}
     if verified or true_gaps:
         lines.extend([
-            "## Visual verification decisions",
+            "## Source verification decisions (via pdftotext-extracted text)",
             "",
-            "| GSC ID | Verified status | PDF page | Extraction failure type | Verification note |",
-            "| --- | --- | ---: | --- | --- |",
+            "| GSC ID | Verified status | Confidence | Needs image check | PDF page | Extraction failure type | Verification note |",
+            "| --- | --- | --- | --- | ---: | --- | --- |",
         ])
         for gid, info in sorted(verified.items()):
             note = (info.get("verification_note") or "")[:80]
             lines.append(
-                f"| `{gid}` | verified-source-id | {info.get('pdf_page', '?')}"
+                f"| `{gid}` | {info.get('verification_method', 'verified-source-id')} | {info.get('confidence', '')}"
+                f" | {str(info.get('needs_image_check', ''))} | {info.get('pdf_page', '?')}"
                 f" | {info.get('extraction_failure_type', '')} | {note} |"
             )
         for gid, info in sorted(true_gaps.items()):
             note = (info.get("verification_note") or "")[:80]
             lines.append(
-                f"| `{gid}` | verified-true-source-gap | {','.join(str(p) for p in info.get('pdf_pages', []))}"
+                f"| `{gid}` | {info.get('verification_method', 'verified-true-source-gap')} | {info.get('confidence', '')}"
+                f" | {str(info.get('needs_image_check', ''))} | {','.join(str(p) for p in info.get('pdf_pages', []))}"
                 f" | — | {note} |"
             )
         lines.append("")
@@ -352,6 +378,26 @@ def render_report(
         for gid, info in sorted(split_line.items()):
             lines.append(
                 f"| `{gid}` | split-line | {info.get('id_line', '')} | {info.get('k_line', '')[:50]} | {info.get('pdf_page', '?')} |"
+            )
+        lines.append("")
+
+    if lettered_additions:
+        lines.extend([
+            "## Lettered source additions",
+            "",
+            f"Schuessler contains {len(lettered_additions)} lettered entries of the form dd-ddA, dd-ddB, etc.",
+            "These are distinct from the main numeric sequence and are not counted",
+            "in the contiguity audit.",
+            "",
+            "| Lettered ID | Base ID | K tokens | PDF page | Relation to numeric sequence |",
+            "| --- | --- | --- | ---: | --- |",
+        ])
+        for item in lettered_additions:
+            relation = f"supplement to `{item['base_gsc_id']}`"
+            k_tokens = "; ".join(item.get("k_tokens", [])) or "—"
+            lines.append(
+                f"| `{item['lettered_source_id']}` | `{item['base_gsc_id']}` | {k_tokens} | "
+                f"{item.get('source_page_number', '')} | {relation} |"
             )
         lines.append("")
 
@@ -390,7 +436,7 @@ def render_report(
             num = r["series_number"]
             prev = f"{section:02d}-{num-1:02d}" if num > 1 else "—"
             nxt = f"{section:02d}-{num+1:02d}"
-            lines.append(f"| `{gid}` | `{prev}` | `{nxt}` | Needs Schuessler page inspection |")
+            lines.append(f"| `{gid}` | `{prev}` | `{nxt}` | Needs Schuessler source-text review |")
         lines.append("")
     else:
         lines.extend([
@@ -437,6 +483,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--csv-out", default=DEFAULT_CSV_OUT)
     p.add_argument("--json-out", default=DEFAULT_JSON_OUT)
     p.add_argument("--report-out", default=DEFAULT_REPORT_OUT)
+    p.add_argument("--lettered-json-out", default=DEFAULT_LETTERED_JSON_OUT)
+    p.add_argument("--lettered-csv-out", default=DEFAULT_LETTERED_CSV_OUT)
     return p
 
 
@@ -458,6 +506,8 @@ def main() -> int:
     corrected_headers = build_coverage_model.parse_schuessler_headers(
         pdf_path, overrides_path=overrides_path, apply_overrides=True
     )
+    print("Parsing lettered source additions...", flush=True)
+    lettered_additions = build_coverage_model.parse_lettered_source_ids(pdf_path)
     # Also get raw-parsed headers for comparison
     raw_text = build_coverage_model.extract_schuessler_text(pdf_path)
     raw_headers = build_coverage_model.parse_schuessler_headers_from_text(raw_text)
@@ -513,6 +563,7 @@ def main() -> int:
         "corrected_source_id_count": len(corrected_ids),
         "true_gap_count": len(true_gap_ids),
         "true_gap_ids": ", ".join(sorted(true_gap_ids)),
+        "lettered_addition_count": len(lettered_additions),
         "section_count": len(section_summaries),
         "contiguous_count": contiguous_count,
         "true_gap_section_count": true_gap_section_count,
@@ -546,14 +597,48 @@ def main() -> int:
     json_path.write_text(json.dumps({
         "metadata": metadata,
         "section_summaries": section_summaries,
+        "lettered_additions": lettered_additions,
         "outside_source_rows": [
             {"gsc_id": gid, "source": "render_default_ids/generated_tex"} for gid in outside_source
         ],
     }, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Wrote JSON: {json_path}")
 
+    lettered_json_path = Path(args.lettered_json_out)
+    lettered_json_path.parent.mkdir(parents=True, exist_ok=True)
+    lettered_json_path.write_text(
+        json.dumps(lettered_additions, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    print(f"Wrote JSON: {lettered_json_path}")
+
+    lettered_csv_path = Path(args.lettered_csv_out)
+    lettered_csv_path.parent.mkdir(parents=True, exist_ok=True)
+    if lettered_additions:
+        with lettered_csv_path.open("w", newline="", encoding="utf-8") as fh:
+            writer = csv.DictWriter(
+                fh,
+                fieldnames=[
+                    "lettered_source_id",
+                    "base_gsc_id",
+                    "suffix",
+                    "k_tokens",
+                    "has_k_reference",
+                    "source_page_number",
+                    "source_line_number",
+                    "source_line_raw",
+                ],
+            )
+            writer.writeheader()
+            for item in lettered_additions:
+                writer.writerow({
+                    **item,
+                    "k_tokens": "; ".join(item.get("k_tokens", [])),
+                })
+    print(f"Wrote CSV: {lettered_csv_path} ({len(lettered_additions)} rows)")
+
     # Write report
-    report_text = render_report(section_summaries, detail_rows, overrides, metadata)
+    report_text = render_report(section_summaries, detail_rows, overrides, metadata, lettered_additions)
     report_path = Path(args.report_out)
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(report_text, encoding="utf-8")

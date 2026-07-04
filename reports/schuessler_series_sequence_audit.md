@@ -2,17 +2,18 @@
 
 > **Terminology note:**
 > *Source gap* = a number missing from the extracted Schuessler source sequence.
-> *Corrected source ID* = parsed + parser-repaired + visually-verified extraction failures.
-> *Verified true source gap* = confirmed absent from Schuessler after page inspection.
+> *Corrected source ID* = parsed + parser-repaired + source-verified extraction failures.
+> *Verified true source gap* = confirmed absent from Schuessler via pdftotext-extracted text.
 > Project render coverage is a separate question from source sequence integrity.
 
 ## Summary
 
 - Raw parsed Schuessler source headers: 1246
 - Parser-repaired headers (OCR fixes, split-line, cf-K, no-K): 58
-- Visual-verification overrides applied: 29
+- Source-verification overrides applied: 29
 - Total corrected source IDs: 1304
 - Verified true source gaps: 1 (19-20)
+- Lettered source additions: 20
 - Rhyme sections with corrected headers: 38
 - Sections corrected-contiguous: 37
 - Sections with verified true source gaps: 1
@@ -64,40 +65,40 @@
 | 37 | 22 | 22 | 1 | 0 | 0 | 0 | corrected-contiguous |
 | 38 | 31 | 32 | 1 | 0 | 0 | 0 | corrected-contiguous |
 
-## Visual verification decisions
+## Source verification decisions (via pdftotext-extracted text)
 
-| GSC ID | Verified status | PDF page | Extraction failure type | Verification note |
-| --- | --- | ---: | --- | --- |
-| `01-05` | verified-source-id | 72 | bare-eq-k-missing-gsc-id | Page 72: parsed 01-04 (=K.52) on line 13, then bare '=K.56' on line 16 with no G |
-| `01-55` | verified-source-id | 82 | no-k-number-header | Page 82: '1-55' line visible with Man d. MC LHan OCM column headers but no = K.  |
-| `03-51` | verified-source-id | 111 | no-k-number-header | Page 111: '3-51' line with Man d. MC LHan OCM column headers but no = K. number. |
-| `04-46` | verified-source-id | 127 | no-k-number-header | Page 127 (not 126): '4-46' line with Man d. MC LHan OCM column headers but no =  |
-| `06-07` | verified-source-id | 140 | no-k-number-header | Page 140: '6-7' line with 'Man d .' (note OCR space) MC LHan OCM but no = K. num |
-| `07-17` | verified-source-id | 150 | no-k-number-header | Page 150: '7-17' line with Man d. MC LHan OCM but no = K. number. |
-| `07-30` | verified-source-id | 152 | no-k-number-header | Page 152: '7-30' line with Mand. MC LHan OCM but no = K. number. |
-| `07-32` | verified-source-id | 153 | no-k-number-header | Page 153: '7-32' line with Man d. MC LHan OCM but no = K. number. |
-| `08-20` | verified-source-id | 158 | no-k-number-header | Page 158: '8-20' line with Mand. MC LHan OCM but no = K. number. |
-| `08-23` | verified-source-id | 158 | no-k-number-header | Page 158: '8-23' line with Man d. MC LHan OCM but no = K. number. |
-| `13-49` | verified-source-id | 205 | no-k-number-header | Page 205: '13-49' line with Man d. MC LHan OCM but no = K. number. |
-| `14-01` | verified-source-id | 210 | header-line-dropped | Pages 209-210: Section 14 begins with data rows (buc/krfikh etc.) before 14-2 =  |
-| `16-25` | verified-source-id | 225 | no-k-number-header | Page 225: '16-25' line with Man d. MC LHan OCM but no = K. number. |
-| `17-04` | verified-source-id | 231 | no-k-number-header | Page 231: '17-4' appears as a standalone line between 17-3 and 17-5. No = K. fol |
-| `17-10` | verified-source-id | 233 | no-k-number-header | Page 233: '17-10' line with Man d. MC LHan OCM but no = K. number. |
-| `18-14` | verified-source-id | 241 | no-k-number-header | Page 241: '18-14' line with Mand. MC LHan OCM but no = K. number. |
-| `21-32` | verified-source-id | 262 | no-k-number-header | Page 262: '21-32' line with Man d. MC LHan OCM but no = K. number. |
-| `22-15` | verified-source-id | 268 | no-k-number-header | Page 268: '22-15' line with Mand. MC LHan OCM but no = K. number. |
-| `23-30` | verified-source-id | 275 | no-k-number-header | Page 275: '23-30' line with Man d. MC LHan OCM but no = K. number. |
-| `24-06` | verified-source-id | 277 | no-k-number-header | Page 277: '24-6' line with Man d. MC LHan OCM but no = K. number. |
-| `30-15` | verified-source-id | 332 | no-k-number-header | Page 332: '30-15' line with Man d. MC LHan OCM but no = K. number. |
-| `31-13` | verified-source-id | 338 | one-liner-no-header-format | Page 338: '31-13' appears as a single-line entry with character data (not column |
-| `33-21` | verified-source-id | 354 | no-k-number-header | Page 354: '33-21' line with Mand. MC but truncated LHan/OCM columns. No = K. num |
-| `33-31` | verified-source-id | 356 | no-k-number-header | Page 356: '33-31' line with Man d. MC LHan OCM but no = K. number. |
-| `35-08` | verified-source-id | 368 | no-k-number-header | Page 368: '35-8' line with Man d. MC LHan OCM but no = K. number. |
-| `36-08` | verified-source-id | 373 | no-k-number-header | Page 373: '36-8' line with Man d. MC LHan OCM but no = K. number. |
-| `36-15` | verified-source-id | 375 | no-k-number-header | Page 375: '36-15' line with Man d. MC LHan OCM but no = K. number. |
-| `36-20` | verified-source-id | 376 | no-k-number-header | Page 376: '36-20' line with Man d. MC LHan OCM but no = K. number. |
-| `38-01` | verified-source-id | 385 | no-k-number-header | Page 385: First entry in section 38. OCR rendered '38-1' as '38-l'. The entry ha |
-| `19-20` | verified-true-source-gap | 248 | — | Page 248: Section 19 shows 19-18, 19-18A, 19-19 (= K. 354), then directly 19-21  |
+| GSC ID | Verified status | Confidence | Needs image check | PDF page | Extraction failure type | Verification note |
+| --- | --- | --- | --- | ---: | --- | --- |
+| `01-05` | pdftotext-layout | high | False | 72 | bare-eq-k-missing-gsc-id | Page 72: parsed 01-04 (=K.52) on line 13, then bare '=K.56' on line 16 with no G |
+| `01-55` | pdftotext-layout | high | False | 82 | no-k-number-header | Page 82: '1-55' line visible with Man d. MC LHan OCM column headers but no = K.  |
+| `03-51` | pdftotext-layout | high | False | 111 | no-k-number-header | Page 111: '3-51' line with Man d. MC LHan OCM column headers but no = K. number. |
+| `04-46` | pdftotext-layout | high | False | 127 | no-k-number-header | Page 127 (not 126): '4-46' line with Man d. MC LHan OCM column headers but no =  |
+| `06-07` | pdftotext-layout | high | False | 140 | no-k-number-header | Page 140: '6-7' line with 'Man d .' (note OCR space) MC LHan OCM but no = K. num |
+| `07-17` | pdftotext-layout | high | False | 150 | no-k-number-header | Page 150: '7-17' line with Man d. MC LHan OCM but no = K. number. |
+| `07-30` | pdftotext-layout | high | False | 152 | no-k-number-header | Page 152: '7-30' line with Mand. MC LHan OCM but no = K. number. |
+| `07-32` | pdftotext-layout | high | False | 153 | no-k-number-header | Page 153: '7-32' line with Man d. MC LHan OCM but no = K. number. |
+| `08-20` | pdftotext-layout | high | False | 158 | no-k-number-header | Page 158: '8-20' line with Mand. MC LHan OCM but no = K. number. |
+| `08-23` | pdftotext-layout | high | False | 158 | no-k-number-header | Page 158: '8-23' line with Man d. MC LHan OCM but no = K. number. |
+| `13-49` | pdftotext-layout | high | False | 205 | no-k-number-header | Page 205: '13-49' line with Man d. MC LHan OCM but no = K. number. |
+| `14-01` | inferred-from-sequence | medium | True | 210 | header-line-dropped | Pages 209-210: Section 14 begins with data rows (buc/krfikh etc.) before 14-2 =  |
+| `16-25` | pdftotext-layout | high | False | 225 | no-k-number-header | Page 225: '16-25' line with Man d. MC LHan OCM but no = K. number. |
+| `17-04` | pdftotext-layout | medium | False | 231 | no-k-number-header | Page 231: '17-4' appears as a standalone line between 17-3 and 17-5. No = K. fol |
+| `17-10` | pdftotext-layout | high | False | 233 | no-k-number-header | Page 233: '17-10' line with Man d. MC LHan OCM but no = K. number. |
+| `18-14` | pdftotext-layout | high | False | 241 | no-k-number-header | Page 241: '18-14' line with Mand. MC LHan OCM but no = K. number. |
+| `21-32` | pdftotext-layout | high | False | 262 | no-k-number-header | Page 262: '21-32' line with Man d. MC LHan OCM but no = K. number. |
+| `22-15` | pdftotext-layout | high | False | 268 | no-k-number-header | Page 268: '22-15' line with Mand. MC LHan OCM but no = K. number. |
+| `23-30` | pdftotext-layout | high | False | 275 | no-k-number-header | Page 275: '23-30' line with Man d. MC LHan OCM but no = K. number. |
+| `24-06` | pdftotext-layout | high | False | 277 | no-k-number-header | Page 277: '24-6' line with Man d. MC LHan OCM but no = K. number. |
+| `30-15` | pdftotext-layout | high | False | 332 | no-k-number-header | Page 332: '30-15' line with Man d. MC LHan OCM but no = K. number. |
+| `31-13` | pdftotext-layout | high | False | 338 | one-liner-no-header-format | Page 338: '31-13' appears as a single-line entry with character data (not column |
+| `33-21` | pdftotext-layout | high | False | 354 | no-k-number-header | Page 354: '33-21' line with Mand. MC but truncated LHan/OCM columns. No = K. num |
+| `33-31` | pdftotext-layout | high | False | 356 | no-k-number-header | Page 356: '33-31' line with Man d. MC LHan OCM but no = K. number. |
+| `35-08` | pdftotext-layout | high | False | 368 | no-k-number-header | Page 368: '35-8' line with Man d. MC LHan OCM but no = K. number. |
+| `36-08` | pdftotext-layout | high | False | 373 | no-k-number-header | Page 373: '36-8' line with Man d. MC LHan OCM but no = K. number. |
+| `36-15` | pdftotext-layout | high | False | 375 | no-k-number-header | Page 375: '36-15' line with Man d. MC LHan OCM but no = K. number. |
+| `36-20` | pdftotext-layout | high | False | 376 | no-k-number-header | Page 376: '36-20' line with Man d. MC LHan OCM but no = K. number. |
+| `38-01` | pdftotext-layout | high | False | 385 | no-k-number-header | Page 385: First entry in section 38. OCR rendered '38-1' as '38-l'. The entry ha |
+| `19-20` | pdftotext-layout | high | False | 248 | — | Page 248: Section 19 shows 19-18, 19-18A, 19-19 (= K. 354), then directly 19-21  |
 
 ## Parser repairs now integrated
 
@@ -127,6 +128,35 @@
 | `08-06` | split-line | 8-6 |       =K. 860 | 155 |
 | `12-04` | split-line | 12-4 |        = K.1184 | 188 |
 | `12-06` | split-line | 12-6 |         = K. 1175      Mand. | 189 |
+
+## Lettered source additions
+
+Schuessler contains 20 lettered entries of the form dd-ddA, dd-ddB, etc.
+These are distinct from the main numeric sequence and are not counted
+in the contiguity audit.
+
+| Lettered ID | Base ID | K tokens | PDF page | Relation to numeric sequence |
+| --- | --- | --- | ---: | --- |
+| `01-45A` | `01-45` | — | 80 | supplement to `01-45` |
+| `02-07A` | `02-07` | 783 | 92 | supplement to `02-07` |
+| `02-10A` | `02-10` | 1259a | 93 | supplement to `02-10` |
+| `04-04A` | `04-04` | — | 118 | supplement to `04-04` |
+| `04-19A` | `04-19` | — | 121 | supplement to `04-19` |
+| `04-45A` | `04-45` | 1240b | 127 | supplement to `04-45` |
+| `05-20A` | `05-20` | 1260b | 135 | supplement to `05-20` |
+| `05-32A` | `05-32` | — | 137 | supplement to `05-32` |
+| `07-07A` | `07-07` | 1240f | 147 | supplement to `07-07` |
+| `07-20A` | `07-20` | — | 151 | supplement to `07-20` |
+| `13-20A` | `13-20` | 1087 | 198 | supplement to `13-20` |
+| `16-28A` | `16-28` | 1244g | 226 | supplement to `16-28` |
+| `19-18A` | `19-18` | 1236b | 248 | supplement to `19-18` |
+| `21-05A` | `21-05` | — | 257 | supplement to `21-05` |
+| `21-05B` | `21-05` | — | 257 | supplement to `21-05` |
+| `24-07A` | `24-07` | — | 278 | supplement to `24-07` |
+| `24-44A` | `24-44` | — | 285 | supplement to `24-44` |
+| `25-11B` | `25-11` | — | 292 | supplement to `25-11` |
+| `25-15A` | `25-15` | — | 293 | supplement to `25-15` |
+| `26-18A` | `26-18` | — | 304 | supplement to `26-18` |
 
 ## Rendered IDs outside corrected source set
 
