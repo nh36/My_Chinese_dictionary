@@ -17,6 +17,7 @@ SECTION_01_REQUIRED_IDS = [
     "01-07",
     "01-09",
 ]
+SUBSCRIPT_DIGITS = "₀₁₂₃₄₅₆₇₈₉"
 
 
 class BookPdfVerificationTests(unittest.TestCase):
@@ -31,6 +32,21 @@ class BookPdfVerificationTests(unittest.TestCase):
             cls.payload = json.loads(cls.json_path.read_text(encoding="utf-8"))
         if cls.book_tex_path.exists():
             cls.book_tex = cls.book_tex_path.read_text(encoding="utf-8")
+
+    def assert_member_surfaces_respect_numbered_headword(
+        self,
+        head_surface: str,
+        member_surfaces: list[str],
+    ) -> None:
+        ordinal_match = re.search(rf"[{SUBSCRIPT_DIGITS}]+$", head_surface)
+        if ordinal_match is None:
+            return
+        base_surface = head_surface[:ordinal_match.start()]
+        for surface in member_surfaces:
+            if surface == base_surface:
+                self.fail(
+                    "Numbered headword surface must not have an ordinary member rendered as bare matching base root."
+                )
 
     def test_verification_outputs_exist(self) -> None:
         self.assertTrue(
@@ -134,12 +150,48 @@ class BookPdfVerificationTests(unittest.TestCase):
         self.assertIsNotNone(match, msg="Missing 21-10 block in build/book.tex.")
         block = match.group(0)
 
-        self.assertIn(r"{\large{ṅat", block)
+        self.assertIn(r"{\large{ṅat₂}},", block)
         self.assertNotIn(r"{\large{ŋat", block)
-        self.assertRegex(block, re.compile(r"刈\t%yi4\n\{\\large\{ṅat\}\},"),)
+        self.assertRegex(
+            block,
+            re.compile(r"刈\t%yi4\n\{\\large\{ṅat\\textsuperscript\{·cult\}\}\},"),
+        )
+        self.assertNotRegex(block, re.compile(r"刈\t%yi4\n\{\\large\{ṅat\}\},"),)
         self.assertRegex(
             block,
             re.compile(r"艾\t%ai4 / yi4 / ài\n\{\\large\{\\textsuperscript\{herb˸\}ṅat\}\},"),
+        )
+        self.assertNotRegex(
+            block,
+            re.compile(r"刈\t%yi4\n\{\\large\{ṅat[₀₁₂₃₄₅₆₇₈₉]+\}\},"),
+        )
+        self.assertNotRegex(
+            block,
+            re.compile(r"艾\t%ai4 / yi4 / ài\n\{\\large\{\\textsuperscript\{herb˸\}ṅat[₀₁₂₃₄₅₆₇₈₉]+\}\},"),
+        )
+
+        head_match = re.search(
+            r"\\paragraph\{\\textoversetlarge\{21-10\}\{\\huge\{乂\}\}\}\n\{\\large\{([^}]*)\}\},",
+            block,
+        )
+        self.assertIsNotNone(head_match)
+        member_surfaces = re.findall(
+            r"\n(?:刈\t%yi4|艾\t%ai4 / yi4 / ài)\n\{\\large\{(.+?)\}\},",
+            block,
+        )
+        self.assert_member_surfaces_respect_numbered_headword(
+            head_match.group(1),
+            member_surfaces,
+        )
+
+    def test_numbered_headword_invariant_rejects_bare_member_surface(self) -> None:
+        with self.assertRaises(AssertionError):
+            self.assert_member_surfaces_respect_numbered_headword("ṅat₂", ["ṅat"])
+
+    def test_numbered_headword_invariant_allows_semantic_distinction(self) -> None:
+        self.assert_member_surfaces_respect_numbered_headword(
+            "ṅat₂",
+            ["ṅat\\textsuperscript{·cult}", "\\textsuperscript{herb˸}ṅat"],
         )
 
     def test_book_tex_28_01_has_bs_editorial_note(self) -> None:

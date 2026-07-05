@@ -198,7 +198,11 @@ class PilotRegressionTests(unittest.TestCase):
             re.compile(r"\\paragraph\{\\textoversetlarge\{21-10\}\{\\huge\{乂\}\}\}\n\{\\large\{ṅat[₀₁₂₃₄₅₆₇₈₉]*\}\},"),
         )
         self.assertNotIn(r"{\large{ŋat", block)
-        self.assertRegex(block, re.compile(r"刈\t%yi4\n\{\\large\{ṅat\}\},"),)
+        self.assertRegex(
+            block,
+            re.compile(r"刈\t%yi4\n\{\\large\{ṅat\\textsuperscript\{·cult\}\}\},"),
+        )
+        self.assertNotRegex(block, re.compile(r"刈\t%yi4\n\{\\large\{ṅat\}\},"),)
         self.assertRegex(
             block,
             re.compile(r"艾\t%ai4 / yi4 / ài\n\{\\large\{\\textsuperscript\{herb˸\}ṅat\}\},"),

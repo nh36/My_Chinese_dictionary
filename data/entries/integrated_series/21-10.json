@@ -650,21 +650,104 @@
         "shengfu_component_rows": [],
         "wiktionary_validation": {
           "available": true,
-          "han_compound": null,
-          "han_compounds": []
+          "han_compound": {
+            "template_raw": "{{Han_compound|乂|刀|alt2=刂|t1=to mow|t2=knife|ls=psc|ls2=ic|c1=p|c2=s|nocap=y}}",
+            "positional_components": [
+              "乂",
+              "刀"
+            ],
+            "positional_components_raw": [
+              "乂",
+              "刀"
+            ],
+            "named_args": {
+              "alt2": "刂",
+              "t1": "to mow",
+              "t2": "knife",
+              "ls": "psc",
+              "ls2": "ic",
+              "c1": "p",
+              "c2": "s",
+              "nocap": "y"
+            },
+            "semantic_components": [
+              "刀"
+            ],
+            "phonetic_components": [
+              "乂"
+            ]
+          },
+          "han_compounds": [
+            {
+              "template_raw": "{{Han_compound|乂|刀|alt2=刂|t1=to mow|t2=knife|ls=psc|ls2=ic|c1=p|c2=s|nocap=y}}",
+              "positional_components": [
+                "乂",
+                "刀"
+              ],
+              "positional_components_raw": [
+                "乂",
+                "刀"
+              ],
+              "named_args": {
+                "alt2": "刂",
+                "t1": "to mow",
+                "t2": "knife",
+                "ls": "psc",
+                "ls2": "ic",
+                "c1": "p",
+                "c2": "s",
+                "nocap": "y"
+              },
+              "semantic_components": [
+                "刀"
+              ],
+              "phonetic_components": [
+                "乂"
+              ]
+            }
+          ]
         },
         "tex_occurrence_candidates": [],
         "semantic_candidates_from_ids": [],
-        "transliteration_latex": "{\\large{ṅat₂}},",
-        "render_latex": "刈\t%yi4\n{\\large{ṅat₂}},\n\\textit{ṅiəyH};\t%0347b",
-        "wiktionary_semantic_validation": null,
+        "transliteration_latex": "{\\large{ṅat₂\\textsuperscript{·cult}}},",
+        "render_latex": "刈\t%yi4\n{\\large{ṅat₂\\textsuperscript{·cult}}},\n\\textit{ṅiəyH};\t%0347b",
+        "wiktionary_semantic_validation": {
+          "semantic_component": "刀",
+          "phonetic_component": "乂",
+          "resolved_assignment": {
+            "source": "wiktionary_han_compound",
+            "character": "刈",
+            "semantic_component": "刀",
+            "phonetic_component": "乂",
+            "position": "suffix-dot",
+            "abbreviation": "cult",
+            "inventory_matches": [
+              {
+                "graph_raw": "刀",
+                "label_token": "cult(er)",
+                "abbreviation": "cult",
+                "start_line": 249,
+                "source": null
+              }
+            ],
+            "template_raw": "{{Han_compound|乂|刀|alt2=刂|t1=to mow|t2=knife|ls=psc|ls2=ic|c1=p|c2=s|nocap=y}}"
+          }
+        },
         "semantic_assignment": {
           "token": null,
-          "abbreviation": null,
-          "position": "none",
-          "inventory_matches": [],
-          "source": "same_series_variant",
-          "semantic_component": null
+          "abbreviation": "cult",
+          "position": "suffix-dot",
+          "inventory_matches": [
+            {
+              "graph_raw": "刀",
+              "label_token": "cult(er)",
+              "abbreviation": "cult",
+              "start_line": 249,
+              "source": null
+            }
+          ],
+          "source": "wiktionary_han_compound",
+          "semantic_component": "刀"
         },
         "hierarchy_assignment": {
           "status": "assigned-to-top-level",

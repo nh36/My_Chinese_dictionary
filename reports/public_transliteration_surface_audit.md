@@ -8,11 +8,11 @@
 
 ## After commit `060d8c43`
 
-- Generated at (UTC): `2026-07-04T22:31:44.061779+00:00`
-- Source commit at audit time: `ed4bd2c7f`
+- Generated at (UTC): `2026-07-05T04:23:13.001044+00:00`
+- Source commit at audit time: `e72076dba`
 - Canonical book TeX: `build/book.tex`
 - Canonical book TeX line count: `27782`
-- Canonical book TeX SHA-256: `89af29a7c5ae0c8a86f34bd28f716b4c0fcb51ea6835335e82d69180a52d6950`
+- Canonical book TeX SHA-256: `30bcbcc48814cf1b7c200f790489e8e4092d6067d536dd3ff74f3a0164333e6e`
 
 | Context category | Count | Raw `ŋ` count | Subscript count |
 | --- | ---: | ---: | ---: |
@@ -31,7 +31,7 @@
 
 | Entry | Present | Headword surface line | First member surface line |
 | --- | --- | --- | --- |
-| `21-10` | yes | `{\large{ṅat₂}},` | `{\large{ṅat}},` |
+| `21-10` | yes | `{\large{ṅat₂}},` | `{\large{ṅat\textsuperscript{·cult}}},` |
 | `28-01` | yes | `{\large{ʔuy}},\footnote{~For 鬼 (K.~569 / GSR~0569a), Schuessler flags this series to Intro.~5.2.3 (pp.~46--47) and Rime~28 discussion (p.~316) for Div.~3/3 treatment of OCB medial *r. Baxter--Sagart reconstruct 鬼 as *k-ʔujʔ and discuss the *k.ʔ- analysis in this context (p.~151; note~79 on p.~391). The public root remains ʔuy here, while the prefixed *k- is retained as comparative source evidence rather than rendered as the public series onset. \parencite[151, 391 n.~79]{baxter-sagart-2014}; \parencite[46--47, 316]{schuessler-2009}}` | `{\large{\textsuperscript{hom·}ʔuy}},` |
 | `29-12` | yes | `{\large{ʔit}},` | `` |
 | `29-13` | yes | `{\large{ʔit₂}},` | `{\large{\textsuperscript{or·}ʔit}},` |
