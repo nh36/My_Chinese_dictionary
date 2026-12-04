@@ -138,9 +138,6 @@ def index_entries(entries):
             if m:
                 current=m.group(1); by_series[e['id']].add(current)
                 result[current].append({'gsc_id':e['id'],'line':e['start_line']+offset,'kind':'visible_graph'})
-            elif line.lstrip().startswith('%'):
-                cm=re.match(r'\s*%([\u3400-\u9fff\U00020000-\U000323af])(?:\s|%|$)',line)
-                if cm: current=cm.group(1)
             if current:
                 for mc in re.findall(r'\\textit\{([^{}]*)\}',body):
                     result[current].append({'gsc_id':e['id'],'line':e['start_line']+offset,'kind':'reading','mc_nwh_raw':mc,'association':'provisional_line_context'})
@@ -167,6 +164,66 @@ def canonical_entries(path):
     return index_entries(entries)
 
 
+def integrated_entries(path):
+    """Index what the canonical builder actually renders, never candidate lists."""
+    import build_book
+    import render_curated_series as renderer
+    records = build_book.load_integrated_records(path)
+    curated = [r['curated_entry'] for r in records
+               if isinstance(r.get('curated_entry'), dict) and r['curated_entry'].get('id')]
+    by_id = {e['id']: e for e in curated}
+    overrides = renderer.load_baxter_sagart_rendering_overrides(ROOT / build_book.DEFAULT_BS_RENDERING_OVERRIDES)
+    plan = renderer.build_baxter_sagart_rendering_plan(curated, overrides)
+    entries = []
+    modes = {}
+    for r in records:
+        block = build_book.render_integrated_record(r, bs_rendering_plan=plan, curated_entry_by_id=by_id)
+        heading = re.search(r'\\paragraph\{\\textoversetlarge\{[^}]*\}\{\\huge\{([^{}])\}', block)
+        entries.append({'id': r['id'], 'start_line': 1, 'raw_block': block,
+                        'head': {'characters': [heading.group(1)] if heading and graph(heading.group(1)) else []}})
+        modes[r['id']] = r.get('render_mode')
+    result, series = index_entries(entries)
+    for evidence in result.values():
+        for item in evidence:
+            item['render_mode'] = modes[item['gsc_id']]
+            item['line'] = None  # Line numbers belong to a rendered book, not a model record.
+    return result, series
+
+
+def coverage_gaps(occurrences, groups):
+    """List all parsed gaps; shared membership is never a series assignment."""
+    group_index = {(g['head'], g['domain']): g for g in groups}
+    graphs = collections.defaultdict(list)
+    pairs = collections.defaultdict(list)
+    for o in occurrences:
+        graphs[o['graph']].append(o)
+        pairs[(o['graph'], str(o['mc']['original'] or ''))].append(o)
+    missing = []
+    for graph_value, rows in sorted(graphs.items()):
+        if any(o['graph_coverage']['canonical_generated'] for o in rows):
+            continue
+        overlap = sorted({c['gsc_id'] for o in rows
+                          for c in group_index[(o['series_head'], o['domain'])]['dictionary_candidates']})
+        missing.append({'graph': graph_value, 'source_rows': sorted({o['xiao_row'] for o in rows}),
+                        'overlapping_gsc_ids': overlap,
+                        'series_assignment': 'unverified_overlap_only' if overlap else 'unmatched',
+                        'status': 'unreviewed evidence'})
+    uncertain = []
+    for (graph_value, reading), rows in sorted(pairs.items()):
+        if not any(o['graph_coverage']['canonical_generated'] for o in rows):
+            continue
+        if any(o['canonical_reading_status'] == 'matching_provisional' for o in rows):
+            continue
+        uncertain.append({'graph': graph_value, 'baxter_original': reading,
+                          'source_rows': sorted({o['xiao_row'] for o in rows}),
+                          'status': 'unmatched_or_unparsed_requires_review'})
+    return {'distinct_parsed_graphs': len(graphs), 'missing_graphs': missing,
+            'present_graph_readings_requiring_review': uncertain,
+            'limitations': ['Unparsed constructions are excluded.',
+                            'A nonmatch may be a parser or transcription limitation, not a missing reading.',
+                            'A shared member does not establish a series assignment.']}
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('preserved',type=Path); p.add_argument('output',type=Path); args=p.parse_args()
     output=args.output.resolve()
@@ -191,7 +248,7 @@ def main():
             if r.get(key): d[r[key]].append(r)
         indices.append(d)
     hand,hand_series=hand_entries(ROOT/'data/current_tex_entries.json')
-    canonical,series=canonical_entries(ROOT/'build/book.tex')
+    canonical,series=integrated_entries(ROOT/'data/entries/integrated_series')
     packetidx=collections.defaultdict(list); curationidx=collections.defaultdict(list); integratedidx=collections.defaultdict(list)
     for dirname,target,key in [('series_packets',packetidx,'candidate_characters'),('entries/curation',curationidx,'all_candidates')]:
         for path in (ROOT/'data'/dirname).glob('*.json'):
@@ -223,7 +280,7 @@ def main():
         for gid,existing in series.items():
             intersection=chars & existing
             if intersection:
-                candidates.append({'gsc_id':gid,'shared':sorted(intersection),'xiao_only_observed':sorted(chars-existing),'dictionary_only_observed':sorted(existing-chars),'xiao_overlap':len(intersection)/len(chars) if chars else None,'dictionary_overlap':len(intersection)/len(existing) if existing else None,'classification':'exact_observed_membership' if chars==existing else 'partial_observed_membership','qualification':'Only parsed Xiao graphs and conservatively detected generated-book graphs; gaps may reflect coverage or parsing, not analytical disagreement.'})
+                candidates.append({'gsc_id':gid,'shared':sorted(intersection),'xiao_only_observed':sorted(chars-existing),'dictionary_only_observed':sorted(existing-chars),'xiao_overlap':len(intersection)/len(chars) if chars else None,'dictionary_overlap':len(intersection)/len(existing) if existing else None,'classification':'exact_observed_membership' if chars==existing else 'partial_observed_membership','head_shared':head in intersection,'assignment_status':'unverified_overlap_only','qualification':'Shared members do not establish assignment of any other graph. Gaps may reflect coverage or parsing, not analytical disagreement.'})
         grouped.append({'head':head,'domain':domain,'record_rows':[r['row'] for r in rows], 'members':sorted(chars),'quarantined_rows':[r['row'] for r in rows if r['characters_parsed']['status']=='awaiting manuscript'], 'secondary_components':sorted({str(r['fields']['secondary']['value']) for r in rows if r['fields']['secondary']['value'] is not None}), 'dictionary_candidates':candidates, 'status':STATUS})
     reverse=collections.Counter(c['gsc_id'] for g in grouped for c in g['dictionary_candidates'])
     for g in grouped:
@@ -239,7 +296,7 @@ def main():
     report={'source_sha256':export['sha256'],'mc_validation':{'method':'deterministic every-fifth-row holdout; identical forms can occur in both partitions', 'outcomes':dict(validation)},'audit':audit,'occurrences':len(occurrences),'unique_graphs':len({o['graph'] for o in occurrences}),'graph_coverage':{k:sum(o['graph_coverage'][k] for o in occurrences) for k in ('mand2mc','shengfu','baxter_sagart','hand_authored','canonical_generated')},'reading_status':dict(collections.Counter(o['mand2mc_reading_status'] for o in occurrences)), 'mc_conversion':dict(collections.Counter(r['mc_conversion']['status'] for r in records)), 'series_count':len(grouped),'series_unmatched':sum(g['relationship_flags']['unmatched'] for g in grouped),'dossiers_cross_referenced':len(dossierlinks),'limitations':['Rows with ambiguous graph notation are quarantined in full.', 'Series group identity is provisional: literal head and literal domain.', 'Absence in an observed subset is not evidence of contradiction.', 'Exact-string empirical MC mapping is not a full rule-based Hill 2023 conversion.', 'Hand-authored reading associations are provisional; complex TeX may not be parsed.']}
     questions=[{'id':'Q01','question':'What do the graph-list symbols, brackets and ideographic descriptions mean?', 'rows':[r['row'] for r in records if r['characters_parsed']['status']=='awaiting manuscript'],'status':'awaiting manuscript'}, {'id':'Q02','question':'How should numbered heads, secondary components and multiline domains define series boundaries?', 'status':'awaiting manuscript'}, {'id':'Q03','question':'What are the definitions and evidential implications of every classification?', 'status':'awaiting manuscript'}, {'id':'Q04','question':'How should the initial and rhyme analyses and reference OC form be interpreted?', 'status':'awaiting manuscript'}, {'id':'Q05','question':'What causes disagreements and missing head or secondary-component values between worksheets?', 'discrepancies':audit['discrepancies'], 'status':'awaiting manuscript'}, {'id':'Q06','question':'Which corrected fanqie are editorial corrections and what evidence supports them?', 'rows':[r['row'] for r in records if r['fields']['corrected_fanqie']['value']], 'status':'awaiting manuscript'}]
     manifest={k:export[k] for k in ('source','sha256','author','version_date','provenance','status')}
-    for name,obj in [('source_manifest.json',manifest),('manuscript_questions.json',questions),('import_audit.json',audit),('records.json',records),('character_readings.json',occurrences),('series_crosswalk.json',grouped),('migration_dossier_crosswalk.json',dossierlinks),('pilot_dossiers.json',pilots),('coverage_report.json',report)]: write_json(output/name,obj)
+    for name,obj in [('source_manifest.json',manifest),('manuscript_questions.json',questions),('import_audit.json',audit),('records.json',records),('character_readings.json',occurrences),('series_crosswalk.json',grouped),('migration_dossier_crosswalk.json',dossierlinks),('pilot_dossiers.json',pilots),('coverage_report.json',report),('coverage_gaps.json',coverage_gaps(occurrences,grouped))]: write_json(output/name,obj)
     lines=['# Xiao 2026: private preliminary editorial report', '', 'Unpublished working evidence; do not distribute or promote automatically.', '', '## Import', '', f"- Substantive linked rows: {audit['linked_records']}; unique source rows: {audit['unique_linked_source_rows']}.", f"- Head-only rows: {len(audit['head_only_rows'])}; unresolved links: {len(audit['unresolved_links'])}.", f"- Differences by type: {json.dumps(audit['discrepancy_kinds'], ensure_ascii=False)}.", f"- Graph-list parsing statuses: {json.dumps(audit['graph_list_status'], ensure_ascii=False)}.", '', '## Coverage and comparison', '', f"- Parsed occurrences: {len(occurrences)}; distinct observed graphs: {report['unique_graphs']}.", f"- Occurrence-level graph coverage: {json.dumps(report['graph_coverage'], ensure_ascii=False)}.", f"- Mand2MC reading statuses: {json.dumps(report['reading_status'], ensure_ascii=False)}.", f"- MC conversion: {json.dumps(report['mc_conversion'], ensure_ascii=False)}; held-out validation: {json.dumps(dict(validation), ensure_ascii=False)}.", f"- Provisional head/domain groups: {len(grouped)}; unmatched against observed generated-book members: {report['series_unmatched']}.", f"- Existing migration dossiers cross-referenced: {len(dossierlinks)}.", '', 'Counts exclude quarantined graph constructions and may reflect incomplete parsing or source coverage. Nonmatching readings need investigation and are not automatically contradictions.', '', '## Editorial priorities', '', '1. Resolve the notation and head/domain definitions with the explanatory manuscript.', '2. Review exact source records in pilot_dossiers.json against each existing series hierarchy, beginning with 古, 庚/康/唐, 虍 and 可.', '3. Check ambiguous or unsupported MC forms and the original and corrected fanqie before asserting reading matches.', '4. Review the existing migration dossiers and distinguish gaps in coverage from analytical mergers, splits or reassignments.', '5. Validate an independently sourced, reading-specific Guangyun gloss link before enrichment.', '', 'These are evidence bundles, not completed editorial decisions. Consult coverage_report.json, import_audit.json and manuscript_questions.json for identifiers and qualifications.', '']
     report_path=output/'editorial_report.md'
     report_path.write_text('\n'.join(lines),encoding='utf-8'); report_path.chmod(0o600)
