@@ -19,7 +19,7 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         self.assertEqual(integrated["curated_entry"], curated)
         additions = {item["character"]: item for item in curated["proposed_additions"]}
         book = (ROOT / "build/book.tex").read_text(encoding="utf-8")
-        for graph in ("詁", "估"):
+        for graph in ("詁", "估", "牯", "鈷"):
             self.assertEqual(additions[graph]["editorial_decision"]["status"], "independently-verified-and-incorporated")
             self.assertIn(additions[graph]["render_latex"], book)
 

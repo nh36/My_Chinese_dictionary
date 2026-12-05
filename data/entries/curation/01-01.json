@@ -901,11 +901,11 @@
     {
       "character": "詁",
       "in_tex": false,
-      "render_latex": "詁\n\\textit{kuX};",
+      "render_latex": "詁\n{\\large{\\textsuperscript{dic·}ka}},\n\\textit{kuX};",
       "editorial_decision": {
         "id": "gsc-01-01-詁",
         "status": "independently-verified-and-incorporated",
-        "justification": "古 is the phonetic component; 公戶切 places the reading in the same Middle Chinese category as 古. The entry leaves the abstract root and semantic-component notation unspecified.",
+        "justification": "古 is the phonetic component; 公戶切 places the reading in the same Middle Chinese category as 古. The entry uses the existing 古 root and established semantic-component notation.",
         "sources": [
           {
             "title": "Shuowen jiezi, 言部, 詁",
@@ -917,17 +917,35 @@
             "url": "https://ytenx.org/kyonh/sieux/1380/",
             "evidence": "公戶切; 詁 in the 古 small rhyme"
           }
-        ]
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Character absent from canonical book; 古 head and ka notation already established.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "dic",
+        "position": "prefix-dot",
+        "semantic_component": "言",
+        "source": "existing_dictionary_semantic_inventory_and_independent_graphic_analysis"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{dic·}ka}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun",
+        "display_forms": [
+          "kuX"
+        ],
+        "needs_investigation": false
       }
     },
     {
       "character": "估",
       "in_tex": false,
-      "render_latex": "估\n\\textit{kuX};",
+      "render_latex": "估\n{\\large{\\textsuperscript{hom·}ka}},\n\\textit{kuX};",
       "editorial_decision": {
         "id": "gsc-01-01-估",
         "status": "independently-verified-and-incorporated",
-        "justification": "古 is the phonetic component; 公戶切 places the reading in the same Middle Chinese category as 古. The entry leaves the abstract root and semantic-component notation unspecified.",
+        "justification": "古 is the phonetic component; 公戶切 places the reading in the same Middle Chinese category as 古. The entry uses the existing 古 root and established semantic-component notation.",
         "sources": [
           {
             "title": "Chinese University of Hong Kong, Chinese Multi-function Character Database, 估",
@@ -939,7 +957,105 @@
             "url": "https://ytenx.org/kyonh/sieux/1380/",
             "evidence": "公戶切; 估 in the 古 small rhyme"
           }
-        ]
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Character absent from canonical book; 古 head and ka notation already established.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "hom",
+        "position": "prefix-dot",
+        "semantic_component": "人",
+        "source": "existing_dictionary_semantic_inventory_and_independent_graphic_analysis"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{hom·}ka}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun",
+        "display_forms": [
+          "kuX"
+        ],
+        "needs_investigation": false
+      }
+    },
+    {
+      "character": "牯",
+      "in_tex": false,
+      "render_latex": "牯\n{\\large{\\textsuperscript{bos·}ka}},\n\\textit{kuX};",
+      "editorial_decision": {
+        "id": "gsc-01-01-牯",
+        "status": "independently-verified-and-incorporated",
+        "justification": "古 is the phonetic component; 公戶切 places the reading in the same Middle Chinese category as 古. The entry uses the existing 古 root and established semantic-component notation.",
+        "sources": [
+          {
+            "title": "Ministry of Education Dictionary of Chinese Character Variants, 古",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?educode=A00482",
+            "evidence": "牯 listed among graphs containing 古 as component"
+          },
+          {
+            "title": "Guangyun, 上聲 姥, 古小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1380/",
+            "evidence": "公戶切; 牯: 牯牛"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Character absent from canonical book; 古 head and ka notation already established.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "bos",
+        "position": "prefix-dot",
+        "semantic_component": "牛",
+        "source": "existing_dictionary_semantic_inventory_and_independent_graphic_analysis"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{bos·}ka}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun",
+        "display_forms": [
+          "kuX"
+        ],
+        "needs_investigation": false
+      }
+    },
+    {
+      "character": "鈷",
+      "in_tex": false,
+      "render_latex": "鈷\n{\\large{\\textsuperscript{met·}ka}},\n\\textit{kuX};",
+      "editorial_decision": {
+        "id": "gsc-01-01-鈷",
+        "status": "independently-verified-and-incorporated",
+        "justification": "古 is the phonetic component; 公戶切 places the reading in the same Middle Chinese category as 古. The entry uses the existing 古 root and established semantic-component notation.",
+        "sources": [
+          {
+            "title": "Ministry of Education Dictionary of Chinese Character Variants, 古",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?educode=A00482",
+            "evidence": "鈷 listed among graphs containing 古 as component"
+          },
+          {
+            "title": "Guangyun, 上聲 姥, 古小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1380/",
+            "evidence": "公戶切; 鈷: 鈷䥈"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Character absent from canonical book; 古 head and ka notation already established.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "met",
+        "position": "prefix-dot",
+        "semantic_component": "金",
+        "source": "existing_dictionary_semantic_inventory_and_independent_graphic_analysis"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{met·}ka}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun",
+        "display_forms": [
+          "kuX"
+        ],
+        "needs_investigation": false
       }
     }
   ],

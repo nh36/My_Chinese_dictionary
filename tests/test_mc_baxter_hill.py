@@ -6,9 +6,25 @@ from mc_baxter_hill import convert
 
 
 import unittest
+import subprocess
+import tempfile
 
 
 class BaxterHillTest(unittest.TestCase):
+    def test_preserved_earlier_converter_and_decisions(self):
+        fixtures = Path(__file__).parent / 'fixtures' / 'hill_mc_20261102'
+        with tempfile.TemporaryDirectory() as temporary:
+            directory = Path(temporary)
+            for name in ('hill_mc.py', 'test_hill_article.py'):
+                (directory / name).write_bytes((fixtures / (name + '.txt')).read_bytes())
+            result = subprocess.run(
+                [sys.executable, str(directory / 'test_hill_article.py')],
+                cwd=directory, text=True, capture_output=True, check=False,
+            )
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertIn('59/59 article examples reproduced', result.stdout)
+            self.assertIn('71/71 total checks pass', result.stdout)
+
     def test_published_examples(self):
         for source, target in {'kjwanH':'kiwanH','dzyeX':'jieX','tsyin':'cin','pje':'pie','pjie':'pyie','ljiw':'lyiw','kjiw':'kyiw','gjwieng':'gyiweṅ','ngjon':'ṅiən','tsyhae':'chiae','kuwng':'kuwṅ',"'a":"・a"}.items():
             assert convert(source)['nwh'] == target
