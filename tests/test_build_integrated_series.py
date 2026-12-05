@@ -62,6 +62,20 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
                 (directory / f"{ident}.json").write_text(json.dumps({"id": ident}))
             self.assertEqual([r["id"] for r in build_book.load_integrated_records(directory)], ["01-01"])
 
+    def test_only_explicitly_approved_curation_replaces_snapshot(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            record = {"id": "01-01", "render_mode": "generated_missing_series", "curated_entry": {"root": "old"}}
+            path = directory / "01-01.json"
+            entry = {"id": "01-01", "root": "new"}
+            path.write_text(json.dumps(entry))
+            build_book.apply_approved_curation([record], directory)
+            self.assertEqual(record["curated_entry"]["root"], "old")
+            entry["canonical_editorial_approval"] = {"status": "approved"}
+            path.write_text(json.dumps(entry))
+            build_book.apply_approved_curation([record], directory)
+            self.assertEqual(record["curated_entry"]["root"], "new")
+
     def test_curated_gu_additions_reach_the_integrated_book(self) -> None:
         curated = json.loads((ROOT / "data/entries/curation/01-01.json").read_text(encoding="utf-8"))
         integrated = json.loads((ROOT / "data/entries/integrated_series/01-01.json").read_text(encoding="utf-8"))

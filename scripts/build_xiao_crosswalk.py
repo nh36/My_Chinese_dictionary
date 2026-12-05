@@ -175,6 +175,8 @@ def integrated_entries(path):
     import build_book
     import render_curated_series as renderer
     records = build_book.load_integrated_records(path)
+    if Path(path).resolve() == (ROOT / build_book.DEFAULT_INTEGRATED_SERIES_DIR).resolve():
+        build_book.apply_approved_curation(records, ROOT / "data/entries/curation")
     curated = [r['curated_entry'] for r in records
                if isinstance(r.get('curated_entry'), dict) and r['curated_entry'].get('id')]
     by_id = {e['id']: e for e in curated}

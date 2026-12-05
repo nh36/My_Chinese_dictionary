@@ -127,6 +127,25 @@ def load_integrated_records(path: Path) -> list[dict[str, Any]]:
     return records
 
 
+def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -> None:
+    """Use explicitly approved curation while snapshot reconciliation is incomplete.
+
+    Unmarked curation is not presumed to supersede the accepted book. The
+    original integrated snapshots remain intact and usable for comparison.
+    """
+    for record in records:
+        path = curation_dir / (str(record['id']) + '.json')
+        if not path.is_file():
+            continue
+        entry = json.loads(path.read_text(encoding='utf-8'))
+        approval = entry.get('canonical_editorial_approval') or {}
+        if approval.get('status') != 'approved':
+            continue
+        if entry.get('id') != record['id'] or record.get('render_mode') != 'generated_missing_series':
+            raise ValueError(f'Approved curation cannot be applied safely: {path}')
+        record['curated_entry'] = entry
+
+
 def group_records_by_rhyme_section(records: list[dict[str, Any]]) -> list[tuple[int, list[dict[str, Any]]]]:
     grouped: dict[int, list[dict[str, Any]]] = defaultdict(list)
     for record in records:
@@ -500,6 +519,9 @@ def main() -> int:
     if not records:
         print(f"ERROR: No integrated records found in {integrated_series_dir}", file=sys.stderr)
         return 1
+
+    if integrated_series_dir == resolve_repo_path(repo_root, DEFAULT_INTEGRATED_SERIES_DIR):
+        apply_approved_curation(records, repo_root / 'data/entries/curation')
 
     semantic_data = render_curated_series.load_semantic_items(semantic_json_path)
     rendered_manifest: list[dict[str, Any]] = []

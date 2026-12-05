@@ -914,7 +914,7 @@ class PilotRegressionTests(unittest.TestCase):
         resolved = entry.get("resolved_series_root") or {}
         expected_display_root = resolved.get("display_root") or ""
 
-        rendered = (ROOT / "build/generated_curated_series_sample.tex").read_text(encoding="utf-8")
+        rendered = (ROOT / "build/book.tex").read_text(encoding="utf-8")
         block = self.extract_entry_block(rendered, "14-14")
         self.assertNotIn(r"{\large{me₂}},", block)
         self.assertNotIn(r"\textsuperscript{dic·}me₂", block)
