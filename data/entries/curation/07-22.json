@@ -818,14 +818,144 @@
     "display_root": "rey",
     "numbering_source": "document_order_occurrence"
   },
-  "canonical_editorial_approval": {
-    "status": "approved",
-    "source": "Authorial instructions, 2026-12-05",
-    "purpose": "Adopt the specified phonetic-series value in the canonical book."
-  },
   "published_series_note": {
     "text": "The provisional rey preserves Pang's lateral-final distinction; Schuessler's open-e analysis is a different reconstruction. The separate Middle Chinese reading of 蠡 must be considered separately.",
     "status": "published",
     "provenance": "Canonical dictionary commentary approved in e275aef; transferred from renderer."
-  }
+  },
+  "canonical_scoped_decisions": [
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "series_root"
+      },
+      "fields": {
+        "root": {
+          "before": "re",
+          "after": "rey"
+        },
+        "base_root": {
+          "before": "re",
+          "after": "rey"
+        },
+        "display_root": {
+          "before": "re₂",
+          "after": "rey"
+        },
+        "ordinal": {
+          "before": 2,
+          "after": 1
+        },
+        "division_class": {
+          "before": "mixed",
+          "after": null
+        },
+        "division_note": {
+          "before": "the extracted forms point to both type a and type b",
+          "after": null
+        },
+        "mark_required": {
+          "before": false,
+          "after": null
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 0,
+        "character": "蠡"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{re₂}},",
+          "after": "{\\large{rey}},"
+        },
+        "render_latex": {
+          "before": "蠡\t%li3 / luo3\n{\\large{re₂}},\n\\textit{leyX};\t%1241o\n\\textit{lwaX};",
+          "after": "蠡\t%li3 / luo3\n{\\large{rey}},\n\\textit{leyX};\t%1241o\n\\textit{lwaX};"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 1,
+        "character": "劙"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{re₂\\textsuperscript{·cult}}},",
+          "after": "{\\large{rey\\textsuperscript{·cult}}},"
+        },
+        "render_latex": {
+          "before": "劙\t%li2\n{\\large{re₂\\textsuperscript{·cult}}},\n\\textit{leyH};\t%1241p\n\\textit{leyX};",
+          "after": "劙\t%li2\n{\\large{rey\\textsuperscript{·cult}}},\n\\textit{leyH};\t%1241p\n\\textit{leyX};"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 2,
+        "character": "攭"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{man·}re₂}},",
+          "after": "{\\large{\\textsuperscript{man·}rey}},"
+        },
+        "render_latex": {
+          "before": "攭\t%li4 / li3 / li2\n{\\large{\\textsuperscript{man·}re₂}},\n\\textit{leyH};\t%1241q\n\\textit{leyX};\n\\textit{lie};",
+          "after": "攭\t%li4 / li3 / li2\n{\\large{\\textsuperscript{man·}rey}},\n\\textit{leyH};\t%1241q\n\\textit{leyX};\n\\textit{lie};"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate_node_root",
+        "candidate_index": 0,
+        "character": "蠡"
+      },
+      "fields": {
+        "root": {
+          "before": "re",
+          "after": "rey"
+        },
+        "display_root": {
+          "before": "re",
+          "after": "rey"
+        }
+      }
+    }
+  ]
 }

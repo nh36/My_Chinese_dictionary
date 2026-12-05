@@ -62,19 +62,23 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
                 (directory / f"{ident}.json").write_text(json.dumps({"id": ident}))
             self.assertEqual([r["id"] for r in build_book.load_integrated_records(directory)], ["01-01"])
 
-    def test_only_explicitly_approved_curation_replaces_snapshot(self) -> None:
+    def test_scoped_decision_preserves_unapproved_fields(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             directory = Path(tmp)
-            record = {"id": "01-01", "render_mode": "generated_missing_series", "curated_entry": {"root": "old"}}
+            record = {"id": "01-01", "render_mode": "generated_missing_series", "curated_entry": {"resolved_series_root": {"root": "old", "evidence": "original"}}}
             path = directory / "01-01.json"
             entry = {"id": "01-01", "root": "new"}
             path.write_text(json.dumps(entry))
             build_book.apply_approved_curation([record], directory)
-            self.assertEqual(record["curated_entry"]["root"], "old")
-            entry["canonical_editorial_approval"] = {"status": "approved"}
+            self.assertEqual(record["curated_entry"]["resolved_series_root"]["root"], "old")
+            entry["canonical_scoped_decisions"] = [{"status": "approved", "target": {"kind": "series_root"}, "fields": {"root": {"before": "old", "after": "new"}}}]
             path.write_text(json.dumps(entry))
             build_book.apply_approved_curation([record], directory)
-            self.assertEqual(record["curated_entry"]["root"], "new")
+            self.assertEqual(record["curated_entry"]["resolved_series_root"], {"root": "new", "evidence": "original"})
+            build_book.apply_approved_curation([record], directory)
+            record["curated_entry"]["resolved_series_root"]["root"] = "unexpected"
+            with self.assertRaises(ValueError):
+                build_book.apply_approved_curation([record], directory)
 
     def test_scoped_reading_decision_preserves_unrelated_snapshot_fields(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

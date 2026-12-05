@@ -2059,14 +2059,209 @@
     "display_root": "ɡuy",
     "numbering_source": "document_order_occurrence"
   },
-  "canonical_editorial_approval": {
-    "status": "approved",
-    "source": "Authorial instructions, 2026-12-05",
-    "purpose": "Adopt the specified phonetic-series value in the canonical book."
-  },
   "published_series_note": {
     "text": "The provisional value ɡuy retains Pang's lateral-final distinction. An alternative analysis has a labialized dorsal with open e \\parencite[122]{schuessler-2009}; the initial also remains open to review.",
     "status": "published",
     "provenance": "Canonical dictionary commentary approved in e275aef; transferred from renderer."
-  }
+  },
+  "canonical_scoped_decisions": [
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "series_root"
+      },
+      "fields": {
+        "root": {
+          "before": "ɡu",
+          "after": "ɡuy"
+        },
+        "base_root": {
+          "before": "ɡu",
+          "after": "ɡuy"
+        },
+        "display_root": {
+          "before": "ɡu",
+          "after": "ɡuy"
+        },
+        "division_class": {
+          "before": "mixed",
+          "after": null
+        },
+        "division_note": {
+          "before": "the extracted forms point to both type a and type b",
+          "after": null
+        },
+        "mark_required": {
+          "before": false,
+          "after": null
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 0,
+        "character": "巂"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{ɡu}},",
+          "after": "{\\large{ɡuy}},"
+        },
+        "render_latex": {
+          "before": "巂\t%gui1\n{\\large{ɡu}},\n\\textit{ḫwey};\t%0880a",
+          "after": "巂\t%gui1\n{\\large{ɡuy}},\n\\textit{ḫwey};\t%0880a"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 1,
+        "character": "𢥘"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{cor·}ɡu}},",
+          "after": "{\\large{\\textsuperscript{cor·}ɡuy}},"
+        },
+        "render_latex": {
+          "before": "𢥘\t%xie2\n{\\large{\\textsuperscript{cor·}ɡu}},\n\\textit{ḫwey};\t%0880b",
+          "after": "𢥘\t%xie2\n{\\large{\\textsuperscript{cor·}ɡuy}},\n\\textit{ḫwey};\t%0880b"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 2,
+        "character": "攜"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{man·}ɡu}},",
+          "after": "{\\large{\\textsuperscript{man·}ɡuy}},"
+        },
+        "render_latex": {
+          "before": "攜\t%xie2\n{\\large{\\textsuperscript{man·}ɡu}},\n\\textit{ḫwey};\t%0880c",
+          "after": "攜\t%xie2\n{\\large{\\textsuperscript{man·}ɡuy}},\n\\textit{ḫwey};\t%0880c"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 3,
+        "character": "蠵"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{serp·}ɡu}},",
+          "after": "{\\large{\\textsuperscript{serp·}ɡuy}},"
+        },
+        "render_latex": {
+          "before": "蠵\t%xi1\n{\\large{\\textsuperscript{serp·}ɡu}},\n\\textit{ḫwey};\t%0880d",
+          "after": "蠵\t%xi1\n{\\large{\\textsuperscript{serp·}ɡuy}},\n\\textit{ḫwey};\t%0880d"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 4,
+        "character": "觿"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{corn·}ɡu}},",
+          "after": "{\\large{\\textsuperscript{corn·}ɡuy}},"
+        },
+        "render_latex": {
+          "before": "觿\t%xi1\n{\\large{\\textsuperscript{corn·}ɡu}},\n\\textit{ḫwey};\t%0880e\n\\textit{hiwie};",
+          "after": "觿\t%xi1\n{\\large{\\textsuperscript{corn·}ɡuy}},\n\\textit{ḫwey};\t%0880e\n\\textit{hiwie};"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 5,
+        "character": "鑴"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{met·}ɡu}},",
+          "after": "{\\large{\\textsuperscript{met·}ɡuy}},"
+        },
+        "render_latex": {
+          "before": "鑴\t%xi1 / hui1\n{\\large{\\textsuperscript{met·}ɡu}},\n\\textit{hwey};\t%0880f\n\\textit{hiwie};",
+          "after": "鑴\t%xi1 / hui1\n{\\large{\\textsuperscript{met·}ɡuy}},\n\\textit{hwey};\t%0880f\n\\textit{hiwie};"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate_node_root",
+        "candidate_index": 0,
+        "character": "巂"
+      },
+      "fields": {
+        "root": {
+          "before": "ɡu",
+          "after": "ɡuy"
+        },
+        "display_root": {
+          "before": "ɡu",
+          "after": "ɡuy"
+        }
+      }
+    }
+  ]
 }

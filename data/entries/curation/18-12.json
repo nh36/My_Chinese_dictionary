@@ -336,9 +336,58 @@
     "display_root": "nay",
     "numbering_source": "document_order_occurrence"
   },
-  "canonical_editorial_approval": {
-    "status": "approved",
-    "source": "Authorial instructions, 2026-12-05",
-    "purpose": "Adopt the specified phonetic-series value in the canonical book."
-  }
+  "canonical_scoped_decisions": [
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "series_root"
+      },
+      "fields": {
+        "root": {
+          "before": "na",
+          "after": "nay"
+        },
+        "base_root": {
+          "before": "na",
+          "after": "nay"
+        },
+        "display_root": {
+          "before": "na₃",
+          "after": "nay"
+        },
+        "ordinal": {
+          "before": 3,
+          "after": 1
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 0,
+        "character": "那"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{na₃\\textsuperscript{·urb}}},",
+          "after": "{\\large{nay\\textsuperscript{·urb}}},"
+        },
+        "render_latex": {
+          "before": "那\t%nuo2\n{\\large{na₃\\textsuperscript{·urb}}},\n\\textit{na};\t%0350a",
+          "after": "那\t%nuo2\n{\\large{nay\\textsuperscript{·urb}}},\n\\textit{na};\t%0350a"
+        }
+      }
+    }
+  ]
 }

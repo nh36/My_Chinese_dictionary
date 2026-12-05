@@ -138,16 +138,34 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
         if not path.is_file():
             continue
         entry = json.loads(path.read_text(encoding='utf-8'))
-        approval = entry.get('canonical_editorial_approval') or {}
         if entry.get('id') != record['id']:
             raise ValueError(f'Curation identifier mismatch: {path}')
-        if approval.get('status') == 'approved' and record.get('render_mode') != 'generated_missing_series':
-            raise ValueError(f'Approved curation cannot be applied safely: {path}')
-        if approval.get('status') == 'approved':
-            record['curated_entry'] = entry
+        if entry.get('canonical_editorial_approval'):
+            raise ValueError(f'Whole-record approval requires migration to scoped decisions: {path}')
         effective = record.get('curated_entry')
         if not effective:
             continue
+        for decision in entry.get('canonical_scoped_decisions', []):
+            if decision.get('status') != 'approved':
+                continue
+            target = decision['target']
+            if target['kind'] == 'series_root':
+                obj = effective['resolved_series_root']
+            elif target['kind'] in ('candidate', 'candidate_node_root'):
+                candidates = effective['proposed_additions']
+                index = target['candidate_index']
+                if index >= len(candidates) or candidates[index].get('character') != target['character']:
+                    raise ValueError(f'Scoped decision target changed: {path}')
+                obj = candidates[index]
+                if target['kind'] == 'candidate_node_root':
+                    obj = obj['resolved_node_root']
+            else:
+                raise ValueError(f'Unsupported scoped decision target: {path}')
+            for field, change in decision['fields'].items():
+                current = obj.get(field)
+                if current != change['before'] and current != change['after']:
+                    raise ValueError(f'Scoped decision field changed: {path}: {field}')
+                obj[field] = change['after']
         note = entry.get('published_series_note')
         if note and note.get('status') == 'published':
             effective['published_series_note'] = note
@@ -572,6 +590,13 @@ def main() -> int:
 
     if integrated_series_dir == resolve_repo_path(repo_root, DEFAULT_INTEGRATED_SERIES_DIR):
         apply_approved_curation(records, repo_root / 'data/entries/curation')
+        # Number the same effective records that will be rendered. Imported
+        # here to avoid a module cycle: the numbering module shares our plan.
+        import number_phonetic_transcriptions
+        entries = [record['curated_entry'] for record in records if record.get('curated_entry')]
+        number_phonetic_transcriptions.apply_numbering(
+            entries, records, preserve_candidate_rendering=True
+        )
 
     semantic_data = render_curated_series.load_semantic_items(semantic_json_path)
     rendered_manifest: list[dict[str, Any]] = []

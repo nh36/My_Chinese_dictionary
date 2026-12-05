@@ -2005,9 +2005,204 @@
     "display_root": "niy",
     "numbering_source": "document_order_occurrence"
   },
-  "canonical_editorial_approval": {
-    "status": "approved",
-    "source": "Authorial instructions, 2026-12-05",
-    "purpose": "Adopt the specified phonetic-series value in the canonical book."
-  }
+  "canonical_scoped_decisions": [
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "series_root"
+      },
+      "fields": {
+        "root": {
+          "before": "ni",
+          "after": "niy"
+        },
+        "base_root": {
+          "before": "ni",
+          "after": "niy"
+        },
+        "display_root": {
+          "before": "ni",
+          "after": "niy"
+        },
+        "division_class": {
+          "before": "mixed",
+          "after": null
+        },
+        "division_note": {
+          "before": "the extracted forms point to both type a and type b",
+          "after": null
+        },
+        "mark_required": {
+          "before": false,
+          "after": null
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 0,
+        "character": "尼"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{ni}},",
+          "after": "{\\large{niy}},"
+        },
+        "render_latex": {
+          "before": "尼\t%ni2 / ní\n{\\large{ni}},\n\\textit{neyH};\t%0563a\n\\textit{ṇiy};",
+          "after": "尼\t%ni2 / ní\n{\\large{niy}},\n\\textit{neyH};\t%0563a\n\\textit{ṇiy};"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 1,
+        "character": "怩"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{cor·}ni}},",
+          "after": "{\\large{\\textsuperscript{cor·}niy}},"
+        },
+        "render_latex": {
+          "before": "怩\t%ni2 / ní\n{\\large{\\textsuperscript{cor·}ni}},\n\\textit{ṇiy};\t%0563b",
+          "after": "怩\t%ni2 / ní\n{\\large{\\textsuperscript{cor·}niy}},\n\\textit{ṇiy};\t%0563b"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 2,
+        "character": "柅"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{arb·}ni}},",
+          "after": "{\\large{\\textsuperscript{arb·}niy}},"
+        },
+        "render_latex": {
+          "before": "柅\t%ni3 / nǐ\n{\\large{\\textsuperscript{arb·}ni}},\n\\textit{ṇiyH};\t%0563c\n\\textit{ṇiyX};",
+          "after": "柅\t%ni3 / nǐ\n{\\large{\\textsuperscript{arb·}niy}},\n\\textit{ṇiyH};\t%0563c\n\\textit{ṇiyX};"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 3,
+        "character": "泥"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{aq·}ni}},",
+          "after": "{\\large{\\textsuperscript{aq·}niy}},"
+        },
+        "render_latex": {
+          "before": "泥\t%ni2 / ní\n{\\large{\\textsuperscript{aq·}ni}},\n\\textit{ney};\t%0563d",
+          "after": "泥\t%ni2 / ní\n{\\large{\\textsuperscript{aq·}niy}},\n\\textit{ney};\t%0563d"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 4,
+        "character": "旎"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{quadr·}ni}},",
+          "after": "{\\large{\\textsuperscript{quadr·}niy}},"
+        },
+        "render_latex": {
+          "before": "旎\t%ni3\n{\\large{\\textsuperscript{quadr·}ni}},\n\\textit{ṇieX};\t%0563e",
+          "after": "旎\t%ni3\n{\\large{\\textsuperscript{quadr·}niy}},\n\\textit{ṇieX};\t%0563e"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 5,
+        "character": "昵"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{sol·}ni}},",
+          "after": "{\\large{\\textsuperscript{sol·}niy}},"
+        },
+        "render_latex": {
+          "before": "昵\t%ni4 / nì\n{\\large{\\textsuperscript{sol·}ni}},\n\\textit{ṇit};\t%0563f",
+          "after": "昵\t%ni4 / nì\n{\\large{\\textsuperscript{sol·}niy}},\n\\textit{ṇit};\t%0563f"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate_node_root",
+        "candidate_index": 0,
+        "character": "尼"
+      },
+      "fields": {
+        "root": {
+          "before": "ni",
+          "after": "niy"
+        },
+        "display_root": {
+          "before": "ni",
+          "after": "niy"
+        }
+      }
+    }
+  ]
 }

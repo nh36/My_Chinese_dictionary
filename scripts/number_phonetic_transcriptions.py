@@ -235,9 +235,7 @@ def build_source_document_plan(
 ) -> list[dict[str, Any]]:
     """Reconstruct active render modes without reading integrated snapshots.
 
-    Additional hand blocks are retained for inspection. Their effect on
-    document-wide numbering remains to be reconciled with the accepted book;
-    the existing traversal preserves the previous numbering treatment.
+    Additional hand blocks are included in their actual rendering order.
     """
     names = json.loads(manifest_path.read_text(encoding="utf-8"))["records"]
     if len(names) != len(set(names)) or any(not re.fullmatch(r"\d{2}-\d{2}", name) for name in names):
@@ -270,6 +268,8 @@ def iter_integrated_document_root_occurrences(
 
     for record in ordered_records:
         entry_id = record.get("id")
+        for block in record.get("additional_hand_entries", []):
+            occurrences.extend(baseline_root_occurrences({"id": entry_id, "tex_entry": block}))
         current_entry = entry_by_id.get(entry_id) if entry_id else None
         render_mode = record.get("render_mode")
         preferred_hand_entry = record.get("preferred_hand_entry")
@@ -309,6 +309,7 @@ def iter_integrated_document_root_occurrences(
 def apply_numbering(
     entries: list[dict[str, Any]],
     integrated_records: list[dict[str, Any]] | None = None,
+    *, preserve_candidate_rendering: bool = False,
 ) -> dict[str, Any]:
     counters: dict[str, int] = {}
     mutable_count = 0
@@ -317,11 +318,30 @@ def apply_numbering(
     report_rows: list[dict[str, Any]] = []
     order_source = "curation_order"
 
+    previous_parents = {}
+    if preserve_candidate_rendering:
+        for entry in entries:
+            candidates = entry.get('proposed_additions', [])
+            candidate_map = {candidate['character']: candidate for candidate in candidates}
+            for candidate in candidates:
+                previous_parents[id(candidate)] = build_semantic_evidence.resolve_parent_display_root_for_candidate(
+                    entry, candidate, candidate_map
+                )
+
     if integrated_records is not None:
         occurrences = iter_integrated_document_root_occurrences(entries, integrated_records)
         order_source = "integrated_render_order"
     else:
         occurrences = iter_document_root_occurrences(entries)
+
+    # Hand-authored labels are immutable, including labels appearing later in
+    # document order. Reserve them before allocating generated definitions.
+    reserved: dict[str, set[int]] = {}
+    for occurrence in occurrences:
+        if not occurrence['mutable']:
+            base, ordinal = split_root_ordinal(occurrence['current_root'])
+            if base:
+                reserved.setdefault(base, set()).add(ordinal)
 
     for occurrence in occurrences:
         base_root, existing_ordinal = split_root_ordinal(occurrence["current_root"])
@@ -330,6 +350,8 @@ def apply_numbering(
         next_count = counters.get(base_root, 0) + 1
         if occurrence["mutable"]:
             assigned_ordinal = next_count
+            while assigned_ordinal in reserved.get(base_root, set()):
+                assigned_ordinal += 1
             counters[base_root] = assigned_ordinal
             display_root = format_root_ordinal(base_root, assigned_ordinal)
             root_data = occurrence["root_data"]
@@ -367,6 +389,19 @@ def apply_numbering(
                 entry, candidate, candidate_map
             )
             if parent_display_root:
+                if preserve_candidate_rendering:
+                    previous = previous_parents.get(id(candidate))
+                    if previous and previous != parent_display_root:
+                        old = candidate.get('transliteration_latex') or ''
+                        pattern = re.escape(previous) + r'(?![₀₁₂₃₄₅₆₇₈₉])'
+                        new = re.sub(pattern, lambda _: parent_display_root, old)
+                        if old != new:
+                            candidate['transliteration_latex'] = new
+                            rendered = candidate.get('render_latex') or ''
+                            if old not in rendered:
+                                raise ValueError(f"Candidate rendering does not contain its transliteration: {entry['id']} {candidate['character']}")
+                            candidate['render_latex'] = rendered.replace(old, new, 1)
+                    continue
                 candidate["transliteration_latex"] = build_semantic_evidence.derive_transliteration_from_resolved_root(
                     parent_display_root, candidate
                 )

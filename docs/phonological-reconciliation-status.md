@@ -19,10 +19,11 @@ The existing book retains the specified baseline values for 03-18, 05-20,
 follow that their underlying curation disagreements have been reconciled.
 The additional 奭 reading śiek has since been incorporated alongside hik;
 its decision is scoped to the reading, with the original source forms retained.
-The requested 06-13 lyṅ/lym treatment, the five literal root-field discrepancies and document-wide
-numbering reconciliation still require implementation and verification.
-The existing twenty-record inventory is in
-`docs/curation-reconciliation-experiment.md`.
+The 06-13 entry now displays provisional lyṅ for the broad series and lym
+for 朕 and 栚, preserving the existing graphic hierarchy. Its published note
+records the competing onset and final analyses. The five literal root-field
+discrepancies are distinguished in the decision table below. The underlying
+twenty-record comparison is in `docs/curation-reconciliation-experiment.md`.
 
 Pang Wuyun, *Hanyu guyin shouce* 漢語古音手冊 (Shanghai: Zhongxi Shuju,
 2023), is described by the [UIBE library catalogue](https://opac.uibe.edu.cn/opac/book/7542b2fae7a2a403eb6e9b26815ca851).
@@ -36,8 +37,47 @@ describes arguments from phonetic series and comparative evidence, including
 Chinese dialects and transcriptions. It is a synopsis of the 2007 article,
 not the full article or a substitute for checking the handbook.
 
-The full deterministic build and the exact effect of root numbering remain
-unresolved. In particular, a successful ordinary rendering using accepted
-integrated snapshots does not demonstrate that a clean integrated refresh
-reproduces the canonical book. No complete source-to-book reproducibility
-claim is made here.
+The renderer now applies scoped decisions before numbering and includes restored
+hand-authored blocks when reserving their immutable labels. The resulting
+1,301-definition inventory has no duplicate label involving a generated
+definition. Thirteen duplicate labels occur entirely within hand-authored
+material; these require scholarly examination before their established labels
+are changed. Two independent renders from the accepted integrated snapshots
+produced identical TeX and manifests. This does not demonstrate that a clean
+integrated refresh reproduces the book. The snapshots remain necessary, and
+no complete source-to-book reproducibility claim is made here.
+
+## Disposition of the twenty literal root differences
+
+The accepted choices below follow the author's 5 December instructions. They
+are not claims that all competing reconstructions have been independently
+verified. Numbering is applied separately from the root value. Source evidence
+and contradictory proposals remain in the upstream and integrated records.
+
+| Series | Effective treatment | Disposition |
+| --- | --- | --- |
+| 03-18 向 | qaṅ | Retain uvular analysis; competing laṅ is not adopted automatically. |
+| 03-30 宕 | laṅ | Adopt lateral analysis. |
+| 05-20 奭 | qak | Retain uvular analysis and both printed readings. |
+| 06-13 灷／朕 | lyṅ; lym for 朕 and 栚 | Adopt provisional distinct phonetic values without a new graphic division. |
+| 06-21 冫 | pyṅ | Asterisk and whitespace are source formatting, not a root distinction. |
+| 07-09 巂 | ɡuy | Adopt provisionally; the onset and alternative open-e analysis remain open. |
+| 07-22 蠡 | rey | Adopt provisionally; retain alternative rhyme evidence. |
+| 07-23 荔 | rey | Adopt provisionally; retain alternative rhyme evidence. |
+| 07-31 弭 | mey | Adopt provisionally, with published note on competing analyses. |
+| 09-15 盈 | leṅ | Adopt provisionally; distinguish competing complex-onset analysis. |
+| 09-32 命 | meṅ | Asterisk and whitespace are source formatting, not a root distinction. |
+| 10-37 叜 | su | Asterisk and whitespace are source formatting, not a root distinction. |
+| 13-01 皐 | ku | The subscript is a numbering difference, not an underlying root difference. |
+| 13-14 憂 | qu | Retain provisionally; glottal and lateral alternatives remain evidence. |
+| 14-14 𧶠 | lok | Adopt for this phonetic; distinguish received 賣 and the lexical item ‘sell’. |
+| 17-08 樂 | rek | Retain provisionally; the potential *-ewk distinction remains under investigation. |
+| 18-12 那 | nay | Adopt. |
+| 21-11 辥 | ṅet | The subscript is a numbering difference, not an underlying root difference. |
+| 26-25 尼 | niy | Adopt under the provisional lateral-final policy. |
+| 28-15 畾／累 | ruy and roy | Preserve both values; individual subordinate placements need further study. |
+
+The five formatting cases are classified here; this does not assert that every
+legacy source field has been physically rewritten. The approved decisions are
+applied to accepted snapshots at rendering time. Migrating all accepted
+scholarly state into a single upstream source remains outstanding.

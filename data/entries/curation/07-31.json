@@ -697,14 +697,140 @@
     "display_root": "mey",
     "numbering_source": "document_order_occurrence"
   },
-  "canonical_editorial_approval": {
-    "status": "approved",
-    "source": "Authorial instructions, 2026-12-05",
-    "purpose": "Adopt the specified phonetic-series value in the canonical book."
-  },
   "published_series_note": {
     "text": "Schuessler's open-e reconstruction is discussed alongside Baxter's earlier *-ej analysis \\parencite[128]{schuessler-2009}; Baxter and Sagart discuss *-ej tentatively but reconstruct 麛 with open *e \\parencite[275]{baxter-sagart-2014}. Pang's lateral-final analysis provides another reason to retain the distinction provisionally as mey.",
     "status": "published",
     "provenance": "Canonical dictionary commentary approved in e275aef; transferred from renderer."
-  }
+  },
+  "canonical_scoped_decisions": [
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "series_root"
+      },
+      "fields": {
+        "root": {
+          "before": "me",
+          "after": "mey"
+        },
+        "base_root": {
+          "before": "me",
+          "after": "mey"
+        },
+        "display_root": {
+          "before": "me",
+          "after": "mey"
+        },
+        "division_class": {
+          "before": "mixed",
+          "after": null
+        },
+        "division_note": {
+          "before": "the extracted forms point to both type a and type b",
+          "after": null
+        },
+        "mark_required": {
+          "before": false,
+          "after": null
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 0,
+        "character": "弭"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{arc·}me}},",
+          "after": "{\\large{\\textsuperscript{arc·}mey}},"
+        },
+        "render_latex": {
+          "before": "弭\t%mi3\n{\\large{\\textsuperscript{arc·}me}},\n\\textit{myieX};\t%0360a",
+          "after": "弭\t%mi3\n{\\large{\\textsuperscript{arc·}mey}},\n\\textit{myieX};\t%0360a"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 1,
+        "character": "渳"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{aq·}me}},",
+          "after": "{\\large{\\textsuperscript{aq·}mey}},"
+        },
+        "render_latex": {
+          "before": "渳\t%mi3\n{\\large{\\textsuperscript{aq·}me}},\n\\textit{myieX};\t%0360d",
+          "after": "渳\t%mi3\n{\\large{\\textsuperscript{aq·}mey}},\n\\textit{myieX};\t%0360d"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 2,
+        "character": "麛"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{cerv·}me}},",
+          "after": "{\\large{\\textsuperscript{cerv·}mey}},"
+        },
+        "render_latex": {
+          "before": "麛\t%mi2\n{\\large{\\textsuperscript{cerv·}me}},\n\\textit{mey};\t%0360e",
+          "after": "麛\t%mi2\n{\\large{\\textsuperscript{cerv·}mey}},\n\\textit{mey};\t%0360e"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate_node_root",
+        "candidate_index": 0,
+        "character": "弭"
+      },
+      "fields": {
+        "root": {
+          "before": "me",
+          "after": "mey"
+        },
+        "display_root": {
+          "before": "me",
+          "after": "mey"
+        }
+      }
+    }
+  ]
 }

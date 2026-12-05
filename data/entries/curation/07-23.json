@@ -441,14 +441,63 @@
     "display_root": "rey₂",
     "numbering_source": "document_order_occurrence"
   },
-  "canonical_editorial_approval": {
-    "status": "approved",
-    "source": "Authorial instructions, 2026-12-05",
-    "purpose": "Adopt the specified phonetic-series value in the canonical book."
-  },
   "published_series_note": {
     "text": "The provisional rey preserves Pang's lateral-final distinction; Schuessler's open-e analysis represents a different interpretation.",
     "status": "published",
     "provenance": "Canonical dictionary commentary approved in e275aef; transferred from renderer."
-  }
+  },
+  "canonical_scoped_decisions": [
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "series_root"
+      },
+      "fields": {
+        "root": {
+          "before": "re",
+          "after": "rey"
+        },
+        "base_root": {
+          "before": "re",
+          "after": "rey"
+        },
+        "display_root": {
+          "before": "re₃",
+          "after": "rey₂"
+        },
+        "ordinal": {
+          "before": 3,
+          "after": 2
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 0,
+        "character": "荔"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{herb˸}re₃}},",
+          "after": "{\\large{\\textsuperscript{herb˸}rey₂}},"
+        },
+        "render_latex": {
+          "before": "荔\t%li4\n{\\large{\\textsuperscript{herb˸}re₃}},\n\\textit{leyH};\t%1241r\n\\textit{lieH};",
+          "after": "荔\t%li4\n{\\large{\\textsuperscript{herb˸}rey₂}},\n\\textit{leyH};\t%1241r\n\\textit{lieH};"
+        }
+      }
+    }
+  ]
 }

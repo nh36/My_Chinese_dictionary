@@ -8,23 +8,23 @@
 
 ## After commit `060d8c43`
 
-- Generated at (UTC): `2026-12-05T21:30:08.161465+00:00`
-- Source commit at audit time: `a2055c3ff`
+- Generated at (UTC): `2026-12-05T21:48:22.802381+00:00`
+- Source commit at audit time: `a969ce136`
 - Canonical book TeX: `build/book.tex`
 - Canonical book TeX line count: `27956`
-- Canonical book TeX SHA-256: `cf4524bdf602fed7bb8d34b7522bd6795f94fa42e118c97464651bd397e6ae17`
+- Canonical book TeX SHA-256: `5488eae4e693bfbf69baec953087a760e0a6cc0576005afe5cc91c4eb2c74090`
 
 | Context category | Count | Raw `ŋ` count | Subscript count |
 | --- | ---: | ---: | ---: |
-| headword root | 876 | 0 | 414 |
+| headword root | 876 | 0 | 423 |
 | subentry-headword root | 393 | 0 | 313 |
-| ordinary member transliteration | 5467 | 0 | 258 |
+| ordinary member transliteration | 5467 | 0 | 269 |
 | MC display | 8195 | 0 | 0 |
-| source quotation / note | 28 | 0 | 8 |
+| source quotation / note | 29 | 0 | 7 |
 | diagnostic/source field | 12828 | 0 | 2 |
 
 - Remaining raw engma in public roots/transliterations (headword/subentry/member): `0`
-- Remaining ordinary-member numeric subscripts: `257`
+- Remaining ordinary-member numeric subscripts: `268`
 - Public-root surfaces containing reconstruction marker `*`: `14`
 
 ### Canonical-book surface checks (`build/book.tex`)
@@ -49,6 +49,7 @@
 | `01-01` | 830 | `{\large{{\textsuperscript{arb·}}k\textoverset{a}{a}₂}},` |
 | `01-01` | 839 | `{\large{{\textsuperscript{arb·}}k\textoverset{a}{a}₃}},` |
 | `01-06` | 926 | `{\large{ka₂{\textsuperscript{·fac}}}},` |
+| `01-09` | 970 | `{\large{\textsuperscript{amb·}r\textoverset{b}{a}₂}},` |
 | `01-17` | 1112 | `{\large{{\textsuperscript{or·}}q\textoverset{a}{a}₂}},` |
 | `01-18` | 1144 | `{\large{\textsuperscript{herb·}ra₂}},` |
 | `01-18` | 1147 | `{\large{\textsuperscript{met·}ra₂}},` |
@@ -65,8 +66,7 @@
 | `01-18` | 1183 | `{\large{\textsuperscript{hom·}ra₃}},` |
 | `01-29` | 1544 | `{\large{{\textsuperscript{cor·}}ṅa₂}},` |
 | `01-29` | 1547 | `{\large{{\textsuperscript{man·}}ṅa₂}},` |
-| `01-29` | 1550 | `{\large{{\textsuperscript{sol·}}ṅa₂}},` |
-| — | — | … 237 more rows omitted |
+| — | — | … 248 more rows omitted |
 
 ### Public root lines containing source reconstruction marker `*`
 

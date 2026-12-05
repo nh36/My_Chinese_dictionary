@@ -547,14 +547,121 @@
     "display_root": "leṅ₃",
     "numbering_source": "document_order_occurrence"
   },
-  "canonical_editorial_approval": {
-    "status": "approved",
-    "source": "Authorial instructions, 2026-12-05",
-    "purpose": "Adopt the specified phonetic-series value in the canonical book."
-  },
   "published_series_note": {
     "text": "The provisional lateral leṅ follows the evidence for *l- in 楹; Pang's complex uvular-lateral onset is a competing interpretation. Middle Chinese 以 alone does not establish an Old Chinese uvular.",
     "status": "published",
     "provenance": "Canonical dictionary commentary approved in e275aef; transferred from renderer."
-  }
+  },
+  "canonical_scoped_decisions": [
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "series_root"
+      },
+      "fields": {
+        "root": {
+          "before": "qeṅ",
+          "after": "leṅ"
+        },
+        "base_root": {
+          "before": "qeṅ",
+          "after": "leṅ"
+        },
+        "display_root": {
+          "before": "qeṅ₂",
+          "after": "leṅ₃"
+        },
+        "ordinal": {
+          "before": 2,
+          "after": 3
+        },
+        "division_class": {
+          "before": "b",
+          "after": null
+        },
+        "division_note": {
+          "before": "all extracted forms show an i-medial or a dedicated palatal onset",
+          "after": null
+        },
+        "mark_required": {
+          "before": false,
+          "after": null
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 0,
+        "character": "盈"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{qeṅ₂}},",
+          "after": "{\\large{leṅ₃}},"
+        },
+        "render_latex": {
+          "before": "盈\t%ying2\n{\\large{qeṅ₂}},\n\\textit{yieṅ};\t%0815a",
+          "after": "盈\t%ying2\n{\\large{leṅ₃}},\n\\textit{yieṅ};\t%0815a"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 1,
+        "character": "楹"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{arb·}qeṅ₂}},",
+          "after": "{\\large{\\textsuperscript{arb·}leṅ₃}},"
+        },
+        "render_latex": {
+          "before": "楹\t%ying2 / yíng\n{\\large{\\textsuperscript{arb·}qeṅ₂}},\n\\textit{yieṅ};\t%0815c",
+          "after": "楹\t%ying2 / yíng\n{\\large{\\textsuperscript{arb·}leṅ₃}},\n\\textit{yieṅ};\t%0815c"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate_node_root",
+        "candidate_index": 0,
+        "character": "盈"
+      },
+      "fields": {
+        "root": {
+          "before": "qeṅ",
+          "after": "leṅ"
+        },
+        "display_root": {
+          "before": "qeṅ",
+          "after": "leṅ"
+        }
+      }
+    }
+  ]
 }

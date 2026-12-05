@@ -254,9 +254,58 @@
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
   },
-  "canonical_editorial_approval": {
-    "status": "approved",
-    "source": "Authorial instructions, 2026-12-05",
-    "purpose": "Adopt the specified phonetic-series value in the canonical book."
-  }
+  "canonical_scoped_decisions": [
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "series_root"
+      },
+      "fields": {
+        "root": {
+          "before": "ɡlaṅ",
+          "after": "laṅ"
+        },
+        "base_root": {
+          "before": "ɡlaṅ",
+          "after": "laṅ"
+        },
+        "display_root": {
+          "before": "ɡlaṅ",
+          "after": "laṅ₂"
+        },
+        "ordinal": {
+          "before": 1,
+          "after": 2
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 0,
+        "character": "宕"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{tect˸}ɡlaṅ}},",
+          "after": "{\\large{\\textsuperscript{tect˸}laṅ₂}},"
+        },
+        "render_latex": {
+          "before": "宕\t%dang4\n{\\large{\\textsuperscript{tect˸}ɡlaṅ}},\n\\textit{daṅH};\t%0701a",
+          "after": "宕\t%dang4\n{\\large{\\textsuperscript{tect˸}laṅ₂}},\n\\textit{daṅH};\t%0701a"
+        }
+      }
+    }
+  ]
 }

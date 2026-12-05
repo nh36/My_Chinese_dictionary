@@ -288,12 +288,18 @@ class NumberPhoneticTranscriptionsTests(unittest.TestCase):
             ROOT / "data/entries/integrated_series"
         )
         number_phonetic_transcriptions.apply_numbering(entries, integrated_records=integrated_records)
+        occurrences = number_phonetic_transcriptions.iter_integrated_document_root_occurrences(
+            entries, integrated_records
+        )
+        reserved: dict[str, set[int]] = {}
+        for occurrence in occurrences:
+            if not occurrence["mutable"]:
+                base, ordinal = number_phonetic_transcriptions.split_root_ordinal(occurrence["current_root"])
+                if base:
+                    reserved.setdefault(base, set()).add(ordinal)
         counters: dict[str, int] = {}
         mismatches = []
-        for occurrence in number_phonetic_transcriptions.iter_integrated_document_root_occurrences(
-            entries,
-            integrated_records,
-        ):
+        for occurrence in occurrences:
             base_root, existing_ordinal = number_phonetic_transcriptions.split_root_ordinal(
                 occurrence["current_root"]
             )
@@ -301,6 +307,8 @@ class NumberPhoneticTranscriptionsTests(unittest.TestCase):
                 continue
             next_count = counters.get(base_root, 0) + 1
             if occurrence["mutable"]:
+                while next_count in reserved.get(base_root, set()):
+                    next_count += 1
                 current_display = occurrence["root_data"].get("display_root") or occurrence["root_data"].get("root")
                 expected_display = number_phonetic_transcriptions.format_root_ordinal(base_root, next_count)
                 counters[base_root] = next_count

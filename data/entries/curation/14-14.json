@@ -5256,11 +5256,6 @@
     "numbering_source": "document_order_occurrence",
     "display_head_graph": "𧶠"
   },
-  "canonical_editorial_approval": {
-    "status": "approved",
-    "source": "Authorial instructions, 2026-12-05",
-    "purpose": "Adopt the specified phonetic-series value in the canonical book."
-  },
   "published_series_note": {
     "text": "The phonetic here is 𧶠, historically distinguishable from 賣 ‘sell’, although received forms can conflate them. The lok value applies to the phonetic of 讀 and related graphs, not to the word ‘sell’. \\parencite[187]{schuessler-2009}",
     "status": "published",
@@ -5279,6 +5274,478 @@
       "provenance": "Hill editorial decision; Schuessler 2009: 187, GSR 1023; Ministry of Education Dictionary of Chinese Character Variants, entry 43305. The source graph 賣 is retained as received-script evidence; the 出 and 買 analysis belongs to sell, not this phonetic.",
       "source_semantic_component": "出",
       "source_semantic_render_fragment": "\\textsuperscript{ex˸}"
+    }
+  ],
+  "canonical_scoped_decisions": [
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "series_root"
+      },
+      "fields": {
+        "root": {
+          "before": "me",
+          "after": "lok"
+        },
+        "base_root": {
+          "before": "me",
+          "after": "lok"
+        },
+        "display_root": {
+          "before": "me₂",
+          "after": "lok₂"
+        },
+        "mark_required": {
+          "before": false,
+          "after": null
+        },
+        "display_head_graph": {
+          "before": null,
+          "after": "𧶠"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 0,
+        "character": "賣"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{ex˸}me₂}},",
+          "after": "{\\large{\\textsuperscript{ex˸}lok}},"
+        },
+        "render_latex": {
+          "before": "賣\t%mai4\n{\\large{\\textsuperscript{ex˸}me₂}},\n\\textit{yuwk};\t%1023a",
+          "after": "賣\t%mai4\n{\\large{\\textsuperscript{ex˸}lok}},\n\\textit{yuwk};\t%1023a"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 1,
+        "character": "儥"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{hom·}me₂}},",
+          "after": "{\\large{\\textsuperscript{hom·}lok}},"
+        },
+        "render_latex": {
+          "before": "儥\t%yu4\n{\\large{\\textsuperscript{hom·}me₂}},\n\\textit{yuwk};\t%1023c",
+          "after": "儥\t%yu4\n{\\large{\\textsuperscript{hom·}lok}},\n\\textit{yuwk};\t%1023c"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 2,
+        "character": "覿"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{me₂\\textsuperscript{·vid}}},",
+          "after": "{\\large{lok\\textsuperscript{·vid}}},"
+        },
+        "render_latex": {
+          "before": "覿\t%di2\n{\\large{me₂\\textsuperscript{·vid}}},\n\\textit{dek};\t%1023e",
+          "after": "覿\t%di2\n{\\large{lok\\textsuperscript{·vid}}},\n\\textit{dek};\t%1023e"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 3,
+        "character": "匵"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{caps·}me₂}},",
+          "after": "{\\large{\\textsuperscript{caps·}lok}},"
+        },
+        "render_latex": {
+          "before": "匵\t%du2\n{\\large{\\textsuperscript{caps·}me₂}},\n\\textit{duwk};\t%1023f",
+          "after": "匵\t%du2\n{\\large{\\textsuperscript{caps·}lok}},\n\\textit{duwk};\t%1023f"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 4,
+        "character": "嬻"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{fem·}me₂}},",
+          "after": "{\\large{\\textsuperscript{fem·}lok}},"
+        },
+        "render_latex": {
+          "before": "嬻\t%du2\n{\\large{\\textsuperscript{fem·}me₂}},\n\\textit{duwk};\t%1023g",
+          "after": "嬻\t%du2\n{\\large{\\textsuperscript{fem·}lok}},\n\\textit{duwk};\t%1023g"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 5,
+        "character": "櫝"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{arb·}me₂}},",
+          "after": "{\\large{\\textsuperscript{arb·}lok}},"
+        },
+        "render_latex": {
+          "before": "櫝\t%du2\n{\\large{\\textsuperscript{arb·}me₂}},\n\\textit{duwk};\t%1023h",
+          "after": "櫝\t%du2\n{\\large{\\textsuperscript{arb·}lok}},\n\\textit{duwk};\t%1023h"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 6,
+        "character": "殰"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{mal·}me₂}},",
+          "after": "{\\large{\\textsuperscript{mal·}lok}},"
+        },
+        "render_latex": {
+          "before": "殰\t%du2\n{\\large{\\textsuperscript{mal·}me₂}},\n\\textit{duwk};\t%1023i",
+          "after": "殰\t%du2\n{\\large{\\textsuperscript{mal·}lok}},\n\\textit{duwk};\t%1023i"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 7,
+        "character": "瀆"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{aq·}me₂}},",
+          "after": "{\\large{\\textsuperscript{aq·}lok}},"
+        },
+        "render_latex": {
+          "before": "瀆\t%du2\n{\\large{\\textsuperscript{aq·}me₂}},\n\\textit{duwk};\t%1023j",
+          "after": "瀆\t%du2\n{\\large{\\textsuperscript{aq·}lok}},\n\\textit{duwk};\t%1023j"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 8,
+        "character": "牘"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{segm·}me₂}},",
+          "after": "{\\large{\\textsuperscript{segm·}lok}},"
+        },
+        "render_latex": {
+          "before": "牘\t%du2 / dú\n{\\large{\\textsuperscript{segm·}me₂}},\n\\textit{duwk};\t%1023k",
+          "after": "牘\t%du2 / dú\n{\\large{\\textsuperscript{segm·}lok}},\n\\textit{duwk};\t%1023k"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 9,
+        "character": "犢"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{bos·}me₂}},",
+          "after": "{\\large{\\textsuperscript{bos·}lok}},"
+        },
+        "render_latex": {
+          "before": "犢\t%du2 / dú\n{\\large{\\textsuperscript{bos·}me₂}},\n\\textit{duwk};\t%1023l",
+          "after": "犢\t%du2 / dú\n{\\large{\\textsuperscript{bos·}lok}},\n\\textit{duwk};\t%1023l"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 10,
+        "character": "讀"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{dic·}me₂}},",
+          "after": "{\\large{\\textsuperscript{dic·}lok}},"
+        },
+        "render_latex": {
+          "before": "讀\t%du2 / dú\n{\\large{\\textsuperscript{dic·}me₂}},\n\\textit{duwk};\t%1023m",
+          "after": "讀\t%du2 / dú\n{\\large{\\textsuperscript{dic·}lok}},\n\\textit{duwk};\t%1023m"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 11,
+        "character": "讟"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{iurg·}me₂}},",
+          "after": "{\\large{\\textsuperscript{iurg·}lok}},"
+        },
+        "render_latex": {
+          "before": "讟\t%du2\n{\\large{\\textsuperscript{iurg·}me₂}},\n\\textit{duwk};\t%1023n",
+          "after": "讟\t%du2\n{\\large{\\textsuperscript{iurg·}lok}},\n\\textit{duwk};\t%1023n"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 12,
+        "character": "䢱"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{amb·}me₂}},",
+          "after": "{\\large{\\textsuperscript{amb·}lok}},"
+        },
+        "render_latex": {
+          "before": "䢱\t%du2\n{\\large{\\textsuperscript{amb·}me₂}},\n\\textit{duwk};\t%1023o",
+          "after": "䢱\t%du2\n{\\large{\\textsuperscript{amb·}lok}},\n\\textit{duwk};\t%1023o"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 13,
+        "character": "韇"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{cori·}me₂}},",
+          "after": "{\\large{\\textsuperscript{cori·}lok}},"
+        },
+        "render_latex": {
+          "before": "韇\t%du2\n{\\large{\\textsuperscript{cori·}me₂}},\n\\textit{duwk};\t%1023q",
+          "after": "韇\t%du2\n{\\large{\\textsuperscript{cori·}lok}},\n\\textit{duwk};\t%1023q"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 14,
+        "character": "黷"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{niger·}me₂}},",
+          "after": "{\\large{\\textsuperscript{niger·}lok}},"
+        },
+        "render_latex": {
+          "before": "黷\t%du2\n{\\large{\\textsuperscript{niger·}me₂}},\n\\textit{duwk};\t%1023r",
+          "after": "黷\t%du2\n{\\large{\\textsuperscript{niger·}lok}},\n\\textit{duwk};\t%1023r"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 15,
+        "character": "竇"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{cav˸}me₂}},",
+          "after": "{\\large{\\textsuperscript{cav˸}lok}},"
+        },
+        "render_latex": {
+          "before": "竇\t%dou4\n{\\large{\\textsuperscript{cav˸}me₂}},\n\\textit{duwH};\t%1023s",
+          "after": "竇\t%dou4\n{\\large{\\textsuperscript{cav˸}lok}},\n\\textit{duwH};\t%1023s"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 16,
+        "character": "贖"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{conch·}me₂}},",
+          "after": "{\\large{\\textsuperscript{conch·}lok}},"
+        },
+        "render_latex": {
+          "before": "贖\t%shu2 / shú\n{\\large{\\textsuperscript{conch·}me₂}},\n\\textit{jiəwk};\t%1023t",
+          "after": "贖\t%shu2 / shú\n{\\large{\\textsuperscript{conch·}lok}},\n\\textit{jiəwk};\t%1023t"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 17,
+        "character": "續"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{ser·}me₂}},",
+          "after": "{\\large{\\textsuperscript{ser·}lok}},"
+        },
+        "render_latex": {
+          "before": "續\t%xu4 / xù\n{\\large{\\textsuperscript{ser·}me₂}},\n\\textit{ziəwk};\t%1023u",
+          "after": "續\t%xu4 / xù\n{\\large{\\textsuperscript{ser·}lok}},\n\\textit{ziəwk};\t%1023u"
+        }
+      }
+    },
+    {
+      "status": "approved",
+      "provenance": {
+        "status": "approved",
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Adopt the specified phonetic-series value in the canonical book."
+      },
+      "target": {
+        "kind": "candidate",
+        "candidate_index": 18,
+        "character": "藚"
+      },
+      "fields": {
+        "transliteration_latex": {
+          "before": "{\\large{\\textsuperscript{herb˸}me₂}},",
+          "after": "{\\large{\\textsuperscript{herb˸}lok}},"
+        },
+        "render_latex": {
+          "before": "藚\t%xu4 / xù\n{\\large{\\textsuperscript{herb˸}me₂}},\n\\textit{ziəwk};\t%1023v",
+          "after": "藚\t%xu4 / xù\n{\\large{\\textsuperscript{herb˸}lok}},\n\\textit{ziəwk};\t%1023v"
+        }
+      }
     }
   ]
 }
