@@ -1,0 +1,84 @@
+"""Baxter (1992 / B&S 2014 ASCII) Middle Chinese -> Hill (2023) Indological transcription.
+
+Rules follow Hill 2023, 'An Indological transcription of Middle Chinese',
+Cahiers de Linguistique Asie Orientale 52: 40-50, section 3 and Tables 1-3.
+"""
+import re
+
+# Baxter initial -> Hill initial (Table 1). Order matters only for longest-match.
+INITIALS = {
+    "tsyh": "ch", "tsy": "c", "dzy": "j", "ny": "ñ", "sy": "ś", "zy": "ź",
+    "tsrh": "tṣh", "tsr": "tṣ", "dzr": "dẓ", "sr": "ṣ", "zr": "ẓ",
+    "trh": "ṭh", "tr": "ṭ", "dr": "ḍ", "nr": "ṇ",
+    "tsh": "tsh", "ts": "ts", "dz": "dz",
+    "ph": "ph", "th": "th", "kh": "kh",
+    "ng": "ṅ",
+    "'": "・", "x": "h", "h": "ḫ",
+    "p": "p", "b": "b", "m": "m", "t": "t", "d": "d", "n": "n",
+    "k": "k", "g": "g", "s": "s", "z": "z", "y": "y", "l": "l",
+}
+# Initials that Baxter writes without medial j. Hill writes the division-iii medial -i- after
+# all of them (chiae, jiaṅh, ñin, yiaṅ), except directly before a vowel i (cin, not ciin).
+# The y- case follows Nathan Hill's decision of 2026-11-02; Table 3 of the article has yaṅ.
+PALATAL = {"tsyh", "tsy", "dzy", "ny", "sy", "zy", "y"}
+_INI_SORTED = sorted(INITIALS, key=len, reverse=True)
+
+
+class Unparsed(ValueError):
+    pass
+
+
+def convert(bx, glottal="・"):
+    """Convert one Baxter syllable. Accepts X/H or x/h tones and '+' for ɨ."""
+    s = bx.strip().replace("ʔ", "'").replace("’", "'").replace("ʼ", "'")
+    s = s.replace("+", "ɨ")
+    tone = ""
+    m = re.match(r"^(.*[aeiouɨwjgkptmn])([XHxh])$", s)
+    if m:
+        s, tone = m.group(1), m.group(2).upper()
+    ini = next((i for i in _INI_SORTED if s.startswith(i)), None)
+    if ini is None:
+        raise Unparsed(bx)
+    rest = s[len(ini):]
+    if not rest:
+        raise Unparsed(bx)
+
+    after_initial = rest
+    if re.match(r"^wj[aeiouɨ]", rest):
+        raise Unparsed(f"{bx}: medial order 'wj' (expected 'jw')")
+    # division-iii medial j (Baxter writes it after non-palatal initials only)
+    medial_j = False
+    if rest.startswith("j") and len(rest) > 1 and rest[1] in "aeiouɨw":
+        medial_j = True
+        rest = rest[1:]
+    # rounding
+    w = ""
+    if rest.startswith("w") and len(rest) > 1 and rest[1] in "aeiouɨ":
+        w, rest = "w", rest[1:]
+    nucleus = rest
+    # coda j -> y
+    if nucleus.endswith("j"):
+        nucleus = nucleus[:-1] + "y"
+    # Baxter o -> ə everywhere, including ow/owng (Hill 2023 §3.3; ow by Hill's decision)
+    nucleus = nucleus.replace("o", "ə")
+    nucleus = nucleus.replace("ng", "ṅ")
+
+    # medial assembly (Hill 2023 §3.2)
+    if ini in PALATAL:
+        med = "" if after_initial.startswith("i") else "i"
+        pre = med + w
+    elif medial_j:
+        # chóngniǔ rank iv and Baxter's j+i sequences: j + i... -> y + i... (kyiw, pyie)
+        pre = ("y" if nucleus.startswith("i") else "i") + w
+    else:
+        pre = w
+    first = INITIALS[ini]
+    if first == "・":
+        first = glottal
+    return first + pre + nucleus + tone
+
+
+if __name__ == "__main__":
+    import sys
+    for a in sys.argv[1:]:
+        print(a, "->", convert(a))

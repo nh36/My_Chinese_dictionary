@@ -1,0 +1,60 @@
+"""Check hill_mc.convert against every Baxter -> Indological pair printed in Hill 2023."""
+import sys
+from hill_mc import convert
+
+# (Baxter, Hill) from Table 2 (Ode 179), Table 3 (Cai 2008) and the running text of §3.
+# Table 2 and 3 use Baxter 1992's lowercase tone letters; the converter normalises to X/H.
+PAIRS = """
+ngax ṅax | tsyhae chiae | kj+jh kiɨyh | kuwng kuwṅ | maex maex | duwng duwṅ
+sijh siyh | muwx muwx | luwng luwṅ | kaeh kaeh | ngjon ṅiən | dzu dzu | tuwng tuwṅ
+luw luw | kwan kwan | ngaewk ṅaewk | dzinx dzinx | tsyhwen chiwen
+hwengx ḫweṅx | duwngh duwṅh | deng deṅ | khoj khəy | ngaenh ṅaenh | yinx yinx
+dzrjuw dẓiuw | sim sim | khjoh khiəh | srean ṣean | haem ḫaem | xawh hawh
+ngjwot ṅiwət | loj ləy | hjun ḫiun | kean kean | ljen lien | haeh ḫaeh | thap thap
+then then | dzyangh jiaṅh | tsjep tsiep | haeng ḫaeṅ | pwoj pwəy | tswijh tswiyh
+huwx ḫuwx | ljang liaṅ | pjuwng piuwṅ | khix khix | tsyhwe chiwe | nyin ñin
+mjux miux | zjuwh ziuwh | hwoj ḫwəy
+kjwanH kiwanH | dzyeX jieX | tsyin cin | ljiw lyiw | kjiw kyiw | pje pie | pjie pyie
+"""
+bad = 0
+n = 0
+for chunk in PAIRS.replace("\n", "|").split("|"):
+    chunk = chunk.strip()
+    if not chunk:
+        continue
+    bx, hill = chunk.split()
+    n += 1
+    got = convert(bx)
+    # The article's tables print tones as lowercase x/h (Baxter 1992 style) while its §3.5
+    # text and the ODS use capital X/H; compare tone letter case-insensitively.
+    if got[-1] in "XH" and hill[-1] in "xh":
+        got = got[:-1] + got[-1].lower()
+    if got != hill:
+        bad += 1
+        print(f"FAIL {bx:10} expected {hill:10} got {got}")
+print(f"{n - bad}/{n} article examples reproduced")
+
+# Rulings by N. W. Hill (2026-11-02) where the article is silent or contradicts itself.
+DECISIONS = """
+yang yiaṅ        # article Table 3 prints yaṅ; y- takes i like the other palatals
+yuwng yiuwṅ
+ye yie
+tsywij ciwiy     # no 'double-i' suppression once w intervenes (as in the ODS)
+ywij yiwiy
+phjowng phiəwṅ   # ow -> əw throughout
+'owng ・əwṅ
+'jeX ・ieX       # glottal stop written with the article's ・ (U+30FB)
+hjwang ḫiwaṅ
+hweak ḫweak
+dok dək
+xjwangH hiwaṅH
+"""
+for line in DECISIONS.strip().splitlines():
+    bx, hill = line.split("#")[0].split()
+    n += 1
+    got = convert(bx)
+    if got != hill:
+        bad += 1
+        print(f"FAIL decision {bx:10} expected {hill:10} got {got}")
+print(f"{n - bad}/{n} total checks pass")
+sys.exit(1 if bad else 0)

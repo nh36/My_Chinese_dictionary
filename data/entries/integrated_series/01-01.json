@@ -443,7 +443,8 @@
               "graph_raw": "米",
               "label_token": "oryz(a)",
               "abbreviation": "oryz",
-              "start_line": 343
+              "start_line": 343,
+              "source": null
             },
             {
               "graph_raw": "米",
@@ -580,7 +581,8 @@
                 "graph_raw": "艸",
                 "label_token": "herb(a)",
                 "abbreviation": "herb",
-                "start_line": 297
+                "start_line": 297,
+                "source": null
               },
               {
                 "graph_raw": "艸",
@@ -601,7 +603,8 @@
               "graph_raw": "艸",
               "label_token": "herb(a)",
               "abbreviation": "herb",
-              "start_line": 297
+              "start_line": 297,
+              "source": null
             },
             {
               "graph_raw": "艸",
@@ -631,7 +634,8 @@
                 "graph_raw": "艸",
                 "label_token": "herb(a)",
                 "abbreviation": "herb",
-                "start_line": 297
+                "start_line": 297,
+                "source": null
               },
               {
                 "graph_raw": "艸",
@@ -775,7 +779,8 @@
                 "graph_raw": "疒",
                 "label_token": "infirm(itas)",
                 "abbreviation": "infirm",
-                "start_line": 301
+                "start_line": 301,
+                "source": null
               },
               {
                 "graph_raw": "疒",
@@ -796,7 +801,8 @@
               "graph_raw": "疒",
               "label_token": "infirm(itas)",
               "abbreviation": "infirm",
-              "start_line": 301
+              "start_line": 301,
+              "source": null
             },
             {
               "graph_raw": "疒",
@@ -826,7 +832,8 @@
                 "graph_raw": "疒",
                 "label_token": "infirm(itas)",
                 "abbreviation": "infirm",
-                "start_line": 301
+                "start_line": 301,
+                "source": null
               },
               {
                 "graph_raw": "疒",
@@ -972,7 +979,8 @@
                 "graph_raw": "人",
                 "label_token": "hom(o)",
                 "abbreviation": "hom",
-                "start_line": 298
+                "start_line": 298,
+                "source": null
               },
               {
                 "graph_raw": "人",
@@ -993,7 +1001,8 @@
               "graph_raw": "人",
               "label_token": "hom(o)",
               "abbreviation": "hom",
-              "start_line": 298
+              "start_line": 298,
+              "source": null
             },
             {
               "graph_raw": "人",
@@ -1023,7 +1032,8 @@
                 "graph_raw": "人",
                 "label_token": "hom(o)",
                 "abbreviation": "hom",
-                "start_line": 298
+                "start_line": 298,
+                "source": null
               },
               {
                 "graph_raw": "人",
@@ -1046,6 +1056,50 @@
           "phonetic_hint": "固"
         },
         "resolved_node_root": null
+      },
+      {
+        "character": "詁",
+        "in_tex": false,
+        "render_latex": "詁\n\\textit{kuX};",
+        "editorial_decision": {
+          "id": "gsc-01-01-詁",
+          "status": "independently-verified-and-incorporated",
+          "justification": "古 is the phonetic component; 公戶切 places the reading in the same Middle Chinese category as 古. The entry leaves the abstract root and semantic-component notation unspecified.",
+          "sources": [
+            {
+              "title": "Shuowen jiezi, 言部, 詁",
+              "url": "https://ctext.org/dictionary.pl?char=%E8%A9%81&if=gb",
+              "evidence": "从言古聲"
+            },
+            {
+              "title": "Guangyun, 上聲 姥, 古小韻",
+              "url": "https://ytenx.org/kyonh/sieux/1380/",
+              "evidence": "公戶切; 詁 in the 古 small rhyme"
+            }
+          ]
+        }
+      },
+      {
+        "character": "估",
+        "in_tex": false,
+        "render_latex": "估\n\\textit{kuX};",
+        "editorial_decision": {
+          "id": "gsc-01-01-估",
+          "status": "independently-verified-and-incorporated",
+          "justification": "古 is the phonetic component; 公戶切 places the reading in the same Middle Chinese category as 古. The entry leaves the abstract root and semantic-component notation unspecified.",
+          "sources": [
+            {
+              "title": "Chinese University of Hong Kong, Chinese Multi-function Character Database, 估",
+              "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%BC%B0",
+              "evidence": "從人，古聲"
+            },
+            {
+              "title": "Guangyun, 上聲 姥, 古小韻",
+              "url": "https://ytenx.org/kyonh/sieux/1380/",
+              "evidence": "公戶切; 估 in the 古 small rhyme"
+            }
+          ]
+        }
       }
     ],
     "all_candidates": [

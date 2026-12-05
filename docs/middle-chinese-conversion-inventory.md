@@ -19,3 +19,23 @@ The local implementations have overlapping scope. The dictionary implementation 
 With the checked-in Mand2MC CSV, 9,251 rows contain both transcription fields. The local earlier converter gives 8,299 exact matches, and the current implementation 8,304; 8,297 match under both. The latter leaves 947 differences, including 429 attributable solely to the published glottal sign `・` versus the spreadsheet's `q`, and three rejected by the current grammar. These categories are mechanical and do not determine whether an individual spreadsheet form is correct. Many other differences involve historical notation and initial or medial conventions and require source-specific analysis. The earlier total of 8,177 predated adopting the locally recorded y-initial convention; the spreadsheet has ten rows without both fields, not thirteen. The 13 earlier cases refer instead to disagreements in a separate empirical held-out comparison.
 
 The empirical map is a source-evidence lookup, not a rule system: identical Baxter forms in different rows can have conflicting NWH values. Its held-out split can also contain identical syllables in both partitions, so it is not an independent test of phonological generalization. Case-level investigation must preserve all original values and consult category/fanqie evidence before proposing a correction.
+
+## Mechanical classification of the 947 nonidentical rows
+
+For each of the 9,251 rows with both normalized fields, compare `convert(normalized_mc_bs).nwh` with `normalized_mc_nwh`. Count exact matches first; among nonmatches, identify cases differing only in `・` versus `q`, then substitute `q` for `・` in the proposed form and group the remaining minimal character edits. This is a classification of *written differences*, not a diagnosis of the underlying phonological category:
+
+| Difference in the converted form → spreadsheet form | Rows |
+| --- | ---: |
+| `・` → `q` only | 429 |
+| `ḫ` → `h` only | 260 |
+| Delete `i` | 92 |
+| `h` → `x` only | 87 |
+| Delete `y`, insert `i` | 47 |
+| `j` → `ź` only | 22 |
+| Delete `y` | 5 |
+| Unsupported input syntax | 3 |
+| `ḫ` → `h` plus `j` → `i` | 1 |
+| `h` → `ḫ` | 1 |
+| **Total** | **947** |
+
+For example, the `ḫ` → `h` class contains 禍 Baxter `hwaX`, converted `ḫwaX`, spreadsheet `hwaX`; the `h` → `x` class contains 瞲 `xwet`, converted `hwet`, spreadsheet `xwet`. These show the published initial-symbol correspondence against legacy display, not a basis for changing printed book forms. The 92 deletion cases include 也 `yaeX` → `yiaeX` against spreadsheet `yaeX`; the 47 rounded-medial cases include 隋 `xjwieH` → `hyiweH` against spreadsheet `hiwieH` (after the `x`/`h` orthography is accounted for in the normalized input). These classes require category-level verification and must not be used as automatic correction rules. The two multi-feature cases and the three rejected strings need individual investigation. The classification is based on the checked-in normalized columns; it does not replace examination of the original fields.

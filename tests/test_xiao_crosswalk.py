@@ -58,53 +58,59 @@ class CrosswalkTest(unittest.TestCase):
         self.assertEqual(x.cell(sheets,'one',1,4)['anchor'],'A3')
 
 
-if __name__ == '__main__':
+class CrosswalkRegressionTest(unittest.TestCase):
+    def test_generated_book_index_uses_visible_entries_not_footnotes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            self._check_generated_book(Path(directory))
+
+    def _check_generated_book(self, tmp_path):
+        book = tmp_path / 'book.tex'
+        book.write_text(r'''\gsctarget{03-12}
+    \paragraph{\textoversetlarge{03-12}{\huge{庚}}}
+    \item {\Large{康}} \textit{khaṅ};
+    \footnote{不 is quoted here.}
+    \gsctarget{18-01}
+    \paragraph{\textoversetlarge{18-01}{\huge{可}}}
+    ''', encoding='utf-8')
+        graphs, series = x.canonical_entries(book)
+        assert {'庚', '康'} <= series['03-12']
+        assert '不' not in graphs
+        assert '可' in series['18-01']
+
+
+    def test_integrated_inventory_matches_book_and_includes_generated_entry(self):
+        root = Path(__file__).resolve().parents[1]
+        model, model_series = x.integrated_entries(root / "data/entries/integrated_series")
+        book, book_series = x.canonical_entries(root / "build/book.tex")
+        hand, _ = x.hand_entries(root / "data/current_tex_entries.json")
+        assert "醵" not in hand
+        assert any(e["gsc_id"] == "01-09" and e["kind"] == "visible_graph" for e in model["醵"])
+        assert set(model) == set(book)
+        assert model_series == book_series
+
+
+    def test_comment_does_not_assign_reading_to_a_graph(self):
+        entries = [{"id": "01-01", "start_line": 1, "head": {"characters": []},
+                    "raw_block": "字\n%旁\n\\textit{kuX}"}]
+        evidence, _ = x.index_entries(entries)
+        assert "旁" not in evidence
+        assert any(v.get("mc_nwh_raw") == "kuX" for v in evidence["字"])
+
+
+    def test_coverage_gap_overlap_does_not_assign_a_series(self):
+        occurrences = [
+            {'graph': '甲', 'xiao_row': 3, 'series_head': '甲', 'domain': 'A',
+             'mc': {'original': 'kaeX'}, 'graph_coverage': {'canonical_generated': False}},
+            {'graph': '乙', 'xiao_row': 4, 'series_head': '甲', 'domain': 'A',
+             'mc': {'original': 'qit'}, 'graph_coverage': {'canonical_generated': True},
+             'canonical_reading_status': 'unmatched_or_unparsed_requires_review'},
+        ]
+        groups = [{'head': '甲', 'domain': 'A', 'dictionary_candidates': [{'gsc_id': '01-01'}]}]
+        result = x.coverage_gaps(occurrences, groups)
+        assert result['missing_graphs'][0]['series_assignment'] == 'unverified_overlap_only'
+        assert result['missing_graphs'][0]['overlapping_gsc_ids'] == ['01-01']
+        assert result['present_graph_readings_requiring_review'][0]['graph'] == '乙'
+
+
+if __name__ == "__main__":
     unittest.main()
-def test_generated_book_index_uses_visible_entries_not_footnotes(tmp_path):
-    from build_xiao_crosswalk import canonical_entries
-    book = tmp_path / 'book.tex'
-    book.write_text(r'''\gsctarget{03-12}
-\paragraph{\textoversetlarge{03-12}{\huge{庚}}}
-\item {\Large{康}} \textit{khaṅ};
-\footnote{不 is quoted here.}
-\gsctarget{18-01}
-\paragraph{\textoversetlarge{18-01}{\huge{可}}}
-''', encoding='utf-8')
-    graphs, series = canonical_entries(book)
-    assert {'庚', '康'} <= series['03-12']
-    assert '不' not in graphs
-    assert '可' in series['18-01']
-
-
-def test_integrated_inventory_matches_book_and_includes_generated_entry():
-    root = Path(__file__).resolve().parents[1]
-    model, model_series = x.integrated_entries(root / "data/entries/integrated_series")
-    book, book_series = x.canonical_entries(root / "build/book.tex")
-    hand, _ = x.hand_entries(root / "data/current_tex_entries.json")
-    assert "醵" not in hand
-    assert any(e["gsc_id"] == "01-09" and e["kind"] == "visible_graph" for e in model["醵"])
-    assert set(model) == set(book)
-    assert model_series == book_series
-
-
-def test_comment_does_not_assign_reading_to_a_graph():
-    entries = [{"id": "01-01", "start_line": 1, "head": {"characters": []},
-                "raw_block": "字\n%旁\n\\textit{kuX}"}]
-    evidence, _ = x.index_entries(entries)
-    assert "旁" not in evidence
-    assert any(v.get("mc_nwh_raw") == "kuX" for v in evidence["字"])
-
-
-def test_coverage_gap_overlap_does_not_assign_a_series():
-    occurrences = [
-        {'graph': '甲', 'xiao_row': 3, 'series_head': '甲', 'domain': 'A',
-         'mc': {'original': 'kaeX'}, 'graph_coverage': {'canonical_generated': False}},
-        {'graph': '乙', 'xiao_row': 4, 'series_head': '甲', 'domain': 'A',
-         'mc': {'original': 'qit'}, 'graph_coverage': {'canonical_generated': True},
-         'canonical_reading_status': 'unmatched_or_unparsed_requires_review'},
-    ]
-    groups = [{'head': '甲', 'domain': 'A', 'dictionary_candidates': [{'gsc_id': '01-01'}]}]
-    result = x.coverage_gaps(occurrences, groups)
-    assert result['missing_graphs'][0]['series_assignment'] == 'unverified_overlap_only'
-    assert result['missing_graphs'][0]['overlapping_gsc_ids'] == ['01-01']
-    assert result['present_graph_readings_requiring_review'][0]['graph'] == '乙'

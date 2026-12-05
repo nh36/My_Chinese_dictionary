@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -12,6 +13,16 @@ import build_integrated_series  # noqa: E402
 
 
 class BuildIntegratedSeriesTests(unittest.TestCase):
+    def test_curated_gu_additions_reach_the_integrated_book(self) -> None:
+        curated = json.loads((ROOT / "data/entries/curation/01-01.json").read_text(encoding="utf-8"))
+        integrated = json.loads((ROOT / "data/entries/integrated_series/01-01.json").read_text(encoding="utf-8"))
+        self.assertEqual(integrated["curated_entry"], curated)
+        additions = {item["character"]: item for item in curated["proposed_additions"]}
+        book = (ROOT / "build/book.tex").read_text(encoding="utf-8")
+        for graph in ("詁", "估"):
+            self.assertEqual(additions[graph]["editorial_decision"]["status"], "independently-verified-and-incorporated")
+            self.assertIn(additions[graph]["render_latex"], book)
+
     def test_normalize_raw_block_ignores_trailing_space(self) -> None:
         self.assertEqual(
             build_integrated_series.normalize_raw_block("a  \n b\t\n"),
