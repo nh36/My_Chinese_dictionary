@@ -8,9 +8,23 @@ from mc_baxter_hill import convert
 import unittest
 import subprocess
 import tempfile
+import json
 
 
 class BaxterHillTest(unittest.TestCase):
+    def test_tables_reextracted_by_line(self):
+        path = Path(__file__).parent / 'fixtures' / 'hill_2023_tables_2_3.json'
+        rows = json.loads(path.read_text(encoding='utf-8'))
+        self.assertEqual(sum(len(row['baxter_printed'].split()) for row in rows), 56)
+        for row in rows:
+            sources = row['baxter_printed'].split()
+            targets = row['hill_printed'].split()
+            self.assertEqual(len(sources), len(targets), row['characters'])
+            for source, target in zip(sources, targets):
+                if target[-1:] in ('x', 'h'):
+                    target = target[:-1] + target[-1].upper()
+                self.assertEqual(convert(source)['nwh'], target, (row['location'], row['characters'], source))
+
     def test_preserved_earlier_converter_and_decisions(self):
         fixtures = Path(__file__).parent / 'fixtures' / 'hill_mc_20261102'
         with tempfile.TemporaryDirectory() as temporary:
@@ -26,14 +40,18 @@ class BaxterHillTest(unittest.TestCase):
             self.assertIn('71/71 total checks pass', result.stdout)
 
     def test_published_examples(self):
-        for source, target in {'kjwanH':'kiwanH','dzyeX':'jieX','tsyin':'cin','pje':'pie','pjie':'pyie','ljiw':'lyiw','kjiw':'kyiw','gjwieng':'gyiweṅ','ngjon':'ṅiən','tsyhae':'chiae','kuwng':'kuwṅ',"'a":"・a"}.items():
+        for source, target in {'kjwanH':'kiwanH','dzyeX':'jieX','tsyin':'cin','pje':'pie','pjie':'pyie','ljiw':'lyiw','kjiw':'kyiw','gjwieng':'gywieṅ','yang':'yaṅ','ngjon':'ṅiən','tsyhae':'chiae','kuwng':'kuwṅ',"'a":"・a"}.items():
             assert convert(source)['nwh'] == target
 
 
     def test_no_guessing(self):
-        for value in ('a', 'unknown?', 'kjwanH / kjwanX'):
+        for value in ('a', 'unknown?', 'kjwanH / kjwanX', 'kj', 'kjw', 'kww', 'katX', 'swrit', 'thegX', 'p'):
             assert convert(value)['status'] == 'unresolved'
         assert convert(None)['status'] == 'missing'
+
+    def test_historical_vowel_spellings_share_a_category(self):
+        for older, newer in [('kæ', 'kae'), ('kɛ', 'kea'), ('kɨ', 'k+')]:
+            self.assertEqual(convert(older)['syllable'], convert(newer)['syllable'])
 
 
     def test_hill_2023_published_examples(self):

@@ -1,0 +1,64 @@
+{
+  "source": "Hill 2023, doi:10.1163/19606028-bja10028",
+  "initials_table_1": {
+    "tsrh": "tṣh",
+    "tsyh": "ch",
+    "dzr": "dẓ",
+    "tsr": "tṣ",
+    "tsy": "c",
+    "dzy": "j",
+    "trh": "ṭh",
+    "tsh": "tsh",
+    "ng": "ṅ",
+    "ny": "ñ",
+    "sy": "ś",
+    "zy": "ź",
+    "tr": "ṭ",
+    "dr": "ḍ",
+    "nr": "ṇ",
+    "sr": "ṣ",
+    "zr": "ẓ",
+    "ts": "ts",
+    "dz": "dz",
+    "kh": "kh",
+    "th": "th",
+    "ph": "ph",
+    "'": "・",
+    "’": "・",
+    "x": "h",
+    "h": "ḫ",
+    "k": "k",
+    "g": "g",
+    "t": "t",
+    "d": "d",
+    "n": "n",
+    "p": "p",
+    "b": "b",
+    "m": "m",
+    "s": "s",
+    "z": "z",
+    "l": "l",
+    "y": "y"
+  },
+  "published": {
+    "division_iii": "j > i (§3.2.1)",
+    "palatal": "suppress redundant i (§3.2.2)",
+    "chongniu": "ji > yi (§3.2.3; footnote 7)",
+    "vowels": {
+      "o": "ə",
+      "æ": "ae",
+      "ɛ": "ea",
+      "+": "ɨ"
+    },
+    "codas": {
+      "j": "y",
+      "ng": "ṅ"
+    },
+    "tone": "X and H uppercase (§3.5)"
+  },
+  "implementation_inferences": {
+    "initial_y": "no automatic i; yang > yaṅ explicitly in Table 3, generalization beyond published examples",
+    "rounded_chongniu": "jwi > ywi provisionally; relative position of w preserved; not explicitly specified in article"
+  },
+  "normalization": "U+2019, U+02BC, U+0294 initial apostrophes normalize to ASCII apostrophe; NFC; lower-case final x/h is normalized to X/H"
+}

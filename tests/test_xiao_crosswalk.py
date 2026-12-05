@@ -10,6 +10,12 @@ spec.loader.exec_module(x)
 
 
 class CrosswalkTest(unittest.TestCase):
+    def test_category_comparison_handles_variants_and_rejects_unknown(self):
+        self.assertTrue(x.same_baxter_category('kæ', 'kae'))
+        self.assertTrue(x.same_baxter_category('ngax', 'ngaX'))
+        self.assertFalse(x.same_baxter_category('kaX', 'kaH'))
+        self.assertFalse(x.same_baxter_category('kj', 'kj'))
+
     def test_graph_markers_and_non_bmp(self):
         p = x.parse_graphs('字#𠍀##')
         self.assertEqual([(o['graph'], o['offset'], o['following_markers']) for o in p['occurrences']], [('字', 0, [1]), ('𠍀', 2, [3, 4])])
