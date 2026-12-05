@@ -127,6 +127,20 @@ def load_integrated_records(path: Path) -> list[dict[str, Any]]:
     return records
 
 
+def find_decision_candidate(candidates: list[dict[str, Any]], target: dict[str, Any], path: Path) -> dict[str, Any]:
+    """Resolve a decision by source evidence, never by a mutable array position."""
+    anchor = target['source_anchor']
+    field, row = anchor['source_field'], str(anchor['source_row_number'])
+    matches = [candidate for candidate in candidates if any(
+        str(evidence.get('source_row_number')) == row
+        for evidence in candidate.get(field, [])
+    )]
+    expected = target.get('character', target.get('source_graph'))
+    if len(matches) != 1 or matches[0].get('character') != expected:
+        raise ValueError(f'Scoped decision target changed or is ambiguous: {path}: {anchor}')
+    return matches[0]
+
+
 def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -> None:
     """Use explicitly approved curation while snapshot reconciliation is incomplete.
 
@@ -152,11 +166,7 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
             if target['kind'] == 'series_root':
                 obj = effective['resolved_series_root']
             elif target['kind'] in ('candidate', 'candidate_node_root'):
-                candidates = effective['proposed_additions']
-                index = target['candidate_index']
-                if index >= len(candidates) or candidates[index].get('character') != target['character']:
-                    raise ValueError(f'Scoped decision target changed: {path}')
-                obj = candidates[index]
+                obj = find_decision_candidate(effective['proposed_additions'], target, path)
                 if target['kind'] == 'candidate_node_root':
                     obj = obj['resolved_node_root']
             else:
@@ -174,10 +184,7 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
                 continue
             target = decision['target']
             candidates = effective.get('proposed_additions', [])
-            index = target['candidate_index']
-            if index >= len(candidates) or candidates[index].get('character') != target['source_graph']:
-                raise ValueError(f"Graph decision target changed: {path}")
-            candidate = candidates[index]
+            candidate = find_decision_candidate(candidates, target, path)
             old_graph, new_graph = target['source_graph'], decision['graph']
             candidate['source_graph'] = old_graph
             candidate['graph_identity_decision'] = decision
@@ -205,10 +212,8 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
                 continue
             target = decision['target']
             candidates = effective.get('proposed_additions', [])
-            index = target['candidate_index']
-            if index >= len(candidates) or candidates[index].get('character') != target['character']:
-                raise ValueError(f"Reading decision target changed: {path}")
-            forms = candidates[index]['mc_resolution']['display_forms']
+            candidate = find_decision_candidate(candidates, target, path)
+            forms = candidate['mc_resolution']['display_forms']
             for form in decision['add_display_forms']:
                 if form not in forms:
                     forms.append(form)

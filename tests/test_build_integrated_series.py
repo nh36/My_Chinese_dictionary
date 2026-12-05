@@ -103,11 +103,11 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             directory = Path(tmp)
             record = {'id': '05-20', 'render_mode': 'generated_missing_series',
                       'curated_entry': {'root': 'qak', 'proposed_additions': [
-                          {'character': '奭', 'mc_resolution': {'display_forms': ['hik', 'other']}}]}}
+                          {'character': '奭', 'mand2mc_rows': [{'source_row_number': '123'}], 'mc_resolution': {'display_forms': ['hik', 'other']}}]}}
             entry = {'id': '05-20', 'root': 'not approved',
                      'published_series_note': {'status': 'published', 'text': 'A note.'},
                      'canonical_reading_decisions': [{'status': 'approved',
-                                                       'target': {'candidate_index': 0, 'character': '奭'},
+                                                       'target': {'source_anchor': {'source_field': 'mand2mc_rows', 'source_row_number': '123'}, 'character': '奭'},
                                                        'add_display_forms': ['śiek']}]}
             (directory / '05-20.json').write_text(json.dumps(entry), encoding='utf-8')
             build_book.apply_approved_curation([record], directory)
@@ -116,6 +116,13 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             build_book.apply_approved_curation([record], directory)
             self.assertEqual(record['curated_entry']['proposed_additions'][0]['mc_resolution']['display_forms'], ['hik', 'other', 'śiek'])
             self.assertEqual(record['curated_entry']['published_series_note']['text'], 'A note.')
+            record['curated_entry']['proposed_additions'].insert(0, {'character': '別', 'mand2mc_rows': []})
+            build_book.apply_approved_curation([record], directory)
+            self.assertEqual(record['curated_entry']['proposed_additions'][1]['mc_resolution']['display_forms'], ['hik', 'other', 'śiek'])
+            record['curated_entry']['proposed_additions'][0]['mand2mc_rows'].append({'source_row_number': '123'})
+            with self.assertRaises(ValueError):
+                build_book.apply_approved_curation([record], directory)
+            record['curated_entry']['proposed_additions'][0]['mand2mc_rows'].clear()
             entry['canonical_reading_decisions'][0]['target']['character'] = '不存在'
             (directory / '05-20.json').write_text(json.dumps(entry), encoding='utf-8')
             with self.assertRaises(ValueError):
