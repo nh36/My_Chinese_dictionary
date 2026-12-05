@@ -1358,59 +1358,6 @@ SUBSCRIPT_DIGIT_CHARS = "₀₁₂₃₄₅₆₇₈₉"
 SUBSCRIPT_DIGIT_TRANSLATION = str.maketrans("", "", SUBSCRIPT_DIGIT_CHARS)
 SUBSCRIPT_SUFFIX_RE = re.compile(rf"([{SUBSCRIPT_DIGIT_CHARS}]+)$")
 ENTRY_HEADING_FOOTNOTE_OVERRIDES = {
-    "03-18": (
-        r"The uvular value qaṅ is retained for the graphic element; "
-        r"Pang's uvular and uvular-lateral analyses and the etymological "
-        r"relationship of 餉 and 饟 do not require treating a lexical "
-        r"reconstruction as the value of the entire series. "
-        r"Schuessler compares material in other series \parencite[78]{schuessler-2009}."
-    ),
-    "07-09": (
-        r"The provisional value ɡuy retains Pang's lateral-final distinction. "
-        r"An alternative analysis has a labialized dorsal with open e "
-        r"\parencite[122]{schuessler-2009}; the initial also remains open to review."
-    ),
-    "07-22": (
-        r"The provisional rey preserves Pang's lateral-final distinction; "
-        r"Schuessler's open-e analysis is a different reconstruction. "
-        r"The separate Middle Chinese reading of 蠡 must be considered separately."
-    ),
-    "07-23": (
-        r"The provisional rey preserves Pang's lateral-final distinction; "
-        r"Schuessler's open-e analysis represents a different interpretation."
-    ),
-    "09-15": (
-        r"The provisional lateral leṅ follows the evidence for *l- in 楹; "
-        r"Pang's complex uvular-lateral onset is a competing interpretation. "
-        r"Middle Chinese 以 alone does not establish an Old Chinese uvular."
-    ),
-    "05-20": (
-        r"The uvular analysis of 奭 and 襫 is compared with 赤 and 赫 by "
-        r"Baxter and Sagart \parencite[103, ex.~282]{baxter-sagart-2014}. "
-        r"Their notation *A leaves the nuclear vowel unspecified; the series value qak "
-        r"is a working abstraction, not a reconstruction of every word written with it."
-    ),
-    "07-31": (
-        r"Schuessler's open-e reconstruction is discussed alongside Baxter's earlier "
-        r"*-ej analysis \parencite[128]{schuessler-2009}; Baxter and Sagart "
-        r"discuss *-ej tentatively but reconstruct 麛 with open *e "
-        r"\parencite[275]{baxter-sagart-2014}. Pang's lateral-final analysis "
-        r"provides another reason to retain the distinction provisionally as mey."
-    ),
-    "14-14": (
-        r"The phonetic here is 𧶠, historically distinguishable from 賣 ‘sell’, "
-        r"although received forms can conflate them. The lok value applies to "
-        r"the phonetic of 讀 and related graphs, not to the word ‘sell’. "
-        r"\parencite[187]{schuessler-2009}"
-    ),
-    "17-08": (
-        r"The rhotic value reflects the broader phonetic evidence, including the "
-        r"element associated with ‘oak’ \parencite[207]{schuessler-2009}. "
-        r"Baxter and Sagart distinguish the reconstructions of 樂 ‘joy’ and "
-        r"‘music’ and those of 櫟, 礫, 爍 and 藥; the nasal in ‘music’ "
-        r"need not characterize the entire series. Whether the distinction "
-        r"between *-ek and *-ewk should be displayed remains open."
-    ),
     "28-01": (
         r"For 鬼 (K.~569 / GSR~0569a), Schuessler flags this series to Intro.~5.2.3 "
         r"(pp.~46--47) and Rime~28 discussion (p.~316) for Div.~3/3 treatment of OCB medial *r. "
@@ -2650,7 +2597,7 @@ def render_missing_series_entry(entry: dict[str, Any]) -> str:
     ]
     if resolved_root:
         root_line = rf"{{\large{{{resolved_root}}}}},"
-        entry_note = ENTRY_HEADING_FOOTNOTE_OVERRIDES.get(entry["id"])
+        entry_note = (entry.get("published_series_note") or {}).get("text") or ENTRY_HEADING_FOOTNOTE_OVERRIDES.get(entry["id"])
         if entry_note:
             root_line += format_entry_heading_footnote(entry_note)
         body_lines.append(root_line)

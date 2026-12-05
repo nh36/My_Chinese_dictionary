@@ -139,11 +139,26 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
             continue
         entry = json.loads(path.read_text(encoding='utf-8'))
         approval = entry.get('canonical_editorial_approval') or {}
-        if approval.get('status') != 'approved':
-            continue
-        if entry.get('id') != record['id'] or record.get('render_mode') != 'generated_missing_series':
+        if entry.get('id') != record['id']:
+            raise ValueError(f'Curation identifier mismatch: {path}')
+        if approval.get('status') == 'approved' and record.get('render_mode') != 'generated_missing_series':
             raise ValueError(f'Approved curation cannot be applied safely: {path}')
-        record['curated_entry'] = entry
+        if approval.get('status') == 'approved':
+            record['curated_entry'] = entry
+        effective = record.get('curated_entry')
+        if not effective:
+            continue
+        note = entry.get('published_series_note')
+        if note and note.get('status') == 'published':
+            effective['published_series_note'] = note
+        for decision in entry.get('canonical_reading_decisions', []):
+            if decision.get('status') != 'approved':
+                continue
+            matches = [candidate for candidate in effective.get('proposed_additions', [])
+                       if candidate.get('character') == decision['character']]
+            if len(matches) != 1:
+                raise ValueError(f"Reading decision has {len(matches)} targets: {path}")
+            matches[0]['mc_resolution']['display_forms'] = decision['display_forms']
 
 
 def group_records_by_rhyme_section(records: list[dict[str, Any]]) -> list[tuple[int, list[dict[str, Any]]]]:

@@ -76,6 +76,26 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             build_book.apply_approved_curation([record], directory)
             self.assertEqual(record["curated_entry"]["root"], "new")
 
+    def test_scoped_reading_decision_preserves_unrelated_snapshot_fields(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            record = {'id': '05-20', 'render_mode': 'generated_missing_series',
+                      'curated_entry': {'root': 'qak', 'proposed_additions': [
+                          {'character': '奭', 'mc_resolution': {'display_forms': ['hik']}}]}}
+            entry = {'id': '05-20', 'root': 'not approved',
+                     'published_series_note': {'status': 'published', 'text': 'A note.'},
+                     'canonical_reading_decisions': [{'status': 'approved', 'character': '奭',
+                                                       'display_forms': ['hik', 'śiek']}]}
+            (directory / '05-20.json').write_text(json.dumps(entry), encoding='utf-8')
+            build_book.apply_approved_curation([record], directory)
+            self.assertEqual(record['curated_entry']['root'], 'qak')
+            self.assertEqual(record['curated_entry']['proposed_additions'][0]['mc_resolution']['display_forms'], ['hik', 'śiek'])
+            self.assertEqual(record['curated_entry']['published_series_note']['text'], 'A note.')
+            entry['canonical_reading_decisions'][0]['character'] = '不存在'
+            (directory / '05-20.json').write_text(json.dumps(entry), encoding='utf-8')
+            with self.assertRaises(ValueError):
+                build_book.apply_approved_curation([record], directory)
+
     def test_curated_gu_additions_reach_the_integrated_book(self) -> None:
         curated = json.loads((ROOT / "data/entries/curation/01-01.json").read_text(encoding="utf-8"))
         integrated = json.loads((ROOT / "data/entries/integrated_series/01-01.json").read_text(encoding="utf-8"))
