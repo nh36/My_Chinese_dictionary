@@ -75,10 +75,11 @@ conflicts, not a substitute for source-by-source scholarly adjudication.
 
 Numbering now reads the same active manifest and sort order as the canonical
 renderer, and does not renumber upstream entries absent from that inventory.
-It still reads integrated records to determine rendering mode and hand-authored
-root occurrences. Thus this fix eliminates stray-file contamination, but it does
-not yet remove the integrated-data dependency or establish a reproducible
-upstream-to-book build. The checked-in integrated snapshots remain necessary
+The default numbering command now derives its document plan from the active
+manifest, extracted hand sources and active curation, without reading the
+integrated records. `--snapshot-plan` retains the earlier approach for
+comparison. This removes that circular input dependency but does not establish a
+reproducible upstream-to-book build. The checked-in integrated snapshots remain necessary
 for the canonical build; do not use `--refresh-integrated` in the main worktree.
 
 Reconstructing each active record's render mode and preferred hand entry from
@@ -89,6 +90,16 @@ that a source-based document plan may be feasible, not proof that numbering
 can already use one: the renderer also emits six additional hand blocks, and
 the effects of their root occurrences and of rendering overrides must be
 reconciled before changing the numbering inputs.
+
+`build_source_document_plan` now constructs that plan from the active
+manifest, extracted hand sources and curation without opening integrated
+records. A regression compares all render modes and the complete numbering
+summary against the snapshot-backed plan. The two summaries match under the
+existing traversal. The switch preserves that traversal, which still omits
+additional hand blocks. In particular,
+the restored 𧆨 block contains `ra` and `ra₂` occurrences; the restored 虛
+and 牙 blocks also contain root occurrences. Their treatment must be checked
+against immutable hand numbering and the renderer before changing ordinals.
 
 Two separate `build_book.py --no-compile` runs with separate TeX, introduction
 and report outputs produced the same TeX SHA-256

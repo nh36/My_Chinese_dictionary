@@ -244,6 +244,23 @@ class NumberPhoneticTranscriptionsTests(unittest.TestCase):
             ["B", "C"],
         )
 
+    def test_source_document_plan_matches_active_render_modes(self) -> None:
+        plan = number_phonetic_transcriptions.build_source_document_plan(
+            ROOT / "data/entries/integrated_series_manifest.json",
+            ROOT / "data/current_tex_entries.json",
+            ROOT / "key references/My_Chinese_dictionary/main.tex",
+            ROOT / "data/entries/curation",
+        )
+        integrated = number_phonetic_transcriptions.load_integrated_records(ROOT / "data/entries/integrated_series")
+        self.assertEqual([(r["id"], r["render_mode"]) for r in plan],
+                         [(r["id"], r["render_mode"]) for r in integrated])
+        self.assertEqual(sum(len(r["additional_hand_entries"]) for r in plan), 6)
+        entries = number_phonetic_transcriptions.load_entries(ROOT / "data/entries/curation")
+        self.assertEqual(
+            number_phonetic_transcriptions.apply_numbering(copy.deepcopy(entries), plan),
+            number_phonetic_transcriptions.apply_numbering(copy.deepcopy(entries), integrated),
+        )
+
     def test_current_generated_root_labels_are_unique(self) -> None:
         entries = copy.deepcopy(number_phonetic_transcriptions.load_entries(ROOT / "data/entries/curation"))
         integrated_records = number_phonetic_transcriptions.load_integrated_records(

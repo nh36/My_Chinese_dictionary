@@ -8,6 +8,7 @@ from typing import Any
 
 import build_semantic_evidence
 import build_book
+import build_integrated_series
 import hierarchy_utils
 import render_curated_series
 
@@ -226,6 +227,39 @@ def load_integrated_records(series_dir: Path) -> list[dict[str, Any]]:
     return build_book.load_integrated_records(series_dir)
 
 
+def build_source_document_plan(
+    manifest_path: Path,
+    current_entries_path: Path,
+    pilot_source_path: Path,
+    curation_dir: Path,
+) -> list[dict[str, Any]]:
+    """Reconstruct active render modes without reading integrated snapshots.
+
+    Additional hand blocks are retained for inspection. Their effect on
+    document-wide numbering remains to be reconciled with the accepted book;
+    the existing traversal preserves the previous numbering treatment.
+    """
+    names = json.loads(manifest_path.read_text(encoding="utf-8"))["records"]
+    if len(names) != len(set(names)) or any(not re.fullmatch(r"\d{2}-\d{2}", name) for name in names):
+        raise ValueError(f"Invalid active series manifest: {manifest_path}")
+    current = build_integrated_series.load_current_entries(current_entries_path)
+    pilot = build_integrated_series.load_pilot_entries(pilot_source_path)
+    curated = build_integrated_series.load_active_curated_entries(curation_dir)
+    plan = []
+    for entry_id in names:
+        current_blocks = current.get(entry_id, [])
+        pilot_blocks = pilot.get(entry_id, [])
+        record = build_integrated_series.build_record(
+            entry_id, (current_blocks or [None])[-1], (pilot_blocks or [None])[-1],
+            curated.get(entry_id), pilot_source_path,
+        )
+        if record["render_mode"] == "unresolved":
+            raise ValueError(f"Active series {entry_id} has no source or active curation")
+        record["additional_hand_entries"] = current_blocks[:-1]
+        plan.append(record)
+    return sorted(plan, key=build_book.integrated_record_sort_key)
+
+
 def iter_integrated_document_root_occurrences(
     entries: list[dict[str, Any]],
     integrated_records: list[dict[str, Any]],
@@ -387,6 +421,9 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Assign document-wide ordinal subscripts to duplicate phonetic transcriptions.")
     parser.add_argument("--curation-dir", default=DEFAULT_CURATION_DIR)
     parser.add_argument("--integrated-series-dir", default=DEFAULT_INTEGRATED_SERIES_DIR)
+    parser.add_argument("--current-entries", default=build_integrated_series.DEFAULT_CURRENT_ENTRIES)
+    parser.add_argument("--pilot-source", default=build_integrated_series.DEFAULT_PILOT_SOURCE)
+    parser.add_argument("--snapshot-plan", action="store_true", help="Use integrated snapshots for comparison with the source-derived plan")
     parser.add_argument("--report-out", default=DEFAULT_REPORT_OUT)
     parser.add_argument("--ab-report-out", default=DEFAULT_AB_REPORT_OUT)
     return parser
@@ -396,7 +433,12 @@ def main() -> int:
     args = build_parser().parse_args()
     curation_dir = Path(args.curation_dir)
     entries = load_entries(curation_dir)
-    integrated_records = load_integrated_records(Path(args.integrated_series_dir))
+    series_dir = Path(args.integrated_series_dir)
+    integrated_records = (
+        load_integrated_records(series_dir) if args.snapshot_plan else
+        build_source_document_plan(series_dir.parent / "integrated_series_manifest.json",
+                                   Path(args.current_entries), Path(args.pilot_source), curation_dir)
+    )
     summary = apply_numbering(entries, integrated_records=integrated_records)
     write_entries(entries, curation_dir)
     report_path = Path(args.report_out)
