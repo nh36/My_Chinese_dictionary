@@ -6,7 +6,7 @@
 
 ## Build commands run
 
-- `latexmk -xelatex build/book.tex`
+- (none recorded)
 
 ## Content checks
 
