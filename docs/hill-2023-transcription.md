@@ -42,3 +42,19 @@ NWH field and 1,077 differ. These figures measure consistency with a historical
 data source, not transcription accuracy. They also include the intentionally
 changed initial-y and rounded-chongniu policies and must not be used to adjust
 the published rules to the spreadsheet.
+
+### Reverse conversion
+
+`reverse()` searches normalized Baxter spellings through the same forward
+rules and returns every candidate it finds. It checks each candidate by
+forward conversion. It returns `ambiguous` when distinct normalized spellings
+produce the same Hill spelling (for example `dzieng` and `dzjeng` both
+produce `dzieṅ`), and `unresolved` when no candidate is found. Literal
+Baxter spellings `æ`/`ae`, `ɛ`/`ea` and `ɨ`/`+` are normalized rather than
+claimed to be recoverable. This is a conservative inverse of the implemented
+parser, not an exhaustive independent proof of Middle Chinese categories.
+All 56 printed word occurrences in Tables 2–3 round-trip to their normalized
+Baxter spellings. In a check of 3,016 distinct accepted Mand2MC Baxter forms,
+all 3,016 appeared among the inverse candidates; 2,124 returned one candidate
+and 892 returned multiple candidates. These are counts of spellings, not a
+measure of the correctness of readings assigned to characters.

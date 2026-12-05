@@ -91,3 +91,42 @@ def convert(value):
     result['status'] = 'rule_converted'
     result['rules'].insert(0, f'initial {initial} > {INITIALS[initial]}')
     return result
+
+
+def reverse(value):
+    """Find normalized Baxter spellings supported by the forward rules.
+
+    Alternatives are retained: the transcription alone need not identify a
+    division, and vowel spellings such as æ/ae have already been normalized.
+    An empty result is unresolved, not proof that the form is impossible.
+    """
+    original = value
+    if value is None or not str(value).strip():
+        return {'original': original, 'status': 'missing', 'alternatives': []}
+    target = unicodedata.normalize('NFC', str(value).strip())
+    candidates = set()
+    for initial, hill_initial in INITIALS.items():
+        if initial == '’' or not target.startswith(hill_initial):
+            continue
+        rest = target[len(hill_initial):]
+        modes = [('', rest)]
+        if rest.startswith('ywi'):
+            modes.append(('jwi', rest[3:]))
+        if rest.startswith('yi'):
+            modes.append(('ji', rest[2:]))
+        if rest.startswith('i'):
+            modes.append(('j', rest[1:]))
+            if initial in PALATAL:
+                modes.append(('', rest[1:]))
+        for prefix, tail in modes:
+            tail = tail.replace('ṅ', 'ng').replace('ə', 'o').replace('ɨ', '+')
+            tone = tail[-1] if tail[-1:] in ('X', 'H') else ''
+            body = tail[:-1] if tone else tail
+            if body.endswith('y'):
+                body = body[:-1] + 'j'
+            candidate = initial + prefix + body + tone
+            result = convert(candidate)
+            if result['status'] == 'rule_converted' and result['nwh'] == target:
+                candidates.add(result['normalized_baxter'])
+    alternatives = sorted(candidates)
+    return {'original': original, 'status': ('unique' if len(alternatives) == 1 else 'ambiguous' if alternatives else 'unresolved'), 'alternatives': alternatives}

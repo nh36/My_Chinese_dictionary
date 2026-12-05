@@ -1,7 +1,7 @@
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from mc_baxter_hill import convert
+from mc_baxter_hill import convert, reverse
 
 
 
@@ -12,6 +12,16 @@ import json
 
 
 class BaxterHillTest(unittest.TestCase):
+    def test_reverse_published_examples_and_ambiguity(self):
+        rows = json.loads((Path(__file__).parent / 'fixtures' / 'hill_2023_tables_2_3.json').read_text(encoding='utf-8'))
+        for row in rows:
+            for source in row['baxter_printed'].split():
+                forward = convert(source)
+                self.assertIn(forward['normalized_baxter'], reverse(forward['nwh'])['alternatives'], source)
+        self.assertEqual(reverse('yaṅ')['alternatives'], ['yang'])
+        self.assertEqual(reverse('gywieṅ')['alternatives'], ['gjwieng'])
+        self.assertEqual(reverse('dzieṅ')['alternatives'], ['dzieng', 'dzjeng'])
+        self.assertEqual(reverse('not-a-syllable')['status'], 'unresolved')
     def test_tables_reextracted_by_line(self):
         path = Path(__file__).parent / 'fixtures' / 'hill_2023_tables_2_3.json'
         rows = json.loads(path.read_text(encoding='utf-8'))
