@@ -5487,5 +5487,24 @@
     "base_root": "roy",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
-  }
+  },
+  "canonical_scoped_decisions": [
+    {
+      "status": "approved",
+      "provenance": {
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Retain ruy as the primary value while preserving the separately represented roy subordinate value.",
+        "certainty": "accepted"
+      },
+      "target": {
+        "kind": "series_root"
+      },
+      "fields": {
+        "root": {
+          "before": "roy",
+          "after": "ruy"
+        }
+      }
+    }
+  ]
 }

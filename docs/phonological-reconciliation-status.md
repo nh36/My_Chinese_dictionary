@@ -15,8 +15,9 @@ should not be interpreted as a claim that Pang's *-l and Baxter–Sagart's
 *-j have identical historical values.
 
 The existing book retains the specified baseline values for 03-18, 05-20,
-13-14, 17-08 and the primary and subordinate values of 28-15. It does not
-follow that their underlying curation disagreements have been reconciled.
+13-14, 17-08 and the primary and subordinate values of 28-15. Scoped decisions
+now explicitly preserve the five series-root values if those records are
+reintegrated; this does not reconcile their other curation fields.
 The additional 奭 reading śiek has since been incorporated alongside hik;
 its decision is scoped to the reading, with the original source forms retained.
 The 06-13 entry now displays provisional lyṅ for the broad series and lym
@@ -81,3 +82,15 @@ The five formatting cases are classified here; this does not assert that every
 legacy source field has been physically rewritten. The approved decisions are
 applied to accepted snapshots at rendering time. Migrating all accepted
 scholarly state into a single upstream source remains outstanding.
+
+## The subordinate values in 28-15
+
+The accepted record places 縲 and 螺 beneath 累 and displays \(roy\) for
+both; the recorded Baxter–Sagart form for 螺, *k.rˤoj, supports retaining this
+value as a distinct analysis. 虆 is instead attached to 纍, with \(ruy\)
+and a separate ordinal in the structured candidate record. Pang's source
+forms recorded for 縲 and 虆 differ in their vowel notation. These observations
+support preserving the two existing values and the documented hierarchy; they
+do not independently establish whether 虆 should be reassigned. Its graphic
+identity, reading and placement require further primary-source examination
+before changing the book.

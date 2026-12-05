@@ -2,6 +2,7 @@ import importlib.util
 import json
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 spec = importlib.util.spec_from_file_location('xiao_crosswalk', Path(__file__).resolve().parents[1] / 'scripts/build_xiao_crosswalk.py')
@@ -86,7 +87,11 @@ class CrosswalkRegressionTest(unittest.TestCase):
 
     def test_integrated_inventory_matches_book_and_includes_generated_entry(self):
         root = Path(__file__).resolve().parents[1]
-        model, model_series = x.integrated_entries(root / "data/entries/integrated_series")
+        import build_book
+        with mock.patch.object(build_book, 'apply_effective_editorial_state',
+                               wraps=build_book.apply_effective_editorial_state) as apply_state:
+            model, model_series = x.integrated_entries(root / "data/entries/integrated_series")
+        apply_state.assert_called_once()
         book, book_series = x.canonical_entries(root / "build/book.tex")
         hand, _ = x.hand_entries(root / "data/current_tex_entries.json")
         assert "醵" not in hand

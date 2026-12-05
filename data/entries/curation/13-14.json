@@ -1510,5 +1510,24 @@
     "ordinal": 1,
     "display_root": "lu",
     "numbering_source": "document_order_occurrence"
-  }
+  },
+  "canonical_scoped_decisions": [
+    {
+      "status": "approved",
+      "provenance": {
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Retain qu provisionally; the glottal and lateral alternatives remain source evidence.",
+        "certainty": "provisional"
+      },
+      "target": {
+        "kind": "series_root"
+      },
+      "fields": {
+        "root": {
+          "before": "lu",
+          "after": "qu"
+        }
+      }
+    }
+  ]
 }

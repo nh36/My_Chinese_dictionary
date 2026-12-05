@@ -103,6 +103,20 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 build_book.apply_approved_curation([record], directory)
 
+    def test_retained_root_decisions_apply_to_both_accepted_and_upstream_values(self) -> None:
+        directory = ROOT / 'data/entries/curation'
+        for ident in ('03-18', '05-20', '13-14', '17-08', '28-15'):
+            decision = json.loads((directory / f'{ident}.json').read_text(encoding='utf-8'))['canonical_scoped_decisions'][0]
+            change = decision['fields']['root']
+            for value in (change['before'], change['after']):
+                with self.subTest(series=ident, root=value):
+                    record = json.loads((ROOT / f'data/entries/integrated_series/{ident}.json').read_text(encoding='utf-8'))
+                    record['curated_entry']['resolved_series_root']['root'] = value
+                    record['curated_entry']['unrelated_test_field'] = 'preserved'
+                    build_book.apply_approved_curation([record], directory)
+                    self.assertEqual(record['curated_entry']['resolved_series_root']['root'], change['after'])
+                    self.assertEqual(record['curated_entry']['unrelated_test_field'], 'preserved')
+
     def test_graph_identity_decision_preserves_source_evidence(self) -> None:
         records = build_book.load_integrated_records(ROOT / 'data/entries/integrated_series')
         record = next(r for r in records if r['id'] == '14-14')

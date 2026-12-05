@@ -712,5 +712,24 @@
     "text": "The uvular value qaṅ is retained for the graphic element; Pang's uvular and uvular-lateral analyses and the etymological relationship of 餉 and 饟 do not require treating a lexical reconstruction as the value of the entire series. Schuessler compares material in other series \\parencite[78]{schuessler-2009}.",
     "status": "published",
     "provenance": "Canonical dictionary commentary approved in e275aef; transferred from renderer."
-  }
+  },
+  "canonical_scoped_decisions": [
+    {
+      "status": "approved",
+      "provenance": {
+        "source": "Authorial instructions, 2026-12-05",
+        "purpose": "Retain the uvular series value; the lexical evidence for 餉 does not by itself establish the value of the graphic phonetic.",
+        "certainty": "accepted"
+      },
+      "target": {
+        "kind": "series_root"
+      },
+      "fields": {
+        "root": {
+          "before": "laṅ",
+          "after": "qaṅ"
+        }
+      }
+    }
+  ]
 }

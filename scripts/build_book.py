@@ -214,6 +214,17 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
                     forms.append(form)
 
 
+def apply_effective_editorial_state(records: list[dict[str, Any]], curation_dir: Path) -> None:
+    """Apply approved decisions and number the document actually rendered."""
+    apply_approved_curation(records, curation_dir)
+    # Imported here to avoid a module cycle: the numbering module shares our plan.
+    import number_phonetic_transcriptions
+    entries = [record['curated_entry'] for record in records if record.get('curated_entry')]
+    number_phonetic_transcriptions.apply_numbering(
+        entries, records, preserve_candidate_rendering=True
+    )
+
+
 def group_records_by_rhyme_section(records: list[dict[str, Any]]) -> list[tuple[int, list[dict[str, Any]]]]:
     grouped: dict[int, list[dict[str, Any]]] = defaultdict(list)
     for record in records:
@@ -589,14 +600,7 @@ def main() -> int:
         return 1
 
     if integrated_series_dir == resolve_repo_path(repo_root, DEFAULT_INTEGRATED_SERIES_DIR):
-        apply_approved_curation(records, repo_root / 'data/entries/curation')
-        # Number the same effective records that will be rendered. Imported
-        # here to avoid a module cycle: the numbering module shares our plan.
-        import number_phonetic_transcriptions
-        entries = [record['curated_entry'] for record in records if record.get('curated_entry')]
-        number_phonetic_transcriptions.apply_numbering(
-            entries, records, preserve_candidate_rendering=True
-        )
+        apply_effective_editorial_state(records, repo_root / 'data/entries/curation')
 
     semantic_data = render_curated_series.load_semantic_items(semantic_json_path)
     rendered_manifest: list[dict[str, Any]] = []
