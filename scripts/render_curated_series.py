@@ -2334,7 +2334,9 @@ def render_semantic_section(semantic_data: dict[str, Any]) -> list[str]:
         abbreviation = item.get("abbreviation") or ""
         expanded = item.get("expanded_latin") or ""
         notes = item.get("notes") or ""
-        body = graph
+        # Keep the Unicode graph in the source data; use the existing glyph
+        # image when the book's configured fonts cannot render this character.
+        body = {"𣒚": r"\includegraphics[width=4mm]{U+2349A.png}"}.get(graph, graph)
         if abbreviation:
             body += rf" \textbf{{{abbreviation}}}"
         if expanded and expanded != abbreviation:

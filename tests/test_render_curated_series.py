@@ -17,6 +17,14 @@ import render_curated_series  # noqa: E402
 
 
 class RenderCuratedSeriesTests(unittest.TestCase):
+    def test_semantic_missing_glyph_uses_image_without_changing_source(self):
+        item = {"graph_raw": "𣒚", "expanded_latin": "foll(is)"}
+        rendered = "\n".join(render_curated_series.render_semantic_section({"items": [item]}))
+        self.assertIn(r"\includegraphics[width=4mm]{U+2349A.png}", rendered)
+        self.assertIn("foll(is)", rendered)
+        self.assertEqual(item["graph_raw"], "𣒚")
+        self.assertTrue((ROOT / "hard-character-images/U+2349A.png").is_file())
+
     def load_active_entries(self) -> list[dict[str, object]]:
         active_ids = set(render_curated_series.DEFAULT_IDS)
         entries = evaluate_pilot_render.load_curated_entries(ROOT / "data/entries/curation")

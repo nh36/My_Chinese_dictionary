@@ -26,10 +26,8 @@ retained for editorial review. The unselected blocks for 01-18, 01-22 and
 01-34 are retained under their existing identifiers without assigning new
 Schuessler numbers.
 
-XeLaTeX reports a missing glyph for 𣒚 in the semantic-component list
-(`foll`); this affects the printed character and needs a separately reviewed
-font or glyph remedy. Its appearance is not established by a successful
-build alone.
+The semantic-component renderer uses the existing `U+2349A.png` image for
+𣒚 (`foll`), while preserving the original Unicode graph in the semantic data.
 
 This does not resolve reproducibility of the snapshots from upstream data:
 the refresh divergence described above remains open. Do not run
@@ -54,9 +52,42 @@ ignoring timestamps. The source of the divergent curated root and addition
 decisions still needs to be established and reconciled with the checked-in
 snapshots.
 
+## Historical pipeline and field-level observations
+
+The batch-ingestion pipeline (`scripts/ingest_series_batches.py`,
+`pipeline_commands`) runs root resolution, semantic evidence generation and
+document-wide numbering before rendering. The integrated refresh in
+`scripts/build_book.py` instead invokes only the two integration scripts. The
+integrated 01-51 snapshot was last changed in `d4af144bb` on 30 June 2026;
+its upstream curation was subsequently changed in `8dd7d1082` on 4 July.
+These observations identify both a missing sequence and differing historical
+states, but do not establish that rerunning the newer pipeline would preserve
+the book or settle which editorial decisions should be retained.
+
+For 821 checked-in integrated entries that have both an embedded curation
+record and a corresponding upstream curation file, comparison of the nested
+root fields found 20 differences in underlying `root`, 528 in
+`division_class`, 529 in `mark_required`, 212 in `display_root`, and 167 in
+`ordinal`. These categories overlap; presence versus absence is counted as a
+difference, and none of these numbers by itself establishes an error. For
+01-51 both underlying roots are `ra`, with ordinals 1 and 2. For 01-46 both
+are `la`, but the snapshot has an explicit type-a display and ordinal 2,
+whereas upstream has no division mark and ordinal 3. This comparison does not
+yet account for all graph, reading, semantic or note changes. The upstream
+refresh remains unsafe until those differences are reconciled.
+
 The compiled canonical PDF was inspected at page 19: the restored 01-34 牙
 block includes 鴉 ・ae and the glottal symbol is visibly rendered. The build
-command was `python3 scripts/build_book.py`; its XeLaTeX run succeeded but
-reported the 𣒚 missing glyph described above. An existing image is available
-at `hard-character-images/U+2349A.png`; integrating it into the semantic list
-and verifying the result remains separate work.
+command was `python3 scripts/build_book.py`; that earlier XeLaTeX run
+reported the 𣒚 missing glyph. The renderer now uses the existing image at
+`hard-character-images/U+2349A.png` for this semantic-component graph.
+The subsequent `python3 scripts/build_book.py` completed successfully without
+that missing-glyph warning. The image was inspected on PDF page 12; the
+structured semantic data retains the original Unicode character.
+
+The renderer manifest now links all 126 current hand-authored blocks to
+rendered entries by exact sanitized source text. Missing or multiply matching
+blocks are reported explicitly. This is provenance accounting, not yet a
+complete structural interpretation of each graph, reading or hierarchy, and
+the existing occurrence-based block identifiers are not durable under
+reordering.

@@ -38,6 +38,20 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         self.assertFalse([r['source_block_id'] for r in result['records']
                           if r['disposition'] != 'raw_block_rendered'])
 
+    def test_rendered_manifest_accounts_for_every_hand_source_block(self) -> None:
+        manifest = json.loads((ROOT / 'build/book.manifest.json').read_text(encoding='utf-8'))
+        self.assertEqual(manifest['unresolved_source_blocks'], [])
+        blocks = [block for entry in manifest['entries'] for block in entry.get('source_blocks', [])]
+        self.assertEqual(len(blocks), 126)
+        self.assertEqual(len({block['source_block_id'] for block in blocks}), 126)
+
+    def test_source_manifest_does_not_guess_at_missing_or_duplicate_matches(self) -> None:
+        grouped = build_integrated_series.group_source_entries([{'id': '01-18', 'raw_block': 'abc'}], 'main.tex')
+        for entries in ([], [{'gsc_id': '01-18', 'rendered_latex': 'abc'}] * 2):
+            unresolved = build_book.attach_source_provenance(entries, grouped)
+            self.assertEqual(len(unresolved), 1)
+            self.assertEqual(unresolved[0]['matching_rendered_entries'], len(entries))
+
     def test_manifest_excludes_unlisted_integrated_files(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

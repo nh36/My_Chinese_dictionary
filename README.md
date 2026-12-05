@@ -20,11 +20,10 @@ Build the canonical generated book:
 python3 scripts/build_book.py
 ```
 
-To refresh integrated-series inputs before rendering the book:
-
-```sh
-python3 scripts/build_book.py --refresh-integrated
-```
+Do not refresh the integrated inputs in the canonical checkout: the current
+upstream curation and checked-in integrated snapshots diverge, and a refresh
+changes unrelated scholarly content. Investigate refreshes in an isolated
+worktree as described in [the build reconciliation notes](docs/hill-migration-build-blocker.md).
 
 Open the canonical generated book:
 
@@ -243,7 +242,9 @@ Promote those packets into working curation files:
 python3 scripts/promote_series_packets.py
 ```
 
-Refresh the full pilot curation layer in the current safe order:
+The historical pilot curation sequence below mutates curation files and does
+not reproduce the current canonical book. Run it only in an isolated worktree
+when investigating the reconciliation:
 
 ```sh
 python3 scripts/export_series_packets.py

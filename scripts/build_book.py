@@ -12,6 +12,7 @@ from pathlib import Path
 from typing import Any
 
 import render_curated_series
+import build_integrated_series
 
 
 DEFAULT_MAIN_TEX = "main.tex"
@@ -52,6 +53,23 @@ ROOT_ARTIFACT_SUFFIXES = [
     ".xdv",
 ]
 TEX_ENTRY_ID_RE = re.compile(r"\\paragraph\{\\textoversetlarge\{(\d{2}-\d{2})\}")
+
+
+def attach_source_provenance(manifest: list[dict[str, Any]], grouped: dict[str, list[dict[str, Any]]]) -> list[dict[str, Any]]:
+    """Associate source blocks only when their sanitized text is actually emitted."""
+    unresolved = []
+    for series, blocks in grouped.items():
+        for block in blocks:
+            raw = sanitize_hand_entry(block.get("raw_block", ""))
+            matches = [entry for entry in manifest if entry["gsc_id"] == series
+                       and raw and raw in entry["rendered_latex"]]
+            provenance = {"source_block_id": block["source_block_id"], "source_path": "main.tex",
+                          "start_line": block.get("start_line"), "head": block.get("head")}
+            if len(matches) == 1:
+                matches[0].setdefault("source_blocks", []).append(provenance)
+            else:
+                unresolved.append({**provenance, "gsc_id": series, "matching_rendered_entries": len(matches)})
+    return unresolved
 
 
 def resolve_repo_path(repo_root: Path, raw_path: str) -> Path:
@@ -499,8 +517,12 @@ def main() -> int:
         encoding="utf-8",
     )
     print(f"Wrote canonical book TeX: {output_tex_path}")
+    source_inventory = repo_root / "data/current_tex_entries.json"
+    unresolved_sources = attach_source_provenance(rendered_manifest, build_integrated_series.load_current_entries(source_inventory))
     output_tex_path.with_suffix('.manifest.json').write_text(
         json.dumps({"description": "Entries emitted by the canonical renderer; LaTeX retains detailed content.",
+                    "source_matching": "Exact sanitized source block within a rendered entry; structural analysis unresolved.",
+                    "unresolved_source_blocks": unresolved_sources,
                     "entries": rendered_manifest}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     if not args.no_compile:
