@@ -1,8 +1,9 @@
 from __future__ import annotations
 
 import copy
-import copy
+import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -117,7 +118,7 @@ class NumberPhoneticTranscriptionsTests(unittest.TestCase):
         self.assertEqual(generated["resolved_series_root"]["display_root"], "tak₂")
         self.assertEqual(summary["order_source"], "integrated_render_order")
 
-    def test_integrated_order_still_numbers_mutables_missing_from_integrated_records(self) -> None:
+    def test_integrated_order_does_not_number_inactive_entries(self) -> None:
         covered = self.make_entry("23-27", "pen")
         uncovered = self.make_entry("23-24", "pen")
         integrated_records = [
@@ -130,7 +131,34 @@ class NumberPhoneticTranscriptionsTests(unittest.TestCase):
         )
 
         self.assertEqual(covered["resolved_series_root"]["display_root"], "pen")
-        self.assertEqual(uncovered["resolved_series_root"]["display_root"], "pen₂")
+        self.assertEqual(uncovered["resolved_series_root"]["display_root"], "pen")
+        self.assertNotIn("ordinal", uncovered["resolved_series_root"])
+
+    def test_manifest_excludes_stray_records_from_numbering_and_renderer(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            parent = Path(temp)
+            directory = parent / "integrated_series"
+            directory.mkdir()
+            active = self.make_integrated_record("02-01", render_mode="generated_missing_series")
+            stray = self.make_integrated_record("01-01", render_mode="generated_missing_series")
+            for record in (active, stray):
+                (directory / (record["id"] + ".json")).write_text(json.dumps(record), encoding="utf-8")
+            (parent / "integrated_series_manifest.json").write_text(json.dumps({"records": ["02-01"]}), encoding="utf-8")
+            records = number_phonetic_transcriptions.load_integrated_records(directory)
+            self.assertEqual([record["id"] for record in records], ["02-01"])
+            entries = [self.make_entry("01-01", "ka"), self.make_entry("02-01", "ka")]
+            number_phonetic_transcriptions.apply_numbering(entries, records)
+            first = copy.deepcopy(entries)
+            number_phonetic_transcriptions.apply_numbering(entries, records)
+            self.assertEqual(entries, first)
+            self.assertEqual(entries[1]["resolved_series_root"]["display_root"], "ka")
+
+    def test_numbering_rejects_missing_active_manifest(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp) / "integrated_series"
+            directory.mkdir()
+            with self.assertRaises(FileNotFoundError):
+                number_phonetic_transcriptions.load_integrated_records(directory)
 
     def test_29_12_29_13_numbering_uses_canonical_visible_order(self) -> None:
         entry_2912 = self.make_entry("29-12", "ʔit")

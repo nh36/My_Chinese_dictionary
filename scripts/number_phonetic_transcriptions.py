@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Any
 
 import build_semantic_evidence
+import build_book
 import hierarchy_utils
 import render_curated_series
 
@@ -217,11 +218,12 @@ def iter_document_root_occurrences(entries: list[dict[str, Any]]) -> list[dict[s
 
 def load_integrated_records(series_dir: Path) -> list[dict[str, Any]]:
     if not series_dir.exists():
-        return []
-    return [
-        json.loads(path.read_text(encoding="utf-8"))
-        for path in sorted(series_dir.glob("*.json"), key=lambda path: render_curated_series.entry_sort_key({"id": path.stem}))
-    ]
+        raise FileNotFoundError(f"Integrated series directory not found: {series_dir}")
+    if series_dir.name == "integrated_series" and not (series_dir.parent / "integrated_series_manifest.json").is_file():
+        raise FileNotFoundError(f"Active series manifest missing for {series_dir}")
+    # Use the same manifest, validation and ordering as the canonical renderer.
+    # In particular, an experimental JSON file must not affect book numbering.
+    return build_book.load_integrated_records(series_dir)
 
 
 def iter_integrated_document_root_occurrences(
@@ -229,7 +231,7 @@ def iter_integrated_document_root_occurrences(
     integrated_records: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
     entry_by_id = {entry["id"]: entry for entry in entries if entry.get("id")}
-    ordered_records = sorted(integrated_records, key=render_curated_series.entry_sort_key)
+    ordered_records = sorted(integrated_records, key=build_book.integrated_record_sort_key)
     occurrences: list[dict[str, Any]] = []
 
     for record in ordered_records:
@@ -270,32 +272,6 @@ def iter_integrated_document_root_occurrences(
     return occurrences
 
 
-def iter_uncovered_mutable_root_occurrences(
-    entries: list[dict[str, Any]],
-    integrated_occurrences: list[dict[str, Any]],
-) -> list[dict[str, Any]]:
-    # Integrated records can omit generated entries (or omit their mutable roots via render mode).
-    # Continue numbering those mutable roots so display labels stay globally unique.
-    seen_root_data_ids = {
-        id(occurrence["root_data"])
-        for occurrence in integrated_occurrences
-        if occurrence.get("mutable") and occurrence.get("root_data") is not None
-    }
-    uncovered: list[dict[str, Any]] = []
-    for occurrence in iter_document_root_occurrences(entries):
-        if not occurrence.get("mutable"):
-            continue
-        root_data = occurrence.get("root_data")
-        if root_data is None:
-            continue
-        marker = id(root_data)
-        if marker in seen_root_data_ids:
-            continue
-        seen_root_data_ids.add(marker)
-        uncovered.append(occurrence)
-    return uncovered
-
-
 def apply_numbering(
     entries: list[dict[str, Any]],
     integrated_records: list[dict[str, Any]] | None = None,
@@ -307,9 +283,8 @@ def apply_numbering(
     report_rows: list[dict[str, Any]] = []
     order_source = "curation_order"
 
-    if integrated_records:
+    if integrated_records is not None:
         occurrences = iter_integrated_document_root_occurrences(entries, integrated_records)
-        occurrences.extend(iter_uncovered_mutable_root_occurrences(entries, occurrences))
         order_source = "integrated_render_order"
     else:
         occurrences = iter_document_root_occurrences(entries)
@@ -348,7 +323,10 @@ def apply_numbering(
             }
         )
 
+    active_ids = {record.get("id") for record in integrated_records} if integrated_records is not None else None
     for entry in entries:
+        if active_ids is not None and entry.get("id") not in active_ids:
+            continue
         candidate_map = {candidate["character"]: candidate for candidate in entry.get("proposed_additions", [])}
         for candidate in entry.get("proposed_additions", []):
             parent_display_root = build_semantic_evidence.resolve_parent_display_root_for_candidate(
@@ -419,7 +397,7 @@ def main() -> int:
     curation_dir = Path(args.curation_dir)
     entries = load_entries(curation_dir)
     integrated_records = load_integrated_records(Path(args.integrated_series_dir))
-    summary = apply_numbering(entries, integrated_records=integrated_records or None)
+    summary = apply_numbering(entries, integrated_records=integrated_records)
     write_entries(entries, curation_dir)
     report_path = Path(args.report_out)
     report_path.parent.mkdir(parents=True, exist_ok=True)
