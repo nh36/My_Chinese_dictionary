@@ -618,8 +618,13 @@ def main() -> int:
         encoding="utf-8",
     )
     print(f"Wrote canonical book TeX: {output_tex_path}")
-    source_inventory = repo_root / "data/current_tex_entries.json"
-    unresolved_sources = attach_source_provenance(rendered_manifest, build_integrated_series.load_current_entries(source_inventory))
+    # Provenance must describe the source used by this build, not a possibly
+    # stale checked-in extraction of an earlier version of main.tex.
+    source_entries = build_integrated_series.extract_tex_entries.extract_entries(
+        main_tex_path.read_text(encoding="utf-8"), source_path=str(main_tex_path)
+    )["entries"]
+    source_blocks = build_integrated_series.group_source_entries(source_entries, "main.tex")
+    unresolved_sources = attach_source_provenance(rendered_manifest, source_blocks)
     output_tex_path.with_suffix('.manifest.json').write_text(
         json.dumps({"description": "Entries emitted by the canonical renderer; LaTeX retains detailed content.",
                     "source_matching": "Exact sanitized source block within a rendered entry; structural analysis unresolved.",

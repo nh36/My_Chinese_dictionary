@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -44,6 +45,23 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         blocks = [block for entry in manifest['entries'] for block in entry.get('source_blocks', [])]
         self.assertEqual(len(blocks), 126)
         self.assertEqual(len({block['source_block_id'] for block in blocks}), 126)
+
+    def test_build_manifest_checks_the_actual_main_tex_input(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            source = (ROOT / 'main.tex').read_text(encoding='utf-8')
+            original = r'\textit{khaX};'
+            self.assertEqual(source.count(original), 1)
+            altered = directory / 'main.tex'
+            altered.write_text(source.replace(original, r'\textit{khaH};'), encoding='utf-8')
+            output = directory / 'book.tex'
+            subprocess.run([sys.executable, str(ROOT / 'scripts/build_book.py'),
+                            '--main-tex', str(altered), '--output-tex', str(output),
+                            '--report-out', str(directory / 'report.md'), '--no-compile'],
+                           cwd=ROOT, check=True, capture_output=True, text=True)
+            manifest = json.loads(output.with_suffix('.manifest.json').read_text(encoding='utf-8'))
+            unresolved = {item['source_block_id'] for item in manifest['unresolved_source_blocks']}
+            self.assertIn('main.tex:18-01:1', unresolved)
 
     def test_source_manifest_does_not_guess_at_missing_or_duplicate_matches(self) -> None:
         grouped = build_integrated_series.group_source_entries([{'id': '01-18', 'raw_block': 'abc'}], 'main.tex')
