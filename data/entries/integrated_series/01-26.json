@@ -76,7 +76,15 @@
     "present_in_both_hand_sources",
     "hand_checked"
   ],
-  "conflicts": [],
+  "conflicts": [
+    {
+      "kind": "multiple_current_source_blocks",
+      "source_block_ids": [
+        "main.tex:01-26:1",
+        "main.tex:01-26:2"
+      ]
+    }
+  ],
   "normalized_notes": [],
   "note_summary": {
     "total": 0,
@@ -85,5 +93,150 @@
     "by_visibility": {},
     "by_recommended_rendering": {}
   },
-  "render_mode": "hand_only"
+  "render_mode": "hand_only",
+  "current_source_blocks": [
+    {
+      "id": "01-26",
+      "section": "The dictionary itself",
+      "subsection": "-a",
+      "start_line": 2114,
+      "end_line": 2124,
+      "line_count": 11,
+      "head": {
+        "type": "character",
+        "raw": "\\huge{雨}",
+        "heading_extra_raw": "",
+        "characters": [
+          "雨"
+        ],
+        "image_refs": []
+      },
+      "context_environments": [
+        {
+          "name": "multicols",
+          "arg": "2"
+        }
+      ],
+      "raw_block": "\\paragraph{\\textoversetlarge{01-26}{\\huge{雨}}}\t\n%雨\t%yu4\t\n\\textit{ḫiuH},\t%hjuH\t0100a\n%雨\t%yu3\t\n\\textit{ḫiuX};\t%hjuX\t0100a\n\n\n\n\n\n\\begin{spacing}{0.7}",
+      "raw_body": "%雨\t%yu4\t\n\\textit{ḫiuH},\t%hjuH\t0100a\n%雨\t%yu3\t\n\\textit{ḫiuX};\t%hjuX\t0100a\n\n\n\n\n\n\\begin{spacing}{0.7}",
+      "paragraph_line_raw": "\\paragraph{\\textoversetlarge{01-26}{\\huge{雨}}}\t",
+      "chinese_characters": [
+        "雨"
+      ],
+      "commented_pinyin": [
+        "yu4",
+        "yu3"
+      ],
+      "mc_forms": [
+        "ḫiuH",
+        "ḫiuX"
+      ],
+      "gsr_markers": [
+        "0100a"
+      ],
+      "image_refs": [],
+      "itemize": {
+        "block_count": 0,
+        "max_depth": 0,
+        "events": []
+      },
+      "source_block_id": "main.tex:01-26:1"
+    },
+    {
+      "id": "01-26",
+      "section": "The dictionary itself",
+      "subsection": "-a",
+      "start_line": 3346,
+      "end_line": 3355,
+      "line_count": 10,
+      "head": {
+        "type": "character",
+        "raw": "\\huge{雨}",
+        "heading_extra_raw": "",
+        "characters": [
+          "雨"
+        ],
+        "image_refs": []
+      },
+      "context_environments": [
+        {
+          "name": "multicols",
+          "arg": "2"
+        }
+      ],
+      "raw_block": "\\paragraph{\\textoversetlarge{01-26}{\\huge{雨}}}\t\n%{\\large{xx\\textoverset{x}{x}}}, \n%雨\t%yu4\t\n\\textit{ḫiuH},\t%hjuH\t0100a\n%雨\t%yu3\t\n\\textit{ḫiuX},\t%hjuX\t0100a\n\n\n\n",
+      "raw_body": "%{\\large{xx\\textoverset{x}{x}}}, \n%雨\t%yu4\t\n\\textit{ḫiuH},\t%hjuH\t0100a\n%雨\t%yu3\t\n\\textit{ḫiuX},\t%hjuX\t0100a\n\n\n\n",
+      "paragraph_line_raw": "\\paragraph{\\textoversetlarge{01-26}{\\huge{雨}}}\t",
+      "chinese_characters": [
+        "雨"
+      ],
+      "commented_pinyin": [
+        "yu4",
+        "yu3"
+      ],
+      "mc_forms": [
+        "ḫiuH",
+        "ḫiuX"
+      ],
+      "gsr_markers": [
+        "0100a"
+      ],
+      "image_refs": [],
+      "itemize": {
+        "block_count": 0,
+        "max_depth": 0,
+        "events": []
+      },
+      "source_block_id": "main.tex:01-26:2"
+    }
+  ],
+  "additional_hand_entries": [
+    {
+      "id": "01-26",
+      "section": "The dictionary itself",
+      "subsection": "-a",
+      "start_line": 2114,
+      "end_line": 2124,
+      "line_count": 11,
+      "head": {
+        "type": "character",
+        "raw": "\\huge{雨}",
+        "heading_extra_raw": "",
+        "characters": [
+          "雨"
+        ],
+        "image_refs": []
+      },
+      "context_environments": [
+        {
+          "name": "multicols",
+          "arg": "2"
+        }
+      ],
+      "raw_block": "\\paragraph{\\textoversetlarge{01-26}{\\huge{雨}}}\t\n%雨\t%yu4\t\n\\textit{ḫiuH},\t%hjuH\t0100a\n%雨\t%yu3\t\n\\textit{ḫiuX};\t%hjuX\t0100a\n\n\n\n\n\n\\begin{spacing}{0.7}",
+      "raw_body": "%雨\t%yu4\t\n\\textit{ḫiuH},\t%hjuH\t0100a\n%雨\t%yu3\t\n\\textit{ḫiuX};\t%hjuX\t0100a\n\n\n\n\n\n\\begin{spacing}{0.7}",
+      "paragraph_line_raw": "\\paragraph{\\textoversetlarge{01-26}{\\huge{雨}}}\t",
+      "chinese_characters": [
+        "雨"
+      ],
+      "commented_pinyin": [
+        "yu4",
+        "yu3"
+      ],
+      "mc_forms": [
+        "ḫiuH",
+        "ḫiuX"
+      ],
+      "gsr_markers": [
+        "0100a"
+      ],
+      "image_refs": [],
+      "itemize": {
+        "block_count": 0,
+        "max_depth": 0,
+        "events": []
+      },
+      "source_block_id": "main.tex:01-26:1"
+    }
+  ]
 }

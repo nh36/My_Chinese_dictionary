@@ -74,7 +74,15 @@
     "present_in_both_hand_sources",
     "hand_checked"
   ],
-  "conflicts": [],
+  "conflicts": [
+    {
+      "kind": "multiple_current_source_blocks",
+      "source_block_ids": [
+        "main.tex:01-34:1",
+        "main.tex:01-34:2"
+      ]
+    }
+  ],
   "normalized_notes": [],
   "note_summary": {
     "total": 0,
@@ -83,5 +91,242 @@
     "by_visibility": {},
     "by_recommended_rendering": {}
   },
-  "render_mode": "hand_only"
+  "render_mode": "hand_only",
+  "current_source_blocks": [
+    {
+      "id": "01-34",
+      "section": "The dictionary itself",
+      "subsection": "-a",
+      "start_line": 2299,
+      "end_line": 2342,
+      "line_count": 44,
+      "head": {
+        "type": "character",
+        "raw": "\\huge{牙}",
+        "heading_extra_raw": "",
+        "characters": [
+          "牙"
+        ],
+        "image_refs": []
+      },
+      "context_environments": [
+        {
+          "name": "multicols",
+          "arg": "2"
+        },
+        {
+          "name": "spacing",
+          "arg": "0.7"
+        }
+      ],
+      "raw_block": "\\paragraph{\\textoversetlarge{01-34}{\\huge{牙}}}\t\n%牙\t%ya2\t\n{\\large{qr\\textoverset{a}{a}}},\n\\textit{ṅae};\t%ngae\t0037a\n庌\t%ya3\t\n{\\large{{\\textsuperscript{lax·}}qr\\textoverset{a}{a}}},\n\\textit{ṅaeX};\t%ngaeX\t0037c\n芽\t%ya2\t\n{\\large{{\\textsuperscript{herb·}}qr\\textoverset{a}{a}}},\n\\textit{ṅae};\t%ngae\t0037d\n訝\t%ya4\t\n{\\large{{\\textsuperscript{dic·}}qr\\textoverset{a}{a}}},\n\\textit{ṅaeH};\t%ngaeH\t0037e\n迓\t%ya4\t\n{\\large{{\\textsuperscript{amb·}}qr\\textoverset{a}{a}}},\n\\textit{ṅaeH};\t%ngaeH\t0037f\n雅\t%ya3\t\n{\\large{qr\\textoverset{a}{a}{\\textsuperscript{·passer}}}},\n\\textit{ṅaeX};\t%ngaeX\t0037g\n鴉\t%ya1\t\n{\\large{qr\\textoverset{a}{a}{\\textsuperscript{·av}}}},\n\\textit{・ae};\t%'ae\t0037h\n\\begin{itemize}\n    \\item {\\Large{邪}}\n%邪\t%ya2\t\n\\textit{yae},\t%yae\t0047a\n%邪\t%xie2\t\n\\textit{ziae},\t%zjae\t0047a\n%邪\t%xu2\t\n\\textit{ziə};\t%zjo\t0047a\n耶\t%ye2\t\n{\\large{{\\textsuperscript{aur·}}xxx}},\n\\textit{yiae};\t%yae\t0047b\n衺\t%xie2\t\n{\\large{{\\textsuperscript{vest:}}qra}}, \n%从衣牙声\n\\textit{ziae}.\\footnote{I need to look into why this character is put in GSR 0047 and not GSR 0037.}\t%zjae\t0047c\n\\end{itemize}\n\\end{spacing}\n\n\n   \n\n",
+      "raw_body": "%牙\t%ya2\t\n{\\large{qr\\textoverset{a}{a}}},\n\\textit{ṅae};\t%ngae\t0037a\n庌\t%ya3\t\n{\\large{{\\textsuperscript{lax·}}qr\\textoverset{a}{a}}},\n\\textit{ṅaeX};\t%ngaeX\t0037c\n芽\t%ya2\t\n{\\large{{\\textsuperscript{herb·}}qr\\textoverset{a}{a}}},\n\\textit{ṅae};\t%ngae\t0037d\n訝\t%ya4\t\n{\\large{{\\textsuperscript{dic·}}qr\\textoverset{a}{a}}},\n\\textit{ṅaeH};\t%ngaeH\t0037e\n迓\t%ya4\t\n{\\large{{\\textsuperscript{amb·}}qr\\textoverset{a}{a}}},\n\\textit{ṅaeH};\t%ngaeH\t0037f\n雅\t%ya3\t\n{\\large{qr\\textoverset{a}{a}{\\textsuperscript{·passer}}}},\n\\textit{ṅaeX};\t%ngaeX\t0037g\n鴉\t%ya1\t\n{\\large{qr\\textoverset{a}{a}{\\textsuperscript{·av}}}},\n\\textit{・ae};\t%'ae\t0037h\n\\begin{itemize}\n    \\item {\\Large{邪}}\n%邪\t%ya2\t\n\\textit{yae},\t%yae\t0047a\n%邪\t%xie2\t\n\\textit{ziae},\t%zjae\t0047a\n%邪\t%xu2\t\n\\textit{ziə};\t%zjo\t0047a\n耶\t%ye2\t\n{\\large{{\\textsuperscript{aur·}}xxx}},\n\\textit{yiae};\t%yae\t0047b\n衺\t%xie2\t\n{\\large{{\\textsuperscript{vest:}}qra}}, \n%从衣牙声\n\\textit{ziae}.\\footnote{I need to look into why this character is put in GSR 0047 and not GSR 0037.}\t%zjae\t0047c\n\\end{itemize}\n\\end{spacing}\n\n\n   \n\n",
+      "paragraph_line_raw": "\\paragraph{\\textoversetlarge{01-34}{\\huge{牙}}}\t",
+      "chinese_characters": [
+        "牙",
+        "庌",
+        "芽",
+        "訝",
+        "迓",
+        "雅",
+        "鴉",
+        "邪",
+        "耶",
+        "衺",
+        "从",
+        "衣",
+        "声"
+      ],
+      "commented_pinyin": [
+        "ya2",
+        "ya3",
+        "ya4",
+        "ya1",
+        "xie2",
+        "xu2",
+        "ye2"
+      ],
+      "mc_forms": [
+        "ṅae",
+        "ṅaeX",
+        "ṅaeH",
+        "・ae",
+        "yae",
+        "ziae",
+        "ziə",
+        "yiae"
+      ],
+      "gsr_markers": [
+        "0037a",
+        "0037c",
+        "0037d",
+        "0037e",
+        "0037f",
+        "0037g",
+        "0037h",
+        "0047a",
+        "0047b",
+        "0047c"
+      ],
+      "image_refs": [],
+      "itemize": {
+        "block_count": 1,
+        "max_depth": 1,
+        "events": [
+          {
+            "line_number": 2321,
+            "kind": "begin",
+            "depth": 1
+          },
+          {
+            "line_number": 2336,
+            "kind": "end",
+            "depth": 1
+          }
+        ]
+      },
+      "source_block_id": "main.tex:01-34:1"
+    },
+    {
+      "id": "01-34",
+      "section": "The dictionary itself",
+      "subsection": "-a",
+      "start_line": 2343,
+      "end_line": 2346,
+      "line_count": 4,
+      "head": {
+        "type": "character",
+        "raw": "\\huge{舉}",
+        "heading_extra_raw": "",
+        "characters": [
+          "舉"
+        ],
+        "image_refs": []
+      },
+      "context_environments": [
+        {
+          "name": "multicols",
+          "arg": "2"
+        }
+      ],
+      "raw_block": "\\paragraph{\\textoversetlarge{01-34}{\\huge{舉}}}\t\n%舉\t%ju3\t\n\\textit{kiəX};\t%kjoX\t0075a\n",
+      "raw_body": "%舉\t%ju3\t\n\\textit{kiəX};\t%kjoX\t0075a\n",
+      "paragraph_line_raw": "\\paragraph{\\textoversetlarge{01-34}{\\huge{舉}}}\t",
+      "chinese_characters": [
+        "舉"
+      ],
+      "commented_pinyin": [
+        "ju3"
+      ],
+      "mc_forms": [
+        "kiəX"
+      ],
+      "gsr_markers": [
+        "0075a"
+      ],
+      "image_refs": [],
+      "itemize": {
+        "block_count": 0,
+        "max_depth": 0,
+        "events": []
+      },
+      "source_block_id": "main.tex:01-34:2"
+    }
+  ],
+  "additional_hand_entries": [
+    {
+      "id": "01-34",
+      "section": "The dictionary itself",
+      "subsection": "-a",
+      "start_line": 2299,
+      "end_line": 2342,
+      "line_count": 44,
+      "head": {
+        "type": "character",
+        "raw": "\\huge{牙}",
+        "heading_extra_raw": "",
+        "characters": [
+          "牙"
+        ],
+        "image_refs": []
+      },
+      "context_environments": [
+        {
+          "name": "multicols",
+          "arg": "2"
+        },
+        {
+          "name": "spacing",
+          "arg": "0.7"
+        }
+      ],
+      "raw_block": "\\paragraph{\\textoversetlarge{01-34}{\\huge{牙}}}\t\n%牙\t%ya2\t\n{\\large{qr\\textoverset{a}{a}}},\n\\textit{ṅae};\t%ngae\t0037a\n庌\t%ya3\t\n{\\large{{\\textsuperscript{lax·}}qr\\textoverset{a}{a}}},\n\\textit{ṅaeX};\t%ngaeX\t0037c\n芽\t%ya2\t\n{\\large{{\\textsuperscript{herb·}}qr\\textoverset{a}{a}}},\n\\textit{ṅae};\t%ngae\t0037d\n訝\t%ya4\t\n{\\large{{\\textsuperscript{dic·}}qr\\textoverset{a}{a}}},\n\\textit{ṅaeH};\t%ngaeH\t0037e\n迓\t%ya4\t\n{\\large{{\\textsuperscript{amb·}}qr\\textoverset{a}{a}}},\n\\textit{ṅaeH};\t%ngaeH\t0037f\n雅\t%ya3\t\n{\\large{qr\\textoverset{a}{a}{\\textsuperscript{·passer}}}},\n\\textit{ṅaeX};\t%ngaeX\t0037g\n鴉\t%ya1\t\n{\\large{qr\\textoverset{a}{a}{\\textsuperscript{·av}}}},\n\\textit{・ae};\t%'ae\t0037h\n\\begin{itemize}\n    \\item {\\Large{邪}}\n%邪\t%ya2\t\n\\textit{yae},\t%yae\t0047a\n%邪\t%xie2\t\n\\textit{ziae},\t%zjae\t0047a\n%邪\t%xu2\t\n\\textit{ziə};\t%zjo\t0047a\n耶\t%ye2\t\n{\\large{{\\textsuperscript{aur·}}xxx}},\n\\textit{yiae};\t%yae\t0047b\n衺\t%xie2\t\n{\\large{{\\textsuperscript{vest:}}qra}}, \n%从衣牙声\n\\textit{ziae}.\\footnote{I need to look into why this character is put in GSR 0047 and not GSR 0037.}\t%zjae\t0047c\n\\end{itemize}\n\\end{spacing}\n\n\n   \n\n",
+      "raw_body": "%牙\t%ya2\t\n{\\large{qr\\textoverset{a}{a}}},\n\\textit{ṅae};\t%ngae\t0037a\n庌\t%ya3\t\n{\\large{{\\textsuperscript{lax·}}qr\\textoverset{a}{a}}},\n\\textit{ṅaeX};\t%ngaeX\t0037c\n芽\t%ya2\t\n{\\large{{\\textsuperscript{herb·}}qr\\textoverset{a}{a}}},\n\\textit{ṅae};\t%ngae\t0037d\n訝\t%ya4\t\n{\\large{{\\textsuperscript{dic·}}qr\\textoverset{a}{a}}},\n\\textit{ṅaeH};\t%ngaeH\t0037e\n迓\t%ya4\t\n{\\large{{\\textsuperscript{amb·}}qr\\textoverset{a}{a}}},\n\\textit{ṅaeH};\t%ngaeH\t0037f\n雅\t%ya3\t\n{\\large{qr\\textoverset{a}{a}{\\textsuperscript{·passer}}}},\n\\textit{ṅaeX};\t%ngaeX\t0037g\n鴉\t%ya1\t\n{\\large{qr\\textoverset{a}{a}{\\textsuperscript{·av}}}},\n\\textit{・ae};\t%'ae\t0037h\n\\begin{itemize}\n    \\item {\\Large{邪}}\n%邪\t%ya2\t\n\\textit{yae},\t%yae\t0047a\n%邪\t%xie2\t\n\\textit{ziae},\t%zjae\t0047a\n%邪\t%xu2\t\n\\textit{ziə};\t%zjo\t0047a\n耶\t%ye2\t\n{\\large{{\\textsuperscript{aur·}}xxx}},\n\\textit{yiae};\t%yae\t0047b\n衺\t%xie2\t\n{\\large{{\\textsuperscript{vest:}}qra}}, \n%从衣牙声\n\\textit{ziae}.\\footnote{I need to look into why this character is put in GSR 0047 and not GSR 0037.}\t%zjae\t0047c\n\\end{itemize}\n\\end{spacing}\n\n\n   \n\n",
+      "paragraph_line_raw": "\\paragraph{\\textoversetlarge{01-34}{\\huge{牙}}}\t",
+      "chinese_characters": [
+        "牙",
+        "庌",
+        "芽",
+        "訝",
+        "迓",
+        "雅",
+        "鴉",
+        "邪",
+        "耶",
+        "衺",
+        "从",
+        "衣",
+        "声"
+      ],
+      "commented_pinyin": [
+        "ya2",
+        "ya3",
+        "ya4",
+        "ya1",
+        "xie2",
+        "xu2",
+        "ye2"
+      ],
+      "mc_forms": [
+        "ṅae",
+        "ṅaeX",
+        "ṅaeH",
+        "・ae",
+        "yae",
+        "ziae",
+        "ziə",
+        "yiae"
+      ],
+      "gsr_markers": [
+        "0037a",
+        "0037c",
+        "0037d",
+        "0037e",
+        "0037f",
+        "0037g",
+        "0037h",
+        "0047a",
+        "0047b",
+        "0047c"
+      ],
+      "image_refs": [],
+      "itemize": {
+        "block_count": 1,
+        "max_depth": 1,
+        "events": [
+          {
+            "line_number": 2321,
+            "kind": "begin",
+            "depth": 1
+          },
+          {
+            "line_number": 2336,
+            "kind": "end",
+            "depth": 1
+          }
+        ]
+      },
+      "source_block_id": "main.tex:01-34:1"
+    }
+  ]
 }

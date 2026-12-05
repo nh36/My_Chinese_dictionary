@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -10,9 +11,43 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import build_integrated_series  # noqa: E402
+import build_book  # noqa: E402
 
 
 class BuildIntegratedSeriesTests(unittest.TestCase):
+    def test_duplicate_source_blocks_keep_distinct_identity(self) -> None:
+        blocks = [{"id": "01-18", "raw_block": "first"}, {"id": "01-18", "raw_block": "second"}]
+        grouped = build_integrated_series.group_source_entries(blocks, "source")
+        self.assertEqual([x["raw_block"] for x in grouped["01-18"]], ["first", "second"])
+        self.assertEqual(len({x["source_block_id"] for x in grouped["01-18"]}), 2)
+
+    def test_recovered_source_blocks_reach_canonical_tex(self) -> None:
+        book = (ROOT / "build/book.tex").read_text(encoding="utf-8")
+        for ident in ("01-18", "01-22", "01-26", "01-34"):
+            record = json.loads((ROOT / f"data/entries/integrated_series/{ident}.json").read_text(encoding="utf-8"))
+            self.assertTrue(any(c["kind"] == "multiple_current_source_blocks" for c in record["conflicts"]))
+            for block in record["additional_hand_entries"]:
+                self.assertIn(build_book.sanitize_hand_entry(block["raw_block"]), book)
+        self.assertIn(r"\includegraphics[width=8mm]{U+271A8.png}", book)
+        self.assertIn("鴉\t%ya1\n{\\large{qr\\textoverset{a}{a}{\\textsuperscript{·av}}}},\n\\textit{・ae}", book)
+
+    def test_all_hand_source_blocks_are_rendered(self) -> None:
+        import audit_source_preservation
+        result = audit_source_preservation.audit()
+        self.assertEqual(len(result['records']), 126)
+        self.assertFalse([r['source_block_id'] for r in result['records']
+                          if r['disposition'] != 'raw_block_rendered'])
+
+    def test_manifest_excludes_unlisted_integrated_files(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            directory = root / "integrated_series"
+            directory.mkdir()
+            (root / "integrated_series_manifest.json").write_text(json.dumps({"records": ["01-01"]}))
+            for ident in ("01-01", "01-02"):
+                (directory / f"{ident}.json").write_text(json.dumps({"id": ident}))
+            self.assertEqual([r["id"] for r in build_book.load_integrated_records(directory)], ["01-01"])
+
     def test_curated_gu_additions_reach_the_integrated_book(self) -> None:
         curated = json.loads((ROOT / "data/entries/curation/01-01.json").read_text(encoding="utf-8"))
         integrated = json.loads((ROOT / "data/entries/integrated_series/01-01.json").read_text(encoding="utf-8"))

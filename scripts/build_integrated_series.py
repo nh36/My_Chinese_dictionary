@@ -19,21 +19,27 @@ DEFAULT_CONFLICT_REPORT = "reports/integrated_series_conflicts.md"
 DEFAULT_SUMMARY_REPORT = "reports/integration_summary.md"
 
 
-def load_current_entries(path: Path) -> dict[str, dict[str, Any]]:
-    return {
-        entry["id"]: entry
-        for entry in json.loads(path.read_text(encoding="utf-8"))["entries"]
-        if entry.get("id")
-    }
+def group_source_entries(entries: list[dict[str, Any]], source: str) -> dict[str, list[dict[str, Any]]]:
+    """Keep source-block identity separate from the scholarly series number."""
+    result: dict[str, list[dict[str, Any]]] = {}
+    for entry in entries:
+        entry_id = entry.get("id")
+        if not entry_id:
+            raise ValueError(f"Source entry without series identifier in {source}: line {entry.get('start_line')}")
+        blocks = result.setdefault(entry_id, [])
+        block = dict(entry)
+        block["source_block_id"] = f"{source}:{entry_id}:{len(blocks) + 1}"
+        blocks.append(block)
+    return result
 
 
-def load_pilot_entries(path: Path) -> dict[str, dict[str, Any]]:
+def load_current_entries(path: Path) -> dict[str, list[dict[str, Any]]]:
+    return group_source_entries(json.loads(path.read_text(encoding="utf-8"))["entries"], "main.tex")
+
+
+def load_pilot_entries(path: Path) -> dict[str, list[dict[str, Any]]]:
     source_text = path.read_text(encoding="utf-8")
-    return {
-        entry["id"]: entry
-        for entry in extract_tex_entries.extract_entries(source_text, source_path=str(path))["entries"]
-        if entry.get("id")
-    }
+    return group_source_entries(extract_tex_entries.extract_entries(source_text, source_path=str(path))["entries"], "pilot")
 
 
 def load_active_curated_entries(curation_dir: Path) -> dict[str, dict[str, Any]]:
@@ -260,13 +266,25 @@ def main() -> int:
     records = [
         build_record(
             entry_id,
-            current_entries.get(entry_id),
-            pilot_entries.get(entry_id),
+            (current_entries.get(entry_id) or [None])[-1],
+            (pilot_entries.get(entry_id) or [None])[-1],
             curated_entries.get(entry_id),
             pilot_source_path,
         )
         for entry_id in all_ids
     ]
+
+    for record in records:
+        entry_id = record["id"]
+        current_blocks = current_entries.get(entry_id, [])
+        pilot_blocks = pilot_entries.get(entry_id, [])
+        record["current_source_blocks"] = current_blocks
+        record["pilot_source_blocks"] = pilot_blocks
+        if len(current_blocks) > 1:
+            record["additional_hand_entries"] = current_blocks[:-1]
+            record["conflicts"].append({"kind": "multiple_current_source_blocks", "source_block_ids": [block["source_block_id"] for block in current_blocks]})
+        if len(pilot_blocks) > 1:
+            record["conflicts"].append({"kind": "multiple_pilot_source_blocks", "source_block_ids": [block["source_block_id"] for block in pilot_blocks]})
 
     write_integrated_records(records, Path(args.output_dir))
 

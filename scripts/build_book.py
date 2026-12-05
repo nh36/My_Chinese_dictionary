@@ -89,11 +89,21 @@ def integrated_record_sort_key(record: dict[str, Any]) -> tuple[int, int, str]:
 
 def load_integrated_records(path: Path) -> list[dict[str, Any]]:
     records: list[dict[str, Any]] = []
-    for record_path in sorted(path.glob("*.json")):
+    manifest_path = path.parent / "integrated_series_manifest.json"
+    if path.name == "integrated_series" and manifest_path.exists():
+        names = json.loads(manifest_path.read_text(encoding="utf-8"))["records"]
+        if len(names) != len(set(names)) or any(not re.fullmatch(r"\d{2}-\d{2}", name) for name in names):
+            raise ValueError(f"Invalid integrated series manifest: {manifest_path}")
+        paths = [path / f"{name}.json" for name in names]
+    else:
+        paths = sorted(path.glob("*.json"))
+    for record_path in paths:
         record_id = record_path.stem
         if not re.fullmatch(r"\d{2}-\d{2}", record_id):
             continue
         payload = json.loads(record_path.read_text(encoding="utf-8"))
+        if payload.get("id") != record_id:
+            raise ValueError(f"Integrated record ID does not match filename: {record_path}")
         records.append(payload)
     records.sort(key=integrated_record_sort_key)
     return records
@@ -220,6 +230,7 @@ def render_book_document(
     introduction_source_path: Path,
     introduction_output_path: Path,
     bs_rendering_overrides_path: Path,
+    rendered_manifest: list[dict[str, Any]] | None = None,
 ) -> str:
     curated_entries = [
         entry
@@ -273,7 +284,30 @@ def render_book_document(
                 bs_rendering_plan=bs_plan,
                 curated_entry_by_id=curated_entry_by_id,
             )
+            # Keep all source blocks inside the target's series boundary.
+            # Coverage consumers use these boundaries to attribute entries.
+            target = rf"\gsctarget{{{record['id']}}}"
+            if record.get("additional_hand_entries"):
+                if not rendered_entry.startswith(target):
+                    raise ValueError(f"Missing series target for {record['id']}")
+                body.append(target)
+                rendered_entry = rendered_entry[len(target):].lstrip("\n")
+            for block in record.get("additional_hand_entries", []):
+                raw_block = block.get("raw_block")
+                if not isinstance(raw_block, str) or not raw_block.strip():
+                    raise ValueError(f"Missing raw source for {block.get('source_block_id')}")
+                body.append(render_curated_series.wrap_entry_guardrail(sanitize_hand_entry(raw_block)))
+                body.append("")
+                if rendered_manifest is not None:
+                    rendered_manifest.append({"gsc_id": record["id"], "kind": "additional_hand_source_block",
+                                              "source_block_id": block.get("source_block_id"),
+                                              "head": block.get("head"), "source_line": block.get("start_line"),
+                                              "rendered_latex": sanitize_hand_entry(raw_block)})
             body.append(render_curated_series.wrap_entry_guardrail(rendered_entry))
+            if rendered_manifest is not None:
+                rendered_manifest.append({"gsc_id": record["id"], "kind": "integrated_entry",
+                                          "render_mode": record.get("render_mode"),
+                                          "rendered_latex": rendered_entry})
             body.append("")
         body.extend(
             [
@@ -450,6 +484,7 @@ def main() -> int:
         return 1
 
     semantic_data = render_curated_series.load_semantic_items(semantic_json_path)
+    rendered_manifest: list[dict[str, Any]] = []
     output_tex_path.parent.mkdir(parents=True, exist_ok=True)
     output_tex_path.write_text(
         render_book_document(
@@ -459,10 +494,14 @@ def main() -> int:
             introduction_source_path=introduction_source_path,
             introduction_output_path=introduction_output_path,
             bs_rendering_overrides_path=bs_rendering_overrides_path,
+            rendered_manifest=rendered_manifest,
         ),
         encoding="utf-8",
     )
     print(f"Wrote canonical book TeX: {output_tex_path}")
+    output_tex_path.with_suffix('.manifest.json').write_text(
+        json.dumps({"description": "Entries emitted by the canonical renderer; LaTeX retains detailed content.",
+                    "entries": rendered_manifest}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     if not args.no_compile:
         compile_book_pdf(repo_root, output_tex_path, output_pdf_path, commands_run)

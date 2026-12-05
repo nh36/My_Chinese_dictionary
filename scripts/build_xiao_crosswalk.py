@@ -184,6 +184,13 @@ def integrated_entries(path):
     modes = {}
     for r in records:
         block = build_book.render_integrated_record(r, bs_rendering_plan=plan, curated_entry_by_id=by_id)
+        extra = [build_book.sanitize_hand_entry(e['raw_block'])
+                 for e in r.get('additional_hand_entries', [])]
+        if extra:
+            target = rf"\gsctarget{{{r['id']}}}"
+            if not block.startswith(target):
+                raise ValueError(f"Missing series target for {r['id']}")
+            block = target + '\n' + '\n'.join(extra) + '\n' + block[len(target):]
         heading = re.search(r'\\paragraph\{\\textoversetlarge\{[^}]*\}\{\\huge\{([^{}])\}', block)
         entries.append({'id': r['id'], 'start_line': 1, 'raw_block': block,
                         'head': {'characters': [heading.group(1)] if heading and graph(heading.group(1)) else []}})
