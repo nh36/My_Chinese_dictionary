@@ -151,14 +151,49 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
         note = entry.get('published_series_note')
         if note and note.get('status') == 'published':
             effective['published_series_note'] = note
+        for decision in entry.get('canonical_graph_decisions', []):
+            if decision.get('status') != 'approved':
+                continue
+            target = decision['target']
+            candidates = effective.get('proposed_additions', [])
+            index = target['candidate_index']
+            if index >= len(candidates) or candidates[index].get('character') != target['source_graph']:
+                raise ValueError(f"Graph decision target changed: {path}")
+            candidate = candidates[index]
+            old_graph, new_graph = target['source_graph'], decision['graph']
+            candidate['source_graph'] = old_graph
+            candidate['graph_identity_decision'] = decision
+            candidate['character'] = new_graph
+            if decision.get('exclude_source_semantic_assignment'):
+                if (candidate.get('semantic_assignment') or {}).get('semantic_component') != decision['source_semantic_component']:
+                    raise ValueError(f"Graph decision semantic evidence changed: {path}")
+                candidate['source_semantic_assignment'] = candidate.get('semantic_assignment')
+                candidate['semantic_assignment'] = None
+                for field in ('transliteration_latex', 'render_latex'):
+                    value = candidate.get(field)
+                    if value:
+                        candidate[field] = value.replace(decision['source_semantic_render_fragment'], '')
+            if candidate.get('render_latex', '').startswith(old_graph):
+                candidate['render_latex'] = new_graph + candidate['render_latex'][len(old_graph):]
+            for child in candidates:
+                assignment = child.get('hierarchy_assignment') or {}
+                if assignment.get('parent_character') == old_graph:
+                    assignment['parent_character'] = new_graph
+            root = effective.get('resolved_series_root') or {}
+            if root.get('character') == old_graph:
+                root['character'] = new_graph
         for decision in entry.get('canonical_reading_decisions', []):
             if decision.get('status') != 'approved':
                 continue
-            matches = [candidate for candidate in effective.get('proposed_additions', [])
-                       if candidate.get('character') == decision['character']]
-            if len(matches) != 1:
-                raise ValueError(f"Reading decision has {len(matches)} targets: {path}")
-            matches[0]['mc_resolution']['display_forms'] = decision['display_forms']
+            target = decision['target']
+            candidates = effective.get('proposed_additions', [])
+            index = target['candidate_index']
+            if index >= len(candidates) or candidates[index].get('character') != target['character']:
+                raise ValueError(f"Reading decision target changed: {path}")
+            forms = candidates[index]['mc_resolution']['display_forms']
+            for form in decision['add_display_forms']:
+                if form not in forms:
+                    forms.append(form)
 
 
 def group_records_by_rhyme_section(records: list[dict[str, Any]]) -> list[tuple[int, list[dict[str, Any]]]]:

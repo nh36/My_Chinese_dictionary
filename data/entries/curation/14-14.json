@@ -5265,5 +5265,20 @@
     "text": "The phonetic here is 𧶠, historically distinguishable from 賣 ‘sell’, although received forms can conflate them. The lok value applies to the phonetic of 讀 and related graphs, not to the word ‘sell’. \\parencite[187]{schuessler-2009}",
     "status": "published",
     "provenance": "Canonical dictionary commentary approved in e275aef; transferred from renderer."
-  }
+  },
+  "canonical_graph_decisions": [
+    {
+      "id": "gsc-14-14-graphic-identity",
+      "status": "approved",
+      "target": {
+        "candidate_index": 0,
+        "source_graph": "賣"
+      },
+      "graph": "𧶠",
+      "exclude_source_semantic_assignment": true,
+      "provenance": "Hill editorial decision; Schuessler 2009: 187, GSR 1023; Ministry of Education Dictionary of Chinese Character Variants, entry 43305. The source graph 賣 is retained as received-script evidence; the 出 and 買 analysis belongs to sell, not this phonetic.",
+      "source_semantic_component": "出",
+      "source_semantic_render_fragment": "\\textsuperscript{ex˸}"
+    }
+  ]
 }

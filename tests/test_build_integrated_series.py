@@ -81,20 +81,36 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             directory = Path(tmp)
             record = {'id': '05-20', 'render_mode': 'generated_missing_series',
                       'curated_entry': {'root': 'qak', 'proposed_additions': [
-                          {'character': '奭', 'mc_resolution': {'display_forms': ['hik']}}]}}
+                          {'character': '奭', 'mc_resolution': {'display_forms': ['hik', 'other']}}]}}
             entry = {'id': '05-20', 'root': 'not approved',
                      'published_series_note': {'status': 'published', 'text': 'A note.'},
-                     'canonical_reading_decisions': [{'status': 'approved', 'character': '奭',
-                                                       'display_forms': ['hik', 'śiek']}]}
+                     'canonical_reading_decisions': [{'status': 'approved',
+                                                       'target': {'candidate_index': 0, 'character': '奭'},
+                                                       'add_display_forms': ['śiek']}]}
             (directory / '05-20.json').write_text(json.dumps(entry), encoding='utf-8')
             build_book.apply_approved_curation([record], directory)
             self.assertEqual(record['curated_entry']['root'], 'qak')
-            self.assertEqual(record['curated_entry']['proposed_additions'][0]['mc_resolution']['display_forms'], ['hik', 'śiek'])
+            self.assertEqual(record['curated_entry']['proposed_additions'][0]['mc_resolution']['display_forms'], ['hik', 'other', 'śiek'])
+            build_book.apply_approved_curation([record], directory)
+            self.assertEqual(record['curated_entry']['proposed_additions'][0]['mc_resolution']['display_forms'], ['hik', 'other', 'śiek'])
             self.assertEqual(record['curated_entry']['published_series_note']['text'], 'A note.')
-            entry['canonical_reading_decisions'][0]['character'] = '不存在'
+            entry['canonical_reading_decisions'][0]['target']['character'] = '不存在'
             (directory / '05-20.json').write_text(json.dumps(entry), encoding='utf-8')
             with self.assertRaises(ValueError):
                 build_book.apply_approved_curation([record], directory)
+
+    def test_graph_identity_decision_preserves_source_evidence(self) -> None:
+        records = build_book.load_integrated_records(ROOT / 'data/entries/integrated_series')
+        record = next(r for r in records if r['id'] == '14-14')
+        build_book.apply_approved_curation([record], ROOT / 'data/entries/curation')
+        entry = record['curated_entry']
+        head = entry['proposed_additions'][0]
+        self.assertEqual(head['character'], '𧶠')
+        self.assertEqual(head['source_graph'], '賣')
+        self.assertEqual(head['source_semantic_assignment']['semantic_component'], '出')
+        self.assertIsNone(head['semantic_assignment'])
+        self.assertFalse(any((item.get('hierarchy_assignment') or {}).get('parent_character') == '賣'
+                             for item in entry['proposed_additions']))
 
     def test_curated_gu_additions_reach_the_integrated_book(self) -> None:
         curated = json.loads((ROOT / "data/entries/curation/01-01.json").read_text(encoding="utf-8"))
