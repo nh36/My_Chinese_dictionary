@@ -4,8 +4,7 @@ Starting at commit `4bfa6a7ac4e6dc242a3800799a197ab15d349b59`,
 `python3 scripts/build_book.py --refresh-integrated --no-compile` changes many
 unrelated integrated records, roots and numbering and creates additional
 untracked series. Those changes require investigation before accepting a full
-refresh. The extra generated files must be removed after an experimental
-refresh, because the ordinary builder also reads untracked integrated files.
+refresh. Experiments should be performed in a separate worktree.
 
 The December 2026 preservation repair restores the omitted source blocks,
 including the 01-34 block containing 鴉. The ordinary build reads the explicit
@@ -37,3 +36,27 @@ the refresh divergence described above remains open. Do not run
 `--refresh-integrated` over the authoritative snapshots without an isolated
 comparison and review. The previous warning that unlisted integrated files
 are consumed by the ordinary canonical build no longer applies.
+
+## Isolated refresh at 67ccd0236
+
+In a clean detached worktree at `67ccd0236`, running
+`python3 scripts/build_book.py --refresh-integrated --no-compile` modified 931
+tracked files and produced 324 untracked files. The generated `book.tex` diff
+contained 1,016 added and 1,010 removed lines. Of 925 existing integrated
+records, 712 had a changed `curated_entry`; within those records,
+`proposed_additions` changed in 701 and `resolved_series_root` in 602.
+All 925 acquired or changed source-block fields and timestamps also changed,
+so raw file-change counts are not counts of scholarly alterations. The TeX
+comparison confirms substantive changes: for example, the root and numbering
+of 01-51 𧆨 and the transcription of members of 01-46 兔 change. The
+refresh therefore cannot be accepted as a faithful regeneration merely by
+ignoring timestamps. The source of the divergent curated root and addition
+decisions still needs to be established and reconciled with the checked-in
+snapshots.
+
+The compiled canonical PDF was inspected at page 19: the restored 01-34 牙
+block includes 鴉 ・ae and the glottal symbol is visibly rendered. The build
+command was `python3 scripts/build_book.py`; its XeLaTeX run succeeded but
+reported the 𣒚 missing glyph described above. An existing image is available
+at `hard-character-images/U+2349A.png`; integrating it into the semantic list
+and verifying the result remains separate work.
