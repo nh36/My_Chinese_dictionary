@@ -2478,7 +2478,12 @@ def render_candidate_node(
     resolved_node_root = root_data.get("display_root") or root_data.get("root")
     if resolved_node_root:
         resolved_node_root = normalize_public_root_surface(resolved_node_root)
-        lines.append(rf"= {{\large{{{resolved_node_root}}}}},")
+        # A plain transcription already states this value.  Keep the equation
+        # when the transcription contains a semantic component or differs in
+        # any other respect: those equations carry additional information.
+        plain_value = rf"{{\large{{{resolved_node_root}}}}},"
+        if plain_value not in transliteration_lines:
+            lines.append(rf"= {{\large{{{resolved_node_root}}}}},")
     lines.extend(mc_lines)
     children = candidate_children.get(candidate["character"], [])
     if children:

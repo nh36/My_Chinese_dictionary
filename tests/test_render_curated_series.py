@@ -17,6 +17,22 @@ import render_curated_series  # noqa: E402
 
 
 class RenderCuratedSeriesTests(unittest.TestCase):
+    def test_node_omits_only_an_exactly_redundant_root_equation(self):
+        candidate = {
+            "character": "朕",
+            "mand2mc_rows": [], "bs_gsr_rows": [],
+            "render_latex": "朕\n{\\large{lym}},\n\\textit{drimX};",
+            "transliteration_latex": r"{\large{lym}},",
+            "resolved_node_root": {"root": "lym", "display_root": "lym"},
+        }
+        rendered = "\n".join(render_curated_series.render_candidate_node(candidate, {}))
+        self.assertIn(r"{\large{lym}},", rendered)
+        self.assertNotIn(r"= {\large{lym}},", rendered)
+        candidate["render_latex"] = "朕\n{\\large{\\textsuperscript{hom·}lym}},\n\\textit{drimX};"
+        candidate["transliteration_latex"] = r"{\large{\textsuperscript{hom·}lym}},"
+        rendered = "\n".join(render_curated_series.render_candidate_node(candidate, {}))
+        self.assertIn(r"= {\large{lym}},", rendered)
+
     def test_semantic_missing_glyph_uses_image_without_changing_source(self):
         item = {"graph_raw": "𣒚", "expanded_latin": "foll(is)"}
         rendered = "\n".join(render_curated_series.render_semantic_section({"items": [item]}))
@@ -134,7 +150,7 @@ class RenderCuratedSeriesTests(unittest.TestCase):
         rendered = "\n".join(render_curated_series.render_candidate_node(parent_candidate, {"父": []}))
 
         self.assertIn(r"{\large{ṅat₂}},", rendered)
-        self.assertIn(r"= {\large{ṅat₂}},", rendered)
+        self.assertNotIn(r"= {\large{ṅat₂}},", rendered)
 
     def test_normalize_transliteration_surface_line_does_not_mutate_footnote_sources(self) -> None:
         line = (
