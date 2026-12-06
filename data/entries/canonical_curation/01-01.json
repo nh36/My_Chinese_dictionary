@@ -1180,6 +1180,47 @@
         "source": "published_traditional_graphic_evidence",
         "phonetic_hint": "辜"
       }
+    },
+    {
+      "character": "㽽",
+      "in_tex": false,
+      "render_latex": "㽽\n{\\large{\\textsuperscript{infirm·}ka}},\n\\textit{kuH};",
+      "editorial_decision": {
+        "id": "gsc-01-01-㽽",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The transmitted 說文 analysis describes 㽽 as 從疒古聲; 廣韻 records 㽽 separately from 痼 under 古暮切, glossing it 小兒口瘡. The different transmitted glosses and the relationship to 痼 merit caution.",
+        "sources": [
+          {
+            "title": "廣韻, 顧小韻, 澤存堂本 卷四第十九葉",
+            "url": "https://ytenx.org/kyonh/sieux/2347/",
+            "fanqie": "古暮切"
+          },
+          {
+            "title": "說文解字 as reproduced by 漢典",
+            "url": "https://www.zdic.net/hans/%E3%BD%BD"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "古 is an existing phonetic node; 痼 is already represented under 固.",
+        "contradictory_evidence": [
+          "Transmitted 說文 glosses and graphic treatment should not be assumed identical to the 廣韻 entry."
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "infirm",
+        "position": "prefix-dot",
+        "semantic_component": "疒",
+        "source": "existing_dictionary_semantic_inventory_and_independent_graphic_analysis"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{infirm·}ka}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun",
+        "display_forms": [
+          "kuH"
+        ],
+        "needs_investigation": false
+      }
     }
   ],
   "all_candidates": [
@@ -4530,13 +4571,14 @@
   },
   "published_series_commentary": {
     "status": "published",
-    "text": "The traditional graphic analyses distinguish 古 as the phonetic of 鴣 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \\textit{Shuowen}). These characters are accordingly placed under their immediate phonetic elements; the graphic hierarchy alone does not establish a distinct Old Chinese rhyme for each element.",
+    "text": "The traditional graphic analyses distinguish 古 as the phonetic of 鴣 and 㽽 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \\textit{Shuowen}). The \\textit{Guangyun} lists 㽽 separately from 痼 under 古暮切; their transmitted glosses differ. These graphic subdivisions do not by themselves establish distinct Old Chinese rhymes.",
     "sources": [
       {
         "work": "說文解字",
         "entries": [
           "棝",
-          "嫴"
+          "嫴",
+          "㽽"
         ]
       },
       {
@@ -4544,6 +4586,11 @@
         "entries": [
           "鴣"
         ]
+      },
+      {
+        "work": "廣韻",
+        "location": "顧小韻, 古暮切",
+        "url": "https://ytenx.org/kyonh/sieux/2347/"
       }
     ],
     "editorial_basis": "Traditional graphic analyses; placement under the existing secondary phonetic nodes."
