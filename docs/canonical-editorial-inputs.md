@@ -40,3 +40,30 @@ are available. `--records-output PATH` emits effective records for comparison;
 the TeX manifest is written beside the selected output TeX. Legacy integrated
 snapshots can still be supplied explicitly for historical comparisons. Evidence
 acquisition and provisional inference are not part of this build.
+
+## Clean-build verification
+
+At commit `f1538937a6b48ac30dd49746202a2cf886b9920d`, two independent
+copies produced from `git archive` were tested after removing both `build/`
+and `data/entries/integrated_series/` from each copy. In each copy the command
+was:
+
+```sh
+python3 scripts/build_book.py --no-compile --records-output build/effective.json
+```
+
+Both produced the same SHA-256 for each artifact: canonical TeX
+`ea7fa1b05cb1744545f7fb7054c7ed3ad64a489523353f1f130b2aac4d45e3ce`,
+content manifest
+`54ba813bddd2bbd61be6b3b430c7068f6caefeb24be303fc8bc3a5a4a59d9ca7`,
+and effective scholarly records
+`2fe97e18ea01fbb30675eb7fa6057aada2765f9b43f54c2f302ae4a33be861ca`.
+The TeX also matched the accepted checked-in canonical TeX. These checks
+include the complete effective records, including membership, readings,
+notes and numbering, not just a comparison of the rendered headings.
+
+The regression `test_scoped_authoritative_change_reaches_fresh_book` changes
+an editorial decision in a temporary curation directory, runs the canonical
+builder and checks that the change appears in its output. It does not modify
+an integrated snapshot. See `docs/hand-authored-numbering-review.md` for the
+remaining limitations of interpreting repeated hand-authored labels.

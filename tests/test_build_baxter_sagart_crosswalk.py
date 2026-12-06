@@ -17,6 +17,13 @@ import build_baxter_sagart_crosswalk  # noqa: E402
 
 
 class BuildBaxterSagartCrosswalkUnitTests(unittest.TestCase):
+    def test_note_merges_can_use_effective_records_without_snapshot_directory(self) -> None:
+        records = [{"id": "18-03", "normalized_notes": [{"text": "Baxter & Sagart combine Schuessler's 07-33 and 18-03."}]}]
+        with tempfile.TemporaryDirectory() as tmp:
+            merges, notes = build_baxter_sagart_crosswalk.load_note_merges(Path(tmp), records)
+        self.assertEqual(merges[0]["member_gsc_ids"], ["07-33", "18-03"])
+        self.assertIn("18-03", notes)
+
     def test_parse_schuessler_ids_from_text_extracts_and_normalizes(self) -> None:
         text = "Baxter & Sagart combine Schuessler's 7-33, 18-3, 18-10, and 18-17."
         self.assertEqual(

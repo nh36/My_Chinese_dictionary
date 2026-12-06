@@ -283,12 +283,13 @@ def summarize_entry(entry: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def load_note_merges(integrated_dir: Path) -> tuple[list[dict[str, Any]], dict[str, list[str]]]:
+def load_note_merges(integrated_dir: Path, records: list[dict[str, Any]] | None = None) -> tuple[list[dict[str, Any]], dict[str, list[str]]]:
     merge_groups: list[dict[str, Any]] = []
     baxter_notes_by_entry: dict[str, list[str]] = defaultdict(list)
-    for path in sorted(integrated_dir.glob("*.json")):
-        data = json.loads(path.read_text(encoding="utf-8"))
-        entry_id = str(data.get("id") or path.stem)
+    if records is None:
+        records = [json.loads(path.read_text(encoding="utf-8")) for path in sorted(integrated_dir.glob("*.json"))]
+    for data in records:
+        entry_id = str(data.get("id") or "")
         for note in data.get("normalized_notes", []) or []:
             text = str(note.get("text") or "").strip()
             if not text:
@@ -2385,13 +2386,21 @@ def main() -> int:
     out_dossier_report = Path(args.out_dossier_report)
     out_safe_pilot_report = Path(args.out_safe_pilot_report)
 
-    entries = [
-        json.loads(path.read_text(encoding="utf-8"))
-        for path in sorted(curation_dir.glob("*.json"))
-    ]
+    records = None
+    if args.curation_dir == DEFAULT_CURATION_DIR and args.integrated_dir == DEFAULT_INTEGRATED_DIR:
+        import build_book
+        curation_dir = Path("data/entries/canonical_curation")
+        records = build_book.build_authoritative_records(
+            Path("main.tex"), Path("data/entries/integrated_series_manifest.json"), curation_dir,
+            Path(build_book.build_integrated_series.DEFAULT_PILOT_SOURCE),
+        )
+        build_book.apply_effective_editorial_state(records, curation_dir)
+        entries = [record["curated_entry"] for record in records if record.get("curated_entry")]
+    else:
+        entries = [json.loads(path.read_text(encoding="utf-8")) for path in sorted(curation_dir.glob("*.json"))]
     entry_summaries = [summarize_entry(entry) for entry in entries]
     summary_by_id = {summary["id"]: summary for summary in entry_summaries}
-    note_merges, baxter_notes_by_entry = load_note_merges(integrated_dir)
+    note_merges, baxter_notes_by_entry = load_note_merges(integrated_dir, records)
     bs_catalog = load_bs_gsr_catalog(bs_gsr_path)
 
     note_groups = build_note_merge_groups(note_merges, summary_by_id)
@@ -2436,7 +2445,8 @@ def main() -> int:
         "status": "draft",
         "source_inputs": {
             "curation_dir": str(curation_dir),
-            "integrated_dir": str(integrated_dir),
+            "integrated_dir": str(integrated_dir) if records is None else None,
+            "document_plan": "data/entries/integrated_series_manifest.json" if records is not None else None,
             "bs_gsr": str(bs_gsr_path),
         },
         "external_references": [
