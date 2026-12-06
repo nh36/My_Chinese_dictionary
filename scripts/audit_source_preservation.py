@@ -11,7 +11,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def audit() -> dict:
-    grouped = build_integrated_series.load_current_entries(ROOT / 'data/current_tex_entries.json')
+    source = (ROOT / 'main.tex').read_text(encoding='utf-8')
+    entries = build_integrated_series.extract_tex_entries.extract_entries(source, source_path='main.tex')['entries']
+    grouped = build_integrated_series.group_source_entries(entries, 'main.tex')
     book = (ROOT / 'build/book.tex').read_text(encoding='utf-8')
     records = []
     for series, blocks in grouped.items():

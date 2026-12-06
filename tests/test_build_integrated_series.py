@@ -5,6 +5,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 
@@ -38,6 +39,21 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         self.assertEqual(len(result['records']), 126)
         self.assertFalse([r['source_block_id'] for r in result['records']
                           if r['disposition'] != 'raw_block_rendered'])
+
+    def test_source_preservation_audits_current_main_tex(self) -> None:
+        import audit_source_preservation
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            source = (ROOT / 'main.tex').read_text(encoding='utf-8')
+            original = r'\textit{khaX};'
+            self.assertEqual(source.count(original), 1)
+            (directory / 'main.tex').write_text(source.replace(original, r'\textit{khaH};'), encoding='utf-8')
+            (directory / 'build').mkdir()
+            (directory / 'build/book.tex').write_text((ROOT / 'build/book.tex').read_text(encoding='utf-8'), encoding='utf-8')
+            with patch.object(audit_source_preservation, 'ROOT', directory):
+                records = audit_source_preservation.audit()['records']
+            self.assertEqual(len(records), 126)
+            self.assertEqual(sum(r['disposition'] == 'unresolved_requires_content_comparison' for r in records), 1)
 
     def test_rendered_manifest_accounts_for_every_hand_source_block(self) -> None:
         manifest = json.loads((ROOT / 'build/book.manifest.json').read_text(encoding='utf-8'))

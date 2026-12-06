@@ -189,10 +189,10 @@ def find_decision_candidate(candidates: list[dict[str, Any]], target: dict[str, 
 
 
 def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -> None:
-    """Use explicitly approved curation while snapshot reconciliation is incomplete.
+    """Apply scoped decisions to the declared canonical curation records.
 
-    Unmarked curation is not presumed to supersede the accepted book. The
-    original integrated snapshots remain intact and usable for comparison.
+    Each decision checks its target and prior value; unexpected changes fail
+    rather than silently overriding unrelated scholarly content.
     """
     for record in records:
         path = curation_dir / (str(record['id']) + '.json')
