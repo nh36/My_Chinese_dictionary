@@ -286,6 +286,7 @@ def summarize_entry(entry: dict[str, Any]) -> dict[str, Any]:
 def load_note_merges(integrated_dir: Path, records: list[dict[str, Any]] | None = None) -> tuple[list[dict[str, Any]], dict[str, list[str]]]:
     merge_groups: list[dict[str, Any]] = []
     baxter_notes_by_entry: dict[str, list[str]] = defaultdict(list)
+    effective_records = records is not None
     if records is None:
         records = [json.loads(path.read_text(encoding="utf-8")) for path in sorted(integrated_dir.glob("*.json"))]
     for data in records:
@@ -304,6 +305,8 @@ def load_note_merges(integrated_dir: Path, records: list[dict[str, Any]] | None 
             merge_groups.append(
                 {
                     "source_entry_id": entry_id,
+                    "source": (f"effective canonical record {entry_id}" if effective_records
+                               else str(integrated_dir / f"{entry_id}.json")),
                     "text": text,
                     "member_gsc_ids": member_ids,
                 }
@@ -347,7 +350,7 @@ def build_note_merge_groups(
                 "evidence": [
                     {
                         "type": "repo-data",
-                        "source": f"data/entries/integrated_series/{note_group['source_entry_id']}.json",
+                        "source": note_group.get("source", f"record {note_group['source_entry_id']}"),
                         "summary": note_group["text"],
                     }
                 ],
@@ -880,7 +883,9 @@ def build_baxter_sagart_evidence(
         evidence.append(
             {
                 "source": "Integrated note evidence",
-                "locator": f"data/entries/integrated_series/{group['primary_gsc_id']}.json",
+                "locator": next((str(item.get("source")) for item in group.get("evidence", [])
+                                 if item.get("type") == "repo-data" and item.get("source")),
+                                f"record {group['primary_gsc_id']}"),
                 "summary": note_text or "Baxter-Sagart merge note recorded in normalized notes.",
             }
         )
