@@ -1,7 +1,9 @@
 from __future__ import annotations
 
 import json
+import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -13,6 +15,17 @@ import audit_note_handling  # noqa: E402
 
 
 class AuditNoteHandlingTests(unittest.TestCase):
+    def test_default_audit_includes_published_canonical_commentary(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp) / "notes.json"
+            subprocess.run([sys.executable, str(ROOT / "scripts/audit_note_handling.py"),
+                            "--json-out", str(output), "--report-out", str(Path(tmp) / "notes.md")],
+                           cwd=ROOT, check=True)
+            notes = json.loads(output.read_text(encoding="utf-8"))["notes"]
+            self.assertTrue(any(note["entry_id"] == "07-31" and
+                                note["source_layer"] == "published_series_note" and
+                                "Schuessler" in note["text"] for note in notes))
+
     def test_current_note_inventory_keeps_real_notes_and_skips_mc_line_noise(self) -> None:
         inventory = json.loads((ROOT / "data/derived/note_inventory.json").read_text(encoding="utf-8"))
         notes = inventory["notes"]
