@@ -5,6 +5,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import json
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -50,15 +51,48 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for graph in ('詁', '估', '牯', '鈷'):
             self.assertIn(graph, entry)
 
+    def test_scoped_authoritative_change_reaches_fresh_book(self):
+        # A temporary curation directory is a complete declared input; no
+        # integrated snapshot or generated intermediate is edited.
+        with tempfile.TemporaryDirectory() as name:
+            dest = Path(name)
+            source = ROOT / 'data/entries/canonical_curation'
+            curation = dest / 'curation'
+            curation.mkdir()
+            for path in source.glob('*.json'):
+                if path.name != '18-12.json':
+                    (curation / path.name).symlink_to(path)
+            path = source / '18-12.json'
+            entry = json.loads(path.read_text(encoding='utf-8'))
+            decision = entry['canonical_scoped_decisions'][0]
+            for field in ('root', 'base_root', 'display_root'):
+                decision['fields'][field]['after'] = 'noyTEST'
+            (curation / path.name).write_text(json.dumps(entry, ensure_ascii=False), encoding='utf-8')
+            subprocess.run([
+                sys.executable, str(ROOT / 'scripts/build_book.py'), '--no-compile',
+                '--curation-dir', str(curation), '--output-tex', str(dest / 'book.tex'),
+                '--introduction-output', str(dest / 'intro.tex'),
+                '--report-out', str(dest / 'report.md'),
+            ], cwd=ROOT, check=True, capture_output=True, text=True)
+            self.assertIn('\\large{noyTEST}', (dest / 'book.tex').read_text(encoding='utf-8'))
+
     def test_generated_root_definitions_do_not_collide(self):
         sys.path.insert(0, str(ROOT / 'scripts'))
         import build_book
         import number_phonetic_transcriptions as numbering
 
-        records = build_book.load_integrated_records(ROOT / 'data/entries/integrated_series')
-        build_book.apply_approved_curation(records, ROOT / 'data/entries/curation')
+        curation = ROOT / 'data/entries/canonical_curation'
+        records = build_book.build_authoritative_records(
+            ROOT / 'main.tex', ROOT / 'data/entries/integrated_series_manifest.json',
+            curation, ROOT / build_book.build_integrated_series.DEFAULT_PILOT_SOURCE)
+        build_book.apply_effective_editorial_state(records, curation)
+        series = next(r for r in records if r['id'] == '06-13')
+        candidates = series['curated_entry']['proposed_additions']
+        for graph in ('朕', '栚'):
+            matches = [c for c in candidates if c.get('character') == graph and
+                       c.get('editorial_phonetic_value', {}).get('value') == 'lym']
+            self.assertTrue(matches, graph)
         entries = [r['curated_entry'] for r in records if r.get('curated_entry')]
-        numbering.apply_numbering(entries, integrated_records=records, preserve_candidate_rendering=True)
         definitions = defaultdict(list)
         for occurrence in numbering.iter_integrated_document_root_occurrences(entries, records):
             key = numbering.split_root_ordinal(occurrence['current_root'])

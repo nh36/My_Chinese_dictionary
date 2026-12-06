@@ -1162,7 +1162,7 @@ DEFAULT_IDS = [
     "38-32",
 ]
 DEFAULT_MAIN_TEX = "main.tex"
-DEFAULT_SEMANTIC_JSON = "data/semantic_components/integrated_semantic_components.json"
+DEFAULT_SEMANTIC_JSON = "data/semantic_components/canonical_semantics.json"
 DEFAULT_INTRODUCTION_SOURCE = "content/introduction.md"
 DEFAULT_INTRODUCTION_OUTPUT = "build/generated_introduction.tex"
 DEFAULT_OUTPUT = "build/generated_curated_series_sample.tex"

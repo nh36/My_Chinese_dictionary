@@ -13,7 +13,7 @@ import hierarchy_utils
 import render_curated_series
 
 
-DEFAULT_CURATION_DIR = "data/entries/curation"
+DEFAULT_CURATION_DIR = "data/entries/canonical_curation"
 DEFAULT_INTEGRATED_SERIES_DIR = "data/entries/integrated_series"
 DEFAULT_REPORT_OUT = "reports/transcription_numbering.md"
 DEFAULT_AB_REPORT_OUT = "reports/ab_subseries_classification.md"
@@ -237,7 +237,13 @@ def build_source_document_plan(
 
     Additional hand blocks are included in their actual rendering order.
     """
-    names = json.loads(manifest_path.read_text(encoding="utf-8"))["records"]
+    # The canonical plan names its curated inputs explicitly.  Keep the older
+    # source-inventory path available for historical plans and test fixtures.
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if "curated_records" in manifest:
+        return build_book.build_authoritative_records(
+            Path("main.tex"), manifest_path, curation_dir, pilot_source_path)
+    names = manifest["records"]
     if len(names) != len(set(names)) or any(not re.fullmatch(r"\d{2}-\d{2}", name) for name in names):
         raise ValueError(f"Invalid active series manifest: {manifest_path}")
     current = build_integrated_series.load_current_entries(current_entries_path)
@@ -459,6 +465,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--current-entries", default=build_integrated_series.DEFAULT_CURRENT_ENTRIES)
     parser.add_argument("--pilot-source", default=build_integrated_series.DEFAULT_PILOT_SOURCE)
     parser.add_argument("--snapshot-plan", action="store_true", help="Use integrated snapshots for comparison with the source-derived plan")
+    parser.add_argument("--write-curation", action="store_true", help="Write numbered values to curation (legacy maintenance only)")
     parser.add_argument("--report-out", default=DEFAULT_REPORT_OUT)
     parser.add_argument("--ab-report-out", default=DEFAULT_AB_REPORT_OUT)
     return parser
@@ -467,15 +474,22 @@ def build_parser() -> argparse.ArgumentParser:
 def main() -> int:
     args = build_parser().parse_args()
     curation_dir = Path(args.curation_dir)
-    entries = load_entries(curation_dir)
     series_dir = Path(args.integrated_series_dir)
     integrated_records = (
         load_integrated_records(series_dir) if args.snapshot_plan else
         build_source_document_plan(series_dir.parent / "integrated_series_manifest.json",
                                    Path(args.current_entries), Path(args.pilot_source), curation_dir)
     )
+    if args.snapshot_plan:
+        entries = load_entries(curation_dir)
+    else:
+        build_book.apply_approved_curation(integrated_records, curation_dir)
+        entries = [r['curated_entry'] for r in integrated_records if r.get('curated_entry')]
     summary = apply_numbering(entries, integrated_records=integrated_records)
-    write_entries(entries, curation_dir)
+    if args.write_curation:
+        if not args.snapshot_plan:
+            raise ValueError("Writing effective decisions back would destroy scoped-decision preconditions")
+        write_entries(entries, curation_dir)
     report_path = Path(args.report_out)
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(render_report(summary), encoding="utf-8")

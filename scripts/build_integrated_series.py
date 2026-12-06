@@ -37,9 +37,9 @@ def load_current_entries(path: Path) -> dict[str, list[dict[str, Any]]]:
     return group_source_entries(json.loads(path.read_text(encoding="utf-8"))["entries"], "main.tex")
 
 
-def load_pilot_entries(path: Path) -> dict[str, list[dict[str, Any]]]:
+def load_pilot_entries(path: Path, source_identity: str | None = None) -> dict[str, list[dict[str, Any]]]:
     source_text = path.read_text(encoding="utf-8")
-    return group_source_entries(extract_tex_entries.extract_entries(source_text, source_path=str(path))["entries"], "pilot")
+    return group_source_entries(extract_tex_entries.extract_entries(source_text, source_path=source_identity or str(path))["entries"], "pilot")
 
 
 def load_active_curated_entries(curation_dir: Path) -> dict[str, dict[str, Any]]:
@@ -252,11 +252,25 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--output-dir", default=DEFAULT_OUTPUT_DIR)
     parser.add_argument("--conflict-report", default=DEFAULT_CONFLICT_REPORT)
     parser.add_argument("--summary-report", default=DEFAULT_SUMMARY_REPORT)
+    parser.add_argument("--legacy-refresh", action="store_true", help="Run the historical provisional curation refresh instead of exporting the accepted canonical state.")
     return parser
 
 
 def main() -> int:
     args = build_parser().parse_args()
+    if not args.legacy_refresh:
+        # Import here: build_book imports this module for the record constructor.
+        import build_book
+        records = build_book.build_authoritative_records(
+            Path("main.tex"), Path("data/entries/integrated_series_manifest.json"),
+            Path("data/entries/canonical_curation"), Path(args.pilot_source))
+        build_book.apply_effective_editorial_state(records, Path("data/entries/canonical_curation"))
+        write_integrated_records(records, Path(args.output_dir))
+        for path, content in ((Path(args.conflict_report), render_conflict_report(records)),
+                              (Path(args.summary_report), render_summary_report(records))):
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(content, encoding="utf-8")
+        return 0
     current_entries = load_current_entries(Path(args.current_entries))
     pilot_source_path = Path(args.pilot_source)
     pilot_entries = load_pilot_entries(pilot_source_path)

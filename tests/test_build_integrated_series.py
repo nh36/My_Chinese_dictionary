@@ -60,8 +60,8 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
                             '--report-out', str(directory / 'report.md'), '--no-compile'],
                            cwd=ROOT, check=True, capture_output=True, text=True)
             manifest = json.loads(output.with_suffix('.manifest.json').read_text(encoding='utf-8'))
-            unresolved = {item['source_block_id'] for item in manifest['unresolved_source_blocks']}
-            self.assertIn('main.tex:18-01:1', unresolved)
+            self.assertEqual(manifest['unresolved_source_blocks'], [])
+            self.assertIn(r'\textit{khaH};', output.read_text(encoding='utf-8'))
 
     def test_source_manifest_does_not_guess_at_missing_or_duplicate_matches(self) -> None:
         grouped = build_integrated_series.group_source_entries([{'id': '01-18', 'raw_block': 'abc'}], 'main.tex')

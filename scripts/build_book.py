@@ -16,7 +16,7 @@ import build_integrated_series
 
 
 DEFAULT_MAIN_TEX = "main.tex"
-DEFAULT_SEMANTIC_JSON = "data/semantic_components/integrated_semantic_components.json"
+DEFAULT_SEMANTIC_JSON = "data/semantic_components/canonical_semantics.json"
 DEFAULT_INTEGRATED_SERIES_DIR = "data/entries/integrated_series"
 DEFAULT_BS_RENDERING_OVERRIDES = render_curated_series.DEFAULT_BS_RENDERING_OVERRIDES
 DEFAULT_INTRODUCTION_SOURCE = render_curated_series.DEFAULT_INTRODUCTION_SOURCE
@@ -125,6 +125,53 @@ def load_integrated_records(path: Path) -> list[dict[str, Any]]:
         records.append(payload)
     records.sort(key=integrated_record_sort_key)
     return records
+
+
+def build_authoritative_records(main_tex_path: Path, manifest_path: Path,
+                                curation_dir: Path, pilot_source_path: Path) -> list[dict[str, Any]]:
+    """Build the active document plan from declared sources, never snapshots."""
+    plan = json.loads(manifest_path.read_text(encoding="utf-8"))
+    names = plan["records"]
+    if len(names) != len(set(names)) or any(not re.fullmatch(r"\d{2}-\d{2}", n) for n in names):
+        raise ValueError(f"Invalid document plan: {manifest_path}")
+    curated_ids = set(plan["curated_records"])
+    if not curated_ids <= set(names):
+        raise ValueError(f"Curated records outside document plan: {manifest_path}")
+    current_entries = build_integrated_series.extract_tex_entries.extract_entries(
+        main_tex_path.read_text(encoding="utf-8"), source_path="main.tex")["entries"]
+    current = build_integrated_series.group_source_entries(current_entries, "main.tex")
+    pilot_identity = Path(build_integrated_series.DEFAULT_PILOT_SOURCE)
+    pilot = build_integrated_series.load_pilot_entries(pilot_source_path, str(pilot_identity))
+    result = []
+    for entry_id in names:
+        cs, ps = current.get(entry_id, []), pilot.get(entry_id, [])
+        curated = None
+        if entry_id in curated_ids:
+            path = curation_dir / f"{entry_id}.json"
+            curated = json.loads(path.read_text(encoding="utf-8"))
+            if curated.get("id") != entry_id:
+                raise ValueError(f"Curation ID does not match document plan: {path}")
+        record = build_integrated_series.build_record(
+            entry_id, (cs or [None])[-1], (ps or [None])[-1], curated, pilot_identity)
+        # A build timestamp is not scholarly content and makes otherwise
+        # identical effective records depend on when the command was run.
+        record.pop("generated_at", None)
+        for provenance in record["provenance"]:
+            if provenance.get("source") == "current_curation":
+                provenance["source_path"] = f"data/entries/canonical_curation/{entry_id}.json"
+        if record["render_mode"] == "unresolved":
+            raise ValueError(f"Active series {entry_id} has no authoritative source")
+        record["current_source_blocks"], record["pilot_source_blocks"] = cs, ps
+        record["additional_hand_entries"] = cs[:-1]
+        if len(cs) > 1:
+            record["conflicts"].append({"kind": "multiple_current_source_blocks",
+                                        "source_block_ids": [x["source_block_id"] for x in cs]})
+        if len(ps) > 1:
+            record["conflicts"].append({"kind": "multiple_pilot_source_blocks",
+                                        "source_block_ids": [x["source_block_id"] for x in ps]})
+        result.append(record)
+    result.sort(key=integrated_record_sort_key)
+    return result
 
 
 def find_decision_candidate(candidates: list[dict[str, Any]], target: dict[str, Any], path: Path) -> dict[str, Any]:
@@ -561,12 +608,16 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--main-tex", default=DEFAULT_MAIN_TEX)
     parser.add_argument("--semantic-json", default=DEFAULT_SEMANTIC_JSON)
     parser.add_argument("--integrated-series-dir", default=DEFAULT_INTEGRATED_SERIES_DIR)
+    parser.add_argument("--curation-dir", default="data/entries/canonical_curation")
+    parser.add_argument("--document-plan", default="data/entries/integrated_series_manifest.json")
+    parser.add_argument("--pilot-source", default=build_integrated_series.DEFAULT_PILOT_SOURCE)
     parser.add_argument("--bs-rendering-overrides", default=DEFAULT_BS_RENDERING_OVERRIDES)
     parser.add_argument("--introduction-source", default=DEFAULT_INTRODUCTION_SOURCE)
     parser.add_argument("--introduction-output", default=DEFAULT_INTRODUCTION_OUTPUT)
     parser.add_argument("--output-tex", default=DEFAULT_OUTPUT_TEX)
     parser.add_argument("--output-pdf", default=DEFAULT_OUTPUT_PDF)
     parser.add_argument("--report-out", default=DEFAULT_REPORT_OUT)
+    parser.add_argument("--records-output", help="Write the effective scholarly records as JSON for audit")
     parser.add_argument(
         "--refresh-integrated",
         action="store_true",
@@ -596,16 +647,27 @@ def main() -> int:
     report_out_path = resolve_repo_path(repo_root, args.report_out)
 
     if args.refresh_integrated:
-        for script in DEFAULT_REFRESH_SCRIPTS:
-            run_command(repo_root, [sys.executable, script], commands_run)
+        parser_error = "--refresh-integrated is retired; canonical generation now builds from editorial inputs."
+        print(f"ERROR: {parser_error}", file=sys.stderr)
+        return 2
 
-    records = load_integrated_records(integrated_series_dir)
+    canonical = integrated_series_dir == resolve_repo_path(repo_root, DEFAULT_INTEGRATED_SERIES_DIR)
+    curation_dir = resolve_repo_path(repo_root, args.curation_dir)
+    records = (build_authoritative_records(
+        main_tex_path, resolve_repo_path(repo_root, args.document_plan), curation_dir,
+        resolve_repo_path(repo_root, args.pilot_source)) if canonical
+        else load_integrated_records(integrated_series_dir))
     if not records:
         print(f"ERROR: No integrated records found in {integrated_series_dir}", file=sys.stderr)
         return 1
 
-    if integrated_series_dir == resolve_repo_path(repo_root, DEFAULT_INTEGRATED_SERIES_DIR):
-        apply_effective_editorial_state(records, repo_root / 'data/entries/curation')
+    if canonical:
+        apply_effective_editorial_state(records, curation_dir)
+
+    if args.records_output:
+        records_output = resolve_repo_path(repo_root, args.records_output)
+        records_output.parent.mkdir(parents=True, exist_ok=True)
+        records_output.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     semantic_data = render_curated_series.load_semantic_items(semantic_json_path)
     rendered_manifest: list[dict[str, Any]] = []

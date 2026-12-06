@@ -8,7 +8,7 @@ from typing import Any
 import render_curated_series
 
 
-DEFAULT_SEMANTIC_JSON = "data/semantic_components/integrated_semantic_components.json"
+DEFAULT_SEMANTIC_JSON = "data/semantic_components/canonical_semantics.json"
 DEFAULT_SERIES_DIR = "data/entries/integrated_series"
 DEFAULT_MAIN_TEX = "main.tex"
 DEFAULT_OUTPUT = "build/generated_integrated_dictionary.tex"
@@ -101,6 +101,9 @@ def render_document(semantic_data: dict[str, Any], records: list[dict[str, Any]]
         ]
     )
     for record in records:
+        for block in record.get("additional_hand_entries", []):
+            body.append(render_curated_series.wrap_entry_guardrail(sanitize_hand_entry(block["raw_block"])))
+            body.append("")
         body.append(render_curated_series.wrap_entry_guardrail(render_integrated_entry(record)))
         body.append("")
     body.extend(
@@ -127,7 +130,16 @@ def build_parser() -> argparse.ArgumentParser:
 def main() -> int:
     args = build_parser().parse_args()
     semantic_data = load_integrated_items(Path(args.semantic_json))
-    records = load_integrated_records(Path(args.series_dir))
+    if args.series_dir == DEFAULT_SERIES_DIR:
+        import build_book
+        import build_integrated_series
+        curation_dir = Path("data/entries/canonical_curation")
+        records = build_book.build_authoritative_records(
+            Path(args.main_tex), Path("data/entries/integrated_series_manifest.json"),
+            curation_dir, Path(build_integrated_series.DEFAULT_PILOT_SOURCE))
+        build_book.apply_effective_editorial_state(records, curation_dir)
+    else:
+        records = load_integrated_records(Path(args.series_dir))
     output_path = Path(args.output)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(render_document(semantic_data, records, Path(args.main_tex)), encoding="utf-8")

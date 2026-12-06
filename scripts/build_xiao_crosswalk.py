@@ -174,9 +174,13 @@ def integrated_entries(path):
     """Index what the canonical builder actually renders, never candidate lists."""
     import build_book
     import render_curated_series as renderer
-    records = build_book.load_integrated_records(path)
     if Path(path).resolve() == (ROOT / build_book.DEFAULT_INTEGRATED_SERIES_DIR).resolve():
-        build_book.apply_effective_editorial_state(records, ROOT / "data/entries/curation")
+        records = build_book.build_authoritative_records(
+            ROOT / 'main.tex', ROOT / 'data/entries/integrated_series_manifest.json',
+            ROOT / 'data/entries/canonical_curation', ROOT / build_book.build_integrated_series.DEFAULT_PILOT_SOURCE)
+        build_book.apply_effective_editorial_state(records, ROOT / "data/entries/canonical_curation")
+    else:
+        records = build_book.load_integrated_records(path)
     curated = [r['curated_entry'] for r in records
                if isinstance(r.get('curated_entry'), dict) and r['curated_entry'].get('id')]
     by_id = {e['id']: e for e in curated}
@@ -262,19 +266,26 @@ def main():
         for r in rows:
             if r.get(key): d[r[key]].append(r)
         indices.append(d)
-    hand,hand_series=hand_entries(ROOT/'data/current_tex_entries.json')
+    import build_book
+    extracted = build_book.build_integrated_series.extract_tex_entries.extract_entries(
+        (ROOT/'main.tex').read_text(encoding='utf-8'), source_path='main.tex')
+    hand,hand_series=index_entries(extracted['entries'])
     canonical,series=integrated_entries(ROOT/'data/entries/integrated_series')
+    effective_records = build_book.build_authoritative_records(
+        ROOT/'main.tex', ROOT/'data/entries/integrated_series_manifest.json',
+        ROOT/'data/entries/canonical_curation', ROOT/build_book.build_integrated_series.DEFAULT_PILOT_SOURCE)
+    build_book.apply_effective_editorial_state(effective_records, ROOT/'data/entries/canonical_curation')
+    effective_by_id = {record['id']: record for record in effective_records}
     packetidx=collections.defaultdict(list); curationidx=collections.defaultdict(list); integratedidx=collections.defaultdict(list)
-    for dirname,target,key in [('series_packets',packetidx,'candidate_characters'),('entries/curation',curationidx,'all_candidates')]:
+    for dirname,target,key in [('series_packets',packetidx,'candidate_characters'),('entries/canonical_curation',curationidx,'all_candidates')]:
         for path in (ROOT/'data'/dirname).glob('*.json'):
             obj=json.loads(path.read_text(encoding='utf-8'))
             for item in obj.get(key,[]):
                 g=item.get('character') if isinstance(item,dict) else item
                 if isinstance(g,str) and len(g)==1 and graph(g): target[g].append(path.stem)
-    for path in (ROOT/'data/entries/integrated_series').glob('*.json'):
-        obj=json.loads(path.read_text(encoding='utf-8'))
+    for obj in effective_records:
         # Structural association only, never infer rendered membership from candidate lists.
-        for g in obj.get('preferred_hand_entry',{}).get('head',{}).get('characters',[]) if obj.get('preferred_hand_entry') else []: integratedidx[g].append(path.stem)
+        for g in obj.get('preferred_hand_entry',{}).get('head',{}).get('characters',[]) if obj.get('preferred_hand_entry') else []: integratedidx[g].append(obj['id'])
     occurrences=[]; groups=collections.defaultdict(list)
     for r in records:
         f=r['fields']; mc=hill_convert(f['baxter']['value']); mc['mand2mc_empirical_evidence']=convert_mc(f['baxter']['value'],idx); r['mc_conversion']=mc
@@ -303,7 +314,7 @@ def main():
     dossiers=json.loads((ROOT/'data/baxter_sagart/series_crosswalk_draft.json').read_text(encoding='utf-8'))['migration_dossiers']
     dossierlinks=[{'bs_group_id':d['bs_group_id'],'member_gsc_ids':d.get('member_gsc_ids',[]),'xiao_series':[{'head':g['head'],'domain':g['domain']} for g in grouped if any(c['gsc_id'] in d.get('member_gsc_ids',[]) for c in g['dictionary_candidates'])]} for d in dossiers]
     pilot_rows={gid:{row for g in grouped if any(c['gsc_id']==gid for c in g['dictionary_candidates']) for row in g['record_rows']} for gid in ['01-01','03-12','01-18','18-01']}
-    pilots={gid:{'series_packet':json.loads((ROOT/f'data/series_packets/{gid}.json').read_text(encoding='utf-8')) if (ROOT/f'data/series_packets/{gid}.json').exists() else None,'integrated':json.loads((ROOT/f'data/entries/integrated_series/{gid}.json').read_text(encoding='utf-8')) if (ROOT/f'data/entries/integrated_series/{gid}.json').exists() else None,'xiao_series':[g for g in grouped if any(c['gsc_id']==gid for c in g['dictionary_candidates'])], 'xiao_records':[r for r in records if r['row'] in pilot_rows[gid]]} for gid in ['01-01','03-12','01-18','18-01']}
+    pilots={gid:{'series_packet':json.loads((ROOT/f'data/series_packets/{gid}.json').read_text(encoding='utf-8')) if (ROOT/f'data/series_packets/{gid}.json').exists() else None,'integrated':effective_by_id.get(gid),'xiao_series':[g for g in grouped if any(c['gsc_id']==gid for c in g['dictionary_candidates'])], 'xiao_records':[r for r in records if r['row'] in pilot_rows[gid]]} for gid in ['01-01','03-12','01-18','18-01']}
     pilots['geng_related_graphs']=[o for o in occurrences if o['graph'] in ('庚','康','唐')]
     pilots['polyphonic']=[{'graph':g,'records':[{'row':o['xiao_row'],'mc':o['mc']['original']} for o in os]} for g,os in group_occurrences(occurrences).items() if len({str(o['mc']['original']) for o in os})>1][:30]
     pilots['non_xiesheng']=[r for r in records if r['fields']['type']['value'] and '諧聲' not in str(r['fields']['type']['value'])][:30]
