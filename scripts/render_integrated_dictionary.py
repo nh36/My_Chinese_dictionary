@@ -82,6 +82,14 @@ def render_review_appendix(records: list[dict[str, Any]]) -> list[str]:
 
 
 def render_document(semantic_data: dict[str, Any], records: list[dict[str, Any]], main_tex_path: Path) -> str:
+    import build_book
+
+    entries = [r["curated_entry"] for r in records if isinstance(r.get("curated_entry"), dict)]
+    entries_by_id = {entry["id"]: entry for entry in entries}
+    overrides = render_curated_series.load_baxter_sagart_rendering_overrides(
+        Path(build_book.DEFAULT_BS_RENDERING_OVERRIDES)
+    )
+    plan = render_curated_series.build_baxter_sagart_rendering_plan(entries, overrides)
     body = [
         r"\begin{document}",
         r"% GENERATED FILE - DO NOT EDIT BY HAND.",
@@ -104,7 +112,9 @@ def render_document(semantic_data: dict[str, Any], records: list[dict[str, Any]]
         for block in record.get("additional_hand_entries", []):
             body.append(render_curated_series.wrap_entry_guardrail(sanitize_hand_entry(block["raw_block"])))
             body.append("")
-        body.append(render_curated_series.wrap_entry_guardrail(render_integrated_entry(record)))
+        body.append(render_curated_series.wrap_entry_guardrail(build_book.render_integrated_record(
+            record, bs_rendering_plan=plan, curated_entry_by_id=entries_by_id
+        )))
         body.append("")
     body.extend(
         [

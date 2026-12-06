@@ -9,7 +9,7 @@ from typing import Any
 import build_semantic_evidence
 
 
-DEFAULT_CURATION_DIR = "data/entries/curation"
+DEFAULT_CURATION_DIR = "data/entries/canonical_curation"
 DEFAULT_SEMANTIC_INVENTORY = "data/current_semantic_components.json"
 DEFAULT_IDS_PATH = "data/raw/cjkvi_ids.txt"
 DEFAULT_JSON_OUT = "data/derived/nonlatin_generated_semantics.json"
@@ -119,6 +119,15 @@ def classify_case(
 
 
 def load_entries(path: Path) -> list[dict[str, Any]]:
+    if path == Path(DEFAULT_CURATION_DIR):
+        import build_book
+
+        records = build_book.build_authoritative_records(
+            Path("main.tex"), Path("data/entries/integrated_series_manifest.json"),
+            path, Path(build_book.build_integrated_series.DEFAULT_PILOT_SOURCE),
+        )
+        build_book.apply_effective_editorial_state(records, path)
+        return [record["curated_entry"] for record in records if record.get("curated_entry")]
     return [
         json.loads(entry_path.read_text(encoding="utf-8"))
         for entry_path in sorted(path.glob("*.json"))
@@ -214,7 +223,7 @@ def render_report(inventory: dict[str, Any]) -> str:
     lines = [
         "# Generated non-Latin semantics audit",
         "",
-        "- This audit covers live generated semantics in `data/entries/curation/`.",
+        "- This audit covers the generated candidate records in its selected curation input; the default is the effective canonical editorial state.",
         "- Commented-out source material is excluded.",
         f"- Generated non-Latin semantic occurrences: {summary['case_count']}",
         f"- Unique unresolved semantic graphs/tokens: {summary['unique_component_count']}",

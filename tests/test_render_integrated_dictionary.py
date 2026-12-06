@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import sys
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 
@@ -12,6 +13,13 @@ import render_integrated_dictionary  # noqa: E402
 
 
 class RenderIntegratedDictionaryTests(unittest.TestCase):
+    def test_document_uses_canonical_record_renderer(self) -> None:
+        record = {"id": "99-99", "render_mode": "hand_only", "preferred_hand_entry": {"raw_block": "original"}}
+        with patch("build_book.render_integrated_record", return_value="canonical-marker") as renderer:
+            rendered = render_integrated_dictionary.render_document({"items": []}, [record], ROOT / "main.tex")
+        self.assertIn("canonical-marker", rendered)
+        renderer.assert_called_once()
+
     def test_collapse_hand_entry_strips_end_document(self) -> None:
         raw = "\\paragraph{X}\nbody\n\\end{document}\n"
         self.assertEqual(render_integrated_dictionary.sanitize_hand_entry(raw), "\\paragraph{X}\nbody")

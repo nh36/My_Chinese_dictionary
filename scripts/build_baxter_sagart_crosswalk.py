@@ -416,7 +416,7 @@ def build_dominant_base_groups(
         evidence = [
             {
                 "type": "repo-data",
-                "source": "data/entries/curation/*.json (embedded bs_gsr_rows)",
+                "source": "Selected effective curation records (embedded bs_gsr_rows)",
                 "summary": (
                     f"Dominant GSR base {base} spans {len(member_ids)} GSC entries; "
                     f"average member share {average_share:.2f}."
@@ -435,7 +435,7 @@ def build_dominant_base_groups(
             evidence.append(
                 {
                     "type": "repo-note",
-                    "source": "data/entries/integrated_series/*.json normalized_notes",
+                    "source": "Notes in selected effective dictionary records",
                     "summary": sorted(set(note_snippets))[0],
                 }
             )
@@ -485,7 +485,7 @@ def build_dominant_base_groups(
                 "evidence": [
                     {
                         "type": "repo-data",
-                        "source": "data/entries/curation/*.json",
+                        "source": "Selected effective curation records",
                         "summary": "No usable BS/GSR evidence rows linked to this packet for a dominant grouping.",
                     }
                 ],
@@ -529,7 +529,7 @@ def build_split_candidates(entry_summaries: list[dict[str, Any]]) -> list[dict[s
                 "evidence": [
                     {
                         "type": "repo-data",
-                        "source": "data/entries/curation/*.json (embedded bs_gsr_rows)",
+                        "source": "Selected effective curation records (embedded bs_gsr_rows)",
                         "summary": f"Significant base counts: {', '.join(f'{base}:{count}' for base, count in significant)}.",
                     }
                 ],
@@ -1952,7 +1952,7 @@ def render_report(
         "",
         "## Sources consulted for this draft",
         "",
-        "- Repository data: `data/entries/curation/*.json`, `data/entries/integrated_series/*.json`, `data/derived/bs_gsr.csv`.",
+        "- Repository data: selected curation and dictionary records (see source inputs), and `data/derived/bs_gsr.csv`.",
         "- Hand-authored B&S note evidence from integrated notes (for explicit merge hints).",
         "- Located wiki references (for review context, not auto-applied as migration rules):",
     ]

@@ -13,6 +13,13 @@ import json  # noqa: E402
 
 
 class AuditGeneratedNonLatinSemanticsTests(unittest.TestCase):
+    def test_default_input_includes_effective_graph_identity(self) -> None:
+        entries = audit_generated_nonlatin_semantics.load_entries(
+            Path(audit_generated_nonlatin_semantics.DEFAULT_CURATION_DIR)
+        )
+        entry = next(item for item in entries if item["id"] == "14-14")
+        self.assertIn("𧶠", json.dumps(entry, ensure_ascii=False))
+
     def test_classify_case_prefers_existing_variant(self) -> None:
         graph_lookup = {
             "虍": [{"graph_raw": "虍", "abbreviation": "tigr"}],
