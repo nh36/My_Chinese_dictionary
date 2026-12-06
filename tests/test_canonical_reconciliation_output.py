@@ -51,6 +51,22 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for graph in ('詁', '估', '牯', '鈷'):
             self.assertIn(graph, entry)
 
+    def test_standalone_curated_preview_uses_effective_reading(self):
+        with tempfile.TemporaryDirectory() as name:
+            dest = Path(name)
+            subprocess.run([
+                sys.executable, str(ROOT / 'scripts/render_curated_series.py'),
+                '--ids', '05-20', '--output', str(dest / 'preview.tex'),
+                '--report-out', str(dest / 'report.md'),
+                '--heading-report-out', str(dest / 'heading.md'),
+                '--bs-rendering-report-out', str(dest / 'bs.md'),
+                '--bs-dedup-audit-report-out', str(dest / 'dedup.md'),
+            ], cwd=ROOT, check=True, capture_output=True, text=True)
+            preview = (dest / 'preview.tex').read_text(encoding='utf-8')
+            self.assertIn('奭', preview)
+            self.assertIn('śiek', preview)
+            self.assertIn('Baxter and Sagart', preview)
+
     def test_scoped_authoritative_change_reaches_fresh_book(self):
         # A temporary curation directory is a complete declared input; no
         # integrated snapshot or generated intermediate is edited.

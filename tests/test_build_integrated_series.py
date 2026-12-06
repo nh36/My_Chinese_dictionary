@@ -128,6 +128,24 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 build_book.apply_approved_curation([record], directory)
 
+    def test_scoped_transliteration_derives_rendered_candidate(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            candidate = {'character': '宕', 'mand2mc_rows': [{'source_row_number': '1'}],
+                         'transliteration_latex': 'old', 'render_latex': '宕 old reading'}
+            record = {'id': '03-30', 'curated_entry': {'proposed_additions': [candidate]}}
+            entry = {'id': '03-30', 'canonical_scoped_decisions': [{
+                'status': 'approved', 'target': {'kind': 'candidate', 'character': '宕',
+                    'source_anchor': {'source_field': 'mand2mc_rows', 'source_row_number': '1'}},
+                'fields': {'transliteration_latex': {'before': 'old', 'after': 'new'}}}]}
+            (directory / '03-30.json').write_text(json.dumps(entry), encoding='utf-8')
+            build_book.apply_approved_curation([record], directory)
+            self.assertEqual(candidate['render_latex'], '宕 new reading')
+            build_book.apply_approved_curation([record], directory)
+            candidate.update(transliteration_latex='old', render_latex='unexpected')
+            with self.assertRaises(ValueError):
+                build_book.apply_approved_curation([record], directory)
+
     def test_retained_root_decisions_apply_to_both_accepted_and_upstream_values(self) -> None:
         directory = ROOT / 'data/entries/curation'
         for ident in ('03-18', '05-20', '13-14', '17-08', '28-15'):
@@ -154,6 +172,17 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         self.assertIsNone(head['semantic_assignment'])
         self.assertFalse(any((item.get('hierarchy_assignment') or {}).get('parent_character') == '賣'
                              for item in entry['proposed_additions']))
+
+    def test_graph_identity_rejects_changed_semantic_rendering(self) -> None:
+        record = next(r for r in build_book.load_integrated_records(ROOT / 'data/entries/integrated_series')
+                      if r['id'] == '14-14')
+        entry = json.loads((ROOT / 'data/entries/canonical_curation/14-14.json').read_text(encoding='utf-8'))
+        entry['canonical_graph_decisions'][0]['source_semantic_render_fragment'] = 'unexpected fragment'
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            (directory / '14-14.json').write_text(json.dumps(entry, ensure_ascii=False), encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'semantic rendering changed'):
+                build_book.apply_approved_curation([record], directory)
 
     def test_curated_gu_additions_reach_the_integrated_book(self) -> None:
         curated = json.loads((ROOT / "data/entries/curation/01-01.json").read_text(encoding="utf-8"))

@@ -3216,7 +3216,7 @@ def write_output(path: Path, content: str) -> None:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Render curated series packets to a review TeX file.")
-    parser.add_argument("--input-dir", default=DEFAULT_INPUT_DIR)
+    parser.add_argument("--input-dir", default=None, help="Explicit historical or experimental curation directory; by default use the effective canonical state.")
     parser.add_argument("--main-tex", default=DEFAULT_MAIN_TEX)
     parser.add_argument("--semantic-json", default=DEFAULT_SEMANTIC_JSON)
     parser.add_argument("--bs-rendering-overrides", default=DEFAULT_BS_RENDERING_OVERRIDES)
@@ -3225,16 +3225,36 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--heading-report-out", default=DEFAULT_HEADING_REPORT)
     parser.add_argument("--bs-rendering-report-out", default=DEFAULT_BS_RENDERING_REPORT)
     parser.add_argument("--bs-dedup-audit-report-out", default=DEFAULT_BS_DEDUP_AUDIT_REPORT)
-    parser.add_argument("--ids", nargs="+", default=DEFAULT_IDS)
+    parser.add_argument("--ids", nargs="+", default=None)
     return parser
 
 
 def main() -> int:
     args = build_parser().parse_args()
-    entries = [
-        load_curated_entry(Path(args.input_dir) / f"{gsc_id}.json")
-        for gsc_id in args.ids
-    ]
+    if args.input_dir is not None:
+        entries = [
+            load_curated_entry(Path(args.input_dir) / f"{gsc_id}.json")
+            for gsc_id in (args.ids or DEFAULT_IDS)
+        ]
+    else:
+        # Import locally: build_book itself imports this renderer.  Construct
+        # the same numbered, scoped state used by the canonical book rather
+        # than previewing stale pre-reconciliation curation.
+        import build_book
+
+        curation = Path("data/entries/canonical_curation")
+        records = build_book.build_authoritative_records(
+            Path(args.main_tex), Path("data/entries/integrated_series_manifest.json"), curation,
+            Path(build_book.build_integrated_series.DEFAULT_PILOT_SOURCE),
+        )
+        build_book.apply_effective_editorial_state(records, curation)
+        by_id = {record['id']: record['curated_entry'] for record in records
+                 if record.get('curated_entry')}
+        ids = args.ids if args.ids is not None else list(by_id)
+        missing = [gsc_id for gsc_id in ids if gsc_id not in by_id]
+        if missing:
+            raise ValueError(f"No active canonical curated entry for: {', '.join(missing)}")
+        entries = [by_id[gsc_id] for gsc_id in ids]
     semantic_data = load_semantic_items(Path(args.semantic_json))
     bs_rendering_overrides_path = Path(args.bs_rendering_overrides)
     bs_rendering_overrides = load_baxter_sagart_rendering_overrides(bs_rendering_overrides_path)

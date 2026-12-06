@@ -222,6 +222,16 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
                 current = obj.get(field)
                 if current != change['before'] and current != change['after']:
                     raise ValueError(f'Scoped decision field changed: {path}: {field}')
+                if field == 'transliteration_latex' and 'render_latex' not in decision['fields']:
+                    # The whole rendered candidate is a derived representation,
+                    # not a second independently approved scholarly decision.
+                    rendered = obj.get('render_latex')
+                    if rendered and current != change['after']:
+                        if rendered.count(change['before']) != 1:
+                            raise ValueError(f'Scoped decision rendering changed: {path}: {field}')
+                        obj['render_latex'] = rendered.replace(change['before'], change['after'], 1)
+                    elif rendered and rendered.count(change['after']) != 1:
+                        raise ValueError(f'Scoped decision rendering changed: {path}: {field}')
                 obj[field] = change['after']
         note = entry.get('published_series_note')
         if note and note.get('status') == 'published':
@@ -244,7 +254,10 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
                 for field in ('transliteration_latex', 'render_latex'):
                     value = candidate.get(field)
                     if value:
-                        candidate[field] = value.replace(decision['source_semantic_render_fragment'], '')
+                        fragment = decision['source_semantic_render_fragment']
+                        if value.count(fragment) != 1:
+                            raise ValueError(f'Graph decision semantic rendering changed: {path}: {field}')
+                        candidate[field] = value.replace(fragment, '', 1)
             if candidate.get('render_latex', '').startswith(old_graph):
                 candidate['render_latex'] = new_graph + candidate['render_latex'][len(old_graph):]
             for child in candidates:

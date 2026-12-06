@@ -25,6 +25,13 @@ none of these repetitions is automatically renumbered.
 
 These are separately situated definitions or subordinate definitions, not
 proof of a shared lexical identity or of an erroneous duplicate source block.
+Inspection of the literal extracted root expressions shows that twelve groups
+repeat an **unsubscripted** form. The exception is 吾 and 虞, which both
+explicitly print `ṅa₂`; this is an actual repeated subscript, not an artefact
+of treating an omitted first subscript as 1. The entries occur under different
+heads and their shared label alone does not establish whether the author
+intended a common abstraction. No automatic renumbering is justified by this
+observation alone.
 The current disposition is **preserve pending scholarly review**; the existing
 source does not supply enough evidence to automatically assign a new subscript
 or declare every repetition intentional. In particular 𧆨 and 旅 are distinct

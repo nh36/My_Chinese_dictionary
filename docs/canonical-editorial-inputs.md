@@ -28,6 +28,9 @@ converting every such fragment into an independent structured decision remains
 work to do. Source-row anchors protect scoped decisions against candidate
 reordering, but depend on the stability of the underlying source records and
 fail explicitly when they are ambiguous or missing.
+For scoped transliteration changes, the printed candidate is derived from the
+approved value with a checked replacement; the decision does not separately
+approve an entire rendered entry.
 
 From the repository root, render without compiling with:
 
