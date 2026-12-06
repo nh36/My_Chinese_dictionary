@@ -2524,7 +2524,10 @@ def render_head_mc_lines(candidate: dict[str, Any]) -> list[str]:
         comment = ""
         if index == 0 and gsr_values:
             comment = "\t%" + ", ".join(gsr_values)
-        lines.append(f"\\textit{{{mc_form}}};{comment}")
+        glosses = [item['english'] for item in candidate.get('reading_glosses', [])
+                   if item.get('status') == 'approved' and item.get('reading') == mc_form]
+        gloss = f" ‘{'; '.join(glosses)}’" if glosses else ""
+        lines.append(f"\\textit{{{mc_form}}}{gloss};{comment}")
     return lines
 
 
@@ -2685,11 +2688,15 @@ def render_existing_addendum_entry(entry: dict[str, Any]) -> str:
 
 def render_curated_entry_baseline(entry: dict[str, Any]) -> str:
     if entry["packet_kind"] == "missing_series":
-        return render_missing_series_entry(entry)
-
-    wrapped_tex_entry = strip_column_context_lines(entry["tex_entry"]["raw_block"]).rstrip()
-    addition_block = render_existing_addendum_entry(entry).rstrip()
-    return rf"\gsctarget{{{entry['id']}}}" + "\n" + wrapped_tex_entry + "\n\n" + addition_block
+        rendered = render_missing_series_entry(entry)
+    else:
+        wrapped_tex_entry = strip_column_context_lines(entry["tex_entry"]["raw_block"]).rstrip()
+        addition_block = render_existing_addendum_entry(entry).rstrip()
+        rendered = rf"\gsctarget{{{entry['id']}}}" + "\n" + wrapped_tex_entry + "\n\n" + addition_block
+    commentary = entry.get("published_series_commentary") or {}
+    if commentary.get("status") == "published" and commentary.get("text"):
+        rendered += "\n\\par " + commentary["text"]
+    return rendered
 
 
 def render_baxter_sagart_secondary_cross_reference_entry(

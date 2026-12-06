@@ -114,6 +114,43 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 build_book.apply_approved_curation([record], directory)
 
+    def test_reading_gloss_is_attached_only_to_its_target_reading(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            candidate = {'character': '樂', 'mand2mc_rows': [{'source_row_number': '8122'}], 'bs_gsr_rows': [],
+                         'mc_resolution': {'display_forms': ['lak', 'ṅaewk']}}
+            record = {'id': '17-08', 'render_mode': 'generated_missing_series',
+                      'curated_entry': {'proposed_additions': [candidate]}}
+            gloss = {'id': 'joy', 'status': 'approved', 'reading': 'lak', 'english': 'joy',
+                     'target': {'character': '樂', 'source_anchor': {'source_field': 'mand2mc_rows', 'source_row_number': '8122'}}}
+            path = directory / '17-08.json'
+            path.write_text(json.dumps({'id': '17-08', 'canonical_reading_glosses': [gloss]}), encoding='utf-8')
+            build_book.apply_approved_curation([record], directory)
+            build_book.apply_approved_curation([record], directory)
+            self.assertEqual(candidate['reading_glosses'], [gloss])
+            import render_curated_series
+            rendered = render_curated_series.render_head_mc_lines(candidate)
+            self.assertEqual(rendered, [r'\textit{lak} ‘joy’;', r'\textit{ṅaewk};'])
+            gloss['reading'] = 'unattested'
+            path.write_text(json.dumps({'id': '17-08', 'canonical_reading_glosses': [gloss]}), encoding='utf-8')
+            with self.assertRaises(ValueError):
+                build_book.apply_approved_curation([record], directory)
+
+    def test_published_series_commentary_reaches_rendered_entry(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            commentary = {'status': 'published', 'text': 'Graphic evidence supports this placement.'}
+            (directory / '01-01.json').write_text(
+                json.dumps({'id': '01-01', 'published_series_commentary': commentary}), encoding='utf-8')
+            record = {'id': '01-01', 'render_mode': 'generated_missing_series',
+                      'curated_entry': {'packet_kind': 'existing_series', 'id': '01-01',
+                                        'tex_entry': {'raw_block': r'\paragraph{古}'},
+                                        'proposed_additions': []}}
+            build_book.apply_approved_curation([record], directory)
+            import render_curated_series
+            rendered = render_curated_series.render_curated_entry_baseline(record['curated_entry'])
+            self.assertIn(r'\par Graphic evidence supports this placement.', rendered)
+
     def test_scoped_reading_decision_preserves_unrelated_snapshot_fields(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             directory = Path(tmp)

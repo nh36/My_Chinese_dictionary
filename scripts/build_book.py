@@ -236,6 +236,9 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
         note = entry.get('published_series_note')
         if note and note.get('status') == 'published':
             effective['published_series_note'] = note
+        commentary = entry.get('published_series_commentary')
+        if commentary and commentary.get('status') == 'published':
+            effective['published_series_commentary'] = commentary
         for decision in entry.get('canonical_graph_decisions', []):
             if decision.get('status') != 'approved':
                 continue
@@ -277,6 +280,15 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
             for form in decision['add_display_forms']:
                 if form not in forms:
                     forms.append(form)
+        for gloss in entry.get('canonical_reading_glosses', []):
+            if gloss.get('status') != 'approved':
+                continue
+            candidate = find_decision_candidate(effective.get('proposed_additions', []), gloss['target'], path)
+            if gloss['reading'] not in candidate.get('mc_resolution', {}).get('display_forms', []):
+                raise ValueError(f"Gloss reading is absent from candidate: {path}: {gloss['reading']}")
+            glosses = candidate.setdefault('reading_glosses', [])
+            if not any(item['id'] == gloss['id'] for item in glosses):
+                glosses.append(gloss)
 
 
 def apply_effective_editorial_state(records: list[dict[str, Any]], curation_dir: Path) -> None:

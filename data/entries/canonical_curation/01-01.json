@@ -1057,6 +1057,129 @@
         ],
         "needs_investigation": false
       }
+    },
+    {
+      "character": "鴣",
+      "in_tex": false,
+      "render_latex": "鴣\n{\\large{\\textsuperscript{av·}ka}},\n\\textit{ku};",
+      "editorial_decision": {
+        "id": "gsc-01-01-鴣",
+        "status": "independently-verified-and-incorporated",
+        "justification": "說文新附: 從鳥古聲; 廣韻 古胡切.",
+        "sources": [
+          {
+            "title": "Traditional graphic and reading evidence",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=52589",
+            "fanqie": "古胡切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "古 is an existing phonetic node in 01-01.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "av",
+        "position": "prefix-dot",
+        "semantic_component": "鳥",
+        "source": "existing_dictionary_semantic_inventory_and_independent_graphic_analysis"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{av·}ka}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun",
+        "display_forms": [
+          "ku"
+        ],
+        "needs_investigation": false
+      }
+    },
+    {
+      "character": "棝",
+      "in_tex": false,
+      "render_latex": "棝\n{\\large{\\textsuperscript{arb·}k\\textoverset{a}{a}}},\n\\textit{kuH};",
+      "editorial_decision": {
+        "id": "gsc-01-01-棝",
+        "status": "independently-verified-and-incorporated",
+        "justification": "說文: 從木固聲; 廣韻 古暮切.",
+        "sources": [
+          {
+            "title": "Traditional graphic and reading evidence",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=88115&la=0",
+            "fanqie": "古暮切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "固 is an existing phonetic node in 01-01.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "arb",
+        "position": "prefix-dot",
+        "semantic_component": "木",
+        "source": "existing_dictionary_semantic_inventory_and_independent_graphic_analysis"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{arb·}k\\textoverset{a}{a}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun",
+        "display_forms": [
+          "kuH"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "固",
+        "parent_display_line": "{\\Large{固}}\t%gu4",
+        "parent_rhs_snippet": "{\\large{k\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "published_traditional_graphic_evidence",
+        "phonetic_hint": "固"
+      }
+    },
+    {
+      "character": "嫴",
+      "in_tex": false,
+      "render_latex": "嫴\n{\\large{\\textsuperscript{fem·}k\\textoverset{a}{a}₂}},\n\\textit{ku};",
+      "editorial_decision": {
+        "id": "gsc-01-01-嫴",
+        "status": "independently-verified-and-incorporated",
+        "justification": "說文: 從女辜聲; 廣韻 古胡切.",
+        "sources": [
+          {
+            "title": "Traditional graphic and reading evidence",
+            "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%AB%B4",
+            "fanqie": "古胡切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "辜 is an existing phonetic node in 01-01.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "fem",
+        "position": "prefix-dot",
+        "semantic_component": "女",
+        "source": "existing_dictionary_semantic_inventory_and_independent_graphic_analysis"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{fem·}k\\textoverset{a}{a}₂}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun",
+        "display_forms": [
+          "ku"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "辜",
+        "parent_display_line": "{\\Large{辜}}\t%gu1",
+        "parent_rhs_snippet": "{\\large{k\\textoverset{a}{a}₂}},",
+        "parent_kind": "inherited_node",
+        "source": "published_traditional_graphic_evidence",
+        "phonetic_hint": "辜"
+      }
     }
   ],
   "all_candidates": [
@@ -4404,5 +4527,25 @@
     "oc_bs": "*Cə.gˤa",
     "confidence": "provisional-oc",
     "supporting_characters": 3
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The traditional graphic analyses distinguish 古 as the phonetic of 鴣 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \\textit{Shuowen}). These characters are accordingly placed under their immediate phonetic elements; the graphic hierarchy alone does not establish a distinct Old Chinese rhyme for each element.",
+    "sources": [
+      {
+        "work": "說文解字",
+        "entries": [
+          "棝",
+          "嫴"
+        ]
+      },
+      {
+        "work": "說文解字新附",
+        "entries": [
+          "鴣"
+        ]
+      }
+    ],
+    "editorial_basis": "Traditional graphic analyses; placement under the existing secondary phonetic nodes."
   }
 }
