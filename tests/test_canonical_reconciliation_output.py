@@ -51,6 +51,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for graph in ('詁', '估', '牯', '鈷'):
             self.assertIn(graph, entry)
 
+    def test_jiao_glosses_follow_their_readings(self):
+        entry = self.entry('16-07')
+        start = entry.index('教\t')
+        end = entry.index('䡈\t', start)
+        graph = entry[start:end]
+        self.assertIn('\\textit{kaewH} ‘teach; instruct’', graph)
+        self.assertIn('\\textit{kaew} ‘imitate’', graph)
+        self.assertNotIn('‘imitate’', entry[end:])
+        source = json.loads((ROOT / 'data/entries/canonical_curation/16-07.json').read_text(encoding='utf-8'))
+        decision = next(d for d in source['canonical_reading_decisions']
+                        if d['id'] == 'guangyun-16-07-jiao-level')
+        self.assertIn('肴 rhyme (效攝)', decision['provenance'])
+
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:
             dest = Path(name)

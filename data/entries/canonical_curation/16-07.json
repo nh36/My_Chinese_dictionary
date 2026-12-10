@@ -1891,7 +1891,7 @@
       "id": "guangyun-16-07-jiao-level",
       "status": "approved",
       "scope": "add the level-tone reading of 教",
-      "provenance": "Guangyun, 古肴切, 效 rhyme, gloss 效也, with cross-reference to 古孝切; Baxter–Sagart, Reconstructions in GSR order (2011), GSR 1167i, kaew; transcription following Hill 2023. https://ytenx.org/zim?dzih=%E6%95%99&dzyen=1&jtdt=1&jtkb=1",
+      "provenance": "Guangyun, lower-level tone, 肴 rhyme (效攝), 交 小韻, 古肴切, gloss 效也, with cross-reference to 古孝切; Baxter–Sagart, Reconstructions in GSR order (2011), GSR 1167i, kaew; transcription following Hill 2023. https://ctext.org/text.pl?if=gb&node=294760",
       "target": {
         "character": "教",
         "source_anchor": {
@@ -1902,6 +1902,50 @@
       "add_display_forms": [
         "kaew"
       ]
+    }
+  ],
+  "canonical_reading_glosses": [
+    {
+      "id": "16-07-教-kaew",
+      "status": "approved",
+      "target": {
+        "character": "教",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8565"
+        }
+      },
+      "reading": "kaew",
+      "english": "imitate",
+      "source_gloss_chinese": "效也，又古孝切",
+      "fanqie": "古肴切",
+      "source": {
+        "work": "廣韻",
+        "witness": "古逸叢書本 digital transcription",
+        "url": "https://ctext.org/text.pl?if=gb&node=294760"
+      },
+      "editorial_note": "下平聲 肴韻 (效攝), 交小韻; the witness writes 敎. The gloss and cross-reference do not establish an exclusive semantic opposition to the departing-tone reading."
+    },
+    {
+      "id": "16-07-教-kaewH",
+      "status": "approved",
+      "target": {
+        "character": "教",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8565"
+        }
+      },
+      "reading": "kaewH",
+      "english": "teach; instruct",
+      "source_gloss_chinese": "敎訓也，又法也，語也",
+      "fanqie": "古孝切",
+      "source": {
+        "work": "廣韻",
+        "witness": "古逸叢書本 digital transcription",
+        "url": "https://ctext.org/text.pl?if=gb&node=309299"
+      },
+      "editorial_note": "去聲 效韻, 敎小韻. The entry also states 敎之爲言傚也, explicitly connecting teaching with imitation; the senses may overlap."
     }
   ]
 }
