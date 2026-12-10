@@ -2399,6 +2399,20 @@ def apply_reading_glosses(lines: list[str], candidate: dict[str, Any]) -> list[s
     return result
 
 
+def render_added_readings(lines: list[str], candidate: dict[str, Any]) -> list[str]:
+    """Render scoped reading additions even when a candidate preserves source TeX."""
+    result = list(lines)
+    for reading in candidate.get("approved_added_readings", []):
+        marker = rf"\textit{{{reading}}};"
+        if sum(line.count(marker) for line in result):
+            continue
+        indexes = [i for i, line in enumerate(result) if r"\textit{" in line]
+        if not indexes:
+            raise ValueError(f"Cannot place added reading for {candidate.get('character')!r}: no existing reading")
+        result.insert(indexes[-1] + 1, marker)
+    return result
+
+
 def render_candidate_lines(
     candidate: dict[str, Any],
     *,
@@ -2411,10 +2425,10 @@ def render_candidate_lines(
             for line in render_latex.splitlines()
             if line.strip() and "[MC disagreement among imported sources]" not in line
         ]
-        return apply_reading_glosses(normalize_candidate_surface_lines(
+        return apply_reading_glosses(render_added_readings(normalize_candidate_surface_lines(
             lines,
             strip_member_ordinals=strip_member_ordinals,
-        ), candidate)
+        ), candidate), candidate)
 
     character = candidate["character"]
     pinyins = collect_candidate_pinyins(candidate)

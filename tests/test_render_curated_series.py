@@ -32,6 +32,16 @@ class RenderCuratedSeriesTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             render_curated_series.apply_reading_glosses(lines + lines[:1], candidate)
 
+    def test_scoped_reading_addition_survives_preserved_member_tex(self):
+        candidate = {"character": "教", "render_latex": "教\n{\\large{ka}}\n\\textit{kaewH};",
+                     "approved_added_readings": ["kaew"]}
+        rendered = "\n".join(render_curated_series.render_candidate_lines(candidate))
+        self.assertIn(r"\textit{kaewH};", rendered)
+        self.assertEqual(rendered.count(r"\textit{kaew};"), 1)
+        self.assertEqual(render_curated_series.render_added_readings(rendered.splitlines(), candidate), rendered.splitlines())
+        with self.assertRaises(ValueError):
+            render_curated_series.render_added_readings(["教"], candidate)
+
     def test_node_omits_only_an_exactly_redundant_root_equation(self):
         candidate = {
             "character": "朕",

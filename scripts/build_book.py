@@ -280,6 +280,9 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
             for form in decision['add_display_forms']:
                 if form not in forms:
                     forms.append(form)
+                additions = candidate.setdefault('approved_added_readings', [])
+                if form not in additions:
+                    additions.append(form)
         for gloss in entry.get('canonical_reading_glosses', []):
             if gloss.get('status') != 'approved':
                 continue
