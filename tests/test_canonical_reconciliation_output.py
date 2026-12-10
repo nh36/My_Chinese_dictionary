@@ -50,6 +50,8 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         entry = self.entry('01-01')
         for graph in ('詁', '估', '牯', '鈷'):
             self.assertIn(graph, entry)
+        self.assertIn('Ting cites 古, 固 and 涸', entry)
+        self.assertIn('\\parencite[1--2]{Ting2014VoicedFinals}', entry)
 
     def test_jiao_glosses_follow_their_readings(self):
         entry = self.entry('16-07')
