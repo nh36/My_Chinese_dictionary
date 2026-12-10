@@ -5558,5 +5558,88 @@
     "base_root": "toṅ",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
-  }
+  },
+  "canonical_reading_decisions": [
+    {
+      "id": "12-08-重-departing-reading",
+      "status": "approved",
+      "scope": "add one displayed Middle Chinese reading",
+      "provenance": "廣韻 柱用切 更爲也; Baxter drjowngH; Hill 2023 transcription. The lexical association of this reading is independently attested.",
+      "target": {
+        "character": "重",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8724"
+        }
+      },
+      "add_display_forms": [
+        "ḍiəwṅH"
+      ]
+    }
+  ],
+  "canonical_reading_glosses": [
+    {
+      "id": "12-08-重-ḍiəwṅ",
+      "status": "approved",
+      "target": {
+        "character": "重",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8724"
+        }
+      },
+      "reading": "ḍiəwṅ",
+      "english": "repeat; double",
+      "source_gloss_chinese": "重也複也",
+      "fanqie": "直容切",
+      "source": {
+        "work": "廣韻",
+        "witness": "Guangyun readings and glosses cited and discussed by Wong Kun-yiu, 重字音義辨析",
+        "url": "https://www.cuhk.edu.hk/ics/clrc/crcl_8/wong.pdf"
+      },
+      "editorial_note": "A reading-specific lexical sense; neither exhaustive nor a semantic-component label."
+    },
+    {
+      "id": "12-08-重-ḍiəwṅX",
+      "status": "approved",
+      "target": {
+        "character": "重",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8724"
+        }
+      },
+      "reading": "ḍiəwṅX",
+      "english": "thick; weighty",
+      "source_gloss_chinese": "多也厚也善也愼也",
+      "fanqie": "直隴切",
+      "source": {
+        "work": "廣韻",
+        "witness": "Guangyun readings and glosses cited and discussed by Wong Kun-yiu, 重字音義辨析",
+        "url": "https://www.cuhk.edu.hk/ics/clrc/crcl_8/wong.pdf"
+      },
+      "editorial_note": "A reading-specific lexical sense; neither exhaustive nor a semantic-component label."
+    },
+    {
+      "id": "12-08-重-ḍiəwṅH",
+      "status": "approved",
+      "target": {
+        "character": "重",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8724"
+        }
+      },
+      "reading": "ḍiəwṅH",
+      "english": "do again",
+      "source_gloss_chinese": "更爲也",
+      "fanqie": "柱用切",
+      "source": {
+        "work": "廣韻",
+        "witness": "Guangyun readings and glosses cited and discussed by Wong Kun-yiu, 重字音義辨析",
+        "url": "https://www.cuhk.edu.hk/ics/clrc/crcl_8/wong.pdf"
+      },
+      "editorial_note": "A reading-specific lexical sense; neither exhaustive nor a semantic-component label."
+    }
+  ]
 }

@@ -17,6 +17,17 @@ import build_book  # noqa: E402
 
 
 class BuildIntegratedSeriesTests(unittest.TestCase):
+    def test_polyphonic_readings_and_glosses_survive_fresh_generation(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp) / 'book.tex'
+            subprocess.run([sys.executable, str(ROOT / 'scripts/build_book.py'),
+                            '--output-tex', str(output), '--report-out', str(Path(tmp) / 'report.md'),
+                            '--no-compile'], cwd=ROOT, check=True, capture_output=True, text=True)
+            book = output.read_text(encoding='utf-8')
+            for text in (r'\textit{ḫaeṅ} ‘walk; go’;', r'\textit{ḫaṅ} ‘row; rank’;',
+                         r'\textit{ḍiəwṅX} ‘thick; weighty’;', r'\textit{ḍiəwṅH} ‘do again’;'):
+                self.assertIn(text, book)
+
     def test_duplicate_source_blocks_keep_distinct_identity(self) -> None:
         blocks = [{"id": "01-18", "raw_block": "first"}, {"id": "01-18", "raw_block": "second"}]
         grouped = build_integrated_series.group_source_entries(blocks, "source")
