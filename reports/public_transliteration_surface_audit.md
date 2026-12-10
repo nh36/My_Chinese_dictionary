@@ -8,11 +8,11 @@
 
 ## After commit `060d8c43`
 
-- Generated at (UTC): `2026-12-10T07:57:23.113492+00:00`
-- Source commit at audit time: `2f61eef25`
+- Generated at (UTC): `2026-12-10T08:35:23.468371+00:00`
+- Source commit at audit time: `4f94b5a4d`
 - Canonical book TeX: `build/book.tex`
-- Canonical book TeX line count: `27970`
-- Canonical book TeX SHA-256: `4b78066eefb04270c03816bed786b36f752df9fbc6d5f20f506e699b9e69fc49`
+- Canonical book TeX line count: `27971`
+- Canonical book TeX SHA-256: `442160efcf38b67e4361dd8d3e321f40fcca76617cc7e7b7453362075bd171b7`
 
 | Context category | Count | Raw `ŋ` count | Subscript count |
 | --- | ---: | ---: | ---: |
