@@ -2382,6 +2382,23 @@ def collect_candidate_gsr_values(candidate: dict[str, Any]) -> list[str]:
     )
 
 
+def apply_reading_glosses(lines: list[str], candidate: dict[str, Any]) -> list[str]:
+    """Attach approved lexical glosses to the specified rendered reading only."""
+    grouped: dict[str, list[str]] = {}
+    for item in candidate.get("reading_glosses", []):
+        if item.get("status") == "approved":
+            grouped.setdefault(item["reading"], []).append(item["english"])
+    result = list(lines)
+    for reading, glosses in grouped.items():
+        marker = rf"\textit{{{reading}}};"
+        hits = sum(line.count(marker) for line in result)
+        if hits != 1:
+            raise ValueError(f"Expected exactly one rendered reading {reading!r} for {candidate.get('character')!r}; found {hits}")
+        replacement = rf"\textit{{{reading}}} ‘{'; '.join(glosses)}’;"
+        result = [line.replace(marker, replacement) for line in result]
+    return result
+
+
 def render_candidate_lines(
     candidate: dict[str, Any],
     *,
@@ -2394,10 +2411,10 @@ def render_candidate_lines(
             for line in render_latex.splitlines()
             if line.strip() and "[MC disagreement among imported sources]" not in line
         ]
-        return normalize_candidate_surface_lines(
+        return apply_reading_glosses(normalize_candidate_surface_lines(
             lines,
             strip_member_ordinals=strip_member_ordinals,
-        )
+        ), candidate)
 
     character = candidate["character"]
     pinyins = collect_candidate_pinyins(candidate)
@@ -2422,10 +2439,10 @@ def render_candidate_lines(
     elif gsr_values:
         lines.append("% no MC extracted\t%" + ", ".join(gsr_values))
 
-    return normalize_candidate_surface_lines(
+    return apply_reading_glosses(normalize_candidate_surface_lines(
         lines,
         strip_member_ordinals=strip_member_ordinals,
-    )
+    ), candidate)
 
 
 def resolve_candidate_display_character(candidate: dict[str, Any]) -> str:

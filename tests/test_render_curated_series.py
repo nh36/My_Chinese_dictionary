@@ -17,6 +17,21 @@ import render_curated_series  # noqa: E402
 
 
 class RenderCuratedSeriesTests(unittest.TestCase):
+    def test_member_glosses_follow_the_exact_reading(self):
+        candidate = {"character": "聞", "reading_glosses": [
+            {"status": "approved", "reading": "miun", "english": "hear"},
+            {"status": "approved", "reading": "miunH", "english": "renown"},
+            {"status": "draft", "reading": "miun", "english": "unused"},
+        ]}
+        lines = [r"\textit{miun};", r"\textit{miunH};"]
+        self.assertEqual(render_curated_series.apply_reading_glosses(lines, candidate),
+                         [r"\textit{miun} ‘hear’;", r"\textit{miunH} ‘renown’; ".rstrip()])
+        self.assertEqual(lines, [r"\textit{miun};", r"\textit{miunH};"])
+        with self.assertRaises(ValueError):
+            render_curated_series.apply_reading_glosses(lines[:1], candidate)
+        with self.assertRaises(ValueError):
+            render_curated_series.apply_reading_glosses(lines + lines[:1], candidate)
+
     def test_node_omits_only_an_exactly_redundant_root_equation(self):
         candidate = {
             "character": "朕",

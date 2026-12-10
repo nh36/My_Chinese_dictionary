@@ -28,7 +28,9 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
                          r'\textit{ḍiəwṅX} ‘thick; weighty’;', r'\textit{ḍiəwṅH} ‘do again’;',
                          r'\textit{hiwaṅ} ‘king; ruler’;', r'\textit{hiwaṅH} ‘rule as king; flourish’;',
                          r'\textit{ḍiaṅ} ‘long; lasting’;', r'\textit{ḍiaṅH} ‘abundant’;',
-                         r'\textit{ṭiaṅX} ‘great’;'):
+                         r'\textit{ṭiaṅX} ‘great’;', r'\textit{ṣiX} ‘employ; command’;',
+                         r'\textit{ṣiH} ‘envoy’;', r'\textit{miun} ‘hear’;',
+                         r'\textit{miunH} ‘renown’;'):
                 self.assertIn(text, book)
 
     def test_duplicate_source_blocks_keep_distinct_identity(self) -> None:
