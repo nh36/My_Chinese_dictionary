@@ -24,6 +24,7 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
                             '--output-tex', str(output), '--report-out', str(Path(tmp) / 'report.md'),
                             '--no-compile'], cwd=ROOT, check=True, capture_output=True, text=True)
             book = output.read_text(encoding='utf-8')
+            self.assertIn('涸\n{\\large{\\textsuperscript{aq·}k\\textoverset{a}{a}}},\n\\textit{ḫak};', book)
             for text in (r'\textit{ḫaeṅ} ‘walk; go’;', r'\textit{ḫaṅ} ‘row; rank’;',
                          r'\textit{ḍiəwṅX} ‘thick; weighty’;', r'\textit{ḍiəwṅH} ‘do again’;',
                          r'\textit{hiwaṅ} ‘king; ruler’;', r'\textit{hiwaṅH} ‘rule as king; flourish’;',

@@ -1221,6 +1221,54 @@
         ],
         "needs_investigation": false
       }
+    },
+    {
+      "character": "涸",
+      "in_tex": false,
+      "render_latex": "涸\n{\\large{\\textsuperscript{aq·}k\\textoverset{a}{a}}},\n\\textit{ḫak};",
+      "editorial_decision": {
+        "id": "gsc-01-01-涸",
+        "status": "independently-verified-and-incorporated",
+        "justification": "說文 水部: 從水固聲; 廣韻 入聲鐸韻 下各切, 水竭也. The stop-final reading is retained without changing the existing abstract value of 固.",
+        "sources": [
+          {
+            "title": "說文解字, 水部, via 教育部異體字字典",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=24074&la=0"
+          },
+          {
+            "title": "廣韻, 鐸韻, 涸小韻",
+            "url": "https://ytenx.org/kyonh/sieux/3584/",
+            "fanqie": "下各切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "固 is an existing subordinate phonetic node in 01-01.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "aq",
+        "position": "prefix-dot",
+        "semantic_component": "水",
+        "source": "existing_dictionary_semantic_inventory_and_traditional_graphic_analysis"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{aq·}k\\textoverset{a}{a}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun",
+        "display_forms": [
+          "ḫak"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "固",
+        "parent_display_line": "{\\Large{固}}\t%gu4",
+        "parent_rhs_snippet": "{\\large{k\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "published_traditional_graphic_evidence",
+        "phonetic_hint": "固"
+      }
     }
   ],
   "all_candidates": [
@@ -4571,7 +4619,7 @@
   },
   "published_series_commentary": {
     "status": "published",
-    "text": "The traditional graphic analyses distinguish 古 as the phonetic of 鴣 and 㽽 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \\textit{Shuowen}). The \\textit{Guangyun} lists 㽽 separately from 痼 under 古暮切; their transmitted glosses differ. These graphic subdivisions do not by themselves establish distinct Old Chinese rhymes.",
+    "text": "The traditional graphic analyses distinguish 古 as the phonetic of 鴣 and 㽽 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \\textit{Shuowen}). The \\textit{Guangyun} lists 㽽 separately from 痼 under 古暮切; their transmitted glosses differ. These graphic subdivisions do not by themselves establish distinct Old Chinese rhymes. The transmitted analysis also treats 固 as the phonetic of 涸, but its entering-tone reading ḫak differs from the open-syllable readings of 固 and 棝; the history of this relationship requires further investigation.",
     "sources": [
       {
         "work": "說文解字",
@@ -4591,6 +4639,16 @@
         "work": "廣韻",
         "location": "顧小韻, 古暮切",
         "url": "https://ytenx.org/kyonh/sieux/2347/"
+      },
+      {
+        "work": "說文解字",
+        "entry": "涸",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=24074&la=0"
+      },
+      {
+        "work": "廣韻",
+        "location": "鐸韻, 下各切",
+        "url": "https://ytenx.org/kyonh/sieux/3584/"
       }
     ],
     "editorial_basis": "Traditional graphic analyses; placement under the existing secondary phonetic nodes."
