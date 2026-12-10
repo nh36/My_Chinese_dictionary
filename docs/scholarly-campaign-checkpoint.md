@@ -33,8 +33,18 @@ explanation also connects teaching and imitation; these are not claimed to be
 mutually exclusive senses. Both the underlying reading decisions and their
 published evidence are in `data/entries/canonical_curation/16-07.json`.
 
-Next, review 16-07 as a series, including historical source blocks, the
-graphic history of 教 and its neighbors, and independent reading evidence.
+Subsequent work added a sourced discussion of early 教 forms and the
+phonetic interpretation of 爻, and placed 淆 under 肴 with its independently
+attested 胡茅切 reading. The 古 entry now includes 㱠 with the 苦胡切
+reading and records 丁邦新's proposed explanation of the 古、固、涸
+phonetic contact. These additions do not constitute a complete review of
+either series. The individual evidence and editorial decisions are stored
+with the relevant canonical curation records.
+
+Next, continue reviewing 16-07 and 01-01 as series, including historical
+source blocks, the graphic history of their members, and independent reading
+evidence. The graphic assignment of 㼋 requires further evidence before
+any addition.
 Continue with other series in the queue, reconciling historical proposals and
 the active book. Record private Xiao evidence and substantive unpublished
 findings only in the designated private workspace; the public queue may record

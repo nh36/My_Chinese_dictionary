@@ -71,6 +71,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textcite[203--204]{Jin2005ChineseCharacters}', entry)
         self.assertGreater(entry.index('Early forms of 教'), end)
 
+    def test_xiao_under_yao_has_its_own_reading(self):
+        entry = self.entry('16-07')
+        parent = entry.index('{肴}')
+        child = entry.index('淆', parent)
+        group_end = entry.index('\\end{itemize}', parent)
+        self.assertLess(child, group_end)
+        graph = entry[child:entry.index(';', child)]
+        self.assertIn('\\textsuperscript{aq·}', graph)
+        self.assertIn('\\textit{ḫaew}', graph)
+
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:
             dest = Path(name)

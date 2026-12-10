@@ -744,6 +744,42 @@
       "resolved_node_root": null
     },
     {
+      "character": "淆",
+      "in_tex": false,
+      "semantic_assignment": {
+        "abbreviation": "aq",
+        "position": "prefix-dot",
+        "semantic_component": "水",
+        "source": "Chinese University of Hong Kong character database"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{aq·}k\\textoverset{a}{a}w₈}},",
+      "render_latex": "淆\n{\\large{\\textsuperscript{aq·}k\\textoverset{a}{a}w₈}},\n\\textit{ḫaew};",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun, 肴韻, 肴小韻, 胡茅切",
+        "display_forms": [
+          "ḫaew"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "肴",
+        "parent_kind": "candidate",
+        "source": "independently-verified-graphic-analysis",
+        "phonetic_hint": "肴"
+      },
+      "editorial_decision": {
+        "id": "gsc-16-07-淆",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The CUHK character database identifies 水 as signific and 肴 as phonetic; the Guangyun places 淆 under 胡茅切. The Shuowen does not record 淆; its analysis of 殽 is separate.",
+        "sources": [
+          "香港中文大學 人文學科研究所 漢字文庫, 淆, https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%B7%86",
+          "廣韻, 下平聲, 肴韻, 肴小韻, 胡茅切: 淆 混淆濁水, https://zh.wikisource.org/zh-hant/%E5%BB%A3%E9%9F%BB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B72"
+        ]
+      }
+    },
+    {
       "character": "𢼂",
       "in_tex": false,
       "mand2mc_count": 1,
