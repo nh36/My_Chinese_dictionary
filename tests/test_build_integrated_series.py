@@ -35,7 +35,8 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
                          r'\textit{miunH} ‘renown’;', r'\textit{lieṅ} ‘send; dispatch’;',
                          r'\textit{lieṅH} ‘command; law’;', r'\textit{liaṅ} ‘measure’;',
                          r'\textit{liaṅH} ‘capacity; measure’;', r'\textit{nanH} ‘calamity’;',
-                         r'\textit{nan} ‘difficult’;'):
+                         r'\textit{nan} ‘difficult’;', r'\textit{kaewH} ‘awake from sleep’;',
+                         r'\textit{kaewk} ‘understand; awaken’;'):
                 self.assertIn(text, book)
 
     def test_duplicate_source_blocks_keep_distinct_identity(self) -> None:
