@@ -2142,5 +2142,67 @@
     "base_root": "n\\textoverset{a}{a}r",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
-  }
+  },
+  "canonical_reading_decisions": [
+    {
+      "id": "guangyun-24-35-nan-level",
+      "status": "approved",
+      "scope": "add the level-tone reading of 難",
+      "provenance": "Guangyun, 寒 rhyme, 那干切, 艱也不易稱也; independently quoted in https://www.hmt.u-toyama.ac.jp/uploads/moriga53.pdf#page=21; Hill 2023 transcription. https://ytenx.org/zim?dzih=%E9%9B%A3&dzyen=1&jtdt=1&jtkb=1",
+      "target": {
+        "character": "難",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "1317"
+        }
+      },
+      "add_display_forms": [
+        "nan"
+      ]
+    }
+  ],
+  "canonical_reading_glosses": [
+    {
+      "id": "24-35-難-nan",
+      "status": "approved",
+      "target": {
+        "character": "難",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "1317"
+        }
+      },
+      "reading": "nan",
+      "english": "difficult",
+      "source_gloss_chinese": "艱也不易稱也",
+      "fanqie": "那干切",
+      "source": {
+        "work": "廣韻",
+        "witness": "韻典網 transcription",
+        "url": "https://ytenx.org/zim?dzih=%E9%9B%A3&dzyen=1&jtdt=1&jtkb=1"
+      },
+      "editorial_note": "A reading-specific lexical sense; neither exhaustive nor a semantic-component label."
+    },
+    {
+      "id": "24-35-難-nanH",
+      "status": "approved",
+      "target": {
+        "character": "難",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "1317"
+        }
+      },
+      "reading": "nanH",
+      "english": "calamity",
+      "source_gloss_chinese": "患也",
+      "fanqie": "奴案切",
+      "source": {
+        "work": "廣韻",
+        "witness": "韻典網 transcription",
+        "url": "https://ytenx.org/zim?dzih=%E9%9B%A3&dzyen=1&jtdt=1&jtkb=1"
+      },
+      "editorial_note": "A reading-specific lexical sense; neither exhaustive nor a semantic-component label."
+    }
+  ]
 }
