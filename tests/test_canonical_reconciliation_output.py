@@ -58,11 +58,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         graph = entry[start:end]
         self.assertIn('\\textit{kaewH} ‘teach; instruct’', graph)
         self.assertIn('\\textit{kaew} ‘imitate’', graph)
-        self.assertNotIn('‘imitate’', entry[end:])
+        self.assertNotIn('‘imitate’', entry[end:entry.index('Early forms of 教')])
         source = json.loads((ROOT / 'data/entries/canonical_curation/16-07.json').read_text(encoding='utf-8'))
         decision = next(d for d in source['canonical_reading_decisions']
                         if d['id'] == 'guangyun-16-07-jiao-level')
         self.assertIn('肴 rhyme (效攝)', decision['provenance'])
+        self.assertIn('\\textcite[203--204]{Jin2005ChineseCharacters}', entry)
+        self.assertGreater(entry.index('Early forms of 教'), end)
 
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:
