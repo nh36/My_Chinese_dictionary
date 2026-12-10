@@ -25,7 +25,10 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
                             '--no-compile'], cwd=ROOT, check=True, capture_output=True, text=True)
             book = output.read_text(encoding='utf-8')
             for text in (r'\textit{ḫaeṅ} ‘walk; go’;', r'\textit{ḫaṅ} ‘row; rank’;',
-                         r'\textit{ḍiəwṅX} ‘thick; weighty’;', r'\textit{ḍiəwṅH} ‘do again’;'):
+                         r'\textit{ḍiəwṅX} ‘thick; weighty’;', r'\textit{ḍiəwṅH} ‘do again’;',
+                         r'\textit{hiwaṅ} ‘king; ruler’;', r'\textit{hiwaṅH} ‘rule as king; flourish’;',
+                         r'\textit{ḍiaṅ} ‘long; lasting’;', r'\textit{ḍiaṅH} ‘abundant’;',
+                         r'\textit{ṭiaṅX} ‘great’;'):
                 self.assertIn(text, book)
 
     def test_duplicate_source_blocks_keep_distinct_identity(self) -> None:
