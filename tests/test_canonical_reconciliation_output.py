@@ -168,6 +168,25 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textit{kaew} ‘in 轇轕', entry[carriage:subgroup])
         self.assertIn('𪁉, with 鳥 on the left', entry)
 
+    def test_jiao_distinguishes_yao_graphs_and_xiao_readings(self):
+        entry = self.entry('16-06')
+        mouth = entry[entry.index('咬\t'):entry.index('挍\t')]
+        tooth = entry[entry.index('\n齩\n'):entry.index('\n詨\n')]
+        speech = entry[entry.index('\n詨\n'):entry.index('\\begin{itemize}')]
+        self.assertIn('\\textsuperscript{or·}', mouth)
+        self.assertIn('\\textit{kaew} ‘bird call’', mouth)
+        self.assertIn('\\textit{kaewX} ‘a sound, as in the Zhuangzi’', mouth)
+        self.assertIn('\\textit{ṅaewX} ‘to gnaw a bone’', mouth)
+        self.assertIn('\\textsuperscript{dent·}', tooth)
+        self.assertIn('\\textit{ṅaewX} ‘to gnaw a bone’', tooth)
+        self.assertIn('\\textit{ḫaewX} ‘to gnaw a bone’', tooth)
+        self.assertNotIn('bird call', tooth)
+        self.assertIn('\\textsuperscript{dic·}', speech)
+        self.assertIn('\\textit{kaew} ‘to boast’', speech)
+        self.assertIn('\\textit{ḫaewH} ‘to shout’', speech)
+        self.assertIn('\\textit{haewH} ‘to howl loudly’', speech)
+        self.assertIn('\\textit{kaewH} ‘to call out’', speech)
+
     def test_xiao_under_yao_has_its_own_reading(self):
         entry = self.entry('16-07')
         parent = entry.index('{肴}')
