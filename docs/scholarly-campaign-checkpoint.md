@@ -31,7 +31,11 @@ decisions separately as their inventories are verified.
   and glossed both readings. Restored the level and departing readings of
   鉸, with a scissors gloss shared with the rising reading and the additional
   sense ‘to ornament with metal’ for the departing reading. Glossed the
-  two departing readings of 校 from the same rhyme. The notes distinguish the 交 in the received
+  five readings of 校, distinguishing the 廣韻 departing readings from
+  readings attested in later sources. Restored the level and rising
+  readings of 挍 and glossed all three. The commentary records 歐佳’s
+  interpretation of ornamental 挍 in Cao Wei tomb tags and the evidence
+  linking that use to 校飾 and 鉸飾. The notes distinguish the 交 in the received
   較 from the 爻 in earlier forms catalogued with 䡈. Added separate
   glosses for 駁 and 駮 under 北角切 and documented the two graphic
   analyses in the 說文. Matched 24 and two historical graph-reading

@@ -117,6 +117,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         school = entry[start:entry.index('狡\t', start)]
         self.assertIn('\\textit{ḫaewH} ‘commandant (in 校尉); a surname’', school)
         self.assertIn('\\textit{kaewH} ‘to check or compare’', school)
+        self.assertIn('\\textit{ḫaew} ‘central stem of a ritual serving vessel’', school)
+        self.assertIn('\\textit{ḫaewX} ‘leg of a low table’', school)
+        self.assertIn('\\textit{kaewX} ‘swift; brushwood’', school)
+
+    def test_jiao_hand_graph_retains_distinct_dictionary_and_inscriptional_evidence(self):
+        entry = self.entry('16-06')
+        start = entry.index('挍\t')
+        graph = entry[start:entry.index('校\t', start)]
+        self.assertIn('\\textsuperscript{man·}', graph)
+        self.assertIn('\\textit{kaew} ‘disorder; resentment’', graph)
+        self.assertIn('\\textit{kaewX} ‘disorder’', graph)
+        self.assertIn('\\textit{kaewH} ‘to requite; to check or compare’', graph)
+        self.assertIn('歐佳 reads 挍 on the Cao Wei tomb tags', entry)
 
     def test_xiao_under_yao_has_its_own_reading(self):
         entry = self.entry('16-07')
