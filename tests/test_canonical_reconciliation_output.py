@@ -131,6 +131,24 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textit{kaewH} ‘to requite; to check or compare’', graph)
         self.assertIn('歐佳 reads 挍 on the Cao Wei tomb tags', entry)
 
+    def test_jiao_person_graph_and_xiao_subgroup_keep_readings_separate(self):
+        entry = self.entry('16-06')
+        start = entry.index('佼\t')
+        graph = entry[start:entry.index('姣\t', start)]
+        self.assertIn('\\textit{kaewX} ‘beautiful (also written 姣)', graph)
+        self.assertIn('\\textit{kaew} ‘to join or mingle’', graph)
+        self.assertIn('\\textit{ḫaewX} ‘clever among ordinary people; to join’', graph)
+
+        parent = entry.index('\\item {\\Large{效}}')
+        child = entry.index('傚\t', parent)
+        end = entry.index('\\end{itemize}', child)
+        self.assertIn('\\textit{ḫaewX} ‘to become manifest (of a matter)’', entry[parent:child])
+        self.assertIn('\\textit{ḫaewH} ‘to instruct; to follow as a model’', entry[child:end])
+        self.assertNotIn('\\textit{ḫaewX}', entry[child:end])
+        variant = entry.index('効\t')
+        self.assertIn('\\textit{ḫaewH} ‘variant of 效’', entry[variant:entry.index('晈\t', variant)])
+        self.assertIn('Zhu Guofan argues for Wang', entry)
+
     def test_xiao_under_yao_has_its_own_reading(self):
         entry = self.entry('16-07')
         parent = entry.index('{肴}')

@@ -35,7 +35,11 @@ decisions separately as their inventories are verified.
   readings attested in later sources. Restored the level and rising
   readings of 挍 and glossed all three. The commentary records 歐佳’s
   interpretation of ornamental 挍 in Cao Wei tomb tags and the evidence
-  linking that use to 校飾 and 鉸飾. The notes distinguish the 交 in the received
+  linking that use to 校飾 and 鉸飾. Restored two 廣韻 readings of 佼 and
+  one 集韻 reading of 效. Glossed the readings of 佼, 效, 傚 and 効. The
+  commentary compares readings of 效 in the 毛公鼎 and the sense evidence
+  of the 廣韻 entry for 傚, citing 朱國藩’s published discussion. The
+  notes distinguish the 交 in the received
   較 from the 爻 in earlier forms catalogued with 䡈. Added separate
   glosses for 駁 and 駮 under 北角切 and documented the two graphic
   analyses in the 說文. Matched 24 and two historical graph-reading

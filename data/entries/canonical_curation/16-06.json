@@ -6875,6 +6875,39 @@
         "kaew",
         "kaewX"
       ]
+    },
+    {
+      "id": "16-06-佼-additional-readings",
+      "status": "approved",
+      "scope": "add attested Middle Chinese readings",
+      "provenance": "廣韻 肴韻 交小韻 古肴切 and 巧韻 澩小韻 下巧切. Hill 2023 transcription. The existing rising reading is the separate 廣韻 絞小韻 古巧切 entry.",
+      "target": {
+        "character": "佼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8532"
+        }
+      },
+      "add_display_forms": [
+        "kaew",
+        "ḫaewX"
+      ]
+    },
+    {
+      "id": "16-06-效-additional-readings",
+      "status": "approved",
+      "scope": "add attested Middle Chinese readings",
+      "provenance": "集韻 巧韻 澩小韻 下巧切, 事露也. Hill 2023 transcription. The existing departing 廣韻 reading is retained.",
+      "target": {
+        "character": "效",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8554"
+        }
+      },
+      "add_display_forms": [
+        "ḫaewX"
+      ]
     }
   ],
   "canonical_reading_glosses": [
@@ -7137,11 +7170,151 @@
         "witness": "四庫全書本 卷八 巧韻, 絞小韻",
         "url": "https://zh.wikisource.org/wiki/五音集韻_(四庫全書本)/卷08"
       }
+    },
+    {
+      "id": "16-06-佼-kaew",
+      "status": "approved",
+      "target": {
+        "character": "佼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8532"
+        }
+      },
+      "reading": "kaew",
+      "english": "to join or mingle",
+      "source_gloss_chinese": "交也又古卯切",
+      "fanqie": "古肴切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷二 肴韻, 交小韻",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html"
+      }
+    },
+    {
+      "id": "16-06-佼-ḫaewX",
+      "status": "approved",
+      "target": {
+        "character": "佼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8532"
+        }
+      },
+      "reading": "ḫaewX",
+      "english": "clever among ordinary people; to join",
+      "source_gloss_chinese": "庸人之敏説文交也又古巧切",
+      "fanqie": "下巧切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷三 巧韻, 澩小韻",
+        "url": "https://zh.wikisource.org/wiki/原本廣韻_(四庫全書本)/卷3/2"
+      }
+    },
+    {
+      "id": "16-06-佼-kaewX",
+      "status": "approved",
+      "target": {
+        "character": "佼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8532"
+        }
+      },
+      "reading": "kaewX",
+      "english": "beautiful (also written 姣); a surname",
+      "source_gloss_chinese": "姣佼妖㚣：好也亦姓或从人亦作妖古作㚣",
+      "fanqie": "吉巧切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 卷六 巧韻, 絞小韻, compare 廣韻 古巧切 女字",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/巧第三十一"
+      }
+    },
+    {
+      "id": "16-06-效-ḫaewH",
+      "status": "approved",
+      "target": {
+        "character": "效",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8554"
+        }
+      },
+      "reading": "ḫaewH",
+      "english": "to learn or imitate; to exert oneself; result or proof",
+      "source_gloss_chinese": "具也學也象也又效力效驗也",
+      "fanqie": "胡敎切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷四 效韻, 效小韻",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v4.html"
+      }
+    },
+    {
+      "id": "16-06-效-ḫaewX",
+      "status": "approved",
+      "target": {
+        "character": "效",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8554"
+        }
+      },
+      "reading": "ḫaewX",
+      "english": "to become manifest (of a matter)",
+      "source_gloss_chinese": "事露也",
+      "fanqie": "下巧切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 卷六 巧韻, 澩小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/巧第三十一"
+      }
+    },
+    {
+      "id": "16-06-傚-ḫaewH",
+      "status": "approved",
+      "target": {
+        "character": "傚",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8555"
+        }
+      },
+      "reading": "ḫaewH",
+      "english": "to instruct; to follow as a model",
+      "source_gloss_chinese": "敎也詩曰是則是傚毛萇云言可法傚也",
+      "fanqie": "胡敎切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷四 效韻, 效小韻",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v4.html"
+      }
+    },
+    {
+      "id": "16-06-効-ḫaewH",
+      "status": "approved",
+      "target": {
+        "character": "効",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8556"
+        }
+      },
+      "reading": "ḫaewH",
+      "english": "variant of 效",
+      "source_gloss_chinese": "俗",
+      "fanqie": "胡敎切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷四 效韻, 效小韻",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v4.html"
+      }
     }
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The received form 較 contains 車 and 交. The bronze forms catalogued with 䡈 (16-07) contain 車 and 爻, with an additional 攴 in one bronze form. The \\textit{Shuowen} also analyses 䡈 with 爻 as phonetic. The \\textit{Guangyun} groups both graphs under 古岳切. It further gives 較 a departing-tone reading under 古孝切, glossed ‘unequal’ with a cross-reference to the reading of 角. The two entries index the received forms under their respective components and cross-reference the older graphic evidence. For 駮 with 交, see 17-15.\\par 歐佳 reads 挍 on the Cao Wei tomb tags from Xizhucun, Luoyang, as a verb for attaching ornament. The tags name materials that include pearls, making a single metalworking technique too narrow an explanation. The transmitted \\textit{Nan Qi shu} has 校飾 for ornamental fittings on carriages where the later \\textit{Tongdian} has 鉸飾. The Famen Temple inventory of 874 uses 裝鉸 for a reliquary case whose gilded silver edging survives. 歐佳 takes the metal radical in this use of 鉸 as a later differentiation of 校, converging with the existing graph for ‘scissors’.",
+    "text": "The received form 較 contains 車 and 交. The bronze forms catalogued with 䡈 (16-07) contain 車 and 爻, with an additional 攴 in one bronze form. The \\textit{Shuowen} also analyses 䡈 with 爻 as phonetic. The \\textit{Guangyun} groups both graphs under 古岳切. It further gives 較 a departing-tone reading under 古孝切, glossed ‘unequal’ with a cross-reference to the reading of 角. The two entries index the received forms under their respective components and cross-reference the older graphic evidence. For 駮 with 交, see 17-15.\\par 歐佳 reads 挍 on the Cao Wei tomb tags from Xizhucun, Luoyang, as a verb for attaching ornament. The tags name materials that include pearls, making a single metalworking technique too narrow an explanation. The transmitted \\textit{Nan Qi shu} has 校飾 for ornamental fittings on carriages where the later \\textit{Tongdian} has 鉸飾. The Famen Temple inventory of 874 uses 裝鉸 for a reliquary case whose gilded silver edging survives. 歐佳 takes the metal radical in this use of 鉸 as a later differentiation of 校, converging with the existing graph for ‘scissors’.\\par The \\textit{Guangyun} glosses 傚 with 敎 and quotes the \\textit{Odes} with Mao's explanation ‘take as a model’. The Mao Gong ding has 效 in an injunction addressed to the king's appointee. Wang Guowei read the verb as ‘instruct’, while Yu Xingwu took it as ‘emulate’. Zhu Guofan argues for Wang's reading from parallel bronze injunctions and from 效 in the \\textit{Shangshu} chapter ‘Zi cai’, where a ruler acts upon his officials. The two senses occur within the same departing-tone group. Compare 教 in 16-07.",
     "sources": [
       {
         "citation": "香港中文大學, 漢語多功能字庫, 較 and 䡈, bronze graphs and analysis.",
@@ -7158,6 +7331,14 @@
       {
         "citation": "歐佳 (2024), 繁華致飾：説洛陽西朱村曹魏墓M1出土石楬中的「挍」及相關問題, esp. section 1 and notes 22–33.",
         "url": "https://www.fdgwz.org.cn/Web/Show/11110"
+      },
+      {
+        "citation": "廣韻 宋本 卷四 效韻, 效小韻 and 教小韻.",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v4.html"
+      },
+      {
+        "citation": "朱國藩 (2000), 從詞彙運用角度探討毛公鼎銘文的真偽問題, 中央研究院歷史語言研究所集刊 71.2, pp. 481–482.",
+        "url": "https://www1.ihp.sinica.edu.tw/Publications/Bulletin/95/Article/230"
       }
     ],
     "editorial_basis": "Preserve the received graphic indexing and distinguish it from the historical analysis of the carriage word. Attribute the interpretation of the tomb tags and the differentiation of 鉸 to 歐佳. Keep inscriptional usage separate from individual rhyme-book readings."
