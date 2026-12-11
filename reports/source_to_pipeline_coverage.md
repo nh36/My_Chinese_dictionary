@@ -8,7 +8,7 @@
 - Total corrected Schuessler source IDs: 1305
 - IDs absent from integrated model: 380
 - IDs rendered in generated curated TeX: 1145
-- IDs rendered in generated integrated TeX: 924
+- IDs rendered in generated integrated TeX: 925
 - IDs rendered in any generated TeX: 1249
 - IDs integrated-PDF-verified by extraction: 922
 - IDs represented in current `main.tex`: 120
@@ -26,12 +26,11 @@ Current report supports A and measures progress toward B/C; it does not claim D.
 
 | Pipeline status | Count |
 | --- | ---: |
-| `cross_reference_only_unrendered` | 3 |
 | `generated_missing_series` | 805 |
 | `hand_only` | 104 |
 | `hand_with_generated_addenda` | 16 |
 | `no_k_source_id_unrendered` | 29 |
-| `source_only_no_packet` | 24 |
+| `source_only_no_packet` | 27 |
 | `stale_or_inconsistent_report_state` | 324 |
 
 ## Count by rhyme section
@@ -66,7 +65,7 @@ Current report supports A and measures progress toward B/C; it does not claim D.
 | 26 | 39 | 14 | 39 | 14 | 39 | 14 | 0 | 39 |
 | 27 | 20 | 4 | 20 | 4 | 20 | 4 | 0 | 20 |
 | 28 | 20 | 5 | 20 | 5 | 20 | 5 | 0 | 20 |
-| 29 | 44 | 12 | 42 | 11 | 42 | 11 | 0 | 42 |
+| 29 | 44 | 12 | 42 | 12 | 42 | 11 | 0 | 42 |
 | 30 | 22 | 5 | 21 | 5 | 21 | 5 | 0 | 21 |
 | 31 | 24 | 5 | 23 | 5 | 23 | 5 | 0 | 23 |
 | 32 | 40 | 14 | 40 | 14 | 40 | 14 | 0 | 40 |
@@ -88,7 +87,7 @@ Current report supports A and measures progress toward B/C; it does not claim D.
 | `01-05` | `56` | 72 | no | yes | yes | no | no | yes | yes | yes | `hand_only` | `hand_only` |
 | `01-06` | `53; 91` | 72 | no | yes | yes | no | no | yes | yes | yes | `hand_only` | `hand_only` |
 | `01-07` | `54` | 72 | no | yes | yes | no | no | yes | yes | yes | `hand_only` | `hand_only` |
-| `01-08` | `642a; 642b; 642c; 642d; 642e; 642f; 642g` | 72 | yes | no | no | no | no | no | no | n/a | `—` | `cross_reference_only_unrendered` |
+| `01-08` | `642a; 642b; 642c; 642d; 642e; 642f; 642g` | 72 | no | no | no | no | no | no | no | n/a | `—` | `source_only_no_packet` |
 | `01-09` | `803` | 72 | no | no | no | yes | yes | yes | yes | yes | `generated_missing_series` | `generated_missing_series` |
 | `01-10` | `74` | 73 | no | yes | yes | no | no | yes | yes | yes | `hand_only` | `hand_only` |
 | `01-11` | `32` | 73 | no | yes | yes | no | no | yes | yes | yes | `hand_only` | `hand_only` |
@@ -270,20 +269,17 @@ Current report supports A and measures progress toward B/C; it does not claim D.
 | 37 | 15 | `37-03`, `37-04`, `37-05`, `37-06`, `37-07`, `37-09`, `37-10`, `37-11`, `37-12`, `37-13`, `37-14`, `37-17`, `37-18`, `37-20`, `37-21` |
 | 38 | 21 | `38-02`, `38-06`, `38-08`, `38-09`, `38-10`, `38-12`, `38-13`, `38-15`, `38-17`, `38-19`, `38-20`, `38-21`, `38-22`, `38-23`, `38-24`, `38-26`, `38-27`, `38-29`, `38-30`, `38-31`, `38-32` |
 
-## IDs in integrated TeX missing from integrated PDF extraction (2)
+## IDs in integrated TeX missing from integrated PDF extraction (3)
 
 | Section | Count | IDs |
 | ---: | ---: | --- |
 | 04 | 1 | `04-58` |
 | 21 | 1 | `21-38` |
+| 29 | 1 | `29-12` |
 
-## Cross-reference-only IDs intentionally unrendered (3)
+## Cross-reference-only IDs intentionally unrendered (0)
 
-| Section | Count | IDs |
-| ---: | ---: | --- |
-| 01 | 1 | `01-08` |
-| 29 | 1 | `29-05` |
-| 35 | 1 | `35-01` |
+None.
 
 ## No-K entries still needing editorial decision (29)
 
@@ -322,7 +318,7 @@ Current report supports A and measures progress toward B/C; it does not claim D.
 | `01-05` | 72 | `pdftotext-layout` | no | yes | yes | yes | `hand_only` | `hand_only` |
 | `01-06` | 72 | `standard parser` | no | yes | yes | yes | `hand_only` | `hand_only` |
 | `01-07` | 72 | `standard parser` | no | yes | yes | yes | `hand_only` | `hand_only` |
-| `01-08` | 72 | `standard parser` | no | no | no | n/a | `cross_reference_only_unrendered` | `—` |
+| `01-08` | 72 | `standard parser` | no | no | no | n/a | `source_only_no_packet` | `—` |
 | `01-09` | 72 | `standard parser` | yes | yes | yes | yes | `generated_missing_series` | `generated_missing_series` |
 | `01-10` | 73 | `standard parser` | no | yes | yes | yes | `hand_only` | `hand_only` |
 | `01-11` | 73 | `parser-pattern` | no | yes | yes | yes | `hand_only` | `hand_only` |
@@ -1323,14 +1319,14 @@ Current report supports A and measures progress toward B/C; it does not claim D.
 | `29-02` | 322 | `standard parser` | yes | no | yes | n/a | `stale_or_inconsistent_report_state` | `—` |
 | `29-03` | 322 | `standard parser` | yes | no | yes | n/a | `stale_or_inconsistent_report_state` | `—` |
 | `29-04` | 322 | `standard parser` | yes | no | yes | n/a | `stale_or_inconsistent_report_state` | `—` |
-| `29-05` | 322 | `standard parser` | no | no | no | n/a | `cross_reference_only_unrendered` | `—` |
+| `29-05` | 322 | `standard parser` | no | no | no | n/a | `source_only_no_packet` | `—` |
 | `29-06` | 322 | `standard parser` | yes | no | yes | n/a | `stale_or_inconsistent_report_state` | `—` |
 | `29-07` | 322 | `standard parser` | yes | no | yes | n/a | `stale_or_inconsistent_report_state` | `—` |
 | `29-08` | 322 | `standard parser` | yes | yes | yes | yes | `generated_missing_series` | `generated_missing_series` |
 | `29-09` | 322 | `standard parser` | yes | yes | yes | yes | `generated_missing_series` | `generated_missing_series` |
 | `29-10` | 323 | `standard parser` | yes | no | yes | n/a | `stale_or_inconsistent_report_state` | `—` |
 | `29-11` | 323 | `standard parser` | yes | yes | yes | yes | `generated_missing_series` | `generated_missing_series` |
-| `29-12` | 323 | `standard parser` | yes | no | yes | n/a | `generated_missing_series` | `generated_missing_series` |
+| `29-12` | 323 | `standard parser` | yes | yes | yes | no | `generated_missing_series` | `generated_missing_series` |
 | `29-13` | 324 | `standard parser` | yes | yes | yes | yes | `generated_missing_series` | `generated_missing_series` |
 | `29-14` | 324 | `standard parser` | yes | no | yes | n/a | `stale_or_inconsistent_report_state` | `—` |
 | `29-15` | 324 | `standard parser` | yes | yes | yes | yes | `generated_missing_series` | `generated_missing_series` |
@@ -1517,7 +1513,7 @@ Current report supports A and measures progress toward B/C; it does not claim D.
 | `34-30` | 365 | `standard parser` | yes | yes | yes | yes | `generated_missing_series` | `generated_missing_series` |
 | `34-31` | 365 | `standard parser` | yes | no | yes | n/a | `stale_or_inconsistent_report_state` | `—` |
 | `34-32` | 365 | `standard parser` | yes | no | yes | n/a | `stale_or_inconsistent_report_state` | `—` |
-| `35-01` | 366 | `standard parser` | no | no | no | n/a | `cross_reference_only_unrendered` | `—` |
+| `35-01` | 366 | `standard parser` | no | no | no | n/a | `source_only_no_packet` | `—` |
 | `35-02` | 367 | `standard parser` | yes | no | yes | n/a | `stale_or_inconsistent_report_state` | `—` |
 | `35-03` | 367 | `standard parser` | yes | yes | yes | yes | `generated_missing_series` | `generated_missing_series` |
 | `35-04` | 367 | `standard parser` | yes | no | yes | n/a | `stale_or_inconsistent_report_state` | `—` |

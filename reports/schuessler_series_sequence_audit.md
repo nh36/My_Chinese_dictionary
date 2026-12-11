@@ -92,8 +92,8 @@
 | `24-06` | pdftotext-layout | high | False | 277 | no-k-number-header | Page 277: '24-6' line with Man d. MC LHan OCM but no = K. number. |
 | `30-15` | pdftotext-layout | high | False | 332 | no-k-number-header | Page 332: '30-15' line with Man d. MC LHan OCM but no = K. number. |
 | `31-13` | pdf-image | high | False | 338 | one-liner-no-header-format | PDF image inspection of p338 confirms '31-13 凸  tū, tú  dwəṭ, dieṭ — protrude, c |
-| `32-35` | pdf-image | high | False | 348 | none | PDF image (p348) confirms K. 383. Wikiversity says K.363 (different base) — genu |
-| `33-10` | pdf-image | high | False | 352 | none | PDF image (p352) confirms K. 449. Wikiversity says K.499 (different base) — genu |
+| `32-35` | pdf-image | high | False | 348 | none | PDF image (p348) confirms K. 383. The Wikiversity CGSR page incorrectly uses tok |
+| `33-10` | pdf-image | high | False | 352 | none | PDF image (p352) confirms K. 449. The Wikiversity CGSR page incorrectly uses tok |
 | `33-21` | pdftotext-layout | high | False | 354 | no-k-number-header | Page 354: '33-21' line with Mand. MC but truncated LHan/OCM columns. No = K. num |
 | `33-31` | pdftotext-layout | high | False | 356 | no-k-number-header | Page 356: '33-31' line with Man d. MC LHan OCM but no = K. number. |
 | `35-08` | pdftotext-layout | high | False | 368 | no-k-number-header | Page 368: '35-8' line with Man d. MC LHan OCM but no = K. number. |

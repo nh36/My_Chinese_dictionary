@@ -3,8 +3,13 @@
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
 It covers 1,305 historical series identifiers. Of those, 925 are in the
 canonical document plan and 380 need a review of their disposition.
-Of the inactive identifiers, 324 have a historical generated record, 53
-have no generated record and three are flagged as cross-reference-only.
+Of the inactive identifiers, 324 have a historical generated record and
+56 have none. The three previously flagged as cross-reference-only have
+their own printed character and reading tables. Schuessler (2009) p. 47
+prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
+pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
+Review 01-08 and 35-01 together because both discuss 去 and 胠, and check
+the note in 26-10 to which 29-05 refers.
 The 126 hand-authored blocks have a separate technical preservation audit.
 
 The ledger tracks retrospective review, series reconciliation, historical

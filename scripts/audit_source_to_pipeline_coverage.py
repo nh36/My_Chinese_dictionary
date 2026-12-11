@@ -670,7 +670,7 @@ def render_section_01_report(rows: list[dict[str, Any]]) -> str:
         [
             "## Focused notes for highlighted IDs",
             "",
-            f"- `01-08`: `{highlighted.get('01-08', {}).get('current_pipeline_status', 'missing')}` — cross-reference-only source ID; editorial decision needed on keeping it unrendered versus adding a reference stub.",
+            f"- `01-08`: `{highlighted.get('01-08', {}).get('current_pipeline_status', 'missing')}`. Schuessler p. 47 prints the 去 series below the reference to 35-01. Review both tables together.",
             f"- `01-09`, `01-20`, `01-40`, `01-41`, `01-46`, `01-47`, `01-51`: currently represented as generated candidates because they are absent from hand/pilot `main.tex` but present in curation/render artifacts.",
             "- `01-02` through `01-07` are hand-authored baselines (`hand_only`) and render in the integrated dictionary even though they do not appear in the curated sample.",
             "",

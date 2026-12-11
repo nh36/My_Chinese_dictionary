@@ -4,10 +4,9 @@
     "status_counts": {
       "hand_with_generated_addenda": 16,
       "hand_only": 104,
-      "cross_reference_only_unrendered": 3,
+      "source_only_no_packet": 27,
       "generated_missing_series": 805,
       "no_k_source_id_unrendered": 29,
-      "source_only_no_packet": 24,
       "stale_or_inconsistent_report_state": 324
     },
     "section_counts": {
@@ -52,7 +51,7 @@
     },
     "absent_from_integrated_count": 380,
     "rendered_curated_tex_count": 1145,
-    "rendered_integrated_tex_count": 924,
+    "rendered_integrated_tex_count": 925,
     "rendered_any_generated_tex_count": 1249,
     "integrated_pdf_verification_available": true,
     "integrated_pdf_verified_count": 922,
@@ -244,7 +243,7 @@
       "series_number": 8,
       "k_tokens": "642a; 642b; 642c; 642d; 642e; 642f; 642g",
       "source_page_number": 72,
-      "is_cross_reference_only": "yes",
+      "is_cross_reference_only": "no",
       "has_k_reference": "yes",
       "source_capture_method": "standard parser",
       "verification_method": "standard parser",
@@ -260,8 +259,8 @@
       "integrated_pdf_verified": "n/a",
       "present_in_integrated_series_json": "no",
       "integrated_render_mode": "",
-      "current_pipeline_status": "cross_reference_only_unrendered",
-      "proposed_action": "Keep as source cross-reference unless editorial policy chooses an explicit reference stub."
+      "current_pipeline_status": "source_only_no_packet",
+      "proposed_action": "Source-only ID has no packet/curation artifact; triage for packet creation or intentional omission."
     },
     {
       "gsc_id": "01-09",
@@ -25269,7 +25268,7 @@
       "series_number": 5,
       "k_tokens": "538",
       "source_page_number": 322,
-      "is_cross_reference_only": "yes",
+      "is_cross_reference_only": "no",
       "has_k_reference": "yes",
       "source_capture_method": "standard parser",
       "verification_method": "standard parser",
@@ -25285,8 +25284,8 @@
       "integrated_pdf_verified": "n/a",
       "present_in_integrated_series_json": "no",
       "integrated_render_mode": "",
-      "current_pipeline_status": "cross_reference_only_unrendered",
-      "proposed_action": "Keep as source cross-reference unless editorial policy chooses an explicit reference stub."
+      "current_pipeline_status": "source_only_no_packet",
+      "proposed_action": "Source-only ID has no packet/curation artifact; triage for packet creation or intentional omission."
     },
     {
       "gsc_id": "29-06",
@@ -25455,9 +25454,9 @@
       "in_promote_default_ids": "yes",
       "in_render_default_ids": "yes",
       "rendered_in_generated_curated_tex": "yes",
-      "rendered_in_generated_integrated_tex": "no",
+      "rendered_in_generated_integrated_tex": "yes",
       "rendered_in_any_generated_tex": "yes",
-      "integrated_pdf_verified": "n/a",
+      "integrated_pdf_verified": "no",
       "present_in_integrated_series_json": "yes",
       "integrated_render_mode": "generated_missing_series",
       "current_pipeline_status": "generated_missing_series",
@@ -30119,7 +30118,7 @@
       "series_number": 1,
       "k_tokens": "642",
       "source_page_number": 366,
-      "is_cross_reference_only": "yes",
+      "is_cross_reference_only": "no",
       "has_k_reference": "yes",
       "source_capture_method": "standard parser",
       "verification_method": "standard parser",
@@ -30135,8 +30134,8 @@
       "integrated_pdf_verified": "n/a",
       "present_in_integrated_series_json": "no",
       "integrated_render_mode": "",
-      "current_pipeline_status": "cross_reference_only_unrendered",
-      "proposed_action": "Keep as source cross-reference unless editorial policy chooses an explicit reference stub."
+      "current_pipeline_status": "source_only_no_packet",
+      "proposed_action": "Source-only ID has no packet/curation artifact; triage for packet creation or intentional omission."
     },
     {
       "gsc_id": "35-02",

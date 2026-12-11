@@ -154,14 +154,15 @@ class SourceToPipelineCoverageTests(unittest.TestCase):
         section_rows = [r for r in self.rows if int(r["rhyme_section"]) == 1]
         self.assertEqual(len(section_rows), 73, msg=f"Expected 73 rows for section 01, got {len(section_rows)}")
 
-    def test_01_08_is_present_and_cross_reference_only(self) -> None:
+    def test_source_tables_with_header_cross_references_are_source_only(self) -> None:
         if not self.rows:
             self.skipTest("source_to_pipeline_coverage.csv not yet generated.")
-        row = next((r for r in self.rows if r.get("gsc_id") == "01-08"), None)
-        self.assertIsNotNone(row, msg="01-08 must appear in source-to-pipeline coverage.")
-        if row:
-            self.assertEqual(row.get("is_cross_reference_only"), "yes")
-            self.assertEqual(row.get("current_pipeline_status"), "cross_reference_only_unrendered")
+        by_id = {row["gsc_id"]: row for row in self.rows}
+        for series_id in ("01-08", "29-05", "35-01"):
+            with self.subTest(series_id=series_id):
+                row = by_id[series_id]
+                self.assertEqual(row["is_cross_reference_only"], "no")
+                self.assertEqual(row["current_pipeline_status"], "source_only_no_packet")
 
     def test_section_01_target_ids_have_explicit_statuses(self) -> None:
         if not self.rows:

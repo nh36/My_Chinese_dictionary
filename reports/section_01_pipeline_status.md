@@ -6,10 +6,10 @@
 
 | Status | Count |
 | --- | ---: |
-| `cross_reference_only_unrendered` | 1 |
 | `generated_missing_series` | 7 |
 | `hand_only` | 57 |
 | `hand_with_generated_addenda` | 8 |
+| `source_only_no_packet` | 1 |
 
 ## Per-ID table
 
@@ -22,7 +22,7 @@
 | `01-05` | `56` | 72 | present | present | absent | no | yes | yes | yes | `hand_only` / `hand_only` | Hand-authored coverage is present; decide whether curation JSON parity is required. |
 | `01-06` | `53; 91` | 72 | present | present | absent | no | yes | yes | yes | `hand_only` / `hand_only` | Hand-authored coverage is present; decide whether curation JSON parity is required. |
 | `01-07` | `54` | 72 | present | present | absent | no | yes | yes | yes | `hand_only` / `hand_only` | Hand-authored coverage is present; decide whether curation JSON parity is required. |
-| `01-08` | `642a; 642b; 642c; 642d; 642e; 642f; 642g` | 72 | absent | absent | absent | no | no | no | n/a | `—` / `cross_reference_only_unrendered` | Keep as source cross-reference unless editorial policy chooses an explicit reference stub. |
+| `01-08` | `642a; 642b; 642c; 642d; 642e; 642f; 642g` | 72 | absent | absent | absent | no | no | no | n/a | `—` / `source_only_no_packet` | Source-only ID has no packet/curation artifact; triage for packet creation or intentional omission. |
 | `01-09` | `803` | 72 | absent | absent | present | yes | yes | yes | yes | `generated_missing_series` / `generated_missing_series` | Generated candidate exists; review curation output and decide hand-checked acceptance. |
 | `01-10` | `74` | 73 | present | present | absent | no | yes | yes | yes | `hand_only` / `hand_only` | Hand-authored coverage is present; decide whether curation JSON parity is required. |
 | `01-11` | `32` | 73 | present | present | absent | no | yes | yes | yes | `hand_only` / `hand_only` | Hand-authored coverage is present; decide whether curation JSON parity is required. |
@@ -91,7 +91,7 @@
 
 ## Focused notes for highlighted IDs
 
-- `01-08`: `cross_reference_only_unrendered` — cross-reference-only source ID; editorial decision needed on keeping it unrendered versus adding a reference stub.
+- `01-08`: `source_only_no_packet`. Schuessler p. 47 prints the 去 series below the reference to 35-01. Review both tables together.
 - `01-09`, `01-20`, `01-40`, `01-41`, `01-46`, `01-47`, `01-51`: currently represented as generated candidates because they are absent from hand/pilot `main.tex` but present in curation/render artifacts.
 - `01-02` through `01-07` are hand-authored baselines (`hand_only`) and render in the integrated dictionary even though they do not appear in the curated sample.
 
