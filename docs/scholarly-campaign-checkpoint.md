@@ -3,8 +3,9 @@
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
 It covers 1,305 historical series identifiers. Of those, 925 are in the
 canonical document plan and 380 need a review of their disposition.
-Cross-reference-only identifiers have their own flag. The 126 hand-authored
-blocks have a separate technical preservation audit.
+Of the inactive identifiers, 324 have a historical generated record, 53
+have no generated record and three are flagged as cross-reference-only.
+The 126 hand-authored blocks have a separate technical preservation audit.
 
 The ledger tracks retrospective review, series reconciliation, historical
 proposals, readings and glosses, commentary, Xiao's workbook and manuscript
@@ -25,8 +26,18 @@ decisions separately as their inventories are verified.
   and glosses the carriage fitting 䡈. The commentary records the case for
   retaining the current placement of 駁 and cross-references 較. Seven
   historically generated proposals have been matched to entries retained
-  in the book. Further work should compare the analyses of 較 in 16-06 and
-  駁 in 17-15 and reconcile the related series.
+  in the book.
+- **16-06 交 and 17-15 駁.** Restored 古孝切 for 較 from the 澤存堂本
+  and glossed both readings. Restored the level and departing readings of
+  鉸, with a scissors gloss shared with the rising reading and the additional
+  sense ‘to ornament with metal’ for the departing reading. Glossed the
+  two departing readings of 校 from the same rhyme. The notes distinguish the 交 in the received
+  較 from the 爻 in earlier forms catalogued with 䡈. Added separate
+  glosses for 駁 and 駮 under 北角切 and documented the two graphic
+  analyses in the 說文. Matched 24 and two historical graph-reading
+  proposal keys, respectively, before this batch. Continue with the
+  readings and membership of the rest of 交 and adjudicate historical
+  component labels across its entries.
 - **12-08 重.** Checked the readings and glosses of 瞳, 曈, 潼, 踵, 穜 and
   種. The 四庫全書本 distinguishes 瞳 ‘pupil’ and 曈 ‘dawn’ under 同 and
   records 曈 under 通. The entry records 湯炳正’s proposal of 潼 for the
@@ -37,6 +48,6 @@ The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing
 review. Store substantive private evidence and publication decisions in the
 private workspace. Continue the retrospective audit at the graph-reading
-and hierarchy level, starting with the historical differences in the three
+and hierarchy level, starting with the historical differences in the
 series above. Mark a case resolved once the applicable evidence and its
 canonical disposition have been checked.

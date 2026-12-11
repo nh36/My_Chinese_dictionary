@@ -6824,5 +6824,201 @@
     "base_root": "k\\textoverset{a}{a}w",
     "ordinal": 5,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_decisions": [
+    {
+      "id": "16-06-較-kaewH-reading",
+      "status": "approved",
+      "scope": "add one displayed Middle Chinese reading",
+      "provenance": "廣韻 效韻 departing tone 古孝切 不等又音角. Baxter kaewH; Hill 2023 transcription. The 覺韻 entry also refers to this reading.",
+      "target": {
+        "character": "較",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8530"
+        }
+      },
+      "add_display_forms": [
+        "kaewH"
+      ]
+    },
+    {
+      "id": "16-06-鉸-level-and-departing",
+      "status": "approved",
+      "scope": "add two displayed Middle Chinese readings",
+      "provenance": "廣韻 肴韻 交小韻 古肴切 and 效韻 教小韻 古孝切. Hill 2023 transcription. The 肴韻 entry separately cross-refers to 古卯切, while the independent 巧韻 entry stands under 古巧切.",
+      "target": {
+        "character": "鉸",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "6745"
+        }
+      },
+      "add_display_forms": [
+        "kaew",
+        "kaewH"
+      ]
+    }
+  ],
+  "canonical_reading_glosses": [
+    {
+      "id": "16-06-較-kaewk",
+      "status": "approved",
+      "target": {
+        "character": "較",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8530"
+        }
+      },
+      "reading": "kaewk",
+      "english": "body of a carriage; straight; summary",
+      "source_gloss_chinese": "車箱又直也畧也",
+      "fanqie": "古岳切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷五 覺韻, 覺小韻",
+        "url": "https://zh.wikisource.org/zh/原本廣韻_(四庫全書本)/卷5/1"
+      }
+    },
+    {
+      "id": "16-06-較-kaewH",
+      "status": "approved",
+      "target": {
+        "character": "較",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8530"
+        }
+      },
+      "reading": "kaewH",
+      "english": "unequal",
+      "source_gloss_chinese": "不等又音角",
+      "fanqie": "古孝切",
+      "source": {
+        "work": "廣韻",
+        "witness": "澤存堂本 卷四 效韻, 教小韻",
+        "url": "https://shanben.ioc.u-tokyo.ac.jp/pdf/000149-%E5%BB%A3%E9%9F%BB%E4%BA%94%E5%8D%B7%E5%BA%B7%E7%86%99%E5%9B%9B%E5%8D%81%E4%B8%89%E5%B9%B4%E5%BA%8F%E5%BC%B5%E6%B0%8F%E6%BE%A4%E5%AD%98%E5%A0%82%E5%88%8A%E6%9C%AC-%E5%8D%B7%E5%9B%9B.pdf#page=40"
+      }
+    },
+    {
+      "id": "16-06-鉸-kaew",
+      "status": "approved",
+      "target": {
+        "character": "鉸",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "6745"
+        }
+      },
+      "reading": "kaew",
+      "english": "scissors",
+      "source_gloss_chinese": "鉸刀又古卯切",
+      "fanqie": "古肴切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷二 肴韻, 交小韻",
+        "url": "https://zh.wikisource.org/wiki/原本廣韻_(四庫全書本)/卷2/1"
+      }
+    },
+    {
+      "id": "16-06-鉸-kaewX",
+      "status": "approved",
+      "target": {
+        "character": "鉸",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "6745"
+        }
+      },
+      "reading": "kaewX",
+      "english": "scissors",
+      "source_gloss_chinese": "鉸刀",
+      "fanqie": "古巧切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷三 巧韻, 絞小韻",
+        "url": "https://zh.wikisource.org/wiki/原本廣韻_(四庫全書本)/卷3/2"
+      }
+    },
+    {
+      "id": "16-06-鉸-kaewH",
+      "status": "approved",
+      "target": {
+        "character": "鉸",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "6745"
+        }
+      },
+      "reading": "kaewH",
+      "english": "scissors; to ornament with metal",
+      "source_gloss_chinese": "鉸刀又裝鉸",
+      "fanqie": "古孝切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷四 效韻, 教小韻",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v4.html"
+      }
+    },
+    {
+      "id": "16-06-校-ḫaewH",
+      "status": "approved",
+      "target": {
+        "character": "校",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8540"
+        }
+      },
+      "reading": "ḫaewH",
+      "english": "commandant (in 校尉); a surname",
+      "source_gloss_chinese": "校尉官名亦姓周禮校人之後又音敎",
+      "fanqie": "胡敎切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷四 效韻, 效小韻",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v4.html"
+      }
+    },
+    {
+      "id": "16-06-校-kaewH",
+      "status": "approved",
+      "target": {
+        "character": "校",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8540"
+        }
+      },
+      "reading": "kaewH",
+      "english": "to check or compare",
+      "source_gloss_chinese": "檢校又考校",
+      "fanqie": "古孝切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷四 效韻, 教小韻",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v4.html"
+      }
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received form 較 contains 車 and 交. The bronze forms catalogued with 䡈 (16-07) contain 車 and 爻, with an additional 攴 in one bronze form. The \\textit{Shuowen} also analyses 䡈 with 爻 as phonetic. The \\textit{Guangyun} groups both graphs under 古岳切. It further gives 較 a departing-tone reading under 古孝切, glossed ‘unequal’ with a cross-reference to the reading of 角. The two entries index the received forms under their respective components and cross-reference the older graphic evidence. For 駮 with 交, see 17-15.",
+    "sources": [
+      {
+        "citation": "香港中文大學, 漢語多功能字庫, 較 and 䡈, bronze graphs and analysis.",
+        "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%BC%83"
+      },
+      {
+        "citation": "廣韻 四庫全書本 卷五 覺韻, 覺小韻.",
+        "url": "https://zh.wikisource.org/zh/原本廣韻_(四庫全書本)/卷5/1"
+      },
+      {
+        "citation": "廣韻 澤存堂本 卷四 效韻, 教小韻.",
+        "url": "https://shanben.ioc.u-tokyo.ac.jp/pdf/000149-%E5%BB%A3%E9%9F%BB%E4%BA%94%E5%8D%B7%E5%BA%B7%E7%86%99%E5%9B%9B%E5%8D%81%E4%B8%89%E5%B9%B4%E5%BA%8F%E5%BC%B5%E6%B0%8F%E6%BE%A4%E5%AD%98%E5%A0%82%E5%88%8A%E6%9C%AC-%E5%8D%B7%E5%9B%9B.pdf#page=40"
+      }
+    ],
+    "editorial_basis": "Preserve the received graphic indexing and distinguish it from the historical analysis of the carriage word."
   }
 }

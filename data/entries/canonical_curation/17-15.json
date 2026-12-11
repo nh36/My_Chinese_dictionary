@@ -485,5 +485,66 @@
     "base_root": "puk",
     "ordinal": 4,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "17-15-駁-paewk",
+      "status": "approved",
+      "target": {
+        "character": "駁",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8149"
+        }
+      },
+      "reading": "paewk",
+      "english": "horse with a mottled coat",
+      "source_gloss_chinese": "馬色不純",
+      "fanqie": "北角切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷五 覺韻, 剥小韻",
+        "url": "https://zh.wikisource.org/zh/原本廣韻_(四庫全書本)/卷5/1"
+      }
+    },
+    {
+      "id": "17-15-駮-paewk",
+      "status": "approved",
+      "target": {
+        "character": "駮",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8150"
+        }
+      },
+      "reading": "paewk",
+      "english": "horse-like beast with serrated teeth that eats tigers and leopards",
+      "source_gloss_chinese": "六駮獸名似馬鋸牙食虎豹",
+      "fanqie": "北角切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷五 覺韻, 剥小韻",
+        "url": "https://zh.wikisource.org/zh/原本廣韻_(四庫全書本)/卷5/1"
+      }
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The \\textit{Guangyun} gives 駁 and 駮 the same reading under 北角切 and distinguishes a mottled horse from a horse-like beast. The \\textit{Shuowen} assigns 爻 to the former and 交 to the latter. Xu Xuan and his colleagues questioned the phonetic role of 爻 in 駁 and suggested that it represents the mottling. The two graphs share a reading and a 馬 component. Their different right-hand components leave the historical relationship between their forms open. See 爻 (16-07) and 交 (16-06).",
+    "sources": [
+      {
+        "citation": "廣韻 四庫全書本 卷五 覺韻, 剥小韻.",
+        "url": "https://zh.wikisource.org/zh/原本廣韻_(四庫全書本)/卷5/1"
+      },
+      {
+        "citation": "說文解字, 馬部, 駁, with Xu Xuan’s note.",
+        "url": "https://www.shuowen.org/view/6130"
+      },
+      {
+        "citation": "說文解字, 馬部, 駮, 大徐本 and 段注本, as reproduced by Taiwan’s Ministry of Education.",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=75788&la=1"
+      }
+    ],
+    "editorial_basis": "Keep together the two homophonous received entries in the existing series, with separate lexical glosses and links to the graphic components."
   }
 }

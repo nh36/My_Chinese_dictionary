@@ -88,6 +88,36 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textcite[203--204]{Jin2005ChineseCharacters}', entry)
         self.assertGreater(entry.index('Early forms of 教'), end)
 
+    def test_carriage_body_readings_stay_with_jiao(self):
+        entry = self.entry('16-06')
+        start = entry.index('較\t')
+        graph = entry[start:entry.index('烄\t', start)]
+        self.assertIn('\\textsuperscript{vehic·}', graph)
+        self.assertIn('\\textit{kaewk} ‘body of a carriage; straight; summary’', graph)
+        self.assertIn('\\textit{kaewH} ‘unequal’', graph)
+
+    def test_bo_homophones_keep_distinct_glosses(self):
+        entry = self.entry('17-15')
+        child = entry.index('駮\t')
+        commentary = entry.index('\\par The')
+        self.assertIn('\\large{puk₄}', entry[:child])
+        self.assertIn('\\textit{paewk} ‘horse with a mottled coat’', entry[:child])
+        self.assertIn('\\textsuperscript{equ·}', entry[child:commentary])
+        self.assertIn('\\textit{paewk} ‘horse-like beast with serrated teeth that eats tigers and leopards’',
+                      entry[child:commentary])
+
+    def test_scissors_and_colonel_glosses_are_scoped_to_jiao_series(self):
+        entry = self.entry('16-06')
+        start = entry.index('鉸\t')
+        scissors = entry[start:entry.index('\\par The received form', start)]
+        for reading in ('kaew', 'kaewX'):
+            self.assertIn(rf'\textit{{{reading}}} ‘scissors’', scissors)
+        self.assertIn('\\textit{kaewH} ‘scissors; to ornament with metal’', scissors)
+        start = entry.index('校\t')
+        school = entry[start:entry.index('狡\t', start)]
+        self.assertIn('\\textit{ḫaewH} ‘commandant (in 校尉); a surname’', school)
+        self.assertIn('\\textit{kaewH} ‘to check or compare’', school)
+
     def test_xiao_under_yao_has_its_own_reading(self):
         entry = self.entry('16-07')
         parent = entry.index('{肴}')
