@@ -149,6 +149,25 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textit{ḫaewH} ‘variant of 效’', entry[variant:entry.index('晈\t', variant)])
         self.assertIn('Zhu Guofan argues for Wang', entry)
 
+    def test_jiao_additions_keep_components_and_readings_with_their_graphs(self):
+        entry = self.entry('16-06')
+        travel, bird, vessel, carriage, subgroup = (
+            entry.index(marker)
+            for marker in ('\n䢒\n', '\n鵁\n', '\n䍊\n', '\n轇\n', '\\begin{itemize}')
+        )
+        self.assertIn('\\textsuperscript{amb·}', entry[travel:bird])
+        self.assertIn('\\textit{kaew} ‘to meet or come together’', entry[travel:bird])
+        self.assertIn('\\textsuperscript{·av}', entry[bird:vessel])
+        self.assertIn('\\textit{kaew} ‘bird called 鵁鶄’', entry[bird:vessel])
+        self.assertIn('\\textsuperscript{cad·}', entry[vessel:carriage])
+        self.assertIn('\\textit{kaew} ‘clay musical instrument', entry[vessel:carriage])
+        self.assertIn('\\textit{kaewk} ‘name of a vessel or instrument’', entry[vessel:carriage])
+        self.assertIn('\\textit{khek} ‘wind instrument’', entry[vessel:carriage])
+        self.assertIn('\\textit{kek} ‘wind instrument’', entry[vessel:carriage])
+        self.assertIn('\\textsuperscript{vehic·}', entry[carriage:subgroup])
+        self.assertIn('\\textit{kaew} ‘in 轇轕', entry[carriage:subgroup])
+        self.assertIn('𪁉, with 鳥 on the left', entry)
+
     def test_xiao_under_yao_has_its_own_reading(self):
         entry = self.entry('16-07')
         parent = entry.index('{肴}')

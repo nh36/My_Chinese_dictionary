@@ -43,8 +43,11 @@ decisions separately as their inventories are verified.
   較 from the 爻 in earlier forms catalogued with 䡈. Added separate
   glosses for 駁 and 駮 under 北角切 and documented the two graphic
   analyses in the 說文. Matched 24 and two historical graph-reading
-  proposal keys, respectively, before this batch. Continue with the
-  readings and membership of the rest of 交 and adjudicate historical
+  proposal keys, respectively, before these changes. Added 䢒, 鵁, 䍊
+  and 轇 with seven readings in total. Added glosses for 交, 茭, 蛟, 郊
+  and 鮫. The commentary distinguishes the early form of 交 from Duan
+  Yucai’s account of 䢒 and compares the positions of 鳥 in 鵁 and 𪁉.
+  Continue with the readings of 咬 and 詨 and adjudicate historical
   component labels across its entries.
 - **12-08 重.** Checked the readings and glosses of 瞳, 曈, 潼, 踵, 穜 and
   種. The 四庫全書本 distinguishes 瞳 ‘pupil’ and 曈 ‘dawn’ under 同 and
