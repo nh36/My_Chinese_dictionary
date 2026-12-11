@@ -224,13 +224,37 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         mountain = entry.index('\n崤\n', parent)
         group_end = entry.index('\\end{itemize}', parent)
         self.assertLess(mountain, group_end)
-        graph = entry[mountain:group_end]
+        settlement = entry.index('\n郩\n', mountain)
+        self.assertLess(settlement, group_end)
+        graph = entry[mountain:settlement]
         self.assertIn('\\textsuperscript{mon·}', graph)
         self.assertIn('\\textit{ḫaew} ‘Xiao, a mountain in Hongnong’', graph)
         self.assertIn('\\textit{ḫaw} ‘Xiao, a mountain in Hongnong’', graph)
+        graph = entry[settlement:group_end]
+        self.assertIn('\\textsuperscript{·urb}', graph)
+        self.assertIn('\\textit{ḫaew} ‘Xiao, a mountain in Hongnong (also 崤 and 殽)’', graph)
+        self.assertIn('\\textit{qawX} ‘name of a settlement’', graph)
         carriage = entry.index('䡈\t')
         graph = entry[carriage:entry.index(';', carriage)]
         self.assertIn('\\textit{kaewk} ‘curved fitting on a carriage side rail’', graph)
+
+    def test_jiao_jiyun_readings_stay_with_their_graphs(self):
+        entry = self.entry('16-06')
+        for character, following, readings in (
+            ('佼', '姣', {
+                'ḫaew': 'to imitate; to resemble',
+                'ḫaewH': 'clever among ordinary people',
+                'kaewH': 'to join or mingle',
+            }),
+            ('轇', '齩', {'ḫaewX': 'many carriages (in 轇輵)'}),
+        ):
+            graph = re.search(
+                rf'^{character}[\t\n](.*?)(?=^{following}[\t\n])',
+                entry, re.MULTILINE | re.DOTALL,
+            )
+            self.assertIsNotNone(graph, character)
+            for form, gloss in readings.items():
+                self.assertIn(f'\\textit{{{form}}} ‘{gloss}’', graph[1])
 
     def test_zhong_readings_stay_with_their_graphs(self):
         entry = self.entry('12-08')

@@ -884,6 +884,72 @@
       }
     },
     {
+      "character": "郩",
+      "in_tex": false,
+      "semantic_assignment": {
+        "abbreviation": "urb",
+        "position": "suffix-dot",
+        "semantic_component": "邑",
+        "source": "Received form 肴 + 邑; 集韻 爻小韻 explicitly says 亦從邑."
+      },
+      "transliteration_latex": "{\\large{k\\textoverset{a}{a}w₈\\textsuperscript{·urb}}},",
+      "render_latex": "郩\n{\\large{k\\textoverset{a}{a}w₈\\textsuperscript{·urb}}},\n\\textit{ḫaew};\n\\textit{qawX};",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "集韻 何交切 and 廣韻 烏晧切",
+        "display_forms": [
+          "ḫaew",
+          "qawX"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "肴",
+        "parent_kind": "candidate",
+        "source": "independently-verified-graphic-analysis",
+        "phonetic_hint": "肴"
+      },
+      "reading_glosses": [
+        {
+          "id": "16-07-郩-ḫaew",
+          "status": "approved",
+          "reading": "ḫaew",
+          "english": "Xiao, a mountain in Hongnong (also 崤 and 殽)",
+          "source_gloss_chinese": "山名在弘農亦從邑通作殽",
+          "fanqie": "何交切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本 卷三 爻韻, 爻小韻",
+            "url": "https://zh.wikisource.org/zh-hant/集韻_(四庫全書本)/卷03/爻第五"
+          }
+        },
+        {
+          "id": "16-07-郩-qawX",
+          "status": "approved",
+          "reading": "qawX",
+          "english": "name of a settlement",
+          "source_gloss_chinese": "邑名",
+          "fanqie": "烏晧切",
+          "source": {
+            "work": "廣韻",
+            "witness": "四部叢刊本 卷三 晧韻, 襖小韻",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三"
+          }
+        }
+      ],
+      "editorial_decision": {
+        "id": "gsc-16-07-郩",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Jiyun identifies 郩 as a spelling of the mountain name 崤 with the component 邑 and also records 殽. The separately transmitted Guangyun rising-tone entry glosses 郩 as a settlement name.",
+        "sources": [
+          "集韻 四庫全書本 卷三 爻韻, 爻小韻, 何交切, https://zh.wikisource.org/zh-hant/集韻_(四庫全書本)/卷03/爻第五",
+          "廣韻 四部叢刊本 卷三 晧韻, 襖小韻, 烏晧切, https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三",
+          "集韻 四庫全書本 卷六 晧韻, 媪小韻, 烏浩切, https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/晧第三十二"
+        ]
+      }
+    },
+    {
       "character": "𢼂",
       "in_tex": false,
       "mand2mc_count": 1,

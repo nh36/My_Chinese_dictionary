@@ -26,7 +26,8 @@ decisions separately as their inventories are verified.
   and glosses the carriage fitting 䡈. The commentary records the case for
   retaining the current placement of 駁 and cross-references 較. Seven
   historically generated proposals have been matched to entries retained
-  in the book.
+  in the book. Added 郩 under 肴, distinguishing the mountain name shared
+  with 崤 and 殽 in the 集韻 from the settlement name in the 廣韻.
 - **16-06 交 and 17-15 駁.** Restored 古孝切 for 較 from the 澤存堂本
   and glossed both readings. Restored the level and departing readings of
   鉸, with a scissors gloss shared with the rising reading and the additional
@@ -53,8 +54,8 @@ decisions separately as their inventories are verified.
   the 集韻, corrected the level initial of 姣 and supplied its rising
   and departing readings. The 茭 entry distinguishes the Jiangdong
   lotus-root spelling from the water caltrop and deception compounds.
-  Continue with the remaining readings of 佼 and 轇, and adjudicate
-  historical component labels across the series.
+  Added three 集韻 readings of 佼 and a rising-tone reading of 轇.
+  Continue adjudicating historical component labels across the series.
 - **12-08 重.** Checked the readings and glosses of 瞳, 曈, 潼, 踵, 穜 and
   種. The 四庫全書本 distinguishes 瞳 ‘pupil’ and 曈 ‘dawn’ under 同 and
   records 曈 under 通. The entry records 湯炳正’s proposal of 潼 for the

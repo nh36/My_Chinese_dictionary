@@ -4794,7 +4794,7 @@
     {
       "character": "轇",
       "in_tex": false,
-      "render_latex": "轇\n{\\large{\\textsuperscript{vehic·}k\\textoverset{a}{a}w}},\n\\textit{kaew};",
+      "render_latex": "轇\n{\\large{\\textsuperscript{vehic·}k\\textoverset{a}{a}w}},\n\\textit{kaew};\n\\textit{ḫaewX};",
       "editorial_decision": {
         "id": "gsc-16-06-轇",
         "status": "independently-verified-and-incorporated",
@@ -4804,6 +4804,11 @@
             "work": "廣韻",
             "witness": "宋本 卷二 肴韻, 交小韻",
             "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html"
+          },
+          {
+            "work": "集韻",
+            "witness": "四庫全書本 卷六 巧韻, 澩小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/巧第三十一"
           }
         ],
         "canonical_integration": "incorporated"
@@ -4817,9 +4822,10 @@
       "transliteration_latex": "{\\large{\\textsuperscript{vehic·}k\\textoverset{a}{a}w}},",
       "mc_resolution": {
         "status": "independently-verified",
-        "authoritative_source": "廣韻",
+        "authoritative_source": "廣韻 古肴切 and 集韻 下巧切",
         "display_forms": [
-          "kaew"
+          "kaew",
+          "ḫaewX"
         ],
         "needs_investigation": false
       },
@@ -4835,6 +4841,19 @@
             "work": "廣韻",
             "witness": "宋本 卷二 肴韻, 交小韻",
             "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html"
+          }
+        },
+        {
+          "id": "16-06-轇-ḫaewX",
+          "status": "approved",
+          "reading": "ḫaewX",
+          "english": "many carriages (in 轇輵)",
+          "source_gloss_chinese": "轇輵車多",
+          "fanqie": "下巧切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本 卷六 巧韻, 澩小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/巧第三十一"
           }
         }
       ]
@@ -7351,7 +7370,7 @@
       "id": "16-06-佼-additional-readings",
       "status": "approved",
       "scope": "add attested Middle Chinese readings",
-      "provenance": "廣韻 肴韻 交小韻 古肴切 and 巧韻 澩小韻 下巧切. Hill 2023 transcription. The existing rising reading is the separate 廣韻 絞小韻 古巧切 entry.",
+      "provenance": "廣韻 肴韻 交小韻 古肴切 and 巧韻 澩小韻 下巧切. Hill 2023 transcription. The existing rising reading is the separate 廣韻 絞小韻 古巧切 entry. 集韻 also attests 何交切, 後教切 and 居效切 in the 四庫全書本.",
       "target": {
         "character": "佼",
         "source_anchor": {
@@ -7361,7 +7380,10 @@
       },
       "add_display_forms": [
         "kaew",
-        "ḫaewX"
+        "ḫaewX",
+        "ḫaew",
+        "ḫaewH",
+        "kaewH"
       ]
     },
     {
@@ -7754,6 +7776,66 @@
         "work": "集韻",
         "witness": "四庫全書本 卷六 巧韻, 絞小韻, compare 廣韻 古巧切 女字",
         "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/巧第三十一"
+      }
+    },
+    {
+      "id": "16-06-佼-ḫaew",
+      "status": "approved",
+      "reading": "ḫaew",
+      "english": "to imitate; to resemble",
+      "source_gloss_chinese": "效也像也",
+      "fanqie": "何交切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 卷三 爻韻, 爻小韻",
+        "url": "https://zh.wikisource.org/zh-hant/集韻_(四庫全書本)/卷03/爻第五"
+      },
+      "target": {
+        "character": "佼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8532"
+        }
+      }
+    },
+    {
+      "id": "16-06-佼-ḫaewH",
+      "status": "approved",
+      "reading": "ḫaewH",
+      "english": "clever among ordinary people",
+      "source_gloss_chinese": "庸人之敏謂之佼",
+      "fanqie": "後教切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 卷八 效韻, 效小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+      },
+      "target": {
+        "character": "佼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8532"
+        }
+      }
+    },
+    {
+      "id": "16-06-佼-kaewH",
+      "status": "approved",
+      "reading": "kaewH",
+      "english": "to join or mingle",
+      "source_gloss_chinese": "博雅交也",
+      "fanqie": "居效切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 卷八 效韻, 敎小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+      },
+      "target": {
+        "character": "佼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8532"
+        }
       }
     },
     {
