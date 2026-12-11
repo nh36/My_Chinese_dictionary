@@ -27,10 +27,11 @@ decisions separately as their inventories are verified.
   historically generated proposals have been matched to entries retained
   in the book. Further work should compare the analyses of 較 in 16-06 and
   駁 in 17-15 and reconcile the related series.
-- **12-08 重.** Checked the readings and glosses of 瞳, 踵, 穜 and 種.
-  The received 瞳 reading in 通 and its relationship to the 徒紅切 reading
-  remain to be checked across witnesses. Continue through 童 and the
-  subordinate phonetics and compare the historical editions.
+- **12-08 重.** Checked the readings and glosses of 瞳, 曈, 潼, 踵, 穜 and
+  種. The 四庫全書本 distinguishes 瞳 ‘pupil’ and 曈 ‘dawn’ under 同 and
+  records 曈 under 通. The entry records 湯炳正’s proposal of 潼 for the
+  通 reading with its witness basis. Continue through 童 and the subordinate
+  phonetics and compare their placement in the historical editions.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing

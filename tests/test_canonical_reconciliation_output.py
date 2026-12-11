@@ -1,6 +1,7 @@
 """Regressions against a freshly rendered canonical document."""
 from pathlib import Path
 from collections import defaultdict
+import re
 import subprocess
 import sys
 import tempfile
@@ -121,15 +122,25 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         entry = self.entry('12-08')
         for character, next_character, readings in (
             ('踵', '鍾', ('ciəwṅX', 'ṭhiəwṅH')),
-            ('瞳', '穜', ('thuwṅ', 'duwṅ')),
+            ('瞳', '曈', ('duwṅ',)),
+            ('曈', '潼', ('duwṅ', 'thuwṅX')),
+            ('潼', '穜', ('duwṅ', 'chiəwṅ')),
             ('穜', '𣦟', ('ḍiəwṅ', 'duwṅ')),
         ):
-            start = entry.index('\n' + character + '\t')
-            end = entry.index('\n' + next_character + '\t', start)
-            for reading in readings:
-                self.assertIn('\\textit{' + reading + '}', entry[start:end])
+            match = re.search(
+                rf'^({character}[\t\n].*?)(?=^{next_character}[\t\n])',
+                entry, re.MULTILINE | re.DOTALL,
+            )
+            self.assertIsNotNone(match, character)
+            displayed = re.findall(r'\\textit\{([^{}]+)\}', match[1])
+            self.assertEqual(list(dict.fromkeys(displayed)), list(readings), character)
         self.assertIn('\\textit{duwṅ} ‘pupil of the eye’', entry)
         self.assertIn('\\textit{ṭhiəwṅH} ‘walk unsteadily, in 躘踵’', entry)
+        self.assertNotIn('\\textit{thuwṅ}', entry)
+        branch = entry[entry.index(r'\item {\Large{童}}'):]
+        branch = branch[:branch.index(r'\end{itemize}')]
+        self.assertIn('\n曈\n{\\large{\\textsuperscript{sol·}toṅ}},', branch)
+        self.assertIn('\n潼\n{\\large{\\textsuperscript{aq·}toṅ}},', branch)
 
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:

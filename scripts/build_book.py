@@ -277,7 +277,18 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
             candidates = effective.get('proposed_additions', [])
             candidate = find_decision_candidate(candidates, target, path)
             forms = candidate['mc_resolution']['display_forms']
-            for form in decision['add_display_forms']:
+            for before, after in decision.get('replace_display_forms', {}).items():
+                rendered = candidate.get('render_latex')
+                old_fragment = rf'\textit{{{before}}}'
+                new_fragment = rf'\textit{{{after}}}'
+                if forms.count(before) != 1 or after in forms:
+                    raise ValueError(f'Scoped reading decision prior form changed: {path}: {before}')
+                if rendered:
+                    if rendered.count(old_fragment) != 1 or new_fragment in rendered:
+                        raise ValueError(f'Scoped reading decision rendering changed: {path}: {before}')
+                    candidate['render_latex'] = rendered.replace(old_fragment, new_fragment, 1)
+                forms[forms.index(before)] = after
+            for form in decision.get('add_display_forms', []):
                 if form not in forms:
                     forms.append(form)
                 additions = candidate.setdefault('approved_added_readings', [])

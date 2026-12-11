@@ -1290,7 +1290,7 @@ COLUMN_GUARDRAIL_MACROS = [
     r"  \ifdim\dimexpr\ht\pilotentrybox+\dp\pilotentrybox\relax>\dimexpr\textheight-5\baselineskip\relax",
     r"    \begingroup #1\par\endgroup",
     r"  \else",
-    r"    \usebox{\pilotentrybox}\par",
+    r"    \noindent\usebox{\pilotentrybox}\par",
     r"  \fi",
     r"}",
     r"\makeatother",
