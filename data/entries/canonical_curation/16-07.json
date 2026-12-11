@@ -777,7 +777,23 @@
           "香港中文大學 人文學科研究所 漢字文庫, 淆, https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%B7%86",
           "廣韻, 下平聲, 肴韻, 肴小韻, 胡茅切: 淆 混淆濁水, https://zh.wikisource.org/zh-hant/%E5%BB%A3%E9%9F%BB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B72"
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "id": "16-07-淆-ḫaew",
+          "status": "approved",
+          "reading": "ḫaew",
+          "english": "turbid water (in 混淆)",
+          "source_gloss_chinese": "混淆濁水",
+          "fanqie": "胡茅切",
+          "source": {
+            "work": "廣韻",
+            "witness": "宋本 digital transcription, 卷二",
+            "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html"
+          },
+          "editorial_note": "下平聲 肴韻, 肴小韻."
+        }
+      ]
     },
     {
       "character": "餚",
@@ -813,7 +829,23 @@
           "廣韻, 下平聲, 肴韻, 肴小韻, 胡茅切: 餚 上同, https://zh.wikisource.org/zh-hant/%E5%BB%A3%E9%9F%BB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9B%AC%29/%E5%8D%B72",
           "教育部異體字字典, 餚, https://dict.variants.moe.edu.tw/dictView.jsp?ID=75474&powerMode=2"
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "id": "16-07-餚-ḫaew",
+          "status": "approved",
+          "reading": "ḫaew",
+          "english": "variant of 肴",
+          "source_gloss_chinese": "上同",
+          "fanqie": "胡茅切",
+          "source": {
+            "work": "廣韻",
+            "witness": "宋本 digital transcription, 卷二",
+            "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html"
+          },
+          "editorial_note": "下平聲 肴韻, 肴小韻."
+        }
+      ]
     },
     {
       "character": "崤",
@@ -2108,6 +2140,38 @@
       "add_display_forms": [
         "kaew"
       ]
+    },
+    {
+      "id": "jiyun-16-07-爻-departing",
+      "status": "approved",
+      "scope": "add the departing-tone reading of 爻",
+      "provenance": "集韻, 四庫全書本, 卷八, 去聲 效韻, 效小韻, 後教切, entry 效傚効爻殽. https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六",
+      "target": {
+        "character": "爻",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8560"
+        }
+      },
+      "add_display_forms": [
+        "ḫaewH"
+      ]
+    },
+    {
+      "id": "jiyun-16-07-殽-departing",
+      "status": "approved",
+      "scope": "add the departing-tone reading of 殽",
+      "provenance": "集韻, 四庫全書本, 卷八, 去聲 效韻, 效小韻, 後教切, entry 效傚効爻殽. https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六",
+      "target": {
+        "character": "殽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8562"
+        }
+      },
+      "add_display_forms": [
+        "ḫaewH"
+      ]
     }
   ],
   "canonical_reading_glosses": [
@@ -2173,11 +2237,116 @@
         "url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0085-陳彭年-廣韻-5-5.djvu/23"
       },
       "editorial_note": "入聲 覺韻, 覺小韻. In his Shuowen commentary, Duan Yucai reads 車輢上曲鉤也 based on Li Shan’s quotations. The gloss covers the curved fitting while leaving its material unspecified."
+    },
+    {
+      "id": "16-07-爻-ḫaew",
+      "status": "approved",
+      "reading": "ḫaew",
+      "english": "line of a hexagram",
+      "source_gloss_chinese": "易卦六爻",
+      "fanqie": "胡茅切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 digital transcription, 卷二",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html"
+      },
+      "editorial_note": "下平聲 肴韻, 肴小韻.",
+      "target": {
+        "character": "爻",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8560"
+        }
+      }
+    },
+    {
+      "id": "16-07-肴-ḫaew",
+      "status": "approved",
+      "reading": "ḫaew",
+      "english": "prepared food other than grain; pickled vegetables",
+      "source_gloss_chinese": "又葅也凡非穀而食曰肴",
+      "fanqie": "胡茅切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 digital transcription, 卷二",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html"
+      },
+      "editorial_note": "下平聲 肴韻, 肴小韻.",
+      "target": {
+        "character": "肴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8561"
+        }
+      }
+    },
+    {
+      "id": "16-07-殽-ḫaew",
+      "status": "approved",
+      "reading": "ḫaew",
+      "english": "to mix; to blend; disorder; also a spelling of the Hongnong mountain name 崤",
+      "source_gloss_chinese": "溷殽雜也和也亂也",
+      "fanqie": "胡茅切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 digital transcription, 卷二",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html"
+      },
+      "editorial_note": "下平聲 肴韻, 肴小韻. For the mountain name see 集韻, 四庫全書本, 卷三, 爻韻, 何交切, entry 崤郩. https://zh.wikisource.org/zh-hant/集韻_(四庫全書本)/卷03/爻第五",
+      "target": {
+        "character": "殽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8562"
+        }
+      }
+    },
+    {
+      "id": "16-07-爻-ḫaewH",
+      "status": "approved",
+      "reading": "ḫaewH",
+      "english": "variant of 效",
+      "source_gloss_chinese": "效傚効爻殽",
+      "fanqie": "後教切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本, 卷八",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+      },
+      "editorial_note": "去聲 效韻, 效小韻. The Jiyun lists the graph with 效, 傚 and 効.",
+      "target": {
+        "character": "爻",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8560"
+        }
+      }
+    },
+    {
+      "id": "16-07-殽-ḫaewH",
+      "status": "approved",
+      "reading": "ḫaewH",
+      "english": "variant of 效",
+      "source_gloss_chinese": "效傚効爻殽",
+      "fanqie": "後教切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本, 卷八",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+      },
+      "editorial_note": "去聲 效韻, 效小韻. The Jiyun lists the graph with 效, 傚 and 効.",
+      "target": {
+        "character": "殽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8562"
+        }
+      }
     }
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "Early forms of 教 contain 爻 and 攴, sometimes with 子. Following 李孝定, \\textcite[203--204]{Jin2005ChineseCharacters} identifies 爻 as the phonetic on the evidence of those forms. The \\textit{Guangyun} glosses level-tone 敎 ‘imitate’ and connects departing-tone 敎 ‘teach’ to imitation. It records 𢼂 as an old form of 敎 under 古孝切. The \\textit{Shuowen} records the corresponding old form as 𤕝. The \\textit{Shuowen} analyses 肴 with 爻 as phonetic and 殽 with 肴 as phonetic. The received forms 淆, 餚 and 崤 likewise contain 肴. Both level-tone readings of 崤 refer to the mountain in Hongnong, although the \\textit{Guangyun} places them in different rhymes (肴 and 豪). The same dictionary lists 䡈 and 較 (16-06) together under 古岳切. Duan Yucai interprets 䡈 as a curved hook on the side of a carriage, emending the transmitted 銅 to 鉤 on the evidence of Li Shan’s quotations. Xu Xuan and his colleagues questioned the \\textit{Shuowen}’s identification of 爻 as phonetic in 駁 (17-15). Wang Jingsong (2024, abstract) distinguishes the early velar or laryngeal forms from a separate labial graph for mottling, which also served as a phonetic in Chu writing.",
+    "text": "Early forms of 教 contain 爻 and 攴, sometimes with 子. Following 李孝定, \\textcite[203--204]{Jin2005ChineseCharacters} identifies 爻 as the phonetic on the evidence of those forms. The \\textit{Guangyun} glosses level-tone 敎 ‘imitate’ and connects departing-tone 敎 ‘teach’ to imitation. It records 𢼂 as an old form of 敎 under 古孝切. The \\textit{Shuowen} records the corresponding old form as 𤕝. The \\textit{Shuowen} analyses 肴 with 爻 as phonetic and 殽 with 肴 as phonetic. The received forms 淆, 餚, 崤 and 郩 likewise contain 肴. The \\textit{Guangyun} treats 餚 as a variant of 肴. The \\textit{Jiyun} records 殽 as another spelling of the mountain name 崤. Under 後教切 it groups both 爻 and 殽 with 效 (16-06), distinct from the level-tone readings for a hexagram line and for mixing. Both level-tone readings of 崤 refer to the mountain in Hongnong, although the \\textit{Guangyun} places them in different rhymes (肴 and 豪). The same dictionary lists 䡈 and 較 (16-06) together under 古岳切. Duan Yucai interprets 䡈 as a curved hook on the side of a carriage, emending the transmitted 銅 to 鉤 on the evidence of Li Shan’s quotations. Xu Xuan and his colleagues questioned the \\textit{Shuowen}’s identification of 爻 as phonetic in 駁 (17-15). Wang Jingsong (2024, abstract) distinguishes the early velar or laryngeal forms from a separate labial graph for mottling, which also served as a phonetic in Chu writing.",
     "sources": [
       {
         "citation": "金真姬. 2005. 常用漢字二百字探源. 國立臺灣師範大學碩士論文, 203–204, §149 教.",
@@ -2214,6 +2383,18 @@
       {
         "citation": "王精松. 2024. 說「爻」. 北京大學中國古文獻研究中心集刊 28. Published abstract consulted.",
         "url": "https://www.sohu.com/a/789585479_121124384"
+      },
+      {
+        "citation": "廣韻, 宋本, 卷二, 肴小韻, 胡茅切.",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html"
+      },
+      {
+        "citation": "集韻, 四庫全書本, 卷三, 爻小韻, 何交切, 崤郩.",
+        "url": "https://zh.wikisource.org/zh-hant/集韻_(四庫全書本)/卷03/爻第五"
+      },
+      {
+        "citation": "集韻, 四庫全書本, 卷八, 效小韻, 後教切, 效傚効爻殽.",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
       }
     ],
     "editorial_basis": "The commentary distinguishes received graphic containment, analyses in the Shuowen, a Qing textual emendation and a modern argument about early graphic origins. Series numbering follows the existing dictionary."

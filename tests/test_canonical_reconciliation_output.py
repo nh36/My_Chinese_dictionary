@@ -210,13 +210,26 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertLess(child, group_end)
         graph = entry[child:entry.index(';', child)]
         self.assertIn('\\textsuperscript{aq·}', graph)
-        self.assertIn('\\textit{ḫaew}', graph)
+        self.assertIn('\\textit{ḫaew} ‘turbid water (in 混淆)’', graph)
         variant = entry.index('餚', parent)
         self.assertLess(variant, group_end)
         variant_entry = entry[variant:entry.index(';', variant)]
         self.assertIn('\\textsuperscript{ed·}', variant_entry)
-        self.assertIn('\\textit{ḫaew}', variant_entry)
+        self.assertIn('\\textit{ḫaew} ‘variant of 肴’', variant_entry)
         self.assertIn('殽 with 肴 as phonetic', entry)
+
+    def test_yao_readings_distinguish_the_departing_variants(self):
+        entry = self.entry('16-07')
+        head = entry[:entry.index('𢼂\t')]
+        self.assertIn('\\textit{ḫaew} ‘line of a hexagram’', head)
+        self.assertIn('\\textit{ḫaewH} ‘variant of 效’', head)
+        parent = entry.index('{肴}')
+        mixed = entry.index('殽\t', parent)
+        self.assertIn('\\textit{ḫaew} ‘prepared food other than grain; pickled vegetables’',
+                      entry[parent:mixed])
+        mixed_entry = entry[mixed:entry.index('\n淆\n', mixed)]
+        self.assertIn('\\textit{ḫaew} ‘to mix; to blend; disorder;', mixed_entry)
+        self.assertIn('\\textit{ḫaewH} ‘variant of 效’', mixed_entry)
 
     def test_yao_readings_and_carriage_fitting_gloss(self):
         entry = self.entry('16-07')

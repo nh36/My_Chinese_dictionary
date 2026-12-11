@@ -8,8 +8,17 @@ Of the inactive identifiers, 324 have a historical generated record and
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
+These are observations about the printed source. All three identifiers
+are inactive in the canonical plan. The dictionary uses Schuessler's
+numbering to identify series and uses the best available evidence to
+determine their structure, including nesting historically related
+subordinate phonetics. The canonical 劫 series (35-21) already nests 盍
+and descendants including 怯, 法, 灋, 嗑, 蓋, 闔, 榼 and 溘.
+Check the individual graphs and readings of 35-01 against that hierarchy.
 Review 01-08 and 35-01 together because both discuss 去 and 胠, and check
-the note in 26-10 to which 29-05 refers.
+the note in 26-10 to which 29-05 refers. Trace the
+graphs in the canonical plan and the earlier editorial materials before
+proposing either a nested placement or a separately displayed series.
 The 126 hand-authored blocks have a separate technical preservation audit.
 
 The ledger tracks retrospective review, series reconciliation, historical
@@ -33,6 +42,8 @@ decisions separately as their inventories are verified.
   historically generated proposals have been matched to entries retained
   in the book. Added 郩 under 肴, distinguishing the mountain name shared
   with 崤 and 殽 in the 集韻 from the settlement name in the 廣韻.
+  Glossed the level readings of 爻, 肴, 殽, 淆 and 餚. Added the
+  集韻 departing readings of 爻 and 殽 as spellings of 效.
 - **16-06 交 and 17-15 駁.** Restored 古孝切 for 較 from the 澤存堂本
   and glossed both readings. Restored the level and departing readings of
   鉸, with a scissors gloss shared with the rising reading and the additional
