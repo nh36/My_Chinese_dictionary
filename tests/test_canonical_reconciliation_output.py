@@ -80,6 +80,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         graph = entry[child:entry.index(';', child)]
         self.assertIn('\\textsuperscript{aq·}', graph)
         self.assertIn('\\textit{ḫaew}', graph)
+        variant = entry.index('餚', parent)
+        self.assertLess(variant, group_end)
+        variant_entry = entry[variant:entry.index(';', variant)]
+        self.assertIn('\\textsuperscript{ed·}', variant_entry)
+        self.assertIn('\\textit{ḫaew}', variant_entry)
+        self.assertIn('殽 with 肴 as phonetic', entry)
 
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:

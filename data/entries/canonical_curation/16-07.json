@@ -780,6 +780,42 @@
       }
     },
     {
+      "character": "餚",
+      "in_tex": false,
+      "semantic_assignment": {
+        "abbreviation": "ed",
+        "position": "prefix-dot",
+        "semantic_component": "食",
+        "source": "Received form, with 食 added to 肴; Taiwan Ministry of Education Dictionary of Chinese Character Variants"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{ed·}k\\textoverset{a}{a}w₈}},",
+      "render_latex": "餚\n{\\large{\\textsuperscript{ed·}k\\textoverset{a}{a}w₈}},\n\\textit{ḫaew};",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun, 肴韻, 肴小韻, 胡茅切",
+        "display_forms": [
+          "ḫaew"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "肴",
+        "parent_kind": "candidate",
+        "source": "independently-verified-graphic-analysis",
+        "phonetic_hint": "肴"
+      },
+      "editorial_decision": {
+        "id": "gsc-16-07-餚",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Guangyun places 餚 in the 胡茅切 small rhyme and identifies it with the preceding 肴; the Ministry of Education treats 餚 as a variant of 肴. The received form adds 食 to 肴; this is a graphic variant, not evidence for a separate lexical item.",
+        "sources": [
+          "廣韻, 下平聲, 肴韻, 肴小韻, 胡茅切: 餚 上同, https://zh.wikisource.org/zh-hant/%E5%BB%A3%E9%9F%BB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9B%AC%29/%E5%8D%B72",
+          "教育部異體字字典, 餚, https://dict.variants.moe.edu.tw/dictView.jsp?ID=75474&powerMode=2"
+        ]
+      }
+    },
+    {
       "character": "𢼂",
       "in_tex": false,
       "mand2mc_count": 1,
@@ -1986,7 +2022,7 @@
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "Early forms of 教 contain 爻 and 攴, sometimes with 子. Following 李孝定, \\textcite[203--204]{Jin2005ChineseCharacters} interprets 爻 as the phonetic; the resemblance of the received form to 孝 does not by itself establish 孝 as the phonetic. The \\textit{Guangyun} glosses the level-tone reading 敎 ‘imitate’ and relates the departing-tone reading ‘teach’ to imitation: the senses overlap rather than forming an absolute opposition.",
+    "text": "Early forms of 教 contain 爻 and 攴, sometimes with 子. Following 李孝定, \\textcite[203--204]{Jin2005ChineseCharacters} interprets 爻 as the phonetic; the resemblance of the received form to 孝 does not by itself establish 孝 as the phonetic. The \\textit{Guangyun} glosses the level-tone reading 敎 ‘imitate’ and relates the departing-tone reading ‘teach’ to imitation: the senses overlap rather than forming an absolute opposition. The \\textit{Shuowen} analyses 肴 with 爻 as phonetic, and 殽 with 肴 as phonetic; the latter thus preserves a more specific graphic relationship within the series.",
     "sources": [
       {
         "citation": "金真姬. 2005. 常用漢字二百字探源. 國立臺灣師範大學碩士論文, 203–204, §149 教.",
@@ -1995,6 +2031,14 @@
       {
         "citation": "廣韻, 肴韻 交 小韻 古肴切; 效韻 教 小韻 古孝切.",
         "url": "https://ctext.org/text.pl?if=gb&node=294760"
+      },
+      {
+        "citation": "說文解字, 肉部, 肴: 啖也，从肉爻聲.",
+        "url": "https://ctext.org/dictionary.pl?char=%E8%82%B4&if=gb"
+      },
+      {
+        "citation": "說文解字, 殳部, 殽: 相雜錯也，从殳肴聲.",
+        "url": "https://ctext.org/shuo-wen-jie-zi/shu-bu/zh"
       }
     ],
     "editorial_basis": "The phonetic identification is attributed to the published graphic analysis; early component shapes alone do not prove phonetic function. The two Guangyun senses are reading-specific and overlap."
