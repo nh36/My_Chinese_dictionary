@@ -49,8 +49,12 @@ decisions separately as their inventories are verified.
   Yucai’s account of 䢒 and compares the positions of 鳥 in 鵁 and 𪁉.
   Distinguished four readings of 咬, added 齩 and 詨 with six readings,
   and documented the shared spelling of the verb ‘gnaw’ in the 集韻.
-  Continue with the remaining 詨 reading under 虛交切, 姣 and 茭, and
-  adjudicate historical component labels across the series.
+  Added 詨 and 鵁 under 虛交切, checked both 挍 tone groups directly in
+  the 集韻, corrected the level initial of 姣 and supplied its rising
+  and departing readings. The 茭 entry distinguishes the Jiangdong
+  lotus-root spelling from the water caltrop and deception compounds.
+  Continue with the remaining readings of 佼 and 轇, and adjudicate
+  historical component labels across the series.
 - **12-08 重.** Checked the readings and glosses of 瞳, 曈, 潼, 踵, 穜 and
   種. The 四庫全書本 distinguishes 瞳 ‘pupil’ and 曈 ‘dawn’ under 同 and
   records 曈 under 通. The entry records 湯炳正’s proposal of 潼 for the

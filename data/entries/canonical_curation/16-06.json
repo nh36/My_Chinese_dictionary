@@ -4619,7 +4619,7 @@
     {
       "character": "鵁",
       "in_tex": false,
-      "render_latex": "鵁\n{\\large{k\\textoverset{a}{a}w{\\textsuperscript{·av}}}},\n\\textit{kaew};",
+      "render_latex": "鵁\n{\\large{k\\textoverset{a}{a}w{\\textsuperscript{·av}}}},\n\\textit{kaew};\n\\textit{haew};",
       "editorial_decision": {
         "id": "gsc-16-06-鵁",
         "status": "independently-verified-and-incorporated",
@@ -4633,6 +4633,11 @@
           {
             "title": "說文解字 大徐本 鳥部, reproduced by the Ministry of Education",
             "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=77076"
+          },
+          {
+            "work": "集韻",
+            "witness": "四庫全書本 卷三 爻韻, 虓小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
           }
         ],
         "canonical_integration": "incorporated"
@@ -4646,9 +4651,10 @@
       "transliteration_latex": "{\\large{k\\textoverset{a}{a}w{\\textsuperscript{·av}}}},",
       "mc_resolution": {
         "status": "independently-verified",
-        "authoritative_source": "廣韻",
+        "authoritative_source": "廣韻; 集韻",
         "display_forms": [
-          "kaew"
+          "kaew",
+          "haew"
         ],
         "needs_investigation": false
       },
@@ -4664,6 +4670,19 @@
             "work": "廣韻",
             "witness": "宋本 卷二 肴韻, 交小韻",
             "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html"
+          }
+        },
+        {
+          "id": "16-06-鵁-haew",
+          "status": "approved",
+          "reading": "haew",
+          "english": "bird resembling a wild duck, with feet near its tail",
+          "source_gloss_chinese": "鵁似鳬腳近尾",
+          "fanqie": "虛交切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本 卷三 爻韻, 虓小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
           }
         }
       ]
@@ -4895,11 +4914,11 @@
     {
       "character": "詨",
       "in_tex": false,
-      "render_latex": "詨\n{\\large{\\textsuperscript{dic·}k\\textoverset{a}{a}w}},\n\\textit{kaew};\n\\textit{ḫaewH};\n\\textit{haewH};\n\\textit{kaewH};",
+      "render_latex": "詨\n{\\large{\\textsuperscript{dic·}k\\textoverset{a}{a}w}},\n\\textit{kaew};\n\\textit{ḫaewH};\n\\textit{haewH};\n\\textit{kaewH};\n\\textit{haew};",
       "editorial_decision": {
         "id": "gsc-16-06-詨",
         "status": "independently-verified-and-incorporated",
-        "justification": "The received graph has 言 on the left and phonetic 交 on the right. The Guangyun attests three readings and the Jiyun attests a further departing-tone reading.",
+        "justification": "The received graph has 言 on the left and phonetic 交 on the right. The Guangyun attests three readings. The Jiyun records a further departing-tone reading and a level-tone reading specifically glossed as Wu usage.",
         "sources": [
           {
             "work": "廣韻",
@@ -4920,6 +4939,11 @@
             "work": "集韻",
             "witness": "四庫全書本 卷八 效韻, 敎小韻",
             "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+          },
+          {
+            "work": "集韻",
+            "witness": "四庫全書本 卷三 爻韻, 虓小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
           }
         ],
         "canonical_integration": "incorporated"
@@ -4938,7 +4962,8 @@
           "kaew",
           "ḫaewH",
           "haewH",
-          "kaewH"
+          "kaewH",
+          "haew"
         ],
         "needs_investigation": false
       },
@@ -4993,6 +5018,19 @@
             "work": "集韻",
             "witness": "四庫全書本 卷八 效韻, 敎小韻",
             "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+          }
+        },
+        {
+          "id": "16-06-詨-haew",
+          "status": "approved",
+          "reading": "haew",
+          "english": "to call out (in Wu usage)",
+          "source_gloss_chinese": "吳人謂叫呼為詨",
+          "fanqie": "虛交切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本 卷三 爻韻, 虓小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
           }
         }
       ]
@@ -7296,7 +7334,7 @@
       "id": "16-06-挍-level-and-rising",
       "status": "approved",
       "scope": "add two displayed Middle Chinese readings",
-      "provenance": "集韻 巧韻 絞小韻 吉巧切. 康熙字典 手部六畫 cites 集韻 居肴切 for the level reading and cross-references the rising reading. Hill 2023 transcription.",
+      "provenance": "集韻 四庫全書本 爻韻 交小韻 居肴切 and 巧韻 絞小韻 吉巧切. Both glosses include 亂 and 憤意. Hill 2023 transcription.",
       "target": {
         "character": "挍",
         "source_anchor": {
@@ -7356,6 +7394,44 @@
       },
       "add_display_forms": [
         "kaewX"
+      ]
+    },
+    {
+      "id": "16-06-姣-attested-readings",
+      "status": "approved",
+      "scope": "verify and update displayed Middle Chinese readings",
+      "provenance": "廣韻 胡茅切 (匣 initial), 古巧切, and 集韻 後教切. The Mand2MC level form haew is retained in the source layer. Hill 2023 transcription.",
+      "target": {
+        "character": "姣",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8533"
+        }
+      },
+      "add_display_forms": [
+        "kaewX",
+        "ḫaewH"
+      ],
+      "replace_display_forms": {
+        "haew": "ḫaew"
+      }
+    },
+    {
+      "id": "16-06-茭-attested-readings",
+      "status": "approved",
+      "scope": "verify and update displayed Middle Chinese readings",
+      "provenance": "廣韻 巧韻 絞小韻 古巧切 gives 茭 as a spelling of 䕧. 集韻 巧韻 澩小韻 下巧切 and 效韻 㪣小韻 口教切 give 茭 in separate compounds. Hill 2023 transcription.",
+      "target": {
+        "character": "茭",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8548"
+        }
+      },
+      "add_display_forms": [
+        "kaewX",
+        "ḫaewX",
+        "khaewH"
       ]
     }
   ],
@@ -7512,12 +7588,12 @@
       },
       "reading": "kaew",
       "english": "disorder; resentment",
-      "source_gloss_chinese": "亂也一曰憤意也",
+      "source_gloss_chinese": "亂也一曰憤意",
       "fanqie": "居肴切",
       "source": {
-        "work": "康熙字典",
-        "witness": "文淵閣四庫全書本 手部六畫, citing 集韻",
-        "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0229冊.djvu/480"
+        "work": "集韻",
+        "witness": "四庫全書本 卷三 爻韻, 交小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
       }
     },
     {
@@ -7531,8 +7607,8 @@
         }
       },
       "reading": "kaewX",
-      "english": "disorder",
-      "source_gloss_chinese": "亂也",
+      "english": "disorder; resentment",
+      "source_gloss_chinese": "亂也一曰憤意",
       "fanqie": "吉巧切",
       "source": {
         "work": "集韻",
@@ -7939,11 +8015,131 @@
           "source_row_number": "8534"
         }
       }
+    },
+    {
+      "id": "16-06-姣-ḫaew",
+      "status": "approved",
+      "reading": "ḫaew",
+      "english": "licentious",
+      "source_gloss_chinese": "姣婬",
+      "fanqie": "胡茅切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷二 肴韻, 肴小韻",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html"
+      },
+      "target": {
+        "character": "姣",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8533"
+        }
+      }
+    },
+    {
+      "id": "16-06-姣-kaewX",
+      "status": "approved",
+      "reading": "kaewX",
+      "english": "beautiful or alluring",
+      "source_gloss_chinese": "姣媚",
+      "fanqie": "古巧切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷三 巧韻, 絞小韻",
+        "url": "https://zh.wikisource.org/wiki/原本廣韻_(四庫全書本)/卷3/2"
+      },
+      "target": {
+        "character": "姣",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8533"
+        }
+      }
+    },
+    {
+      "id": "16-06-姣-ḫaewH",
+      "status": "approved",
+      "reading": "ḫaewH",
+      "english": "licentious",
+      "source_gloss_chinese": "滛也",
+      "fanqie": "後教切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 卷八 效韻, 效小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+      },
+      "target": {
+        "character": "姣",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8533"
+        }
+      }
+    },
+    {
+      "id": "16-06-茭-kaewX",
+      "status": "approved",
+      "reading": "kaewX",
+      "english": "lotus root (a Jiangdong usage)",
+      "source_gloss_chinese": "䕧：郭云江東呼藕根亦作茭",
+      "fanqie": "古巧切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷三 巧韻, 絞小韻",
+        "url": "https://zh.wikisource.org/wiki/原本廣韻_(四庫全書本)/卷3/2"
+      },
+      "target": {
+        "character": "茭",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8548"
+        }
+      }
+    },
+    {
+      "id": "16-06-茭-ḫaewX",
+      "status": "approved",
+      "reading": "ḫaewX",
+      "english": "water caltrop rhizome (in 茭䒝)",
+      "source_gloss_chinese": "博雅䕧芰根也或作茭䒝",
+      "fanqie": "下巧切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 卷六 巧韻, 澩小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/巧第三十一"
+      },
+      "target": {
+        "character": "茭",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8548"
+        }
+      }
+    },
+    {
+      "id": "16-06-茭-khaewH",
+      "status": "approved",
+      "reading": "khaewH",
+      "english": "to deceive (in 茭媞)",
+      "source_gloss_chinese": "方言茭媞欺謾也",
+      "fanqie": "口教切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 卷八 效韻, 㪣小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+      },
+      "target": {
+        "character": "茭",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8548"
+        }
+      }
     }
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The early forms of 交 depict a person with crossed legs. The \\textit{Shuowen} records 䢒 with 辵 and phonetic 交 for ‘come together’. Duan Yucai takes 交 in this sense as a loan of the graph for crossed legs. The \\textit{Shuowen} gives 𪁉, with 鳥 on the left, for the bird name now written 鵁鶄. Both positions of 鳥 occur with 交 as phonetic.\\par The received form 較 contains 車 and 交. The bronze forms catalogued with 䡈 (16-07) contain 車 and 爻, with an additional 攴 in one bronze form. The \\textit{Shuowen} also analyses 䡈 with 爻 as phonetic. The \\textit{Guangyun} groups both graphs under 古岳切. It further gives 較 a departing-tone reading under 古孝切, glossed ‘unequal’ with a cross-reference to the reading of 角. The two entries index the received forms under their respective components and cross-reference the older graphic evidence. For 駮 with 交, see 17-15.\\par 歐佳 reads 挍 on the Cao Wei tomb tags from Xizhucun, Luoyang, as a verb for attaching ornament. The tags name materials that include pearls, making a single metalworking technique too narrow an explanation. The transmitted \\textit{Nan Qi shu} has 校飾 for ornamental fittings on carriages where the later \\textit{Tongdian} has 鉸飾. The Famen Temple inventory of 874 uses 裝鉸 for a reliquary case whose gilded silver edging survives. 歐佳 takes the metal radical in this use of 鉸 as a later differentiation of 校, converging with the existing graph for ‘scissors’.\\par The \\textit{Guangyun} glosses 傚 with 敎 and quotes the \\textit{Odes} with Mao's explanation ‘take as a model’. The Mao Gong ding has 效 in an injunction addressed to the king's appointee. Wang Guowei read the verb as ‘instruct’, while Yu Xingwu took it as ‘emulate’. Zhu Guofan argues for Wang's reading from parallel bronze injunctions and from 效 in the \\textit{Shangshu} chapter ‘Zi cai’, where a ruler acts upon his officials. The two senses occur within the same departing-tone group. Compare 教 in 16-07.\\par The \\textit{Shuowen} analyses 齩 ‘gnaw a bone’ as 齒 and phonetic 交. Duan Yucai observes that 咬, which the \\textit{Guangyun} uses for a bird call under 古肴切, also came to write this verb. The \\textit{Jiyun} groups both graphs under 五巧切 for that sense.",
+    "text": "The early forms of 交 depict a person with crossed legs. The \\textit{Shuowen} records 䢒 with 辵 and phonetic 交 for ‘come together’. Duan Yucai takes 交 in this sense as a loan of the graph for crossed legs. The \\textit{Shuowen} gives 𪁉, with 鳥 on the left, for the bird name now written 鵁鶄. Both positions of 鳥 occur with 交 as phonetic.\\par The received form 較 contains 車 and 交. The bronze forms catalogued with 䡈 (16-07) contain 車 and 爻, with an additional 攴 in one bronze form. The \\textit{Shuowen} also analyses 䡈 with 爻 as phonetic. The \\textit{Guangyun} groups both graphs under 古岳切. It further gives 較 a departing-tone reading under 古孝切, glossed ‘unequal’ with a cross-reference to the reading of 角. The two entries index the received forms under their respective components and cross-reference the older graphic evidence. For 駮 with 交, see 17-15.\\par 歐佳 reads 挍 on the Cao Wei tomb tags from Xizhucun, Luoyang, as a verb for attaching ornament. The tags name materials that include pearls, making a single metalworking technique too narrow an explanation. The transmitted \\textit{Nan Qi shu} has 校飾 for ornamental fittings on carriages where the later \\textit{Tongdian} has 鉸飾. The Famen Temple inventory of 874 uses 裝鉸 for a reliquary case whose gilded silver edging survives. 歐佳 takes the metal radical in this use of 鉸 as a later differentiation of 校, converging with the existing graph for ‘scissors’.\\par The \\textit{Guangyun} glosses 傚 with 敎 and quotes the \\textit{Odes} with Mao's explanation ‘take as a model’. The Mao Gong ding has 效 in an injunction addressed to the king's appointee. Wang Guowei read the verb as ‘instruct’, while Yu Xingwu took it as ‘emulate’. Zhu Guofan argues for Wang's reading from parallel bronze injunctions and from 效 in the \\textit{Shangshu} chapter ‘Zi cai’, where a ruler acts upon his officials. The two senses occur within the same departing-tone group. Compare 教 in 16-07.\\par The \\textit{Shuowen} analyses 齩 ‘gnaw a bone’ as 齒 and phonetic 交. Duan Yucai observes that 咬, which the \\textit{Guangyun} uses for a bird call under 古肴切, also came to write this verb. The \\textit{Jiyun} groups both graphs under 五巧切 for that sense.\\par The \\textit{Guangyun} places 姣 ‘licentious’ under 胡茅切 and 姣 ‘beautiful or alluring’ under 古巧切. The \\textit{Jiyun} also has ‘licentious’ under 後教切, and under 何交切 it cites the \\textit{Shuowen} gloss 好. The level and departing tones thus share one sense, while the level and rising tones share another.",
     "sources": [
       {
         "citation": "香港中文大學, 漢語多功能字庫, 較 and 䡈, bronze graphs and analysis.",
@@ -7988,6 +8184,22 @@
       {
         "citation": "集韻 四庫全書本 卷六 巧韻, 齩小韻 (五巧切).",
         "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/巧第三十一"
+      },
+      {
+        "citation": "廣韻 宋本 卷二 肴韻, 肴小韻 (胡茅切).",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html"
+      },
+      {
+        "citation": "廣韻 四庫全書本 卷三 巧韻, 絞小韻 (古巧切).",
+        "url": "https://zh.wikisource.org/wiki/原本廣韻_(四庫全書本)/卷3/2"
+      },
+      {
+        "citation": "集韻 四庫全書本 卷三 爻韻, 爻小韻 (何交切).",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+      },
+      {
+        "citation": "集韻 四庫全書本 卷八 效韻, 效小韻 (後教切).",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
       }
     ],
     "editorial_basis": "Preserve the received graphic indexing and distinguish it from the historical analysis of the carriage word. Attribute the interpretation of the tomb tags and the differentiation of 鉸 to 歐佳. Keep inscriptional usage separate from individual rhyme-book readings."

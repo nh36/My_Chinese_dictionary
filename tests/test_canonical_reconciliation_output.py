@@ -127,7 +127,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         graph = entry[start:entry.index('校\t', start)]
         self.assertIn('\\textsuperscript{man·}', graph)
         self.assertIn('\\textit{kaew} ‘disorder; resentment’', graph)
-        self.assertIn('\\textit{kaewX} ‘disorder’', graph)
+        self.assertIn('\\textit{kaewX} ‘disorder; resentment’', graph)
         self.assertIn('\\textit{kaewH} ‘to requite; to check or compare’', graph)
         self.assertIn('歐佳 reads 挍 on the Cao Wei tomb tags', entry)
 
@@ -159,6 +159,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textit{kaew} ‘to meet or come together’', entry[travel:bird])
         self.assertIn('\\textsuperscript{·av}', entry[bird:vessel])
         self.assertIn('\\textit{kaew} ‘bird called 鵁鶄’', entry[bird:vessel])
+        self.assertIn('\\textit{haew} ‘bird resembling a wild duck', entry[bird:vessel])
         self.assertIn('\\textsuperscript{cad·}', entry[vessel:carriage])
         self.assertIn('\\textit{kaew} ‘clay musical instrument', entry[vessel:carriage])
         self.assertIn('\\textit{kaewk} ‘name of a vessel or instrument’', entry[vessel:carriage])
@@ -186,6 +187,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textit{ḫaewH} ‘to shout’', speech)
         self.assertIn('\\textit{haewH} ‘to howl loudly’', speech)
         self.assertIn('\\textit{kaewH} ‘to call out’', speech)
+        self.assertIn('\\textit{haew} ‘to call out (in Wu usage)’', speech)
+
+    def test_jiao_jiaos_distinguish_initials_tones_and_glosses(self):
+        entry = self.entry('16-06')
+        woman = entry[entry.index('姣\t'):entry.index('咬\t')]
+        plant_start = entry.index('茭\t')
+        plant = entry[plant_start:entry.index('蛟\t', plant_start)]
+        self.assertNotIn('\\textit{haew}', woman)
+        self.assertIn('\\textit{ḫaew} ‘licentious’', woman)
+        self.assertIn('\\textit{kaewX} ‘beautiful or alluring’', woman)
+        self.assertIn('\\textit{ḫaewH} ‘licentious’', woman)
+        self.assertIn('\\textit{kaewX} ‘lotus root (a Jiangdong usage)’', plant)
+        self.assertIn('\\textit{ḫaewX} ‘water caltrop rhizome (in 茭䒝)’', plant)
+        self.assertIn('\\textit{khaewH} ‘to deceive (in 茭媞)’', plant)
 
     def test_xiao_under_yao_has_its_own_reading(self):
         entry = self.entry('16-07')
