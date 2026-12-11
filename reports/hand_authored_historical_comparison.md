@@ -5,3 +5,17 @@ The earliest `main.tex` in this repository is commit `94c2b4c62`. Its 126 extrac
 Two Chinese characters counted in the old blocks are absent from the corresponding current blocks. In the 古 block 辛 was a semantic label; its replacement `acr` is the established Latin semantic-component notation, and 辛 remains in the semantic-component list. Likewise 臤 in the 豆 block became the semantic label `firm`, with 臤 retained in that list. These changes do not demonstrate loss of the two characters as dictionary members.
 
 The canonical source-preservation audit separately tracks the disposition of the 126 current blocks, including the blocks with repeated GSC identifiers. Neither the source-block audit nor this comparison establishes that each reading is still associated with the same graph, that every semantic or phonological judgment is unchanged, or that earlier generated material is complete. Those questions require comparison of individual entries and historical generated editions; this result must not be used as evidence that the retrospective editorial audit is complete.
+
+## Graph and reading comparison across editions
+
+Run the comparison against the historical editions and proposal snapshots at the campaign handover. The output retains source blob and line locators, raw lines, reading lists, and the parsed hierarchy for investigations of individual cases.
+
+```sh
+python3 scripts/audit_retrospective_editions.py --history fe412a7d --out /tmp/retrospective-editions.json
+```
+
+The comparison through the revision of 瞳, 曈 and 潼 covered 401 distinct tracked TeX blobs across the three historical generated edition paths. It recovered 912 graph occurrences from the earliest hand-authored source. All 912 matched the canonical series, graph expression and reading set. Of those, 864 also matched on the parsed display fields and 48 had display differences to review. The parser recognized 6,626 occurrences across 921 canonical series. It reports unassigned readings and other unparsed lines separately.
+
+The generated editions yielded 16,636 distinct parsed surface variants, including 69 identified by the imported-additions markers. Of those 69, 55 matched the canonical series, graph expression and readings, three matched the series and graph but had different readings, three had the same expression elsewhere, and eight had no parsed match. The structured proposal snapshots together yielded 6,477 unique series, graph and reading-set combinations. In the archived curation directory, 5,616 matched the present reading set, five partially matched, and one differed. For the other 855, the comparison found no parsed canonical readings under the same series and graph. The integrated snapshot contains a subset of those keys.
+
+The match categories locate evidence for review. A missed parse, changed graph expression or changed grouping can account for a missing match. A match can still conceal a scholarly problem with the inherited analysis. Individual editorial dispositions belong in the curation and campaign ledger.
