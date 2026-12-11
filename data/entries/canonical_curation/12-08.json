@@ -5575,6 +5575,38 @@
       "add_display_forms": [
         "ḍiəwṅH"
       ]
+    },
+    {
+      "id": "12-08-瞳-duwṅ-reading",
+      "status": "approved",
+      "scope": "add one displayed Middle Chinese reading",
+      "provenance": "廣韻 四庫全書本 卷一，東韻 level tone 徒紅切, under 同. Baxter duwng; Hill 2023 transcription.",
+      "target": {
+        "character": "瞳",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8750"
+        }
+      },
+      "add_display_forms": [
+        "duwṅ"
+      ]
+    },
+    {
+      "id": "12-08-踵-ṭhiəwṅH-reading",
+      "status": "approved",
+      "scope": "add one displayed Middle Chinese reading",
+      "provenance": "廣韻 四庫全書本 卷四，用韻 departing tone 丑用切. Baxter trhjowngH; Hill 2023 transcription.",
+      "target": {
+        "character": "踵",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8739"
+        }
+      },
+      "add_display_forms": [
+        "ṭhiəwṅH"
+      ]
     }
   ],
   "canonical_reading_glosses": [
@@ -5640,11 +5672,111 @@
         "url": "https://www.cuhk.edu.hk/ics/clrc/crcl_8/wong.pdf"
       },
       "editorial_note": "A reading-specific lexical sense; neither exhaustive nor a semantic-component label."
+    },
+    {
+      "id": "12-08-瞳-duwṅ",
+      "status": "approved",
+      "target": {
+        "character": "瞳",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8750"
+        }
+      },
+      "reading": "duwṅ",
+      "english": "pupil of the eye",
+      "source_gloss_chinese": "目瞳",
+      "fanqie": "徒紅切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷1, 東韻, level tone, under 同",
+        "url": "https://zh.wikisource.org/wiki/廣韻_(四庫全書本)/卷1"
+      }
+    },
+    {
+      "id": "12-08-穜-duwṅ",
+      "status": "approved",
+      "target": {
+        "character": "穜",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8751"
+        }
+      },
+      "reading": "duwṅ",
+      "english": "early-sown, late-ripening grain",
+      "source_gloss_chinese": "先種後熟謂之穜",
+      "fanqie": "徒紅切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷1, 東韻, level tone, under 同",
+        "url": "https://zh.wikisource.org/wiki/廣韻_(四庫全書本)/卷1"
+      }
+    },
+    {
+      "id": "12-08-穜-ḍiəwṅ",
+      "status": "approved",
+      "target": {
+        "character": "穜",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8751"
+        }
+      },
+      "reading": "ḍiəwṅ",
+      "english": "early-sown, late-ripening grain",
+      "source_gloss_chinese": "先種後熟曰穜",
+      "fanqie": "直容切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷1, 鍾韻, level tone, under 重",
+        "url": "https://zh.wikisource.org/wiki/廣韻_(四庫全書本)/卷1"
+      }
+    },
+    {
+      "id": "12-08-踵-ṭhiəwṅH",
+      "status": "approved",
+      "target": {
+        "character": "踵",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8739"
+        }
+      },
+      "reading": "ṭhiəwṅH",
+      "english": "walk unsteadily, in 躘踵",
+      "source_gloss_chinese": "躘踵行不正也",
+      "fanqie": "丑用切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷4, 用韻, departing tone, head 踵",
+        "url": "https://zh.wikisource.org/wiki/廣韻_(四庫全書本)/卷4"
+      }
+    },
+    {
+      "id": "12-08-種-ciəwṅH",
+      "status": "approved",
+      "target": {
+        "character": "種",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8734"
+        }
+      },
+      "reading": "ciəwṅH",
+      "english": "sow; plant",
+      "source_gloss_chinese": "種植",
+      "fanqie": "之用切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷4, 用韻, departing tone, head 種",
+        "url": "https://zh.wikisource.org/wiki/廣韻_(四庫全書本)/卷4"
+      }
     }
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The \\textit{Guangyun} distinguishes a level-tone reading of 重, glossed ‘repeat’, a rising-tone reading, glossed ‘thick’, and a departing-tone reading, glossed ‘do again’. \\textcite[29--31]{Huang1990Zhong} discusses their distribution and meanings in early texts. These lexical distinctions do not by themselves establish separate phonetic values for the graphic element.",
+    "text": "The \\textit{Guangyun} distinguishes a level-tone reading of 重, glossed ‘repeat’, a rising-tone reading, glossed ‘thick’, and a departing-tone reading, glossed ‘do again’. \\textcite[29--31]{Huang1990Zhong} discusses their distribution and meanings in early texts. These lexical distinctions do not by themselves establish separate phonetic values for the graphic element. Under 童, the \\textit{Guangyun} gives 穜 the same agricultural sense under both 徒紅切 and 直容切. The two readings illustrate alternation across the 東 and 鍾 rhymes without a corresponding distinction in the transmitted glosses. In the departures, 踵 丑用切 is glossed through 躘踵, describing an irregular gait.",
     "sources": [
       {
         "work": "廣韻",
@@ -5661,6 +5793,24 @@
         "publication": "中國語文通訊 8",
         "pages": "29–31",
         "url": "https://www.cuhk.edu.hk/ics/clrc/crcl_8/wong.pdf"
+      },
+      {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷一",
+        "entries": [
+          "徒紅切",
+          "直容切"
+        ],
+        "url": "https://zh.wikisource.org/wiki/廣韻_(四庫全書本)/卷1"
+      },
+      {
+        "work": "廣韻",
+        "witness": "四庫全書本 卷四",
+        "entries": [
+          "丑用切",
+          "之用切"
+        ],
+        "url": "https://zh.wikisource.org/wiki/廣韻_(四庫全書本)/卷4"
       }
     ],
     "editorial_basis": "Traditional reading-specific glosses and an independent study of their distribution; the phonetic value is not inferred solely from lexical senses."

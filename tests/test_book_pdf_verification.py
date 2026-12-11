@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
+import subprocess
 import unittest
 from pathlib import Path
 
@@ -113,6 +115,18 @@ class BookPdfVerificationTests(unittest.TestCase):
                 f"{self.payload.get('section_01_missing_from_pdf_extraction')}"
             ),
         )
+
+    def test_long_gu_commentary_is_visible_before_following_entry(self) -> None:
+        pdftotext = shutil.which("pdftotext")
+        if pdftotext is None:
+            self.skipTest("pdftotext is required to verify visible commentary.")
+        text = subprocess.check_output(
+            [pdftotext, "-raw", str(ROOT / "build/book.pdf"), "-"],
+            encoding="utf-8",
+        )
+        entry = re.search(r"(?m)^01-01\s+(.*?)^01-02\b", text, re.DOTALL)
+        self.assertIsNotNone(entry)
+        self.assertRegex(entry.group(1), r"salt-\s*pond\s+sense\s+of\s+盬")
 
     def test_book_tex_contains_introduction_and_dictionary_once(self) -> None:
         if not self.book_tex:

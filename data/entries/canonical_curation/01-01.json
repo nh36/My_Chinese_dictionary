@@ -936,7 +936,23 @@
           "kuX"
         ],
         "needs_investigation": false
-      }
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-詁-kuX",
+          "status": "approved",
+          "reading": "kuX",
+          "english": "explain words",
+          "source_gloss_chinese": "詁訓",
+          "fanqie": "公戶切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "四部叢刊本 卷3",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三"
+          },
+          "editorial_note": "上聲 姥韻, 古小韻"
+        }
+      ]
     },
     {
       "character": "估",
@@ -976,7 +992,23 @@
           "kuX"
         ],
         "needs_investigation": false
-      }
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-估-kuX",
+          "status": "approved",
+          "reading": "kuX",
+          "english": "market tax",
+          "source_gloss_chinese": "市稅",
+          "fanqie": "公戶切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "四部叢刊本 卷3",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三"
+          },
+          "editorial_note": "上聲 姥韻, 古小韻"
+        }
+      ]
     },
     {
       "character": "牯",
@@ -1016,7 +1048,23 @@
           "kuX"
         ],
         "needs_investigation": false
-      }
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-牯-kuX",
+          "status": "approved",
+          "reading": "kuX",
+          "english": "ox",
+          "source_gloss_chinese": "牯牛",
+          "fanqie": "公戶切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "四部叢刊本 卷3",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三"
+          },
+          "editorial_note": "上聲 姥韻, 古小韻"
+        }
+      ]
     },
     {
       "character": "鈷",
@@ -1056,7 +1104,23 @@
           "kuX"
         ],
         "needs_investigation": false
-      }
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-鈷-kuX",
+          "status": "approved",
+          "reading": "kuX",
+          "english": "pot (in 鈷䥈)",
+          "source_gloss_chinese": "鈷䥈",
+          "fanqie": "公戶切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "四部叢刊本 卷3",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三"
+          },
+          "editorial_note": "上聲 姥韻, 古小韻"
+        }
+      ]
     },
     {
       "character": "鴣",
@@ -1299,6 +1363,121 @@
         ],
         "needs_investigation": false
       }
+    },
+    {
+      "character": "㼋",
+      "in_tex": false,
+      "render_latex": "㼋\n{\\large{ka{\\textsuperscript{·cucur}}}},\n\\textit{ku};",
+      "editorial_decision": {
+        "id": "gsc-01-01-㼋",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 古 on the left and 瓜 on the right. The 古胡 reading and the gloss ‘gourd’ support its analysis with 古 as phonetic. The separately transmitted 人渚 reading and gloss are discussed in the series commentary.",
+        "sources": [
+          "大宋重修廣韻, 四部叢刊本, 卷一, 上平聲, 模韻, 孤小韻, 古胡切, 㼋 𤓰也, https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第一",
+          "大廣益會玉篇, 四部叢刊本, 卷十四, 瓜部, 㼋 古胡切𤓰也, https://wk.100ke.info/zh/大廣益會玉篇_(四部叢刊本)/卷第十四"
+        ],
+        "canonical_integration": "incorporated"
+      },
+      "semantic_assignment": {
+        "abbreviation": "cucur",
+        "position": "suffix-dot",
+        "semantic_component": "瓜",
+        "source": "Received graph, Yupian section, and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{ka{\\textsuperscript{·cucur}}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun, 孤小韻 古胡切",
+        "display_forms": [
+          "ku"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-㼋-ku",
+          "status": "approved",
+          "reading": "ku",
+          "english": "gourd",
+          "source_gloss_chinese": "𤓰也",
+          "fanqie": "古胡切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "四部叢刊本 卷1",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第一"
+          },
+          "editorial_note": "上平聲 模韻, 孤小韻"
+        }
+      ]
+    },
+    {
+      "character": "㕆",
+      "in_tex": false,
+      "render_latex": "㕆\n{\\large{\\textsuperscript{caut·}ka}},\n\\textit{ḫuX};\n\\textit{tuX};",
+      "editorial_decision": {
+        "id": "gsc-01-01-㕆",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Shuowen identifies 古 as the phonetic within 厂. The Song-format Guangyun records two readings for the same gloss, under 戶 and 覩 respectively.",
+        "sources": [
+          {
+            "title": "說文解字, 卷九, 厂部",
+            "url": "https://www.shuowen.org/2?bushou=%E5%8E%82",
+            "evidence": "从厂古聲"
+          },
+          {
+            "title": "大宋重修廣韻, 四部叢刊本, 卷三",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三",
+            "evidence": "上聲 姥韻, 㕆 appears in both 戶小韻 侯古切 and 覩小韻 當古切. Both placements have 美石."
+          }
+        ],
+        "canonical_integration": "incorporated"
+      },
+      "semantic_assignment": {
+        "abbreviation": "caut",
+        "position": "prefix-dot",
+        "semantic_component": "厂",
+        "source": "Shuowen 厂部 and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{caut·}ka}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun, 戶小韻 侯古切 and 覩小韻 當古切",
+        "display_forms": [
+          "ḫuX",
+          "tuX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-㕆-ḫuX",
+          "status": "approved",
+          "reading": "ḫuX",
+          "english": "fine stone",
+          "source_gloss_chinese": "美石",
+          "fanqie": "侯古切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "四部叢刊本 卷3",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三"
+          },
+          "editorial_note": "上聲 姥韻, 戶小韻. The entry also gives 丁古切."
+        },
+        {
+          "id": "01-01-㕆-tuX",
+          "status": "approved",
+          "reading": "tuX",
+          "english": "fine stone",
+          "source_gloss_chinese": "美石",
+          "fanqie": "當古切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "四部叢刊本 卷3",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三"
+          },
+          "editorial_note": "上聲 姥韻, 覩小韻. The entry also refers to the pronunciation of 怙."
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -4649,7 +4828,7 @@
   },
   "published_series_commentary": {
     "status": "published",
-    "text": "The traditional graphic analyses distinguish 古 as the phonetic of 鴣 and 㽽 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \\textit{Shuowen}). The \\textit{Guangyun} lists 㽽 separately from 痼 under 古暮切; their transmitted glosses differ. These graphic subdivisions do not by themselves establish distinct Old Chinese rhymes. The transmitted analysis also treats 固 as the phonetic of 涸, but its entering-tone reading ḫak differs from the open-syllable readings of 固 and 棝; Ting cites 古, 固 and 涸 among phonetic contacts supporting his hypothesis of Old Chinese voiced finals; the interpretation of such contacts remains disputed \\parencite[1--2]{Ting2014VoicedFinals}.",
+    "text": "The traditional graphic analyses distinguish 古 as the phonetic of 鴣 and 㽽 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \\textit{Shuowen}). The \\textit{Guangyun} lists 㽽 separately from 痼 under 古暮切; their transmitted glosses differ. For 㼋, the placement of 古 to the left of 瓜 agrees with the gourd sense at 古胡切 in the \\textit{Yupian} and the \\textit{Guangyun}. The latter also transmits 㼋 under 人渚切 immediately after 茹, with ‘dried greens’, a gloss also given for 茹. Whether this second reading belongs to 㼋 remains uncertain. These graphic subdivisions do not by themselves establish distinct Old Chinese rhymes. The transmitted analysis also treats 固 as the phonetic of 涸, but its entering-tone reading ḫak differs from the open-syllable readings of 固 and 棝; Ting cites 古, 固 and 涸 among phonetic contacts supporting his hypothesis of Old Chinese voiced finals; the interpretation of such contacts remains disputed \\parencite[1--2]{Ting2014VoicedFinals}. The \\textit{Guangyun} distinguishes three readings of 酤: \\textit{ku} (古胡切) ‘trade in wine’, \\textit{ḫuX} (侯古切) ‘wine brewed overnight’, and \\textit{kuH} (古暮切) ‘sell’, also written 沽. The latter graph has a separate hydronym reading \\textit{ku} (古胡切) and occurs in 屠沽 with \\textit{kuX} (公戶切). The salt-pond sense of 盬 is recorded at both 古胡切 and 公戶切.",
     "sources": [
       {
         "work": "說文解字",
@@ -4681,8 +4860,28 @@
         "url": "https://ytenx.org/kyonh/sieux/3584/"
       },
       {
+        "work": "大宋重修廣韻, 四部叢刊本",
+        "location": "卷三, 上聲, 語韻, 汝小韻, 人渚切, 茹 and 㼋",
+        "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三"
+      },
+      {
         "citation": "丁邦新. 2014. 上古陰聲字濁輔音韻尾存在的證據及其消失的年代. 政大中文學報 21: 1–10, esp. 1–2.",
         "url": "https://bdcl.nccu.edu.tw/uploads/chapter_file/file/649abcdf367376274f2e3a6d/1%E4%B8%8A%E5%8F%A4%E9%99%B0%E8%81%B2%E5%AD%97%E6%BF%81%E8%BC%94%E9%9F%B3%E9%9F%BB%E5%B0%BE%E5%AD%98%E5%9C%A8%E7%9A%84%E8%AD%89%E6%93%9A%E5%8F%8A%E5%85%B6%E6%B6%88%E5%A4%B1%E7%9A%84%E5%B9%B4%E4%BB%A3.pdf"
+      },
+      {
+        "work": "大宋重修廣韻, 四部叢刊本",
+        "location": "卷一, 上平聲, 模韻, 孤小韻, 古胡切, 酤 沽 盬",
+        "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第一"
+      },
+      {
+        "work": "大宋重修廣韻, 四部叢刊本",
+        "location": "卷三, 上聲, 姥韻, 古小韻 公戶切 and 戶小韻 侯古切, 沽 盬 酤",
+        "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三"
+      },
+      {
+        "work": "大宋重修廣韻, 四部叢刊本",
+        "location": "卷四, 去聲, 暮韻, 顧小韻, 古暮切, 酤 沽",
+        "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第四"
       }
     ],
     "editorial_basis": "Traditional graphic analyses; placement under the existing secondary phonetic nodes."

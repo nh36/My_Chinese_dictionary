@@ -1,53 +1,41 @@
 # Scholarly campaign checkpoint
 
-The working series queue is `data/editorial/series_scholarly_review.csv`. Its
-initial population is the 1,305 identifiers in
-`data/derived/source_to_pipeline_coverage.csv`, compared with the 925 active
-records in `data/entries/integrated_series_manifest.json`. These are inventory
-counts, not counts of series that have received scholarly review. In
-particular, the 380 identifiers outside the active plan include entries whose
-disposition still needs investigation; they are not automatically missing or
-eligible for inclusion. Cross-reference-only records are marked separately.
+Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
+It covers 1,305 historical series identifiers. Of those, 925 are in the
+canonical document plan and 380 need a review of their disposition.
+Cross-reference-only identifiers have their own flag. The 126 hand-authored
+blocks have a separate technical preservation audit.
 
-The historical-source flags reproduce the existing coverage inventory and must
-be checked against the relevant original artifacts during review. The queue is
-not yet an exhaustive inventory of subordinate nodes, individual historical
-proposals, material outside Schuessler, or Xiao's evidence. Each of those
-populations still needs to be reconciled. The 126 extracted hand-authored
-blocks have a separate preservation audit; their technical preservation does
-not establish that their scholarly relationships have been reviewed.
+The ledger tracks retrospective review, series reconciliation, historical
+proposals, readings and glosses, commentary, Xiao's workbook and manuscript
+reviews, and publication or attribution status. `not_assessed` means the
+ledger makes no completion claim. Series totals count identifiers. Count
+individual historical proposals, subordinate phonetics, and private-source
+decisions separately as their inventories are verified.
 
-`not_assessed` means that no completion claim has yet been recorded in this
-queue, not that no prior work has taken place. `in_progress` marks partial
-investigations, including previously incorporated work on 古, 重 and 教. Mark a
-unit complete only after assessing the applicable evidence, implementing or
-recording reasoned dispositions, and checking the canonical rendering. Use
-separate decisions for retrospective preservation, series organization,
-readings, commentary and the private source; do not treat a rendering or a
-machine-generated report as completed philological review.
+## Series under review
 
-The present batch corrects the Guangyun provenance of 教 古肴切 to 肴韻
-(效攝) and associates the glosses ‘imitate’ and ‘teach; instruct’ with the
-level and departing readings respectively. The transmitted departing-tone
-explanation also connects teaching and imitation; these are not claimed to be
-mutually exclusive senses. Both the underlying reading decisions and their
-published evidence are in `data/entries/canonical_curation/16-07.json`.
+- **01-01 古.** Added 㼋 under 古 with 古胡切 and a gourd gloss, and 㕆
+  with both transmitted readings. The status of 人渚切 for 㼋 requires
+  verification against the published textual criticism. Review the early
+  witnesses and continue checking the individual proposed members of the
+  subordinate series.
+- **16-07 爻.** The previous batch added 淆 and the graphic variant 餚
+  beneath 肴. The current batch adds 崤 there with both transmitted readings
+  and glosses the carriage fitting 䡈. The commentary records the case for
+  retaining the current placement of 駁 and cross-references 較. Seven
+  historically generated proposals have been matched to entries retained
+  in the book. Further work should compare the analyses of 較 in 16-06 and
+  駁 in 17-15 and reconcile the related series.
+- **12-08 重.** Checked the readings and glosses of 瞳, 踵, 穜 and 種.
+  The received 瞳 reading in 通 and its relationship to the 徒紅切 reading
+  remain to be checked across witnesses. Continue through 童 and the
+  subordinate phonetics and compare the historical editions.
 
-Subsequent work added a sourced discussion of early 教 forms and the
-phonetic interpretation of 爻, and placed 淆 under 肴 with its independently
-attested 胡茅切 reading. The 古 entry now includes 㱠 with the 苦胡切
-reading and records 丁邦新's proposed explanation of the 古、固、涸
-phonetic contact. These additions do not constitute a complete review of
-either series. The individual evidence and editorial decisions are stored
-with the relevant canonical curation records.
-
-Next, continue reviewing 16-07 and 01-01 as series, including historical
-source blocks, the graphic history of their members, and independent reading
-evidence. The graphic assignment of 㼋 requires further evidence before
-any addition.
-Continue with other series in the queue, reconciling historical proposals and
-the active book. Record private Xiao evidence and substantive unpublished
-findings only in the designated private workspace; the public queue may record
-work status but must not disclose private findings. The corpus-wide
-retrospective audit, source reconciliation, and commentary programme remain
-open.
+The curation records carry the published evidence for the incorporated
+decisions. Use the private workbook and manuscript dossiers for continuing
+review. Store substantive private evidence and publication decisions in the
+private workspace. Continue the retrospective audit at the graph-reading
+and hierarchy level, starting with the historical differences in the three
+series above. Mark a case resolved once the applicable evidence and its
+canonical disposition have been checked.

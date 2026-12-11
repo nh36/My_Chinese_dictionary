@@ -56,6 +56,22 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textsuperscript{mal·}ka', graph.split(';', 1)[0])
         self.assertIn('\\textit{khu}', graph.split(';', 1)[0])
 
+    def test_gourd_graph_has_its_own_reading_and_gloss(self):
+        entry = self.entry('01-01')
+        start = entry.index('\n㼋\n')
+        graph = entry[start:entry.index(';', start)]
+        self.assertIn('\\textsuperscript{·cucur}', graph)
+        self.assertIn('\\textit{ku} ‘gourd’', graph)
+        self.assertIn('㼋 under 人渚切 immediately after 茹', entry)
+
+    def test_fine_stone_graph_preserves_both_transmitted_readings(self):
+        entry = self.entry('01-01')
+        self.assertIn(
+            '\n㕆\n{\\large{\\textsuperscript{caut·}ka}},\n'
+            '\\textit{ḫuX} ‘fine stone’;\n\\textit{tuX} ‘fine stone’;',
+            entry,
+        )
+
     def test_jiao_glosses_follow_their_readings(self):
         entry = self.entry('16-07')
         start = entry.index('教\t')
@@ -86,6 +102,34 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textsuperscript{ed·}', variant_entry)
         self.assertIn('\\textit{ḫaew}', variant_entry)
         self.assertIn('殽 with 肴 as phonetic', entry)
+
+    def test_yao_readings_and_carriage_fitting_gloss(self):
+        entry = self.entry('16-07')
+        parent = entry.index('{肴}')
+        mountain = entry.index('\n崤\n', parent)
+        group_end = entry.index('\\end{itemize}', parent)
+        self.assertLess(mountain, group_end)
+        graph = entry[mountain:group_end]
+        self.assertIn('\\textsuperscript{mon·}', graph)
+        self.assertIn('\\textit{ḫaew} ‘Xiao, a mountain in Hongnong’', graph)
+        self.assertIn('\\textit{ḫaw} ‘Xiao, a mountain in Hongnong’', graph)
+        carriage = entry.index('䡈\t')
+        graph = entry[carriage:entry.index(';', carriage)]
+        self.assertIn('\\textit{kaewk} ‘curved fitting on a carriage side rail’', graph)
+
+    def test_zhong_readings_stay_with_their_graphs(self):
+        entry = self.entry('12-08')
+        for character, next_character, readings in (
+            ('踵', '鍾', ('ciəwṅX', 'ṭhiəwṅH')),
+            ('瞳', '穜', ('thuwṅ', 'duwṅ')),
+            ('穜', '𣦟', ('ḍiəwṅ', 'duwṅ')),
+        ):
+            start = entry.index('\n' + character + '\t')
+            end = entry.index('\n' + next_character + '\t', start)
+            for reading in readings:
+                self.assertIn('\\textit{' + reading + '}', entry[start:end])
+        self.assertIn('\\textit{duwṅ} ‘pupil of the eye’', entry)
+        self.assertIn('\\textit{ṭhiəwṅH} ‘walk unsteadily, in 躘踵’', entry)
 
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:

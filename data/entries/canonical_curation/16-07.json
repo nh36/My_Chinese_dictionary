@@ -816,6 +816,74 @@
       }
     },
     {
+      "character": "崤",
+      "in_tex": false,
+      "semantic_assignment": {
+        "abbreviation": "mon",
+        "position": "prefix-dot",
+        "semantic_component": "山",
+        "source": "Received structure 山 + 肴. The Ministry of Education classifies 崤 under 山."
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{mon·}k\\textoverset{a}{a}w₈}},",
+      "render_latex": "崤\n{\\large{\\textsuperscript{mon·}k\\textoverset{a}{a}w₈}},\n\\textit{ḫaew};\n\\textit{ḫaw};",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun, lower-level tone, 肴 rhyme 胡茅切 and 豪 rhyme 胡刀切",
+        "display_forms": [
+          "ḫaew",
+          "ḫaw"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "肴",
+        "parent_kind": "candidate",
+        "source": "independently-verified-graphic-analysis",
+        "phonetic_hint": "肴"
+      },
+      "reading_glosses": [
+        {
+          "id": "16-07-崤-ḫaew",
+          "status": "approved",
+          "reading": "ḫaew",
+          "english": "Xiao, a mountain in Hongnong",
+          "source_gloss_chinese": "崤函",
+          "fanqie": "胡茅切",
+          "source": {
+            "work": "重修廣韻",
+            "witness": "四庫全書本 卷二",
+            "url": "https://zh.wikisource.org/zh-hant/重修廣韻_(四庫全書本)/卷2/1"
+          },
+          "editorial_note": "下平聲 肴韻, 肴小韻. The same place name has a second level-tone reading in the 豪 rhyme."
+        },
+        {
+          "id": "16-07-崤-ḫaw",
+          "status": "approved",
+          "reading": "ḫaw",
+          "english": "Xiao, a mountain in Hongnong",
+          "source_gloss_chinese": "山名在弘農又胡交切",
+          "fanqie": "胡刀切",
+          "source": {
+            "work": "廣韻",
+            "witness": "四部叢刊本 卷二 page 31",
+            "url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0082-陳彭年-廣韻-5-2.djvu/31"
+          },
+          "editorial_note": "下平聲 豪韻, 豪小韻. 胡交切 in the gloss refers to the same Middle Chinese category as 胡茅切."
+        }
+      ],
+      "editorial_decision": {
+        "id": "gsc-16-07-崤",
+        "status": "independently-verified-and-incorporated",
+        "justification": "Both Guangyun entries identify the same mountain name in Hongnong. The 肴 small rhyme explicitly gives the name 崤函. The received graph has 山 beside 肴, which identifies the subordinate phonetic.",
+        "sources": [
+          "廣韻, 下平聲, 肴韻, 肴小韻, 胡茅切, 重修廣韻 四庫全書本, https://zh.wikisource.org/zh-hant/重修廣韻_(四庫全書本)/卷2/1",
+          "廣韻, 下平聲, 豪韻, 豪小韻, 胡刀切, 四部叢刊本, https://zh.wikisource.org/wiki/Page:Sibu_Congkan0082-陳彭年-廣韻-5-2.djvu/31",
+          "教育部異體字字典, 崤, https://dict.variants.moe.edu.tw/dictView.jsp?ID=57092&la=0"
+        ]
+      }
+    },
+    {
       "character": "𢼂",
       "in_tex": false,
       "mand2mc_count": 1,
@@ -2018,11 +2086,32 @@
         "url": "https://ctext.org/text.pl?if=gb&node=309299"
       },
       "editorial_note": "去聲 效韻, 敎小韻. The entry also states 敎之爲言傚也, explicitly connecting teaching with imitation; the senses may overlap."
+    },
+    {
+      "id": "16-07-䡈-kaewk",
+      "status": "approved",
+      "target": {
+        "character": "䡈",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8566"
+        }
+      },
+      "reading": "kaewk",
+      "english": "curved fitting on a carriage side rail",
+      "source_gloss_chinese": "說文曰車𮪍上曲銅也",
+      "fanqie": "古岳切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四部叢刊本 卷五 page 23",
+        "url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0085-陳彭年-廣韻-5-5.djvu/23"
+      },
+      "editorial_note": "入聲 覺韻, 覺小韻. In his Shuowen commentary, Duan Yucai reads 車輢上曲鉤也 based on Li Shan’s quotations. The gloss covers the curved fitting while leaving its material unspecified."
     }
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "Early forms of 教 contain 爻 and 攴, sometimes with 子. Following 李孝定, \\textcite[203--204]{Jin2005ChineseCharacters} interprets 爻 as the phonetic; the resemblance of the received form to 孝 does not by itself establish 孝 as the phonetic. The \\textit{Guangyun} glosses the level-tone reading 敎 ‘imitate’ and relates the departing-tone reading ‘teach’ to imitation: the senses overlap rather than forming an absolute opposition. The \\textit{Shuowen} analyses 肴 with 爻 as phonetic, and 殽 with 肴 as phonetic; the latter thus preserves a more specific graphic relationship within the series.",
+    "text": "Early forms of 教 contain 爻 and 攴, sometimes with 子. Following 李孝定, \\textcite[203--204]{Jin2005ChineseCharacters} identifies 爻 as the phonetic on the evidence of those forms. The \\textit{Guangyun} glosses level-tone 敎 ‘imitate’ and connects departing-tone 敎 ‘teach’ to imitation. It records 𢼂 as an old form of 敎 under 古孝切. The \\textit{Shuowen} records the corresponding old form as 𤕝. The \\textit{Shuowen} analyses 肴 with 爻 as phonetic and 殽 with 肴 as phonetic. The received forms 淆, 餚 and 崤 likewise contain 肴. Both level-tone readings of 崤 refer to the mountain in Hongnong, although the \\textit{Guangyun} places them in different rhymes (肴 and 豪). The same dictionary lists 䡈 and 較 (16-06) together under 古岳切. Duan Yucai interprets 䡈 as a curved hook on the side of a carriage, emending the transmitted 銅 to 鉤 on the evidence of Li Shan’s quotations. Xu Xuan and his colleagues questioned the \\textit{Shuowen}’s identification of 爻 as phonetic in 駁 (17-15). Wang Jingsong (2024, abstract) distinguishes the early velar or laryngeal forms from a separate labial graph for mottling, which also served as a phonetic in Chu writing.",
     "sources": [
       {
         "citation": "金真姬. 2005. 常用漢字二百字探源. 國立臺灣師範大學碩士論文, 203–204, §149 教.",
@@ -2033,14 +2122,34 @@
         "url": "https://ctext.org/text.pl?if=gb&node=294760"
       },
       {
+        "citation": "廣韻, 效韻, 敎小韻, 𢼂: 古文. 四部叢刊初編.",
+        "url": "https://ctext.org/text.pl?if=gb&node=309299"
+      },
+      {
+        "citation": "說文解字, 敎部, 𤕝. 中文大學漢語多功能字庫 transcribes the form as 𤕝 (𢼂).",
+        "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%95%99"
+      },
+      {
         "citation": "說文解字, 肉部, 肴: 啖也，从肉爻聲.",
         "url": "https://ctext.org/dictionary.pl?char=%E8%82%B4&if=gb"
       },
       {
         "citation": "說文解字, 殳部, 殽: 相雜錯也，从殳肴聲.",
         "url": "https://ctext.org/shuo-wen-jie-zi/shu-bu/zh"
+      },
+      {
+        "citation": "段玉裁, 說文解字注, 車部, 䡈.",
+        "url": "https://ctext.org/wiki.pl?chapter=791329&if=gb"
+      },
+      {
+        "citation": "說文解字, 馬部, 駁, with Xu Xuan’s note.",
+        "url": "https://www.shuowen.org/view/6130"
+      },
+      {
+        "citation": "王精松. 2024. 說「爻」. 北京大學中國古文獻研究中心集刊 28. Published abstract consulted.",
+        "url": "https://www.sohu.com/a/789585479_121124384"
       }
     ],
-    "editorial_basis": "The phonetic identification is attributed to the published graphic analysis; early component shapes alone do not prove phonetic function. The two Guangyun senses are reading-specific and overlap."
+    "editorial_basis": "The commentary distinguishes received graphic containment, analyses in the Shuowen, a Qing textual emendation and a modern argument about early graphic origins. Series numbering follows the existing dictionary."
   }
 }

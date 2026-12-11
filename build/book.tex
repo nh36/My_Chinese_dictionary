@@ -173,7 +173,12 @@
   \ifdim\pagetotal>\topskip
     \vspace{\pilotentrygap}
   \fi
-  \usebox{\pilotentrybox}\par
+  % Allow a long entry to flow across columns, including below a section heading.
+  \ifdim\dimexpr\ht\pilotentrybox+\dp\pilotentrybox\relax>\dimexpr\textheight-5\baselineskip\relax
+    \begingroup #1\par\endgroup
+  \else
+    \usebox{\pilotentrybox}\par
+  \fi
 }
 \makeatother
 % Baxter--Sagart grouping note: ragged-right, footnotesize, with vertical padding.
@@ -849,16 +854,16 @@ The finished work will also need fuller discussion of sources, abbreviations, ed
 \textit{ku};	%49
 詁
 {\large{\textsuperscript{dic·}ka}},
-\textit{kuX};
+\textit{kuX} ‘explain words’;
 估
 {\large{\textsuperscript{hom·}ka}},
-\textit{kuX};
+\textit{kuX} ‘market tax’;
 牯
 {\large{\textsuperscript{bos·}ka}},
-\textit{kuX};
+\textit{kuX} ‘ox’;
 鈷
 {\large{\textsuperscript{met·}ka}},
-\textit{kuX};
+\textit{kuX} ‘pot (in 鈷䥈)’;
 鴣
 {\large{\textsuperscript{av·}ka}},
 \textit{ku};
@@ -868,6 +873,13 @@ The finished work will also need fuller discussion of sources, abbreviations, ed
 㱠
 {\large{\textsuperscript{mal·}ka}},
 \textit{khu};
+㼋
+{\large{ka{\textsuperscript{·cucur}}}},
+\textit{ku} ‘gourd’;
+㕆
+{\large{\textsuperscript{caut·}ka}},
+\textit{ḫuX} ‘fine stone’;
+\textit{tuX} ‘fine stone’;
 \begin{itemize}[noitemsep]
 \item {\Large{固}}	%gu4 = {\large{k\textoverset{a}{a}}},
 痼	%gù
@@ -887,7 +899,7 @@ The finished work will also need fuller discussion of sources, abbreviations, ed
 {\large{\textsuperscript{fem·}k\textoverset{a}{a}}},
 \textit{ku};
 \end{itemize}
-\par The traditional graphic analyses distinguish 古 as the phonetic of 鴣 and 㽽 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \textit{Shuowen}). The \textit{Guangyun} lists 㽽 separately from 痼 under 古暮切; their transmitted glosses differ. These graphic subdivisions do not by themselves establish distinct Old Chinese rhymes. The transmitted analysis also treats 固 as the phonetic of 涸, but its entering-tone reading ḫak differs from the open-syllable readings of 固 and 棝; Ting cites 古, 固 and 涸 among phonetic contacts supporting his hypothesis of Old Chinese voiced finals; the interpretation of such contacts remains disputed \parencite[1--2]{Ting2014VoicedFinals}.
+\par The traditional graphic analyses distinguish 古 as the phonetic of 鴣 and 㽽 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \textit{Shuowen}). The \textit{Guangyun} lists 㽽 separately from 痼 under 古暮切; their transmitted glosses differ. For 㼋, the placement of 古 to the left of 瓜 agrees with the gourd sense at 古胡切 in the \textit{Yupian} and the \textit{Guangyun}. The latter also transmits 㼋 under 人渚切 immediately after 茹, with ‘dried greens’, a gloss also given for 茹. Whether this second reading belongs to 㼋 remains uncertain. These graphic subdivisions do not by themselves establish distinct Old Chinese rhymes. The transmitted analysis also treats 固 as the phonetic of 涸, but its entering-tone reading ḫak differs from the open-syllable readings of 固 and 棝; Ting cites 古, 固 and 涸 among phonetic contacts supporting his hypothesis of Old Chinese voiced finals; the interpretation of such contacts remains disputed \parencite[1--2]{Ting2014VoicedFinals}. The \textit{Guangyun} distinguishes three readings of 酤: \textit{ku} (古胡切) ‘trade in wine’, \textit{ḫuX} (侯古切) ‘wine brewed overnight’, and \textit{kuH} (古暮切) ‘sell’, also written 沽. The latter graph has a separate hydronym reading \textit{ku} (古胡切) and occurs in 屠沽 with \textit{kuX} (公戶切). The salt-pond sense of 盬 is recorded at both 古胡切 and 公戶切.
 }
 
 \pilotentry{%
@@ -12496,7 +12508,7 @@ yiuX.	%yuX	0126g
 \textit{tuwṅH};
 種	%zhong4 / zhong3 / zhòng / zhǒng
 {\large{\textsuperscript{gran·}toṅ}},
-\textit{ciəwṅH};	%1188d
+\textit{ciəwṅH} ‘sow; plant’;	%1188d
 \textit{ciəwṅX};
 腫	%zhong3 / zhǒng
 {\large{\textsuperscript{carn·}toṅ}},
@@ -12504,6 +12516,7 @@ yiuX.	%yuX	0126g
 踵	%zhong3
 {\large{\textsuperscript{ped·}toṅ}},
 \textit{ciəwṅX};	%1188f
+\textit{ṭhiəwṅH} ‘walk unsteadily, in 躘踵’;
 鍾	%zhong1 / zhōng
 {\large{\textsuperscript{met·}toṅ}},
 \textit{ciəwṅ};	%1188g
@@ -12548,10 +12561,11 @@ yiuX.	%yuX	0126g
 瞳	%tong1
 {\large{\textsuperscript{ocul·}toṅ}},
 \textit{thuwṅ};	%1188s
+\textit{duwṅ} ‘pupil of the eye’;
 穜	%tong2
 {\large{\textsuperscript{gran·}toṅ}},
-\textit{ḍiəwṅ};	%1188t
-\textit{duwṅ};
+\textit{ḍiəwṅ} ‘early-sown, late-ripening grain’;	%1188t
+\textit{duwṅ} ‘early-sown, late-ripening grain’;
 𣦟	%zhong3
 {\large{\textsuperscript{cess·}toṅ}},
 \textit{ciəwṅX};	%1188u
@@ -12568,7 +12582,7 @@ yiuX.	%yuX	0126g
 {\large{\textsuperscript{cor·}t\textoverset{a}{o}ṅ}},
 \textit{duwṅH};	%1188n
 \end{itemize}
-\par The \textit{Guangyun} distinguishes a level-tone reading of 重, glossed ‘repeat’, a rising-tone reading, glossed ‘thick’, and a departing-tone reading, glossed ‘do again’. \textcite[29--31]{Huang1990Zhong} discusses their distribution and meanings in early texts. These lexical distinctions do not by themselves establish separate phonetic values for the graphic element.
+\par The \textit{Guangyun} distinguishes a level-tone reading of 重, glossed ‘repeat’, a rising-tone reading, glossed ‘thick’, and a departing-tone reading, glossed ‘do again’. \textcite[29--31]{Huang1990Zhong} discusses their distribution and meanings in early texts. These lexical distinctions do not by themselves establish separate phonetic values for the graphic element. Under 童, the \textit{Guangyun} gives 穜 the same agricultural sense under both 徒紅切 and 直容切. The two readings illustrate alternation across the 東 and 鍾 rhymes without a corresponding distinction in the transmitted glosses. In the departures, 踵 丑用切 is glossed through 躘踵, describing an irregular gait.
 }
 
 \pilotentry{%
@@ -15753,7 +15767,7 @@ Schuessler gives separate entries 冒~\gsclink{13-74} and 冒~\gsclink{05-37}; b
 \textit{kaew} ‘imitate’;
 䡈	%jue2
 {\large{\textsuperscript{vehic·}k\textoverset{a}{a}w}},
-\textit{kaewk};	%1167m
+\textit{kaewk} ‘curved fitting on a carriage side rail’;	%1167m
 \begin{itemize}[noitemsep]
 \item {\Large{肴}}	%yao2 / yáo
 {\large{k\textoverset{a}{a}w₇\textsuperscript{˸carn}}},
@@ -15768,8 +15782,12 @@ Schuessler gives separate entries 冒~\gsclink{13-74} and 冒~\gsclink{05-37}; b
 餚
 {\large{\textsuperscript{ed·}k\textoverset{a}{a}w}},
 \textit{ḫaew};
+崤
+{\large{\textsuperscript{mon·}k\textoverset{a}{a}w}},
+\textit{ḫaew} ‘Xiao, a mountain in Hongnong’;
+\textit{ḫaw} ‘Xiao, a mountain in Hongnong’;
 \end{itemize}
-\par Early forms of 教 contain 爻 and 攴, sometimes with 子. Following 李孝定, \textcite[203--204]{Jin2005ChineseCharacters} interprets 爻 as the phonetic; the resemblance of the received form to 孝 does not by itself establish 孝 as the phonetic. The \textit{Guangyun} glosses the level-tone reading 敎 ‘imitate’ and relates the departing-tone reading ‘teach’ to imitation: the senses overlap rather than forming an absolute opposition. The \textit{Shuowen} analyses 肴 with 爻 as phonetic, and 殽 with 肴 as phonetic; the latter thus preserves a more specific graphic relationship within the series.
+\par Early forms of 教 contain 爻 and 攴, sometimes with 子. Following 李孝定, \textcite[203--204]{Jin2005ChineseCharacters} identifies 爻 as the phonetic on the evidence of those forms. The \textit{Guangyun} glosses level-tone 敎 ‘imitate’ and connects departing-tone 敎 ‘teach’ to imitation. It records 𢼂 as an old form of 敎 under 古孝切. The \textit{Shuowen} records the corresponding old form as 𤕝. The \textit{Shuowen} analyses 肴 with 爻 as phonetic and 殽 with 肴 as phonetic. The received forms 淆, 餚 and 崤 likewise contain 肴. Both level-tone readings of 崤 refer to the mountain in Hongnong, although the \textit{Guangyun} places them in different rhymes (肴 and 豪). The same dictionary lists 䡈 and 較 (16-06) together under 古岳切. Duan Yucai interprets 䡈 as a curved hook on the side of a carriage, emending the transmitted 銅 to 鉤 on the evidence of Li Shan’s quotations. Xu Xuan and his colleagues questioned the \textit{Shuowen}’s identification of 爻 as phonetic in 駁 (17-15). Wang Jingsong (2024, abstract) distinguishes the early velar or laryngeal forms from a separate labial graph for mottling, which also served as a phonetic in Chu writing.
 }
 
 \pilotentry{%

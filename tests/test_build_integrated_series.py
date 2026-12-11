@@ -267,7 +267,7 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         book = (ROOT / "build/book.tex").read_text(encoding="utf-8")
         for graph in ("詁", "估", "牯", "鈷"):
             self.assertEqual(additions[graph]["editorial_decision"]["status"], "independently-verified-and-incorporated")
-            self.assertIn(additions[graph]["render_latex"], book)
+            self.assertIn(additions[graph]["render_latex"].removesuffix(";"), book)
 
     def test_normalize_raw_block_ignores_trailing_space(self) -> None:
         self.assertEqual(

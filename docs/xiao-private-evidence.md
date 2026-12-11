@@ -1,6 +1,13 @@
 # Xiao 2026 private evidence layer
 
-Xiao Yike, *廣韻形聲考*, working dataset dated 2026-12-02, is an unpublished private source. The code in this repository is reusable; its workbook, derivatives and analytical findings must stay outside the public checkout. Do not upload the input or outputs. No dictionary rendering path loads this evidence layer.
+Xiao Yike's workbook and accompanying manuscript for *廣韻形聲考*, version dated 2026-12-02, are unpublished private sources. Keep the originals, derivatives and analytical findings in the private evidence workspace. Every dictionary rendering path uses public inputs.
+
+The private workspace holds the supplied Word and PDF parts, a checksum
+manifest, and a searchable Word XML index. Its private query utility supports
+series numbers, head and member graphs, fanqie, text and footnotes. Consult
+the original part for graphic evidence and the indexed workbook links for
+candidate reading alignments. Keep scholarly decisions, source discrepancies
+and attribution questions in the private dossiers.
 
 ## Reproduction
 

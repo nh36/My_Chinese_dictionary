@@ -33,7 +33,17 @@ The successful local run still emitted a few warnings, including:
 - `Charis SIL`
 - `Padauk`
 
-These fonts are now installed and visible to XeTeX in the current environment.
+On macOS, Fontconfig can find an installed font even when XeTeX fails to
+resolve its family name. If that happens, test the installed BabelStone Han
+file in a temporary TeX copy using a file-based declaration. For example,
+when the file is in your user Library:
+
+```latex
+\setCJKmainfont[Path=/Users/yourname/Library/Fonts/]{BabelStoneHan.ttf}
+```
+
+Check the resulting PDF with `pdffonts` for an embedded `BabelStoneHan`
+face. The book source uses the family name for portability.
 
 ## Glyph image path note
 
@@ -43,7 +53,8 @@ The checked-in PNG glyph assets are currently stored in `hard-character-images/`
 
 ## Current repository-state notes
 
-- `main.tex` is the current source of truth.
+- `main.tex` preserves the hand-authored source. Canonical editorial decisions
+  for the generated book are maintained under `data/entries/canonical_curation/`.
 - Canonical generated book artifact:
   - build with `python3 scripts/build_book.py`
   - open with `python3 scripts/open_book_pdf.py`
