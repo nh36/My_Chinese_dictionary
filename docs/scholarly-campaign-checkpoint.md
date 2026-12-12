@@ -31,10 +31,11 @@ decisions separately as their inventories are verified.
 ## Series under review
 
 - **01-01 古.** Added 㼋 under 古 with 古胡切 and a gourd gloss, and 㕆
-  with both transmitted readings. The status of 人渚切 for 㼋 requires
-  verification against the published textual criticism. Review the early
-  witnesses and continue checking the individual proposed members of the
-  subordinate series.
+  with both transmitted readings. The Dunhuang manuscript P.5531 confirms
+  the pairing of 茹 and 㼋 at 人渚切. Whether 㼋 has this second reading or
+  duplicates 茹 through early textual confusion remains open. Added 鯝,
+  䍛 and 凅 under 固 and 猢, 醐 and 箶 under 胡 on the evidence of the Song
+  廣韻. Next check the two readings of 葫 and the placements of 糊 and 䀇.
 - **16-07 爻.** The previous batch added 淆 and the graphic variant 餚
   beneath 肴. The current batch adds 崤 there with both transmitted readings
   and glosses the carriage fitting 䡈. The commentary records the case for

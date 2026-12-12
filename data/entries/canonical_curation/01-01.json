@@ -1371,7 +1371,7 @@
       "editorial_decision": {
         "id": "gsc-01-01-㼋",
         "status": "independently-verified-and-incorporated",
-        "justification": "The received graph has 古 on the left and 瓜 on the right. The 古胡 reading and the gloss ‘gourd’ support its analysis with 古 as phonetic. The separately transmitted 人渚 reading and gloss are discussed in the series commentary.",
+        "justification": "The received graph has 古 on the left and 瓜 on the right. The 古胡 reading and the gloss ‘gourd’ support its analysis with 古 as phonetic. The distinct 人渚 entry is attested in the Qieyun manuscript P.5531 and the Song Guangyun. Its lexical and graphic status is discussed in the series commentary.",
         "sources": [
           "大宋重修廣韻, 四部叢刊本, 卷一, 上平聲, 模韻, 孤小韻, 古胡切, 㼋 𤓰也, https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第一",
           "大廣益會玉篇, 四部叢刊本, 卷十四, 瓜部, 㼋 古胡切𤓰也, https://wk.100ke.info/zh/大廣益會玉篇_(四部叢刊本)/卷第十四"
@@ -1476,6 +1476,378 @@
             "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三"
           },
           "editorial_note": "上聲 姥韻, 覩小韻. The entry also refers to the pronunciation of 怙."
+        }
+      ]
+    },
+    {
+      "character": "鯝",
+      "in_tex": false,
+      "render_latex": "鯝\n{\\large{\\textsuperscript{pis·}k\\textoverset{a}{a}}},\n\\textit{kuH};",
+      "editorial_decision": {
+        "id": "gsc-01-01-鯝",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 魚 with 固. The Song Guangyun records it in 卷四 暮韻 顧小韻, 古暮切.",
+        "sources": [
+          {
+            "work": "大宋重修廣韻",
+            "witness": "宋刊本, 日本國立國會圖書館 WA35-3",
+            "url": "https://dl.ndl.go.jp/api/iiif/2545275/R0000018/full/1800,/0/default.jpg",
+            "location": "卷四 暮韻 顧小韻, right leaf, col. 7",
+            "fanqie": "古暮切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "固 is an existing subordinate phonetic of 古 in 01-01.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "pis",
+        "position": "prefix-dot",
+        "semantic_component": "魚",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{pis·}k\\textoverset{a}{a}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun, 卷四 暮韻 顧小韻, 古暮切",
+        "display_forms": [
+          "kuH"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "固",
+        "parent_display_line": "{\\Large{固}}\t%gu4",
+        "parent_rhs_snippet": "{\\large{k\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "固"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-鯝-kuH",
+          "status": "approved",
+          "reading": "kuH",
+          "english": "fish intestines",
+          "source_gloss_chinese": "魚肚中腸",
+          "fanqie": "古暮切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "宋刊本, 日本國立國會圖書館 WA35-3",
+            "url": "https://dl.ndl.go.jp/api/iiif/2545275/R0000018/full/1800,/0/default.jpg"
+          },
+          "editorial_note": "卷四 暮韻 顧小韻, right leaf, col. 7"
+        }
+      ]
+    },
+    {
+      "character": "䍛",
+      "in_tex": false,
+      "render_latex": "䍛\n{\\large{\\textsuperscript{nass:}k\\textoverset{a}{a}}},\n\\textit{kuH};",
+      "editorial_decision": {
+        "id": "gsc-01-01-䍛",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 网 with 固. The Song Guangyun records it in 卷四 暮韻 顧小韻, 古暮切.",
+        "sources": [
+          {
+            "work": "大宋重修廣韻",
+            "witness": "宋刊本, 日本國立國會圖書館 WA35-3",
+            "url": "https://dl.ndl.go.jp/api/iiif/2545275/R0000018/full/1800,/0/default.jpg",
+            "location": "卷四 暮韻 顧小韻, right leaf, col. 7",
+            "fanqie": "古暮切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "固 is an existing subordinate phonetic of 古 in 01-01.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "nass",
+        "position": "prefix-colon",
+        "semantic_component": "网",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{nass:}k\\textoverset{a}{a}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun, 卷四 暮韻 顧小韻, 古暮切",
+        "display_forms": [
+          "kuH"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "固",
+        "parent_display_line": "{\\Large{固}}\t%gu4",
+        "parent_rhs_snippet": "{\\large{k\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "固"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-䍛-kuH",
+          "status": "approved",
+          "reading": "kuH",
+          "english": "fish trap",
+          "source_gloss_chinese": "露罟取魚具也",
+          "fanqie": "古暮切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "宋刊本, 日本國立國會圖書館 WA35-3",
+            "url": "https://dl.ndl.go.jp/api/iiif/2545275/R0000018/full/1800,/0/default.jpg"
+          },
+          "editorial_note": "卷四 暮韻 顧小韻, right leaf, col. 7"
+        }
+      ]
+    },
+    {
+      "character": "凅",
+      "in_tex": false,
+      "render_latex": "凅\n{\\large{\\textsuperscript{glac·}k\\textoverset{a}{a}}},\n\\textit{kuH};",
+      "editorial_decision": {
+        "id": "gsc-01-01-凅",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 冫 with 固. The Song Guangyun records it in 卷四 暮韻 顧小韻, 古暮切.",
+        "sources": [
+          {
+            "work": "大宋重修廣韻",
+            "witness": "宋刊本, 日本國立國會圖書館 WA35-3",
+            "url": "https://dl.ndl.go.jp/api/iiif/2545275/R0000018/full/1800,/0/default.jpg",
+            "location": "卷四 暮韻 顧小韻, right leaf, col. 7",
+            "fanqie": "古暮切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "固 is an existing subordinate phonetic of 古 in 01-01.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "glac",
+        "position": "prefix-dot",
+        "semantic_component": "冫",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{glac·}k\\textoverset{a}{a}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun, 卷四 暮韻 顧小韻, 古暮切",
+        "display_forms": [
+          "kuH"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "固",
+        "parent_display_line": "{\\Large{固}}\t%gu4",
+        "parent_rhs_snippet": "{\\large{k\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "固"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-凅-kuH",
+          "status": "approved",
+          "reading": "kuH",
+          "english": "congeal; open",
+          "source_gloss_chinese": "凝也開也",
+          "fanqie": "古暮切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "宋刊本, 日本國立國會圖書館 WA35-3",
+            "url": "https://dl.ndl.go.jp/api/iiif/2545275/R0000018/full/1800,/0/default.jpg"
+          },
+          "editorial_note": "卷四 暮韻 顧小韻, right leaf, col. 7"
+        }
+      ]
+    },
+    {
+      "character": "猢",
+      "in_tex": false,
+      "render_latex": "猢\n{\\large{\\textsuperscript{can·}g\\textoverset{a}{a}}},\n\\textit{ḫu};",
+      "editorial_decision": {
+        "id": "gsc-01-01-猢",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 犬 with 胡. The Song Guangyun records it in 卷一 模韻 胡小韻, 戶吳切.",
+        "sources": [
+          {
+            "work": "大宋重修廣韻",
+            "witness": "宋刊本, 日本國立國會圖書館 WA35-3",
+            "url": "https://dl.ndl.go.jp/api/iiif/2545272/R0000039/full/1800,/0/default.jpg",
+            "location": "卷一 模韻 胡小韻, fol. 37a, col. 8",
+            "fanqie": "戶吳切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "胡 is an existing subordinate phonetic of 古 in 01-01.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "can",
+        "position": "prefix-dot",
+        "semantic_component": "犬",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{can·}g\\textoverset{a}{a}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun, 卷一 模韻 胡小韻, 戶吳切",
+        "display_forms": [
+          "ḫu"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "胡",
+        "parent_display_line": "{\\Large{胡}}\t%hu2",
+        "parent_rhs_snippet": "{\\large{g\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "胡"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-猢-ḫu",
+          "status": "approved",
+          "reading": "ḫu",
+          "english": "ape-like animal (in 獑猢)",
+          "source_gloss_chinese": "獑猢獸名似猨",
+          "fanqie": "戶吳切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "宋刊本, 日本國立國會圖書館 WA35-3",
+            "url": "https://dl.ndl.go.jp/api/iiif/2545272/R0000039/full/1800,/0/default.jpg"
+          },
+          "editorial_note": "卷一 模韻 胡小韻, fol. 37a, col. 8"
+        }
+      ]
+    },
+    {
+      "character": "醐",
+      "in_tex": false,
+      "render_latex": "醐\n{\\large{\\textsuperscript{vin·}g\\textoverset{a}{a}}},\n\\textit{ḫu};",
+      "editorial_decision": {
+        "id": "gsc-01-01-醐",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 酉 with 胡. The Song Guangyun records it in 卷一 模韻 胡小韻, 戶吳切.",
+        "sources": [
+          {
+            "work": "大宋重修廣韻",
+            "witness": "宋刊本, 日本國立國會圖書館 WA35-3",
+            "url": "https://dl.ndl.go.jp/api/iiif/2545272/R0000039/full/1800,/0/default.jpg",
+            "location": "卷一 模韻 胡小韻, fol. 37a, col. 8",
+            "fanqie": "戶吳切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "胡 is an existing subordinate phonetic of 古 in 01-01.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "vin",
+        "position": "prefix-dot",
+        "semantic_component": "酉",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{vin·}g\\textoverset{a}{a}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun, 卷一 模韻 胡小韻, 戶吳切",
+        "display_forms": [
+          "ḫu"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "胡",
+        "parent_display_line": "{\\Large{胡}}\t%hu2",
+        "parent_rhs_snippet": "{\\large{g\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "胡"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-醐-ḫu",
+          "status": "approved",
+          "reading": "ḫu",
+          "english": "clarified dairy fat (in 醍醐)",
+          "source_gloss_chinese": "醍醐酥屬",
+          "fanqie": "戶吳切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "宋刊本, 日本國立國會圖書館 WA35-3",
+            "url": "https://dl.ndl.go.jp/api/iiif/2545272/R0000039/full/1800,/0/default.jpg"
+          },
+          "editorial_note": "卷一 模韻 胡小韻, fol. 37a, col. 8"
+        }
+      ]
+    },
+    {
+      "character": "箶",
+      "in_tex": false,
+      "render_latex": "箶\n{\\large{\\textsuperscript{bamb:}g\\textoverset{a}{a}}},\n\\textit{ḫu};",
+      "editorial_decision": {
+        "id": "gsc-01-01-箶",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 竹 with 胡. The Song Guangyun records it in 卷一 模韻 胡小韻, 戶吳切.",
+        "sources": [
+          {
+            "work": "大宋重修廣韻",
+            "witness": "宋刊本, 日本國立國會圖書館 WA35-3",
+            "url": "https://dl.ndl.go.jp/api/iiif/2545272/R0000039/full/1800,/0/default.jpg",
+            "location": "卷一 模韻 胡小韻, fol. 37a, col. 10",
+            "fanqie": "戶吳切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "胡 is an existing subordinate phonetic of 古 in 01-01.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "bamb",
+        "position": "prefix-colon",
+        "semantic_component": "竹",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{bamb:}g\\textoverset{a}{a}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "Guangyun, 卷一 模韻 胡小韻, 戶吳切",
+        "display_forms": [
+          "ḫu"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "胡",
+        "parent_display_line": "{\\Large{胡}}\t%hu2",
+        "parent_rhs_snippet": "{\\large{g\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "胡"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-箶-ḫu",
+          "status": "approved",
+          "reading": "ḫu",
+          "english": "quiver (in 箶簏); a kind of bamboo",
+          "source_gloss_chinese": "箶簏箭室又竹名",
+          "fanqie": "戶吳切",
+          "source": {
+            "work": "大宋重修廣韻",
+            "witness": "宋刊本, 日本國立國會圖書館 WA35-3",
+            "url": "https://dl.ndl.go.jp/api/iiif/2545272/R0000039/full/1800,/0/default.jpg"
+          },
+          "editorial_note": "卷一 模韻 胡小韻, fol. 37a, col. 10"
         }
       ]
     }
@@ -4828,7 +5200,7 @@
   },
   "published_series_commentary": {
     "status": "published",
-    "text": "The traditional graphic analyses distinguish 古 as the phonetic of 鴣 and 㽽 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \\textit{Shuowen}). The \\textit{Guangyun} lists 㽽 separately from 痼 under 古暮切; their transmitted glosses differ. For 㼋, the placement of 古 to the left of 瓜 agrees with the gourd sense at 古胡切 in the \\textit{Yupian} and the \\textit{Guangyun}. The latter also transmits 㼋 under 人渚切 immediately after 茹, with ‘dried greens’, a gloss also given for 茹. Whether this second reading belongs to 㼋 remains uncertain. These graphic subdivisions do not by themselves establish distinct Old Chinese rhymes. The transmitted analysis also treats 固 as the phonetic of 涸, but its entering-tone reading ḫak differs from the open-syllable readings of 固 and 棝; Ting cites 古, 固 and 涸 among phonetic contacts supporting his hypothesis of Old Chinese voiced finals; the interpretation of such contacts remains disputed \\parencite[1--2]{Ting2014VoicedFinals}. The \\textit{Guangyun} distinguishes three readings of 酤: \\textit{ku} (古胡切) ‘trade in wine’, \\textit{ḫuX} (侯古切) ‘wine brewed overnight’, and \\textit{kuH} (古暮切) ‘sell’, also written 沽. The latter graph has a separate hydronym reading \\textit{ku} (古胡切) and occurs in 屠沽 with \\textit{kuX} (公戶切). The salt-pond sense of 盬 is recorded at both 古胡切 and 公戶切.",
+    "text": "The traditional graphic analyses distinguish 古 as the phonetic of 鴣 and 㽽 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \\textit{Shuowen}). The \\textit{Guangyun} lists 㽽 separately from 痼 under 古暮切; their transmitted glosses differ. For 㼋, the placement of 古 to the left of 瓜 agrees with the gourd sense at 古胡切 in the \\textit{Yupian} and the \\textit{Guangyun}. The \\textit{Guangyun} also lists 㼋 immediately after 茹 at 人渚切 (\\textit{ñiəX}), with ‘dried greens’ under both graphs. The same sequence and gloss appear in the Dunhuang \\textit{Qieyun} manuscript P.5531. The Kōzanji copy of the \\textit{Tenrei banshō meigi} glosses 㼋 with 茹 at 古胡反, where the Song \\textit{Yupian} also gives 菇 as a variant. The overlap in glosses leaves open whether the 人渚 reading belongs to 㼋 or arose through early confusion with 茹. These graphic subdivisions do not by themselves establish distinct Old Chinese rhymes. The transmitted analysis also treats 固 as the phonetic of 涸, but its entering-tone reading ḫak differs from the open-syllable readings of 固 and 棝; Ting cites 古, 固 and 涸 among phonetic contacts supporting his hypothesis of Old Chinese voiced finals; the interpretation of such contacts remains disputed \\parencite[1--2]{Ting2014VoicedFinals}. The \\textit{Guangyun} distinguishes three readings of 酤: \\textit{ku} (古胡切) ‘trade in wine’, \\textit{ḫuX} (侯古切) ‘wine brewed overnight’, and \\textit{kuH} (古暮切) ‘sell’, also written 沽. The latter graph has a separate hydronym reading \\textit{ku} (古胡切) and occurs in 屠沽 with \\textit{kuX} (公戶切). The salt-pond sense of 盬 is recorded at both 古胡切 and 公戶切.",
     "sources": [
       {
         "work": "說文解字",
@@ -4882,6 +5254,28 @@
         "work": "大宋重修廣韻, 四部叢刊本",
         "location": "卷四, 去聲, 暮韻, 顧小韻, 古暮切, 酤 沽",
         "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第四"
+      },
+      {
+        "work": "大唐刊謬補缺切韻",
+        "witness": "BnF Pelliot chinois 5531",
+        "location": "Image 1, left fragment, 茹 and 㼋 under 人渚切",
+        "url": "https://cave17.e-dunhuang.com/item/FRA.BNF.Pel%405531%40WX.Chs.html"
+      },
+      {
+        "work": "周祖謨 廣韻校本",
+        "location": "中華書局 1960, 上冊 p. 259, 卷三 十三葉, 汝小韻, 茹 and 㼋"
+      },
+      {
+        "work": "篆隷萬象名義",
+        "witness": "高山寺本, 日本國立國會圖書館 崇文叢書 第一輯之34 facsimile",
+        "location": "卷四之二, canvas 34, right leaf, lower register, far left",
+        "url": "https://dl.ndl.go.jp/api/iiif/1243013/R0000034/2950,3200,450,900/full/0/default.jpg"
+      },
+      {
+        "work": "大廣益會玉篇",
+        "witness": "南京圖書館本",
+        "location": "卷十四, 瓜部, PDF p. 19, leftmost column",
+        "url": "https://commons.wikimedia.org/wiki/File:NJlib-0117828-0007_大廣益會玉篇三十卷.pdf"
       }
     ],
     "editorial_basis": "Traditional graphic analyses; placement under the existing secondary phonetic nodes."

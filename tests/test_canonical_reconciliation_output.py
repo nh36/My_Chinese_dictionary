@@ -63,7 +63,27 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         graph = entry[start:entry.index(';', start)]
         self.assertIn('\\textsuperscript{·cucur}', graph)
         self.assertIn('\\textit{ku} ‘gourd’', graph)
-        self.assertIn('㼋 under 人渚切 immediately after 茹', entry)
+        self.assertIn('㼋 immediately after 茹 at 人渚切', entry)
+        self.assertIn(r'\textit{Qieyun} manuscript P.5531', entry)
+
+    def test_gu_subordinate_additions_follow_their_phonetics(self):
+        entry = self.entry('01-01').split('% Proposed additions', 1)[1]
+        gu = entry[entry.index(r'\item {\Large{固}}'):entry.index(r'\item {\Large{胡}}')]
+        hu = entry[entry.index(r'\item {\Large{胡}}'):entry.index(r'\item {\Large{辜}}')]
+        for branch, graph, label, initial, reading, gloss in (
+            (gu, '鯝', 'pis·', 'k', 'kuH', 'fish intestines'),
+            (gu, '䍛', 'nass:', 'k', 'kuH', 'fish trap'),
+            (gu, '凅', 'glac·', 'k', 'kuH', 'congeal; open'),
+            (hu, '猢', 'can·', 'g', 'ḫu', 'ape-like animal (in 獑猢)'),
+            (hu, '醐', 'vin·', 'g', 'ḫu', 'clarified dairy fat (in 醍醐)'),
+            (hu, '箶', 'bamb:', 'g', 'ḫu', 'quiver (in 箶簏); a kind of bamboo'),
+        ):
+            self.assertIn(
+                f'\n{graph}\n'
+                rf'{{\large{{\textsuperscript{{{label}}}{initial}\textoverset{{a}}{{a}}}}}},'
+                f'\n\\textit{{{reading}}} ‘{gloss}’;\n',
+                branch,
+            )
 
     def test_fine_stone_graph_preserves_both_transmitted_readings(self):
         entry = self.entry('01-01')
