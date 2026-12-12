@@ -133,8 +133,11 @@ decisions separately as their inventories are verified.
   and their attested senses. Restored 湩 under 都𪁪切 and glossed its
   three Song readings. Glossed 種, 腫, 衝, 偅 and 𠟍 in their existing
   graphic branches. The commentary distinguishes the 重 in 衝 from
-  the 童 in the 說文 form 𧘂. Check the 集韻 readings of 湩, the witnesses
-  for 𧘂 and 𠝤, and the inscriptional spelling 偅 for 僮.
+  the 童 in the 說文 form 𧘂. Added 𧘂 under 童 with its level, rising
+  and departing readings and 𠝤 under 重 with the stabbing gloss shared
+  with 𠟍. Added three 集韻 readings of 湩 and the 徒東切 wound sense of
+  𤺄. Next verify the inscriptional spelling 偅 for 僮 and review 㼿,
+  氃 and 勭 under 童.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing

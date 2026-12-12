@@ -554,15 +554,34 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             (direct, '偅', '湩', (('ciəwṅH', 'down on one’s luck, in 儱偅'),)),
             (direct, '湩', '種', (
                 ('ṭiəwṅH', 'milk'), ('tuwṅH', 'milk'), ('təwṅX', 'very turbid'),
+                ('duwṅ', 'carriage curtain, in 湩容'), ('ṭiəwṅX', 'turbid water'),
+                ('təwṅH', 'milk'),
             )),
             (direct, '種', '腫', (('ciəwṅX', 'kind; category'), ('ciəwṅH', 'sow; plant'))),
             (direct, '腫', '踵', (('ciəwṅX', 'swelling; abscess'),)),
             (direct, '衝', '尰', (('chiəwṅ', 'face; head toward; charge; thoroughfare'),)),
             (tong, '𠟍', '憧', (('chiəwṅ', 'prick; stab'),)),
+            (tong, '𤺄', '幢', (
+                ('jiəwṅX', 'swelling of the feet'), ('duwṅ', 'ulceration of a wound'),
+            )),
         ):
             node = branch.split(f'\n{graph}\t', 1)[1].split(f'\n{following}\t', 1)[0]
             for reading, gloss in readings:
                 self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', node)
+
+    def test_zhong_and_tong_variant_spellings_follow_their_phonetics(self):
+        direct, tong = self.entry('12-08').split(r'\item {\Large{童}}', 1)
+        self.assertIn('\n'.join((
+            '𠝤', r'{\large{toṅ\textsuperscript{·cult}}},',
+            r'\textit{chiəwṅ} ‘prick; stab’;',
+        )), direct)
+        tong = tong.split(r'\item {\Large{蕫}}', 1)[0]
+        self.assertIn('\n'.join((
+            '𧘂', r'{\large{\textsuperscript{eo·}toṅ}},',
+            r'\textit{chiəwṅ} ‘face, head toward, charge, or thoroughfare’;',
+            r'\textit{chiəwṅX} ‘interlocking, in 衝蓯’;',
+            r'\textit{chiəwṅH} ‘important, strategic’;',
+        )), tong)
 
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:
