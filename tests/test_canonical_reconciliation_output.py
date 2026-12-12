@@ -77,6 +77,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             (hu, '猢', 'can·', 'g', 'ḫu', 'ape-like animal (in 獑猢)'),
             (hu, '醐', 'vin·', 'g', 'ḫu', 'clarified dairy fat (in 醍醐)'),
             (hu, '箶', 'bamb:', 'g', 'ḫu', 'quiver (in 箶簏); a kind of bamboo'),
+            (hu, '糊', 'oryz·', 'g', 'ḫu', 'stick; paste (v.)'),
         ):
             self.assertIn(
                 f'\n{graph}\n'
@@ -84,6 +85,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                 f'\n\\textit{{{reading}}} ‘{gloss}’;\n',
                 branch,
             )
+
+    def test_hu_plant_name_commentary_distinguishes_the_readings(self):
+        entry = self.entry('01-01')
+        self.assertIn(
+            r'葫 at 戶吳切 (\textit{ḫu}) in ‘gourd’ and as a plant name, '
+            r'and at 荒烏切 (\textit{hu}) for ‘garlic’',
+            entry,
+        )
 
     def test_fine_stone_graph_preserves_both_transmitted_readings(self):
         entry = self.entry('01-01')

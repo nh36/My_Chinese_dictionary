@@ -35,7 +35,11 @@ decisions separately as their inventories are verified.
   the pairing of 茹 and 㼋 at 人渚切. Whether 㼋 has this second reading or
   duplicates 茹 through early textual confusion remains open. Added 鯝,
   䍛 and 凅 under 固 and 猢, 醐 and 箶 under 胡 on the evidence of the Song
-  廣韻. Next check the two readings of 葫 and the placements of 糊 and 䀇.
+  廣韻. Moved 糊 to the existing 胡 branch and glossed 戶吳切. The
+  commentary distinguishes the two 廣韻 readings of 葫, the early
+  word written 居 from 凥 ‘dwell’, and the transmitted graphic analysis
+  of 䀇 from its proposed bronze identification. Next integrate the 葫
+  readings in the inherited display and check the remaining 古 branches.
 - **16-07 爻.** The previous batch added 淆 and the graphic variant 餚
   beneath 肴. The current batch adds 崤 there with both transmitted readings
   and glosses the carriage fitting 䡈. The commentary records the case for
