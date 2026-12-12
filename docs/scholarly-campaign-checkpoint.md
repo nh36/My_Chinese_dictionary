@@ -130,9 +130,11 @@ decisions separately as their inventories are verified.
   Added 箽 directly under 重 and 𥳘 directly under 童. Added 懂 beneath
   董 and 𢤦 beneath 蕫, with glosses that identify the compound each
   witness actually writes. The commentary records the parallel spellings
-  and their attested senses. Continue with the remaining unglossed 重
-  derivatives, starting with 湩, 腫, 衝 and 偅, and check the placement
-  of 𠟍 against the early graphic and received evidence.
+  and their attested senses. Restored 湩 under 都𪁪切 and glossed its
+  three Song readings. Glossed 種, 腫, 衝, 偅 and 𠟍 in their existing
+  graphic branches. The commentary distinguishes the 重 in 衝 from
+  the 童 in the 說文 form 𧘂. Check the 集韻 readings of 湩, the witnesses
+  for 𧘂 and 𠝤, and the inscriptional spelling 偅 for 僮.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing

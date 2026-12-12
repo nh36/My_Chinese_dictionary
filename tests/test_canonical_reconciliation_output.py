@@ -548,6 +548,22 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             ))
             self.assertIn(expected, branch)
 
+    def test_zhong_derivatives_keep_their_reading_specific_glosses(self):
+        direct, tong = self.entry('12-08').split(r'\item {\Large{童}}', 1)
+        for branch, graph, following, readings in (
+            (direct, '偅', '湩', (('ciəwṅH', 'down on one’s luck, in 儱偅'),)),
+            (direct, '湩', '種', (
+                ('ṭiəwṅH', 'milk'), ('tuwṅH', 'milk'), ('təwṅX', 'very turbid'),
+            )),
+            (direct, '種', '腫', (('ciəwṅX', 'kind; category'), ('ciəwṅH', 'sow; plant'))),
+            (direct, '腫', '踵', (('ciəwṅX', 'swelling; abscess'),)),
+            (direct, '衝', '尰', (('chiəwṅ', 'face; head toward; charge; thoroughfare'),)),
+            (tong, '𠟍', '憧', (('chiəwṅ', 'prick; stab'),)),
+        ):
+            node = branch.split(f'\n{graph}\t', 1)[1].split(f'\n{following}\t', 1)[0]
+            for reading, gloss in readings:
+                self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', node)
+
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:
             dest = Path(name)
