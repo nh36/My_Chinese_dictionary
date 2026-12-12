@@ -127,8 +127,12 @@ decisions separately as their inventories are verified.
   inscriptions with the components of the received spellings. Glossed 董
   under 重 and added both 廣韻 readings of 蕫 under 童. The commentary
   compares the variant spellings and the rhyme book’s separate glosses.
-  Check 箽 and 𢤦 under 董, including the witness and variant evidence
-  for the head graph 𢤦 and the spelling 懂 in 懵懂.
+  Added 箽 directly under 重 and 𥳘 directly under 童. Added 懂 beneath
+  董 and 𢤦 beneath 蕫, with glosses that identify the compound each
+  witness actually writes. The commentary records the parallel spellings
+  and their attested senses. Continue with the remaining unglossed 重
+  derivatives, starting with 湩, 腫, 衝 and 偅, and check the placement
+  of 𠟍 against the early graphic and received evidence.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing

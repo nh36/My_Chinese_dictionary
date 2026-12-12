@@ -492,7 +492,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         tong = tong.split(r'\end{itemize}', 1)[0]
         for branch, character, following, semantic, gloss in (
             (direct, '踵', '鍾', 'ped·', r'\textit{ciəwṅX} ‘heel; foot; follow;'),
-            (direct, '尰', '董', 'claud·', r'\textit{jiəwṅX} ‘swelling of the feet’'),
+            (direct, '尰', '𨔝', 'claud·', r'\textit{jiəwṅX} ‘swelling of the feet’'),
             (tong, '𤺄', '幢', 'infirm·', r'\textit{jiəwṅX} ‘swelling of the feet’'),
             (tong, '𣦟', '鐘', 'cess·', r'\textit{ciəwṅX} ‘heel (variant also written 歱 and 踵)’'),
         ):
@@ -520,14 +520,33 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{həwṅH} ‘loud sound’', singing)
 
     def test_dong_and_tong_plant_graphs_have_distinct_placements(self):
-        direct, tong = self.entry('12-08').split(r'\item {\Large{童}}', 1)
-        supervisor = direct.split('\n董\t', 1)[1].split('\n𨔝\n', 1)[0]
+        _, after_tong = self.entry('12-08').split(r'\item {\Large{童}}', 1)
+        tong, dong = after_tong.split(r'\item {\Large{董}}', 1)
+        supervisor = dong.split('\n懂\n', 1)[0]
         self.assertIn(r'\textit{tuwṅX} ‘supervise, direct, set right; make firm; surname’', supervisor)
-        self.assertNotIn('\n蕫\n', direct)
-        plant = tong.split(r'\end{itemize}', 1)[0].split('\n蕫\n', 1)[1]
+        plant = tong.split(r'\item {\Large{蕫}}', 1)[1].split('\n𢤦\n', 1)[0]
         self.assertIn(r'\textsuperscript{herb˸}toṅ', plant)
         self.assertIn(r'\textit{duwṅ} ‘a plant name’', plant)
         self.assertIn(r'\textit{tuwṅX} ‘a cattail-like plant, in 薡蕫; lotus root’', plant)
+
+    def test_dong_variant_spellings_are_nested_under_their_received_components(self):
+        begin = r'\begin{itemize}[noitemsep]'
+        end = r'\end{itemize}'
+        direct, after_tong = self.entry('12-08').split(r'\item {\Large{童}}', 1)
+        tong, after_plant = after_tong.split(begin + '\n' + r'\item {\Large{蕫}}', 1)
+        plant, after_dong = after_plant.split(end + '\n' + end + '\n' + begin + '\n' + r'\item {\Large{董}}', 1)
+        dong = after_dong.split(r'\item {\Large{動}}', 1)[0]
+        for branch, graph, label, gloss in (
+            (direct, '箽', 'bamb˸', 'bamboo utensil; surname'),
+            (tong, '𥳘', 'bamb˸', 'bamboo utensil; a kind of bamboo'),
+            (plant, '𢤦', 'cor·', 'bewildered, in 懵𢤦'),
+            (dong, '懂', 'cor·', 'bewildered, in 懵懂'),
+        ):
+            expected = '\n'.join((
+                graph, rf'{{\large{{\textsuperscript{{{label}}}toṅ}}}},',
+                rf'\textit{{tuwṅX}} ‘{gloss}’;'
+            ))
+            self.assertIn(expected, branch)
 
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:
