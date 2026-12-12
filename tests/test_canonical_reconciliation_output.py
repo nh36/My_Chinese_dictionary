@@ -257,6 +257,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIsNotNone(variant)
         self.assertIn('\\textit{ḫaewH} ‘pleased; gratified’', variant[1])
 
+    def test_yao_keeps_both_guangyun_readings_of_human_member_under_肴(self):
+        entry = self.entry('16-07')
+        parent = entry.index('{肴}')
+        group_end = entry.index('\\end{itemize}', parent)
+        member = entry.index('\n倄\n', parent, group_end)
+        graph = entry[member:group_end]
+        self.assertIn('\\textsuperscript{hom·}', graph)
+        self.assertIn('\\textit{ḫaew} ‘cry of pain; to prick’', graph)
+        self.assertIn('\\textit{ḫwəyX} ‘to cry out in pain’', graph)
+        self.assertIn('\\textcite[359]{Long1965ExceptionalFanqie}', entry)
+
     def test_yao_readings_and_carriage_fitting_gloss(self):
         entry = self.entry('16-07')
         parent = entry.index('{肴}')

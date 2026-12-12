@@ -1150,6 +1150,76 @@
       }
     },
     {
+      "character": "倄",
+      "in_tex": false,
+      "semantic_assignment": {
+        "abbreviation": "hom",
+        "position": "prefix-dot",
+        "semantic_component": "人",
+        "source": "說文解字 人部, 大徐本, identifies 人 as the semantic component and 肴 as phonetic."
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{hom·}k\\textoverset{a}{a}w₈}},",
+      "render_latex": "倄\n{\\large{\\textsuperscript{hom·}k\\textoverset{a}{a}w₈}},\n\\textit{ḫaew};\n\\textit{ḫwəyX};",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻 胡茅切 and 于罪切; 集韻 戶賄切 and 龍宇純 1965 for the rising-tone initial",
+        "display_forms": [
+          "ḫaew",
+          "ḫwəyX"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "肴",
+        "parent_kind": "candidate",
+        "source": "independently-verified-graphic-analysis",
+        "phonetic_hint": "肴"
+      },
+      "reading_glosses": [
+        {
+          "id": "16-07-倄-ḫaew",
+          "status": "approved",
+          "reading": "ḫaew",
+          "english": "cry of pain; to prick",
+          "source_gloss_chinese": "痛聲",
+          "fanqie": "胡茅切",
+          "source": {
+            "work": "廣韻",
+            "witness": "四部叢刊本 卷二 肴韻, 肴小韻",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第二"
+          },
+          "editorial_note": "The Guangyun glosses 痛聲. The 大徐本 Shuowen gives 剌也 and 痛聲. See https://dict.variants.moe.edu.tw/dictView.jsp?ID=78796&la=0"
+        },
+        {
+          "id": "16-07-倄-ḫwəyX",
+          "status": "approved",
+          "reading": "ḫwəyX",
+          "english": "to cry out in pain",
+          "source_gloss_chinese": "痛而叫也",
+          "fanqie": "于罪切",
+          "source": {
+            "work": "廣韻",
+            "witness": "四部叢刊本 卷三 賄韻, 倄小韻",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三"
+          },
+          "editorial_note": "The transcription follows 龍宇純’s interpretation of the initial in the transmitted fanqie. The 集韻 records both 於罪切 and 戶賄切."
+        }
+      ],
+      "editorial_decision": {
+        "id": "gsc-16-07-倄",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Shuowen explicitly analyses 倄 with 肴 as phonetic. Both Guangyun readings refer to pain vocalization. The Jiyun 戶賄切 supports reading the Guangyun 于罪切 with the voiced velar fricative in the first-division 賄 rhyme, following 龍宇純. The Jiyun also records a separate level-tone 于包切 in the edition reproduced by the Ministry of Education, corresponding to 於包切 in the Siku transcription. The classification of that level-tone variant remains open.",
+        "sources": [
+          "說文解字 人部, 大徐本, and the 集韻 facsimiles reproduced in the 教育部異體字字典, https://dict.variants.moe.edu.tw/dictView.jsp?ID=78796&la=0",
+          "廣韻 胡茅切, https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第二",
+          "廣韻 于罪切, https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第三",
+          "集韻 於罪切 and 戶賄切, https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷05/賄第十四",
+          "龍宇純 1965, p. 359, https://www1.ihp.sinica.edu.tw/Publications/Bulletin/889/Article/1408"
+        ]
+      }
+    },
+    {
       "character": "𢼂",
       "in_tex": false,
       "mand2mc_count": 1,
@@ -2514,7 +2584,7 @@
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "Early forms of 教 contain 爻 and 攴, sometimes with 子. Following 李孝定, \\textcite[203--204]{Jin2005ChineseCharacters} identifies 爻 as the phonetic on the evidence of those forms. The \\textit{Guangyun} glosses level-tone 敎 ‘imitate’ and connects departing-tone 敎 ‘teach’ to imitation. It records 𢼂 as an old form of 敎 under 古孝切. The \\textit{Shuowen} records the corresponding old form as 𤕝. The \\textit{Shuowen} analyses 肴 with 爻 as phonetic and 殽 with 肴 as phonetic. The received forms 淆, 餚, 崤, 郩 and 㮁 likewise contain 肴. The \\textit{Jiyun} records 㤊 with 爻 as a variant of 恔 (16-06), which the \\textit{Shuowen} analyses with 交 as phonetic. The \\textit{Guangyun} treats 餚 as a variant of 肴. The \\textit{Jiyun} records 殽 as another spelling of the mountain name 崤. Under 後教切 it groups both 爻 and 殽 with 效 (16-06), distinct from the level-tone readings for a hexagram line and for mixing. Both level-tone readings of 崤 refer to the mountain in Hongnong, although the \\textit{Guangyun} places them in different rhymes (肴 and 豪). The same dictionary lists 䡈 and 較 (16-06) together under 古岳切. Duan Yucai interprets 䡈 as a curved hook on the side of a carriage, emending the transmitted 銅 to 鉤 on the evidence of Li Shan’s quotations. Xu Xuan and his colleagues questioned the \\textit{Shuowen}’s identification of 爻 as phonetic in 駁 (17-15). Wang Jingsong (2024, abstract) distinguishes the early velar or laryngeal forms from a separate labial graph for mottling, which also served as a phonetic in Chu writing.",
+    "text": "Early forms of 教 contain 爻 and 攴, sometimes with 子. Following 李孝定, \\textcite[203--204]{Jin2005ChineseCharacters} identifies 爻 as the phonetic on the evidence of those forms. The \\textit{Guangyun} glosses level-tone 敎 ‘imitate’ and connects departing-tone 敎 ‘teach’ to imitation. It records 𢼂 as an old form of 敎 under 古孝切. The \\textit{Shuowen} records the corresponding old form as 𤕝. The \\textit{Shuowen} analyses 肴 with 爻 as phonetic and 殽 with 肴 as phonetic. The received forms 淆, 餚, 崤, 郩 and 㮁 likewise contain 肴. The \\textit{Shuowen} also identifies 肴 as the phonetic in 倄. For the rising-tone reading of 倄, \\textcite[359]{Long1965ExceptionalFanqie} compares the Tang spelling 羽罪反 and the \\textit{Guangyun} 于罪切 with the \\textit{Jiyun} 戶賄切 and the level-tone 胡茅切. He interprets 于 and 羽 in these fanqie as exceptional spellings of the voiced velar fricative in the first-division 賄 rhyme. The \\textit{Jiyun} records 㤊 with 爻 as a variant of 恔 (16-06), which the \\textit{Shuowen} analyses with 交 as phonetic. The \\textit{Guangyun} treats 餚 as a variant of 肴. The \\textit{Jiyun} records 殽 as another spelling of the mountain name 崤. Under 後教切 it groups both 爻 and 殽 with 效 (16-06), distinct from the level-tone readings for a hexagram line and for mixing. Both level-tone readings of 崤 refer to the mountain in Hongnong, although the \\textit{Guangyun} places them in different rhymes (肴 and 豪). The same dictionary lists 䡈 and 較 (16-06) together under 古岳切. Duan Yucai interprets 䡈 as a curved hook on the side of a carriage, emending the transmitted 銅 to 鉤 on the evidence of Li Shan’s quotations. Xu Xuan and his colleagues questioned the \\textit{Shuowen}’s identification of 爻 as phonetic in 駁 (17-15). Wang Jingsong (2024, abstract) distinguishes the early velar or laryngeal forms from a separate labial graph for mottling, which also served as a phonetic in Chu writing.",
     "sources": [
       {
         "citation": "金真姬. 2005. 常用漢字二百字探源. 國立臺灣師範大學碩士論文, 203–204, §149 教.",
@@ -2571,6 +2641,14 @@
       {
         "citation": "教育部異體字字典, 恔. See the reproduced 說文 and 集韻 entries.",
         "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=58129&la=0"
+      },
+      {
+        "citation": "教育部異體字字典, 倄. See the reproduced 說文, 廣韻 and 集韻 entries.",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=78796&la=0"
+      },
+      {
+        "citation": "龍宇純, 〈例外反切的研究〉, 1965, p. 359.",
+        "url": "https://www1.ihp.sinica.edu.tw/Publications/Bulletin/889/Article/1408"
       }
     ],
     "editorial_basis": "The commentary distinguishes received graphic containment, analyses in the Shuowen, a Qing textual emendation and a modern argument about early graphic origins. Series numbering follows the existing dictionary."

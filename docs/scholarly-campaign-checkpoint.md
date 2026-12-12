@@ -46,9 +46,11 @@ decisions separately as their inventories are verified.
   集韻 departing readings of 爻 and 殽 as spellings of 效.
   Added 㤊 and 䂚 directly under 爻 and 㮁 under 肴, with readings and
   glosses from the 廣韻. The 集韻 links 㤊 to 恔 in 16-06, whose
-  departing reading now carries the same gloss. Check 倄 next. The
-  廣韻 transmits 于罪切, while modern classifications disagree on the
-  initial and the 集韻 also has other readings.
+  departing reading now carries the same gloss. Added 倄 under 肴 with
+  both 廣韻 readings. The commentary explains 龍宇純’s interpretation
+  of 于罪切 on the evidence of the 集韻 and Tang rhyme books. The
+  集韻 level-tone spelling 于包切 remains a distinct item for review.
+  Check 誵 and 訤 next against the 集韻 and the other transmitted sources.
 - **16-06 交 and 17-15 駁.** Restored 古孝切 for 較 from the 澤存堂本
   and glossed both readings. Restored the level and departing readings of
   鉸, with a scissors gloss shared with the rising reading and the additional
