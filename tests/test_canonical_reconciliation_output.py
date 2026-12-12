@@ -335,6 +335,28 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textit{kaew} ‘Han settlement in Pei’', graph)
         self.assertIn('\\textit{ḫaewH} ‘river in Changshan’', graph)
 
+    def test_jie_readings_follow_the_graphs_in_the_nested_he_branch(self):
+        entry = self.entry('35-21')
+        self.assertNotIn('\\gsctarget{35-01}', self.book)
+        member = entry.index('\\item {\\Large{盍}}')
+        branch = entry[member:entry.index('\\item {\\Large{劫}}', member)]
+        for start, end, readings in [
+            ('嗑', '蓋', {'haep': 'sound of laughter', 'kap': 'talkative',
+                        'ḫap': 'in the hexagram name 噬嗑'}),
+            ('蓋', '闔', {'ḫap': 'mat used as a cover', 'kap': 'surname',
+                        'kayH': 'a cover; to cover; sentence opener'}),
+            ('溘', '磕', {'khap': 'suddenly',
+                        'khayH': 'of a boat, to run aground on sand'}),
+            ('磕', '饁', {'khayH': 'sound of stone in 硠磕', 'khap': 'sound of stone',
+                        'khat': 'sound of stone', 'ḫap': 'sound of stone'}),
+        ]:
+            with self.subTest(graph=start):
+                graph = branch.split(f'\n{start}\t', 1)[1].split(f'\n{end}\t', 1)[0]
+                for reading, gloss in readings.items():
+                    self.assertIn(f'\\textit{{{reading}}} ‘{gloss}’', graph)
+        self.assertIn('\\textit{ḫap} ‘to cover; why not?’',
+                      entry.split('\\item {\\Large{盇}}', 1)[1].split('\n葢\t', 1)[0])
+
     def test_yao_readings_and_carriage_fitting_gloss(self):
         entry = self.entry('16-07')
         parent = entry.index('{肴}')

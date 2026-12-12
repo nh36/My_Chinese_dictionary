@@ -12,13 +12,13 @@ These are observations about the printed source. All three identifiers
 are inactive in the canonical plan. The dictionary uses Schuessler's
 numbering to identify series and uses the best available evidence to
 determine their structure, including nesting historically related
-subordinate phonetics. The canonical 劫 series (35-21) already nests 盍
-and descendants including 怯, 法, 灋, 嗑, 蓋, 闔, 榼 and 溘.
-Check the individual graphs and readings of 35-01 against that hierarchy.
-Review 01-08 and 35-01 together because both discuss 去 and 胠, and check
-the note in 26-10 to which 29-05 refers. Trace the
-graphs in the canonical plan and the earlier editorial materials before
-proposing either a nested placement or a separately displayed series.
+subordinate phonetics. Two historical generated editions duplicated the
+same set of 21 graphs under 35-01 and 35-21. The canonical 劫 series
+(35-21) retains 15 of those graphs, including the branch headed by 盍.
+The six remaining historical proposals concern 去, 呿, 祛, 袪, 麮 and 胠.
+Compare their readings and early forms with the witness evidence for
+㰦 and 㧁 before adjudicating their placement. For 29-05, check the note
+in 26-10 and compare the early analyses of 季.
 The 126 hand-authored blocks have a separate technical preservation audit.
 
 The ledger tracks retrospective review, series reconciliation, historical
@@ -30,6 +30,13 @@ decisions separately as their inventories are verified.
 
 ## Series under review
 
+- **35-21 劫 and 35-01 去.** Corrected the Middle Chinese forms for
+  匣 and 曉 in the 盍 branch and the 泰 reading of 磕. Added two readings
+  of 嗑, the 蓋 surname reading, the 船著沙 reading of 溘, and two readings
+  of 磕, with 17 reading-specific glosses across eight graphs. The commentary
+  compares Zhang Shuigen’s analysis of 灋 and the two uses of 㰦 in the
+  Shanghai Museum bamboo 周易 with Yang Huaiyuan and Sun Yinqiong’s
+  proposal that 去 and 盍 have a common graphic origin.
 - **01-01 古.** Added 㼋 under 古 with 古胡切 and a gourd gloss, and 㕆
   with both transmitted readings. The Dunhuang manuscript P.5531 confirms
   the pairing of 茹 and 㼋 at 人渚切. Whether 㼋 has this second reading or
