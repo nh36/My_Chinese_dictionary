@@ -15,9 +15,12 @@ determine their structure, including nesting historically related
 subordinate phonetics. Two historical generated editions duplicated the
 same set of 21 graphs under 35-01 and 35-21. The canonical 劫 series
 (35-21) retains 15 of those graphs, including the branch headed by 盍.
-The six remaining historical proposals concern 去, 呿, 祛, 袪, 麮 and 胠.
-Compare their readings and early forms with the uses of 㰦 in the
-Shanghai Museum bamboo 周易 before adjudicating their placement.
+Reviewed the six other historical proposals individually. The transmitted
+readings of 去, 祛, 袪 and 麮 support an open-rhyme group. 呿 and 胠
+have readings in both groups. The archived placement of these six
+under 盍 is unsupported as a group. Their canonical placement remains
+open pending comparison of the early forms and the disputed transcriptions
+of the Shanghai Museum bamboo 周易.
 For 29-05, check the note
 in 26-10 and compare the early analyses of 季.
 The 126 hand-authored blocks have a separate technical preservation audit.
@@ -112,9 +115,11 @@ decisions separately as their inventories are verified.
   通 reading with its witness basis. The 宋本 and 四部叢刊本 write 蹱 at
   丑用切, where the 四庫全書 transcription has 踵. Glossed 鍾 and 鐘
   separately under 重 and 童 and added 集韻 朱用切 for 鍾, which has both
-  vessel and instrument glosses. Glossed 童 and 僮 under 徒紅切. Continue
-  through the members under 童 and 動 and compare their placements in the
-  historical editions.
+  vessel and instrument glosses. Glossed 童 and 僮 under 徒紅切. Added
+  䡴 and 艟 directly under 童. Restored 幢 at 直絳切 and glossed both
+  readings of 幢, 撞 and 憧. The entry compares the chariot and boat
+  readings of 䡴 and 艟 at 尺容切, 直絳切 and 徒紅切. Continue with 罿,
+  𤺄 and 𣦟 under 童 and the readings and components under 動.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing

@@ -470,6 +470,23 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         servant = tong[tong.index('\n僮\t'):tong.index('\n瞳\t')]
         self.assertIn(r'\textit{duwṅ} ‘servant; obstinate; foolish; surname’', servant)
 
+    def test_tong_vehicle_and_boat_readings_stay_with_their_graphs(self):
+        tong = self.entry('12-08').split(r'\item {\Large{童}}', 1)[1]
+        tong = tong.split(r'\end{itemize}', 1)[0]
+        carriage = tong.split('\n幢\t', 1)[1].split('\n撞\t', 1)[0]
+        strike = tong.split('\n撞\t', 1)[1].split('\n僮\t', 1)[0]
+        vehicle, boat = tong.split('\n䡴\n', 1)[1].split('\n艟\n', 1)
+        self.assertIn(r'\textit{ḍaewṅ} ‘banner; standard’', carriage)
+        self.assertIn(r'\textit{ḍaewṅH} ‘canopy on an imperial consort’s carriage’', carriage)
+        self.assertIn(r'\textit{ḍaewṅH} ‘strike a bell’', strike)
+        self.assertIn(r'\textsuperscript{vehic·}toṅ', vehicle)
+        self.assertIn(r'\textit{chiəwṅ} ‘war chariot for breaking enemy ranks’', vehicle)
+        self.assertIn(r'\textit{ḍaewṅH} ‘siege vehicle for attacking city walls’', vehicle)
+        self.assertIn(r'\textsuperscript{nav·}toṅ', boat)
+        self.assertIn(r'\textit{chiəwṅ} ‘warship, in 艟艨 or 艨艟’', boat)
+        self.assertIn(r'\textit{ḍaewṅH} ‘a kind of short boat’', boat)
+        self.assertIn(r'\textit{duwṅ} ‘warship, in 艨艟’', boat)
+
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:
             dest = Path(name)

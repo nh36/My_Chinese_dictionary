@@ -3973,6 +3973,187 @@
         "phonetic_hint": "童"
       },
       "resolved_node_root": null
+    },
+    {
+      "character": "䡴",
+      "in_tex": false,
+      "shengfu_character_rows": [],
+      "semantic_assignment": {
+        "abbreviation": "vehic",
+        "position": "prefix-dot",
+        "semantic_component": "車",
+        "source": "The 說文 identifies 車 as semantic and 童 as phonetic."
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{vehic·}toṅ₂}},",
+      "render_latex": "䡴\n{\\large{\\textsuperscript{vehic·}toṅ₂}},\n\\textit{chiəwṅ};\n\\textit{ḍaewṅH};",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻 尺容切; 廣韻 直絳切",
+        "display_forms": [
+          "chiəwṅ",
+          "ḍaewṅH"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "童",
+        "parent_display_line": null,
+        "parent_rhs_snippet": null,
+        "parent_kind": "candidate",
+        "source": "editorial_decision",
+        "phonetic_hint": "童"
+      },
+      "reading_glosses": [
+        {
+          "id": "12-08-䡴-chiəwṅ",
+          "status": "approved",
+          "reading": "chiəwṅ",
+          "english": "war chariot for breaking enemy ranks",
+          "source_gloss_chinese": "䧟陣車",
+          "fanqie": "尺容切",
+          "source": {
+            "work": "廣韻",
+            "witness": "四庫全書原本 卷一, 鍾韻 level tone, 𧘂小韻",
+            "url": "https://zh.wikisource.org/wiki/原本廣韻_(四庫全書本)/卷1/1"
+          }
+        },
+        {
+          "id": "12-08-䡴-ḍaewṅH",
+          "status": "approved",
+          "reading": "ḍaewṅH",
+          "english": "siege vehicle for attacking city walls",
+          "source_gloss_chinese": "衝城戰車",
+          "fanqie": "直絳切",
+          "source": {
+            "work": "廣韻",
+            "witness": "宋本 卷四, 絳韻 departing tone, 䡴小韻",
+            "url": "https://ctext.org/text.pl?if=en&node=305006"
+          }
+        }
+      ],
+      "editorial_decision": {
+        "id": "gsc-12-08-䡴",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The 說文 identifies 車 as semantic and 童 as phonetic. The 廣韻 distinguishes a vehicle used to break enemy ranks at 尺容切 and a siege vehicle for attacking city walls at 直絳切.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "四庫全書原本 卷一, 鍾韻 level tone, 𧘂小韻",
+            "url": "https://zh.wikisource.org/wiki/原本廣韻_(四庫全書本)/卷1/1"
+          },
+          {
+            "work": "廣韻",
+            "witness": "宋本 卷四, 絳韻 departing tone, 䡴小韻",
+            "url": "https://ctext.org/text.pl?if=en&node=305006"
+          },
+          {
+            "work": "說文解字",
+            "witness": "大徐本 車部, 香港中文大學《漢語多功能字庫》",
+            "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/searchShuowen.php?field=1%2C2%2C3%2C4%2C5%2C6%2C7&page=7&q=%E5%B0%BA"
+          }
+        ]
+      }
+    },
+    {
+      "character": "艟",
+      "in_tex": false,
+      "shengfu_character_rows": [],
+      "semantic_assignment": {
+        "abbreviation": "nav",
+        "position": "prefix-dot",
+        "semantic_component": "舟",
+        "source": "The received graph has 舟 on the left and 童 on the right."
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{nav·}toṅ₂}},",
+      "render_latex": "艟\n{\\large{\\textsuperscript{nav·}toṅ₂}},\n\\textit{chiəwṅ};\n\\textit{ḍaewṅH};\n\\textit{duwṅ};",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻 尺容切; 廣韻 直絳切; 附釋文互註禮部韻略 徒紅切",
+        "display_forms": [
+          "chiəwṅ",
+          "ḍaewṅH",
+          "duwṅ"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "童",
+        "parent_display_line": null,
+        "parent_rhs_snippet": null,
+        "parent_kind": "candidate",
+        "source": "editorial_decision",
+        "phonetic_hint": "童"
+      },
+      "reading_glosses": [
+        {
+          "id": "12-08-艟-chiəwṅ",
+          "status": "approved",
+          "reading": "chiəwṅ",
+          "english": "warship, in 艟艨 or 艨艟",
+          "source_gloss_chinese": "艟艨戰船",
+          "fanqie": "尺容切",
+          "source": {
+            "work": "廣韻",
+            "witness": "四庫全書原本 卷一, 鍾韻 level tone, 𧘂小韻",
+            "url": "https://zh.wikisource.org/wiki/原本廣韻_(四庫全書本)/卷1/1"
+          }
+        },
+        {
+          "id": "12-08-艟-ḍaewṅH",
+          "status": "approved",
+          "reading": "ḍaewṅH",
+          "english": "a kind of short boat",
+          "source_gloss_chinese": "短船名",
+          "fanqie": "直絳切",
+          "source": {
+            "work": "廣韻",
+            "witness": "宋本 卷四, 絳韻 departing tone, 䡴小韻",
+            "url": "https://ctext.org/text.pl?if=en&node=305006"
+          }
+        },
+        {
+          "id": "12-08-艟-duwṅ",
+          "status": "approved",
+          "reading": "duwṅ",
+          "english": "warship, in 艨艟",
+          "source_gloss_chinese": "艨艟戰船",
+          "fanqie": "徒紅切",
+          "source": {
+            "work": "附釋文互註禮部韻略",
+            "witness": "四庫全書本 卷一, 東韻 level tone, 同小韻",
+            "url": "https://zh.wikisource.org/wiki/附釋文互註禮部韻略_(四庫全書本)/卷1/1"
+          }
+        }
+      ],
+      "editorial_decision": {
+        "id": "gsc-12-08-艟",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 舟 on the left and 童 on the right. The 宋本廣韻 gives 艨艟 for the 鍾 reading and a short boat for the 絳 reading. The 附釋文互註禮部韻略 has 艟艨 under 昌容切 and also records the warship word under 徒紅切 in 東.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "四庫全書原本 卷一, 鍾韻 level tone, 𧘂小韻",
+            "url": "https://zh.wikisource.org/wiki/原本廣韻_(四庫全書本)/卷1/1"
+          },
+          {
+            "work": "廣韻",
+            "witness": "宋本 卷四, 絳韻 departing tone, 䡴小韻",
+            "url": "https://ctext.org/text.pl?if=en&node=305006"
+          },
+          {
+            "work": "附釋文互註禮部韻略",
+            "witness": "四庫全書本 卷一, 東韻 level tone, 同小韻",
+            "url": "https://zh.wikisource.org/wiki/附釋文互註禮部韻略_(四庫全書本)/卷1/1"
+          },
+          {
+            "work": "廣韻",
+            "witness": "宋本 卷一 and 卷四, 艟",
+            "url": "https://ctext.org/dictionary.pl?char=%E8%89%9F&if=gb"
+          }
+        ]
+      }
     }
   ],
   "all_candidates": [
@@ -5809,9 +5990,152 @@
       "add_display_forms": [
         "ciəwṅH"
       ]
+    },
+    {
+      "id": "12-08-幢-departing-reading",
+      "status": "approved",
+      "scope": "add one displayed Middle Chinese reading",
+      "provenance": "宋本廣韻 絳韻 直絳切, 䡴小韻, 后妃車幰. The entry also appears in the 四部叢刊本.",
+      "target": {
+        "character": "幢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8738"
+        }
+      },
+      "add_display_forms": [
+        "ḍaewṅH"
+      ],
+      "sources": [
+        {
+          "work": "廣韻",
+          "witness": "宋本 卷四, 絳韻 departing tone, 䡴小韻",
+          "url": "https://ctext.org/text.pl?if=en&node=305006"
+        }
+      ]
     }
   ],
   "canonical_reading_glosses": [
+    {
+      "id": "12-08-幢-ḍaewṅ",
+      "status": "approved",
+      "target": {
+        "character": "幢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8738"
+        }
+      },
+      "reading": "ḍaewṅ",
+      "english": "banner; standard",
+      "source_gloss_chinese": "旛幢",
+      "fanqie": "宅江切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷一, 江韻 level tone, 幢小韻",
+        "url": "https://ctext.org/text.pl?if=en&node=288758"
+      }
+    },
+    {
+      "id": "12-08-幢-ḍaewṅH",
+      "status": "approved",
+      "target": {
+        "character": "幢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8738"
+        }
+      },
+      "reading": "ḍaewṅH",
+      "english": "canopy on an imperial consort’s carriage",
+      "source_gloss_chinese": "后妃車幰",
+      "fanqie": "直絳切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷四, 絳韻 departing tone, 䡴小韻",
+        "url": "https://ctext.org/text.pl?if=en&node=305006"
+      }
+    },
+    {
+      "id": "12-08-撞-ḍaewṅ",
+      "status": "approved",
+      "target": {
+        "character": "撞",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8740"
+        }
+      },
+      "reading": "ḍaewṅ",
+      "english": "strike; collide; strike a bell",
+      "source_gloss_chinese": "撞突也；撞鐘撞擊也",
+      "fanqie": "宅江切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷一, 江韻 level tone, 幢小韻",
+        "url": "https://ctext.org/text.pl?if=en&node=288758"
+      }
+    },
+    {
+      "id": "12-08-撞-ḍaewṅH",
+      "status": "approved",
+      "target": {
+        "character": "撞",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8740"
+        }
+      },
+      "reading": "ḍaewṅH",
+      "english": "strike a bell",
+      "source_gloss_chinese": "撞鐘",
+      "fanqie": "直絳切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷四, 絳韻 departing tone, 䡴小韻",
+        "url": "https://ctext.org/text.pl?if=en&node=305006"
+      }
+    },
+    {
+      "id": "12-08-憧-ḍaewṅH",
+      "status": "approved",
+      "target": {
+        "character": "憧",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8728"
+        }
+      },
+      "reading": "ḍaewṅH",
+      "english": "fierce and obstinate, in 戇憧",
+      "source_gloss_chinese": "戇憧兇頑皃",
+      "fanqie": "直絳切",
+      "source": {
+        "work": "廣韻",
+        "witness": "宋本 卷四, 絳韻 departing tone, 䡴小韻",
+        "url": "https://ctext.org/text.pl?if=en&node=305006"
+      }
+    },
+    {
+      "id": "12-08-憧-chiəwṅ",
+      "status": "approved",
+      "target": {
+        "character": "憧",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8728"
+        }
+      },
+      "reading": "chiəwṅ",
+      "english": "going back and forth, in 憧憧",
+      "source_gloss_chinese": "憧憧往來皃",
+      "fanqie": "尺容切",
+      "source": {
+        "work": "廣韻",
+        "witness": "四庫全書原本 卷一, 鍾韻 level tone, 𧘂小韻",
+        "url": "https://zh.wikisource.org/wiki/原本廣韻_(四庫全書本)/卷1/1"
+      }
+    },
     {
       "id": "12-08-重-ḍiəwṅ",
       "status": "approved",
@@ -6078,7 +6402,7 @@
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The \\textit{Guangyun} distinguishes a level-tone reading of 重, glossed ‘repeat’, a rising-tone reading, glossed ‘thick’, and a departing-tone reading, glossed ‘do again’. \\textcite[29--31]{Huang1990Zhong} discusses their distribution and meanings in early texts. These lexical distinctions do not by themselves establish separate phonetic values for the graphic element. Under 童, the \\textit{Guangyun} gives 穜 the same agricultural sense under both 徒紅切 and 直容切. The two readings illustrate alternation across the 東 and 鍾 rhymes without a corresponding distinction in the transmitted glosses. The \\textit{Guangyun} groups 鍾 and 鐘 under 職容切. It glosses 鍾 as a wine vessel and capacity measure, and 鐘 as a musical instrument. The \\textit{Shuowen} assigns the graphs to distinct phonetics, 重 and 童 respectively. In usage the distinction can overlap: the \\textit{Song shu} quotation of the \\textit{Zhou li} writes 鍾 for bells, and the \\textit{Jiyun} offers both vessel and instrument glosses for 鍾 under 朱用切. Under 丑用切, the 四庫全書 transcription has 踵 for an irregular gait in 躘踵, where the 宋本 and 四部叢刊本 have head graph 蹱. The pupil gloss of 瞳 belongs to 徒紅切. The 四庫全書 edition gives 曈 under both 徒紅切 and 他紅切 with a dawn gloss, and also records the rising-tone 他孔切. \\textcite[9]{Tang1936Guangyun} proposed restoring 潼 under 他紅切 on the evidence of the Lu and Wang Tang-period \\textit{Qieyun} witnesses. 潼 is independently attested in the \\textit{Guangyun} under 徒紅切 and 尺容切.",
+    "text": "The \\textit{Guangyun} distinguishes a level-tone reading of 重, glossed ‘repeat’, a rising-tone reading, glossed ‘thick’, and a departing-tone reading, glossed ‘do again’. \\textcite[29--31]{Huang1990Zhong} discusses their distribution and meanings in early texts. These lexical distinctions do not by themselves establish separate phonetic values for the graphic element. Under 童, the \\textit{Guangyun} gives 穜 the same agricultural sense under both 徒紅切 and 直容切. The two readings illustrate alternation across the 東 and 鍾 rhymes without a corresponding distinction in the transmitted glosses. The \\textit{Guangyun} groups 鍾 and 鐘 under 職容切. It glosses 鍾 as a wine vessel and capacity measure, and 鐘 as a musical instrument. The \\textit{Shuowen} assigns the graphs to distinct phonetics, 重 and 童 respectively. In usage the distinction can overlap: the \\textit{Song shu} quotation of the \\textit{Zhou li} writes 鍾 for bells, and the \\textit{Jiyun} offers both vessel and instrument glosses for 鍾 under 朱用切. Under 丑用切, the 四庫全書 transcription has 踵 for an irregular gait in 躘踵, where the 宋本 and 四部叢刊本 have head graph 蹱. The pupil gloss of 瞳 belongs to 徒紅切. The 四庫全書 edition gives 曈 under both 徒紅切 and 他紅切 with a dawn gloss, and also records the rising-tone 他孔切. \\textcite[9]{Tang1936Guangyun} proposed restoring 潼 under 他紅切 on the evidence of the Lu and Wang Tang-period \\textit{Qieyun} witnesses. 潼 is independently attested in the \\textit{Guangyun} under 徒紅切 and 尺容切. \\par In the 童 branch, the \\textit{Guangyun} groups 䡴, 艟, 幢, 撞 and 憧 at 直絳切. Its glosses distinguish a siege vehicle, a short boat, a carriage canopy, striking a bell, and obstinacy in 戇憧. Under 尺容切, 䡴 denotes a chariot for breaking enemy ranks, 艟 occurs in the name of a warship, and 憧憧 describes going back and forth. The \\textit{Libu yunlüe} also gives an 東 reading for 艟 in 艨艟. The two 江 and 絳 readings of 撞 share the sense ‘strike a bell’.",
     "sources": [
       {
         "work": "廣韻",
@@ -6184,6 +6508,18 @@
           "朱用切 鍾"
         ],
         "url": "https://dict.variants.moe.edu.tw/book_piece/026/1134286.png"
+      },
+      {
+        "citation": "廣韻, 四庫全書原本 卷一, 鍾韻 level tone, 𧘂小韻.",
+        "url": "https://zh.wikisource.org/wiki/原本廣韻_(四庫全書本)/卷1/1"
+      },
+      {
+        "citation": "廣韻, 宋本 卷四, 絳韻 departing tone, 䡴小韻.",
+        "url": "https://ctext.org/text.pl?if=en&node=305006"
+      },
+      {
+        "citation": "附釋文互註禮部韻略, 四庫全書本 卷一, 東韻 level tone, 同小韻.",
+        "url": "https://zh.wikisource.org/wiki/附釋文互註禮部韻略_(四庫全書本)/卷1/1"
       }
     ],
     "editorial_basis": "Traditional reading-specific glosses and an independent study of their distribution; the phonetic value is not inferred solely from lexical senses."
