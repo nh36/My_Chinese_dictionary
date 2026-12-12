@@ -291,10 +291,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         parent = entry.index('{肴}')
         group_end = entry.index('\\end{itemize}', parent)
         member = entry.index('\n倄\n', parent, group_end)
-        graph = entry[member:group_end]
+        next_member = entry.index('\n誵\n', member, group_end)
+        graph = entry[member:next_member]
         self.assertIn('\\textsuperscript{hom·}', graph)
         self.assertIn('\\textit{ḫaew} ‘cry of pain; to prick’', graph)
         self.assertIn('\\textit{ḫwəyX} ‘to cry out in pain’', graph)
+        self.assertEqual(graph.count('\\textit{ḫaew}'), 1)
+        self.assertIn('何交切 and 于包切, both transcribed ḫaew', entry)
         self.assertIn('\\textcite[359]{Long1965ExceptionalFanqie}', entry)
 
     def test_yao_and_jiao_variants_keep_their_graphic_placements(self):
@@ -321,6 +324,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textsuperscript{alut·}', graph)
         self.assertIn('\\textit{kaew} ‘bag’', graph)
         self.assertIn('\\textit{ḫaew} ‘bag’', graph)
+
+    def test_jiao_keeps_the_three_witnessed_readings_of_洨(self):
+        entry = self.entry('16-06')
+        member = entry.index('\n洨\n')
+        self.assertLess(member, entry.index('\\begin{itemize}'))
+        graph = entry[member:].split('\\item', 1)[0]
+        self.assertIn('\\textsuperscript{aq·}', graph)
+        self.assertIn('\\textit{ḫaew} ‘river in Changshan; county in Pei’', graph)
+        self.assertIn('\\textit{kaew} ‘Han settlement in Pei’', graph)
+        self.assertIn('\\textit{ḫaewH} ‘river in Changshan’', graph)
 
     def test_yao_readings_and_carriage_fitting_gloss(self):
         entry = self.entry('16-07')

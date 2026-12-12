@@ -5126,6 +5126,122 @@
           }
         ]
       }
+    },
+    {
+      "character": "洨",
+      "in_tex": false,
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "6733",
+          "character": "洨",
+          "phonetic_component": "交",
+          "component_level": "1",
+          "secondary_component": null,
+          "fanqie": "胡茅",
+          "source": "广韵",
+          "oc_initial": "ɡʳ",
+          "oc_rhyme": "e̠w",
+          "oc_syllable": "ɡʳe̠w"
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "aq",
+        "position": "prefix-dot",
+        "semantic_component": "水",
+        "source": "Shuowen analyses 洨 as 水 with phonetic 交."
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{aq·}k\\textoverset{a}{a}w}},",
+      "render_latex": "洨\n{\\large{\\textsuperscript{aq·}k\\textoverset{a}{a}w}},\n\\textit{ḫaew};\n\\textit{kaew};\n\\textit{ḫaewH};",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻 胡茅切; 集韻 居肴切 and 後教切",
+        "display_forms": [
+          "ḫaew",
+          "kaew",
+          "ḫaewH"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-series-head",
+        "parent_character": "交",
+        "parent_kind": "series-head",
+        "source": "independently-verified-graphic-analysis",
+        "phonetic_hint": "交"
+      },
+      "reading_glosses": [
+        {
+          "id": "16-06-洨-ḫaew",
+          "status": "approved",
+          "reading": "ḫaew",
+          "english": "river in Changshan; county in Pei",
+          "source_gloss_chinese": "水名出常山又縣名在沛郡",
+          "fanqie": "胡茅切",
+          "source": {
+            "work": "廣韻",
+            "witness": "四部叢刊本 卷二 平聲 肴韻, 肴小韻",
+            "url": "https://wk.100ke.info/zh/廣韻_(四部叢刊本)/卷第二"
+          }
+        },
+        {
+          "id": "16-06-洨-kaew",
+          "status": "approved",
+          "reading": "kaew",
+          "english": "Han settlement in Pei",
+          "source_gloss_chinese": "邑名漢有洨侯",
+          "fanqie": "居肴切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本 卷三 平聲 爻韻, 交小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+          }
+        },
+        {
+          "id": "16-06-洨-ḫaewH",
+          "status": "approved",
+          "reading": "ḫaewH",
+          "english": "river in Changshan",
+          "source_gloss_chinese": "水名出陘井山東南至廮陶入泜",
+          "fanqie": "後教切",
+          "source": {
+            "work": "集韻",
+            "witness": "教育部異體字字典所引本, p. 582, 去聲 效韻, 效小韻",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1125981.png"
+          }
+        }
+      ],
+      "editorial_decision": {
+        "id": "gsc-16-06-洨",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Shuowen gives 交 as phonetic. The Guangyun distinguishes the Changshan river from the Pei county. The Jiyun separately records the settlement under 居肴切 and the Changshan river under 後教切.",
+        "sources": [
+          {
+            "work": "說文解字",
+            "witness": "大徐本 水部, 教育部異體字字典所引本",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/001/241116.png"
+          },
+          {
+            "work": "廣韻",
+            "witness": "四部叢刊本 卷二 平聲 肴韻, 肴小韻",
+            "url": "https://wk.100ke.info/zh/廣韻_(四部叢刊本)/卷第二"
+          },
+          {
+            "work": "集韻",
+            "witness": "四庫全書本 卷三 平聲 爻韻, 交小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+          },
+          {
+            "work": "集韻",
+            "witness": "教育部異體字字典所引本, p. 582, 去聲 效韻, 效小韻",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1125981.png"
+          },
+          {
+            "work": "漢書",
+            "witness": "地理志下, 常山郡 and 沛郡, with 顏師古’s commentary",
+            "url": "https://zh.wikisource.org/zh-hant/漢書顏師古註/地理志"
+          }
+        ]
+      }
     }
   ],
   "all_candidates": [
@@ -8315,7 +8431,7 @@
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The early forms of 交 depict a person with crossed legs. The \\textit{Shuowen} records 䢒 with 辵 and phonetic 交 for ‘come together’. Duan Yucai takes 交 in this sense as a loan of the graph for crossed legs. The \\textit{Shuowen} gives 𪁉, with 鳥 on the left, for the bird name now written 鵁鶄. Both positions of 鳥 occur with 交 as phonetic.\\par The received form 較 contains 車 and 交. The bronze forms catalogued with 䡈 (16-07) contain 車 and 爻, with an additional 攴 in one bronze form. The \\textit{Shuowen} also analyses 䡈 with 爻 as phonetic. The \\textit{Guangyun} groups both graphs under 古岳切. It further gives 較 a departing-tone reading under 古孝切, glossed ‘unequal’ with a cross-reference to the reading of 角. The two entries index the received forms under their respective components and cross-reference the older graphic evidence. For 駮 with 交, see 17-15.\\par 歐佳 reads 挍 on the Cao Wei tomb tags from Xizhucun, Luoyang, as a verb for attaching ornament. The tags name materials that include pearls, making a single metalworking technique too narrow an explanation. The transmitted \\textit{Nan Qi shu} has 校飾 for ornamental fittings on carriages where the later \\textit{Tongdian} has 鉸飾. The Famen Temple inventory of 874 uses 裝鉸 for a reliquary case whose gilded silver edging survives. 歐佳 takes the metal radical in this use of 鉸 as a later differentiation of 校, converging with the existing graph for ‘scissors’.\\par The \\textit{Guangyun} glosses 傚 with 敎 and quotes the \\textit{Odes} with Mao's explanation ‘take as a model’. The Mao Gong ding has 效 in an injunction addressed to the king's appointee. Wang Guowei read the verb as ‘instruct’, while Yu Xingwu took it as ‘emulate’. Zhu Guofan argues for Wang's reading from parallel bronze injunctions and from 效 in the \\textit{Shangshu} chapter ‘Zi cai’, where a ruler acts upon his officials. The two senses occur within the same departing-tone group. Compare 教 in 16-07.\\par The \\textit{Shuowen} analyses 齩 ‘gnaw a bone’ as 齒 and phonetic 交. Duan Yucai observes that 咬, which the \\textit{Guangyun} uses for a bird call under 古肴切, also came to write this verb. The \\textit{Jiyun} groups both graphs under 五巧切 for that sense.\\par The \\textit{Guangyun} places 姣 ‘licentious’ under 胡茅切 and 姣 ‘beautiful or alluring’ under 古巧切. The \\textit{Jiyun} also has ‘licentious’ under 後教切, and under 何交切 it cites the \\textit{Shuowen} gloss 好. The level and departing tones thus share one sense, while the level and rising tones share another.",
+    "text": "The early forms of 交 depict a person with crossed legs. The \\textit{Shuowen} records 䢒 with 辵 and phonetic 交 for ‘come together’. Duan Yucai takes 交 in this sense as a loan of the graph for crossed legs. The \\textit{Shuowen} gives 𪁉, with 鳥 on the left, for the bird name now written 鵁鶄. Both positions of 鳥 occur with 交 as phonetic.\\par The received form 較 contains 車 and 交. The bronze forms catalogued with 䡈 (16-07) contain 車 and 爻, with an additional 攴 in one bronze form. The \\textit{Shuowen} also analyses 䡈 with 爻 as phonetic. The \\textit{Guangyun} groups both graphs under 古岳切. It further gives 較 a departing-tone reading under 古孝切, glossed ‘unequal’ with a cross-reference to the reading of 角. The two entries index the received forms under their respective components and cross-reference the older graphic evidence. For 駮 with 交, see 17-15.\\par 歐佳 reads 挍 on the Cao Wei tomb tags from Xizhucun, Luoyang, as a verb for attaching ornament. The tags name materials that include pearls, making a single metalworking technique too narrow an explanation. The transmitted \\textit{Nan Qi shu} has 校飾 for ornamental fittings on carriages where the later \\textit{Tongdian} has 鉸飾. The Famen Temple inventory of 874 uses 裝鉸 for a reliquary case whose gilded silver edging survives. 歐佳 takes the metal radical in this use of 鉸 as a later differentiation of 校, converging with the existing graph for ‘scissors’.\\par The \\textit{Guangyun} glosses 傚 with 敎 and quotes the \\textit{Odes} with Mao's explanation ‘take as a model’. The Mao Gong ding has 效 in an injunction addressed to the king's appointee. Wang Guowei read the verb as ‘instruct’, while Yu Xingwu took it as ‘emulate’. Zhu Guofan argues for Wang's reading from parallel bronze injunctions and from 效 in the \\textit{Shangshu} chapter ‘Zi cai’, where a ruler acts upon his officials. The two senses occur within the same departing-tone group. Compare 教 in 16-07.\\par The \\textit{Shuowen} analyses 齩 ‘gnaw a bone’ as 齒 and phonetic 交. Duan Yucai observes that 咬, which the \\textit{Guangyun} uses for a bird call under 古肴切, also came to write this verb. The \\textit{Jiyun} groups both graphs under 五巧切 for that sense.\\par The \\textit{Guangyun} places 姣 ‘licentious’ under 胡茅切 and 姣 ‘beautiful or alluring’ under 古巧切. The \\textit{Jiyun} also has ‘licentious’ under 後教切, and under 何交切 it cites the \\textit{Shuowen} gloss 好. The level and departing tones thus share one sense, while the level and rising tones share another.\\par The \\textit{Shuowen} analyses 洨 with 水 and phonetic 交 and records both the river in Changshan and a county in Pei. Yan Shigu gives both 效 and 爻 as readings for the northern river, in agreement with the departing and level readings in the \\textit{Jiyun}. In the Pei section, Yan gives 肴 for a different river, named by Ying Shao as flowing south into the Huai. The \\textit{Jiyun} also records 居肴切 for the settlement associated with the Han marquisate.",
     "sources": [
       {
         "citation": "香港中文大學, 漢語多功能字庫, 較 and 䡈, bronze graphs and analysis.",
@@ -8376,6 +8492,26 @@
       {
         "citation": "集韻 四庫全書本 卷八 效韻, 效小韻 (後教切).",
         "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+      },
+      {
+        "citation": "說文解字, 大徐本 水部, 教育部異體字字典所引本.",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/001/241116.png"
+      },
+      {
+        "citation": "廣韻, 四部叢刊本 卷二 平聲 肴韻, 肴小韻.",
+        "url": "https://wk.100ke.info/zh/廣韻_(四部叢刊本)/卷第二"
+      },
+      {
+        "citation": "集韻, 四庫全書本 卷三 平聲 爻韻, 交小韻.",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+      },
+      {
+        "citation": "集韻, 教育部異體字字典所引本, p. 582, 去聲 效韻, 效小韻.",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1125981.png"
+      },
+      {
+        "citation": "漢書, 地理志下, 常山郡 and 沛郡, with 顏師古’s commentary.",
+        "url": "https://zh.wikisource.org/zh-hant/漢書顏師古註/地理志"
       }
     ],
     "editorial_basis": "Preserve the received graphic indexing and distinguish it from the historical analysis of the carriage word. Attribute the interpretation of the tomb tags and the differentiation of 鉸 to 歐佳. Keep inscriptional usage separate from individual rhyme-book readings."
