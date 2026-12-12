@@ -487,6 +487,22 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ḍaewṅH} ‘a kind of short boat’', boat)
         self.assertIn(r'\textit{duwṅ} ‘warship, in 艨艟’', boat)
 
+    def test_tong_and_zhong_variant_spellings_stay_in_their_branches(self):
+        direct, tong = self.entry('12-08').split(r'\item {\Large{童}}', 1)
+        tong = tong.split(r'\end{itemize}', 1)[0]
+        for branch, character, following, semantic, gloss in (
+            (direct, '踵', '鍾', 'ped·', r'\textit{ciəwṅX} ‘heel; foot; follow;'),
+            (direct, '尰', '董', 'claud·', r'\textit{jiəwṅX} ‘swelling of the feet’'),
+            (tong, '𤺄', '幢', 'infirm·', r'\textit{jiəwṅX} ‘swelling of the feet’'),
+            (tong, '𣦟', '鐘', 'cess·', r'\textit{ciəwṅX} ‘heel (variant also written 歱 and 踵)’'),
+        ):
+            node = branch.split(f'\n{character}\t', 1)[1].split(f'\n{following}\t', 1)[0]
+            self.assertIn(rf'\textsuperscript{{{semantic}}}toṅ', node)
+            self.assertIn(gloss, node)
+        net = tong.split('\n罿\t', 1)[1].split('\n𤺄\t', 1)[0]
+        self.assertIn(r'\textit{duwṅ} ‘net set on a carriage for trapping birds’', net)
+        self.assertIn(r'\textit{chiəwṅ} ‘bird-trapping net’', net)
+
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:
             dest = Path(name)

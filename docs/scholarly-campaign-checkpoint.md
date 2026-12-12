@@ -118,8 +118,11 @@ decisions separately as their inventories are verified.
   vessel and instrument glosses. Glossed 童 and 僮 under 徒紅切. Added
   䡴 and 艟 directly under 童. Restored 幢 at 直絳切 and glossed both
   readings of 幢, 撞 and 憧. The entry compares the chariot and boat
-  readings of 䡴 and 艟 at 尺容切, 直絳切 and 徒紅切. Continue with 罿,
-  𤺄 and 𣦟 under 童 and the readings and components under 動.
+  readings of 䡴 and 艟 at 尺容切, 直絳切 and 徒紅切. Glossed both
+  readings of 罿 and recorded the transmitted 縱 under 尺容切 alongside
+  the evidence for interpreting it as 網. Glossed 𤺄 and 尰, and 𣦟
+  and 踵, within their received graphic branches. Continue with the
+  readings and components under 動.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing
