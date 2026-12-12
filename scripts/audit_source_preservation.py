@@ -17,16 +17,32 @@ def audit() -> dict:
     book = (ROOT / 'build/book.tex').read_text(encoding='utf-8')
     records = []
     for series, blocks in grouped.items():
+        path = ROOT / f'data/entries/canonical_curation/{series}.json'
+        curation = json.loads(path.read_text(encoding='utf-8')) if path.is_file() else {}
         for block in blocks:
             raw = build_book.sanitize_hand_entry(block.get('raw_block', ''))
-            exact = bool(raw) and raw in book
-            records.append({
+            decisions = [d for d in curation.get('inherited_reading_decisions', [])
+                         if d.get('status') == 'approved' and d['source_block_id'] == block['source_block_id']]
+            disposition = 'unresolved_requires_content_comparison'
+            if decisions:
+                try:
+                    revised = build_book.render_curated_series.revise_inherited_readings(raw, decisions)
+                except ValueError:
+                    revised = ''
+                if revised and revised in book:
+                    disposition = 'raw_block_rendered_with_reading_decisions'
+            elif raw and raw in book:
+                disposition = 'raw_block_rendered'
+            record = {
                 'source_block_id': block['source_block_id'], 'gsc_id': series,
                 'source_path': 'main.tex', 'start_line': block.get('start_line'),
                 'head': block.get('head'),
-                'disposition': 'raw_block_rendered' if exact else 'unresolved_requires_content_comparison',
-            })
-    return {'method': 'Exact comparison of sanitized source block with canonical TeX; nonmatches require review and do not establish loss.', 'records': records}
+                'disposition': disposition,
+            }
+            if decisions:
+                record['inherited_reading_decision_ids'] = [d['id'] for d in decisions]
+            records.append(record)
+    return {'method': 'Exact comparison with canonical TeX after sanitizing each source block and applying any approved reading decisions.', 'records': records}
 
 
 def main() -> None:
@@ -35,9 +51,11 @@ def main() -> None:
     out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     records = result['records']
     exact = sum(r['disposition'] == 'raw_block_rendered' for r in records)
+    revised = sum(r['disposition'] == 'raw_block_rendered_with_reading_decisions' for r in records)
     lines = ['# Hand-authored source preservation', '', result['method'], '',
              f'- Source blocks: {len(records)}', f'- Exact sanitized blocks rendered: {exact}',
-             f'- Requiring content comparison: {len(records)-exact}', '',
+             f'- Blocks rendered with approved reading decisions: {revised}',
+             f'- Requiring content comparison: {len(records)-exact-revised}', '',
              '| Source block | Head | Disposition |', '| --- | --- | --- |']
     for record in records:
         heads = ', '.join(record['head'].get('characters', [])) if record['head'] else ''

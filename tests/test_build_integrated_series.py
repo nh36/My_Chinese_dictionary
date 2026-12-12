@@ -59,8 +59,30 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         import audit_source_preservation
         result = audit_source_preservation.audit()
         self.assertEqual(len(result['records']), 126)
-        self.assertFalse([r['source_block_id'] for r in result['records']
-                          if r['disposition'] != 'raw_block_rendered'])
+        revised, = [r for r in result['records'] if r['disposition'] != 'raw_block_rendered']
+        self.assertEqual(revised['source_block_id'], 'main.tex:01-01:1')
+        self.assertEqual(revised['disposition'], 'raw_block_rendered_with_reading_decisions')
+        self.assertEqual(len(revised['inherited_reading_decision_ids']), 5)
+
+    def test_inherited_reading_decisions_render_with_their_graphs(self) -> None:
+        curation = json.loads((ROOT / 'data/entries/canonical_curation/01-01.json').read_text(encoding='utf-8'))
+        book = (ROOT / 'build/book.tex').read_text(encoding='utf-8')
+        series = book.split(r'\paragraph{\textoversetlarge{01-01}', 1)[1].split(r'\paragraph{', 1)[0]
+        decisions = curation['inherited_reading_decisions']
+        for decision in decisions:
+            with self.subTest(graph=decision['character']):
+                self.assertIn(decision['after'], series)
+                self.assertNotIn(decision['before'], series)
+                for reading in decision['readings']:
+                    self.assertIn(rf"\textit{{{reading['reading']}}} ‘{reading['english_gloss']}’;", decision['after'])
+
+    def test_inherited_reading_revisions_require_one_unchanged_anchor(self) -> None:
+        decision = {'id': 'test', 'before': '㐀\nreading', 'after': '㐀\nrevised'}
+        revise = build_book.render_curated_series.revise_inherited_readings
+        self.assertEqual(revise('㐀\nreading\n㐁\nreading', [decision]), '㐀\nrevised\n㐁\nreading')
+        for block in ('㐁\nreading', '㐀\nreading extra', '㐀\nreading\n㐀\nreading'):
+            with self.subTest(block=block), self.assertRaisesRegex(ValueError, 'changed or ambiguous anchor'):
+                revise(block, [decision])
 
     def test_source_preservation_audits_current_main_tex(self) -> None:
         import audit_source_preservation
@@ -72,6 +94,9 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             (directory / 'main.tex').write_text(source.replace(original, r'\textit{khaH};'), encoding='utf-8')
             (directory / 'build').mkdir()
             (directory / 'build/book.tex').write_text((ROOT / 'build/book.tex').read_text(encoding='utf-8'), encoding='utf-8')
+            curation = Path('data/entries/canonical_curation/01-01.json')
+            (directory / curation).parent.mkdir(parents=True)
+            (directory / curation).write_bytes((ROOT / curation).read_bytes())
             with patch.object(audit_source_preservation, 'ROOT', directory):
                 records = audit_source_preservation.audit()['records']
             self.assertEqual(len(records), 126)

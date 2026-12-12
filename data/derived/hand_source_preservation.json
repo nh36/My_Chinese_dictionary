@@ -1,5 +1,5 @@
 {
-  "method": "Exact comparison of sanitized source block with canonical TeX; nonmatches require review and do not establish loss.",
+  "method": "Exact comparison with canonical TeX after sanitizing each source block and applying any approved reading decisions.",
   "records": [
     {
       "source_block_id": "main.tex:18-01:1",
@@ -483,7 +483,14 @@
         ],
         "image_refs": []
       },
-      "disposition": "raw_block_rendered"
+      "disposition": "raw_block_rendered_with_reading_decisions",
+      "inherited_reading_decision_ids": [
+        "01-01-沽-guangyun-readings",
+        "01-01-盬-guangyun-readings",
+        "01-01-酤-guangyun-readings",
+        "01-01-葫-guangyun-readings",
+        "01-01-餬-guangyun-readings"
+      ]
     },
     {
       "source_block_id": "main.tex:01-02:1",

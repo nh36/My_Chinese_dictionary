@@ -1,9 +1,10 @@
 # Hand-authored source preservation
 
-Exact comparison of sanitized source block with canonical TeX; nonmatches require review and do not establish loss.
+Exact comparison with canonical TeX after sanitizing each source block and applying any approved reading decisions.
 
 - Source blocks: 126
-- Exact sanitized blocks rendered: 126
+- Exact sanitized blocks rendered: 125
+- Blocks rendered with approved reading decisions: 1
 - Requiring content comparison: 0
 
 | Source block | Head | Disposition |
@@ -37,7 +38,7 @@ Exact comparison of sanitized source block with canonical TeX; nonmatches requir
 | `main.tex:19-18:1` | 𦝠 | raw_block_rendered |
 | `main.tex:19-21:1` | 坐 | raw_block_rendered |
 | `main.tex:19-22:1` | 𧴪 | raw_block_rendered |
-| `main.tex:01-01:1` | 古 | raw_block_rendered |
+| `main.tex:01-01:1` | 古 | raw_block_rendered_with_reading_decisions |
 | `main.tex:01-02:1` | 鼓 | raw_block_rendered |
 | `main.tex:01-03:1` | 股 | raw_block_rendered |
 | `main.tex:01-04:1` | 蠱 | raw_block_rendered |

@@ -2576,6 +2576,16 @@ def strip_column_context_lines(raw_block: str) -> str:
     return "\n".join(filtered_lines)
 
 
+def revise_inherited_readings(raw_block: str, decisions: list[dict[str, Any]]) -> str:
+    for decision in decisions:
+        before, after = decision['before'], decision['after']
+        anchor = re.compile(r'^' + re.escape(before) + r'$', re.MULTILINE)
+        if not before or len(anchor.findall(raw_block)) != 1:
+            raise ValueError(f"Inherited reading decision has a changed or ambiguous anchor: {decision['id']}")
+        raw_block = anchor.sub(lambda _: after, raw_block, count=1)
+    return raw_block
+
+
 def wrap_entry_guardrail(rendered_entry: str) -> str:
     body = rendered_entry.rstrip()
     return "\n".join(
@@ -2727,6 +2737,8 @@ def render_curated_entry_baseline(entry: dict[str, Any]) -> str:
         rendered = render_missing_series_entry(entry)
     else:
         wrapped_tex_entry = strip_column_context_lines(entry["tex_entry"]["raw_block"]).rstrip()
+        decisions = [d for d in entry.get('inherited_reading_decisions', []) if d.get('status') == 'approved']
+        wrapped_tex_entry = revise_inherited_readings(wrapped_tex_entry, decisions)
         addition_block = render_existing_addendum_entry(entry).rstrip()
         rendered = rf"\gsctarget{{{entry['id']}}}" + "\n" + wrapped_tex_entry + "\n\n" + addition_block
     commentary = entry.get("published_series_commentary") or {}

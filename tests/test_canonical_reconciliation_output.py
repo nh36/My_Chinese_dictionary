@@ -64,7 +64,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textsuperscript{·cucur}', graph)
         self.assertIn('\\textit{ku} ‘gourd’', graph)
         self.assertIn('㼋 immediately after 茹 at 人渚切', entry)
-        self.assertIn(r'\textit{Qieyun} manuscript P.5531', entry)
+        self.assertIn('P.5531 with 如与反 and S.2071 with 知與反', entry)
 
     def test_gu_subordinate_additions_follow_their_phonetics(self):
         entry = self.entry('01-01').split('% Proposed additions', 1)[1]
@@ -86,13 +86,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                 branch,
             )
 
-    def test_hu_plant_name_commentary_distinguishes_the_readings(self):
+    def test_hu_plant_name_display_distinguishes_the_readings(self):
         entry = self.entry('01-01')
+        graph = entry[entry.index('\n葫\t'):entry.index('\n餬\t')]
         self.assertIn(
-            r'葫 at 戶吳切 (\textit{ḫu}) in ‘gourd’ and as a plant name, '
-            r'and at 荒烏切 (\textit{hu}) for ‘garlic’',
-            entry,
+            r'\textit{ḫu} ‘bottle gourd, in 葫瓜; also a plant name’;',
+            graph,
         )
+        self.assertIn(r'\textit{hu} ‘garlic’;', graph)
 
     def test_fine_stone_graph_preserves_both_transmitted_readings(self):
         entry = self.entry('01-01')

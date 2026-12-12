@@ -49,15 +49,20 @@ decisions separately as their inventories are verified.
   notes record the conflicting 御 fanqie and 合 glosses and the 集韻
   identification of the 盇-rhyme verb as a spelling of 闔.
 - **01-01 古.** Added 㼋 under 古 with 古胡切 and a gourd gloss, and 㕆
-  with both transmitted readings. The Dunhuang manuscript P.5531 confirms
-  the pairing of 茹 and 㼋 at 人渚切. Whether 㼋 has this second reading or
-  duplicates 茹 through early textual confusion remains open. Added 鯝,
+  with both transmitted readings. P.5531 records 㼋 ‘dry greens’ in the
+  如与反 group alongside 茹 ‘cooked greens’. S.2071 has the same dry-greens
+  gloss for ⿰古爪 under a different written fanqie. Whether the 廣韻
+  人渚切 entry represents a distinct reading of 㼋 or an early textual
+  confusion with 茹 remains open. Added 鯝,
   䍛 and 凅 under 固 and 猢, 醐 and 箶 under 胡 on the evidence of the Song
   廣韻. Moved 糊 to the existing 胡 branch and glossed 戶吳切. The
   commentary distinguishes the two 廣韻 readings of 葫, the early
   word written 居 from 凥 ‘dwell’, and the transmitted graphic analysis
-  of 䀇 from its proposed bronze identification. Next integrate the 葫
-  readings in the inherited display and check the remaining 古 branches.
+  of 䀇 from its proposed bronze identification. Revised the inherited
+  displays of 沽, 盬, 酤, 餬 and 葫 with 11 reading-specific glosses,
+  restoring six readings in their existing graphic branches. Each revision
+  identifies its original source lines and independent rhyme-book witness.
+  Continue checking the remaining 古 branches and their historical proposals.
 - **16-07 爻.** The previous batch added 淆 and the graphic variant 餚
   beneath 肴. The current batch adds 崤 there with both transmitted readings
   and glosses the carriage fitting 䡈. The commentary records the case for

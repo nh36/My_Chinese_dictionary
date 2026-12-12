@@ -55,16 +55,24 @@ ROOT_ARTIFACT_SUFFIXES = [
 TEX_ENTRY_ID_RE = re.compile(r"\\paragraph\{\\textoversetlarge\{(\d{2}-\d{2})\}")
 
 
-def attach_source_provenance(manifest: list[dict[str, Any]], grouped: dict[str, list[dict[str, Any]]]) -> list[dict[str, Any]]:
-    """Associate source blocks only when their sanitized text is actually emitted."""
+def attach_source_provenance(
+    manifest: list[dict[str, Any]], grouped: dict[str, list[dict[str, Any]]],
+    inherited_decisions: dict[str, list[dict[str, Any]]] | None = None,
+) -> list[dict[str, Any]]:
+    """Match each sanitized source block after applying its approved reading decisions."""
     unresolved = []
     for series, blocks in grouped.items():
         for block in blocks:
             raw = sanitize_hand_entry(block.get("raw_block", ""))
+            decisions = (inherited_decisions or {}).get(block['source_block_id'], [])
+            if decisions:
+                raw = render_curated_series.revise_inherited_readings(raw, decisions)
             matches = [entry for entry in manifest if entry["gsc_id"] == series
                        and raw and raw in entry["rendered_latex"]]
             provenance = {"source_block_id": block["source_block_id"], "source_path": "main.tex",
                           "start_line": block.get("start_line"), "head": block.get("head")}
+            if decisions:
+                provenance['inherited_reading_decision_ids'] = [d['id'] for d in decisions]
             if len(matches) == 1:
                 matches[0].setdefault("source_blocks", []).append(provenance)
             else:
@@ -206,6 +214,12 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
         effective = record.get('curated_entry')
         if not effective:
             continue
+        decisions = [d for d in entry.get('inherited_reading_decisions', []) if d.get('status') == 'approved']
+        if decisions:
+            source = (record.get('preferred_hand_entry') or {}).get('source_block_id')
+            if not source or any(d['source_block_id'] != source for d in decisions):
+                raise ValueError(f'Inherited reading decision has a changed source block: {path}')
+            effective['inherited_reading_decisions'] = decisions
         for decision in entry.get('canonical_scoped_decisions', []):
             if decision.get('status') != 'approved':
                 continue
@@ -735,10 +749,15 @@ def main() -> int:
         main_tex_path.read_text(encoding="utf-8"), source_path=str(main_tex_path)
     )["entries"]
     source_blocks = build_integrated_series.group_source_entries(source_entries, "main.tex")
-    unresolved_sources = attach_source_provenance(rendered_manifest, source_blocks)
+    inherited_decisions: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for record in records:
+        for decision in (record.get('curated_entry') or {}).get('inherited_reading_decisions', []):
+            if decision.get('status') == 'approved':
+                inherited_decisions[decision['source_block_id']].append(decision)
+    unresolved_sources = attach_source_provenance(rendered_manifest, source_blocks, inherited_decisions)
     output_tex_path.with_suffix('.manifest.json').write_text(
         json.dumps({"description": "Entries emitted by the canonical renderer; LaTeX retains detailed content.",
-                    "source_matching": "Exact sanitized source block within a rendered entry; structural analysis unresolved.",
+                    "source_matching": "Exact sanitized source block within a rendered entry, with approved inherited reading decisions identified where applied.",
                     "unresolved_source_blocks": unresolved_sources,
                     "entries": rendered_manifest}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
