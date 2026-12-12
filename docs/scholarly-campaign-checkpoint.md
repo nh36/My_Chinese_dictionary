@@ -16,8 +16,9 @@ subordinate phonetics. Two historical generated editions duplicated the
 same set of 21 graphs under 35-01 and 35-21. The canonical 劫 series
 (35-21) retains 15 of those graphs, including the branch headed by 盍.
 The six remaining historical proposals concern 去, 呿, 祛, 袪, 麮 and 胠.
-Compare their readings and early forms with the witness evidence for
-㰦 and 㧁 before adjudicating their placement. For 29-05, check the note
+Compare their readings and early forms with the uses of 㰦 in the
+Shanghai Museum bamboo 周易 before adjudicating their placement.
+For 29-05, check the note
 in 26-10 and compare the early analyses of 季.
 The 126 hand-authored blocks have a separate technical preservation audit.
 
@@ -40,6 +41,10 @@ decisions separately as their inventories are verified.
   and 瞌 directly under 盍 with seven readings and reading-specific glosses.
   The commentary distinguishes the three 廣韻 place-name readings of 𨜴
   from the additional 集韻 reading of the variant 𨜨 and the surname use.
+  Added 㧁 directly under 劫 with four readings and 戶 as semantic
+  component, following the abbreviated 劫 phonetic in the 說文. The
+  notes record the conflicting 御 fanqie and 合 glosses and the 集韻
+  identification of the 盇-rhyme verb as a spelling of 闔.
 - **01-01 古.** Added 㼋 under 古 with 古胡切 and a gourd gloss, and 㕆
   with both transmitted readings. The Dunhuang manuscript P.5531 confirms
   the pairing of 茹 and 㼋 at 人渚切. Whether 㼋 has this second reading or

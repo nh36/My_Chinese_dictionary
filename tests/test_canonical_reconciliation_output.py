@@ -377,6 +377,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                 for reading, gloss in readings.items():
                     self.assertIn(f'\\textit{{{reading}}} ‘{gloss}’', graph)
 
+    def test_qu_door_graph_keeps_its_readings_under_jie(self):
+        entry = self.entry('35-21')
+        direct = entry.split(r'\item {\Large{盍}}', 1)[0]
+        graph = direct.split('\n㧁\n', 1)[1]
+        self.assertIn(r'\textsuperscript{ost·}k\textoverset{b}{a}p', graph)
+        readings = {
+            'kəp': 'to close a door',
+            'khəp': 'sound of a door shutting',
+            'ḫap': 'to close a door; surname',
+            'khiəH': 'to close a door',
+        }
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', graph), list(readings))
+        for reading, gloss in readings.items():
+            self.assertIn(f'\\textit{{{reading}}} ‘{gloss}’', graph)
+
     def test_yao_readings_and_carriage_fitting_gloss(self):
         entry = self.entry('16-07')
         parent = entry.index('{肴}')
