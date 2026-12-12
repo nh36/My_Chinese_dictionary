@@ -44,6 +44,11 @@ decisions separately as their inventories are verified.
   with 崤 and 殽 in the 集韻 from the settlement name in the 廣韻.
   Glossed the level readings of 爻, 肴, 殽, 淆 and 餚. Added the
   集韻 departing readings of 爻 and 殽 as spellings of 效.
+  Added 㤊 and 䂚 directly under 爻 and 㮁 under 肴, with readings and
+  glosses from the 廣韻. The 集韻 links 㤊 to 恔 in 16-06, whose
+  departing reading now carries the same gloss. Check 倄 next. The
+  廣韻 transmits 于罪切, while modern classifications disagree on the
+  initial and the 集韻 also has other readings.
 - **16-06 交 and 17-15 駁.** Restored 古孝切 for 較 from the 澤存堂本
   and glossed both readings. Restored the level and departing readings of
   鉸, with a scissors gloss shared with the rising reading and the additional

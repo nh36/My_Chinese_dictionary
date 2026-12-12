@@ -220,7 +220,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
 
     def test_yao_readings_distinguish_the_departing_variants(self):
         entry = self.entry('16-07')
-        head = entry[:entry.index('𢼂\t')]
+        head = entry[:entry.index('\n㤊\n')]
         self.assertIn('\\textit{ḫaew} ‘line of a hexagram’', head)
         self.assertIn('\\textit{ḫaewH} ‘variant of 效’', head)
         parent = entry.index('{肴}')
@@ -230,6 +230,32 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         mixed_entry = entry[mixed:entry.index('\n淆\n', mixed)]
         self.assertIn('\\textit{ḫaew} ‘to mix; to blend; disorder;', mixed_entry)
         self.assertIn('\\textit{ḫaewH} ‘variant of 效’', mixed_entry)
+
+    def test_yao_distinguishes_direct_members_from_the_肴_subgroup(self):
+        entry = self.entry('16-07')
+        parent = entry.index('{肴}')
+        pleased = entry.index('\n㤊\n')
+        stone = entry.index('\n䂚\n')
+        old_teaching_form = entry.index('\n𢼂\t')
+        self.assertLess(pleased, stone)
+        self.assertLess(stone, old_teaching_form)
+        self.assertLess(old_teaching_form, parent)
+        self.assertIn('\\textsuperscript{cor·}', entry[pleased:stone])
+        self.assertIn('\\textit{ḫaew} ‘pleased; gratified’', entry[pleased:stone])
+        self.assertIn('\\textit{ḫaewH} ‘pleased; gratified’', entry[pleased:stone])
+        self.assertIn('\\textsuperscript{lap·}', entry[stone:old_teaching_form])
+        self.assertIn('\\textit{ḫaew} ‘name of a kind of stone’',
+                      entry[stone:old_teaching_form])
+        gardenia = entry.index('\n㮁\n', parent)
+        group_end = entry.index('\\end{itemize}', parent)
+        self.assertLess(gardenia, group_end)
+        self.assertIn('\\textsuperscript{arb·}', entry[gardenia:group_end])
+        self.assertIn('\\textit{ḫaew} ‘gardenia (in 㮁桃)’', entry[gardenia:group_end])
+        jiao = self.entry('16-06')
+        variant = re.search(r'^恔\t(.*?)(?=^効\t)',
+                            jiao, re.MULTILINE | re.DOTALL)
+        self.assertIsNotNone(variant)
+        self.assertIn('\\textit{ḫaewH} ‘pleased; gratified’', variant[1])
 
     def test_yao_readings_and_carriage_fitting_gloss(self):
         entry = self.entry('16-07')
