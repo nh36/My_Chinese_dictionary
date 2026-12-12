@@ -45,6 +45,12 @@ when the file is in your user Library:
 Check the resulting PDF with `pdffonts` for an embedded `BabelStoneHan`
 face. The book source uses the family name for portability.
 
+The canonical build uses [Hanazono Mincho B](https://ftp.iij.ad.jp/pub/osdn.jp/hanazono-font/68253/hanazono-20170904.zip)
+for supplementary ideographs absent from BabelStone Han, including 𩎦.
+Install `HanaMinB.ttf` from that archive alongside BabelStone Han. For a
+file-based build, give `\setCJKfallbackfamilyfont{\CJKrmdefault}` a `Path`
+option and the filename `HanaMinB.ttf` in the temporary TeX copy.
+
 ## Glyph image path note
 
 The checked-in PNG glyph assets are currently stored in `hard-character-images/`.

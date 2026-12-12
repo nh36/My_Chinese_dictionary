@@ -76,6 +76,7 @@ latexmk -c
 - `xelatex`
 - `pandoc`
 - `BabelStone Han`
+- `HanaMinB` (canonical book fallback for supplementary ideographs)
 - `FreeSerif`
 - `FreeSans`
 - `FreeMono`

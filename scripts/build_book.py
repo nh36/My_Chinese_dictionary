@@ -526,7 +526,12 @@ def render_book_document(
 
     body.extend(render_curated_series.render_bibliography())
     body.append(r"\end{document}")
-    return render_curated_series.extract_preamble(main_tex_path) + "\n".join(body) + "\n"
+    preamble = render_curated_series.extract_preamble(main_tex_path)
+    preamble += (
+        r"\setCJKfallbackfamilyfont{\CJKrmdefault}{HanaMinB}" "\n"
+        r"\xeCJKsetup{AutoFallBack=true}" "\n"
+    )
+    return preamble + "\n".join(body) + "\n"
 
 
 def count_heading_occurrences(tex_text: str, title: str) -> int:

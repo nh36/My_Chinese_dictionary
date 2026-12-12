@@ -50,7 +50,10 @@ decisions separately as their inventories are verified.
   both 廣韻 readings. The commentary explains 龍宇純’s interpretation
   of 于罪切 on the evidence of the 集韻 and Tang rhyme books. The
   集韻 level-tone spelling 于包切 remains a distinct item for review.
-  Check 誵 and 訤 next against the 集韻 and the other transmitted sources.
+  Added 誵 under 肴 and 訤 directly under 爻, with their shared 集韻
+  reading and the separate 女加切 for 訤. Added 𣏠, 𩾾 and 𩎔 directly
+  under 爻. The commentary links the 鳥 variants to 16-06 and pairs the
+  韋 forms 𩎔 and 𩎦 under their respective phonetics.
 - **16-06 交 and 17-15 駁.** Restored 古孝切 for 較 from the 澤存堂本
   and glossed both readings. Restored the level and departing readings of
   鉸, with a scissors gloss shared with the rising reading and the additional
@@ -78,7 +81,9 @@ decisions separately as their inventories are verified.
   and departing readings. The 茭 entry distinguishes the Jiangdong
   lotus-root spelling from the water caltrop and deception compounds.
   Added three 集韻 readings of 佼 and a rising-tone reading of 轇.
-  Continue adjudicating historical component labels across the series.
+  Added 𩎦 under 交, with readings in the 集韻 and 五音集韻. Check 洨
+  against the Guangyun and Jiyun witnesses, and continue adjudicating
+  historical component labels across the series.
 - **12-08 重.** Checked the readings and glosses of 瞳, 曈, 潼, 踵, 穜 and
   種. The 四庫全書本 distinguishes 瞳 ‘pupil’ and 曈 ‘dawn’ under 同 and
   records 曈 under 通. The entry records 湯炳正’s proposal of 潼 for the

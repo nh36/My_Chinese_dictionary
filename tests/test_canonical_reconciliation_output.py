@@ -268,6 +268,31 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textit{ḫwəyX} ‘to cry out in pain’', graph)
         self.assertIn('\\textcite[359]{Long1965ExceptionalFanqie}', entry)
 
+    def test_yao_and_jiao_variants_keep_their_graphic_placements(self):
+        entry = self.entry('16-07')
+        parent = entry.index('{肴}')
+        group_end = entry.index('\\end{itemize}', parent)
+        speech = entry.index('\n訤\n', 0, parent)
+        beam = entry.index('\n𣏠\n', speech, parent)
+        bird = entry.index('\n𩾾\n', beam, parent)
+        bag = entry.index('\n𩎔\n', bird, parent)
+        self.assertIn('\\textit{ṇae} ‘in an awkward predicament', entry[speech:beam])
+        self.assertIn('\\textit{ḫaew} ‘rafter’', entry[beam:bird])
+        self.assertIn('\\textsuperscript{·av}', entry[bird:bag])
+        self.assertIn('\\textit{haew} ‘ducklike waterbird', entry[bird:bag])
+        self.assertIn('\\textit{kaew} ‘bird called 鵁鶄’', entry[bird:bag])
+        self.assertIn('\\textit{kaew} ‘bag’', entry[bag:parent])
+        nested_speech = entry.index('\n誵\n', parent, group_end)
+        self.assertIn('\\textit{ḫaew} ‘speak irreverently’',
+                      entry[nested_speech:group_end])
+        self.assertIn('as the spelling with 爻 of 𩎦 (16-06)', entry)
+        jiao = self.entry('16-06')
+        other_bag = jiao.index('\n𩎦\n')
+        graph = jiao[other_bag:jiao.index('\\begin{itemize}', other_bag)]
+        self.assertIn('\\textsuperscript{alut·}', graph)
+        self.assertIn('\\textit{kaew} ‘bag’', graph)
+        self.assertIn('\\textit{ḫaew} ‘bag’', graph)
+
     def test_yao_readings_and_carriage_fitting_gloss(self):
         entry = self.entry('16-07')
         parent = entry.index('{肴}')
