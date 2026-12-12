@@ -62,6 +62,7 @@ decisions separately as their inventories are verified.
   displays of 沽, 盬, 酤, 餬 and 葫 with 11 reading-specific glosses,
   restoring six readings in their existing graphic branches. Each revision
   identifies its original source lines and independent rhyme-book witness.
+  The 集韻 also groups 㼋 with 菇 under 攻乎切 for a kind of gourd.
   Continue checking the remaining 古 branches and their historical proposals.
 - **16-07 爻.** The previous batch added 淆 and the graphic variant 餚
   beneath 肴. The current batch adds 崤 there with both transmitted readings
@@ -146,8 +147,11 @@ decisions separately as their inventories are verified.
   and 蝩 under 重. The commentary distinguishes the silkworm and locust
   readings of 蝩 and identifies the reading it shares with 𧑆. It also
   distinguishes the senses of the two readings of 㼿 and the three of 橦.
-  Next compare the remaining 東 and 鍾 spellings in the 集韻 with the
-  manuscript dossier and received graphic forms.
+  Added 獞, 䮵, 㠉, 𩍅, 𩻡, 𦏆 and 燑 beneath 童, with seven
+  reading-specific glosses. The commentary identifies the 東 spellings
+  with 同 that the rhyme books pair with received 童 spellings.
+  Next compare the remaining 鍾, 腫 and 用 spellings in the rhyme books
+  with the manuscript dossier and received graphic forms.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing

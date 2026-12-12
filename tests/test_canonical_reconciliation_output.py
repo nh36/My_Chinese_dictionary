@@ -602,6 +602,10 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                 ('ciəwṅ', 'section of timber'), ('ḍaewṅ', 'tent pole; a tree name'),
             )),
             (tong, '𧑆', r'\textsuperscript{serp·}toṅ', (('ciəwṅ', 'locust'),)),
+            (tong, '𦏆', r'\textsuperscript{ov·}toṅ', (('duwṅ', 'hornless sheep'),)),
+            (tong, '𩍅', r'\textsuperscript{cori·}toṅ', (('duwṅ', 'ornament on carriage fittings'),)),
+            (tong, '𩻡', r'\textsuperscript{pis·}toṅ', (('duwṅ', 'a kind of fish'),)),
+            (tong, '燑', r'\textsuperscript{ign·}toṅ', (('duwṅ', 'burn'),)),
         ):
             expected = '\n'.join((
                 graph, rf'{{\large{{{transliteration}}}}},',

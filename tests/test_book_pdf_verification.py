@@ -126,7 +126,8 @@ class BookPdfVerificationTests(unittest.TestCase):
         )
         entry = re.search(r"(?m)^01-01\s+(.*?)^01-02\b", text, re.DOTALL)
         self.assertIsNotNone(entry)
-        self.assertRegex(entry.group(1), r"salt-\s*pond\s+sense\s+of\s+盬")
+        entry_text = re.sub(r"\s+", "", entry.group(1))
+        self.assertIn("identificationofthevesselandtheroleof缶remaindisputed", entry_text)
 
     def test_book_tex_contains_introduction_and_dictionary_once(self) -> None:
         if not self.book_tex:
