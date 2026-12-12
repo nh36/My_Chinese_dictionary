@@ -2671,6 +2671,358 @@
         "phonetic_hint": "盍"
       },
       "resolved_node_root": null
+    },
+    {
+      "character": "篕",
+      "in_tex": false,
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "5360",
+          "character": "篕",
+          "phonetic_component": "盍",
+          "component_level": "1",
+          "secondary_component": null,
+          "fanqie": "胡臘",
+          "source": "广韵",
+          "oc_initial": "ɡ",
+          "oc_rhyme": "a̠b",
+          "oc_syllable": "ɡa̠b"
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "bamb",
+        "position": "prefix-colon",
+        "semantic_component": "竹",
+        "source": "The received graph has 竹 above 盍. The Guangyun glosses it 籧篨. Fangyan 卷五 records 篕掞 east of the pass for 粗簟, a coarse mat. The Jiyun has the mat reading in the departing tone with 居太切."
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{bamb:}kap}},",
+      "render_latex": "篕\n{\\large{\\textsuperscript{bamb:}kap}},\n\\textit{ḫap};\n\\textit{kayH};",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻 胡臘切 and 集韻 居太切",
+        "display_forms": [
+          "ḫap",
+          "kayH"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "盍",
+        "parent_kind": "candidate",
+        "source": "independently-verified-graphic-analysis",
+        "phonetic_hint": "盍"
+      },
+      "reading_glosses": [
+        {
+          "id": "35-21-篕-ḫap",
+          "status": "approved",
+          "reading": "ḫap",
+          "english": "coarse mat",
+          "source_gloss_chinese": "籧篨也",
+          "fanqie": "胡臘切",
+          "source": {
+            "work": "廣韻",
+            "witness": "四庫全書本 卷五 盍韻 盍小韻",
+            "url": "https://zh.wikisource.org/zh/重修廣韻_(四庫全書本)/卷5/4"
+          }
+        },
+        {
+          "id": "35-21-篕-kayH",
+          "status": "approved",
+          "reading": "kayH",
+          "english": "coarse mat",
+          "source_gloss_chinese": "蘧蒢也",
+          "fanqie": "居太切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本 卷七 夳韻 蓋小韻",
+            "url": "https://zh.wikisource.org/zh-hant/集韻_(四庫全書本)/卷07/夳第十四"
+          }
+        }
+      ],
+      "editorial_decision": {
+        "id": "gsc-35-21-篕",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 竹 above 盍. The Guangyun glosses it 籧篨. Fangyan 卷五 records 篕掞 east of the pass for 粗簟, a coarse mat. The Jiyun has the mat reading in the departing tone with 居太切.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "四庫全書本 卷五 盍韻 盍小韻",
+            "url": "https://zh.wikisource.org/zh/重修廣韻_(四庫全書本)/卷5/4"
+          },
+          {
+            "work": "集韻",
+            "witness": "四庫全書本 卷七 夳韻 蓋小韻",
+            "url": "https://zh.wikisource.org/zh-hant/集韻_(四庫全書本)/卷07/夳第十四"
+          },
+          {
+            "work": "方言",
+            "witness": "卷五, 篕掞",
+            "url": "https://zh.wikisource.org/zh-hant/方言/卷五"
+          }
+        ]
+      }
+    },
+    {
+      "character": "熆",
+      "in_tex": false,
+      "shengfu_character_rows": [],
+      "semantic_assignment": {
+        "abbreviation": "ign",
+        "position": "prefix-dot",
+        "semantic_component": "火",
+        "source": "The received graph places 火 to the left of 盍. The Guangyun and Jiyun define it as blowing on a fire. The Yupian gives the broader sense 燒."
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{ign·}kap}},",
+      "render_latex": "熆\n{\\large{\\textsuperscript{ign·}kap}},\n\\textit{ḫap};",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻 胡臘切",
+        "display_forms": [
+          "ḫap"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "盍",
+        "parent_kind": "candidate",
+        "source": "independently-verified-graphic-analysis",
+        "phonetic_hint": "盍"
+      },
+      "reading_glosses": [
+        {
+          "id": "35-21-熆-ḫap",
+          "status": "approved",
+          "reading": "ḫap",
+          "english": "to blow on a fire",
+          "source_gloss_chinese": "吹火",
+          "fanqie": "胡臘切",
+          "source": {
+            "work": "廣韻",
+            "witness": "四庫全書本 卷五 盍韻 盍小韻",
+            "url": "https://zh.wikisource.org/zh/重修廣韻_(四庫全書本)/卷5/4"
+          }
+        }
+      ],
+      "editorial_decision": {
+        "id": "gsc-35-21-熆",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph places 火 to the left of 盍. The Guangyun and Jiyun define it as blowing on a fire. The Yupian gives the broader sense 燒.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "四庫全書本 卷五 盍韻 盍小韻",
+            "url": "https://zh.wikisource.org/zh/重修廣韻_(四庫全書本)/卷5/4"
+          },
+          {
+            "work": "集韻",
+            "witness": "四庫全書本 卷十 盇韻 盇小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷10/盇第二十八"
+          },
+          {
+            "work": "教育部異體字字典",
+            "witness": "熆, citing 玉篇",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=91183"
+          }
+        ]
+      }
+    },
+    {
+      "character": "𨜴",
+      "in_tex": false,
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "5361",
+          "character": "𨜴",
+          "phonetic_component": "盍",
+          "component_level": "1",
+          "secondary_component": null,
+          "fanqie": "胡臘",
+          "source": "广韵",
+          "oc_initial": "ɡ",
+          "oc_rhyme": "a̠b",
+          "oc_syllable": "ɡa̠b"
+        },
+        {
+          "source_row_number": "5363",
+          "character": "𨜴",
+          "phonetic_component": "盍",
+          "component_level": "1",
+          "secondary_component": null,
+          "fanqie": "古盍",
+          "source": "广韵",
+          "oc_initial": "k",
+          "oc_rhyme": "a̠b",
+          "oc_syllable": "ka̠b"
+        },
+        {
+          "source_row_number": "5376",
+          "character": "𨜴",
+          "phonetic_component": "盍",
+          "component_level": "1",
+          "secondary_component": null,
+          "fanqie": "苦蓋",
+          "source": "广韵",
+          "oc_initial": "kʰ",
+          "oc_rhyme": "a̠bs",
+          "oc_syllable": "kʰa̠bs"
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "urb",
+        "position": "suffix-dot",
+        "semantic_component": "邑",
+        "source": "The Shuowen gives 邑 and phonetic 盍. The Guangyun glosses 𨜴 as a place name under three fanqie. In the same 䫦 small rhyme it quotes the 字書 spelling 𨜴 for the surname 蓋. The Jiyun gives the place-name gloss under 居太切 for the variant 𨜨, with 蓋 above 邑."
+      },
+      "transliteration_latex": "{\\large{kap\\textsuperscript{·urb}}},",
+      "render_latex": "𨜴\n{\\large{kap\\textsuperscript{·urb}}},\n\\textit{ḫap};\n\\textit{kap};\n\\textit{khayH};",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻 胡臘切 and 廣韻 古盍切 and 廣韻 苦蓋切",
+        "display_forms": [
+          "ḫap",
+          "kap",
+          "khayH"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "盍",
+        "parent_kind": "candidate",
+        "source": "independently-verified-graphic-analysis",
+        "phonetic_hint": "盍"
+      },
+      "reading_glosses": [
+        {
+          "id": "35-21-𨜴-ḫap",
+          "status": "approved",
+          "reading": "ḫap",
+          "english": "place name",
+          "source_gloss_chinese": "地名",
+          "fanqie": "胡臘切",
+          "source": {
+            "work": "廣韻",
+            "witness": "四庫全書本 卷五 盍韻 盍小韻",
+            "url": "https://zh.wikisource.org/zh/重修廣韻_(四庫全書本)/卷5/4"
+          }
+        },
+        {
+          "id": "35-21-𨜴-kap",
+          "status": "approved",
+          "reading": "kap",
+          "english": "place name",
+          "source_gloss_chinese": "地名",
+          "fanqie": "古盍切",
+          "source": {
+            "work": "廣韻",
+            "witness": "四庫全書本 卷五 盍韻 䫦小韻",
+            "url": "https://zh.wikisource.org/zh/重修廣韻_(四庫全書本)/卷5/4"
+          }
+        },
+        {
+          "id": "35-21-𨜴-khayH",
+          "status": "approved",
+          "reading": "khayH",
+          "english": "place name",
+          "source_gloss_chinese": "地名",
+          "fanqie": "苦蓋切",
+          "source": {
+            "work": "廣韻",
+            "witness": "四部叢刊本 卷四 泰韻 磕小韻",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第四"
+          }
+        }
+      ],
+      "editorial_decision": {
+        "id": "gsc-35-21-𨜴",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Shuowen gives 邑 and phonetic 盍. The Guangyun glosses 𨜴 as a place name under three fanqie. In the same 䫦 small rhyme it quotes the 字書 spelling 𨜴 for the surname 蓋. The Jiyun gives the place-name gloss under 居太切 for the variant 𨜨, with 蓋 above 邑.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "四庫全書本 卷五 盍韻 䫦小韻",
+            "url": "https://zh.wikisource.org/zh/重修廣韻_(四庫全書本)/卷5/4"
+          },
+          {
+            "work": "廣韻",
+            "witness": "四部叢刊本 卷四 泰韻 磕小韻",
+            "url": "https://zh.wikisource.org/wiki/廣韻_(四部叢刊本)/卷第四"
+          },
+          {
+            "work": "說文解字",
+            "witness": "大徐本 邑部, 教育部異體字字典所引本",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/001/1474638.png"
+          },
+          {
+            "work": "集韻",
+            "witness": "教育部異體字字典所引本, p. 521",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1123585.png"
+          }
+        ]
+      }
+    },
+    {
+      "character": "瞌",
+      "in_tex": false,
+      "shengfu_character_rows": [],
+      "semantic_assignment": {
+        "abbreviation": "ocul",
+        "position": "prefix-dot",
+        "semantic_component": "目",
+        "source": "The Jiyun attests 瞌 at 克盍切. The received graph has 目 on the left and 盍 as phonetic."
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{ocul·}kap}},",
+      "render_latex": "瞌\n{\\large{\\textsuperscript{ocul·}kap}},\n\\textit{khap};",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "集韻 克盍切",
+        "display_forms": [
+          "khap"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "盍",
+        "parent_kind": "candidate",
+        "source": "independently-verified-graphic-analysis",
+        "phonetic_hint": "盍"
+      },
+      "reading_glosses": [
+        {
+          "id": "35-21-瞌-khap",
+          "status": "approved",
+          "reading": "khap",
+          "english": "sleepy",
+          "source_gloss_chinese": "欲睡皃",
+          "fanqie": "克盍切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本 卷十 盇韻 榼小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷10/盇第二十八"
+          }
+        }
+      ],
+      "editorial_decision": {
+        "id": "gsc-35-21-瞌",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Jiyun attests 瞌 at 克盍切. The received graph has 目 on the left and 盍 as phonetic.",
+        "sources": [
+          {
+            "work": "集韻",
+            "witness": "四庫全書本 卷十 盇韻 榼小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷10/盇第二十八"
+          },
+          {
+            "work": "香港中文大學",
+            "witness": "漢語多功能字庫, 瞌",
+            "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%9E%8C"
+          }
+        ]
+      }
     }
   ],
   "all_candidates": [
@@ -4657,7 +5009,7 @@
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The \\textit{Guangyun} places 嗑 in the hexagram name 噬嗑 under 胡臘切 and 嗑 ‘talkative’ under 古盍切. For the laughter in the \\textit{Zhuangzi}, the \\textit{Jingdian shiwen} gives 許甲反 and the \\textit{Jiyun} gives 迄甲切. Both are transcribed haep. The laughter reading has a different rhyme from the two \\textit{Guangyun} readings. \\par 磕 has three \\textit{Guangyun} readings for the sound of stone, with 苦盍切, 苦曷切 and 苦蓋切. The \\textit{Jiyun} attests a fourth at 轄臘切. At 苦蓋切 the same small rhyme includes 溘 ‘of a boat, to run aground on sand’. The suddenness sense of 溘 is attested in both the 合 and 盍 rhymes. \\par Qiu Xigui distinguishes two early forms that converged graphically as 去, one associated with the open rhyme of the word written 呿 and one with the closed rhyme of 盍. Zhang Shuigen applies that analysis to 灋 and to two uses of 㰦 in the Shanghai Museum bamboo \\textit{Zhouyi}, corresponding to 盍 and 去 in the received text. Yang Huaiyuan and Sun Yinqiong read the early form as a covered vessel and propose a single graphic origin for 盍 and 去, with subsequent phonological and semantic differentiation. The convergence of the two uses in the transmitted shape 去 leaves the phonetic analysis of individual compounds dependent on their early forms and readings.",
+    "text": "The \\textit{Guangyun} places 嗑 in the hexagram name 噬嗑 under 胡臘切 and 嗑 ‘talkative’ under 古盍切. For the laughter in the \\textit{Zhuangzi}, the \\textit{Jingdian shiwen} gives 許甲反 and the \\textit{Jiyun} gives 迄甲切. Both are transcribed haep. The laughter reading has a different rhyme from the two \\textit{Guangyun} readings. \\par 磕 has three \\textit{Guangyun} readings for the sound of stone, with 苦盍切, 苦曷切 and 苦蓋切. The \\textit{Jiyun} attests a fourth at 轄臘切. At 苦蓋切 the same small rhyme includes 溘 ‘of a boat, to run aground on sand’. The suddenness sense of 溘 is attested in both the 合 and 盍 rhymes. \\par Qiu Xigui distinguishes two early forms that converged graphically as 去, one associated with the open rhyme of the word written 呿 and one with the closed rhyme of 盍. Zhang Shuigen applies that analysis to 灋 and to two uses of 㰦 in the Shanghai Museum bamboo \\textit{Zhouyi}, corresponding to 盍 and 去 in the received text. Yang Huaiyuan and Sun Yinqiong read the early form as a covered vessel and propose a single graphic origin for 盍 and 去, with subsequent phonological and semantic differentiation. The convergence of the two uses in the transmitted shape 去 leaves the phonetic analysis of individual compounds dependent on their early forms and readings. \\par The \\textit{Shuowen} analyses 𨜴 as 邑 with phonetic 盍. The \\textit{Guangyun} gives three readings with a place-name gloss and quotes 𨜴 as the 字書 spelling of the surname 蓋 at 古盍切. In the \\textit{Jiyun}, the variant 𨜨 places 蓋 above 邑 and carries the reading 居太切. The rhyme-book glosses give no location. 篕 also pairs an entering-tone reading with 居太切. Both denote a coarse mat, consistent with the regional name 篕掞 in the \\textit{Fangyan}.",
     "sources": [
       {
         "citation": "章水根 (2012), “灋”字古文來源蠡測, especially the discussion of 裘錫圭 and the Shanghai Museum bamboo 周易.",
@@ -4694,6 +5046,22 @@
       {
         "citation": "王力古漢語字典 (2000), p. 130, 嗑, quoting the 經典釋文 to 莊子 天地.",
         "url": "https://downloads.freemdict.com/uploads/manjushri/流分/王力全集(全25卷)/王力全集25.王力古汉语字典.pdf#page=186"
+      },
+      {
+        "citation": "說文解字, 大徐本 邑部, 𨜴, 教育部異體字字典所引本.",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/001/1474638.png"
+      },
+      {
+        "citation": "集韻, 教育部異體字字典所引本, p. 521, 𨜨 at 居太切.",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1123585.png"
+      },
+      {
+        "citation": "集韻 四庫全書本 卷七 夳韻, 篕 at 居太切.",
+        "url": "https://zh.wikisource.org/zh-hant/集韻_(四庫全書本)/卷07/夳第十四"
+      },
+      {
+        "citation": "方言 卷五, 篕掞.",
+        "url": "https://zh.wikisource.org/zh-hant/方言/卷五"
       }
     ]
   }

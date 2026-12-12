@@ -357,6 +357,26 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textit{ḫap} ‘to cover; why not?’',
                       entry.split('\\item {\\Large{盇}}', 1)[1].split('\n葢\t', 1)[0])
 
+    def test_published_he_members_keep_their_readings_under_he(self):
+        entry = self.entry('35-21')
+        start = entry.index('\\item {\\Large{盍}}')
+        branch = entry[start:entry.index('\\item {\\Large{劫}}', start)]
+        for character, following, semantic, readings in (
+            ('篕', '熆', r'\textsuperscript{bamb:}kap',
+             {'ḫap': 'coarse mat', 'kayH': 'coarse mat'}),
+            ('熆', '𨜴', r'\textsuperscript{ign·}kap', {'ḫap': 'to blow on a fire'}),
+            ('𨜴', '瞌', r'kap\textsuperscript{·urb}',
+             {'ḫap': 'place name', 'kap': 'place name', 'khayH': 'place name'}),
+            ('瞌', r'\begin{itemize}[noitemsep]', r'\textsuperscript{ocul·}kap',
+             {'khap': 'sleepy'}),
+        ):
+            with self.subTest(graph=character):
+                graph = branch.split(f'\n{character}\n', 1)[1].split(f'\n{following}\n', 1)[0]
+                self.assertIn(semantic, graph)
+                self.assertEqual(re.findall(r'\\textit\{([^}]+)}', graph), list(readings))
+                for reading, gloss in readings.items():
+                    self.assertIn(f'\\textit{{{reading}}} ‘{gloss}’', graph)
+
     def test_yao_readings_and_carriage_fitting_gloss(self):
         entry = self.entry('16-07')
         parent = entry.index('{肴}')

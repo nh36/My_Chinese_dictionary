@@ -36,7 +36,10 @@ decisions separately as their inventories are verified.
   of 磕, with 17 reading-specific glosses across eight graphs. The commentary
   compares Zhang Shuigen’s analysis of 灋 and the two uses of 㰦 in the
   Shanghai Museum bamboo 周易 with Yang Huaiyuan and Sun Yinqiong’s
-  proposal that 去 and 盍 have a common graphic origin.
+  proposal that 去 and 盍 have a common graphic origin. Added 篕, 熆, 𨜴
+  and 瞌 directly under 盍 with seven readings and reading-specific glosses.
+  The commentary distinguishes the three 廣韻 place-name readings of 𨜴
+  from the additional 集韻 reading of the variant 𨜨 and the surname use.
 - **01-01 古.** Added 㼋 under 古 with 古胡切 and a gourd gloss, and 㕆
   with both transmitted readings. The Dunhuang manuscript P.5531 confirms
   the pairing of 茹 and 㼋 at 人渚切. Whether 㼋 has this second reading or
