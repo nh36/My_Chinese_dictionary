@@ -503,6 +503,32 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{duwṅ} ‘net set on a carriage for trapping birds’', net)
         self.assertIn(r'\textit{chiəwṅ} ‘bird-trapping net’', net)
 
+    def test_dong_readings_and_received_graphic_branches(self):
+        entry = self.entry('12-08')
+        direct = entry.split(r'\item {\Large{童}}', 1)[0]
+        variant = direct.split('\n𨔝\n', 1)[1]
+        self.assertIn(r'\textsuperscript{amb·}toṅ', variant)
+        self.assertIn(r'\textit{duwṅX} ‘move (old spelling of 動)’', variant)
+        dong = entry.split(r'\item {\Large{動}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        head, derivatives = dong.split('\n慟\t', 1)
+        grief, singing = derivatives.split('\n㗢\n', 1)
+        self.assertIn(r'\textit{duwṅX} ‘be restless; go out; rise; shake’', head)
+        self.assertIn(r'\textit{duwṅH} ‘weep bitterly, grieve deeply’', grief)
+        self.assertIn(r'\textsuperscript{or·}t\textoverset{a}{o}ṅ', singing)
+        self.assertIn(r'\textit{həwṅ} ‘sing’', singing)
+        self.assertIn(r'\textit{duwṅH} ‘sound of loud singing’', singing)
+        self.assertIn(r'\textit{həwṅH} ‘loud sound’', singing)
+
+    def test_dong_and_tong_plant_graphs_have_distinct_placements(self):
+        direct, tong = self.entry('12-08').split(r'\item {\Large{童}}', 1)
+        supervisor = direct.split('\n董\t', 1)[1].split('\n𨔝\n', 1)[0]
+        self.assertIn(r'\textit{tuwṅX} ‘supervise, direct, set right; make firm; surname’', supervisor)
+        self.assertNotIn('\n蕫\n', direct)
+        plant = tong.split(r'\end{itemize}', 1)[0].split('\n蕫\n', 1)[1]
+        self.assertIn(r'\textsuperscript{herb˸}toṅ', plant)
+        self.assertIn(r'\textit{duwṅ} ‘a plant name’', plant)
+        self.assertIn(r'\textit{tuwṅX} ‘a cattail-like plant, in 薡蕫; lotus root’', plant)
+
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:
             dest = Path(name)

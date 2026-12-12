@@ -121,8 +121,14 @@ decisions separately as their inventories are verified.
   readings of 䡴 and 艟 at 尺容切, 直絳切 and 徒紅切. Glossed both
   readings of 罿 and recorded the transmitted 縱 under 尺容切 alongside
   the evidence for interpreting it as 網. Glossed 𤺄 and 尰, and 𣦟
-  and 踵, within their received graphic branches. Continue with the
-  readings and components under 動.
+  and 踵, within their received graphic branches. Glossed 動 and 慟.
+  Added 𨔝 directly under 重 and the three 廣韻 readings of 㗢 under 動.
+  The commentary compares the use of 童 for 動 in bronze and bamboo
+  inscriptions with the components of the received spellings. Glossed 董
+  under 重 and added both 廣韻 readings of 蕫 under 童. The commentary
+  compares the variant spellings and the rhyme book’s separate glosses.
+  Check 箽 and 𢤦 under 董, including the witness and variant evidence
+  for the head graph 𢤦 and the spelling 懂 in 懵懂.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing
