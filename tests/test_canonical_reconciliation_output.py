@@ -459,7 +459,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         direct, tong = entry.split(r'\item {\Large{童}}', 1)
         tong = tong.split(r'\end{itemize}', 1)[0]
         vessel = direct[direct.index('\n鍾\t'):direct.index('\n衝\t')]
-        bell = tong[tong.index('\n鐘\t'):]
+        bell = tong[tong.index('\n鐘\t'):tong.index('\n䡴\n')]
         for node in (vessel, bell):
             self.assertIn(r'\textsuperscript{met·}toṅ', node)
         self.assertIn(r'\textit{ciəwṅ} ‘wine vessel; a measure of capacity; surname’', vessel)
@@ -582,6 +582,33 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             r'\textit{chiəwṅX} ‘interlocking, in 衝蓯’;',
             r'\textit{chiəwṅH} ‘important, strategic’;',
         )), tong)
+
+    def test_zhong_and_tong_additions_keep_their_readings_and_components(self):
+        direct, tong = self.entry('12-08').split(r'\item {\Large{童}}', 1)
+        tong = tong.split(r'\item {\Large{蕫}}', 1)[0]
+        for branch, graph, transliteration, readings in (
+            (direct, '緟', r'\textsuperscript{ser·}toṅ', (
+                ('ḍiəwṅ', 'increase; add to'), ('ḍiəwṅH', 'silk thread'),
+            )),
+            (direct, '蝩', r'\textsuperscript{serp·}toṅ', (
+                ('ḍiəwṅ', 'late-hatching silkworm'), ('ciəwṅ', 'locust'),
+            )),
+            (tong, '㼿', r'toṅ\textsuperscript{·teg}', (
+                ('duwṅ', 'well-lining brick; well lining'), ('ciəwṅH', 'a kind of earthen jar'),
+            )),
+            (tong, '橦', r'\textsuperscript{arb·}toṅ', (
+                ('duwṅ', 'tree whose flowers can be made into cloth'),
+                ('ciəwṅ', 'section of timber'), ('ḍaewṅ', 'tent pole; a tree name'),
+            )),
+            (tong, '𧑆', r'\textsuperscript{serp·}toṅ', (('ciəwṅ', 'locust'),)),
+        ):
+            expected = '\n'.join((
+                graph, rf'{{\large{{{transliteration}}}}},',
+                *(rf'\textit{{{reading}}} ‘{gloss}’;' for reading, gloss in readings),
+            ))
+            with self.subTest(graph=graph):
+                self.assertIn(expected, branch)
+                self.assertNotIn(expected, tong if branch == direct else direct)
 
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:

@@ -136,8 +136,13 @@ decisions separately as their inventories are verified.
   the 童 in the 說文 form 𧘂. Added 𧘂 under 童 with its level, rising
   and departing readings and 𠝤 under 重 with the stabbing gloss shared
   with 𠟍. Added three 集韻 readings of 湩 and the 徒東切 wound sense of
-  𤺄. Next verify the inscriptional spelling 偅 for 僮 and review 㼿,
-  氃 and 勭 under 童.
+  𤺄. The 隸辨 records inscriptional 偅 for 僮. Added 㼿, 勭, 氃, 犝,
+  朣, 橦, 噇, 䂌, 䴀 and 𧑆 under 童, and 堹, 諥, 緟, 褈, 䳯
+  and 蝩 under 重. The commentary distinguishes the silkworm and locust
+  readings of 蝩 and identifies the reading it shares with 𧑆. It also
+  distinguishes the senses of the two readings of 㼿 and the three of 橦.
+  Next compare the remaining 東 and 鍾 spellings in the 集韻 with the
+  manuscript dossier and received graphic forms.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing
