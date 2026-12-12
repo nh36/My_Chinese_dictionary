@@ -82,8 +82,12 @@ decisions separately as their inventories are verified.
 - **12-08 重.** Checked the readings and glosses of 瞳, 曈, 潼, 踵, 穜 and
   種. The 四庫全書本 distinguishes 瞳 ‘pupil’ and 曈 ‘dawn’ under 同 and
   records 曈 under 通. The entry records 湯炳正’s proposal of 潼 for the
-  通 reading with its witness basis. Continue through 童 and the subordinate
-  phonetics and compare their placement in the historical editions.
+  通 reading with its witness basis. The 宋本 and 四部叢刊本 write 蹱 at
+  丑用切, where the 四庫全書 transcription has 踵. Glossed 鍾 and 鐘
+  separately under 重 and 童 and added 集韻 朱用切 for 鍾, which has both
+  vessel and instrument glosses. Glossed 童 and 僮 under 徒紅切. Continue
+  through the members under 童 and 動 and compare their placements in the
+  historical editions.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing

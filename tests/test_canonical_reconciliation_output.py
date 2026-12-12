@@ -330,6 +330,22 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n曈\n{\\large{\\textsuperscript{sol·}toṅ}},', branch)
         self.assertIn('\n潼\n{\\large{\\textsuperscript{aq·}toṅ}},', branch)
 
+    def test_zhong_vessel_and_bell_follow_their_received_phonetics(self):
+        entry = self.entry('12-08')
+        direct, tong = entry.split(r'\item {\Large{童}}', 1)
+        tong = tong.split(r'\end{itemize}', 1)[0]
+        vessel = direct[direct.index('\n鍾\t'):direct.index('\n衝\t')]
+        bell = tong[tong.index('\n鐘\t'):]
+        for node in (vessel, bell):
+            self.assertIn(r'\textsuperscript{met·}toṅ', node)
+        self.assertIn(r'\textit{ciəwṅ} ‘wine vessel; a measure of capacity; surname’', vessel)
+        self.assertIn(r'\textit{ciəwṅH} ‘wine vessel; bell (musical instrument)’', vessel)
+        self.assertIn(r'\textit{ciəwṅ} ‘bell (musical instrument)’', bell)
+        self.assertNotIn(r'\textit{ciəwṅH}', bell)
+        self.assertIn(r'\textit{duwṅ} ‘child, one who has not established a household; surname’', tong[:tong.index('\n𠟍\t')])
+        servant = tong[tong.index('\n僮\t'):tong.index('\n瞳\t')]
+        self.assertIn(r'\textit{duwṅ} ‘servant; obstinate; foolish; surname’', servant)
+
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:
             dest = Path(name)
