@@ -88,6 +88,27 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             for graph in '𧴪瑣鎖':
                 self.assertNotIn(graph, unrelated)
 
+    def test_xiao_compounds_and_separate_sha_series(self):
+        body = self.entry('16-09')
+        self.assertIn(r"\textit{haewH} ‘be filial, serve one’s parents well’", body)
+        for graph, label, first_reading in (
+            ('哮', 'or·', 'haew'), ('涍', 'aq·', 'haew'),
+            ('庨', 'lax·', 'haew'), ('窙', 'cav˸', 'haew'),
+            ('㹲', 'can·', 'haew'), ('酵', 'vin·', 'kaewH'),
+        ):
+            self.assertRegex(
+                body,
+                rf'\n{graph}[^\n]*\n[^\n]*{label}[^\n]*\n'
+                rf"\\textit\{{{first_reading}\}} ‘",
+            )
+        self.assertIn(
+            "\\textit{haew} ‘river name’;\n\\textit{haewH} ‘river name’;",
+            body,
+        )
+        for graph in '沙鯊娑莎':
+            self.assertNotIn(graph, body)
+            self.assertIn(graph, self.entry('18-15'))
+
     def test_ye_readings_and_distinct_variant_image(self):
         body = self.entry('01-43')
         self.assertEqual(body.count('U+21428.png'), 1)

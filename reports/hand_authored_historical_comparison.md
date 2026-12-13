@@ -65,3 +65,10 @@ in 16-27 derive from a spurious K. 13. Schuessler 2009, pp. 196 and
 and 13-14/1071 that follow are cross-references. The rule using those
 headers now stops before those references, and the five false
 placements have been removed from the canonical curation.
+
+### 16-09 孝 and 18-15 沙
+
+The four archived 孝 placements 沙, 鯊, 娑 and 莎 follow an imported
+K. 16. The printed heading (Schuessler 2009, p. 196) gives K. 1168
+and then a reference to 16-7/1167. The source correction applies to
+that heading. All four graphs retain their placements under 18-15 沙.

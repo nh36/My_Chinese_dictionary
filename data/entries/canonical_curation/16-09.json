@@ -8,41 +8,40 @@
     "rhyme_section": 16,
     "series_number": 9,
     "k_tokens": [
-      "1168",
-      "16"
+      "1168"
     ],
     "has_explicit_k_range": false,
-    "source_remainder_raw": "-71116 7) is not phonetic, nor is 13-31041 *khfi?.",
+    "source_remainder_raw": "16-71116 7) is not phonetic, nor is 13-31041 *khfi?.",
     "is_cross_reference_only": false,
     "source_page_number": 221,
     "source_line_number": 31,
-    "source_line_raw": "16-9 =K.1168        16-71116 7) is not phonetic, nor is 13-31041 *khfi?."
+    "source_line_raw": "16-9 =K.1168        16-71116 7) is not phonetic, nor is 13-31041 *khfi?.",
+    "parse_note": "k-token-corrected"
   },
   "coverage": {
     "gsc_id": "16-09",
     "rhyme_section": "16",
     "series_number": "9",
-    "schuessler_k_tokens": "1168; 16",
+    "schuessler_k_tokens": "1168",
     "schuessler_source_page": "221",
     "schuessler_cross_reference_only": "no",
     "in_tex": "no",
     "tex_character_count": "0",
     "tex_characters_sample": null,
-    "mand2mc_row_count": "8",
-    "mand2mc_character_count": "6",
-    "mand2mc_characters_sample": "孝; 哮; 沙; 鯊; 娑; 莎",
-    "bs_gsr_row_count": "3",
-    "bs_gsr_character_count": "3",
-    "bs_gsr_characters_sample": "孝; 沙; 娑",
-    "combined_source_character_count": "6",
-    "combined_source_characters_sample": "孝; 哮; 沙; 鯊; 娑; 莎"
+    "mand2mc_row_count": "3",
+    "mand2mc_character_count": "2",
+    "mand2mc_characters_sample": "孝; 哮",
+    "bs_gsr_row_count": "1",
+    "bs_gsr_character_count": "1",
+    "bs_gsr_characters_sample": "孝",
+    "combined_source_character_count": "2",
+    "combined_source_characters_sample": "孝; 哮"
   },
   "tex_entry": null,
   "entry_hierarchy": null,
   "candidate_source_strategy": "schuessler_k_tokens",
   "candidate_source_tokens": [
-    "1168",
-    "16"
+    "1168"
   ],
   "proposed_additions": [
     {
@@ -54,8 +53,8 @@
       "shengfu_component_count": 4,
       "mand_bs_mc_disagreement": false,
       "mc_resolution": {
-        "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
         "display_forms": [
           "haewH"
         ],
@@ -255,7 +254,23 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "id": "16-09-孝-haewH",
+          "status": "approved",
+          "reading": "haewH",
+          "english": "be filial, serve one’s parents well",
+          "source_gloss_chinese": "孝順；善父母爲孝",
+          "fanqie": "呼敎切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 效韻, 孝小韻",
+            "url": "https://ytenx.org/kyonh/dzih?page=1224",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
     },
     {
       "character": "哮",
@@ -266,8 +281,8 @@
       "shengfu_component_count": 0,
       "mand_bs_mc_disagreement": false,
       "mc_resolution": {
-        "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
         "display_forms": [
           "haew",
           "haewH"
@@ -397,1259 +412,323 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "孝"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "id": "16-09-哮-haew",
+          "status": "approved",
+          "reading": "haew",
+          "english": "roar, in 哮闞",
+          "source_gloss_chinese": "哮闞",
+          "fanqie": "許交切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 虓小韻",
+            "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html",
+            "witness": "澤存堂本"
+          }
+        },
+        {
+          "id": "16-09-哮-haewH",
+          "status": "approved",
+          "reading": "haewH",
+          "english": "call out",
+          "source_gloss_chinese": "喚也；又音虓",
+          "fanqie": "呼敎切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 效韻, 孝小韻",
+            "url": "https://ytenx.org/kyonh/dzih?page=1224",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
     },
     {
-      "character": "沙",
+      "character": "涍",
       "in_tex": false,
-      "mand2mc_count": 1,
-      "bs_gsr_count": 1,
-      "shengfu_character_count": 2,
-      "shengfu_component_count": 26,
-      "mand_bs_mc_disagreement": false,
+      "render_latex": "涍\n{\\large{\\textsuperscript{aq·}qu₉}},\n\\textit{haew};\n\\textit{haewH};",
+      "editorial_decision": {
+        "id": "gsc-16-09-涍",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 氵 with 孝. The Guangyun attests 涍 under 許交切 and 呼敎切.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 虓小韻",
+            "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 效韻, 孝小韻",
+            "url": "https://ytenx.org/kyonh/dzih?page=1224",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the established abstract value of 孝 and the existing label and position for the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "aq",
+        "position": "prefix-dot",
+        "semantic_component": "氵",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{aq·}qu₉}},",
       "mc_resolution": {
-        "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
         "display_forms": [
-          "ṣae"
+          "haew",
+          "haewH"
         ],
-        "mand2mc_nwh_forms": [
-          "ṣae"
-        ],
-        "mand2mc_bs_forms": [
-          "srae"
-        ],
-        "bs_gsr_forms": [
-          "srae"
-        ],
-        "bs_not_in_mand2mc": [],
-        "mand2mc_not_in_bs_gsr": [],
         "needs_investigation": false
       },
-      "mand2mc_rows": [
+      "reading_glosses": [
         {
-          "source_row_number": "196",
-          "character": "沙",
-          "pinyin": "sha1",
-          "mc_nwh": "ṣae",
-          "mc_bs": "srae",
-          "gsr": "0016a"
-        }
-      ],
-      "bs_gsr_rows": [
-        {
-          "source_page_number": "6",
-          "character": "沙",
-          "pinyin": "shā",
-          "mc_bs": "srae",
-          "mc_analyzed": "(sr- + -ae A)",
-          "oc_bs": "*sˤraj {*[s]ˤraj}",
-          "gloss": "sand",
-          "gsr": "0016a",
-          "unicode_utf16": "U+6C99"
-        }
-      ],
-      "shengfu_character_rows": [
-        {
-          "source_row_number": "11650",
-          "character": "沙",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        },
-        {
-          "source_row_number": "11667",
-          "character": "沙",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所嫁",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠ls",
-          "oc_syllable": "sʳa̠ls"
-        }
-      ],
-      "shengfu_component_rows": [
-        {
-          "source_row_number": "11648",
-          "character": "娑",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "素何",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sˡa̠l"
-        },
-        {
-          "source_row_number": "11649",
-          "character": "鯊",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        },
-        {
-          "source_row_number": "11650",
-          "character": "沙",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        },
-        {
-          "source_row_number": "11651",
-          "character": "桬",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        },
-        {
-          "source_row_number": "11652",
-          "character": "紗",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        },
-        {
-          "source_row_number": "11653",
-          "character": "硰",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        },
-        {
-          "source_row_number": "11654",
-          "character": "簁",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所宜",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "al",
-          "oc_syllable": "sʳal"
-        },
-        {
-          "source_row_number": "11655",
-          "character": "蓰",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "山宜",
-          "source": "集韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "al",
-          "oc_syllable": "sʳal"
-        },
-        {
-          "source_row_number": "11656",
-          "character": "硰",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "作可",
-          "source": "广韵",
-          "oc_initial": "s",
-          "oc_rhyme": "a̠lʔ",
-          "oc_syllable": "sa̠lʔ"
-        },
-        {
-          "source_row_number": "11657",
-          "character": "硰",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "千可",
-          "source": "广韵",
-          "oc_initial": "sʰ",
-          "oc_rhyme": "a̠lʔ",
-          "oc_syllable": "sʰa̠lʔ"
-        },
-        {
-          "source_row_number": "11658",
-          "character": "娑",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "蘇可",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "a̠lʔ",
-          "oc_syllable": "sˡa̠lʔ"
-        },
-        {
-          "source_row_number": "11659",
-          "character": "𩌦",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所蟹",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠lʔ",
-          "oc_syllable": "sʳa̠lʔ"
-        },
-        {
-          "source_row_number": "11660",
-          "character": "徙",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "斯氏",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sˡalʔ"
-        },
-        {
-          "source_row_number": "11661",
-          "character": "蓰",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "想氏",
-          "source": "集韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sˡalʔ"
-        },
-        {
-          "source_row_number": "11662",
-          "character": "𩌦",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所綺",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sʳalʔ"
-        },
-        {
-          "source_row_number": "11663",
-          "character": "屣",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所綺",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sʳalʔ"
-        },
-        {
-          "source_row_number": "11664",
-          "character": "簁",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所綺",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sʳalʔ"
-        },
-        {
-          "source_row_number": "11665",
-          "character": "蓰",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所綺",
-          "source": "集韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sʳalʔ"
-        },
-        {
-          "source_row_number": "11666",
-          "character": "漇",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所綺",
-          "source": "集韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sʳalʔ"
-        },
-        {
-          "source_row_number": "11667",
-          "character": "沙",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所嫁",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠ls",
-          "oc_syllable": "sʳa̠ls"
-        },
-        {
-          "source_row_number": "11668",
-          "character": "杫",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "斯義",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "als",
-          "oc_syllable": "sˡals"
-        },
-        {
-          "source_row_number": "11669",
-          "character": "屣",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所寄",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "als",
-          "oc_syllable": "sʳals"
-        },
-        {
-          "source_row_number": "11670",
-          "character": "𩌦",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所寄",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "als",
-          "oc_syllable": "sʳals"
-        },
-        {
-          "source_row_number": "11671",
-          "character": "莎",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "蘇禾",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "o̠l",
-          "oc_syllable": "sˡo̠l"
-        },
-        {
-          "source_row_number": "11672",
-          "character": "魦",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "蘇禾",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "o̠l",
-          "oc_syllable": "sˡo̠l"
-        },
-        {
-          "source_row_number": "17105",
-          "character": "𩛻",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "𩛻",
-          "fanqie": "則旰",
-          "source": "释文广",
-          "oc_initial": "s",
-          "oc_rhyme": "a̠ns",
-          "oc_syllable": "sa̠ns"
-        }
-      ],
-      "wiktionary_validation": {
-        "available": true,
-        "han_compound": {
-          "template_raw": "{{Han compound|水|少|t1=water|t2=dots|ls=ic}}",
-          "positional_components": [
-            "水",
-            "少"
-          ],
-          "positional_components_raw": [
-            "水",
-            "少"
-          ],
-          "named_args": {
-            "t1": "water",
-            "t2": "dots",
-            "ls": "ic"
-          },
-          "semantic_components": [],
-          "phonetic_components": []
-        },
-        "han_compounds": [
-          {
-            "template_raw": "{{Han compound|水|少|t1=water|t2=dots|ls=ic}}",
-            "positional_components": [
-              "水",
-              "少"
-            ],
-            "positional_components_raw": [
-              "水",
-              "少"
-            ],
-            "named_args": {
-              "t1": "water",
-              "t2": "dots",
-              "ls": "ic"
-            },
-            "semantic_components": [],
-            "phonetic_components": []
+          "id": "16-09-涍-haew",
+          "status": "approved",
+          "reading": "haew",
+          "english": "river name",
+          "source_gloss_chinese": "水名在河南郡",
+          "fanqie": "許交切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 虓小韻",
+            "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html",
+            "witness": "澤存堂本"
           }
-        ]
-      },
-      "tex_occurrence_candidates": [
-        {
-          "character": "沙",
-          "entry_id": "18-15",
-          "source_line_number": 1027,
-          "character_line_raw": "\\paragraph{\\textoversetlarge{18-15}{\\huge{沙}}}",
-          "raw_block": "\\paragraph{\\textoversetlarge{18-15}{\\huge{沙}}}\n%沙\t%sha1\t\n{\\large{say}},\n\\textit{ṣae};\t%srae\t%0016a\n鯊 \n{\\large{say{\\textsuperscript{:pis}}}},\n\t%sha1\t\n\\textit{ṣae};\t%srae\t%0016d\n娑\t%suo1\t\n{\\large{say{\\textsuperscript{:fem}}}},\n\\textit{sa};\t%sa\t%0016e\n莎\n{\\large{{\\textsuperscript{herb:}}say}},\n%sha1\t\n\\textit{ṣae};\t%srae\t0016f\n%莎\t%suo1\t\n\\textit{swa}.\t%swa\t0016f\n\n",
-          "transliteration_latex": "say",
-          "semantic_assignment": null,
-          "mc_forms": [
-            "ṣae",
-            "sa",
-            "swa"
-          ],
-          "gsr_markers": [
-            "0016a",
-            "0016d",
-            "0016e",
-            "0016f"
-          ],
-          "pinyins": [
-            "sha1",
-            "suo1"
-          ],
-          "is_head_occurrence": true
         },
         {
-          "character": "沙",
-          "entry_id": "18-15",
-          "source_line_number": 1028,
-          "character_line_raw": "%沙\t%sha1\t",
-          "raw_block": "%沙\t%sha1\t\n{\\large{say}},\n\\textit{ṣae};\t%srae\t%0016a",
-          "transliteration_latex": "{\\large{say}},",
-          "semantic_assignment": null,
-          "mc_forms": [
-            "ṣae"
-          ],
-          "gsr_markers": [
-            "0016a"
-          ],
-          "pinyins": [
-            "sha1"
-          ]
-        }
-      ],
-      "semantic_candidates_from_ids": [],
-      "semantic_assignment": {
-        "token": null,
-        "abbreviation": null,
-        "position": "none",
-        "inventory_matches": [],
-        "source": "existing_tex_head",
-        "semantic_component": null
-      },
-      "transliteration_latex": "{\\large{qu₉}},",
-      "render_latex": "沙\t%sha1 / shā\n{\\large{qu₉}},\n\\textit{ṣae};\t%0016a",
-      "wiktionary_semantic_validation": null,
-      "hierarchy_assignment": null,
-      "resolved_node_root": {
-        "root": "say",
-        "source": "node_bs_broad_consensus",
-        "descendant_count": 3,
-        "bs_support_count": 2,
-        "bs_broad_roots": [
-          "say"
-        ],
-        "bs_node_roots": [
-          "sray",
-          "say"
-        ],
-        "display_root": "s\\textoverset{a}{a}y",
-        "division_class": "a",
-        "division_note": "all extracted forms lack an i-medial after the onset",
-        "mark_required": true,
-        "mc_forms": [
-          "ṣae",
-          "sa",
-          "swa"
-        ],
-        "form_analyses": [
-          {
-            "form": "ṣae",
-            "normalized": "ṣae",
-            "class": "a",
-            "reason": "no_i_medial"
-          },
-          {
-            "form": "sa",
-            "normalized": "sa",
-            "class": "a",
-            "reason": "no_i_medial"
-          },
-          {
-            "form": "swa",
-            "normalized": "swa",
-            "class": "a",
-            "reason": "no_i_medial"
+          "id": "16-09-涍-haewH",
+          "status": "approved",
+          "reading": "haewH",
+          "english": "river name",
+          "source_gloss_chinese": "水名在[南陽/河南]",
+          "fanqie": "呼敎切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 效韻, 孝小韻",
+            "url": "https://ytenx.org/kyonh/dzih?page=1224",
+            "witness": "澤存堂本"
           }
-        ],
-        "base_root": "s\\textoverset{a}{a}y",
-        "ordinal": 1,
-        "numbering_source": "document_order_occurrence"
-      }
+        }
+      ]
     },
     {
-      "character": "鯊",
+      "character": "庨",
       "in_tex": false,
-      "mand2mc_count": 1,
-      "bs_gsr_count": 0,
-      "shengfu_character_count": 1,
-      "shengfu_component_count": 0,
-      "mand_bs_mc_disagreement": false,
+      "render_latex": "庨\n{\\large{\\textsuperscript{lax·}qu₉}},\n\\textit{haew};",
+      "editorial_decision": {
+        "id": "gsc-16-09-庨",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 广 with 孝. The Guangyun attests 庨 under 許交切.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 虓小韻",
+            "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the established abstract value of 孝 and the existing label and position for the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "lax",
+        "position": "prefix-dot",
+        "semantic_component": "广",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{lax·}qu₉}},",
       "mc_resolution": {
-        "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
         "display_forms": [
-          "ṣae"
+          "haew"
         ],
-        "mand2mc_nwh_forms": [
-          "ṣae"
-        ],
-        "mand2mc_bs_forms": [
-          "srae"
-        ],
-        "bs_gsr_forms": [],
-        "bs_not_in_mand2mc": [],
-        "mand2mc_not_in_bs_gsr": [],
         "needs_investigation": false
       },
-      "mand2mc_rows": [
+      "reading_glosses": [
         {
-          "source_row_number": "197",
-          "character": "鯊",
-          "pinyin": "sha1",
-          "mc_nwh": "ṣae",
-          "mc_bs": "srae",
-          "gsr": "0016d"
-        }
-      ],
-      "bs_gsr_rows": [],
-      "shengfu_character_rows": [
-        {
-          "source_row_number": "11649",
-          "character": "鯊",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        }
-      ],
-      "shengfu_component_rows": [],
-      "wiktionary_validation": {
-        "available": true,
-        "han_compound": {
-          "template_raw": "{{Han compound|沙|魚|ls=psc|c1=p|c2=s|t2=fish}}",
-          "positional_components": [
-            "沙",
-            "魚"
-          ],
-          "positional_components_raw": [
-            "沙",
-            "魚"
-          ],
-          "named_args": {
-            "ls": "psc",
-            "c1": "p",
-            "c2": "s",
-            "t2": "fish"
-          },
-          "semantic_components": [
-            "魚"
-          ],
-          "phonetic_components": [
-            "沙"
-          ]
-        },
-        "han_compounds": [
-          {
-            "template_raw": "{{Han compound|沙|魚|ls=psc|c1=p|c2=s|t2=fish}}",
-            "positional_components": [
-              "沙",
-              "魚"
-            ],
-            "positional_components_raw": [
-              "沙",
-              "魚"
-            ],
-            "named_args": {
-              "ls": "psc",
-              "c1": "p",
-              "c2": "s",
-              "t2": "fish"
-            },
-            "semantic_components": [
-              "魚"
-            ],
-            "phonetic_components": [
-              "沙"
-            ]
+          "id": "16-09-庨-haew",
+          "status": "approved",
+          "reading": "haew",
+          "english": "lofty and spacious, of a palace, in 庨豁",
+          "source_gloss_chinese": "庨豁宫殿形狀",
+          "fanqie": "許交切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 虓小韻",
+            "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html",
+            "witness": "澤存堂本"
           }
-        ]
-      },
-      "tex_occurrence_candidates": [
-        {
-          "character": "鯊",
-          "entry_id": "18-15",
-          "source_line_number": 1031,
-          "character_line_raw": "鯊 ",
-          "raw_block": "鯊 \n{\\large{say{\\textsuperscript{:pis}}}},\n\t%sha1\t\n\\textit{ṣae};\t%srae\t%0016d",
-          "transliteration_latex": "{\\large{say{\\textsuperscript{:pis}}}},\n%sha1",
-          "semantic_assignment": {
-            "token": ":pis",
-            "abbreviation": "pis",
-            "position": "suffix-colon",
-            "inventory_matches": [
-              {
-                "graph_raw": "魚",
-                "label_token": "pis(cis)",
-                "start_line": 359
-              }
-            ]
-          },
-          "mc_forms": [
-            "ṣae"
-          ],
-          "gsr_markers": [
-            "0016d"
-          ],
-          "pinyins": []
         }
-      ],
-      "semantic_assignment": {
-        "token": null,
-        "abbreviation": "pis",
-        "position": "suffix-colon",
-        "inventory_matches": [
-          {
-            "graph_raw": "魚",
-            "label_token": "pis(cis)",
-            "abbreviation": "pis",
-            "start_line": 359
-          },
-          {
-            "graph_raw": "魚",
-            "label_token": "pis",
-            "abbreviation": "pis",
-            "learned": true,
-            "evidence_count": 1
-          }
-        ],
-        "source": "wiktionary_han_compound",
-        "semantic_component": "魚"
-      },
-      "transliteration_latex": "{\\large{s\\textoverset{a}{a}y\\textsuperscript{˸pis}}},",
-      "render_latex": "鯊\t%sha1\n{\\large{s\\textoverset{a}{a}y\\textsuperscript{˸pis}}},\n\\textit{ṣae};\t%0016d",
-      "semantic_candidates_from_ids": [
-        {
-          "source": "ids_top_level",
-          "character": "鯊",
-          "ids": "⿱沙魚",
-          "phonetic_component": "沙",
-          "semantic_component": "魚",
-          "position": "suffix-colon",
-          "abbreviation": "pis",
-          "inventory_matches": [
-            {
-              "graph_raw": "魚",
-              "label_token": "pis(cis)",
-              "abbreviation": "pis",
-              "start_line": 359
-            },
-            {
-              "graph_raw": "魚",
-              "label_token": "pis",
-              "abbreviation": "pis",
-              "learned": true,
-              "evidence_count": 1
-            }
-          ]
-        }
-      ],
-      "wiktionary_semantic_validation": {
-        "semantic_component": "魚",
-        "phonetic_component": "沙",
-        "resolved_assignment": {
-          "source": "wiktionary_han_compound",
-          "character": "鯊",
-          "semantic_component": "魚",
-          "phonetic_component": "沙",
-          "position": "suffix-colon",
-          "abbreviation": "pis",
-          "inventory_matches": [
-            {
-              "graph_raw": "魚",
-              "label_token": "pis(cis)",
-              "abbreviation": "pis",
-              "start_line": 359
-            },
-            {
-              "graph_raw": "魚",
-              "label_token": "pis",
-              "abbreviation": "pis",
-              "learned": true,
-              "evidence_count": 1
-            }
-          ],
-          "template_raw": "{{Han compound|沙|魚|ls=psc|c1=p|c2=s|t2=fish}}"
-        }
-      },
-      "hierarchy_assignment": {
-        "status": "assigned-to-candidate-node",
-        "parent_character": "沙",
-        "parent_display_line": null,
-        "parent_rhs_snippet": null,
-        "parent_kind": "candidate",
-        "source": "wiktionary_semantic_validation",
-        "phonetic_hint": "沙"
-      },
-      "resolved_node_root": null
+      ]
     },
     {
-      "character": "娑",
+      "character": "窙",
       "in_tex": false,
-      "mand2mc_count": 1,
-      "bs_gsr_count": 1,
-      "shengfu_character_count": 2,
-      "shengfu_component_count": 0,
-      "mand_bs_mc_disagreement": false,
-      "mc_resolution": {
-        "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
-        "display_forms": [
-          "sa"
-        ],
-        "mand2mc_nwh_forms": [
-          "sa"
-        ],
-        "mand2mc_bs_forms": [
-          "sa"
-        ],
-        "bs_gsr_forms": [
-          "sa"
-        ],
-        "bs_not_in_mand2mc": [],
-        "mand2mc_not_in_bs_gsr": [],
-        "needs_investigation": false
-      },
-      "mand2mc_rows": [
-        {
-          "source_row_number": "198",
-          "character": "娑",
-          "pinyin": "suo1",
-          "mc_nwh": "sa",
-          "mc_bs": "sa",
-          "gsr": "0016e"
-        }
-      ],
-      "bs_gsr_rows": [
-        {
-          "source_page_number": "6",
-          "character": "娑",
-          "pinyin": "suō",
-          "mc_bs": "sa",
-          "mc_analyzed": "(s- + -a A)",
-          "oc_bs": "*sˤaj",
-          "gloss": "ba.sa saunter, dance",
-          "gsr": "0016e",
-          "unicode_utf16": "U+5A11"
-        }
-      ],
-      "shengfu_character_rows": [
-        {
-          "source_row_number": "11648",
-          "character": "娑",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "素何",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sˡa̠l"
-        },
-        {
-          "source_row_number": "11658",
-          "character": "娑",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "蘇可",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "a̠lʔ",
-          "oc_syllable": "sˡa̠lʔ"
-        }
-      ],
-      "shengfu_component_rows": [],
-      "wiktionary_validation": {
-        "available": true,
-        "han_compound": {
-          "template_raw": "{{Han compound|沙|女|t2=woman|ls=psc|c1=p|c2=s}}",
-          "positional_components": [
-            "沙",
-            "女"
-          ],
-          "positional_components_raw": [
-            "沙",
-            "女"
-          ],
-          "named_args": {
-            "t2": "woman",
-            "ls": "psc",
-            "c1": "p",
-            "c2": "s"
-          },
-          "semantic_components": [
-            "女"
-          ],
-          "phonetic_components": [
-            "沙"
-          ]
-        },
-        "han_compounds": [
+      "render_latex": "窙\n{\\large{\\textsuperscript{cav˸}qu₉}},\n\\textit{haew};",
+      "editorial_decision": {
+        "id": "gsc-16-09-窙",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 穴 with 孝. The Guangyun attests 窙 under 許交切.",
+        "sources": [
           {
-            "template_raw": "{{Han compound|沙|女|t2=woman|ls=psc|c1=p|c2=s}}",
-            "positional_components": [
-              "沙",
-              "女"
-            ],
-            "positional_components_raw": [
-              "沙",
-              "女"
-            ],
-            "named_args": {
-              "t2": "woman",
-              "ls": "psc",
-              "c1": "p",
-              "c2": "s"
-            },
-            "semantic_components": [
-              "女"
-            ],
-            "phonetic_components": [
-              "沙"
-            ]
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 虓小韻",
+            "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html",
+            "witness": "澤存堂本"
           }
-        ]
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the established abstract value of 孝 and the existing label and position for the semantic component.",
+        "contradictory_evidence": []
       },
-      "tex_occurrence_candidates": [
-        {
-          "character": "娑",
-          "entry_id": "18-15",
-          "source_line_number": 1035,
-          "character_line_raw": "娑\t%suo1\t",
-          "raw_block": "娑\t%suo1\t\n{\\large{say{\\textsuperscript{:fem}}}},\n\\textit{sa};\t%sa\t%0016e",
-          "transliteration_latex": "{\\large{say{\\textsuperscript{:fem}}}},",
-          "semantic_assignment": {
-            "token": ":fem",
-            "abbreviation": "fem",
-            "position": "suffix-colon",
-            "inventory_matches": [
-              {
-                "graph_raw": "女",
-                "label_token": "fem(ina)",
-                "start_line": 275
-              }
-            ]
-          },
-          "mc_forms": [
-            "sa"
-          ],
-          "gsr_markers": [
-            "0016e"
-          ],
-          "pinyins": [
-            "suo1"
-          ]
-        }
-      ],
       "semantic_assignment": {
-        "token": null,
-        "abbreviation": "fem",
-        "position": "suffix-colon",
-        "inventory_matches": [
-          {
-            "graph_raw": "女",
-            "label_token": "fem(ina)",
-            "abbreviation": "fem",
-            "start_line": 275
-          },
-          {
-            "graph_raw": "女",
-            "label_token": "fem",
-            "abbreviation": "fem",
-            "learned": true,
-            "evidence_count": 14
-          }
-        ],
-        "source": "wiktionary_han_compound",
-        "semantic_component": "女"
-      },
-      "transliteration_latex": "{\\large{s\\textoverset{a}{a}y\\textsuperscript{˸fem}}},",
-      "render_latex": "娑\t%suo1 / suō\n{\\large{s\\textoverset{a}{a}y\\textsuperscript{˸fem}}},\n\\textit{sa};\t%0016e",
-      "semantic_candidates_from_ids": [
-        {
-          "source": "ids_top_level",
-          "character": "娑",
-          "ids": "⿱沙女",
-          "phonetic_component": "沙",
-          "semantic_component": "女",
-          "position": "suffix-colon",
-          "abbreviation": "fem",
-          "inventory_matches": [
-            {
-              "graph_raw": "女",
-              "label_token": "fem(ina)",
-              "abbreviation": "fem",
-              "start_line": 275
-            },
-            {
-              "graph_raw": "女",
-              "label_token": "fem",
-              "abbreviation": "fem",
-              "learned": true,
-              "evidence_count": 14
-            }
-          ]
-        }
-      ],
-      "wiktionary_semantic_validation": {
-        "semantic_component": "女",
-        "phonetic_component": "沙",
-        "resolved_assignment": {
-          "source": "wiktionary_han_compound",
-          "character": "娑",
-          "semantic_component": "女",
-          "phonetic_component": "沙",
-          "position": "suffix-colon",
-          "abbreviation": "fem",
-          "inventory_matches": [
-            {
-              "graph_raw": "女",
-              "label_token": "fem(ina)",
-              "abbreviation": "fem",
-              "start_line": 275
-            },
-            {
-              "graph_raw": "女",
-              "label_token": "fem",
-              "abbreviation": "fem",
-              "learned": true,
-              "evidence_count": 14
-            }
-          ],
-          "template_raw": "{{Han compound|沙|女|t2=woman|ls=psc|c1=p|c2=s}}"
-        }
-      },
-      "hierarchy_assignment": {
-        "status": "assigned-to-candidate-node",
-        "parent_character": "沙",
-        "parent_display_line": null,
-        "parent_rhs_snippet": null,
-        "parent_kind": "candidate",
-        "source": "wiktionary_semantic_validation",
-        "phonetic_hint": "沙"
-      },
-      "resolved_node_root": null
-    },
-    {
-      "character": "莎",
-      "in_tex": false,
-      "mand2mc_count": 2,
-      "bs_gsr_count": 0,
-      "shengfu_character_count": 1,
-      "shengfu_component_count": 0,
-      "mand_bs_mc_disagreement": false,
-      "mc_resolution": {
-        "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
-        "display_forms": [
-          "ṣae",
-          "swa"
-        ],
-        "mand2mc_nwh_forms": [
-          "ṣae",
-          "swa"
-        ],
-        "mand2mc_bs_forms": [
-          "srae",
-          "swa"
-        ],
-        "bs_gsr_forms": [],
-        "bs_not_in_mand2mc": [],
-        "mand2mc_not_in_bs_gsr": [],
-        "needs_investigation": false
-      },
-      "mand2mc_rows": [
-        {
-          "source_row_number": "199",
-          "character": "莎",
-          "pinyin": "sha1",
-          "mc_nwh": "ṣae",
-          "mc_bs": "srae",
-          "gsr": "0016f"
-        },
-        {
-          "source_row_number": "200",
-          "character": "莎",
-          "pinyin": "suo1",
-          "mc_nwh": "swa",
-          "mc_bs": "swa",
-          "gsr": "0016f"
-        }
-      ],
-      "bs_gsr_rows": [],
-      "shengfu_character_rows": [
-        {
-          "source_row_number": "11671",
-          "character": "莎",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "蘇禾",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "o̠l",
-          "oc_syllable": "sˡo̠l"
-        }
-      ],
-      "shengfu_component_rows": [],
-      "wiktionary_validation": {
-        "available": true,
-        "han_compound": {
-          "template_raw": "{{Han compound|艸|t1=grass|沙|ls=psc|c1=s|c2=p}}",
-          "positional_components": [
-            "艸",
-            "沙"
-          ],
-          "positional_components_raw": [
-            "艸",
-            "沙"
-          ],
-          "named_args": {
-            "t1": "grass",
-            "ls": "psc",
-            "c1": "s",
-            "c2": "p"
-          },
-          "semantic_components": [
-            "艸"
-          ],
-          "phonetic_components": [
-            "沙"
-          ]
-        },
-        "han_compounds": [
-          {
-            "template_raw": "{{Han compound|艸|t1=grass|沙|ls=psc|c1=s|c2=p}}",
-            "positional_components": [
-              "艸",
-              "沙"
-            ],
-            "positional_components_raw": [
-              "艸",
-              "沙"
-            ],
-            "named_args": {
-              "t1": "grass",
-              "ls": "psc",
-              "c1": "s",
-              "c2": "p"
-            },
-            "semantic_components": [
-              "艸"
-            ],
-            "phonetic_components": [
-              "沙"
-            ]
-          }
-        ]
-      },
-      "tex_occurrence_candidates": [
-        {
-          "character": "莎",
-          "entry_id": "18-15",
-          "source_line_number": 1038,
-          "character_line_raw": "莎",
-          "raw_block": "莎\n{\\large{{\\textsuperscript{herb:}}say}},\n%sha1\t\n\\textit{ṣae};\t%srae\t0016f",
-          "transliteration_latex": "{\\large{{\\textsuperscript{herb:}}say}},\n%sha1",
-          "semantic_assignment": {
-            "token": "herb:",
-            "abbreviation": "herb",
-            "position": "prefix-colon",
-            "inventory_matches": [
-              {
-                "graph_raw": "艸",
-                "label_token": "herb(a)",
-                "start_line": 297
-              }
-            ]
-          },
-          "mc_forms": [
-            "ṣae"
-          ],
-          "gsr_markers": [
-            "0016f"
-          ],
-          "pinyins": []
-        },
-        {
-          "character": "莎",
-          "entry_id": "18-15",
-          "source_line_number": 1042,
-          "character_line_raw": "%莎\t%suo1\t",
-          "raw_block": "%莎\t%suo1\t\n\\textit{swa}.\t%swa\t0016f",
-          "transliteration_latex": null,
-          "semantic_assignment": null,
-          "mc_forms": [
-            "swa"
-          ],
-          "gsr_markers": [
-            "0016f"
-          ],
-          "pinyins": [
-            "suo1"
-          ]
-        }
-      ],
-      "semantic_assignment": {
-        "token": null,
-        "abbreviation": "herb",
+        "abbreviation": "cav",
         "position": "prefix-colon",
-        "inventory_matches": [
+        "semantic_component": "穴",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{cav˸}qu₉}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "haew"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-09-窙-haew",
+          "status": "approved",
+          "reading": "haew",
+          "english": "rising vapour",
+          "source_gloss_chinese": "髙氣",
+          "fanqie": "許交切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 虓小韻",
+            "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "㹲",
+      "in_tex": false,
+      "render_latex": "㹲\n{\\large{\\textsuperscript{can·}qu₉}},\n\\textit{haew};",
+      "editorial_decision": {
+        "id": "gsc-16-09-㹲",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 犭 with 孝. The Guangyun attests 㹲 under 許交切.",
+        "sources": [
           {
-            "graph_raw": "艸",
-            "label_token": "herb(a)",
-            "abbreviation": "herb",
-            "start_line": 297
-          },
-          {
-            "graph_raw": "艸",
-            "label_token": "herb",
-            "abbreviation": "herb",
-            "learned": true,
-            "evidence_count": 24
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 虓小韻",
+            "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html",
+            "witness": "澤存堂本"
           }
         ],
-        "source": "wiktionary_han_compound",
-        "semantic_component": "艸"
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the established abstract value of 孝 and the existing label and position for the semantic component.",
+        "contradictory_evidence": []
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{herb˸}s\\textoverset{a}{a}y}},",
-      "semantic_candidates_from_ids": [
+      "semantic_assignment": {
+        "abbreviation": "can",
+        "position": "prefix-dot",
+        "semantic_component": "犭",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{can·}qu₉}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "haew"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
         {
-          "source": "ids_top_level",
-          "character": "莎",
-          "ids": "⿱艹沙",
-          "phonetic_component": "沙",
-          "semantic_component": "艸",
-          "position": "prefix-colon",
-          "abbreviation": "herb",
-          "inventory_matches": [
-            {
-              "graph_raw": "艸",
-              "label_token": "herb(a)",
-              "abbreviation": "herb",
-              "start_line": 297
-            },
-            {
-              "graph_raw": "艸",
-              "label_token": "herb",
-              "abbreviation": "herb",
-              "learned": true,
-              "evidence_count": 24
-            }
-          ]
+          "id": "16-09-㹲-haew",
+          "status": "approved",
+          "reading": "haew",
+          "english": "a pig taking fright",
+          "source_gloss_chinese": "豕驚",
+          "fanqie": "許交切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 虓小韻",
+            "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html",
+            "witness": "澤存堂本"
+          }
         }
-      ],
-      "render_latex": "莎\t%sha1 / suo1\n{\\large{\\textsuperscript{herb˸}s\\textoverset{a}{a}y}},\n\\textit{ṣae};\t%0016f\n\\textit{swa};",
-      "wiktionary_semantic_validation": {
-        "semantic_component": "艸",
-        "phonetic_component": "沙",
-        "resolved_assignment": {
-          "source": "wiktionary_han_compound",
-          "character": "莎",
-          "semantic_component": "艸",
-          "phonetic_component": "沙",
-          "position": "prefix-colon",
-          "abbreviation": "herb",
-          "inventory_matches": [
-            {
-              "graph_raw": "艸",
-              "label_token": "herb(a)",
-              "abbreviation": "herb",
-              "start_line": 297
-            },
-            {
-              "graph_raw": "艸",
-              "label_token": "herb",
-              "abbreviation": "herb",
-              "learned": true,
-              "evidence_count": 24
-            }
-          ],
-          "template_raw": "{{Han compound|艸|t1=grass|沙|ls=psc|c1=s|c2=p}}"
+      ]
+    },
+    {
+      "character": "酵",
+      "in_tex": false,
+      "render_latex": "酵\n{\\large{\\textsuperscript{vin·}qu₉}},\n\\textit{kaewH};",
+      "editorial_decision": {
+        "id": "gsc-16-09-酵",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 酉 with 孝. The Guangyun attests 酵 under 古孝切.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 效韻, 敎小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2791/",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "異體字字典",
+            "location": "A04237 酵, 字樣說明",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=46682&la=0"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the established abstract value of 孝 and the existing label and position for the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "vin",
+        "position": "prefix-dot",
+        "semantic_component": "酉",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{vin·}qu₉}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "kaewH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-09-酵-kaewH",
+          "status": "approved",
+          "reading": "kaewH",
+          "english": "starter for brewing wine",
+          "source_gloss_chinese": "酒酵",
+          "fanqie": "古孝切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 效韻, 敎小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2791/",
+            "witness": "澤存堂本"
+          }
         }
-      },
-      "hierarchy_assignment": {
-        "status": "assigned-to-candidate-node",
-        "parent_character": "沙",
-        "parent_display_line": null,
-        "parent_rhs_snippet": null,
-        "parent_kind": "candidate",
-        "source": "wiktionary_semantic_validation",
-        "phonetic_hint": "沙"
-      },
-      "resolved_node_root": null
+      ]
     }
   ],
   "all_candidates": [
@@ -1842,590 +921,6 @@
         }
       ],
       "shengfu_component_rows": []
-    },
-    {
-      "character": "沙",
-      "in_tex": false,
-      "mand2mc_count": 1,
-      "bs_gsr_count": 1,
-      "shengfu_character_count": 2,
-      "shengfu_component_count": 26,
-      "mand_bs_mc_disagreement": false,
-      "mc_resolution": {
-        "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
-        "display_forms": [
-          "ṣae"
-        ],
-        "mand2mc_nwh_forms": [
-          "ṣae"
-        ],
-        "mand2mc_bs_forms": [
-          "srae"
-        ],
-        "bs_gsr_forms": [
-          "srae"
-        ],
-        "bs_not_in_mand2mc": [],
-        "mand2mc_not_in_bs_gsr": [],
-        "needs_investigation": false
-      },
-      "mand2mc_rows": [
-        {
-          "source_row_number": "196",
-          "character": "沙",
-          "pinyin": "sha1",
-          "mc_nwh": "ṣae",
-          "mc_bs": "srae",
-          "gsr": "0016a"
-        }
-      ],
-      "bs_gsr_rows": [
-        {
-          "source_page_number": "6",
-          "character": "沙",
-          "pinyin": "shā",
-          "mc_bs": "srae",
-          "mc_analyzed": "(sr- + -ae A)",
-          "oc_bs": "*sˤraj {*[s]ˤraj}",
-          "gloss": "sand",
-          "gsr": "0016a",
-          "unicode_utf16": "U+6C99"
-        }
-      ],
-      "shengfu_character_rows": [
-        {
-          "source_row_number": "11650",
-          "character": "沙",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        },
-        {
-          "source_row_number": "11667",
-          "character": "沙",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所嫁",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠ls",
-          "oc_syllable": "sʳa̠ls"
-        }
-      ],
-      "shengfu_component_rows": [
-        {
-          "source_row_number": "11648",
-          "character": "娑",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "素何",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sˡa̠l"
-        },
-        {
-          "source_row_number": "11649",
-          "character": "鯊",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        },
-        {
-          "source_row_number": "11650",
-          "character": "沙",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        },
-        {
-          "source_row_number": "11651",
-          "character": "桬",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        },
-        {
-          "source_row_number": "11652",
-          "character": "紗",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        },
-        {
-          "source_row_number": "11653",
-          "character": "硰",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        },
-        {
-          "source_row_number": "11654",
-          "character": "簁",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所宜",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "al",
-          "oc_syllable": "sʳal"
-        },
-        {
-          "source_row_number": "11655",
-          "character": "蓰",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "山宜",
-          "source": "集韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "al",
-          "oc_syllable": "sʳal"
-        },
-        {
-          "source_row_number": "11656",
-          "character": "硰",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "作可",
-          "source": "广韵",
-          "oc_initial": "s",
-          "oc_rhyme": "a̠lʔ",
-          "oc_syllable": "sa̠lʔ"
-        },
-        {
-          "source_row_number": "11657",
-          "character": "硰",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "千可",
-          "source": "广韵",
-          "oc_initial": "sʰ",
-          "oc_rhyme": "a̠lʔ",
-          "oc_syllable": "sʰa̠lʔ"
-        },
-        {
-          "source_row_number": "11658",
-          "character": "娑",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "蘇可",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "a̠lʔ",
-          "oc_syllable": "sˡa̠lʔ"
-        },
-        {
-          "source_row_number": "11659",
-          "character": "𩌦",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所蟹",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠lʔ",
-          "oc_syllable": "sʳa̠lʔ"
-        },
-        {
-          "source_row_number": "11660",
-          "character": "徙",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "斯氏",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sˡalʔ"
-        },
-        {
-          "source_row_number": "11661",
-          "character": "蓰",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "想氏",
-          "source": "集韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sˡalʔ"
-        },
-        {
-          "source_row_number": "11662",
-          "character": "𩌦",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所綺",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sʳalʔ"
-        },
-        {
-          "source_row_number": "11663",
-          "character": "屣",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所綺",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sʳalʔ"
-        },
-        {
-          "source_row_number": "11664",
-          "character": "簁",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所綺",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sʳalʔ"
-        },
-        {
-          "source_row_number": "11665",
-          "character": "蓰",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所綺",
-          "source": "集韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sʳalʔ"
-        },
-        {
-          "source_row_number": "11666",
-          "character": "漇",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所綺",
-          "source": "集韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "alʔ",
-          "oc_syllable": "sʳalʔ"
-        },
-        {
-          "source_row_number": "11667",
-          "character": "沙",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所嫁",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠ls",
-          "oc_syllable": "sʳa̠ls"
-        },
-        {
-          "source_row_number": "11668",
-          "character": "杫",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "斯義",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "als",
-          "oc_syllable": "sˡals"
-        },
-        {
-          "source_row_number": "11669",
-          "character": "屣",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所寄",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "als",
-          "oc_syllable": "sʳals"
-        },
-        {
-          "source_row_number": "11670",
-          "character": "𩌦",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "徙",
-          "fanqie": "所寄",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "als",
-          "oc_syllable": "sʳals"
-        },
-        {
-          "source_row_number": "11671",
-          "character": "莎",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "蘇禾",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "o̠l",
-          "oc_syllable": "sˡo̠l"
-        },
-        {
-          "source_row_number": "11672",
-          "character": "魦",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "蘇禾",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "o̠l",
-          "oc_syllable": "sˡo̠l"
-        },
-        {
-          "source_row_number": "17105",
-          "character": "𩛻",
-          "phonetic_component": "沙",
-          "component_level": "2",
-          "secondary_component": "𩛻",
-          "fanqie": "則旰",
-          "source": "释文广",
-          "oc_initial": "s",
-          "oc_rhyme": "a̠ns",
-          "oc_syllable": "sa̠ns"
-        }
-      ]
-    },
-    {
-      "character": "鯊",
-      "in_tex": false,
-      "mand2mc_count": 1,
-      "bs_gsr_count": 0,
-      "shengfu_character_count": 1,
-      "shengfu_component_count": 0,
-      "mand_bs_mc_disagreement": false,
-      "mc_resolution": {
-        "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
-        "display_forms": [
-          "ṣae"
-        ],
-        "mand2mc_nwh_forms": [
-          "ṣae"
-        ],
-        "mand2mc_bs_forms": [
-          "srae"
-        ],
-        "bs_gsr_forms": [],
-        "bs_not_in_mand2mc": [],
-        "mand2mc_not_in_bs_gsr": [],
-        "needs_investigation": false
-      },
-      "mand2mc_rows": [
-        {
-          "source_row_number": "197",
-          "character": "鯊",
-          "pinyin": "sha1",
-          "mc_nwh": "ṣae",
-          "mc_bs": "srae",
-          "gsr": "0016d"
-        }
-      ],
-      "bs_gsr_rows": [],
-      "shengfu_character_rows": [
-        {
-          "source_row_number": "11649",
-          "character": "鯊",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "所加",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sʳa̠l"
-        }
-      ],
-      "shengfu_component_rows": []
-    },
-    {
-      "character": "娑",
-      "in_tex": false,
-      "mand2mc_count": 1,
-      "bs_gsr_count": 1,
-      "shengfu_character_count": 2,
-      "shengfu_component_count": 0,
-      "mand_bs_mc_disagreement": false,
-      "mc_resolution": {
-        "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
-        "display_forms": [
-          "sa"
-        ],
-        "mand2mc_nwh_forms": [
-          "sa"
-        ],
-        "mand2mc_bs_forms": [
-          "sa"
-        ],
-        "bs_gsr_forms": [
-          "sa"
-        ],
-        "bs_not_in_mand2mc": [],
-        "mand2mc_not_in_bs_gsr": [],
-        "needs_investigation": false
-      },
-      "mand2mc_rows": [
-        {
-          "source_row_number": "198",
-          "character": "娑",
-          "pinyin": "suo1",
-          "mc_nwh": "sa",
-          "mc_bs": "sa",
-          "gsr": "0016e"
-        }
-      ],
-      "bs_gsr_rows": [
-        {
-          "source_page_number": "6",
-          "character": "娑",
-          "pinyin": "suō",
-          "mc_bs": "sa",
-          "mc_analyzed": "(s- + -a A)",
-          "oc_bs": "*sˤaj",
-          "gloss": "ba.sa saunter, dance",
-          "gsr": "0016e",
-          "unicode_utf16": "U+5A11"
-        }
-      ],
-      "shengfu_character_rows": [
-        {
-          "source_row_number": "11648",
-          "character": "娑",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "素何",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "a̠l",
-          "oc_syllable": "sˡa̠l"
-        },
-        {
-          "source_row_number": "11658",
-          "character": "娑",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "蘇可",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "a̠lʔ",
-          "oc_syllable": "sˡa̠lʔ"
-        }
-      ],
-      "shengfu_component_rows": []
-    },
-    {
-      "character": "莎",
-      "in_tex": false,
-      "mand2mc_count": 2,
-      "bs_gsr_count": 0,
-      "shengfu_character_count": 1,
-      "shengfu_component_count": 0,
-      "mand_bs_mc_disagreement": false,
-      "mc_resolution": {
-        "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
-        "display_forms": [
-          "ṣae",
-          "swa"
-        ],
-        "mand2mc_nwh_forms": [
-          "ṣae",
-          "swa"
-        ],
-        "mand2mc_bs_forms": [
-          "srae",
-          "swa"
-        ],
-        "bs_gsr_forms": [],
-        "bs_not_in_mand2mc": [],
-        "mand2mc_not_in_bs_gsr": [],
-        "needs_investigation": false
-      },
-      "mand2mc_rows": [
-        {
-          "source_row_number": "199",
-          "character": "莎",
-          "pinyin": "sha1",
-          "mc_nwh": "ṣae",
-          "mc_bs": "srae",
-          "gsr": "0016f"
-        },
-        {
-          "source_row_number": "200",
-          "character": "莎",
-          "pinyin": "suo1",
-          "mc_nwh": "swa",
-          "mc_bs": "swa",
-          "gsr": "0016f"
-        }
-      ],
-      "bs_gsr_rows": [],
-      "shengfu_character_rows": [
-        {
-          "source_row_number": "11671",
-          "character": "莎",
-          "phonetic_component": "沙",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "蘇禾",
-          "source": "广韵",
-          "oc_initial": "sˡ",
-          "oc_rhyme": "o̠l",
-          "oc_syllable": "sˡo̠l"
-        }
-      ],
-      "shengfu_component_rows": []
     }
   ],
   "notes": [
@@ -2443,17 +938,6 @@
       "supporting_sources": [
         "head_graph_oc_bs",
         "head_graph_oc_shengfu"
-      ]
-    },
-    {
-      "character": "沙",
-      "gsr": "0016a",
-      "oc_bs": "*sˤraj {*[s]ˤraj}",
-      "root": "say",
-      "source": "head_graph_oc_bs",
-      "support_count": 1,
-      "supporting_sources": [
-        "head_graph_oc_bs"
       ]
     }
   ],
@@ -2493,5 +977,63 @@
     "base_root": "qu",
     "ordinal": 9,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The \\textit{Shuowen} analyzes 孝 as an abbreviated 老 over 子, consistent with the figures visible in early forms. 吳國昇 (p. 70) cites bronze inscriptions that write the word 考 with 孝, including 魯伯悆盨 (《集成》04458). This is evidence for an early spelling of the word written 考. The \\textit{Shuowen} identifies 孝 as phonetic in 哮 and glosses 哮 as the cry of a startled pig. The \\textit{Guangyun} gives 哮 and 涍 both 許交切 and 呼敎切. At 許交切, 㹲 denotes a pig taking fright. The received 酵 contains 孝 and is recorded at 古孝切 in the same small rhyme as 敎. The early graph of 教, discussed under 爻 (16-07), gives separate evidence about its formation. For 𡦳, the \\textit{Shuowen} gives 古孝切 and an analysis involving abbreviated 敎, while the \\textit{Guangyun} enters the graph at 呼敎切 and refers to a second reading. The form and its variants require separate comparison.",
+    "sources": [
+      {
+        "work": "小學堂",
+        "location": "孝字形演變",
+        "url": "https://chardb.iis.sinica.edu.tw/evolution.jsp?cid=10087"
+      },
+      {
+        "work": "說文解字",
+        "location": "老部, 孝",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=10428",
+        "witness": "大徐本"
+      },
+      {
+        "citation": "吳國昇. 出土春秋文獻中一詞對應多字現象的初步考察（名詞篇）. 出土文獻綜合研究集刊 10, p. 70.",
+        "url": "https://wxs.swu.edu.cn/__local/D/C6/A9/681282BAB5672B28CFD8507F439_83D94703_20EC4C.pdf?e=.pdf#page=3"
+      },
+      {
+        "work": "說文解字注",
+        "location": "口部, 哮",
+        "url": "https://kanji-database.sourceforge.net/dict/swjz/v03.html"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷二, 下平聲, 肴韻, 虓小韻",
+        "url": "https://kanji-database.sourceforge.net/dict/sbgy/v2.html",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷四, 去聲, 效韻, 孝小韻",
+        "url": "https://ytenx.org/kyonh/dzih?page=1224",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷四, 去聲, 效韻, 敎小韻",
+        "url": "https://ytenx.org/kyonh/sieux/2791/",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "異體字字典",
+        "location": "A04237 酵, 字樣說明",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=46682&la=0"
+      },
+      {
+        "citation": "金真姬. 2005. 常用漢字二百字探源. 國立臺灣師範大學碩士論文, 203–204, §149 教.",
+        "url": "https://yijingresearch.com/wp-content/uploads/2015/11/%E5%B8%B8%E7%94%A8%E6%BC%A2%E5%AD%97%E4%BA%8C%E7%99%BE%E5%AD%97%E6%8E%A2%E6%BA%90%EF%BC%88%E9%87%91%E7%9C%9F%E5%A7%AC%EF%BC%89.pdf#page=198"
+      },
+      {
+        "work": "說文解字注",
+        "location": "廌部, 𡦳",
+        "url": "https://kanji-database.sourceforge.net/dict/swjz/v18.html"
+      }
+    ]
   }
 }

@@ -31,6 +31,12 @@ decisions separately as their inventories are verified.
 
 ## Series under review
 
+- **16-09 孝.** Added 涍, 庨, 窙, 㹲 and 酵 with six attested
+  readings, and supplied glosses for all three inherited graph-readings.
+  Corrected an import of the printed cross-reference as K. 16, which
+  had put four members of the 沙 series under 孝. Compare the variants
+  of 𡦳 and the 《集韻》 treatment of 㹲 and 𧱐, and continue the
+  independent review of 18-15 沙.
 - **19-01 戈.** Restored the cutting and sickle readings of 划, glossed
   the inherited boat reading, and added its 集韻 spelling 找 with Hand
   as the semantic component. Glossed 𢦚 within its inherited display.
@@ -47,10 +53,6 @@ decisions separately as their inventories are verified.
   Check the 集韻 attribution of the rising reading of 䐝, the source
   of inherited 瑣 `swaeX`, and the graphic structure of the remaining
   蘇果切 graphs, beginning with 䈗 and 𩹳.
-- **16-09 孝.** Schuessler 2009 p. 196 confirms that K. 1168 is
-  followed by a reference to 16-7/1167. Correct the OCR-derived K. 16
-  and review the imported 沙 branch and the independent evidence for
-  the members of 孝.
 
 - **35-21 劫 and 35-01 去.** Corrected the Middle Chinese forms for
   匣 and 曉 in the 盍 branch and the 泰 reading of 磕. Added two readings
