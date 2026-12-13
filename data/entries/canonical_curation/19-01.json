@@ -99,7 +99,64 @@
   "candidate_source_tokens": [
     "7"
   ],
-  "proposed_additions": [],
+  "proposed_additions": [
+    {
+      "character": "找",
+      "in_tex": false,
+      "render_latex": "找\n{\\large{\\textsuperscript{ten·}ray}},\n\\textit{ḫwae};",
+      "editorial_decision": {
+        "id": "gsc-19-01-找",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Jiyun and Leipian explicitly give the form with 手 as a variant of the boat word 划.",
+        "sources": [
+          {
+            "work": "集韻",
+            "location": "平聲, 九麻, 胡瓜切, p. 209",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1117699.png"
+          },
+          {
+            "work": "類篇",
+            "location": "卷十二上, 手部, p. 446",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/028/1252466.png"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "戈 is already represented in 划 with abstract value ray.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "ten",
+        "position": "prefix-dot",
+        "semantic_component": "扌",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{ten·}ray}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "集韻 and 類篇",
+        "display_forms": [
+          "ḫwae"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "19-01-找-ḫwae",
+          "status": "approved",
+          "reading": "ḫwae",
+          "english": "propel a boat with a pole",
+          "source_gloss_chinese": "舟進竿謂之划或從手",
+          "fanqie": "胡瓜切",
+          "source": {
+            "work": "集韻",
+            "location": "平聲, 九麻, 胡瓜切, p. 209",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1117699.png"
+          },
+          "editorial_note": "The 類篇 gives the same definition and fanqie."
+        }
+      ]
+    }
+  ],
   "all_candidates": [
     {
       "character": "戈",
@@ -339,5 +396,125 @@
     "Use this file as the staging area for editorial decisions before any merge into main.tex."
   ],
   "series_root_candidates": [],
-  "resolved_series_root": null
+  "resolved_series_root": null,
+  "inherited_reading_decisions": [
+    {
+      "id": "19-01-划-transmitted-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:19-01:1",
+      "character": "划",
+      "before": "划\t%hua2\n{\\large{ray{\\textsuperscript{·cult}}}},\n\\textit{ḫwae};\t%hwae\t0007e",
+      "after": "划\t%hua2\n{\\large{ray{\\textsuperscript{·cult}}}},\n\\textit{ḫwae} ‘propel a boat’;\t%hwae\t0007e\n\\textit{kwaX} ‘cut; reap’;\n\\textit{kwaH} ‘sickle’;",
+      "readings": [
+        {
+          "reading": "ḫwae",
+          "fanqie": "戶花切",
+          "english_gloss": "propel a boat",
+          "source_gloss": "撥進船也",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 麻韻, 華小韻",
+            "url": "https://ytenx.org/kyonh/dzih/6749/",
+            "witness": "澤存堂本"
+          }
+        },
+        {
+          "reading": "kwaX",
+          "fanqie": "古火切",
+          "english_gloss": "cut; reap",
+          "source_gloss": "划刈",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 果小韻",
+            "url": "https://ytenx.org/kyonh/dzih/12986/",
+            "witness": "澤存堂本"
+          }
+        },
+        {
+          "reading": "kwaH",
+          "fanqie": "古臥切",
+          "english_gloss": "sickle",
+          "source_gloss": "上同 [鐹 鎌也亦作划]",
+          "source": {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 過韻, 過小韻",
+            "url": "https://ytenx.org/kyonh/dzih/18579/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-01-𢦚-transmitted-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:19-01:1",
+      "character": "𢦚",
+      "before": "{\\includegraphics[width=4.5mm]{U+2299A.png}}\n%hua4\n%⿰戈丮\n{\\large{ray{\\textsuperscript{·ten}}}},\n\\textit{ḫwaeX}.\t%hwaeX\t0007f",
+      "after": "{\\includegraphics[width=4.5mm]{U+2299A.png}}\n%hua4\n%⿰戈丮\n{\\large{ray{\\textsuperscript{·ten}}}},\n\\textit{ḫwaeX} ‘strike the ankle’;\t%hwaeX\t0007f",
+      "readings": [
+        {
+          "reading": "ḫwaeX",
+          "fanqie": "胡瓦切",
+          "english_gloss": "strike the ankle",
+          "source_gloss": "大口又聲說文曰擊踝也",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 馬韻, 踝小韻",
+            "url": "https://ytenx.org/kyonh/dzih/13162/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The \\textit{Guangyun} distinguishes the boat word 划 at 戶花切 from the cutting verb at 古火切 and the sickle name at 古臥切, also written 鐹. The \\textit{Jiyun} records 找 alongside 划 at 胡瓜切 for the boat word. For 𢦚 the \\textit{Shuowen} gives ‘strike the ankle’ and reads it like 踝. 段玉裁 suspects that 聲 was lost after 戈 in the analysis of 𢦚. The \\textit{Guangyun} entry at 胡瓦切 quotes the \\textit{Shuowen} and also transmits the wording 大口又聲. As 金琪然 documents, 王念孫 argued that the 弋 of 鳶 abbreviates 戈 in the spelling 𬷁, citing 𨳮 and 㡲 for 戈 phonetics with nasal finals. 段玉裁 understood 鳶 as a form of 弋 in his discussion of the bird name. This leaves the historical placement of 鳶 open.",
+    "sources": [
+      {
+        "work": "廣韻",
+        "location": "卷二, 下平聲, 麻韻, 華小韻",
+        "url": "https://ytenx.org/kyonh/dzih/6749/",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷三, 上聲, 果韻, 果小韻",
+        "url": "https://ytenx.org/kyonh/dzih/12986/",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷四, 去聲, 過韻, 過小韻",
+        "url": "https://ytenx.org/kyonh/dzih/18579/",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷三, 上聲, 馬韻, 踝小韻",
+        "url": "https://ytenx.org/kyonh/dzih/13162/",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "集韻",
+        "location": "平聲, 九麻, 胡瓜切, p. 209",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1117699.png"
+      },
+      {
+        "work": "類篇",
+        "location": "卷十二上, 手部, p. 446",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/028/1252466.png"
+      },
+      {
+        "work": "說文解字注",
+        "location": "卷三下, 丮部, 𢦚",
+        "url": "https://ctext.org/wiki.pl?chapter=981098&if=gb&remap=gb"
+      },
+      {
+        "work": "金琪然, 〈段氏說文簽記〉所見段王分歧",
+        "location": "中央研究院歷史語言研究所集刊 95.4, pp. 728–731",
+        "url": "https://www1.ihp.sinica.edu.tw/storage/publish2L/95-4-3%20%E9%87%91%E7%90%AA%E7%84%B6.pdf#page=76"
+      }
+    ]
+  }
 }

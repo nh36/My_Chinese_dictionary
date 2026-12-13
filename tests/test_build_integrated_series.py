@@ -63,9 +63,15 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             r['source_block_id']: len(r['inherited_reading_decision_ids'])
             for r in result['records'] if r['disposition'] == 'raw_block_rendered_with_reading_decisions'
         }
-        self.assertEqual(revised, {'main.tex:01-01:1': 12, 'main.tex:01-57:1': 2})
+        self.assertEqual(revised, {
+            'main.tex:01-01:1': 12,
+            'main.tex:01-43:1': 1,
+            'main.tex:01-57:1': 2,
+            'main.tex:18-09:1': 1,
+            'main.tex:19-01:1': 2,
+        })
         self.assertEqual(
-            sum(r['disposition'] == 'raw_block_rendered' for r in result['records']), 124
+            sum(r['disposition'] == 'raw_block_rendered' for r in result['records']), 121
         )
 
     def test_inherited_reading_decisions_render_with_their_graphs(self) -> None:
@@ -100,9 +106,8 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             (directory / 'build/book.tex').write_text((ROOT / 'build/book.tex').read_text(encoding='utf-8'), encoding='utf-8')
             curation = Path('data/entries/canonical_curation')
             (directory / curation).mkdir(parents=True)
-            for ident in ('01-01', '01-57'):
-                path = curation / f'{ident}.json'
-                (directory / path).write_bytes((ROOT / path).read_bytes())
+            for path in (ROOT / curation).glob('*.json'):
+                (directory / curation / path.name).write_bytes(path.read_bytes())
             with patch.object(audit_source_preservation, 'ROOT', directory):
                 records = audit_source_preservation.audit()['records']
             self.assertEqual(len(records), 126)

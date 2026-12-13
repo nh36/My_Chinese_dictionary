@@ -1052,5 +1052,69 @@
     "Use this file as the staging area for editorial decisions before any merge into main.tex."
   ],
   "series_root_candidates": [],
-  "resolved_series_root": null
+  "resolved_series_root": null,
+  "inherited_reading_decisions": [
+    {
+      "id": "01-43-野-transmitted-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-43:1",
+      "character": "野",
+      "before": "野\\footnote{I need to look into the relationship among\n野, {\\includegraphics[width=4mm]{U+21428.png}}, and 埜.}\t%ye3\n{\\large{\\textsuperscript{vic·}la}},\n\\textit{yiaeX};\t%yaeX\t0083l",
+      "after": "野\t%ye3\n{\\large{\\textsuperscript{vic·}la}},\n\\textit{yiaeX} ‘open country’,\t%yaeX\t0083l\n\\textit{jiəX} ‘open country’;",
+      "readings": [
+        {
+          "reading": "yiaeX",
+          "fanqie": "羊者切",
+          "english_gloss": "open country",
+          "source_gloss": "田野",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 馬韻, 羊者切",
+            "url": "https://ytenx.org/kyonh/cio/3/40/",
+            "witness": "澤存堂本"
+          }
+        },
+        {
+          "reading": "jiəX",
+          "fanqie": "承與切",
+          "english_gloss": "open country",
+          "source_gloss": "田野",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 語韻, 承與切",
+            "url": "https://ytenx.org/kyonh/sieux/1348/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The \\textit{Shuowen} analyzes 野 as 里 with 予 phonetic and explains the old form as abbreviated 里 with 林. 季旭昇 identifies 𡐨 as a regular-script rendering of that old form. The \\textit{Longkan shoujian} lists 𡐨 and 埜 as older spellings of 野. The \\textit{Guangyun} also transmits the old spelling 壄 under 羊者切. Its 羊者切 and 承與切 entries both gloss 野 as ‘open country’.",
+    "sources": [
+      {
+        "work": "季旭昇, 教育部異體字字典",
+        "location": "𡐨, A04258-002",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=46942"
+      },
+      {
+        "work": "龍龕手鑑",
+        "location": "卷二, 土部, p. 23",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/022/1202896.png"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷三, 上聲, 語韻, 承與切",
+        "url": "https://ytenx.org/kyonh/sieux/1348/",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷三, 上聲, 馬韻, 羊者切",
+        "url": "https://ytenx.org/kyonh/cio/3/40/",
+        "witness": "澤存堂本"
+      }
+    ]
+  }
 }

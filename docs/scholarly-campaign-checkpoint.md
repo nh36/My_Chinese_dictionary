@@ -31,6 +31,20 @@ decisions separately as their inventories are verified.
 
 ## Series under review
 
+- **19-01 戈.** Restored the cutting and sickle readings of 划, glossed
+  the inherited boat reading, and added its 集韻 spelling 找 with Hand
+  as the semantic component. Glossed 𢦚 within its inherited display.
+  Compare 王念孫's account of 𬷁 and 鳶 with the received 說文 forms
+  𨳮 and 㡲 and the evidence for distinguishing 戈 from 弋.
+- **18-09 也 and 01-43 予.** The historical proposals 𨠑 and 𡐨
+  duplicate inherited images. Added two 集韻 readings of 𨠑 and
+  glossed the existing reading. Restored 承與切 for 野 alongside
+  羊者切 and recorded the graphic evidence for 𡐨 and 埜 as variants.
+- **19-22 𧴪.** Next, adjudicate 溑, 䵀 and 䐝 against 說文 and
+  廣韻. Trace why the historical pipeline inserted this branch into
+  16-08 and 16-27. Compare each parsed Karlgren number against the
+  printed cross-references before correcting the curation.
+
 - **35-21 劫 and 35-01 去.** Corrected the Middle Chinese forms for
   匣 and 曉 in the 盍 branch and the 泰 reading of 磕. Added two readings
   of 嗑, the 蓋 surname reading, the 船著沙 reading of 溘, and two readings

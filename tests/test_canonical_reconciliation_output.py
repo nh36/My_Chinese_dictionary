@@ -38,6 +38,38 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                               ('26-25', 'niy'), ('26-29', 'niy₂')]:
             self.assertIn('\\large{' + value + '}', self.entry(series))
 
+    def test_ge_readings_and_boat_variant(self):
+        body = self.entry('19-01')
+        hua = body.split('划\t%hua2', 1)[1].split('U+2299A.png', 1)[0]
+        self.assertIn(r"\textit{ḫwae} ‘propel a boat’", hua)
+        self.assertIn(r"\textit{kwaX} ‘cut; reap’", hua)
+        self.assertIn(r"\textit{kwaH} ‘sickle’", hua)
+        self.assertIn(
+            r"\textit{ḫwaeX} ‘strike the ankle’",
+            body.split('U+2299A.png', 1)[1].split('% Proposed additions', 1)[0],
+        )
+        self.assertIn(
+            '找\n' + r'{\large{\textsuperscript{ten·}ray}},'
+            + '\n' + r"\textit{ḫwae} ‘propel a boat with a pole’",
+            body,
+        )
+
+    def test_you_image_retains_its_three_readings(self):
+        body = self.entry('18-09')
+        self.assertEqual(body.count('U+28811.png'), 1)
+        readings = body.split('U+28811.png', 1)[1].split(r'\begin{itemize}', 1)[0]
+        self.assertIn(r"\textit{yie} ‘clear liquid of thin gruel; drink alcohol’", readings)
+        self.assertIn(r"\textit{śie} ‘clear liquid of gruel’", readings)
+        self.assertIn(r"\textit{da} ‘become flushed from drinking’", readings)
+
+    def test_ye_readings_and_distinct_variant_image(self):
+        body = self.entry('01-43')
+        self.assertEqual(body.count('U+21428.png'), 1)
+        ye = body.split('野\t%ye3', 1)[1].split('U+21428.png', 1)[0]
+        self.assertIn(r"\textit{yiaeX} ‘open country’", ye)
+        self.assertIn(r"\textit{jiəX} ‘open country’", ye)
+        self.assertIn('埜\t%ye3', body.split('U+21428.png', 1)[1])
+
     def test_qie_retains_inherited_cuo_branch_and_attested_descendants(self):
         body = self.entry('01-57')
         head = r'\item {\Large{虘}}'

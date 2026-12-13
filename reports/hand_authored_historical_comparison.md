@@ -41,3 +41,16 @@ Keep 𠭯 under 虘 with `tṣae` (大徐本《說文》側加切) and `·dextr`
 The historical readings and semantic components survive. The archived
 nesting of 𠭯 under 𪓐 has no support in these sources. The side-by-side
 placements in 01-57 are deliberate.
+
+### 01-43 予 and 18-09 也
+
+The historical imported proposal 𡐨 (0083m) duplicates the hand-authored
+`U+21428.png` under 予. The original reading and image are preserved.
+The two attested 《廣韻》 readings of 野 are assigned to that spelling.
+The commentary identifies 𡐨 and 埜 as received variants of 野.
+
+The historical imported proposal 𨠑 (0004k') duplicates the hand-authored
+`U+28811.png` within the 㐌 branch of 18-09. The existing `yie` is
+retained and glossed. 《集韻》 attests the additional level readings
+`śie` and `da` in different senses. The proposal requires no second
+placement of the graph.

@@ -3450,5 +3450,104 @@
     "Use this file as the staging area for editorial decisions before any merge into main.tex."
   ],
   "series_root_candidates": [],
-  "resolved_series_root": null
+  "resolved_series_root": null,
+  "inherited_reading_decisions": [
+    {
+      "id": "18-09-𨠑-transmitted-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "𨠑",
+      "before": "{\\includegraphics[width=4mm]{U+28811.png}}\n\t%yi2\n%Left: 酉, right: 㐌.\n\\textit{yie};\t\t%0004k'",
+      "after": "{\\includegraphics[width=4mm]{U+28811.png}}\n\t%yi2\n%Left: 酉, right: 㐌.\n\\textit{yie} ‘clear liquid of thin gruel; drink alcohol’;\t\t%0004k'\n\\textit{śie} ‘clear liquid of gruel’;\n\\textit{da} ‘become flushed from drinking’;",
+      "readings": [
+        {
+          "reading": "yie",
+          "fanqie": "余支切",
+          "english_gloss": "clear liquid of thin gruel",
+          "source_gloss": "清也鄭康成說",
+          "source": {
+            "work": "集韻",
+            "location": "平聲, 五支, 余支切",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1117254.png"
+          }
+        },
+        {
+          "reading": "yie",
+          "fanqie": "音移",
+          "english_gloss": "drink alcohol",
+          "source_gloss": "飲酒也",
+          "source": {
+            "work": "龍龕手鑑",
+            "location": "卷二, 酉部, p. 53",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/022/1202897.png"
+          }
+        },
+        {
+          "reading": "śie",
+          "fanqie": "商支切",
+          "english_gloss": "clear liquid of gruel",
+          "source_gloss": "粥清也",
+          "source": {
+            "work": "集韻",
+            "location": "平聲, 五支, 商支切",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1104143.png"
+          }
+        },
+        {
+          "reading": "da",
+          "fanqie": "唐何切",
+          "english_gloss": "become flushed from drinking",
+          "source_gloss": "飲而赭色著面或作酡",
+          "source": {
+            "work": "集韻",
+            "location": "平聲, 八戈, 唐何切",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1110672.png"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received form of 𨠑 has 酉 and 㐌. The \\textit{Jiyun} and \\textit{Leipian} record both 余支切 and 商支切 for gruel liquor. The \\textit{Jiyun} attributes the latter reading of 酏 in the \\textit{Zhouli} to 劉昌宗. 鄭玄’s gloss describes the clear liquid of thin gruel. The \\textit{Longkan shoujian} gives ‘drink alcohol’ with 音移 and also records 音陀. The \\textit{Jiyun} gives 唐何切 for the spelling of 酡 ‘become flushed from drinking’, also listed as a variant in the Yuan \\textit{Yupian}.",
+    "sources": [
+      {
+        "work": "集韻",
+        "location": "平聲, 五支, 余支切",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1117254.png"
+      },
+      {
+        "work": "集韻",
+        "location": "平聲, 五支, 商支切",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1104143.png"
+      },
+      {
+        "work": "集韻",
+        "location": "平聲, 八戈, 唐何切",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1110672.png"
+      },
+      {
+        "work": "類篇",
+        "location": "卷四十二, 酉部, 𨠑",
+        "url": "https://wk.100ke.info/zh/類篇_(四庫全書本)/卷42",
+        "witness": "文淵閣四庫全書本"
+      },
+      {
+        "work": "龍龕手鑑",
+        "location": "卷二, 酉部, p. 53",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/022/1202897.png"
+      },
+      {
+        "work": "玉篇",
+        "location": "酉部, p. 414",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/024/333018.png",
+        "witness": "元刊本"
+      },
+      {
+        "work": "周禮註疏",
+        "location": "卷五, 天官, 酒正",
+        "url": "https://zh.wikisource.org/zh/周禮註疏/卷五"
+      }
+    ]
+  }
 }
