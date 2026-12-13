@@ -45,7 +45,11 @@ SCHUESSLER_ID_ALONE_RE = re.compile(r"^\s*(?P<gsc_id>\d{1,2}-[0-9Il]{1,2})\s*$")
 # Following "= K." line for split-line headers
 SCHUESSLER_EQ_K_CONT_RE = re.compile(r"^\s*=\s*K\.\s*(?P<rest>.+)$")
 
-K_TOKEN_BLOB_RE = re.compile(r"^\s*(?P<blob>(?:\d+[a-z]{0,2}(?:-[a-z])?(?:')?(?:\s*,\s*|\s+)?)*)")
+# A compact cross-reference such as 13-3/1041a starts after the K. tokens.
+K_TOKEN_BLOB_RE = re.compile(
+    r"^\s*(?P<blob>(?:(?!\d{1,2}-[0-9Il]{1,2}\s*/)"
+    r"\d+[a-z]{0,2}(?:-[a-z])?(?:')?(?:\s*,\s*|\s+)?)*)"
+)
 K_TOKEN_RANGE_RE = re.compile(r"^(?P<digits>\d+)(?P<start>[a-z])-(?P<end>[a-z])$", re.IGNORECASE)
 # Compact two-consecutive-letter suffix like '1238jk' (= 1238j + 1238k)
 K_TOKEN_COMPACT_RANGE_RE = re.compile(

@@ -56,6 +56,21 @@ BS_ROWS = [
 
 
 class BuildCoverageModelTests(unittest.TestCase):
+    def test_compact_cross_reference_does_not_add_a_karlgren_number(self) -> None:
+        rows = build_coverage_model.parse_schuessler_headers_from_text(
+            "16-8 = K. 1041p-t  13-3/1041a kǎo 丂\n"
+            "16-27 = K. 1152  13-14/1071 yōu 憂\n"
+            "19-22 = K. 13\n"
+        )
+        by_id = {row["gsc_id"]: row for row in rows}
+        self.assertEqual(
+            by_id["16-08"]["k_tokens"], ["1041p", "1041q", "1041r", "1041s", "1041t"]
+        )
+        self.assertTrue(by_id["16-08"]["source_remainder_raw"].startswith("13-3/1041a"))
+        self.assertEqual(by_id["16-27"]["k_tokens"], ["1152"])
+        self.assertTrue(by_id["16-27"]["source_remainder_raw"].startswith("13-14/1071"))
+        self.assertEqual(by_id["19-22"]["k_tokens"], ["13"])
+
     def test_normalize_schuessler_gsc_id_recovers_ocr_l(self) -> None:
         self.assertEqual(build_coverage_model.normalize_schuessler_gsc_id("33-l"), "33-01")
         self.assertEqual(build_coverage_model.normalize_schuessler_gsc_id("33-I"), "33-01")

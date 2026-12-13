@@ -62,6 +62,32 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{śie} ‘clear liquid of gruel’", readings)
         self.assertIn(r"\textit{da} ‘become flushed from drinking’", readings)
 
+    def test_suo_branch_and_its_attested_readings(self):
+        body = self.entry('19-22')
+        inherited, additions = body.split('% Proposed additions', 1)
+        head, jade = inherited.split('\n瑣\t', 1)
+        self.assertIn('U+27D2A.png', head)
+        self.assertIn(r"\textit{swaX} ‘sound of shells’", head)
+        self.assertIn(r"\textit{swaeX};", jade)
+        self.assertIn(r"\textit{swaX} ‘small, minute; in 青瑣’", jade)
+        for graph, label, reading, gloss in (
+            ('鎖', 'met', 'swaX', 'iron lock or chain'),
+            ('溑', 'aq', 'swaX', 'river name'),
+            ('䵀', 'trit', 'swaX', 'coarse wheat meal'),
+            ('䐝', 'carn', 'swaH', 'thick fat'),
+        ):
+            self.assertRegex(
+                additions,
+                rf'\n{graph}[^\n]*\n[^\n]*{label}·[^\n]*\n'
+                rf"\\textit\{{{reading}\}} ‘{gloss}’",
+            )
+        for series, head, member in [('16-08', '号', '鴞'), ('16-27', '擾', '獶')]:
+            unrelated = self.entry(series)
+            self.assertIn(head, unrelated)
+            self.assertIn(member, unrelated)
+            for graph in '𧴪瑣鎖':
+                self.assertNotIn(graph, unrelated)
+
     def test_ye_readings_and_distinct_variant_image(self):
         body = self.entry('01-43')
         self.assertEqual(body.count('U+21428.png'), 1)

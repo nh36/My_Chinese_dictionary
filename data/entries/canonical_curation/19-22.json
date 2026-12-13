@@ -109,8 +109,8 @@
       "shengfu_component_count": 0,
       "mand_bs_mc_disagreement": true,
       "mc_resolution": {
-        "status": "investigate-bs-not-in-mand2mc",
-        "authoritative_source": "bs_gsr",
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
         "display_forms": [
           "swaX"
         ],
@@ -123,7 +123,7 @@
           "swaX"
         ],
         "mand2mc_not_in_bs_gsr": [],
-        "needs_investigation": true
+        "needs_investigation": false
       },
       "mand2mc_rows": [],
       "bs_gsr_rows": [
@@ -285,7 +285,218 @@
         }
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "id": "19-22-鎖-swaX",
+          "status": "approved",
+          "reading": "swaX",
+          "english": "iron lock or chain",
+          "source_gloss_chinese": "鐵鎖也",
+          "fanqie": "蘇果切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1747/",
+            "witness": "澤存堂本"
+          }
+        }
+      ],
+      "editorial_decision": {
+        "id": "gsc-19-22-鎖",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Guangyun has 鎖 under 蘇果切 and lists 鏁 as a common alternative. The 大徐本 Shuowen 新附 identifies 金 as semantic and 𧴪 as phonetic.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1747/",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "說文解字",
+            "location": "金部新附, 鎖",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=47473",
+            "witness": "大徐本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Retain the existing 鎖 spelling and met· under 𧴪.",
+        "contradictory_evidence": []
+      }
+    },
+    {
+      "character": "溑",
+      "in_tex": false,
+      "render_latex": "溑\n{\\large{\\textsuperscript{aq·}s\\textoverset{a}{o}y}},\n\\textit{swaX};",
+      "editorial_decision": {
+        "id": "gsc-19-22-溑",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received 說文 graph combines 氵 with 𧴪. The 廣韻 attests 溑 under 蘇果切.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1747/",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "說文解字",
+            "location": "水部, 溑",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=90319&la=1",
+            "witness": "大徐本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 𧴪 and the existing label for the left semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "aq",
+        "position": "prefix-dot",
+        "semantic_component": "氵",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{aq·}s\\textoverset{a}{o}y}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "swaX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "19-22-溑-swaX",
+          "status": "approved",
+          "reading": "swaX",
+          "english": "river name",
+          "source_gloss_chinese": "水名",
+          "fanqie": "蘇果切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1747/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "䵀",
+      "in_tex": false,
+      "render_latex": "䵀\n{\\large{\\textsuperscript{trit·}s\\textoverset{a}{o}y}},\n\\textit{swaX};",
+      "editorial_decision": {
+        "id": "gsc-19-22-䵀",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received 說文 graph combines 麥 with 𧴪. The 廣韻 attests 䵀 under 蘇果切.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1747/",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "說文解字注",
+            "location": "麥部, 䵀",
+            "url": "https://www.cidianwang.com/shuowenjiezi/suo10627.htm"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 𧴪 and the existing label for the left semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "trit",
+        "position": "prefix-dot",
+        "semantic_component": "麥",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{trit·}s\\textoverset{a}{o}y}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "swaX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "19-22-䵀-swaX",
+          "status": "approved",
+          "reading": "swaX",
+          "english": "coarse wheat meal",
+          "source_gloss_chinese": "小麥屑之覈",
+          "fanqie": "蘇果切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1747/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "䐝",
+      "in_tex": false,
+      "render_latex": "䐝\n{\\large{\\textsuperscript{carn·}s\\textoverset{a}{o}y}},\n\\textit{swaH};",
+      "editorial_decision": {
+        "id": "gsc-19-22-䐝",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received 說文 graph combines 肉 with 𧴪. The 廣韻 attests 䐝 under 先臥切.",
+        "sources": [
+          {
+            "work": "重修廣韻",
+            "location": "卷四, 去聲, 過韻, 先臥切",
+            "url": "https://zh.wikisource.org/wiki/%E9%87%8D%E4%BF%AE%E5%BB%A3%E9%9F%BB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B74/4",
+            "witness": "四庫全書本"
+          },
+          {
+            "work": "說文解字",
+            "location": "肉部, 䐝",
+            "url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0067-%E8%A8%B1%E6%85%8E-%E8%AA%AC%E6%96%87%E8%A7%A3%E5%AD%97-4-2.djvu/12",
+            "witness": "大徐本, 四部叢刊影印"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 𧴪 and the existing label for the left semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "carn",
+        "position": "prefix-dot",
+        "semantic_component": "肉",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{carn·}s\\textoverset{a}{o}y}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "swaH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "19-22-䐝-swaH",
+          "status": "approved",
+          "reading": "swaH",
+          "english": "thick fat",
+          "source_gloss_chinese": "䑁膏也",
+          "fanqie": "先臥切",
+          "source": {
+            "work": "重修廣韻",
+            "location": "卷四, 去聲, 過韻, 先臥切",
+            "url": "https://zh.wikisource.org/wiki/%E9%87%8D%E4%BF%AE%E5%BB%A3%E9%9F%BB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B74/4",
+            "witness": "四庫全書本"
+          }
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -565,5 +776,96 @@
     "Use this file as the staging area for editorial decisions before any merge into main.tex."
   ],
   "series_root_candidates": [],
-  "resolved_series_root": null
+  "resolved_series_root": null,
+  "inherited_reading_decisions": [
+    {
+      "id": "19-22-𧴪-transmitted-reading",
+      "status": "approved",
+      "source_block_id": "main.tex:19-22:1",
+      "character": "𧴪",
+      "before": "\t%suo3\n{\\large{s\\textoverset{a}{o}y}},\n\\textit{swaX};\t%swaX\t%0013a",
+      "after": "\t%suo3\n{\\large{s\\textoverset{a}{o}y}},\n\\textit{swaX} ‘sound of shells’;\t%swaX\t%0013a",
+      "readings": [
+        {
+          "reading": "swaX",
+          "fanqie": "蘇果切",
+          "english_gloss": "sound of shells",
+          "source_gloss": "貝聲",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1747/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-22-瑣-transmitted-reading",
+      "status": "approved",
+      "source_block_id": "main.tex:19-22:1",
+      "character": "瑣",
+      "before": "瑣\t%suo3\n{\\large{{\\textsuperscript{gem·}}s\\textoverset{a}{o}y}},\n\\textit{swaeX};\t%swaeX\t%0013b\n%瑣\t%suo3\n\\textit{swaX};\t%swaX\t%0013b",
+      "after": "瑣\t%suo3\n{\\large{{\\textsuperscript{gem·}}s\\textoverset{a}{o}y}},\n\\textit{swaeX};\t%swaeX\t%0013b\n%瑣\t%suo3\n\\textit{swaX} ‘small, minute; in 青瑣’;\t%swaX\t%0013b",
+      "readings": [
+        {
+          "reading": "swaX",
+          "fanqie": "蘇果切",
+          "english_gloss": "small, minute; in 青瑣",
+          "source_gloss": "青瑣；又瑣小皃",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1747/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The \\textit{Guangyun} groups 𧴪, 瑣, 鎖, 溑 and 䵀 under 蘇果切. The \\textit{Shuowen} analyzes 𧴪 with 貝 and 小 and identifies 𧴪 as the phonetic of 瑣. The 大徐新附 gives the same phonetic for 鎖, which the \\textit{Guangyun} also records as 鏁. The inherited 瑣 reading \\textit{swaeX} and \\textit{swaX} both cite the same 廣韻 location in Mand2MC. The rhyme-book witness directly supports \\textit{swaX}. The departure-tone 䐝 at 先臥切 shares the phonetic. The 大徐本 \\textit{Shuowen} gives 穌果切 and reads 觷也 in the gloss. 段玉裁 restores 䑁 from the glosses of the \\textit{Yupian} and the \\textit{Guangyun}.",
+    "sources": [
+      {
+        "work": "廣韻",
+        "location": "卷三, 上聲, 果韻, 鎖小韻",
+        "url": "https://ytenx.org/kyonh/sieux/1747/",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "重修廣韻",
+        "location": "卷四, 去聲, 過韻, 先臥切",
+        "url": "https://zh.wikisource.org/wiki/%E9%87%8D%E4%BF%AE%E5%BB%A3%E9%9F%BB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B74/4",
+        "witness": "四庫全書本"
+      },
+      {
+        "work": "說文解字注",
+        "location": "貝部, 𧴪",
+        "url": "https://ctext.org/wiki.pl?chapter=169453&if=gb"
+      },
+      {
+        "work": "漢語多功能字庫",
+        "location": "瑣, 字形解說",
+        "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%91%A3"
+      },
+      {
+        "work": "說文解字",
+        "location": "金部新附, 鎖",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=47473",
+        "witness": "大徐本"
+      },
+      {
+        "work": "說文解字",
+        "location": "肉部, 䐝",
+        "url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0067-%E8%A8%B1%E6%85%8E-%E8%AA%AC%E6%96%87%E8%A7%A3%E5%AD%97-4-2.djvu/12",
+        "witness": "大徐本, 四部叢刊影印"
+      },
+      {
+        "work": "說文解字注",
+        "location": "肉部, 䐝",
+        "url": "https://ctext.org/wiki.pl?chapter=83887&if=en"
+      }
+    ]
+  }
 }

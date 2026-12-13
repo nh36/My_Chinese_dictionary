@@ -54,3 +54,14 @@ The historical imported proposal 𨠑 (0004k') duplicates the hand-authored
 retained and glossed. 《集韻》 attests the additional level readings
 `śie` and `da` in different senses. The proposal requires no second
 placement of the graph.
+
+### 19-22 𧴪, 16-08 號 and 16-27
+
+The imported Unicode 𧴪 in 19-22 duplicates the hand-authored
+`U+27D2A.png`. Keep the image and the inherited 瑣 and 鎖 in that series.
+The archived placements of 𧴪, 瑣 and 鎖 in 16-08 and of 𧴪 and 瑣
+in 16-27 derive from a spurious K. 13. Schuessler 2009, pp. 196 and
+201, has K. 1041p–t and K. 1152, respectively. The numbers 13-3/1041a
+and 13-14/1071 that follow are cross-references. The rule using those
+headers now stops before those references, and the five false
+placements have been removed from the canonical curation.

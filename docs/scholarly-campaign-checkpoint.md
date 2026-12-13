@@ -40,10 +40,17 @@ decisions separately as their inventories are verified.
   duplicate inherited images. Added two 集韻 readings of 𨠑 and
   glossed the existing reading. Restored 承與切 for 野 alongside
   羊者切 and recorded the graphic evidence for 𡐨 and 埜 as variants.
-- **19-22 𧴪.** Next, adjudicate 溑, 䵀 and 䐝 against 說文 and
-  廣韻. Trace why the historical pipeline inserted this branch into
-  16-08 and 16-27. Compare each parsed Karlgren number against the
-  printed cross-references before correcting the curation.
+- **19-22 𧴪.** Added 溑 and 䵀 at 蘇果切 and 䐝 at 先臥切,
+  with reading-specific glosses and a note on 段玉裁’s correction of
+  the 說文 gloss for 䐝. Removed five false 𧴪-branch placements in
+  16-08 and 16-27 created by parsing cross-references as K. numbers.
+  Check the 集韻 attribution of the rising reading of 䐝, the source
+  of inherited 瑣 `swaeX`, and the graphic structure of the remaining
+  蘇果切 graphs, beginning with 䈗 and 𩹳.
+- **16-09 孝.** Schuessler 2009 p. 196 confirms that K. 1168 is
+  followed by a reference to 16-7/1167. Correct the OCR-derived K. 16
+  and review the imported 沙 branch and the independent evidence for
+  the members of 孝.
 
 - **35-21 劫 and 35-01 去.** Corrected the Middle Chinese forms for
   匣 and 曉 in the 盍 branch and the 泰 reading of 磕. Added two readings
