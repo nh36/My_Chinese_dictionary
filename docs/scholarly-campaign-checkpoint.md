@@ -60,6 +60,11 @@ decisions separately as their inventories are verified.
   restoring six readings in their existing graphic branches. Each revision
   identifies its original source lines and independent rhyme-book witness.
   The 集韻 also groups 㼋 with 菇 under 攻乎切 for a kind of gourd.
+  Added 䝻, 鶋, 蜛, 崌, 涺, 𦱅, 䛯 and 䱟 beneath the inherited
+  phonetic 居. Restored six readings and supplied glosses for 16
+  readings across 居, 倨, 据, 裾, 踞, 椐 and 腒. The commentary
+  distinguishes the two uses of 䱟 and the levels and departing tones
+  of 踞, 裾 and 腒.
   Continue checking the remaining 古 branches and their historical proposals.
 - **01-57 且.** Retained the handwritten 虘 branch, including the
   image spellings of 𪓐 and 𠭯. The received 說文 identifies 虘 as the

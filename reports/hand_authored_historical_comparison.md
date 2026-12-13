@@ -20,6 +20,15 @@ The generated editions yielded 16,636 distinct parsed surface variants, includin
 
 The match categories locate evidence for review. A missed parse, changed graph expression or changed grouping can account for a missing match. A match can still conceal a scholarly problem with the inherited analysis. Individual editorial dispositions belong in the curation and campaign ledger.
 
+### 01-01 古 and the 居 branch
+
+The historical Shengfu proposals 4473 鶋, 4474 崌, 4475 椐 and
+4476 涺 all record a level-tone reading under 居. The Song 《廣韻》
+attests the four graphs under 九魚切. 鶋, 崌 and 涺 enter the book
+beneath the inherited 居 branch. The 九魚切 reading is added to the
+existing 椐 display alongside its 去魚切 and 居御切 readings. 鶋
+takes the suffix `·av`, following the position of 鳥 in that graph.
+
 ### 01-57 且 and the 虘 branch
 
 Two historical addendum groups promote 𪓐 to a phonetic heading and place

@@ -114,6 +114,27 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         )
         self.assertIn(r'\textit{hu} ‘garlic’;', graph)
 
+    def test_ju_additions_follow_the_inherited_phonetic(self):
+        inherited, additions = self.entry('01-01').split('% Proposed additions', 1)
+        robe = inherited.split('\n裾\t', 1)[1].split('\n踞\t', 1)[0]
+        self.assertIn(r'\textit{kiə} ‘skirt of a garment’', robe)
+        self.assertIn(r'\textit{kiəH} ‘disrespectful, a spelling of 倨’', robe)
+        branch = additions.split(r'\item {\Large{居}}', 1)[1].split(
+            r'\item {\Large{辜}}', 1
+        )[0]
+        for graph in '䝻鶋蜛崌涺𦱅䛯䱟':
+            self.assertIn(f'\n{graph}\n', branch)
+        self.assertIn(
+            '\n鶋\n' + r'{\large{k\textoverset{b}{a}{\textsuperscript{·av}}}},',
+            branch,
+        )
+        self.assertIn(
+            '\n䱟\n' + r'{\large{\textsuperscript{pis·}k\textoverset{b}{a}}},'
+            '\n\\textit{kiə} ‘creature called 蜛蠩’;\n'
+            '\\textit{kiəH} ‘a kind of fish’;\n',
+            branch,
+        )
+
     def test_fine_stone_graph_preserves_both_transmitted_readings(self):
         entry = self.entry('01-01')
         self.assertIn(
