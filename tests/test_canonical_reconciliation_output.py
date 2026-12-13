@@ -525,6 +525,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         tong, dong = after_tong.split(r'\item {\Large{董}}', 1)
         supervisor = dong.split('\n懂\n', 1)[0]
         self.assertIn(r'\textit{tuwṅX} ‘supervise, direct, set right; make firm; surname’', supervisor)
+        self.assertIn(r'\textit{ciəwṅX} ‘short-haired, in 董董’', supervisor)
         plant = tong.split(r'\item {\Large{蕫}}', 1)[1].split('\n𢤦\n', 1)[0]
         self.assertIn(r'\textsuperscript{herb˸}toṅ', plant)
         self.assertIn(r'\textit{duwṅ} ‘a plant name’', plant)
@@ -560,7 +561,10 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             )),
             (direct, '種', '腫', (('ciəwṅX', 'kind; category'), ('ciəwṅH', 'sow; plant'))),
             (direct, '腫', '踵', (('ciəwṅX', 'swelling; abscess'),)),
-            (direct, '衝', '尰', (('chiəwṅ', 'face; head toward; charge; thoroughfare'),)),
+            (direct, '衝', '尰', (
+                ('chiəwṅ', 'face; head toward; charge; thoroughfare'),
+                ('chiəwṅX', 'intermingle, in 衝蓯'),
+            )),
             (tong, '𠟍', '憧', (('chiəwṅ', 'prick; stab'),)),
             (tong, '𤺄', '幢', (
                 ('jiəwṅX', 'swelling of the feet'), ('duwṅ', 'ulceration of a wound'),
@@ -635,6 +639,9 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             )),
             (tong, '𦔛', r'\textsuperscript{aratr·}toṅ', (
                 ('ḍaewṅ', 'put seed into the ground'),
+            )),
+            (tong, '䆹', r'\textsuperscript{cav·}toṅ', (
+                ('chiəwṅ', 'empty'), ('thuwṅX', 'dark, in 䆹竉'),
             )),
             (tong, '蹱', r'\textsuperscript{ped·}toṅ', (
                 ('ciəwṅ', 'walk without making headway; walk like a small child, in 躘蹱'),
