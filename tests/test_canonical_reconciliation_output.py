@@ -94,13 +94,28 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                 for reading, gloss in glosses:
                     self.assertIn(rf"\textit{{{reading}}} ‘{gloss}’", readings)
 
+    def test_jun_branch_keeps_its_inherited_transliteration(self):
+        body = self.entry('34-23')
+        junzi = body.split(r'\item {\Large{夋}}', 1)[1]
+        branch = junzi.split(r'\item {\Large{俊}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        jun, herb = branch.split('\n葰\n', 1)
+        herb, bamboo = herb.split('\n䈗\n', 1)
+        self.assertIn(r'\textsuperscript{hom·}lur}', jun)
+        self.assertIn(r'\textit{tswinH}', jun)
+        self.assertIn(r'\textsuperscript{herb·}lur}', herb)
+        for reading in ('swiy', 'swaX', 'ṣwaeX', 'tswinH'):
+            self.assertIn(rf"\textit{{{reading}}} ‘", herb)
+        self.assertIn(r'\textsuperscript{bamb·}lur}', bamboo)
+        self.assertIn(r"\textit{swaX} ‘a kind of bamboo’", bamboo)
+        self.assertIn(r'\gsclink{19-22}', body)
+
     def test_suo_branch_and_its_attested_readings(self):
         body = self.entry('19-22')
         inherited, additions = body.split('% Proposed additions', 1)
         head, jade = inherited.split('\n瑣\t', 1)
         self.assertIn('U+27D2A.png', head)
         self.assertIn(r"\textit{swaX} ‘sound of shells’", head)
-        self.assertIn(r"\textit{swaeX};", jade)
+        self.assertNotIn(r"\textit{swaeX};", jade)
         self.assertIn(r"\textit{swaX} ‘small, minute; in 青瑣’", jade)
         for graph, label, reading, gloss in (
             ('鎖', 'met', 'swaX', 'iron lock or chain'),
@@ -122,6 +137,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{swaH} ‘thick fat’", fat)
         self.assertRegex(additions, r"\n䣔\n[^\n]*·urb[^\n]*\n\\textit\{swaX\} ‘name of a pavilion")
         self.assertNotIn('\n䈗\n', additions)
+        self.assertNotIn('\n葰\n', additions)
         for series, head, member in [('16-08', '号', '鴞'), ('16-27', '擾', '獶')]:
             unrelated = self.entry(series)
             self.assertIn(head, unrelated)

@@ -3146,8 +3146,8 @@
         "source": "wiktionary_han_compound",
         "semantic_component": "人"
       },
-      "transliteration_latex": "{\\large{\\textsuperscript{hom·}lur₂}},",
-      "render_latex": "俊\t%jun4\n{\\large{\\textsuperscript{hom·}lur₂}},\n\\textit{tswinH};\t%0468t",
+      "transliteration_latex": "{\\large{\\textsuperscript{hom·}lur}},",
+      "render_latex": "俊\t%jun4\n{\\large{\\textsuperscript{hom·}lur}},\n\\textit{tswinH};\t%0468t",
       "wiktionary_semantic_validation": {
         "semantic_component": "人",
         "phonetic_component": "夋",
@@ -3770,6 +3770,199 @@
         "phonetic_hint": "夋"
       },
       "resolved_node_root": null
+    },
+    {
+      "character": "葰",
+      "in_tex": false,
+      "render_latex": "葰\n{\\large{\\textsuperscript{herb·}lur}},\n\\textit{swiy};\n\\textit{swaX};\n\\textit{ṣwaeX};\n\\textit{tswinH};",
+      "editorial_decision": {
+        "id": "gsc-34-23-葰",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received form places 俊 beneath 艸, and the 說文 explicitly identifies 俊 as phonetic. The Guangyun attests one herb reading and two place-name readings. The Jiyun records a distinct reading for the herb.",
+        "sources": [
+          {
+            "work": "說文解字",
+            "location": "艸部, 葰",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/001/1477456.png",
+            "witness": "大徐本"
+          },
+          {
+            "work": "廣韻",
+            "location": "卷一, 平聲, 脂韻, 綏小韻",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/025/410287.png",
+            "witness": "異體字字典所錄"
+          },
+          {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+            "url": "https://ytenx.org/kyonh/cio/3/40/",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 馬韻, 葰小韻",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/025/410287.png",
+            "witness": "異體字字典所錄"
+          },
+          {
+            "work": "集韻",
+            "location": "卷七, 去聲, 稕韻, 祖峻切",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1135016.png",
+            "witness": "異體字字典所錄"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Follow the existing abstract value of the 夋 branch and preserve the intermediate received graph 俊.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "herb",
+        "position": "prefix-dot",
+        "semantic_component": "艸",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "俊",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "俊"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{herb·}lur}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻 and 集韻",
+        "display_forms": [
+          "swiy",
+          "swaX",
+          "ṣwaeX",
+          "tswinH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "34-23-葰-swiy",
+          "status": "approved",
+          "reading": "swiy",
+          "english": "an aromatic herb, also written 荾 or 荽",
+          "source_gloss_chinese": "亦同說文曰薑屬可以香口",
+          "fanqie": "息遺切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷一, 平聲, 脂韻, 綏小韻",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/025/410287.png",
+            "witness": "異體字字典所錄"
+          }
+        },
+        {
+          "id": "34-23-葰-swaX",
+          "status": "approved",
+          "reading": "swaX",
+          "english": "in 葰人, a county name",
+          "source_gloss_chinese": "葰人縣在上黨",
+          "fanqie": "蘇果切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+            "url": "https://ytenx.org/kyonh/cio/3/40/",
+            "witness": "澤存堂本"
+          }
+        },
+        {
+          "id": "34-23-葰-ṣwaeX",
+          "status": "approved",
+          "reading": "ṣwaeX",
+          "english": "in 葰人, a county name",
+          "source_gloss_chinese": "葰人縣名",
+          "fanqie": "沙瓦切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 馬韻, 葰小韻",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/025/410287.png",
+            "witness": "異體字字典所錄"
+          }
+        },
+        {
+          "id": "34-23-葰-tswinH",
+          "status": "approved",
+          "reading": "tswinH",
+          "english": "a kind of ginger",
+          "source_gloss_chinese": "薑屬",
+          "fanqie": "祖峻切",
+          "source": {
+            "work": "集韻",
+            "location": "卷七, 去聲, 稕韻, 祖峻切",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1135016.png",
+            "witness": "異體字字典所錄"
+          }
+        }
+      ]
+    },
+    {
+      "character": "䈗",
+      "in_tex": false,
+      "render_latex": "䈗\n{\\large{\\textsuperscript{bamb·}lur}},\n\\textit{swaX};",
+      "editorial_decision": {
+        "id": "gsc-34-23-䈗",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Guangyun gives 䈗 the gloss 竹名. The received form combines 竹 with 俊.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+            "url": "https://ytenx.org/kyonh/cio/3/40/",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "康熙字典",
+            "location": "未集中, 竹部九畫, 䈗",
+            "url": "https://ctext.org/kangxi-zidian/118/9/zh",
+            "witness": "電子文本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Follow the existing abstract value of the 夋 branch and preserve the intermediate received graph 俊.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "bamb",
+        "position": "prefix-dot",
+        "semantic_component": "竹",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "俊",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "俊"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{bamb·}lur}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "swaX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "34-23-䈗-swaX",
+          "status": "approved",
+          "reading": "swaX",
+          "english": "a kind of bamboo",
+          "source_gloss_chinese": "竹名",
+          "fanqie": "蘇果切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+            "url": "https://ytenx.org/kyonh/cio/3/40/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -5924,5 +6117,59 @@
     "base_root": "lur",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The \\textit{Shuowen} identifies 俊 as phonetic in 葰. The same received component occurs beneath 竹 in 䈗. The \\textit{Guangyun} groups both graphs with 𧴪 under 蘇果切 (\\gsclink{19-22}). In this small rhyme 葰 writes the county name and 䈗 denotes a kind of bamboo. The \\textit{Guangyun} places the county in 上黨, while the \\textit{Han shu} lists it under 太原 and gives 如淳’s reading gloss 璅. The county name also appears under 沙瓦切. The 蘇果切 entry refers to that alternate reading with the fanqie 蘇瓦切. The \\textit{Jiyun} has 損果切 and 數瓦切 for the county name. For the herb the \\textit{Guangyun} gives 息遺切 and groups 葰 with 荽, while the \\textit{Jiyun} also records 祖峻切. The latter shares its phonological category with 俊.",
+    "sources": [
+      {
+        "work": "說文解字",
+        "location": "艸部, 葰",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/001/1477456.png",
+        "witness": "大徐本"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷一, 平聲, 脂韻, 綏小韻",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/025/410287.png",
+        "witness": "異體字字典所錄"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+        "url": "https://ytenx.org/kyonh/cio/3/40/",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷三, 上聲, 馬韻, 葰小韻",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/025/410287.png",
+        "witness": "異體字字典所錄"
+      },
+      {
+        "work": "集韻",
+        "location": "卷六, 上聲, 果韻, 損果切",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1121230.png",
+        "witness": "異體字字典所錄"
+      },
+      {
+        "work": "集韻",
+        "location": "卷六, 上聲, 馬韻, 數瓦切",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1137320.png",
+        "witness": "異體字字典所錄"
+      },
+      {
+        "work": "集韻",
+        "location": "卷七, 去聲, 稕韻, 祖峻切",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1135016.png",
+        "witness": "異體字字典所錄"
+      },
+      {
+        "work": "漢書",
+        "location": "卷二十八上, 地理志, 太原郡, 葰人",
+        "url": "https://www.donglishuzhai.net/chapter/849.html",
+        "witness": "中華書局點校本 transcription, 東里書齋"
+      }
+    ]
   }
 }

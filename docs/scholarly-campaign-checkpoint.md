@@ -53,10 +53,16 @@ decisions separately as their inventories are verified.
   The co-rhyming 䈗 has 俊 beneath 竹. Restored 集韻 readings of 䐝
   at 損果切 and 䵀 at 蘇臥切 alongside the earlier additions 溑, 䵀
   and 䐝. The commentary distinguishes the two glosses of 䵀 and
-  gives the witness for the transmitted 說文 gloss of 䐝. Continue
-  tracing inherited 瑣 `swaeX` and compare the received form and
-  witnesses of 葰. The five false 𧴪 placements in 16-08 and
+  gives the witness for the transmitted 說文 gloss of 䐝. Removed the
+  duplicate 瑣 transcription `swaeX` from display after tracing both
+  Mand2MC forms to the same 廣韻 蘇果切 entry. Cross-referenced 䈗 and
+  葰 to 34-23. The five false 𧴪 placements in 16-08 and
   16-27 were removed in the preceding batch.
+- **34-23 允.** Added 葰 and 䈗 beneath 俊 in the 夋 branch with five
+  glossed readings. The commentary compares the two 廣韻 county-name
+  fanqie and the conflicting geography in 廣韻 and 漢書. Continue with
+  the variants of 葰 in the 龍龕手鏡 and the 廣韻 reading inventory of
+  俊 and 夋.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group
