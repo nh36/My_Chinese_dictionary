@@ -62,9 +62,12 @@ decisions separately as their inventories are verified.
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group
   support nesting it under 娑. 魦 has abbreviated 沙 as phonetic in the
   說文, and the two 廣韻 entries for 魦 have distinct glosses. 陸德明
-  supplies the inherited 麻 reading of 莎 in 莎雞. Review the remaining
-  麻 compounds and the two readings of 髿, and compare the witnesses
-  for 莏 before assigning a phonetic parent.
+  supplies the inherited 麻 reading of 莎 in 莎雞. Added 髿, 㲚, 紗, 𩊮,
+  硰, 𠈱, 䤬 and 𥆝 from the 廣韻 and 集韻 with eleven glossed readings.
+  The commentary compares received 紗 with abbreviated phonetics in
+  early writing and distinguishes the two readings of 𩊮. Compare the
+  witnesses for 莏 before assigning a phonetic parent, then check 䩖, 粆
+  and 䯯 against the received and variant forms.
 
 - **35-21 劫 and 35-01 去.** Corrected the Middle Chinese forms for
   匣 and 曉 in the 盍 branch and the 泰 reading of 磕. Added two readings

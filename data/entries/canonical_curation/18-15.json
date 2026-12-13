@@ -515,6 +515,490 @@
         "status": "assigned-to-inherited-node",
         "parent_character": "娑"
       }
+    },
+    {
+      "character": "髿",
+      "in_tex": false,
+      "render_latex": "髿\n{\\large{\\textsuperscript{crin·}say}},\n\\textit{ṣae}; \\textit{swa};",
+      "editorial_decision": {
+        "id": "gsc-18-15-髿",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 髟 above full 沙. The Guangyun attests both readings with descriptions of hair.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 麻韻, 鯊小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 戈韻, 莎小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p019.jpg",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 沙 and preserve the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "crin",
+        "position": "prefix-dot",
+        "semantic_component": "髟",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{crin·}say}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ṣae",
+          "swa"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-15-髿-ṣae",
+          "status": "approved",
+          "reading": "ṣae",
+          "english": "of hair, hanging down",
+          "source_gloss_chinese": "髪䯯垂皃",
+          "fanqie": "所加切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 麻韻, 鯊小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "witness": "澤存堂本"
+          }
+        },
+        {
+          "id": "18-15-髿-swa",
+          "status": "approved",
+          "reading": "swa",
+          "english": "the appearance of hair, in 鬖髿",
+          "source_gloss_chinese": "鬖髿髮皃",
+          "fanqie": "蘇禾切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 戈韻, 莎小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p019.jpg",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "㲚",
+      "in_tex": false,
+      "render_latex": "㲚\n{\\large{say\\textsuperscript{·pil}}},\n\\textit{ṣae};",
+      "editorial_decision": {
+        "id": "gsc-18-15-㲚",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 毛 below full 沙.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 麻韻, 鯊小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 沙 and preserve the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "pil",
+        "position": "suffix-dot",
+        "semantic_component": "毛",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{say\\textsuperscript{·pil}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ṣae"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-15-㲚-ṣae",
+          "status": "approved",
+          "reading": "ṣae",
+          "english": "in 𣮫㲚, a fur garment",
+          "source_gloss_chinese": "𣮫㲚毛衣",
+          "fanqie": "所加切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 麻韻, 鯊小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "紗",
+      "in_tex": false,
+      "render_latex": "紗\n{\\large{\\textsuperscript{ser·}say}},\n\\textit{ṣae};",
+      "editorial_decision": {
+        "id": "gsc-18-15-紗",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 糸 and written 少. The CUHK character database analyzes it as abbreviated 沙, consistent with the transmitted reading and the use of 沙 to write the textile word.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 麻韻, 鯊小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "漢語多功能字庫",
+            "location": "紗, 略說",
+            "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%B4%97"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 沙 and preserve the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "ser",
+        "position": "prefix-dot",
+        "semantic_component": "糸",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{ser·}say}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ṣae"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-15-紗-ṣae",
+          "status": "approved",
+          "reading": "ṣae",
+          "english": "a kind of silk fabric, also said to be spun flax thread",
+          "source_gloss_chinese": "絹屬一曰紡纑也",
+          "fanqie": "所加切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 麻韻, 鯊小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𩊮",
+      "in_tex": false,
+      "render_latex": "𩊮\n{\\large{\\textsuperscript{cori·}say}},\n\\textit{ṣae}; \\textit{sa};",
+      "editorial_decision": {
+        "id": "gsc-18-15-𩊮",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 革 to the left of full 沙. The two lexical entries are in separate level-tone rhymes.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 麻韻, 鯊小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 歌韻, 娑小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p017.jpg",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 沙 and preserve the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "cor",
+        "position": "prefix-dot",
+        "semantic_component": "革",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{cori·}say}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ṣae",
+          "sa"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-15-𩊮-ṣae",
+          "status": "approved",
+          "reading": "ṣae",
+          "english": "in 𩌍𩊮, a kind of shoe",
+          "source_gloss_chinese": "𩌍𩊮素𩍜履也",
+          "fanqie": "所加切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 麻韻, 鯊小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "witness": "澤存堂本"
+          }
+        },
+        {
+          "id": "18-15-𩊮-sa",
+          "status": "approved",
+          "reading": "sa",
+          "english": "in 𩊮鞄, a musical instrument, also said to be a horse’s tail",
+          "source_gloss_chinese": "𩊮鞄樂器亦謂馬尾",
+          "fanqie": "素何切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 歌韻, 娑小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p017.jpg",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "硰",
+      "in_tex": false,
+      "render_latex": "硰\n{\\large{\\textsuperscript{lap·}say}},\n\\textit{ṣae};",
+      "editorial_decision": {
+        "id": "gsc-18-15-硰",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 石 to the left of full 沙.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 麻韻, 鯊小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 沙 and preserve the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "lap",
+        "position": "prefix-dot",
+        "semantic_component": "石",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{lap·}say}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ṣae"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-15-硰-ṣae",
+          "status": "approved",
+          "reading": "ṣae",
+          "english": "in 硰石, a place named in the 漢書",
+          "source_gloss_chinese": "硰石地名見漢書",
+          "fanqie": "所加切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 麻韻, 鯊小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𠈱",
+      "in_tex": false,
+      "render_latex": "𠈱\n{\\large{\\textsuperscript{hom·}say}},\n\\textit{sa};",
+      "editorial_decision": {
+        "id": "gsc-18-15-𠈱",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 亻 to the left of full 沙. The dancing gloss corresponds to that of preceding 傞 in the same small rhyme.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 歌韻, 娑小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p017.jpg",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 沙 and preserve the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "hom",
+        "position": "prefix-dot",
+        "semantic_component": "亻",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{hom·}say}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "sa"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-15-𠈱-sa",
+          "status": "approved",
+          "reading": "sa",
+          "english": "to walk; to dance without stopping",
+          "source_gloss_chinese": "行也又舞不止",
+          "fanqie": "素何切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 歌韻, 娑小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p017.jpg",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "䤬",
+      "in_tex": false,
+      "render_latex": "䤬\n{\\large{\\textsuperscript{met·}say}},\n\\textit{sa}; \\textit{ṣae};",
+      "editorial_decision": {
+        "id": "gsc-18-15-䤬",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 金 to the left of full 沙. The Jiyun adds a reading in 麻 with the same gloss.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 歌韻, 娑小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p017.jpg",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "集韻",
+            "location": "卷三, 平聲, 九麻, 師加切, 頁205",
+            "witness": "上海圖書館述古堂景宋鈔本",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1118032.png"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 沙 and preserve the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "met",
+        "position": "prefix-dot",
+        "semantic_component": "金",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{met·}say}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻 and 集韻",
+        "display_forms": [
+          "sa",
+          "ṣae"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-15-䤬-sa",
+          "status": "approved",
+          "reading": "sa",
+          "english": "in 䤬鑼, a copper implement",
+          "source_gloss_chinese": "䤬鑼銅器",
+          "fanqie": "素何切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 歌韻, 娑小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p017.jpg",
+            "witness": "澤存堂本"
+          }
+        },
+        {
+          "id": "18-15-䤬-ṣae",
+          "status": "approved",
+          "reading": "ṣae",
+          "english": "in 䤬鑼, a copper implement",
+          "source_gloss_chinese": "䤬鑼銅器也",
+          "fanqie": "師加切",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 平聲, 九麻, 師加切, 頁205",
+            "witness": "上海圖書館述古堂景宋鈔本",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1118032.png"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𥆝",
+      "in_tex": false,
+      "render_latex": "𥆝\n{\\large{say\\textsuperscript{·ocul}}},\n\\textit{sa};",
+      "editorial_decision": {
+        "id": "gsc-18-15-𥆝",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 目 below full 沙.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 歌韻, 娑小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p017.jpg",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 沙 and preserve the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "ocul",
+        "position": "suffix-dot",
+        "semantic_component": "目",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{say\\textsuperscript{·ocul}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "sa"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-15-𥆝-sa",
+          "status": "approved",
+          "reading": "sa",
+          "english": "to look furtively",
+          "source_gloss_chinese": "偷視也",
+          "fanqie": "素何切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 歌韻, 娑小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p017.jpg",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
     }
   ],
   "notes": [],
@@ -656,7 +1140,7 @@
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "In 魦 the received 說文 recognizes abbreviated 沙 as phonetic. The 廣韻 makes 魦 a spelling of 鯊 in 麻 and gives it a separate fish gloss in 戈. 沙 also has a departing-tone reading for the hoarse cry in 周禮. The full 沙 in 娑 is retained in the plant graph 䓾, with both in the same 歌 rhyme group. 陸德明 reads 莎 like 沙 in 莎雞 in the 詩, alongside a reading attributed to 徐邈 with 素和反. The plant gloss belongs to the 戈 entry. 蘇建洲 (pp. 127–130) discusses early graphs for sand in which dots stand for grains. He follows 陳劍 and 李家浩 in distinguishing the ancestral sand graph from the later written distinction between 小 and 少. That analysis provides a historical context for the abbreviation in 魦 and for early spellings of 徙, even though received 徙 has a different graphic structure.",
+    "text": "In 魦 the received 說文 recognizes abbreviated 沙 as phonetic. The 廣韻 makes 魦 a spelling of 鯊 in 麻 and gives it a separate fish gloss in 戈. 沙 also has a departing-tone reading for the hoarse cry in 周禮. The full 沙 in 娑 is retained in the plant graph 䓾, with both in the same 歌 rhyme group. 陸德明 reads 莎 like 沙 in 莎雞 in the 詩, alongside a reading attributed to 徐邈 with 素和反. The plant gloss belongs to the 戈 entry. 蘇建洲 (pp. 127–130) discusses early graphs for sand in which dots stand for grains. He follows 陳劍 and 李家浩 in distinguishing the ancestral sand graph from the later written distinction between 小 and 少. That analysis provides a historical context for the abbreviation in 魦 and for early spellings of 徙, even though received 徙 has a different graphic structure. 野原将揮 (pp. 63–64) interprets the 少-like forms writing 沙 in 包山 61 and 徙 in 繫年 9 as abbreviated 沙, comparing 魦. The received 紗 has 少 on the right, and the 廣韻 places it with 沙 and 魦 under 所加切. The use of 沙 for the textile word also supports the analysis of 紗 with abbreviated 沙. The full 沙 in 髿 and 𩊮 occurs with both second- and first-division readings. The 廣韻 distinguishes a shoe under 所加切 from an instrument or horse’s tail under 素何切 for 𩊮. For 䤬, the 集韻 adds 師加切 beside the 廣韻 reading 素何切 and retains the copper-implement gloss.",
     "sources": [
       {
         "work": "廣韻",
@@ -691,6 +1175,40 @@
         "work": "蘇建洲, 釋與「沙」有關的幾個古文字",
         "location": "出土文獻第九輯, 頁127–130",
         "url": "https://www.ctwx.tsinghua.edu.cn/sujianzhou.pdf"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷二, 平聲, 麻韻, 鯊小韻",
+        "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷二, 平聲, 歌韻, 娑小韻",
+        "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p017.jpg",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷二, 平聲, 戈韻, 莎小韻",
+        "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p019.jpg",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "集韻",
+        "location": "卷三, 平聲, 九麻, 師加切, 頁205",
+        "witness": "上海圖書館述古堂景宋鈔本",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1118032.png"
+      },
+      {
+        "work": "野原将揮, 「少」の上古音再構について",
+        "location": "中国語学 262 (2015), pp. 63–64, §3.2.1",
+        "url": "https://www.jstage.jst.go.jp/article/chuugokugogaku/2015/262/2015_57/_pdf#page=8"
+      },
+      {
+        "work": "漢語多功能字庫",
+        "location": "紗, 略說",
+        "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%B4%97"
       }
     ]
   }

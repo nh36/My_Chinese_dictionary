@@ -79,6 +79,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n䓾\n', direct)
         self.assertIn(r'\item {\Large{娑}}' + '\n䓾\n', nested)
         self.assertRegex(nested, r"\n䓾\n[^\n]*herb·[^\n]*:fem[^\n]*\n\\textit\{sa\} ‘in 䓾蔢")
+        for graph, label, glosses in (
+            ('髿', 'crin·', (('ṣae', 'of hair, hanging down'), ('swa', 'the appearance of hair, in 鬖髿'))),
+            ('𩊮', 'cori·', (('ṣae', 'in 𩌍𩊮, a kind of shoe'), ('sa', 'in 𩊮鞄, a musical instrument, also said to be a horse’s tail'))),
+            ('䤬', 'met·', (('sa', 'in 䤬鑼, a copper implement'), ('ṣae', 'in 䤬鑼, a copper implement'))),
+        ):
+            with self.subTest(graph=graph):
+                transliteration, readings = direct.split(f'\n{graph}\n', 1)[1].splitlines()[:2]
+                self.assertIn(label, transliteration)
+                for reading, gloss in glosses:
+                    self.assertIn(rf"\textit{{{reading}}} ‘{gloss}’", readings)
 
     def test_suo_branch_and_its_attested_readings(self):
         body = self.entry('19-22')
