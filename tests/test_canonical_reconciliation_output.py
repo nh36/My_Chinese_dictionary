@@ -136,6 +136,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertNotIn(graph, body)
             self.assertIn(graph, self.entry('18-15'))
 
+    def test_xiao_jiyun_pig_variants(self):
+        body = self.entry('16-09')
+        dog, pig = body.split('\n𧱐\n', 1)
+        dog = dog.split('\n㹲\n', 1)[1]
+        pig = pig.split('\n酵\n', 1)[0]
+        self.assertIn('can·', dog)
+        self.assertIn(r"\textit{haewH} ‘the way a pig runs’", dog)
+        self.assertIn('porc·', pig)
+        self.assertIn(r"\textit{haew} ‘cry of a startled pig, also written 哮’", pig)
+        self.assertIn(r"\textit{haewH} ‘the way a pig runs, also written 㹲’", pig)
+        self.assertIn('段玉裁 reads the seal as 𡥈聲', body)
+        self.assertIn('repeats the phonetic-left spelling at 居效切', body)
+
     def test_ye_readings_and_distinct_variant_image(self):
         body = self.entry('01-43')
         self.assertEqual(body.count('U+21428.png'), 1)

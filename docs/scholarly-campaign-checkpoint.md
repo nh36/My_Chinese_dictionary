@@ -34,9 +34,12 @@ decisions separately as their inventories are verified.
 - **16-09 孝.** Added 涍, 庨, 窙, 㹲 and 酵 with six attested
   readings, and supplied glosses for all three inherited graph-readings.
   Corrected an import of the printed cross-reference as K. 16, which
-  had put four members of the 沙 series under 孝. Compare the variants
-  of 𡦳 and the 《集韻》 treatment of 㹲 and 𧱐, and continue the
-  independent review of 18-15 沙.
+  had put four members of the 沙 series under 孝. Added 𧱐 at 虛交切
+  and 許教切 and restored the latter reading of 㹲. The glosses distinguish
+  the startled pig’s cry from the way a pig runs. The commentary records
+  both readings of 𡦳, the two positions of the animal component, and
+  the disagreement over the phonetic in the seal. The entry-level
+  representation of the seal and the received variants remains open.
 - **19-01 戈.** Restored the cutting and sickle readings of 划, glossed
   the inherited boat reading, and added its 集韻 spelling 找 with Hand
   as the semantic component. Glossed 𢦚 within its inherited display.
