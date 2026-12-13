@@ -519,11 +519,11 @@
     {
       "character": "髿",
       "in_tex": false,
-      "render_latex": "髿\n{\\large{\\textsuperscript{crin·}say}},\n\\textit{ṣae}; \\textit{swa};",
+      "render_latex": "髿\n{\\large{\\textsuperscript{crin·}say}},\n\\textit{ṣae}; \\textit{swa}; \\textit{sa};",
       "editorial_decision": {
         "id": "gsc-18-15-髿",
         "status": "independently-verified-and-incorporated",
-        "justification": "The received graph has 髟 above full 沙. The Guangyun attests both readings with descriptions of hair.",
+        "justification": "The received graph has 髟 above full 沙. The Guangyun attests both readings with descriptions of hair. The 集韻 adds unrounded 桑何切. In 師咸切 it lists 鬖 as the head and uses 髿 within the compound 鬖髿.",
         "sources": [
           {
             "work": "廣韻",
@@ -536,6 +536,18 @@
             "location": "卷二, 平聲, 戈韻, 莎小韻",
             "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p019.jpg",
             "witness": "澤存堂本"
+          },
+          {
+            "work": "集韻",
+            "location": "卷三, 平聲, 七歌, 桑何切",
+            "witness": "上海圖書館述古堂景宋鈔本",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1120766.png"
+          },
+          {
+            "work": "集韻",
+            "location": "平聲, 咸, 師咸切, 鬖",
+            "witness": "上海圖書館述古堂景宋鈔本",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1110739.png"
           }
         ],
         "canonical_integration": "incorporated",
@@ -551,10 +563,11 @@
       "transliteration_latex": "{\\large{\\textsuperscript{crin·}say}},",
       "mc_resolution": {
         "status": "independently-verified",
-        "authoritative_source": "廣韻",
+        "authoritative_source": "廣韻 and 集韻",
         "display_forms": [
           "ṣae",
-          "swa"
+          "swa",
+          "sa"
         ],
         "needs_investigation": false
       },
@@ -585,6 +598,20 @@
             "location": "卷二, 平聲, 戈韻, 莎小韻",
             "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p019.jpg",
             "witness": "澤存堂本"
+          }
+        },
+        {
+          "id": "18-15-髿-sa",
+          "status": "approved",
+          "reading": "sa",
+          "english": "the appearance of hair",
+          "source_gloss_chinese": "髮皃",
+          "fanqie": "桑何切",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 平聲, 七歌, 桑何切",
+            "witness": "上海圖書館述古堂景宋鈔本",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1120766.png"
           }
         }
       ]
@@ -999,6 +1026,182 @@
           }
         }
       ]
+    },
+    {
+      "character": "粆",
+      "in_tex": false,
+      "render_latex": "粆\n{\\large{\\textsuperscript{oryz·}say}},\n\\textit{ṣae};",
+      "editorial_decision": {
+        "id": "gsc-18-15-粆",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received form writes 少 beside 米. The 集韻 records 沙 as an interchangeable spelling of the cane sweet, supporting abbreviated 沙 in 粆.",
+        "sources": [
+          {
+            "work": "集韻",
+            "location": "卷三, 平聲, 九麻, 師加切, p. 438",
+            "witness": "國家圖書館藏本",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-004759341_%E9%9B%86%E9%9F%BB_v.3.pdf#page=114"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 沙 and preserve the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "oryz",
+        "position": "prefix-dot",
+        "semantic_component": "米",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{oryz·}say}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "集韻",
+        "display_forms": [
+          "ṣae"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-15-粆-ṣae",
+          "status": "approved",
+          "reading": "ṣae",
+          "english": "cane syrup or candy, also written 沙",
+          "source_gloss_chinese": "蔗飴通作沙",
+          "fanqie": "師加切",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 平聲, 九麻, 師加切, p. 438",
+            "witness": "國家圖書館藏本",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-004759341_%E9%9B%86%E9%9F%BB_v.3.pdf#page=114"
+          }
+        }
+      ]
+    },
+    {
+      "character": "䩖",
+      "in_tex": false,
+      "render_latex": "䩖\n{\\large{\\textsuperscript{cori·}say}},\n\\textit{ṣae}; \\textit{sa};",
+      "editorial_decision": {
+        "id": "gsc-18-15-䩖",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 革 and 少. The 康熙字典 quotes 集韻 for the variant 𩊮 in 麻 and 類篇 for the musical instrument in 歌. The National Central Library copy of 集韻 does not show 䩖 in the 師加切 group.",
+        "sources": [
+          {
+            "work": "康熙字典",
+            "location": "卷三十二, 革部, 四畫, 䩖",
+            "witness": "文淵閣四庫全書本",
+            "url": "https://zh.wikisource.org/wiki/Page:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0231%E5%86%8A.djvu/426"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 沙 and preserve the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "cori",
+        "position": "prefix-dot",
+        "semantic_component": "革",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{cori·}say}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "康熙字典 quoting 集韻 and 類篇",
+        "display_forms": [
+          "ṣae",
+          "sa"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-15-䩖-ṣae",
+          "status": "approved",
+          "reading": "ṣae",
+          "english": "in 𩌍䩖, a kind of boot",
+          "source_gloss_chinese": "博雅𩌍䩖鞾也",
+          "fanqie": "師加切",
+          "source": {
+            "work": "康熙字典",
+            "location": "卷三十二, 革部, 四畫, 䩖",
+            "witness": "文淵閣四庫全書本",
+            "url": "https://zh.wikisource.org/wiki/Page:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0231%E5%86%8A.djvu/426"
+          }
+        },
+        {
+          "id": "18-15-䩖-sa",
+          "status": "approved",
+          "reading": "sa",
+          "english": "in 䩖鞄, a musical instrument",
+          "source_gloss_chinese": "類篇桑何切音娑䩖鞄樂器",
+          "fanqie": "桑何切",
+          "source": {
+            "work": "康熙字典",
+            "location": "卷三十二, 革部, 四畫, 䩖",
+            "witness": "文淵閣四庫全書本",
+            "url": "https://zh.wikisource.org/wiki/Page:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0231%E5%86%8A.djvu/426"
+          }
+        }
+      ]
+    },
+    {
+      "character": "䯯",
+      "in_tex": false,
+      "render_latex": "䯯\n{\\large{\\textsuperscript{crin·}say}},\n\\textit{ṣae};",
+      "editorial_decision": {
+        "id": "gsc-18-15-䯯",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The printed 廣韻 uses 䯯 in the gloss under 髿 in 麻. The 康熙字典 quotes the 篇海 identifying 䯯 with 髿. The received form has 少 below 髟.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 麻韻, 鯊小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "康熙字典",
+            "location": "亥集上, 髟部, 四畫, 䯯",
+            "url": "https://zh.wikisource.org/zh-hant/%E5%BA%B7%E7%86%99%E5%AD%97%E5%85%B8/%E9%AB%9F%E9%83%A8/%E5%9B%9B%E7%95%AB"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the inherited abstract value of 沙 and preserve the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "crin",
+        "position": "prefix-dot",
+        "semantic_component": "髟",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{crin·}say}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ṣae"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-15-䯯-ṣae",
+          "status": "approved",
+          "reading": "ṣae",
+          "english": "of hair, hanging down, also written 髿",
+          "source_gloss_chinese": "髪䯯垂皃",
+          "fanqie": "所加切 (under 髿)",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 平聲, 麻韻, 鯊小韻",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
     }
   ],
   "notes": [],
@@ -1121,7 +1324,7 @@
       "source_block_id": "main.tex:18-15:1",
       "character": "莎",
       "before": "\\textit{swa}.\t%swa\t0016f",
-      "after": "\\textit{swa} ‘a sedge; also a palm-like tree yielding flour’.\t%swa\t0016f",
+      "after": "\\textit{swa} ‘a sedge; also a palm-like tree yielding flour; in 捼莏, to rub the hands together’;\n\\textit{siwe} ‘in 捼莏, to moisten the hands by rubbing’.\t%swa\t0016f",
       "readings": [
         {
           "reading": "swa",
@@ -1134,13 +1337,37 @@
             "url": "https://ytenx.org/kyonh/sieux/742/",
             "witness": "澤存堂本"
           }
+        },
+        {
+          "reading": "swa",
+          "fanqie": "蘇禾切",
+          "english_gloss": "in 捼莏, to rub the hands together, also written 莏",
+          "source_gloss": "捼莏手相切摩也通作莎沙",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 平聲, 八戈, 蘇禾切",
+            "witness": "上海圖書館述古堂景宋鈔本",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/026/1108156.png"
+          }
+        },
+        {
+          "reading": "siwe",
+          "fanqie": "宣為切",
+          "english_gloss": "in 捼莏, to moisten the hands by rubbing",
+          "source_gloss": "捼莏澤手也或作莎",
+          "source": {
+            "work": "類篇",
+            "location": "艸部, p. 14, 莏 and 莎, 宣為切",
+            "witness": "國立中央圖書館藏本",
+            "url": "https://dict.variants.moe.edu.tw/book_piece/028/1234368.png"
+          }
         }
       ]
     }
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "In 魦 the received 說文 recognizes abbreviated 沙 as phonetic. The 廣韻 makes 魦 a spelling of 鯊 in 麻 and gives it a separate fish gloss in 戈. 沙 also has a departing-tone reading for the hoarse cry in 周禮. The full 沙 in 娑 is retained in the plant graph 䓾, with both in the same 歌 rhyme group. 陸德明 reads 莎 like 沙 in 莎雞 in the 詩, alongside a reading attributed to 徐邈 with 素和反. The plant gloss belongs to the 戈 entry. 蘇建洲 (pp. 127–130) discusses early graphs for sand in which dots stand for grains. He follows 陳劍 and 李家浩 in distinguishing the ancestral sand graph from the later written distinction between 小 and 少. That analysis provides a historical context for the abbreviation in 魦 and for early spellings of 徙, even though received 徙 has a different graphic structure. 野原将揮 (pp. 63–64) interprets the 少-like forms writing 沙 in 包山 61 and 徙 in 繫年 9 as abbreviated 沙, comparing 魦. The received 紗 has 少 on the right, and the 廣韻 places it with 沙 and 魦 under 所加切. The use of 沙 for the textile word also supports the analysis of 紗 with abbreviated 沙. The full 沙 in 髿 and 𩊮 occurs with both second- and first-division readings. The 廣韻 distinguishes a shoe under 所加切 from an instrument or horse’s tail under 素何切 for 𩊮. For 䤬, the 集韻 adds 師加切 beside the 廣韻 reading 素何切 and retains the copper-implement gloss.",
+    "text": "In 魦 the received 說文 recognizes abbreviated 沙 as phonetic. The 廣韻 makes 魦 a spelling of 鯊 in 麻 and gives it a separate fish gloss in 戈. 沙 also has a departing-tone reading for the hoarse cry in 周禮. The full 沙 in 娑 is retained in the plant graph 䓾, with both in the same 歌 rhyme group. 陸德明 reads 莎 like 沙 in 莎雞 in the 詩, alongside a reading attributed to 徐邈 with 素和反. The plant gloss belongs to the 戈 entry. 蘇建洲 (pp. 127–130) discusses early graphs for sand in which dots stand for grains. He follows 陳劍 and 李家浩 in distinguishing the ancestral sand graph from the later written distinction between 小 and 少. That analysis provides a historical context for the abbreviation in 魦 and for early spellings of 徙, even though received 徙 has a different graphic structure. 野原将揮 (pp. 63–64) interprets the 少-like forms writing 沙 in 包山 61 and 徙 in 繫年 9 as abbreviated 沙, comparing 魦. The received 紗 has 少 on the right, and the 廣韻 places it with 沙 and 魦 under 所加切. The use of 沙 for the textile word also supports the analysis of 紗 with abbreviated 沙. The full 沙 in 髿 and 𩊮 occurs with both second- and first-division readings. The 廣韻 distinguishes a shoe under 所加切 from an instrument or horse’s tail under 素何切 for 𩊮. For 䤬, the 集韻 adds 師加切 beside the 廣韻 reading 素何切 and retains the copper-implement gloss. The 集韻 records 粆 for a cane sweet with 沙 as an interchangeable spelling. It gives 髿 an unrounded 歌 reading under 桑何切 alongside its rounded 廣韻 reading in 戈. Under 師咸切, 鬖 is the entry and 髿 occurs in the gloss as part of 鬖髿. The 廣韻 uses the abbreviated 䯯 in its gloss of 髿 in 麻. The 康熙字典 likewise links 䩖 with 𩊮 in 麻 and records the musical instrument under 桑何切. The 集韻 and 類篇 link 莎 with 莏 in 捼莏 under 蘇禾切 and 宣為切 respectively. This is a spelling relationship for the verb. The received 莏 has 抄 below 艹, while 莎 contains 沙.",
     "sources": [
       {
         "work": "廣韻",
@@ -1209,6 +1436,47 @@
         "work": "漢語多功能字庫",
         "location": "紗, 略說",
         "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%B4%97"
+      },
+      {
+        "work": "集韻",
+        "location": "卷三, 平聲, 九麻, 師加切, p. 438",
+        "witness": "國家圖書館藏本",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-004759341_%E9%9B%86%E9%9F%BB_v.3.pdf#page=114"
+      },
+      {
+        "work": "康熙字典",
+        "location": "卷三十二, 革部, 四畫, 䩖",
+        "witness": "文淵閣四庫全書本",
+        "url": "https://zh.wikisource.org/wiki/Page:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0231%E5%86%8A.djvu/426"
+      },
+      {
+        "work": "康熙字典",
+        "location": "亥集上, 髟部, 四畫, 䯯",
+        "url": "https://zh.wikisource.org/zh-hant/%E5%BA%B7%E7%86%99%E5%AD%97%E5%85%B8/%E9%AB%9F%E9%83%A8/%E5%9B%9B%E7%95%AB"
+      },
+      {
+        "work": "集韻",
+        "location": "卷三, 平聲, 七歌, 桑何切",
+        "witness": "上海圖書館述古堂景宋鈔本",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1120766.png"
+      },
+      {
+        "work": "集韻",
+        "location": "平聲, 咸, 師咸切, 鬖",
+        "witness": "上海圖書館述古堂景宋鈔本",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1110739.png"
+      },
+      {
+        "work": "集韻",
+        "location": "卷三, 平聲, 八戈, 蘇禾切",
+        "witness": "上海圖書館述古堂景宋鈔本",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/026/1108156.png"
+      },
+      {
+        "work": "類篇",
+        "location": "艸部, p. 14, 莏 and 莎, 宣為切",
+        "witness": "國立中央圖書館藏本",
+        "url": "https://dict.variants.moe.edu.tw/book_piece/028/1234368.png"
       }
     ]
   }

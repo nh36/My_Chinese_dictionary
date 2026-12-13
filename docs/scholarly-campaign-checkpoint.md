@@ -54,8 +54,8 @@ decisions separately as their inventories are verified.
   at 損果切 and 䵀 at 蘇臥切 alongside the earlier additions 溑, 䵀
   and 䐝. The commentary distinguishes the two glosses of 䵀 and
   gives the witness for the transmitted 說文 gloss of 䐝. Continue
-  tracing inherited 瑣 `swaeX` and compare the received forms and
-  witnesses of 䯯 and 葰. The five false 𧴪 placements in 16-08 and
+  tracing inherited 瑣 `swaeX` and compare the received form and
+  witnesses of 葰. The five false 𧴪 placements in 16-08 and
   16-27 were removed in the preceding batch.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
@@ -65,9 +65,11 @@ decisions separately as their inventories are verified.
   supplies the inherited 麻 reading of 莎 in 莎雞. Added 髿, 㲚, 紗, 𩊮,
   硰, 𠈱, 䤬 and 𥆝 from the 廣韻 and 集韻 with eleven glossed readings.
   The commentary compares received 紗 with abbreviated phonetics in
-  early writing and distinguishes the two readings of 𩊮. Compare the
-  witnesses for 莏 before assigning a phonetic parent, then check 䩖, 粆
-  and 䯯 against the received and variant forms.
+  early writing and distinguishes the two readings of 𩊮. Added 粆, 䩖
+  and 䯯 with four glossed readings. Restored the unrounded 歌 reading
+  of 髿 from the 集韻 and the 宣為切 reading of 莎 from the 類篇. Both
+  sources link 莎 and 莏 as spellings of a verb for rubbing the hands.
+  The received 莏 has 抄 beneath 艹.
 
 - **35-21 劫 and 35-01 去.** Corrected the Middle Chinese forms for
   匣 and 曉 in the 盍 branch and the 泰 reading of 磕. Added two readings

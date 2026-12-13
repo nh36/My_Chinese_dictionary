@@ -8,18 +8,18 @@
 
 ## After commit `060d8c43`
 
-- Generated at (UTC): `2026-12-13T23:11:53.873918+00:00`
-- Source commit at audit time: `36a6e462a`
+- Generated at (UTC): `2026-12-13T23:23:46.079120+00:00`
+- Source commit at audit time: `4709e8ce1`
 - Canonical book TeX: `build/book.tex`
-- Canonical book TeX line count: `28544`
-- Canonical book TeX SHA-256: `0ea2fab185970c2b89a71c017498936a202abe9e66fe367dea16ab01836d4942`
+- Canonical book TeX line count: `28554`
+- Canonical book TeX SHA-256: `ac22051d6843976e468341c4b2dd26bbdd54c4f712044191785c75b35752d220`
 
 | Context category | Count | Raw `ŋ` count | Subscript count |
 | --- | ---: | ---: | ---: |
 | headword root | 877 | 0 | 423 |
 | subentry-headword root | 390 | 0 | 312 |
-| ordinary member transliteration | 5616 | 0 | 268 |
-| MC display | 8459 | 0 | 0 |
+| ordinary member transliteration | 5619 | 0 | 268 |
+| MC display | 8463 | 0 | 0 |
 | source quotation / note | 28 | 0 | 7 |
 | diagnostic/source field | 12816 | 0 | 4 |
 

@@ -70,7 +70,8 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{ṣae} ‘a small fish called 吹鯊’", shark)
         self.assertIn(r"\textit{saX} ‘in 馺娑, the name of a palace hall’", suo)
         self.assertIn(r"\textit{ṣae} ‘in 莎雞, a kind of katydid’", sedge)
-        self.assertIn(r"\textit{swa} ‘a sedge; also a palm-like tree yielding flour’", sedge)
+        self.assertIn(r"\textit{swa} ‘a sedge; also a palm-like tree yielding flour; in 捼莏", sedge)
+        self.assertIn(r"\textit{siwe} ‘in 捼莏, to moisten the hands by rubbing’", sedge)
         direct, nested = additions.split(r'\begin{itemize}', 1)
         self.assertRegex(
             direct,
@@ -80,7 +81,10 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\item {\Large{娑}}' + '\n䓾\n', nested)
         self.assertRegex(nested, r"\n䓾\n[^\n]*herb·[^\n]*:fem[^\n]*\n\\textit\{sa\} ‘in 䓾蔢")
         for graph, label, glosses in (
-            ('髿', 'crin·', (('ṣae', 'of hair, hanging down'), ('swa', 'the appearance of hair, in 鬖髿'))),
+            ('髿', 'crin·', (('ṣae', 'of hair, hanging down'), ('swa', 'the appearance of hair, in 鬖髿'), ('sa', 'the appearance of hair'))),
+            ('䯯', 'crin·', (('ṣae', 'of hair, hanging down, also written 髿'),)),
+            ('粆', 'oryz·', (('ṣae', 'cane syrup or candy, also written 沙'),)),
+            ('䩖', 'cori·', (('ṣae', 'in 𩌍䩖, a kind of boot'), ('sa', 'in 䩖鞄, a musical instrument'))),
             ('𩊮', 'cori·', (('ṣae', 'in 𩌍𩊮, a kind of shoe'), ('sa', 'in 𩊮鞄, a musical instrument, also said to be a horse’s tail'))),
             ('䤬', 'met·', (('sa', 'in 䤬鑼, a copper implement'), ('ṣae', 'in 䤬鑼, a copper implement'))),
         ):
