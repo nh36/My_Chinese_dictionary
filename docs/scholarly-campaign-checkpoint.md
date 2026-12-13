@@ -159,8 +159,12 @@ decisions separately as their inventories are verified.
   gait described by 躘蹱. The received forms of 𨙦, 𣃘 and 𨤩 point
   outside both branches. Added rising readings of 衝 and 董, with
   independent evidence from the 漢書 annotations and the 左傳 collation.
-  Added 䆹 under 童 with its level and rising readings. Continue with
-  the remaining members beneath 董 and 蕫 after the 季 investigation.
+  Added 䆹 under 童 with its level and rising readings and identified
+  the compound spelling 䆹寵 in the 四庫全書本 集韻. Added 𧄓, 𣿅,
+  𦡂 and 嬞 beneath 董 from the 覩動切 small rhyme in the National
+  Library facsimile. The same witness attests 懂 in 懵懂 and allows a
+  direct comparison with the separate 𢤦 spelling under 蕫. Check the
+  sources for 㯵 and 𬛞 and the later 東谷切 reported for 董.
 - **29-05 季.** Added the attested cluster 季, 悸, 痵, 㳵 and 㻑.
   Commentary distinguishes later variants, the early phonetic compound
   in 郭店《性自命出》, the received analysis by 稚, and the proposed 禾

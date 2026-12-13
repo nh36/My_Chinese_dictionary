@@ -674,6 +674,24 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         servant = tong.split('僮\t%tong2', 1)[1].split('瞳\t%tong1', 1)[0]
         self.assertIn(r'\textit{ṭhiəwṅH} ‘walk unsteadily, in 躘僮’;', servant)
 
+    def test_dong_descendants_keep_their_readings_and_components(self):
+        body = self.entry('12-08')
+        dong = body.split(r'\item {\Large{董}}', 1)[1]
+        dong = dong.split(r'\item {\Large{動}}', 1)[0]
+        for graph, label, gloss in (
+            ('𧄓', 'tympan', 'sound of a drum, in 𧄓𧄓'),
+            ('𣿅', 'aq', 'sound of something falling into water'),
+            ('𦡂', 'carn', 'fat'),
+            ('嬞', 'fem', 'a woman’s given name'),
+        ):
+            expected = '\n'.join((
+                graph, rf'{{\large{{\textsuperscript{{{label}·}}toṅ}}}},',
+                rf'\textit{{tuwṅX}} ‘{gloss}’;',
+            ))
+            with self.subTest(graph=graph):
+                self.assertIn(expected, dong)
+                self.assertEqual(body.count(expected), 1)
+
     def test_ji_cluster_keeps_graphs_readings_and_components(self):
         body = self.entry('29-05').split(r'\par The', 1)[0]
         self.assertIn('\n'.join((
