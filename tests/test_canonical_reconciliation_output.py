@@ -109,6 +109,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{swaX} ‘a kind of bamboo’", bamboo)
         self.assertIn(r'\gsclink{19-22}', body)
 
+    def test_yun_series_distinguishes_level_and_departing_readings(self):
+        body = self.entry('34-23').split(r'\item {\Large{夋}}', 1)[1]
+        for marker, readings in (
+            ('\n踆\t', (('dzwən', None), ('tshwin', 'to withdraw'))),
+            ('\n捘\t', (('tswəyH', None), ('tswənH', None), ('tshwin', 'to push'))),
+            ('\n逡\t', (('swinH', 'in 逡遒, a county name in 淮南'), ('tshwin', 'to withdraw, in 逡巡'))),
+            ('\n㕙\t', (('tshwin', 'a crafty hare, as in 東郭㕙'), ('tswinH', 'a crafty hare'), ('swinH', 'a crafty hare'))),
+            (r'\item {\Large{俊}}', (('tswinH', 'a person of outstanding ability'), ('swinH', 'a talented person'), ('śiwinH', 'variant of 舜 (䑞), a trailing plant'))),
+        ):
+            with self.subTest(graph=marker):
+                block = body.split(marker, 1)[1].splitlines()[2:2 + len(readings)]
+                for line, (reading, gloss) in zip(block, readings, strict=True):
+                    expected = rf"\textit{{{reading}}}" + (f" ‘{gloss}’" if gloss else "")
+                    self.assertTrue(line.startswith(expected + ';'), line)
+
     def test_suo_branch_and_its_attested_readings(self):
         body = self.entry('19-22')
         inherited, additions = body.split('% Proposed additions', 1)

@@ -60,9 +60,13 @@ decisions separately as their inventories are verified.
   16-27 were removed in the preceding batch.
 - **34-23 允.** Added 葰 and 䈗 beneath 俊 in the 夋 branch with five
   glossed readings. The commentary compares the two 廣韻 county-name
-  fanqie and the conflicting geography in 廣韻 and 漢書. Continue with
-  the variants of 葰 in the 龍龕手鏡 and the 廣韻 reading inventory of
-  俊 and 夋.
+  fanqie and the conflicting geography in 廣韻 and 漢書. Restored six
+  廣韻 and 集韻 readings for 踆, 捘, 逡, 㕙 and 俊 and added twelve
+  reading-specific glosses. The commentary compares the early forms of
+  允 and the phonetic in 畯, and explains how the received 夋 can contain
+  允 under competing accounts of its origin. Continue with the variants
+  of 葰 in the 龍龕手鏡 and the remaining readings of 悛 and the other
+  members of the 夋 branch.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group
