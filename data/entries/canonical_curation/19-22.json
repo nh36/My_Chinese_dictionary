@@ -386,11 +386,11 @@
     {
       "character": "䵀",
       "in_tex": false,
-      "render_latex": "䵀\n{\\large{\\textsuperscript{trit·}s\\textoverset{a}{o}y}},\n\\textit{swaX};",
+      "render_latex": "䵀\n{\\large{\\textsuperscript{trit·}s\\textoverset{a}{o}y}},\n\\textit{swaX};\n\\textit{swaH};",
       "editorial_decision": {
         "id": "gsc-19-22-䵀",
         "status": "independently-verified-and-incorporated",
-        "justification": "The received 說文 graph combines 麥 with 𧴪. The 廣韻 attests 䵀 under 蘇果切.",
+        "justification": "The received 說文 graph combines 麥 with 𧴪. The 廣韻 attests 䵀 under 蘇果切. The 集韻 also records 䵀 under 蘇臥切.",
         "sources": [
           {
             "work": "廣韻",
@@ -402,6 +402,12 @@
             "work": "說文解字注",
             "location": "麥部, 䵀",
             "url": "https://www.cidianwang.com/shuowenjiezi/suo10627.htm"
+          },
+          {
+            "work": "集韻",
+            "location": "卷八, 去聲, 過韻, 蘇臥切, NLC scan image 17",
+            "witness": "國家圖書館藏本",
+            "url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000234-86230_%E9%9B%86%E9%9F%BB_%E7%AC%AC8%E5%86%8A.pdf"
           }
         ],
         "canonical_integration": "incorporated",
@@ -417,9 +423,10 @@
       "transliteration_latex": "{\\large{\\textsuperscript{trit·}s\\textoverset{a}{o}y}},",
       "mc_resolution": {
         "status": "independently-verified",
-        "authoritative_source": "廣韻",
+        "authoritative_source": "廣韻 and 集韻",
         "display_forms": [
-          "swaX"
+          "swaX",
+          "swaH"
         ],
         "needs_investigation": false
       },
@@ -428,8 +435,8 @@
           "id": "19-22-䵀-swaX",
           "status": "approved",
           "reading": "swaX",
-          "english": "coarse wheat meal",
-          "source_gloss_chinese": "小麥屑之覈",
+          "english": "wheat bran or fragments",
+          "source_gloss_chinese": "麥屑",
           "fanqie": "蘇果切",
           "source": {
             "work": "廣韻",
@@ -437,17 +444,31 @@
             "url": "https://ytenx.org/kyonh/sieux/1747/",
             "witness": "澤存堂本"
           }
+        },
+        {
+          "id": "19-22-䵀-swaH",
+          "status": "approved",
+          "reading": "swaH",
+          "english": "coarse flour",
+          "source_gloss_chinese": "麵不精也",
+          "fanqie": "蘇臥切",
+          "source": {
+            "work": "集韻",
+            "location": "卷八, 去聲, 過韻, 蘇臥切, NLC scan image 17",
+            "witness": "國家圖書館藏本",
+            "url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000234-86230_%E9%9B%86%E9%9F%BB_%E7%AC%AC8%E5%86%8A.pdf"
+          }
         }
       ]
     },
     {
       "character": "䐝",
       "in_tex": false,
-      "render_latex": "䐝\n{\\large{\\textsuperscript{carn·}s\\textoverset{a}{o}y}},\n\\textit{swaH};",
+      "render_latex": "䐝\n{\\large{\\textsuperscript{carn·}s\\textoverset{a}{o}y}},\n\\textit{swaX};\n\\textit{swaH};",
       "editorial_decision": {
         "id": "gsc-19-22-䐝",
         "status": "independently-verified-and-incorporated",
-        "justification": "The received 說文 graph combines 肉 with 𧴪. The 廣韻 attests 䐝 under 先臥切.",
+        "justification": "The received 說文 graph combines 肉 with 𧴪. The 廣韻 attests 䐝 under 先臥切. The 集韻 also records 䐝 under 損果切.",
         "sources": [
           {
             "work": "重修廣韻",
@@ -460,6 +481,12 @@
             "location": "肉部, 䐝",
             "url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0067-%E8%A8%B1%E6%85%8E-%E8%AA%AC%E6%96%87%E8%A7%A3%E5%AD%97-4-2.djvu/12",
             "witness": "大徐本, 四部叢刊影印"
+          },
+          {
+            "work": "集韻",
+            "location": "卷六, 上聲, 果韻, 損果切, NLC scan image 18",
+            "witness": "國家圖書館藏本",
+            "url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000234-86193_%E9%9B%86%E9%9F%BB_%E7%AC%AC6%E5%86%8A.pdf"
           }
         ],
         "canonical_integration": "incorporated",
@@ -475,8 +502,9 @@
       "transliteration_latex": "{\\large{\\textsuperscript{carn·}s\\textoverset{a}{o}y}},",
       "mc_resolution": {
         "status": "independently-verified",
-        "authoritative_source": "廣韻",
+        "authoritative_source": "廣韻 and 集韻",
         "display_forms": [
+          "swaX",
           "swaH"
         ],
         "needs_investigation": false
@@ -494,6 +522,228 @@
             "location": "卷四, 去聲, 過韻, 先臥切",
             "url": "https://zh.wikisource.org/wiki/%E9%87%8D%E4%BF%AE%E5%BB%A3%E9%9F%BB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B74/4",
             "witness": "四庫全書本"
+          }
+        },
+        {
+          "id": "19-22-䐝-swaX",
+          "status": "approved",
+          "reading": "swaX",
+          "english": "a kind of fat (Duan’s reading of the Shuowen gloss)",
+          "source_gloss_chinese": "觷也",
+          "fanqie": "損果切",
+          "source": {
+            "work": "集韻",
+            "location": "卷六, 上聲, 果韻, 損果切, NLC scan image 18",
+            "witness": "國家圖書館藏本",
+            "url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000234-86193_%E9%9B%86%E9%9F%BB_%E7%AC%AC6%E5%86%8A.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𩹳",
+      "in_tex": false,
+      "render_latex": "𩹳\n{\\large{\\textsuperscript{pis·}s\\textoverset{a}{o}y}},\n\\textit{swaX};",
+      "editorial_decision": {
+        "id": "gsc-19-22-𩹳",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 魚 with 𧴪. The 廣韻 records it under 鎖 蘇果切.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+            "witness": "澤存堂本",
+            "url": "https://ytenx.org/kyonh/cio/3/40/"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the abstract value of 𧴪 and retain the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "pis",
+        "position": "prefix-dot",
+        "semantic_component": "魚",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{pis·}s\\textoverset{a}{o}y}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "swaX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "19-22-𩹳-swaX",
+          "status": "approved",
+          "reading": "swaX",
+          "english": "fish name",
+          "source_gloss_chinese": "魚名",
+          "fanqie": "蘇果切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+            "witness": "澤存堂本",
+            "url": "https://ytenx.org/kyonh/cio/3/40/"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𥔭",
+      "in_tex": false,
+      "render_latex": "𥔭\n{\\large{\\textsuperscript{lap·}s\\textoverset{a}{o}y}},\n\\textit{swaX};",
+      "editorial_decision": {
+        "id": "gsc-19-22-𥔭",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 石 with 𧴪. The 廣韻 records it under 鎖 蘇果切.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+            "witness": "澤存堂本",
+            "url": "https://ytenx.org/kyonh/cio/3/40/"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the abstract value of 𧴪 and retain the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "lap",
+        "position": "prefix-dot",
+        "semantic_component": "石",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{lap·}s\\textoverset{a}{o}y}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "swaX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "19-22-𥔭-swaX",
+          "status": "approved",
+          "reading": "swaX",
+          "english": "small stone",
+          "source_gloss_chinese": "小石",
+          "fanqie": "蘇果切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+            "witness": "澤存堂本",
+            "url": "https://ytenx.org/kyonh/cio/3/40/"
+          }
+        }
+      ]
+    },
+    {
+      "character": "䣔",
+      "in_tex": false,
+      "render_latex": "䣔\n{\\large{s\\textoverset{a}{o}y\\textsuperscript{·urb}}},\n\\textit{swaX};",
+      "editorial_decision": {
+        "id": "gsc-19-22-䣔",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 邑 with 𧴪. The 廣韻 records it under 鎖 蘇果切.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+            "witness": "澤存堂本",
+            "url": "https://ytenx.org/kyonh/cio/3/40/"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the abstract value of 𧴪 and retain the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "urb",
+        "position": "suffix-dot",
+        "semantic_component": "邑",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{s\\textoverset{a}{o}y\\textsuperscript{·urb}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "swaX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "19-22-䣔-swaX",
+          "status": "approved",
+          "reading": "swaX",
+          "english": "name of a pavilion or station in Henan",
+          "source_gloss_chinese": "亭名在河南",
+          "fanqie": "蘇果切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+            "witness": "澤存堂本",
+            "url": "https://ytenx.org/kyonh/cio/3/40/"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𢱡",
+      "in_tex": false,
+      "render_latex": "𢱡\n{\\large{\\textsuperscript{man·}s\\textoverset{a}{o}y}},\n\\textit{swaX};",
+      "editorial_decision": {
+        "id": "gsc-19-22-𢱡",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 扌 with 𧴪. The 廣韻 records it under 鎖 蘇果切.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+            "witness": "澤存堂本",
+            "url": "https://ytenx.org/kyonh/cio/3/40/"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Use the abstract value of 𧴪 and retain the position of the semantic component.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "man",
+        "position": "prefix-dot",
+        "semantic_component": "扌",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{man·}s\\textoverset{a}{o}y}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "swaX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "19-22-𢱡-swaX",
+          "status": "approved",
+          "reading": "swaX",
+          "english": "to move",
+          "source_gloss_chinese": "動也",
+          "fanqie": "蘇果切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+            "witness": "澤存堂本",
+            "url": "https://ytenx.org/kyonh/cio/3/40/"
           }
         }
       ]
@@ -825,7 +1075,7 @@
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The \\textit{Guangyun} groups 𧴪, 瑣, 鎖, 溑 and 䵀 under 蘇果切. The \\textit{Shuowen} analyzes 𧴪 with 貝 and 小 and identifies 𧴪 as the phonetic of 瑣. The 大徐新附 gives the same phonetic for 鎖, which the \\textit{Guangyun} also records as 鏁. The inherited 瑣 reading \\textit{swaeX} and \\textit{swaX} both cite the same 廣韻 location in Mand2MC. The rhyme-book witness directly supports \\textit{swaX}. The departure-tone 䐝 at 先臥切 shares the phonetic. The 大徐本 \\textit{Shuowen} gives 穌果切 and reads 觷也 in the gloss. 段玉裁 restores 䑁 from the glosses of the \\textit{Yupian} and the \\textit{Guangyun}.",
+    "text": "The \\textit{Guangyun} groups 𧴪, 瑣, 鎖, 溑 and 䵀 under 蘇果切. The \\textit{Shuowen} analyzes 𧴪 with 貝 and 小 and identifies 𧴪 as the phonetic of 瑣. The 大徐新附 gives the same phonetic for 鎖, which the \\textit{Guangyun} also records as 鏁. The inherited 瑣 reading \\textit{swaeX} and \\textit{swaX} both cite the same 廣韻 location in Mand2MC. The rhyme-book witness directly supports \\textit{swaX}. The same small rhyme records 𩹳, 𥔭, 䣔 and 𢱡 with 𧴪. The co-rhyming 䈗 has 俊 beneath 竹. The \\textit{Jiyun} groups 𩹳 with 䲃 at 損果切. The \\textit{Guangyun} also attests 䲃 at 子晧切, under 巢 (16-32). For 䐝, the \\textit{Guangyun} gives 先臥切 and the \\textit{Jiyun} also records 損果切, quoting the received \\textit{Shuowen} gloss 觷也. 段玉裁 restores 䑁 from the glosses of the \\textit{Yupian} and the \\textit{Guangyun}. The \\textit{Jiyun} also gives 䵀 at 蘇臥切, glossed ‘coarse flour’, alongside its rising-tone reading for wheat bran or fragments.",
     "sources": [
       {
         "work": "廣韻",
@@ -865,6 +1115,24 @@
         "work": "說文解字注",
         "location": "肉部, 䐝",
         "url": "https://ctext.org/wiki.pl?chapter=83887&if=en"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷三, 上聲, 果韻, 鎖小韻, 葉四十",
+        "witness": "澤存堂本",
+        "url": "https://ytenx.org/kyonh/cio/3/40/"
+      },
+      {
+        "work": "集韻",
+        "location": "卷六, 上聲, 果韻, 損果切, NLC scan image 18",
+        "witness": "國家圖書館藏本",
+        "url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000234-86193_%E9%9B%86%E9%9F%BB_%E7%AC%AC6%E5%86%8A.pdf"
+      },
+      {
+        "work": "集韻",
+        "location": "卷八, 去聲, 過韻, 蘇臥切, NLC scan image 17",
+        "witness": "國家圖書館藏本",
+        "url": "https://commons.wikimedia.org/wiki/File:NLC892-412004000234-86230_%E9%9B%86%E9%9F%BB_%E7%AC%AC8%E5%86%8A.pdf"
       }
     ]
   }

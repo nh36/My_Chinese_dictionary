@@ -73,14 +73,23 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for graph, label, reading, gloss in (
             ('鎖', 'met', 'swaX', 'iron lock or chain'),
             ('溑', 'aq', 'swaX', 'river name'),
-            ('䵀', 'trit', 'swaX', 'coarse wheat meal'),
-            ('䐝', 'carn', 'swaH', 'thick fat'),
+            ('䵀', 'trit', 'swaX', 'wheat bran or fragments'),
+            ('䐝', 'carn', 'swaX', 'a kind of fat (Duan’s reading of the Shuowen gloss)'),
+            ('𩹳', 'pis', 'swaX', 'fish name'),
+            ('𥔭', 'lap', 'swaX', 'small stone'),
+            ('𢱡', 'man', 'swaX', 'to move'),
         ):
             self.assertRegex(
                 additions,
                 rf'\n{graph}[^\n]*\n[^\n]*{label}·[^\n]*\n'
-                rf"\\textit\{{{reading}\}} ‘{gloss}’",
+                rf"\\textit\{{{reading}\}} ‘{re.escape(gloss)}’",
             )
+        bran = additions.split('\n䵀\n', 1)[1].split('\n䐝\n', 1)[0]
+        self.assertIn(r"\textit{swaH} ‘coarse flour’", bran)
+        fat = additions.split('\n䐝\n', 1)[1].split('\n𩹳\n', 1)[0]
+        self.assertIn(r"\textit{swaH} ‘thick fat’", fat)
+        self.assertRegex(additions, r"\n䣔\n[^\n]*·urb[^\n]*\n\\textit\{swaX\} ‘name of a pavilion")
+        self.assertNotIn('\n䈗\n', additions)
         for series, head, member in [('16-08', '号', '鴞'), ('16-27', '擾', '獶')]:
             unrelated = self.entry(series)
             self.assertIn(head, unrelated)
