@@ -9,9 +9,10 @@ refresh. Experiments should be performed in a separate worktree.
 The December 2026 preservation repair restores the omitted source blocks,
 including the 01-34 block containing 鴉. The ordinary build reads the explicit
 `data/entries/integrated_series_manifest.json` list and ignores unlisted JSON
-files. Its current authoritative inputs therefore include the checked-in
-integrated snapshots as well as `main.tex` and the other inputs named by
-`scripts/build_book.py`. Run `python3 scripts/build_book.py` to generate the
+files. The ordinary build reconstructs active entries from `main.tex`, the
+historical pilot and `data/entries/canonical_curation/`. The explicit
+`post_snapshot_records` list marks later additions to the document plan for
+tools that read the older integrated snapshots. Run `python3 scripts/build_book.py` to generate the
 canonical TeX and PDF, followed by `python3 scripts/audit_source_preservation.py`.
 The renderer also writes `build/book.manifest.json`; it preserves rendered
 LaTeX and source-block references but does not yet provide a fully parsed

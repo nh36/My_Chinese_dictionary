@@ -245,12 +245,19 @@ class NumberPhoneticTranscriptionsTests(unittest.TestCase):
         )
 
     def test_source_document_plan_matches_active_render_modes(self) -> None:
-        plan = number_phonetic_transcriptions.build_source_document_plan(
-            ROOT / "data/entries/integrated_series_manifest.json",
-            ROOT / "data/current_tex_entries.json",
-            ROOT / "key references/My_Chinese_dictionary/main.tex",
-            ROOT / "data/entries/curation",
-        )
+        manifest = json.loads((ROOT / "data/entries/integrated_series_manifest.json").read_text())
+        later = set(manifest.pop("post_snapshot_records", ()))
+        for field in ("records", "curated_records"):
+            manifest[field] = [entry_id for entry_id in manifest[field] if entry_id not in later]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "snapshot-plan.json"
+            path.write_text(json.dumps(manifest), encoding="utf-8")
+            plan = number_phonetic_transcriptions.build_source_document_plan(
+                path,
+                ROOT / "data/current_tex_entries.json",
+                ROOT / "key references/My_Chinese_dictionary/main.tex",
+                ROOT / "data/entries/curation",
+            )
         integrated = number_phonetic_transcriptions.load_integrated_records(ROOT / "data/entries/integrated_series")
         self.assertEqual([(r["id"], r["render_mode"]) for r in plan],
                          [(r["id"], r["render_mode"]) for r in integrated])

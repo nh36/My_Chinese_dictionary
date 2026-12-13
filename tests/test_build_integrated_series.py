@@ -138,7 +138,8 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             root = Path(tmp)
             directory = root / "integrated_series"
             directory.mkdir()
-            (root / "integrated_series_manifest.json").write_text(json.dumps({"records": ["01-01"]}))
+            manifest = {"records": ["01-01", "01-03"], "post_snapshot_records": ["01-03"]}
+            (root / "integrated_series_manifest.json").write_text(json.dumps(manifest))
             for ident in ("01-01", "01-02"):
                 (directory / f"{ident}.json").write_text(json.dumps({"id": ident}))
             self.assertEqual([r["id"] for r in build_book.load_integrated_records(directory)], ["01-01"])

@@ -674,6 +674,28 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         servant = tong.split('僮\t%tong2', 1)[1].split('瞳\t%tong1', 1)[0]
         self.assertIn(r'\textit{ṭhiəwṅH} ‘walk unsteadily, in 躘僮’;', servant)
 
+    def test_ji_cluster_keeps_graphs_readings_and_components(self):
+        body = self.entry('29-05').split(r'\par The', 1)[0]
+        self.assertIn('\n'.join((
+            r'\paragraph{\textoversetlarge{29-05}{\huge{季}}}',
+            r'{\large{kuit}},',
+            r"\textit{kiwiyH} ‘youngest; surname’;",
+        )), body)
+        for graph, marker, component, reading, gloss in (
+            ('悸', '\t', 'cor', 'giwiyH', 'heart palpitates'),
+            ('痵', '\n', 'infirm', 'giwiyH', 'panic during illness; disordered vital breath'),
+            ('㳵', '\n', 'aq', 'kiwiyH', 'name of a river'),
+            ('㻑', '\n', 'gem', 'kiwiyH', 'a kind of jade'),
+        ):
+            with self.subTest(graph=graph):
+                entry = body.split(f'\n{graph}{marker}', 1)[1]
+                if marker == '\t':
+                    entry = entry.split('\n', 1)[1]
+                self.assertTrue(entry.startswith('\n'.join((
+                    rf'{{\large{{\textsuperscript{{{component}·}}kuit}}}},',
+                    rf'\textit{{{reading}}} ‘{gloss}’;',
+                ))))
+
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:
             dest = Path(name)

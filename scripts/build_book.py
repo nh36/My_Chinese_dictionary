@@ -117,10 +117,14 @@ def load_integrated_records(path: Path) -> list[dict[str, Any]]:
     records: list[dict[str, Any]] = []
     manifest_path = path.parent / "integrated_series_manifest.json"
     if path.name == "integrated_series" and manifest_path.exists():
-        names = json.loads(manifest_path.read_text(encoding="utf-8"))["records"]
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        names = manifest["records"]
         if len(names) != len(set(names)) or any(not re.fullmatch(r"\d{2}-\d{2}", name) for name in names):
             raise ValueError(f"Invalid integrated series manifest: {manifest_path}")
-        paths = [path / f"{name}.json" for name in names]
+        later = set(manifest.get("post_snapshot_records", ()))
+        if not later <= set(names):
+            raise ValueError(f"Post-snapshot records outside document plan: {manifest_path}")
+        paths = [path / f"{name}.json" for name in names if name not in later]
     else:
         paths = sorted(path.glob("*.json"))
     for record_path in paths:

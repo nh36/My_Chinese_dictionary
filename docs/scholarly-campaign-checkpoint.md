@@ -1,15 +1,14 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 925 are in the
-canonical document plan and 380 need a review of their disposition.
+It covers 1,305 historical series identifiers. Of those, 926 are in the
+canonical document plan and 379 need a review of their disposition.
 Of the inactive identifiers, 324 have a historical generated record and
-56 have none. The three previously flagged as cross-reference-only have
+55 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
-These are observations about the printed source. All three identifiers
-are inactive in the canonical plan. The dictionary uses Schuessler's
+01-08 and 35-01 remain inactive. The dictionary uses Schuessler's
 numbering to identify series and uses the best available evidence to
 determine their structure, including nesting historically related
 subordinate phonetics. Two historical generated editions duplicated the
@@ -21,8 +20,6 @@ have readings in both groups. The archived placement of these six
 under 盍 is unsupported as a group. Their canonical placement remains
 open pending comparison of the early forms and the disputed transcriptions
 of the Shanghai Museum bamboo 周易.
-For 29-05, check the note
-in 26-10 and compare the early analyses of 季.
 The 126 hand-authored blocks have a separate technical preservation audit.
 
 The ledger tracks retrospective review, series reconciliation, historical
@@ -164,11 +161,13 @@ decisions separately as their inventories are verified.
   independent evidence from the 漢書 annotations and the 左傳 collation.
   Added 䆹 under 童 with its level and rising readings. Continue with
   the remaining members beneath 董 and 蕫 after the 季 investigation.
-- **29-05 季.** Compare the early use of 季 as a phonetic with competing
-  analyses of the formative components of 季 itself. Check any placement
-  against the live 禾, 委, 惠 and 隹 entries and the rhyme comparison
-  with 26-10. Preserve the distinction between graphic descent and the
-  Late Han rhyme comparison.
+- **29-05 季.** Added the attested cluster 季, 悸, 痵, 㳵 and 㻑.
+  Commentary distinguishes later variants, the early phonetic compound
+  in 郭店《性自命出》, the received analysis by 稚, and the proposed 禾
+  phonetic. The abstract value and broader placement are provisional.
+  Verify the published analysis of the upper component of 季 by 鄔可晶
+  and compare the early forms of 禾, 季 and 穗 before changing the hierarchy.
+  The comparison with 26-10 in Schuessler concerns the Late Han medial.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing

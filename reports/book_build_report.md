@@ -13,8 +13,8 @@
 - Introduction present: yes
 - Semantic component section present: yes (count: 1)
 - Dictionary section present: yes (count: 1)
-- Number of integrated entries rendered: 925
-- Paragraph entry IDs in canonical TeX: 930
+- Number of integrated entries rendered: 926
+- Paragraph entry IDs in canonical TeX: 931
 - Section 01 order (01-01, 01-02, 01-03, 01-04, 01-05, 01-06, 01-07, 01-09): in-order
 - Section 01 missing IDs from canonical TeX: none
 - Bibliography command/section present: yes

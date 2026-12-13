@@ -2,8 +2,8 @@
 
 - Canonical TeX: `build/book.tex`
 - Canonical PDF: `build/book.pdf`
-- TeX entry IDs: 923
-- PDF-extracted entry IDs: 927
+- TeX entry IDs: 924
+- PDF-extracted entry IDs: 929
 - PDF order matches TeX visible subsequence: True
 
 ## Front matter and section framing checks
