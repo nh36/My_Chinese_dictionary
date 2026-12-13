@@ -156,9 +156,12 @@ decisions separately as their inventories are verified.
   attested graphic variants for swelling of the feet, difficulty walking
   and silk thread. Added 䱰, 㡖 and 隀 under 重, and 𧝎, 䚒, 䃥
   and 䭚 under 童. Added 常容切 for 褈. The commentary distinguishes
-  the 童 and 重 robe spellings and the 㡖 and 幢 witnesses. Next check
-  𦔛, 𩪘, 𩩝, 蹱, 徸, 𨙦 and 𥍽 against the rhyme books and the
-  historical inventories.
+  the 童 and 重 robe spellings and the 㡖 and 幢 witnesses. Added 𥍽 under 重 and 𩪘, 𦔛, 蹱, 徸
+  and 𨝯 under 童, with nine reading-specific glosses. The commentary
+  compares alternative spellings for a short spear, the coccyx and the
+  gait described by 躘蹱. The received forms of 𨙦, 𣃘 and 𨤩 point
+  outside both branches. Continue the reading comparison for 𧘂 and 衝
+  and check members with subordinate phonetics such as 董 and 蕫.
 - **29-05 季.** Compare the early use of 季 as a phonetic with competing
   analyses of the formative components of 季 itself. Check any placement
   against the live 禾, 委, 惠 and 隹 entries and the rhyme comparison

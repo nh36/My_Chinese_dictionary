@@ -608,6 +608,9 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                 ('ḍiəwṅX', 'a covering, identified as 𢄐'),
             )),
             (direct, '隀', r'\textsuperscript{tum·}toṅ', (('ḍiəwṅ', 'a place name'),)),
+            (direct, '𥍽', r'\textsuperscript{iacul·}toṅ', (
+                ('chiəwṅ', 'short spear'),
+            )),
             (direct, '褈', r'\textsuperscript{vest·}toṅ', (
                 ('ḍiəwṅ', 'double; layered'), ('chiəwṅ', 'garment, in 褈褣'),
                 ('ḍiəwṅH', 'silk thread'), ('jiəwṅ', 'a loose robe, in 褈褣'),
@@ -626,6 +629,24 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             (tong, '燑', r'\textsuperscript{ign·}toṅ', (('duwṅ', 'burn'),)),
             (tong, '䝑', r'\textsuperscript{porc·}toṅ', (
                 ('ṭhiəwṅ', 'underground earth spirit resembling a piglet'),
+            )),
+            (tong, '𩪘', r'\textsuperscript{oss·}toṅ', (
+                ('ḍaewṅ', 'coccyx, in 𩪘𩩝'),
+            )),
+            (tong, '𦔛', r'\textsuperscript{aratr·}toṅ', (
+                ('ḍaewṅ', 'put seed into the ground'),
+            )),
+            (tong, '蹱', r'\textsuperscript{ped·}toṅ', (
+                ('ciəwṅ', 'walk without making headway; walk like a small child, in 躘蹱'),
+                ('ṭhiəwṅ', 'walk like a small child, in 躘蹱'),
+                ('ṭhiəwṅH', 'walk unsteadily; be unable to walk, in 躘蹱'),
+            )),
+            (tong, '徸', r'\textsuperscript{amb·}toṅ', (
+                ('ciəwṅ', 'walk without making headway; walk like a small child, in 躘徸'),
+                ('chiəwṅ', 'manner of walking'),
+            )),
+            (tong, '𨝯', r'toṅ\textsuperscript{·urb}', (
+                ('duwṅ', 'a place name; a surname'),
             )),
             (tong, '𧝎', r'\textsuperscript{vest·}toṅ', (
                 ('chiəwṅ', 'a loose robe, in 𧝎褣'), ('jiəwṅ', 'a loose robe, in 𧝎褣'),
