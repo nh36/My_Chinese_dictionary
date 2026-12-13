@@ -184,6 +184,8 @@ decisions separately as their inventories are verified.
   Verify the published analysis of the upper component of 季 by 鄔可晶
   and compare the early forms of 禾, 季 and 穗 before changing the hierarchy.
   The comparison with 26-10 in Schuessler concerns the Late Han medial.
+  Added 鯚 under 季 with a fish gloss and recorded its later fanqie in
+  the commentary. An attested Middle Chinese reading remains unverified.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing

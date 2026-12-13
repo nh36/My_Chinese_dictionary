@@ -733,7 +733,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                 self.assertEqual(body.count(expected), 1)
 
     def test_ji_cluster_keeps_graphs_readings_and_components(self):
-        body = self.entry('29-05').split(r'\par The', 1)[0]
+        body, commentary = self.entry('29-05').split(r'\par The', 1)
         self.assertIn('\n'.join((
             r'\paragraph{\textoversetlarge{29-05}{\huge{季}}}',
             r'{\large{kuit}},',
@@ -753,6 +753,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                     rf'{{\large{{\textsuperscript{{{component}·}}kuit}}}},',
                     rf'\textit{{{reading}}} ‘{gloss}’;',
                 ))))
+        self.assertTrue(body.endswith('\n'.join((
+            '', '鯚', r'{\large{\textsuperscript{pis·}kuit}} ‘a kind of fish’;', '',
+        ))))
+        self.assertIn('吉器切', commentary)
+        self.assertIn('古器切', commentary)
 
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:
