@@ -603,9 +603,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             (direct, '瘇', r'\textsuperscript{infirm·}toṅ', (
                 ('jiəwṅX', 'swelling of the feet'),
             )),
+            (direct, '䱰', r'\textsuperscript{pis·}toṅ', (('ḍiəwṅX', 'a kind of fish'),)),
+            (direct, '㡖', r'\textsuperscript{lint·}toṅ', (
+                ('ḍiəwṅX', 'a covering, identified as 𢄐'),
+            )),
+            (direct, '隀', r'\textsuperscript{tum·}toṅ', (('ḍiəwṅ', 'a place name'),)),
             (direct, '褈', r'\textsuperscript{vest·}toṅ', (
                 ('ḍiəwṅ', 'double; layered'), ('chiəwṅ', 'garment, in 褈褣'),
-                ('ḍiəwṅH', 'silk thread'),
+                ('ḍiəwṅH', 'silk thread'), ('jiəwṅ', 'a loose robe, in 褈褣'),
             )),
             (tong, '㼿', r'toṅ\textsuperscript{·teg}', (
                 ('duwṅ', 'well-lining brick; well lining'), ('ciəwṅH', 'a kind of earthen jar'),
@@ -622,6 +627,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             (tong, '䝑', r'\textsuperscript{porc·}toṅ', (
                 ('ṭhiəwṅ', 'underground earth spirit resembling a piglet'),
             )),
+            (tong, '𧝎', r'\textsuperscript{vest·}toṅ', (
+                ('chiəwṅ', 'a loose robe, in 𧝎褣'), ('jiəwṅ', 'a loose robe, in 𧝎褣'),
+                ('ḍiəwṅ', 'increase; thick'), ('ḍaewṅ', 'a garment'),
+            )),
+            (tong, '䚒', r'toṅ\textsuperscript{·vid}', (('ḍaewṅ', 'see indistinctly'),)),
+            (tong, '䃥', r'\textsuperscript{lap·}toṅ', (('ḍaewṅ', 'appearance of stone'),)),
+            (tong, '䭚', r'\textsuperscript{ed·}toṅ', (('ḍaewṅ', 'eat without restraint'),)),
         ):
             expected = '\n'.join((
                 graph, rf'{{\large{{{transliteration}}}}},',

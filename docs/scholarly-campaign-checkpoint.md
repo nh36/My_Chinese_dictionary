@@ -154,8 +154,11 @@ decisions separately as their inventories are verified.
   under 童, with sixteen readings from 鍾, 腫 and 用. Added the 集韻
   departing readings of 褈 and 僮. The commentary distinguishes the
   attested graphic variants for swelling of the feet, difficulty walking
-  and silk thread. Next check the independent 玉篇 attestation of 䱰
-  and the remaining historical candidates 㡖, 隀 and 𧝎.
+  and silk thread. Added 䱰, 㡖 and 隀 under 重, and 𧝎, 䚒, 䃥
+  and 䭚 under 童. Added 常容切 for 褈. The commentary distinguishes
+  the 童 and 重 robe spellings and the 㡖 and 幢 witnesses. Next check
+  𦔛, 𩪘, 𩩝, 蹱, 徸, 𨙦 and 𥍽 against the rhyme books and the
+  historical inventories.
 - **29-05 季.** Compare the early use of 季 as a phonetic with competing
   analyses of the formative components of 季 itself. Check any placement
   against the live 禾, 委, 惠 and 隹 entries and the rhyme comparison
