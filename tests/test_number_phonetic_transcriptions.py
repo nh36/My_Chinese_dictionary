@@ -249,6 +249,12 @@ class NumberPhoneticTranscriptionsTests(unittest.TestCase):
         later = set(manifest.pop("post_snapshot_records", ()))
         for field in ("records", "curated_records"):
             manifest[field] = [entry_id for entry_id in manifest[field] if entry_id not in later]
+        # A series may have gained its first curation since the historical snapshot.
+        legacy_curation = ROOT / "data/entries/curation"
+        manifest["curated_records"] = [
+            entry_id for entry_id in manifest["curated_records"]
+            if (legacy_curation / f"{entry_id}.json").exists()
+        ]
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "snapshot-plan.json"
             path.write_text(json.dumps(manifest), encoding="utf-8")
@@ -256,7 +262,7 @@ class NumberPhoneticTranscriptionsTests(unittest.TestCase):
                 path,
                 ROOT / "data/current_tex_entries.json",
                 ROOT / "key references/My_Chinese_dictionary/main.tex",
-                ROOT / "data/entries/curation",
+                legacy_curation,
             )
         integrated = number_phonetic_transcriptions.load_integrated_records(ROOT / "data/entries/integrated_series")
         self.assertEqual([(r["id"], r["render_mode"]) for r in plan],

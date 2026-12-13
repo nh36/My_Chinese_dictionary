@@ -54,6 +54,14 @@ decisions separately as their inventories are verified.
   tracing inherited 瑣 `swaeX` and compare the received forms and
   witnesses of 䯯 and 葰. The five false 𧴪 placements in 16-08 and
   16-27 were removed in the preceding batch.
+- **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
+  for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
+  inherited graphs. The received form of 䓾 and its 廣韻 rhyme group
+  support nesting it under 娑. 魦 has abbreviated 沙 as phonetic in the
+  說文, and the two 廣韻 entries for 魦 have distinct glosses. 陸德明
+  supplies the inherited 麻 reading of 莎 in 莎雞. Review the remaining
+  麻 compounds and the two readings of 髿, and compare the witnesses
+  for 莏 before assigning a phonetic parent.
 
 - **35-21 劫 and 35-01 去.** Corrected the Middle Chinese forms for
   匣 and 曉 in the 盍 branch and the 泰 reading of 磕. Added two readings

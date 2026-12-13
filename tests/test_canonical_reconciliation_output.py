@@ -62,6 +62,24 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{śie} ‘clear liquid of gruel’", readings)
         self.assertIn(r"\textit{da} ‘become flushed from drinking’", readings)
 
+    def test_sha_readings_and_nested_suo(self):
+        body = self.entry('18-15')
+        inherited, additions = body.split('% Proposed additions', 1)
+        sha, shark, suo, sedge = re.split(r'\n(?:鯊|娑|莎)[^\n]*\n', inherited)
+        self.assertIn(r"\textit{ṣaeH} ‘to cry hoarsely (of a bird)’", sha)
+        self.assertIn(r"\textit{ṣae} ‘a small fish called 吹鯊’", shark)
+        self.assertIn(r"\textit{saX} ‘in 馺娑, the name of a palace hall’", suo)
+        self.assertIn(r"\textit{ṣae} ‘in 莎雞, a kind of katydid’", sedge)
+        self.assertIn(r"\textit{swa} ‘a sedge; also a palm-like tree yielding flour’", sedge)
+        direct, nested = additions.split(r'\begin{itemize}', 1)
+        self.assertRegex(
+            direct,
+            r"\n魦\n[^\n]*pis:[^\n]*\n\\textit\{ṣae\}[^\n]*\\textit\{swa\} ‘a kind of fish’",
+        )
+        self.assertNotIn('\n䓾\n', direct)
+        self.assertIn(r'\item {\Large{娑}}' + '\n䓾\n', nested)
+        self.assertRegex(nested, r"\n䓾\n[^\n]*herb·[^\n]*:fem[^\n]*\n\\textit\{sa\} ‘in 䓾蔢")
+
     def test_suo_branch_and_its_attested_readings(self):
         body = self.entry('19-22')
         inherited, additions = body.split('% Proposed additions', 1)
