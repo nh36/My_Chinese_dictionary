@@ -229,7 +229,464 @@
   "candidate_source_tokens": [
     "46"
   ],
-  "proposed_additions": [],
+  "proposed_additions": [
+    {
+      "character": "㪥",
+      "in_tex": false,
+      "render_latex": "㪥\n{\\large{tsa₅{\\textsuperscript{·fer}}}},\n\\textit{tṣae};",
+      "editorial_decision": {
+        "id": "gsc-01-57-㪥",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 攴 with 虘. The 澤存堂 Guangyun attests the readings specified below.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "location": "卷二, 下平聲, 麻韻, 樝小韻, fol. 22",
+            "fanqie": "側加切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "虘 is an inherited subordinate phonetic of 且 in 01-57.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "fer",
+        "position": "suffix-dot",
+        "semantic_component": "攴",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{tsa₅{\\textsuperscript{·fer}}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "澤存堂本 廣韻",
+        "display_forms": [
+          "tṣae"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "parent_display_line": "{\\Large{虘}}\t%cuo2",
+        "parent_rhs_snippet": "{\\large{tsa₅}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Guangyun",
+        "phonetic_hint": "虘"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-㪥-tṣae",
+          "status": "approved",
+          "reading": "tṣae",
+          "english": "press with the fingers",
+          "source_gloss_chinese": "以指按也",
+          "fanqie": "側加切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg"
+          },
+          "editorial_note": "卷二, 下平聲, 麻韻, 樝小韻, fol. 22"
+        }
+      ]
+    },
+    {
+      "character": "䶥",
+      "in_tex": false,
+      "render_latex": "䶥\n{\\large{\\textsuperscript{dent·}tsa₅}},\n\\textit{tṣae};\n\\textit{dẓae};",
+      "editorial_decision": {
+        "id": "gsc-01-57-䶥",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 齒 with 虘. The 澤存堂 Guangyun attests the readings specified below.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "location": "卷二, 下平聲, 麻韻, 樝小韻, fol. 22",
+            "fanqie": "側加切"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "location": "卷二, 下平聲, 麻韻, 楂小韻, fol. 22",
+            "fanqie": "鉏加切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "虘 is an inherited subordinate phonetic of 且 in 01-57.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "dent",
+        "position": "prefix-dot",
+        "semantic_component": "齒",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{dent·}tsa₅}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "澤存堂本 廣韻",
+        "display_forms": [
+          "tṣae",
+          "dẓae"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "parent_display_line": "{\\Large{虘}}\t%cuo2",
+        "parent_rhs_snippet": "{\\large{tsa₅}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Guangyun",
+        "phonetic_hint": "虘"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-䶥-tṣae",
+          "status": "approved",
+          "reading": "tṣae",
+          "english": "uneven teeth, in 䶥齖",
+          "source_gloss_chinese": "䶥齖",
+          "fanqie": "側加切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg"
+          },
+          "editorial_note": "卷二, 下平聲, 麻韻, 樝小韻, fol. 22"
+        },
+        {
+          "id": "01-57-䶥-dẓae",
+          "status": "approved",
+          "reading": "dẓae",
+          "english": "uneven teeth, in 䶥齖",
+          "source_gloss_chinese": "䶥齖又音樝",
+          "fanqie": "鉏加切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg"
+          },
+          "editorial_note": "卷二, 下平聲, 麻韻, 楂小韻, fol. 22"
+        }
+      ]
+    },
+    {
+      "character": "皻",
+      "in_tex": false,
+      "render_latex": "皻\n{\\large{tsa₅{\\textsuperscript{·pell}}}},\n\\textit{tṣae};",
+      "editorial_decision": {
+        "id": "gsc-01-57-皻",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 皮 with 虘. The 澤存堂 Guangyun attests the readings specified below.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "location": "卷二, 下平聲, 麻韻, 樝小韻, fol. 22",
+            "fanqie": "側加切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "虘 is an inherited subordinate phonetic of 且 in 01-57.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "pell",
+        "position": "suffix-dot",
+        "semantic_component": "皮",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{tsa₅{\\textsuperscript{·pell}}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "澤存堂本 廣韻",
+        "display_forms": [
+          "tṣae"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "parent_display_line": "{\\Large{虘}}\t%cuo2",
+        "parent_rhs_snippet": "{\\large{tsa₅}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Guangyun",
+        "phonetic_hint": "虘"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-皻-tṣae",
+          "status": "approved",
+          "reading": "tṣae",
+          "english": "pustules on the nose",
+          "source_gloss_chinese": "皰鼻",
+          "fanqie": "側加切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg"
+          },
+          "editorial_note": "卷二, 下平聲, 麻韻, 樝小韻, fol. 22"
+        }
+      ]
+    },
+    {
+      "character": "𤹡",
+      "in_tex": false,
+      "render_latex": "𤹡\n{\\large{\\textsuperscript{infirm·}tsa₅}},\n\\textit{tṣae};",
+      "editorial_decision": {
+        "id": "gsc-01-57-𤹡",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 疒 with 虘. The 澤存堂 Guangyun attests the readings specified below.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "location": "卷二, 下平聲, 麻韻, 樝小韻, fol. 22",
+            "fanqie": "側加切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "虘 is an inherited subordinate phonetic of 且 in 01-57.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "infirm",
+        "position": "prefix-dot",
+        "semantic_component": "疒",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{infirm·}tsa₅}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "澤存堂本 廣韻",
+        "display_forms": [
+          "tṣae"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "parent_display_line": "{\\Large{虘}}\t%cuo2",
+        "parent_rhs_snippet": "{\\large{tsa₅}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Guangyun",
+        "phonetic_hint": "虘"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-𤹡-tṣae",
+          "status": "approved",
+          "reading": "tṣae",
+          "english": "scab over a sore",
+          "source_gloss_chinese": "瘡痂甲也",
+          "fanqie": "側加切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg"
+          },
+          "editorial_note": "卷二, 下平聲, 麻韻, 樝小韻, fol. 22"
+        }
+      ]
+    },
+    {
+      "character": "𥡧",
+      "in_tex": false,
+      "render_latex": "𥡧\n{\\large{\\textsuperscript{gran·}tsa₅}},\n\\textit{tṣae};",
+      "editorial_decision": {
+        "id": "gsc-01-57-𥡧",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 禾 with 虘. The 澤存堂 Guangyun attests the readings specified below.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "location": "卷二, 下平聲, 麻韻, 樝小韻, fol. 22",
+            "fanqie": "側加切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "虘 is an inherited subordinate phonetic of 且 in 01-57.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "gran",
+        "position": "prefix-dot",
+        "semantic_component": "禾",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{gran·}tsa₅}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "澤存堂本 廣韻",
+        "display_forms": [
+          "tṣae"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "parent_display_line": "{\\Large{虘}}\t%cuo2",
+        "parent_rhs_snippet": "{\\large{tsa₅}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Guangyun",
+        "phonetic_hint": "虘"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-𥡧-tṣae",
+          "status": "approved",
+          "reading": "tṣae",
+          "english": "a kind of rice, in 赤𥡧",
+          "source_gloss_chinese": "赤𥡧稻名",
+          "fanqie": "側加切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg"
+          },
+          "editorial_note": "卷二, 下平聲, 麻韻, 樝小韻, fol. 22"
+        }
+      ]
+    },
+    {
+      "character": "㢒",
+      "in_tex": false,
+      "render_latex": "㢒\n{\\large{\\textsuperscript{lax·}tsa₅}},\n\\textit{dẓae};",
+      "editorial_decision": {
+        "id": "gsc-01-57-㢒",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 广 with 虘. The 澤存堂 Guangyun attests the readings specified below.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "location": "卷二, 下平聲, 麻韻, 楂小韻, fol. 22",
+            "fanqie": "鉏加切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "虘 is an inherited subordinate phonetic of 且 in 01-57.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "lax",
+        "position": "prefix-dot",
+        "semantic_component": "广",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{lax·}tsa₅}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "澤存堂本 廣韻",
+        "display_forms": [
+          "dẓae"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "parent_display_line": "{\\Large{虘}}\t%cuo2",
+        "parent_rhs_snippet": "{\\large{tsa₅}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Guangyun",
+        "phonetic_hint": "虘"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-㢒-dẓae",
+          "status": "approved",
+          "reading": "dẓae",
+          "english": "dilapidated, as of a house",
+          "source_gloss_chinese": "壞也淮南子云㢒屋之下不可坐也",
+          "fanqie": "鉏加切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg"
+          },
+          "editorial_note": "卷二, 下平聲, 麻韻, 楂小韻, fol. 22"
+        }
+      ]
+    },
+    {
+      "character": "䣜",
+      "in_tex": false,
+      "render_latex": "䣜\n{\\large{tsa₅{\\textsuperscript{·urb}}}},\n\\textit{dza};",
+      "editorial_decision": {
+        "id": "gsc-01-57-䣜",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph combines 邑 with 虘. The 澤存堂 Guangyun attests the readings specified below.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p018.jpg",
+            "location": "卷二, 下平聲, 歌韻, 醝小韻, fol. 18",
+            "fanqie": "昨何切"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "虘 is an inherited subordinate phonetic of 且 in 01-57.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "urb",
+        "position": "suffix-dot",
+        "semantic_component": "邑",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "transliteration_latex": "{\\large{tsa₅{\\textsuperscript{·urb}}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "澤存堂本 廣韻",
+        "display_forms": [
+          "dza"
+        ],
+        "needs_investigation": false
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "parent_display_line": "{\\Large{虘}}\t%cuo2",
+        "parent_rhs_snippet": "{\\large{tsa₅}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Guangyun",
+        "phonetic_hint": "虘"
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-䣜-dza",
+          "status": "approved",
+          "reading": "dza",
+          "english": "a county in Qiao Commandery",
+          "source_gloss_chinese": "䣜縣名在譙郡或作鄼鄼本音賛",
+          "fanqie": "昨何切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p018.jpg"
+          },
+          "editorial_note": "卷二, 下平聲, 歌韻, 醝小韻, fol. 18"
+        }
+      ]
+    }
+  ],
   "all_candidates": [
     {
       "character": "且",
@@ -3644,5 +4101,104 @@
     "Use this file as the staging area for editorial decisions before any merge into main.tex."
   ],
   "series_root_candidates": [],
-  "resolved_series_root": null
+  "resolved_series_root": null,
+  "inherited_reading_decisions": [
+    {
+      "id": "01-57-虘-guangyun-ge-reading",
+      "status": "approved",
+      "source_block_id": "main.tex:01-57:1",
+      "character": "虘",
+      "before": "\\item {\\Large{虘}}\t%cuo2\n{\\large{{\\textsuperscript{tigr·}}tsa}}   = {\\large{tsa₅}},\n\\textit{dzu};\t%dzu\t0046k'",
+      "after": "\\item {\\Large{虘}}\t%cuo2\n{\\large{{\\textsuperscript{tigr·}}tsa}}   = {\\large{tsa₅}},\n\\textit{dzu};\t%dzu\t0046k'\n\\textit{dza} ‘fierce, of a tiger’;",
+      "readings": [
+        {
+          "reading": "dza",
+          "fanqie": "昨何切",
+          "english_gloss": "fierce, of a tiger",
+          "source_gloss": "虎不柔也又才都切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p018.jpg",
+            "location": "卷二, 下平聲, 歌韻, 醝小韻, fol. 18",
+            "fanqie": "昨何切"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-57-樝-guangyun-gloss",
+      "status": "approved",
+      "source_block_id": "main.tex:01-57:1",
+      "character": "樝",
+      "before": "樝\t%zha1\n\\textit{tṣae};\t%tsrae\t0046s'",
+      "after": "樝\t%zha1\n\\textit{tṣae} ‘a sour pear-like fruit’;\t%tsrae\t0046s'",
+      "readings": [
+        {
+          "reading": "tṣae",
+          "fanqie": "側加切",
+          "english_gloss": "a sour pear-like fruit",
+          "source_gloss": "似梨而酸或作柤",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+            "location": "卷二, 下平聲, 麻韻, 樝小韻, fol. 22",
+            "fanqie": "側加切"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received \\textit{Shuowen} identifies 虘 as the phonetic of 𪓐, 𠭯 and 䣜. It quotes 𪓐 in the line 衣裳楚楚 of the received \\textit{Shijing} (蜉蝣). The \\textit{Guangyun} gives that graph 創舉切 in 語 and places 䣜 together with 虘 at 昨何切 in 歌, glossing 䣜 as a county name. The entry for 虘 at 昨何切 also records the alternate fanqie 才都切. At 側加切 the \\textit{Guangyun} records the fruit name 樝 with the alternative spelling 柤, which uses 且 directly. It also gives 䶥 ‘uneven teeth’ under both 側加切 and 鉏加切, with the same compound 䶥齖 in both groups.",
+    "sources": [
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+        "location": "卷二, 下平聲, 麻韻, 樝小韻, fol. 22",
+        "fanqie": "側加切"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
+        "location": "卷二, 下平聲, 麻韻, 楂小韻, fol. 22",
+        "fanqie": "鉏加切"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p018.jpg",
+        "location": "卷二, 下平聲, 歌韻, 醝小韻, fol. 18",
+        "fanqie": "昨何切"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷三, 上聲, 語韻, 創舉切",
+        "url": "https://ytenx.org/kyonh/sieux/1339/"
+      },
+      {
+        "work": "說文解字",
+        "witness": "大徐本",
+        "location": "黹部 𪓐",
+        "url": "https://www.shidianguji.com/zh/book/NGJ89241199902015043488/chapter/1lvgy859196w4"
+      },
+      {
+        "work": "說文解字",
+        "witness": "大徐本",
+        "location": "又部 𠭯",
+        "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/searchShuowen.php?field=1%2C2%2C3%2C4%2C5%2C6%2C7&q=%F0%A0%AD%AF"
+      },
+      {
+        "work": "說文解字",
+        "witness": "大徐本",
+        "location": "邑部 䣜",
+        "url": "https://ctext.org/dictionary.pl?char=%E4%A3%9C&if=gb"
+      }
+    ]
+  }
 }

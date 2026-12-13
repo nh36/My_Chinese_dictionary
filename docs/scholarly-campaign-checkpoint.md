@@ -61,6 +61,13 @@ decisions separately as their inventories are verified.
   identifies its original source lines and independent rhyme-book witness.
   The 集韻 also groups 㼋 with 菇 under 攻乎切 for a kind of gourd.
   Continue checking the remaining 古 branches and their historical proposals.
+- **01-57 且.** Retained the handwritten 虘 branch, including the
+  image spellings of 𪓐 and 𠭯. The received 說文 identifies 虘 as the
+  phonetic of both. Added 㪥, 䶥, 皻, 𤹡, 𥡧, 㢒 and 䣜 beneath 虘
+  with eight reading-specific glosses from the 澤存堂本 廣韻. Restored
+  the 歌 reading of 虘 and glossed 樝. The commentary distinguishes
+  the direct 且 spelling 柤 from 樝 and records the two 麻 readings of
+  䶥. Check the additional 樝 and 楂 readings and their witness glosses.
 - **16-07 爻.** The previous batch added 淆 and the graphic variant 餚
   beneath 肴. The current batch adds 崤 there with both transmitted readings
   and glosses the carriage fitting 䡈. The commentary records the case for

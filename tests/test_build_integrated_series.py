@@ -59,10 +59,14 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         import audit_source_preservation
         result = audit_source_preservation.audit()
         self.assertEqual(len(result['records']), 126)
-        revised, = [r for r in result['records'] if r['disposition'] != 'raw_block_rendered']
-        self.assertEqual(revised['source_block_id'], 'main.tex:01-01:1')
-        self.assertEqual(revised['disposition'], 'raw_block_rendered_with_reading_decisions')
-        self.assertEqual(len(revised['inherited_reading_decision_ids']), 5)
+        revised = {
+            r['source_block_id']: len(r['inherited_reading_decision_ids'])
+            for r in result['records'] if r['disposition'] == 'raw_block_rendered_with_reading_decisions'
+        }
+        self.assertEqual(revised, {'main.tex:01-01:1': 5, 'main.tex:01-57:1': 2})
+        self.assertEqual(
+            sum(r['disposition'] == 'raw_block_rendered' for r in result['records']), 124
+        )
 
     def test_inherited_reading_decisions_render_with_their_graphs(self) -> None:
         curation = json.loads((ROOT / 'data/entries/canonical_curation/01-01.json').read_text(encoding='utf-8'))
@@ -94,13 +98,18 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             (directory / 'main.tex').write_text(source.replace(original, r'\textit{khaH};'), encoding='utf-8')
             (directory / 'build').mkdir()
             (directory / 'build/book.tex').write_text((ROOT / 'build/book.tex').read_text(encoding='utf-8'), encoding='utf-8')
-            curation = Path('data/entries/canonical_curation/01-01.json')
-            (directory / curation).parent.mkdir(parents=True)
-            (directory / curation).write_bytes((ROOT / curation).read_bytes())
+            curation = Path('data/entries/canonical_curation')
+            (directory / curation).mkdir(parents=True)
+            for ident in ('01-01', '01-57'):
+                path = curation / f'{ident}.json'
+                (directory / path).write_bytes((ROOT / path).read_bytes())
             with patch.object(audit_source_preservation, 'ROOT', directory):
                 records = audit_source_preservation.audit()['records']
             self.assertEqual(len(records), 126)
-            self.assertEqual(sum(r['disposition'] == 'unresolved_requires_content_comparison' for r in records), 1)
+            self.assertEqual(
+                [r['source_block_id'] for r in records if r['disposition'] == 'unresolved_requires_content_comparison'],
+                ['main.tex:18-01:1'],
+            )
 
     def test_rendered_manifest_accounts_for_every_hand_source_block(self) -> None:
         manifest = json.loads((ROOT / 'build/book.manifest.json').read_text(encoding='utf-8'))

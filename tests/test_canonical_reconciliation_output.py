@@ -38,6 +38,25 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                               ('26-25', 'niy'), ('26-29', 'niy₂')]:
             self.assertIn('\\large{' + value + '}', self.entry(series))
 
+    def test_qie_retains_inherited_cuo_branch_and_attested_descendants(self):
+        body = self.entry('01-57')
+        head = r'\item {\Large{虘}}'
+        _, inherited, added = body.split(head)
+        inherited = inherited.split(r'\end{itemize}', 1)[0]
+        self.assertIn(r'\textit{dza} ‘fierce, of a tiger’', inherited)
+        self.assertIn(r'\textit{tṣae} ‘a sour pear-like fruit’', inherited)
+        self.assertIn('U+2A4D0.png', inherited)
+        self.assertIn('U+20B6F.png', inherited)
+        added = added.split(r'\end{itemize}', 1)[0]
+        self.assertRegex(
+            added,
+            r'\n䶥\n[^\n]*dent·[^\n]*\n'
+            r'\\textit\{tṣae\} ‘uneven teeth, in 䶥齖’;\n'
+            r'\\textit\{dẓae\} ‘uneven teeth, in 䶥齖’;',
+        )
+        for character in '㪥皻𤹡𥡧㢒䣜':
+            self.assertIn(f'\n{character}\n', added)
+
     def test_scholarly_decisions_reach_rendering(self):
         entry = self.entry('06-13')
         for value in ('lyṅ', 'lym', '朕', '栚', 'Baxter and Sagart'):

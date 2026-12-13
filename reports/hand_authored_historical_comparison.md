@@ -19,3 +19,16 @@ The comparison through the revision of 瞳, 曈 and 潼 covered 401 distinct tra
 The generated editions yielded 16,636 distinct parsed surface variants, including 69 identified by the imported-additions markers. Of those 69, 55 matched the canonical series, graph expression and readings, three matched the series and graph but had different readings, three had the same expression elsewhere, and eight had no parsed match. The structured proposal snapshots together yielded 6,477 unique series, graph and reading-set combinations. In the archived curation directory, 5,616 matched the present reading set, five partially matched, and one differed. For the other 855, the comparison found no parsed canonical readings under the same series and graph. The integrated snapshot contains a subset of those keys.
 
 The match categories locate evidence for review. A missed parse, changed graph expression or changed grouping can account for a missing match. A match can still conceal a scholarly problem with the inherited analysis. Individual editorial dispositions belong in the curation and campaign ledger.
+
+### 01-57 且 and the 虘 branch
+
+Two historical addendum groups promote 𪓐 to a phonetic heading and place
+𠭯 below it (TeX blobs `2d4b3ebf`, lines 9371–9377, and `6a524805`,
+lines 10477–10483). The hand-authored entry and canonical book instead
+place both beneath 虘, using the images `U+2A4D0.png` and
+`U+20B6F.png`. The received 《說文》 identifies 虘 as the phonetic of
+each. Keep 𪓐 under 虘 with `tṣhiəX` (《廣韻》創舉切) and `acu·`.
+Keep 𠭯 under 虘 with `tṣae` (大徐本《說文》側加切) and `·dextr`.
+The historical readings and semantic components survive. The archived
+nesting of 𠭯 under 𪓐 has no support in these sources. The side-by-side
+placements in 01-57 are deliberate.
