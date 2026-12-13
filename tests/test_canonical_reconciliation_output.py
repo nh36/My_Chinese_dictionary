@@ -594,6 +594,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             (direct, '蝩', r'\textsuperscript{serp·}toṅ', (
                 ('ḍiəwṅ', 'late-hatching silkworm'), ('ciəwṅ', 'locust'),
             )),
+            (direct, '喠', r'\textsuperscript{or·}toṅ', (
+                ('ciəwṅX', 'unable to speak; nauseated, in 喠𠹍'),
+                ('chiəwṅX', 'panting; nauseated, in 喠𠹍'),
+                ('jiəwṅX', 'nauseated, in 喠𠹍'),
+                ('tshiəwṅX', 'nauseated, in 喠𠹍'),
+            )),
+            (direct, '瘇', r'\textsuperscript{infirm·}toṅ', (
+                ('jiəwṅX', 'swelling of the feet'),
+            )),
+            (direct, '褈', r'\textsuperscript{vest·}toṅ', (
+                ('ḍiəwṅ', 'double; layered'), ('chiəwṅ', 'garment, in 褈褣'),
+                ('ḍiəwṅH', 'silk thread'),
+            )),
             (tong, '㼿', r'toṅ\textsuperscript{·teg}', (
                 ('duwṅ', 'well-lining brick; well lining'), ('ciəwṅH', 'a kind of earthen jar'),
             )),
@@ -606,6 +619,9 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             (tong, '𩍅', r'\textsuperscript{cori·}toṅ', (('duwṅ', 'ornament on carriage fittings'),)),
             (tong, '𩻡', r'\textsuperscript{pis·}toṅ', (('duwṅ', 'a kind of fish'),)),
             (tong, '燑', r'\textsuperscript{ign·}toṅ', (('duwṅ', 'burn'),)),
+            (tong, '䝑', r'\textsuperscript{porc·}toṅ', (
+                ('ṭhiəwṅ', 'underground earth spirit resembling a piglet'),
+            )),
         ):
             expected = '\n'.join((
                 graph, rf'{{\large{{{transliteration}}}}},',
@@ -614,6 +630,9 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             with self.subTest(graph=graph):
                 self.assertIn(expected, branch)
                 self.assertNotIn(expected, tong if branch == direct else direct)
+
+        servant = tong.split('僮\t%tong2', 1)[1].split('瞳\t%tong1', 1)[0]
+        self.assertIn(r'\textit{ṭhiəwṅH} ‘walk unsteadily, in 躘僮’;', servant)
 
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:

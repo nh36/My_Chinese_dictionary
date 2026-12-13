@@ -150,8 +150,17 @@ decisions separately as their inventories are verified.
   Added 獞, 䮵, 㠉, 𩍅, 𩻡, 𦏆 and 燑 beneath 童, with seven
   reading-specific glosses. The commentary identifies the 東 spellings
   with 同 that the rhyme books pair with received 童 spellings.
-  Next compare the remaining 鍾, 腫 and 用 spellings in the rhyme books
-  with the manuscript dossier and received graphic forms.
+  Added 㣫, 歱, 喠, 𢝆, 瘇, 媑, 𨉢, 揰 and 㮔 under 重, and 䝑
+  under 童, with sixteen readings from 鍾, 腫 and 用. Added the 集韻
+  departing readings of 褈 and 僮. The commentary distinguishes the
+  attested graphic variants for swelling of the feet, difficulty walking
+  and silk thread. Next check the independent 玉篇 attestation of 䱰
+  and the remaining historical candidates 㡖, 隀 and 𧝎.
+- **29-05 季.** Compare the early use of 季 as a phonetic with competing
+  analyses of the formative components of 季 itself. Check any placement
+  against the live 禾, 委, 惠 and 隹 entries and the rhyme comparison
+  with 26-10. Preserve the distinction between graphic descent and the
+  Late Han rhyme comparison.
 
 The curation records carry the published evidence for the incorporated
 decisions. Use the private workbook and manuscript dossiers for continuing
