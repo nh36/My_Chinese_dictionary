@@ -85,6 +85,25 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{thap} ‘a flatfish, also called 鰈’', fish)
         self.assertNotIn('\n𠳌\n', body)
 
+    def test_checked_qu_graphs_distinguish_jie_and_he_members(self):
+        body = self.entry('35-21').split(r'\par ', 1)[0]
+        main, he = body.split(r'\item {\Large{盍}}', 1)
+        sewing = main.split('\n𦀖\n', 1)[1].split('\n蜐\n', 1)[0]
+        for reading in ('qiep', 'kiep', 'kiaep'):
+            self.assertIn(r'\textit{' + reading + '}', sewing)
+        self.assertNotIn('\n𦀖\n', he)
+        speech = he.split('\n𧪞\n', 1)[1].split('\n𣩄\n', 1)[0]
+        self.assertIn(r'\textit{swit} ‘quiet’', speech)
+        self.assertIn(r'\textit{ḫap} ‘quiet’', speech)
+        self.assertIn(r'\textit{kap} ‘talkative’', speech)
+        self.assertNotIn('\n䵽\n', body)
+        coverage = he.split(r'\item {\Large{蓋}}', 1)[1]
+        cover, door = coverage.split(r'\item {\Large{闔}}', 1)
+        self.assertIn('\n壒\n', cover)
+        self.assertIn(r'\textit{qayH} ‘dust’', cover)
+        self.assertIn('\n𨶩\n', door)
+        self.assertNotIn('\n𨶩\n', cover)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)
@@ -892,19 +911,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         member = entry.index('\\item {\\Large{盍}}')
         branch = entry[member:entry.index('\\item {\\Large{劫}}', member)]
         for start, end, readings in [
-            ('嗑', '蓋', {'haep': 'sound of laughter', 'kap': 'talkative',
+            ('嗑', '\n榼\t', {'haep': 'sound of laughter', 'kap': 'talkative',
                         'ḫap': 'in the hexagram name 噬嗑'}),
-            ('蓋', '闔', {'ḫap': 'mat used as a cover', 'kap': 'surname',
-                        'kayH': 'a cover; to cover; sentence opener'}),
-            ('溘', '磕', {'khap': 'suddenly',
+            ('溘', '\n磕\t', {'khap': 'suddenly',
                         'khayH': 'of a boat, to run aground on sand'}),
-            ('磕', '饁', {'khayH': 'sound of stone in 硠磕', 'khap': 'sound of stone',
+            ('磕', '\n饁\t', {'khayH': 'sound of stone in 硠磕', 'khap': 'sound of stone',
                         'khat': 'sound of stone', 'ḫap': 'sound of stone'}),
         ]:
             with self.subTest(graph=start):
-                graph = branch.split(f'\n{start}\t', 1)[1].split(f'\n{end}\t', 1)[0]
+                graph = branch.split(f'\n{start}\t', 1)[1].split(end, 1)[0]
                 for reading, gloss in readings.items():
                     self.assertIn(f'\\textit{{{reading}}} ‘{gloss}’', graph)
+        cover = entry.split(r'\item {\Large{蓋}}', 1)[1].split('\n壒\n', 1)[0]
+        self.assertIn(r'\textit{ḫap} ‘mat used as a cover’', cover)
+        self.assertIn(r'\textit{kap} ‘surname’', cover)
+        self.assertIn(r'\textit{kayH} ‘a cover; to cover; sentence opener’', cover)
         self.assertIn('\\textit{ḫap} ‘to cover; why not?’',
                       entry.split('\\item {\\Large{盇}}', 1)[1].split('\n葢\t', 1)[0])
 
@@ -918,7 +939,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             ('熆', '𨜴', r'\textsuperscript{ign·}kap', {'ḫap': 'to blow on a fire'}),
             ('𨜴', '瞌', r'kap\textsuperscript{·urb}',
              {'ḫap': 'place name', 'kap': 'place name', 'khayH': 'place name'}),
-            ('瞌', r'\begin{itemize}[noitemsep]', r'\textsuperscript{ocul·}kap',
+            ('瞌', '𧪞', r'\textsuperscript{ocul·}kap',
              {'khap': 'sleepy'}),
         ):
             with self.subTest(graph=character):
@@ -931,7 +952,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
     def test_qu_door_graph_keeps_its_readings_under_jie(self):
         entry = self.entry('35-21')
         direct = entry.split(r'\item {\Large{盍}}', 1)[0]
-        graph = direct.split('\n㧁\n', 1)[1]
+        graph = direct.split('\n㧁\n', 1)[1].split('\n砝\n', 1)[0]
         self.assertIn(r'\textsuperscript{ost·}k\textoverset{b}{a}p', graph)
         readings = {
             'kəp': 'to close a door',

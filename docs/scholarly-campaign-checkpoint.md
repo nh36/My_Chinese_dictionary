@@ -654,7 +654,7 @@ Yiguang's young-grain reading, and Lung's phonetic 禾 interpretation.
 No claim rests on the unverified additional proposal about the upper
 element.
 
-**01-08 去 — direct-component pass.** The open series now has 18
+**01-08 去 — bounded review complete.** The open series has 18
 displayed graphs. 丘伽切 gives `khia` for 呿 and 㰦, distinct from
 their departing 魚 reading. 呿 and 胠 retain their checked readings
 here, not as duplicate entries under 盍. Added 11 graphs with direct
@@ -671,15 +671,48 @@ The public IDS screen joined 35 direct 去 expressions to 53
 𠬈 or 䖔 to the open series based on shape alone; 𠳌 has both
 可 and 去, and its readings do not establish which element is
 phonetic. The remaining 12 are checked-branch cases: 劫, 怯,
-法, 盍 and 㧁 already appear in 35-21; 砝, 鉣, 㹤, 㾀,
-䵽, 𠩂 and 𥎰 require individual dispositions, not a bulk
-transfer. Reconcile those together with the direct 盍/劫 screen
-and the 35-01/35-21 historical proposals before closing the
-coupled investigations.
+法, 盍 and 㧁 were already in 35-21; 砝, 鉣, 㹤, 㾀 and
+𠩂 are added there. The checked rhyme of 䵽 and its drum-sound
+gloss are established, but the sound does not establish a 去
+phonetic; compare the drum term 𪔕 with 缶. The 孚法切 reading
+of 𥎰 is attested, but its exact graphic affiliation remains
+open. Neither unsettled case requires an open-rhyme entry.
+
+**35-01 and 35-21 — bounded checked review complete.** Treat
+35-01 as accounted for by 35-21 and 01-08, not as a second
+canonical heading or a claim that Schuessler's distinct tables
+are interchangeable. The frozen corpus has 25 presentations
+under 35-01, 81 under 35-21 and 15 unique 35-21 proposal keys.
+Their dispositions are recorded in the comparison report.
+The checked entry has 50 distinct displayed graphs. Of 28
+direct 盍 candidates, 10 were already present and 16 are added.
+Exclude 豔 and 𥂇 from the phonetic branch: their attested
+readings do not support the proposed relationship. Include all
+four received direct 劫 compounds, but give 𦀖 its independent
+於輒切 and 居輒切 readings alongside 居怯切. Four compounds
+with 蓋, not bare 盍, are nested under 蓋; 𨶩 is the recorded
+common spelling under 闔. Give the inherited 劫, 刧, 怯, 法,
+灋, 葢 and 饁 explicit reading glosses. The disputed early
+去/盍 relationship, the affiliation of early 灋, and the bamboo
+㰦 identifications remain open. At 口荅切, witnesses and editions
+differ between the graph indexed as 𠩧 and the cliff-word spelling
+𠩂; retain only the secure 去劫切 reading of exact 𠩂 here
+pending a facsimile reconciliation.
+
+**18-01 可 — next bounded inventory.** The original has 31
+parsed occurrences, of which only 畸 differs in display (the
+semantic label, not the reading). There are 32 historical
+presentations and no frozen proposal key. The public direct
+screen gives 35 可, one 何, four 哥 and 34 奇 graph expressions;
+these are starting candidates, not a membership decision.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series
+
+- **01-08/35-21 variant witnesses:** Compare 𠩧/𠩂 and 𢩘/㧁
+  directly across facsimiles, and investigate 𥎰 and the drum term
+  䵽/𪔕 without forcing either onto an established branch.
 
 - **29-05 early graphic comparisons:** Further direct collation of
   禾, 季 and 穗 and verification of 鄔可晶's proposal may sharpen the

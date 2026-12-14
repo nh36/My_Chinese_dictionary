@@ -308,3 +308,11 @@ proposal keys for these graphs occur in both archived stores:
 | 葢, 蓋 | Keep `kayH` and checked `ḫap` (archived `hap`) in both. The 古盍切 surname attestation belongs under 蓋. |
 | 溘 | Keep both archived checked forms. The additional departing `khayH` is the boat-grounding reading. |
 | 磕 | `khaeyH` and `khayH` are transcriptions of 苦蓋切, not separate readings. Retain `khap`, `khat` and `ḫap` as separately evidenced. |
+
+### After the bounded checked 去/劫 review
+
+The book has 7,017 parsed occurrences in 923 series. The 30
+added graphs include four 於蓋切 compounds now under 蓋 and the
+common spelling 𨶩 under 闔. These are additions from the
+rhyme-book collation, not recovered frozen proposals. The
+original and archived proposal aggregate classes remain unchanged.
