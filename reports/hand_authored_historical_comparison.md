@@ -973,3 +973,13 @@ parsed same-series readings. 困, 悃 and 稇 match exactly;
 梱 and 捆 have additional readings. Six historical surfaces
 differ only in display and four expand. The placement and
 head-graph dispositions leave 551 unadjudicated flags.
+
+### 34-19 春: keep the received 春 compounds distinct from 屯
+
+The book has 7,888 parsed occurrences across 967 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,732 exact, 104 partial, 13 different, and 628 without
+parsed same-series readings. Three 春 keys match exactly;
+春 and 鬊 expand. Six historical surfaces differ only in
+display and four expand. The placement and head-graph
+dispositions leave 546 unadjudicated flags.

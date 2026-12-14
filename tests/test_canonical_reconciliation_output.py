@@ -634,6 +634,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{khwənX} ‘a wooden door stop or threshold’", wood)
         self.assertIn(r"\textit{ṅwən} ‘a tree name", wood)
 
+    def test_chun_separates_the_season_and_the_two_hair_readings(self):
+        body = self.entry('34-19')
+        head = body.split('\n旾\n', 1)[0]
+        self.assertIn(r"\textit{chiwin} ‘spring, the first season", head)
+        self.assertIn(r"\textit{chiwinX} ‘arise or appear", head)
+        hair = body.split('\n鬊\n', 1)[1].split('\n䐏\n', 1)[0]
+        self.assertIn(r"\textit{śiwinH} ‘dishevelled hair’", hair)
+        self.assertIn(r"\textit{chiwinX} ‘dishevelled hair’", hair)
+        self.assertIn(r"\textit{chiwinX} ‘blow or puff out breath’", body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

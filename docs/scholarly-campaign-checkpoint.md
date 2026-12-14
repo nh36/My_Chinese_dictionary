@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 970 are in the
-canonical document plan and 335 remain outside it.
-Of the inactive identifiers, 281 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 971 are in the
+canonical document plan and 334 remain outside it.
+Of the inactive identifiers, 280 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 633 same-series no-reading flags, 593 are in unclosed
+Of 628 same-series no-reading flags, 588 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 552 unclosed-series no-reading flags outside these
+That leaves 547 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 551 flags are in inactive
+the sell word 賣 `meaH`. The other 546 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1390,6 +1390,19 @@ do not establish a single gloss for the distress and threshold
 words. 壼/𡈋 and 圂-derived 㯻 are comparanda, not members.
 Three frozen keys match exactly; 梱 and 捆 expand. Six
 historical surfaces differ only in display and four expand.
+
+**34-19 春 — bounded review complete.** The 16 graphs
+and 19 graph–reading pairs retain the early 屯 relationship
+without moving the received 春 compounds to 34-17.
+Keep exact 旾, 萅, 椿 and 瑃, both 偆 readings, and
+the two 鬊 readings. Jiyun 尺尹 春 refers to arising; it
+is not a universal alternative for the season. 𢾎 and 𢧨
+remain in the 惷 and 蠢 branches, respectively. Exact 㖺
+means to blow out breath, not a river name. 杶, the coffin
+carriage 輴 and the county-name spelling of 屯 are
+comparisons, not additional 春 readings. Three frozen keys
+match exactly; 春 and 鬊 expand. Six historical surfaces
+differ only in display and four expand.
 
 ## Deferred expansion beyond the reviewed series
 
