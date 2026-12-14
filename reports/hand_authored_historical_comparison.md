@@ -440,3 +440,8 @@ while adding `ñiwenX`. At 10-31, 瓀 and 蠕 match the archived
 reading sets; 擩 retains the archived `ñiwet` with four additional
 readings. These three flags remain in the literal benchmark
 as cross-series placements, not omissions.
+
+The bounded 耎 closeout adds another 19 direct graphs, for
+7,169 parsed occurrences overall and 28 distinct graphs in 25-35.
+Those additions do not change the frozen proposal counts or the
+original comparison.

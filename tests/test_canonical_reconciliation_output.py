@@ -169,6 +169,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         ru = xu.split('\n擩\n', 1)[1].split(r'\par ', 1)[0]
         self.assertEqual(re.findall(r'\\textit\{([^}]+)}', ru), ['ñiwiy', 'ñiuX', 'ñiuH', 'nuwH', 'ñiwet'])
 
+    def test_ruan_retains_open_nasal_and_checked_witnesses_separately(self):
+        body = self.entry('25-35')
+        re_reading = r'\\textit\{([^}]+)}'
+        rang = body.split('\n陾\n', 1)[1].split('\n餪\n', 1)[0]
+        lie = body.split('\n㼲\n', 1)[1].split('\n䓴\n', 1)[0]
+        self.assertEqual(re.findall(re_reading, rang), ['ñi', 'nuwX', 'ñiṅ'])
+        self.assertEqual(re.findall(re_reading, lie), ['liep', 'lep'])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

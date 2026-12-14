@@ -780,15 +780,20 @@ The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
 changes a graph–reading key or parent path.
 
-**25-35 耎 — restored, direct review in progress.** Nine
-graphs in 25-35; 瓀, 蠕 and 擩 are now in the existing 10-31
+**25-35 耎 — bounded review complete.** The 28 graphs
+include all 26 direct-screen expressions (42 exact Guangyun
+attestations), the head, and the explicit variant 軟. 瓀,
+蠕 and 擩 are now in the existing 10-31
 需, whose broader membership remains in scope separately.
 All 11 frozen keys and 11 historical surfaces have a disposition:
 seven exact, 偄 gains an independent rising reading, and three
 use the 需 placement with their archived readings retained.
 The Jiyun attests the checked reading of 擩; the Guangyun
 instead gives 㨎 for the checked form, and four other readings
-of 擩. The direct 耎 inventory now needs its finished review.
+of 擩. Compare the four exact 𤲬 readings, the Shuowen analysis
+of 陾 and 㼲, and Duan's objection to the received 陾.
+The relationship of those irregular readings and of 𦖩 and 𩀋
+to the reconstructed root is unresolved and explicitly noted.
 
 **36-02 敢 — next restoration.** 夏, 厦 and 廈 already
 match at 01-15. Distinguish that placement from the missing
