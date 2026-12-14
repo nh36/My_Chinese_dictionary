@@ -463,11 +463,25 @@ and hierarchy level, starting with the historical differences in the
 series above. Mark a case resolved once the applicable evidence and its
 canonical disposition have been checked.
 
-The next bounded closeouts are **16-08 号** and **16-27 擾**.
-Collate their received descendants and textual and phonological
-dispositions, then continue through the remaining campaign inventory. Regenerate the
-retrospective queue using the fixed corpus documented in
-`reports/hand_authored_historical_comparison.md`.
+**16-08 号/號 — bounded review complete.** There is no original or pilot
+block. Collated Schuessler 16-08 (K. 1041p–t), Karlgren, Mand2MC,
+Baxter–Sagart, Shengfu and the received dictionary evidence against
+the current entry. The 20 historical presentations reduce to eight
+keys: 号, 呺, 枵 and 鴞 match; 號 retains its historical level reading
+and adds the departing reading; 𧴪, 瑣 and 鎖 are rejected placements
+from the misparsed cross-reference. The 12 displayed graphs
+distinguish the descendants of 号 from those of whole 號. Both
+attested cuts for the locality graph 𨚙 are entered. The 澤存堂
+facsimile supplies the shoulder-bone gloss of 𩨴 at the column break,
+not the eye gloss belonging to 䁘. The 說文 links 𣘫 through 椃 and
+analyzes 號 as phonetic in 饕, also giving the 刀 spelling 叨.
+The history of the initial in 饕 and the affiliation of 猇 remain
+unresolved; its received 虎 graph does not justify placing it under 號.
+
+Continue with **16-27 擾/夒**, including the distinct readings and
+graphic forms indexed under **13-14 憂**, then through the remaining
+campaign inventory. Regenerate the retrospective queue using the fixed
+corpus documented in `reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series
 

@@ -250,6 +250,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             for graph in '𧴪瑣鎖':
                 self.assertNotIn(graph, unrelated)
 
+    def test_hao_readings_and_received_graphic_branches(self):
+        body = self.entry('16-08').split(r'\par ', 1)[0]
+        direct, branch = body.split(r'\item {\Large{號}}', 1)
+        branch = branch.split(r'\end{itemize}', 1)[0]
+        self.assertRegex(direct, r"\n𩨴\n[^\n]+\n\\textit\{yiewX\} ‘shoulder bone’")
+        self.assertRegex(direct, r"\n𨚙\n[^\n]+\n\\textit\{yiew\}[^\n]+\n\\textit\{ḫaw\}")
+        self.assertRegex(branch, r"\\textit\{ḫaw\} ‘call loudly[^\n]+\n\\textit\{ḫawH\} ‘summon")
+        for graph in '𣘫饕𤩭㙱':
+            self.assertIn(f'\n{graph}\n', branch)
+            self.assertNotIn(f'\n{graph}\n', direct)
+
     def test_xiao_compounds_and_separate_sha_series(self):
         body = self.entry('16-09')
         self.assertIn(r"\textit{haewH} ‘be filial, serve one’s parents well’", body)

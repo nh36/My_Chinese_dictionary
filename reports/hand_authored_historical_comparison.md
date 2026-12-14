@@ -141,3 +141,11 @@ the display, 57 differ only in display, and 18 have changed reading
 sets. The shifts are confined to five 古 occurrences: 岵, 怙 and 祜
 retain `huX` with new glosses; 居 adds the `ki` particle reading; and
 苦 adds departing `khuH` without removing the inherited rising forms.
+
+### After the bounded 孝 and 号 reviews
+
+The book has 6,849 parsed occurrences in 922 series; the original
+comparison is unchanged. Of the 6,477 frozen archive keys, 5,557 are
+exact, 48 partial, eight different and 864 still have no parsed match.
+The only new class change is 號 (16-08): its archived `ḫaw` remains
+and the attested departing `ḫawH` makes the canonical set a superset.
