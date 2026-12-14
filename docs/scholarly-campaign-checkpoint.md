@@ -709,6 +709,12 @@ pass adjusts 呵, 訶, 荷, 騎, 掎, 攲, 觭, 倚 and 陭 without
 changing the hand source. 虎何切 is 曉, not 匣; 呼箇切 of 呵
 is ‘breathe out’, not the reprimand sense. The subseries keep
 their inherited positions and glosses are tied to the exact reading.
+The direct pass adds 20 graphs, including the three distinct 㰤
+readings, the two 蚵 attestations, and the level, rising and departing
+readings of 軻. It does not duplicate 哿 from 18-04 or settle
+the identity of the phonetic in 𠳌. Compare the remaining direct cases
+and the selected secondary spellings under 哥, 奇, 阿 and other
+inherited branches before closing 18-01.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 

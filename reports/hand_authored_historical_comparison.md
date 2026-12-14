@@ -326,3 +326,9 @@ and 57 have revised reading sets. The nine new differences are
 replace inherited 匣 spellings on the evidence of 虎何切;
 the other seven add readings without removing the inherited ones.
 The original source and the 6,477 frozen proposal keys are unchanged.
+
+The direct 可 pass takes the book to 7,037 occurrences in 923
+series and 51 distinct graphs in 18-01. The 20 additions are not
+recovered archive proposals and do not alter the original comparison
+classes. The two inherited 加-family displays of 哿 are not omissions
+from the 可 series.

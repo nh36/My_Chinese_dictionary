@@ -115,6 +115,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         horse = body.split('\n騎\t', 1)[1].split('\n錡\t', 1)[0]
         self.assertIn(r'\textit{gieH} ‘ride; also a surname’', horse)
 
+    def test_ke_direct_candidates_keep_separate_dictionarial_readings(self):
+        body = self.entry('18-01').split(r'\par ', 1)[0]
+        laughing = body.split('\n㰤\n', 1)[1].split('\n䯊\n', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', laughing), ['haX', 'haH', 'khaeH'])
+        axle = body.split('\n軻\n', 1)[1].split('\n鈳\n', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', axle), ['kha', 'khaX', 'khaH'])
+        self.assertNotIn('\n哿\n', body)
+        self.assertNotIn('\n𠳌\n', body)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)
