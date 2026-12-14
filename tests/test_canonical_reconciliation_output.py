@@ -123,6 +123,10 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             ('\n捘\t', (('tswəyH', None), ('tswənH', None), ('tshwin', 'to push'))),
             ('\n逡\t', (('swinH', 'in 逡遒, a county name in 淮南'), ('tshwin', 'to withdraw, in 逡巡'))),
             ('\n㕙\t', (('tshwin', 'a crafty hare, as in 東郭㕙'), ('tswinH', 'a crafty hare'), ('swinH', 'a crafty hare'))),
+            ('\n焌\t', (('tswinH', 'to kindle a fire'), ('tswənH', 'to kindle a fire, as in the 周禮 account of divination'), ('tshwit', 'to burn; also for a fire to go out'))),
+            ('\n畯\t', (('tswinH', 'a farmer; in the Odes commentary, a field official'),)),
+            ('\n餕\t', (('tswinH', 'leftover food'),)),
+            ('\n駿\t', (('tswinH', 'an outstanding horse, as in King Mu’s eight steeds'),)),
             (r'\item {\Large{俊}}', (('tswinH', 'a person of outstanding ability'), ('swinH', 'a talented person'), ('śiwinH', 'variant of 舜 (䑞), a trailing plant'))),
         ):
             with self.subTest(graph=marker):

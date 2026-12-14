@@ -69,7 +69,10 @@ decisions separately as their inventories are verified.
   inherited 廣韻 此緣切 reading. The Dictionary of Chinese Character
   Variants lists 𦶬, 𦵭 and 䕑 with 龍龕手鑑, 草部, but the exact graph
   and reading in the printed witness remain to be checked against the scan.
-  Continue with that witness and the remaining members and readings of 夋.
+  Restored the 廣韻 倉聿切 reading of 焌 and glossed it and both inherited
+  departing-tone readings. Glossed 畯, 餕 and 駿 from the same 子峻切
+  small rhyme as 焌. The 廣韻 points to 峻 for another reading of 駿;
+  check the corresponding entries for 駿, 峻 and 浚 next.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group
