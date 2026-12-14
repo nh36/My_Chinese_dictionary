@@ -255,6 +255,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertEqual(re.findall(r'\\textit\{([^}]+)}', chi), ['ḍiy', 'ḍiyH', 'ḍiy', 'ḍiyH'])
         self.assertIn(r'\textit{ḍiyH} ‘wait for’', chi)
 
+    def test_gui_keeps_the_two_checked_readings_with_their_exact_graphs(self):
+        body = self.entry('26-10')
+        horse = body.split('\n騤\n', 1)[1].split('\n𠊾\n', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', horse), ['giwiy', 'kwet'])
+        gate = body.split(r'\item {\Large{闋}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertRegex(gate, r"\\textit\{khwet} ‘finish or come to an end’;\n𦘍\n[^\n]+\n\\textit\{ṅwaet}")
+        water = body.split('\n湀\n', 1)[1].split(r'\begin{itemize}', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', water),
+                         ['khwey', 'giwiyX', 'kiwiyX', 'khwet', 'kwey'])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

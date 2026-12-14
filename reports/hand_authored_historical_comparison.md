@@ -583,3 +583,16 @@ in 10-10, but Mand2MC and the original comment identify
 樞. In 19-22, `swaeX` and `swaX` for 瑣 both represent
 the same 蘇果切 witness; only `swaX` is displayed. None
 of these five is an unaccounted-for reading loss.
+
+### 26-10 癸: checked horse reading and separate water witnesses
+
+The book has 7,322 parsed occurrences across 933 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,603 exact, 58 partial, ten different, and 806 without
+parsed same-series readings. Six of seven 癸 keys match
+exactly; 騤 keeps `giwiy` and adds `kwet` at 古穴切,
+distinct from `khwet` at 苦穴切 for 闋. Of nine archived
+surfaces, eight differ only in display and one has an expanded
+reading set. The restored heading accounts for seven formerly
+unadjudicated no-reading flags, leaving 725 across unclosed
+series after the documented placement-only dispositions.

@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 936 are in the
-canonical document plan and 369 remain outside it.
-Of the inactive identifiers, 315 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 937 are in the
+canonical document plan and 368 remain outside it.
+Of the inactive identifiers, 314 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 813 same-series no-reading flags, 778 are in unclosed
+Of 806 same-series no-reading flags, 771 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,7 +780,7 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16, and
 five 27-20 虫 flags match 15-07. The latter are for the
 蟲 family and do not account for the printed snake word.
-That leaves 732 unclosed-series no-reading flags outside these
+That leaves 725 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -917,8 +917,17 @@ and rubbing word 搱 remain open to further phonetic analysis.
 All 12 frozen keys and 24 surfaces have a disposition across
 the two canonical destinations.
 
-**26-10 癸 — next restoration.** Retain the distinct checked
-and level horse readings of 騤 and multiple witnesses of 湀.
+**26-10 癸 — bounded review complete.** The 21 graphs and 30
+graph–reading pairs retain the two separately transmitted 渠追切
+groups, including both placements of 𦝢. The level Mand2MC
+reading of 騤 is retained alongside the checked 古穴切 horse
+word; neither takes 闋's 苦穴切. Keep five witnesses of 湀,
+including Jiyun 涓畦切. The received graphic placement of 𦘍
+under 闋 does not establish a matching Old Chinese initial.
+The early calendrical graph does not decide between the
+weapon and measurement interpretations. All seven frozen keys
+and nine archived surfaces have a disposition.
+
 The subsequent queue starts with 26-26 妻 and 36-21 韱.
 Review the 27-19/27-20 snake pair separately: Karlgren 1009a
 at 27-20 is not the 蟲 series that the generated archive assigned
