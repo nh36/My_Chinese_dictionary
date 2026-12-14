@@ -126,19 +126,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
     def test_yun_series_keeps_glosses_with_their_readings(self):
         body = self.entry('34-23').split(r'\item {\Large{夋}}', 1)[1]
         for marker, readings in (
-            ('\n踆\t', (('dzwən', 'to kick back at someone'), ('tshwin', 'to withdraw'), ('tṣwin', 'variant of 竣 (crouching or lying low)'), ('tswən', 'to squat, as in the Zhuangzi'))),
+            ('\n踆\t', (('dzwən', 'to kick back at someone'), ('tshwin', 'to withdraw, also written 𠣟'), ('tṣwin', 'variant of 竣 (crouching or lying low)'), ('tswən', 'to squat, as in the Zhuangzi'))),
             ('\n捘\t', (('tswəyH', 'to push'), ('tswənH', 'to push, as in the Zuozhuan account of 涉佗 taking the lord of 衞 by the hand'), ('tshwin', 'to push'))),
-            ('\n逡\t', (('swinH', 'in 逡遒, a county name in 淮南'), ('tshwin', 'to withdraw, in 逡巡'))),
+            ('\n逡\t', (('swinH', 'in 逡遒, a county name in 淮南; swift, as in 逡奔走 in the Liji'), ('tshwin', 'to withdraw, in 逡巡'))),
             ('\n㕙\t', (('tshwin', 'a crafty hare, as in 東郭㕙'), ('tswinH', 'a crafty hare'), ('swinH', 'a crafty hare'))),
             ('\n焌\t', (('tswinH', 'to kindle a fire'), ('tswənH', 'to kindle a fire, as in the 周禮 account of divination'), ('tshwit', 'to burn; also for a fire to go out'))),
             ('\n畯\t', (('tswinH', 'a farmer; in the Odes commentary, a field official'),)),
             ('\n餕\t', (('tswinH', 'leftover food'),)),
             ('\n駿\t', (('tswinH', 'an outstanding horse, as in King Mu’s eight steeds'), ('swinH', 'great, also written 峻'))),
-            ('\n浚\t', (('swinH', 'a river in 衞; also in the county name 浚儀'), ('tswinH', 'in 浚稽, a mountain name in Xiongnu territory'))),
-            ('\n峻\t', (('swinH', 'high, long, precipitous, steep or swift'), ('tswinH', 'great, as in 峻德; also written 駿'))),
+            ('\n浚\t', (('swinH', 'a river in 衞; also in the county name 浚儀; to draw water out; deep, in the Odes, also written 濬'), ('tswinH', 'in 浚稽, a mountain name in Xiongnu territory'))),
+            ('\n峻\t', (('swinH', 'high, long, precipitous, steep or swift, also written 𡺲'), ('tswinH', 'great, as in 峻德; also written 駿'))),
             ('\n狻\t', (('swan', 'in 狻猊, a lion or fierce beast'), ('swinH', 'of a dog, fierce or impetuous'))),
-            ('\n酸\t', (('swan', 'vinegar'),)),
-            ('\n䘒\t', (('tswəy', 'an infant’s penis, as in the Laozi'),)),
+            (r'\item {\Large{酸}}', (('swan', 'vinegar'),)),
+            ('\n䘒\t', (('tswəy', 'an infant’s penis, as in the Laozi, also written 脧 or 𡱥'),)),
             ('\n朘\t', (('tswəy', 'an infant’s penis, also written 䘒'), ('tsiwen', 'to contract or shrink'), ('siwen', 'to shrink'))),
             ('\n竣\t', (('tshwin', 'to stop, to squat, or to change'), ('tshiwen', 'to withdraw after finishing a task; also to change'), ('tṣwin', 'crouching or lying low, also written 踆 or 𠣟'))),
             (r'\item {\Large{俊}}', (('tswinH', 'a person of outstanding ability'), ('swinH', 'a talented person'), ('śiwinH', 'variant of 舜 (䑞), a trailing plant'))),
@@ -158,7 +158,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             ('鈗', (('yiwinX', 'a weapon carried by a court attendant'), ('yiweyH', 'a weapon carried by a court attendant, also written 鏸'), ('dwayH', 'a type of spear, also written 銳'))),
             ('𡴞', (('yiwinX', 'to advance'),)),
             ('吮', (('źiwinX', 'to lick'), ('dziwenX', 'to suck'), ('yiwenX', 'to suck'), ('jiwenX', 'to lick'))),
-            ('沇', (('yiwenX', 'another name for the 濟 River, which rises at 王屋山'), ('yiwinX', 'a river name'))),
+            ('沇', (('yiwenX', 'another name for the 濟 River, which rises at 王屋山, also written 渷'), ('yiwinX', 'a river name'))),
         ):
             with self.subTest(graph=graph):
                 block = body.split(f'\n{graph}\t', 1)[1].splitlines()[2:2 + len(readings)]
@@ -198,6 +198,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                 for line, form in zip(block[1:1 + len(forms)], forms, strict=True):
                     self.assertTrue(line.startswith(rf'\textit{{{form}}} ‘'), line)
                 self.assertNotIn(f'\n{graph}\n', outer + jun)
+
+    def test_qun_closeout_distinguishes_nested_and_variant_graphs(self):
+        body = self.entry('34-23')
+        acidity = body.split(r'\item {\Large{酸}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn(r"\textit{swan} ‘vinegar’;", acidity.split('\n𩆑\n', 1)[0])
+        self.assertIn(r"\textit{swan} ‘light rain’;", acidity.split('\n𩆑\n', 1)[1])
+        hare = body.split('\n㕙\t', 1)[1].splitlines()[1]
+        self.assertIn(r'\textsuperscript{·lepus}', hare)
+        chase = body.split('\n䞭\n', 1)[1].splitlines()[1:3]
+        self.assertEqual(chase, [
+            r"\textit{tshiuwH} ‘to advance’;",
+            r"\textit{tshwin} ‘to walk briskly’;",
+        ])
+        for variant in ('𠣟', '脧', '𡱥', '傻', '濬', '儁'):
+            self.assertNotIn(f'\n{variant}\n', body)
 
     def test_suo_branch_and_its_attested_readings(self):
         body = self.entry('19-22')

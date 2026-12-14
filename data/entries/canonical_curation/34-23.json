@@ -1064,6 +1064,32 @@
             "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷07/稕第二十二",
             "witness": "四庫全書本 transcription"
           }
+        },
+        {
+          "id": "34-23-浚-swinH-draw-water",
+          "status": "approved",
+          "reading": "swinH",
+          "english": "to draw water out",
+          "source_gloss_chinese": "抒也",
+          "source": {
+            "work": "說文解字",
+            "location": "水部, 浚, 私閏切",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=23910&la=1",
+            "witness": "大徐本 as cited by 異體字字典"
+          }
+        },
+        {
+          "id": "34-23-浚-swinH-deep",
+          "status": "approved",
+          "reading": "swinH",
+          "english": "deep, in the Odes, also written 濬",
+          "source_gloss_chinese": "深也",
+          "source": {
+            "work": "玉篇",
+            "location": "水部, 浚",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=23910&la=1",
+            "witness": "異體字字典, citing 玉篇 and 詩經小雅小弁"
+          }
         }
       ]
     },
@@ -1181,7 +1207,7 @@
           "id": "34-23-踆-tshwin",
           "status": "approved",
           "reading": "tshwin",
-          "english": "to withdraw",
+          "english": "to withdraw, also written 𠣟",
           "source_gloss_chinese": "退也",
           "fanqie": "七倫切",
           "source": {
@@ -2235,7 +2261,7 @@
           "id": "34-23-䘒-tswəy",
           "status": "approved",
           "reading": "tswəy",
-          "english": "an infant’s penis, as in the Laozi",
+          "english": "an infant’s penis, as in the Laozi, also written 脧 or 𡱥",
           "source_gloss_chinese": "上同（脧：赤子陰也）見老子",
           "fanqie": "臧回切",
           "source": {
@@ -2998,7 +3024,7 @@
           "id": "34-23-沇-yiwenX",
           "status": "approved",
           "reading": "yiwenX",
-          "english": "another name for the 濟 River, which rises at 王屋山",
+          "english": "another name for the 濟 River, which rises at 王屋山, also written 渷",
           "source_gloss_chinese": "上同（渷：濟水別名出王屋山）",
           "fanqie": "以轉切",
           "source": {
@@ -3341,7 +3367,7 @@
           "id": "34-23-抁-yiwenX",
           "status": "approved",
           "reading": "yiwenX",
-          "english": "to move",
+          "english": "to move, also written 𢯻",
           "source_gloss_chinese": "上同（𢯻‧動也）",
           "fanqie": "以轉切",
           "source": {
@@ -4004,6 +4030,19 @@
             "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷07/稕第二十二",
             "witness": "四庫全書本 transcription"
           }
+        },
+        {
+          "id": "34-23-逡-swinH-swift",
+          "status": "approved",
+          "reading": "swinH",
+          "english": "swift, as in 逡奔走 in the Liji",
+          "source_gloss_chinese": "逡奔走",
+          "source": {
+            "work": "禮記",
+            "location": "大傳, 逡奔走",
+            "url": "https://zh.wikisource.org/wiki/禮記/大傳",
+            "reading_authority": "Karlgren, Grammata Serica Recensa 468r; Schuessler 2009, p. 338"
+          }
         }
       ]
     },
@@ -4091,14 +4130,14 @@
       "semantic_candidates_from_ids": [],
       "semantic_assignment": {
         "token": null,
-        "abbreviation": "兔",
+        "abbreviation": "lepus",
         "position": "suffix-dot",
         "inventory_matches": [],
-        "source": "packet_family_component_literal_fallback",
+        "source": "Received graph and existing dictionary semantic inventory",
         "semantic_component": "兔"
       },
-      "transliteration_latex": "{\\large{lur₂\\textsuperscript{·兔}}},",
-      "render_latex": "㕙\t%jun4\n{\\large{lur₂\\textsuperscript{·兔}}},\n\\textit{tshwin};\t%0468s\n\\textit{tswinH};",
+      "transliteration_latex": "{\\large{lur₂\\textsuperscript{·lepus}}},",
+      "render_latex": "㕙\t%jun4\n{\\large{lur₂\\textsuperscript{·lepus}}},\n\\textit{tshwin};\t%0468s\n\\textit{tswinH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -4639,7 +4678,7 @@
           "id": "34-23-鵕-swinH",
           "status": "approved",
           "reading": "swinH",
-          "english": "in 鵕䴊, a phoenix-like bird",
+          "english": "in 鵕䴊, a phoenix-like bird, also written 鵔鸃",
           "source_gloss_chinese": "鵕䴊似鳳說文曰鷩也漢初侍中服鵕䴊冠",
           "fanqie": "私閏切",
           "source": {
@@ -4764,6 +4803,467 @@
             "work": "廣韻",
             "location": "卷四, 去聲, 稕韻, 儁小韻, 葉三十二",
             "url": "https://ytenx.org/kyonh/sieux/2577/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "䝜",
+      "in_tex": false,
+      "render_latex": "䝜\n{\\large{\\textsuperscript{best·}lur}},\n\\textit{swan};",
+      "editorial_decision": {
+        "id": "gsc-34-23-䝜",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Guangyun explicitly identifies it with 狻; the received spelling has 豸 instead of 犭.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷一, 上平聲, 桓韻, 酸小韻, 葉六十七",
+            "url": "https://ytenx.org/kyonh/sieux/527/",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Follow received composition and the existing 夋 branch notation.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "best",
+        "position": "prefix-dot",
+        "semantic_component": "豸",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "夋",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "夋"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{best·}lur}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "swan"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "34-23-䝜-swan",
+          "status": "approved",
+          "reading": "swan",
+          "english": "variant of 狻 in 狻猊, a lion or fierce beast",
+          "source_gloss_chinese": "上同（狻‧狻猊師也猛獸）",
+          "fanqie": "素官切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷一, 上平聲, 桓韻, 酸小韻, 葉六十七",
+            "url": "https://ytenx.org/kyonh/sieux/527/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "鋑",
+      "in_tex": false,
+      "render_latex": "鋑\n{\\large{\\textsuperscript{met·}lur}},\n\\textit{tsiwen};",
+      "editorial_decision": {
+        "id": "gsc-34-23-鋑",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Guangyun identifies this received 金 and 夋 spelling as an old form of 鐫.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 仙韻, 鐫小韻, 葉八",
+            "url": "https://ytenx.org/kyonh/sieux/619/",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Follow received composition and the existing 夋 branch notation.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "met",
+        "position": "prefix-dot",
+        "semantic_component": "金",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "夋",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "夋"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{met·}lur}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "tsiwen"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "34-23-鋑-tsiwen",
+          "status": "approved",
+          "reading": "tsiwen",
+          "english": "old spelling of 鐫, to bore or carve",
+          "source_gloss_chinese": "古文（鐫‧鑚也斲也）",
+          "fanqie": "子泉切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 仙韻, 鐫小韻, 葉八",
+            "url": "https://ytenx.org/kyonh/sieux/619/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "誜",
+      "in_tex": false,
+      "render_latex": "誜\n{\\large{\\textsuperscript{dic·}lur}},\n\\textit{ṣwaeH};",
+      "editorial_decision": {
+        "id": "gsc-34-23-誜",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 言 and 夋. The co-rhyming 傻 has a different received phonetic.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 禡韻, 誜小韻, 葉四十七",
+            "url": "https://ytenx.org/kyonh/sieux/2884/",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Follow received composition and the existing 夋 branch notation.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "dic",
+        "position": "prefix-dot",
+        "semantic_component": "言",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "夋",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "夋"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{dic·}lur}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ṣwaeH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "34-23-誜-ṣwaeH",
+          "status": "approved",
+          "reading": "ṣwaeH",
+          "english": "wrong or false",
+          "source_gloss_chinese": "枉也",
+          "fanqie": "所化切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 禡韻, 誜小韻, 葉四十七",
+            "url": "https://ytenx.org/kyonh/sieux/2884/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "䞭",
+      "in_tex": false,
+      "render_latex": "䞭\n{\\large{\\textsuperscript{curr·}lur}},\n\\textit{tshiuwH};\n\\textit{tshwin};",
+      "editorial_decision": {
+        "id": "gsc-34-23-䞭",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Guangyun has the departing reading; the Jiyun separately preserves the level reading from the Shuowen and a departing rhyme-book witness.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 宥韻, 䞭小韻, 葉五十三",
+            "url": "https://ytenx.org/kyonh/sieux/3062/",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "集韻",
+            "location": "卷二, 平聲, 諄韻, 七倫切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷02/諄第十八",
+            "witness": "四庫全書本 transcription"
+          },
+          {
+            "work": "集韻",
+            "location": "卷八, 去聲, 宥韻, 千繡切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/宥第四十九",
+            "witness": "四庫全書本 transcription"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Follow received composition and the existing 夋 branch notation.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "curr",
+        "position": "prefix-dot",
+        "semantic_component": "走",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "夋",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "夋"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{curr·}lur}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "tshiuwH",
+          "tshwin"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "34-23-䞭-tshiuwH",
+          "status": "approved",
+          "reading": "tshiuwH",
+          "english": "to advance",
+          "source_gloss_chinese": "進也",
+          "fanqie": "七溜切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 宥韻, 䞭小韻, 葉五十三",
+            "url": "https://ytenx.org/kyonh/sieux/3062/",
+            "witness": "澤存堂本"
+          }
+        },
+        {
+          "id": "34-23-䞭-tshwin",
+          "status": "approved",
+          "reading": "tshwin",
+          "english": "to walk briskly",
+          "source_gloss_chinese": "説文行趚䞭也",
+          "fanqie": "七倫切",
+          "source": {
+            "work": "集韻",
+            "location": "卷二, 平聲, 諄韻, 七倫切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷02/諄第十八",
+            "witness": "四庫全書本 transcription"
+          }
+        }
+      ]
+    },
+    {
+      "character": "睃",
+      "in_tex": false,
+      "render_latex": "睃\n{\\large{\\textsuperscript{ocul·}lur}},\n\\textit{tsiwen};\n\\textit{tswinH};",
+      "editorial_decision": {
+        "id": "gsc-34-23-睃",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 目 and 夋. The two Jiyun readings distinguish a personal name from the verb.",
+        "sources": [
+          {
+            "work": "集韻",
+            "location": "卷三, 平聲, 僊韻, 遵全切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/僊第二",
+            "witness": "四庫全書本 transcription"
+          },
+          {
+            "work": "集韻",
+            "location": "卷七, 去聲, 稕韻, 祖峻切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷07/稕第二十二",
+            "witness": "四庫全書本 transcription"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Follow received composition and the existing 夋 branch notation.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "ocul",
+        "position": "prefix-dot",
+        "semantic_component": "目",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "夋",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "夋"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{ocul·}lur}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "集韻",
+        "display_forms": [
+          "tsiwen",
+          "tswinH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "34-23-睃-tsiwen",
+          "status": "approved",
+          "reading": "tsiwen",
+          "english": "in the personal name of the Han prince 魯文王",
+          "source_gloss_chinese": "闕人名漢有魯文王睃",
+          "fanqie": "遵全切",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 平聲, 僊韻, 遵全切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/僊第二",
+            "witness": "四庫全書本 transcription"
+          }
+        },
+        {
+          "id": "34-23-睃-tswinH",
+          "status": "approved",
+          "reading": "tswinH",
+          "english": "to look",
+          "source_gloss_chinese": "視也",
+          "fanqie": "祖峻切",
+          "source": {
+            "work": "集韻",
+            "location": "卷七, 去聲, 稕韻, 祖峻切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷07/稕第二十二",
+            "witness": "四庫全書本 transcription"
+          }
+        }
+      ]
+    },
+    {
+      "character": "鵔",
+      "in_tex": false,
+      "render_latex": "鵔\n{\\large{\\textsuperscript{av·}lur}},\n\\textit{swinH};",
+      "editorial_decision": {
+        "id": "gsc-34-23-鵔",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Jiyun writes 鳥 on the left of 夋. Compare the transposed spelling 鵕 in the Guangyun.",
+        "sources": [
+          {
+            "work": "集韻",
+            "location": "卷七, 去聲, 稕韻, 須閏切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷07/稕第二十二",
+            "witness": "四庫全書本 transcription"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Follow received composition and the existing 夋 branch notation.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "av",
+        "position": "prefix-dot",
+        "semantic_component": "鳥",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "夋",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "夋"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{av·}lur}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "集韻",
+        "display_forms": [
+          "swinH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "34-23-鵔-swinH",
+          "status": "approved",
+          "reading": "swinH",
+          "english": "in 鵔鸃, a kind of pheasant, also written 鵕䴊",
+          "source_gloss_chinese": "鳥名説文鵔鸃鷩也或从隹",
+          "fanqie": "須閏切",
+          "source": {
+            "work": "集韻",
+            "location": "卷七, 去聲, 稕韻, 須閏切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷07/稕第二十二",
+            "witness": "四庫全書本 transcription"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𩆑",
+      "in_tex": false,
+      "render_latex": "𩆑\n{\\large{\\textsuperscript{pluv·}lur}},\n\\textit{swan};",
+      "editorial_decision": {
+        "id": "gsc-34-23-𩆑",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Guangyun glosses light rain in the same small rhyme as 酸; the received form has 雨 above the entire graph 酸.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷一, 上平聲, 桓韻, 酸小韻, 葉六十七",
+            "url": "https://ytenx.org/kyonh/sieux/527/",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Follow received composition and the existing 夋 branch notation.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "pluv",
+        "position": "prefix-dot",
+        "semantic_component": "雨",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "酸",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "酸"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{pluv·}lur}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "swan"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "34-23-𩆑-swan",
+          "status": "approved",
+          "reading": "swan",
+          "english": "light rain",
+          "source_gloss_chinese": "小雨",
+          "fanqie": "素官切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷一, 上平聲, 桓韻, 酸小韻, 葉六十七",
+            "url": "https://ytenx.org/kyonh/sieux/527/",
             "witness": "澤存堂本"
           }
         }
@@ -5694,7 +6194,7 @@
           "id": "34-23-峻-swinH",
           "status": "approved",
           "reading": "swinH",
-          "english": "high, long, precipitous, steep or swift",
+          "english": "high, long, precipitous, steep or swift, also written 𡺲",
           "source_gloss_chinese": "上同（𡺲：髙也長也險也峭也速也）",
           "fanqie": "私閠切",
           "source": {
@@ -8069,7 +8569,7 @@
   },
   "published_series_commentary": {
     "status": "published",
-    "text": "The received form of 夋 contains 允, which the \\textit{Shuowen} identifies as phonetic. 杜清雨 takes 允 to be the original unaugmented graph of 夋. 布之道 distinguishes the standing figure of 允 on the 班簋 from the crouching figure in 畯 on the 大盂鼎 and reads the latter as a precursor of 夋, originally writing the word for squatting. On his analysis the 秦公鐘 and 秦公鎛 illustrate two developments that converged in the received form, the addition of a foot and the assimilation of the human figure to 允. The \\textit{Zihui bu} cites the 韓城鼎 (晉姜鼎, 集成 2826) for 㽙 as an old form of 允. 歐陽修 preserves two transcriptions of the inscription: 劉敞 writes 畯, while 楊南仲 writes 㽙 and tentatively reads it as 允. 陳致 likewise reads 允, taking 㽙 with 保 in the following clause; he also reads the graph as 允 on the 大盂鼎 and 大克鼎. The same bronze graph can thus receive different readings in transcription. The 以 initial of 允 and the prevalence of 精, 清 and 心 in the 夋 branch are relevant to whether 允 served as its original phonetic. The nesting here follows the received graphic forms. In the \\textit{Guangyun}, 夋 and 竣 share the gloss 倨 under 七倫切, while 逡 and 踆 denote withdrawal in the same small rhyme. The \\textit{Jiyun} attests 俊 as a spelling of 舜 under 輸閏切, with the plant gloss of 䑞. The use of 允 for the name 舜 in the Guodian manuscripts provides another point of comparison. Adam Smith takes it as evidence of phonetic affinity, and Jonathan M. Smith interprets it as secondary substitution. The \\textit{Shuowen} identifies 俊 as phonetic in 葰. The same received component occurs beneath 竹 in 䈗. The \\textit{Guangyun} groups both graphs with 𧴪 under 蘇果切 (\\gsclink{19-22}). In this small rhyme 葰 writes the county name and 䈗 denotes a kind of bamboo. The \\textit{Guangyun} places the county in 上黨, while the \\textit{Han shu} lists it under 太原 and gives 如淳’s reading gloss 璅. The county name also appears under 沙瓦切. The 蘇果切 entry refers to that alternate reading with the fanqie 蘇瓦切. The Ming edition of the \\textit{Longkan shoujian} pairs 葰 and 𦹿 as spellings of the county name and gives both 蘇果 and 沙瓦. The \\textit{Jiyun} has 損果切 and 數瓦切 for the county name. For the herb the \\textit{Guangyun} gives 息遺切 and groups 葰 with 荽, while the \\textit{Jiyun} also records 祖峻切. The latter shares its phonological category with 俊.",
+    "text": "The received form of 夋 contains 允, which the \\textit{Shuowen} identifies as phonetic. 杜清雨 takes 允 to be the original unaugmented graph of 夋. 布之道 distinguishes the standing figure of 允 on the 班簋 from the crouching figure in 畯 on the 大盂鼎 and reads the latter as a precursor of 夋, originally writing the word for squatting. On his analysis the 秦公鐘 and 秦公鎛 illustrate two developments that converged in the received form, the addition of a foot and the assimilation of the human figure to 允. The \\textit{Zihui bu} cites the 韓城鼎 (晉姜鼎, 集成 2826) for 㽙 as an old form of 允. 歐陽修 preserves two transcriptions of the inscription: 劉敞 writes 畯, while 楊南仲 writes 㽙 and tentatively reads it as 允. 陳致 likewise reads 允, taking 㽙 with 保 in the following clause; he also reads the graph as 允 on the 大盂鼎 and 大克鼎. The same bronze graph can thus receive different readings in transcription. The 以 initial of 允 and the prevalence of 精, 清 and 心 in the 夋 branch are relevant to whether 允 served as its original phonetic. Schuessler treats the alternation of initials as evidence for Old Chinese *j rather than *l and considers a dental affricate with a medial *j for 夋. 蘇建洲 instead treats the standing 允 and the crouching precursor of 夋 as independent graphs: on his account, adding a foot produced two superficially similar graphs, one from the crouching figure and the other an expanded spelling of 允. He also follows 郭理遠 in reading the bronze 㽙 with dental-initial words such as 駿 or 悛, against the readings as 允 discussed above. The nesting here follows the received graphic forms and does not decide the early relationship. In the \\textit{Guangyun}, 夋 and 竣 share the gloss 倨 under 七倫切, while 逡 and 踆 denote withdrawal in the same small rhyme. The \\textit{Jiyun} attests 俊 as a spelling of 舜 under 輸閏切, with the plant gloss of 䑞. The use of 允 for the name 舜 in the Guodian manuscripts provides another point of comparison. Adam Smith takes it as evidence of phonetic affinity, and Jonathan M. Smith interprets it as secondary substitution. The \\textit{Shuowen} identifies 俊 as phonetic in 葰. The same received component occurs beneath 竹 in 䈗. The \\textit{Guangyun} groups both graphs with 𧴪 under 蘇果切 (\\gsclink{19-22}). In this small rhyme 葰 writes the county name and 䈗 denotes a kind of bamboo. The \\textit{Guangyun} places the county in 上黨, while the \\textit{Han shu} lists it under 太原 and gives 如淳’s reading gloss 璅. The county name also appears under 沙瓦切. The 蘇果切 entry refers to that alternate reading with the fanqie 蘇瓦切. The Ming edition of the \\textit{Longkan shoujian} pairs 葰 and 𦹿 as spellings of the county name and gives both 蘇果 and 沙瓦. The \\textit{Jiyun} has 損果切 and 數瓦切 for the county name. For the herb the \\textit{Guangyun} gives 息遺切 and groups 葰 with 荽, while the \\textit{Jiyun} also records 祖峻切. The latter shares its phonological category with 俊. \\par The two readings of 䞭 are not variants of the same fanqie. The \\textit{Guangyun} places ‘to advance’ in 宥 at 七溜切; the \\textit{Jiyun} has the same rhyme under 千繡切, and separately quotes the \\textit{Shuowen} gloss for brisk walking under 七倫切 in 諄. The origin of the departing reading is uncertain. The \\textit{Guangyun} writes 鵕 with 鳥 on the right, whereas the \\textit{Shuowen} and \\textit{Jiyun} give 鵔 with 鳥 on the left. By contrast, the co-rhyming 濬 and 儁 are not compounds of 夋, although they overlap with 浚 and 俊 in use.",
     "sources": [
       {
         "work": "說文解字",
@@ -8178,6 +8678,50 @@
         "work": "Jonathan M. Smith, Shun and the Interpretation of Early Orthographical Variation",
         "location": "Early China 41 (2018), pp. 415–422",
         "url": "https://doi.org/10.1017/eac.2018.15"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷四, 去聲, 宥韻, 䞭小韻, 葉五十三",
+        "url": "https://ytenx.org/kyonh/sieux/3062/",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "集韻",
+        "location": "卷二, 平聲, 諄韻, 七倫切",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷02/諄第十八",
+        "witness": "四庫全書本 transcription"
+      },
+      {
+        "work": "集韻",
+        "location": "卷八, 去聲, 宥韻, 千繡切",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/宥第四十九",
+        "witness": "四庫全書本 transcription"
+      },
+      {
+        "work": "集韻",
+        "location": "卷七, 去聲, 稕韻, 須閏切",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷07/稕第二十二",
+        "witness": "四庫全書本 transcription"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷一, 上平聲, 灰韻, 嗺小韻, 葉五十四",
+        "url": "https://ytenx.org/kyonh/sieux/382/",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "Axel Schuessler, Minimal Old Chinese and Later Han Chinese",
+        "location": "2009, pp. 338–339, 34-23"
+      },
+      {
+        "work": "蘇建洲, 說「允」與「夋」",
+        "location": "公開發言稿, sections I–III",
+        "url": "https://www.jtcc.org.tw/uncategorized/%e8%aa%aa%e3%80%8c%e5%85%81%e3%80%8d%e8%88%87%e3%80%8c%e5%a4%8b%e3%80%8d/"
+      },
+      {
+        "work": "說文解字",
+        "location": "走部, 䞭 and 鳥部, 鵔",
+        "witness": "大徐本"
       }
     ]
   }

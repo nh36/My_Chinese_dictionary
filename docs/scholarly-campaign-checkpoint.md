@@ -29,7 +29,7 @@ ledger makes no completion claim. Series totals count identifiers. Count
 individual historical proposals, subordinate phonetics, and private-source
 decisions separately as their inventories are verified.
 
-## Series under review
+## Series reviews
 
 - **16-09 孝.** Added 涍, 庨, 窙, 㹲 and 酵 with six attested
   readings, and supplied glosses for all three inherited graph-readings.
@@ -58,7 +58,8 @@ decisions separately as their inventories are verified.
   Mand2MC forms to the same 廣韻 蘇果切 entry. Cross-referenced 䈗 and
   葰 to 34-23. The five false 𧴪 placements in 16-08 and
   16-27 were removed in the preceding batch.
-- **34-23 允.** Added 葰 and 䈗 beneath 俊 in the 夋 branch with five
+- **34-23 允 — review complete; early graphic history unresolved.**
+  Added 葰 and 䈗 beneath 俊 in the 夋 branch with five
   glossed readings. The commentary compares the two 廣韻 county-name
   fanqie and the conflicting geography in 廣韻 and 漢書. Restored six
   廣韻 and 集韻 readings for 踆, 捘, 逡, 㕙 and 俊 and added twelve
@@ -124,19 +125,44 @@ decisions separately as their inventories are verified.
   The 集韻 distinguishes 阭 ‘stone’ in 準 from its place-name glosses.
   䪳 writes 尹 beside 頁, not 允. 兗 writes 兌 below 亠; do not infer
   a direct 允 branch from the similar forms or the shared small rhyme.
-  Review the associated 渷, 萒 and 𢯻 spellings without duplicating
-  their recognized 允 variants, then finish the 夋 membership inventory.
+  The 廣韻 pairs 渷 with 沇 and 𢯻 with 抁; the two 兗 spellings are
+  cited under the corresponding readings rather than nested under 允.
+  萒 keeps its received 兖 component and is not a direct 允 compound.
   Added ten direct 夋 graphs from the 澤存堂本 廣韻:
   荾 in 綏 (息遺), 皴 in 逡 (七倫), 痠 in 酸 (素官), 唆 and 梭
   in 莎 (蘇禾), 陖, 鵕 and 𢏤 in 𡺲 (私閏), 𪕞 in 儁 (子峻),
   and 晙 in both 𡺲 and 儁. 鵕 and 皴 put the semantic component
   after 夋. The two 晙 readings share the gloss ‘early’.
-  The remaining received-form decisions concern variants (脧, 𡱥,
-  𠣟, 䝜, 鋑, 埈, 𡺲 and 鵔), nested 𩆑 under 酸, and the
-  集韻 readings of 睃 and the 宥/諄 evidence for 䞭. Do not treat
-  濬, 寯 or 儁 as direct 夋 merely because they share a small rhyme.
-  Then close the historical hierarchy and notation cases separately
-  from the unresolved origins of 夋.
+  Added 䝜, 鋑, 誜, 䞭, 睃 and 鵔 under 夋, and 𩆑 under 酸:
+  the last writes 雨 over the whole graph 酸. 䝜 and 鋑 are displayed
+  as attested variant graphs with 夋; 鵔 transposes the components of
+  鵕. The 宥 and 諄 entries of 䞭 are separate readings; the reason for
+  the unexpected 宥 category remains open. 睃 distinguishes the name
+  of 魯文王 from ‘to look’. Recorded 脧 and 𡱥 for the anatomical
+  sense, 𠣟 under both witnessed 踆/竣 readings, and 埈 and 𡺲
+  as variants of 陖 and 峻 respectively. 傻 has 𡕩 rather than 夋.
+  濬, 寯 and 儁 do not belong directly under 夋, even where they
+  overlap in use or rhyme. Likewise 舜, 蕣, 瞬 and 僢 do not enter
+  directly under 允 or 夋; the 舜 comparison remains in commentary.
+  充 has its own entry (15-05); 𠅣 and 𡕬 belong with 亢, not here.
+  Restored the classical uses of 逡 ‘swift’ and 浚 ‘draw water out;
+  deep’ without duplicating the readings. The Schuessler and Karlgren
+  comparisons support keeping received nesting distinct from competing
+  historical analyses, now also citing 蘇建洲's published account.
+  Reviewed all 74 parsed historical surface variants as versions of
+  their entries, not additional proposals. Retain the numbered 夋
+  heading and its current member notation, not the old `shun` assignment.
+  Keep 䘒 beneath 夋, using the canonical `sangu` for its 血 instead of
+  the old literal marker. Restore the attested inventory label `lepus`
+  for 兔 in 㕙; the bare/alternate root and the duplicate 允 nested
+  beneath 㕙 are artifacts of past generated layouts, not independent
+  analyses. The 魂 alternations `-won`/`-wən` in older renderings
+  represent transcription differences, not extra readings.
+  The fixed inventory comprises source and archived proposals, the local
+  reference imports, relevant 廣韻 small rhymes and targeted 集韻 or
+  other witnesses, with both private sources assessed separately.
+  The open questions about 允–夋 affinity and the bronze 㽙 readings
+  do not keep that inventory in progress.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group
@@ -314,3 +340,19 @@ private workspace. Continue the retrospective audit at the graph-reading
 and hierarchy level, starting with the historical differences in the
 series above. Mark a case resolved once the applicable evidence and its
 canonical disposition have been checked.
+
+The next bounded closeout is **16-07 爻**. Start with the seven matched
+archive proposals and the workbook and manuscript sections, then verify
+the remaining direct 爻 and 肴 members and the 交/駁 boundaries.
+Regenerate the retrospective queue using the fixed corpus documented in
+`reports/hand_authored_historical_comparison.md`.
+
+## Deferred expansion beyond the reviewed series
+
+- **K. 469 and K. 466:** Review 舜/䑞 and their graphic family as a
+  separate inventory, and give 濬 its own treatment when 34-32 is
+  addressed. The received spelling and lexical cross-references in
+  34-23 are not substitutes for those series reviews.
+- **34-23 variant orthography:** A wider study of spellings such
+  as 𢓭, 𣜤 and permutations of 鵔 can be pursued separately from
+  the reviewed graph and reading inventory.
