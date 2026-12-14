@@ -295,7 +295,7 @@
     {
       "character": "䶥",
       "in_tex": false,
-      "render_latex": "䶥\n{\\large{\\textsuperscript{dent·}tsa₅}},\n\\textit{tṣae};\n\\textit{dẓae};",
+      "render_latex": "䶥\n{\\large{\\textsuperscript{dent·}tsa₅}},\n\\textit{tṣae};\n\\textit{dẓae};\n\\textit{tṣiə};",
       "editorial_decision": {
         "id": "gsc-01-57-䶥",
         "status": "independently-verified-and-incorporated",
@@ -314,6 +314,12 @@
             "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
             "location": "卷二, 下平聲, 麻韻, 楂小韻, fol. 22",
             "fanqie": "鉏加切"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 247",
+            "url": "https://ytenx.org/kyonh/sieux/247/"
           }
         ],
         "canonical_integration": "incorporated",
@@ -332,7 +338,8 @@
         "authoritative_source": "澤存堂本 廣韻",
         "display_forms": [
           "tṣae",
-          "dẓae"
+          "dẓae",
+          "tṣiə"
         ],
         "needs_investigation": false
       },
@@ -373,6 +380,20 @@
             "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg"
           },
           "editorial_note": "卷二, 下平聲, 麻韻, 楂小韻, fol. 22"
+        },
+        {
+          "id": "01-57-䶥-tṣiə",
+          "status": "approved",
+          "reading": "tṣiə",
+          "english": "uneven teeth",
+          "fanqie": "側魚切",
+          "source_gloss_chinese": "齒不齊皃",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 247",
+            "url": "https://ytenx.org/kyonh/sieux/247/"
+          }
         }
       ]
     },
@@ -685,6 +706,537 @@
           "editorial_note": "卷二, 下平聲, 歌韻, 醝小韻, fol. 18"
         }
       ]
+    },
+    {
+      "character": "𣻐",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{aq·}tsa}},",
+      "render_latex": "𣻐\n{\\large{\\textsuperscript{aq·}tsa}},\n\\textit{tshiə};",
+      "editorial_decision": {
+        "id": "gsc-01-57-𣻐",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 01-57 spelling using 虘 and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 233",
+            "url": "https://ytenx.org/kyonh/sieux/233/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "tshiə"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-𣻐-tshiə",
+          "status": "approved",
+          "reading": "tshiə",
+          "english": "a tributary of the Luo in Beidi",
+          "fanqie": "七余切",
+          "source_gloss_chinese": "說文云水出北地直路西東入洛",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 233",
+            "url": "https://ytenx.org/kyonh/sieux/233/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "source": "Received graphic composition"
+      },
+      "semantic_assignment": {
+        "abbreviation": "aq",
+        "position": "prefix-dot",
+        "semantic_component": "氵",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "𡳆",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{tsa}},",
+      "render_latex": "𡳆\n{\\large{tsa}},\n\\textit{tshiə};",
+      "editorial_decision": {
+        "id": "gsc-01-57-𡳆",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 01-57 spelling using 虘 and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 233",
+            "url": "https://ytenx.org/kyonh/sieux/233/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "tshiə"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-𡳆-tshiə",
+          "status": "approved",
+          "reading": "tshiə",
+          "english": "this",
+          "fanqie": "七余切",
+          "source_gloss_chinese": "此也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 233",
+            "url": "https://ytenx.org/kyonh/sieux/233/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "蔖",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{herb·}tsa}},",
+      "render_latex": "蔖\n{\\large{\\textsuperscript{herb·}tsa}},\n\\textit{dza};\n\\textit{tshuX};",
+      "editorial_decision": {
+        "id": "gsc-01-57-蔖",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 01-57 spelling using 虘 and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 730",
+            "url": "https://ytenx.org/kyonh/sieux/730/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1378",
+            "url": "https://ytenx.org/kyonh/sieux/1378/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "dza",
+          "tshuX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-蔖-dza",
+          "status": "approved",
+          "reading": "dza",
+          "english": "in 蓾蔖, a grass used as a shoe lining",
+          "fanqie": "昨何切",
+          "source_gloss_chinese": "爾雅曰蓾蔖郭璞曰作履苴草又采古切蓾音魯",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 730",
+            "url": "https://ytenx.org/kyonh/sieux/730/"
+          }
+        },
+        {
+          "id": "01-57-蔖-tshuX",
+          "status": "approved",
+          "reading": "tshuX",
+          "english": "withered grass; also in 蓾蔖, a grass used as a shoe lining",
+          "fanqie": "采古切",
+          "source_gloss_chinese": "草死爾雅曰蓾蔖郭璞云作履苴草采古切二",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1378",
+            "url": "https://ytenx.org/kyonh/sieux/1378/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "source": "Received graphic composition"
+      },
+      "semantic_assignment": {
+        "abbreviation": "herb",
+        "position": "prefix-dot",
+        "semantic_component": "艹",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "䠡",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{ped·}tsa}},",
+      "render_latex": "䠡\n{\\large{\\textsuperscript{ped·}tsa}},\n\\textit{dza};",
+      "editorial_decision": {
+        "id": "gsc-01-57-䠡",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 01-57 spelling using 虘 and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 730",
+            "url": "https://ytenx.org/kyonh/sieux/730/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "dza"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-䠡-dza",
+          "status": "approved",
+          "reading": "dza",
+          "english": "tread",
+          "fanqie": "昨何切",
+          "source_gloss_chinese": "蹋也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 730",
+            "url": "https://ytenx.org/kyonh/sieux/730/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "source": "Received graphic composition"
+      },
+      "semantic_assignment": {
+        "abbreviation": "ped",
+        "position": "prefix-dot",
+        "semantic_component": "足",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "謯",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{dic·}tsa}},",
+      "render_latex": "謯\n{\\large{\\textsuperscript{dic·}tsa}},\n\\textit{tsiae};\n\\textit{tṣaeX};",
+      "editorial_decision": {
+        "id": "gsc-01-57-謯",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 01-57 spelling using 虘 and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 771",
+            "url": "https://ytenx.org/kyonh/sieux/771/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1788",
+            "url": "https://ytenx.org/kyonh/sieux/1788/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "tsiae",
+          "tṣaeX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-謯-tsiae",
+          "status": "approved",
+          "reading": "tsiae",
+          "english": "an old expression glossed 𧨹, of uncertain meaning",
+          "fanqie": "子邪切",
+          "source_gloss_chinese": "說文𧨹也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 771",
+            "url": "https://ytenx.org/kyonh/sieux/771/"
+          }
+        },
+        {
+          "id": "01-57-謯-tṣaeX",
+          "status": "approved",
+          "reading": "tṣaeX",
+          "english": "in 謯訝, scold",
+          "fanqie": "側下切",
+          "source_gloss_chinese": "謯訝訶皃",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1788",
+            "url": "https://ytenx.org/kyonh/sieux/1788/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "source": "Received graphic composition"
+      },
+      "semantic_assignment": {
+        "abbreviation": "dic",
+        "position": "prefix-dot",
+        "semantic_component": "言",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "㜘",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{fem·}tsa}},",
+      "render_latex": "㜘\n{\\large{\\textsuperscript{fem·}tsa}},\n\\textit{tsiae};",
+      "editorial_decision": {
+        "id": "gsc-01-57-㜘",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 01-57 spelling using 虘 and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 771",
+            "url": "https://ytenx.org/kyonh/sieux/771/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "tsiae"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-㜘-tsiae",
+          "status": "approved",
+          "reading": "tsiae",
+          "english": "arrogant",
+          "fanqie": "子邪切",
+          "source_gloss_chinese": "憍也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 771",
+            "url": "https://ytenx.org/kyonh/sieux/771/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "source": "Received graphic composition"
+      },
+      "semantic_assignment": {
+        "abbreviation": "fem",
+        "position": "prefix-dot",
+        "semantic_component": "女",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "摣",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{man·}tsa}},",
+      "render_latex": "摣\n{\\large{\\textsuperscript{man·}tsa}},\n\\textit{ṇae};",
+      "editorial_decision": {
+        "id": "gsc-01-57-摣",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 01-57 spelling using 虘 and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 777",
+            "url": "https://ytenx.org/kyonh/sieux/777/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ṇae"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-摣-ṇae",
+          "status": "approved",
+          "reading": "ṇae",
+          "english": "take hold of something",
+          "fanqie": "女加切",
+          "source_gloss_chinese": "取也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 777",
+            "url": "https://ytenx.org/kyonh/sieux/777/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "source": "Received graphic composition"
+      },
+      "semantic_assignment": {
+        "abbreviation": "man",
+        "position": "prefix-dot",
+        "semantic_component": "手",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "覰",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{tsa\\textsuperscript{·vid}}},",
+      "render_latex": "覰\n{\\large{tsa\\textsuperscript{·vid}}},\n\\textit{tshiəH};",
+      "editorial_decision": {
+        "id": "gsc-01-57-覰",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 01-57 spelling using 虘 and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2294",
+            "url": "https://ytenx.org/kyonh/sieux/2294/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "tshiəH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-覰-tshiəH",
+          "status": "approved",
+          "reading": "tshiəH",
+          "english": "look on the sly",
+          "fanqie": "七慮切",
+          "source_gloss_chinese": "伺視也七慮切六",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2294",
+            "url": "https://ytenx.org/kyonh/sieux/2294/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "source": "Received graphic composition"
+      },
+      "semantic_assignment": {
+        "abbreviation": "vid",
+        "position": "suffix-dot",
+        "semantic_component": "見",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "䁦",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{ocul·}tsa}},",
+      "render_latex": "䁦\n{\\large{\\textsuperscript{ocul·}tsa}},\n\\textit{tshiəH};",
+      "editorial_decision": {
+        "id": "gsc-01-57-䁦",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 01-57 spelling using 虘 and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2294",
+            "url": "https://ytenx.org/kyonh/sieux/2294/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "tshiəH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-57-䁦-tshiəH",
+          "status": "approved",
+          "reading": "tshiəH",
+          "english": "look on the sly, also written 覰",
+          "fanqie": "七慮切",
+          "source_gloss_chinese": "上同",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2294",
+            "url": "https://ytenx.org/kyonh/sieux/2294/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "虘",
+        "source": "Received graphic composition"
+      },
+      "semantic_assignment": {
+        "abbreviation": "ocul",
+        "position": "prefix-dot",
+        "semantic_component": "目",
+        "source": "Received graph and existing semantic inventory"
+      }
     }
   ],
   "all_candidates": [
@@ -4148,11 +4700,86 @@
           }
         }
       ]
+    },
+    {
+      "id": "01-57-𪓐-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-57:1",
+      "character": "𪓐",
+      "before": "{\\includegraphics[width=4.2mm]{U+2A4D0.png}}\n{\\large{{\\textsuperscript{acu·}}tsa}},\n\\textit{tṣhiəX};\t%tsrhjoX\t0046r'",
+      "after": "{\\includegraphics[width=4.2mm]{U+2A4D0.png}}\n{\\large{{\\textsuperscript{acu·}}tsa}},\n\\textit{tṣhiəX} ‘brightly colored, as of clothes’;\t%tsrhjoX\t0046r'",
+      "readings": [
+        {
+          "reading": "tṣhiəX",
+          "fanqie": "創舉切",
+          "english_gloss": "brightly colored, as of clothes",
+          "source_gloss": "說文曰會五綵鮮皃引詩云衣裳𪓐𪓐",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1339",
+            "url": "https://ytenx.org/kyonh/sieux/1339/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-57-𠭯-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-57:1",
+      "character": "𠭯",
+      "before": "{\\includegraphics[width=4.2mm]{U+20B6F.png}}\n%⿰虘又\t%zha1\n{\\large{tsa{\\textsuperscript{·dextr}}}},\n\\textit{tṣae};\t%tsrae\t0046v'",
+      "after": "{\\includegraphics[width=4.2mm]{U+20B6F.png}}\n%⿰虘又\t%zha1\n{\\large{tsa{\\textsuperscript{·dextr}}}},\n\\textit{tṣae} ‘reach down to take an object’;\t%tsrae\t0046v'",
+      "readings": [
+        {
+          "reading": "tṣae",
+          "fanqie": "側加切",
+          "english_gloss": "reach down to take an object",
+          "source_gloss": "又卑也",
+          "source": {
+            "work": "說文解字",
+            "location": "又部, 𠭯",
+            "url": "https://www.zdic.net/hans/%F0%A0%AD%AF"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-57-楂-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-57:1",
+      "character": "楂",
+      "before": "楂\t%zha1\n\\textit{tṣae};\t%tsrae\t0046u'",
+      "after": "楂\t%zha1\n\\textit{tṣae} ‘a sour fruit, also written 樝’;\t%tsrae\t0046u'\n\\textit{dẓae} ‘floating wood’;",
+      "readings": [
+        {
+          "reading": "tṣae",
+          "fanqie": "側加切 (樝)",
+          "english_gloss": "a sour fruit, also written 樝",
+          "source_gloss": "植物名",
+          "source": {
+            "work": "異體字字典",
+            "location": "B01762, 楂",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=60515&la=0"
+          }
+        },
+        {
+          "reading": "dẓae",
+          "fanqie": "鉏加切",
+          "english_gloss": "floating wood",
+          "source_gloss": "水中浮木",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 麻韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/麻第九"
+          }
+        }
+      ]
     }
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The received \\textit{Shuowen} identifies 虘 as the phonetic of 𪓐, 𠭯 and 䣜. It quotes 𪓐 in the line 衣裳楚楚 of the received \\textit{Shijing} (蜉蝣). The \\textit{Guangyun} gives that graph 創舉切 in 語 and places 䣜 together with 虘 at 昨何切 in 歌, glossing 䣜 as a county name. The entry for 虘 at 昨何切 also records the alternate fanqie 才都切. At 側加切 the \\textit{Guangyun} records the fruit name 樝 with the alternative spelling 柤, which uses 且 directly. It also gives 䶥 ‘uneven teeth’ under both 側加切 and 鉏加切, with the same compound 䶥齖 in both groups.",
+    "text": "The received \\textit{Shuowen} identifies 虘 as the phonetic of 𪓐, 𠭯 and 䣜. It quotes 𪓐 in the line 衣裳楚楚 of the received \\textit{Shijing} (蜉蝣). The \\textit{Guangyun} gives that graph 創舉切 in 語 and places 䣜 together with 虘 at 昨何切 in 歌, glossing 䣜 as a county name. The entry for 虘 at 昨何切 also records the alternate fanqie 才都切. At 側加切 the \\textit{Guangyun} records the fruit name 樝 with the alternative spelling 柤, which uses 且 directly. It also gives 䶥 ‘uneven teeth’ under both 側加切 and 鉏加切, with the same compound 䶥齖 in both groups.\\par The \\textit{Guangyun} also enters 䶥 under 側魚切, with the uneven-teeth sense. This reading in 魚 is distinct from the two entries in 麻. The 說文 links 𠭯 to 虘; the received text and Duan's interpretation describe reaching down with the hand. The same lexicographic tradition attests the hand spelling 摣, but the 廣韻 has it at 女加切, so its reading is not copied from the inherited image 𠭯.\\par The fruit spelling 楂 retains its sour-fruit reading; the \\textit{Jiyun} attests a voiced reading of 楂 for floating wood. The latter is not a second reading of the exact fruit spelling 樝. The \\textit{Guangyun} describes 覰 and 䁦 as variants at 七慮切, while 蔖 has separate entries at 昨何切 and 采古切, both citing 蓾蔖 but with an additional withered-grass sense in the latter. For 謯 under 子邪切 the \\textit{Guangyun} quotes the uncertain 𧨹 gloss; Duan does not claim to know the meaning of the corresponding \\textit{Shuowen} expression. This differs from scolding at 側下切 and from the textual use of 謯 as an old spelling of 詛.",
     "sources": [
       {
         "work": "廣韻",
@@ -4198,6 +4825,33 @@
         "witness": "大徐本",
         "location": "邑部 䣜",
         "url": "https://ctext.org/dictionary.pl?char=%E4%A3%9C&if=gb"
+      },
+      {
+        "work": "異體字字典",
+        "location": "B01762, 楂",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=60515&la=0"
+      },
+      {
+        "work": "說文解字",
+        "location": "又部, 𠭯",
+        "url": "https://www.zdic.net/hans/%F0%A0%AD%AF"
+      },
+      {
+        "work": "異體字字典",
+        "location": "B04725, 謯",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=71510&la=0"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "小韻 247",
+        "url": "https://ytenx.org/kyonh/sieux/247/"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "小韻 2294",
+        "url": "https://ytenx.org/kyonh/sieux/2294/"
       }
     ]
   }

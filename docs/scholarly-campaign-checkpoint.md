@@ -607,6 +607,14 @@ not make simple 戈 the established phonetic. The proposed relationship
 between 戈 and 弋 in 鳶/𬷁 remains unresolved, as does a single
 phonological derivation for the inherited 戈 and 划 words.
 
+**01-57 且/虘 — direct 虘 pass.** Retained the images of 𪓐 and 𠭯
+with reading-specific glosses. Added nine exact 廣韻 graphs beneath
+虘 and distinguished the 魚 reading of 䶥 from its two 麻 readings.
+Kept the unascertained 子邪切 gloss of 謯 apart from its scolding sense.
+The 集韻 reading of 楂 for floating wood is not assigned to 樝. The
+昨誤切 headgraph, direct 且 compounds and explicitly derived branches
+remain in scope for the closeout.
+
 Continue the outstanding **01-57 且/虘** review,
 then **29-05 季** and the **01-08/35-01/35-21 去/劫** problem.
 The frozen-corpus recipe remains in

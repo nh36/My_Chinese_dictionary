@@ -428,6 +428,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for character in '㪥皻𤹡𥡧㢒䣜':
             self.assertIn(f'\n{character}\n', added)
 
+    def test_cuo_keeps_readings_with_their_exact_spellings(self):
+        body = self.entry('01-57')
+        inherited, added = body.split('% Proposed additions', 1)
+        fruit = inherited.split('楂\t', 1)[1].split(r'\begin{itemize}', 1)[0]
+        self.assertIn(r'\textit{dẓae} ‘floating wood’', fruit)
+        pear = inherited.split('樝\t', 1)[1].split('U+20B6F.png', 1)[0]
+        self.assertNotIn(r'\textit{dẓae}', pear)
+        self.assertIn(r'\textit{tṣiə} ‘uneven teeth’', added.split('\n䶥\n', 1)[1].split('\n皻\n', 1)[0])
+        plant = added.split('\n蔖\n', 1)[1].split('\n䠡\n', 1)[0]
+        self.assertIn(r'\textit{dza} ‘in 蓾蔖', plant)
+        self.assertIn(r'\textit{tshuX} ‘withered grass', plant)
+
     def test_scholarly_decisions_reach_rendering(self):
         entry = self.entry('06-13')
         for value in ('lyṅ', 'lym', '朕', '栚', 'Baxter and Sagart'):

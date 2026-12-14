@@ -249,3 +249,12 @@ from exact to display-only. The six historical presentations include an
 older single-reading 划 and the literal 𢦚 already represented by
 `U+2299A.png`; the latter is not an omitted reading. The frozen proposal
 corpus has no 19-01 key, and its aggregate classes are unchanged.
+
+### After the direct 虘 pass
+
+The book has 6,934 parsed occurrences in 922 series. Of the 912 original
+occurrences, 796 match exactly, 75 differ only in display, and 41 have
+changed reading sets. The image glosses are display-only; the additional
+楂 reading changes its reading set. Archive proposal classes remain
+unchanged. The literal 𪓐 and 𠭯 occurrences are to be checked against
+their inherited images rather than treated as omitted readings.
