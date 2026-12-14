@@ -570,6 +570,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for form in ('qiɨyX', 'qəyX', 'qwəyH'):
             self.assertIn(rf'\textit{{{form}}}', cover)
 
+    def test_wei_distinguishes_the_plant_readings_and_the_voiceless_branch(self):
+        body = self.entry('27-18')
+        plant = body.split('\n薇\n', 1)[1].split('\n䉠\n', 1)[0]
+        self.assertIn(r"\textit{miɨy} ‘an edible plant with leaves like beans’", plant)
+        self.assertIn(r"\textit{miy} ‘the plant called 垂水 in the Erya’", plant)
+        pennant = body.split(r'\item {\Large{徽}}', 1)[1].split('\n幑\n', 1)[1]
+        self.assertIn(r"\textit{hiwɨy} ‘a banner or pennant’", pennant)
+        self.assertIn('季庚子問於孔子', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

@@ -912,3 +912,13 @@ parsed same-series readings. 衣, 依, 哀 and 偯 match exactly;
 historical surfaces differ only in display and two expand.
 The placement and head-graph dispositions leave 581 unadjudicated
 same-series no-reading flags.
+
+### 27-18 𢼸/微/徽: retain the two reading groups and the voiceless branch
+
+The book has 7,786 parsed occurrences across 961 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,709 exact, 97 partial, 13 different, and 658 without
+parsed same-series readings. 𢼸, 微, 媺 and 徽 match exactly;
+薇 retains 無非 and gains 武悲. Six historical surfaces differ
+only in display and two expand. The placement and head-graph
+dispositions leave 576 unadjudicated same-series no-reading flags.
