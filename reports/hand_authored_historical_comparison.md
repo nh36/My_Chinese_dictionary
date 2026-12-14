@@ -551,3 +551,35 @@ all eight archive surfaces are cross-series placements. The
 printed 27-20 is instead 虫 ‘snake’, explicitly compared
 with 27-19 虺. Its rising reading is not one of these five
 archived keys and still needs canonical treatment.
+
+### Original reading-set differences: additions versus replacements
+
+Of the 63 original reading-set flags, 58 still have every
+original reading on one canonical occurrence of the same
+graph expression in the same series. Compare occurrences at
+the original parent path first when it still exists; do not
+pool readings from different occurrences of a graph.
+These 58 are expanded reading sets, not lost readings:
+
+| Series | Expanded sets |
+|---|---:|
+| 01-01 古 | 12 |
+| 01-43 予 | 5 |
+| 01-57 且 | 9 |
+| 10-10 區 | 2 |
+| 18-01 可 | 9 |
+| 18-04 加 | 1 |
+| 18-09 它 | 16 |
+| 18-15 沙 | 3 |
+| 19-01 戈 | 1 |
+
+The other five are accounted for individually. In 18-01,
+呵 and 訶 replace inherited `ḫa` with `ha`: 虎何切 is
+曉, and Mand2MC agrees. 呵 additionally has the independent
+departing 呼箇切. In 18-09 the original parse associates
+`tha` with 地; 託何切 and Mand2MC assign it to 他.
+Likewise the original parse associates `・uw` with 饇
+in 10-10, but Mand2MC and the original comment identify
+樞. In 19-22, `swaeX` and `swaX` for 瑣 both represent
+the same 蘇果切 witness; only `swaX` is displayed. None
+of these five is an unaccounted-for reading loss.

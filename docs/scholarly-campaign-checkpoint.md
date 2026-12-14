@@ -785,6 +785,12 @@ adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
 changes a graph–reading key or parent path.
+Of the 63 original reading-set flags, 58 retain all inherited
+readings on a single canonical occurrence. The other five
+are the evidenced 呵 and 訶 corrections, the parsing
+reassociations from 地 to 他 and 饇 to 樞, and the
+duplicate 蘇果切 transcription of 瑣. These are itemized
+in the historical comparison report.
 
 **25-35 耎 — bounded review complete.** The 28 graphs
 include all 26 direct-screen expressions (42 exact Guangyun
