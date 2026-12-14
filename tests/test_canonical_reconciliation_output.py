@@ -380,6 +380,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{ṅwət} ‘the nose’", nose)
         self.assertIn(r"\textit{hwəy} ‘of a pig, root up the ground’", nose)
 
+    def test_ren_keeps_readings_with_their_own_graphic_branches(self):
+        body = self.entry('32-28').split(r'\par ', 1)[0]
+        kindness, grain = body.split(r'\item {\Large{仁}}', 1)[1].split(r'\item {\Large{年}}', 1)
+        grain, numeral = grain.split(r'\item {\Large{千}}', 1)
+        self.assertIn('\n忎\n', kindness)
+        self.assertIn('\n芢\n', kindness)
+        self.assertNotIn('\n𡰥\n', kindness)
+        locality = grain.split('\n𨚶\n', 1)[1]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', locality), ['nen', 'neṅ'])
+        grass = numeral.split('\n芊\n', 1)[1].split('\n谸\n', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', grass), ['tshen', 'tshenH'])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

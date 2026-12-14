@@ -732,3 +732,15 @@ parsed same-series readings. Five 31-10 keys match exactly;
 surfaces differ only in display; the sixth expands 扤.
 The four placement-only groups and the adjudicated 14-14
 head-graph flag leave 667 unadjudicated same-series no-reading flags.
+
+### 32-28 人/仁/年/千: distinguish the three rhyme-book groups
+
+The book has 7,530 parsed occurrences across 945 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,648 exact, 75 partial, 11 different, and 743 without
+parsed same-series readings. Five 32-28 keys match exactly;
+芊 retains 蒼先切 and gains the separately glossed 倉甸切.
+Nine historical surfaces differ only in display; the two 芊
+surfaces have expanded readings. After the placement-only groups
+and the adjudicated 14-14 head-graph flag, 661 same-series
+no-reading flags remain unadjudicated.
