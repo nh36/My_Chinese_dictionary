@@ -111,6 +111,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('pairs 葰 and 𦹿 as spellings of the county name', body)
         self.assertNotIn('\n𦹿\n', body)
 
+    def test_yun_series_distinguishes_the_jin_jiang_ding_transcriptions(self):
+        body = self.entry('34-23')
+        self.assertIn('韓城鼎 (晉姜鼎, 集成 2826)', body)
+        self.assertIn('劉敞 writes 畯, while 楊南仲 writes 㽙 and tentatively reads it as 允', body)
+
     def test_qian_preserves_guangyun_reading_and_adds_jiyun_readings(self):
         body = self.entry('34-23')
         qian = body.split('\n悛\t%quan1\n', 1)[1].split('\n狻\t', 1)[0]

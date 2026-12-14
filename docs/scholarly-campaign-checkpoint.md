@@ -87,9 +87,11 @@ decisions separately as their inventories are verified.
   versus a type of spear, licking versus sucking, and the 濟 River versus
   a river not identified in the 集韻 entry. Check the printed 吮 獮
   readings where the transcribed and indexed fanqie differ, and verify
-  whether the 欲雪切 group prints 鈗 or only a form of 銳. The proposed
-  relation of 㽙 to both 允 and 畯 still requires comparing the 字彙補
-  citation of the 韓城鼎 with the early forms read 畯. Start with
+  whether the 欲雪切 group prints 鈗 or only a form of 銳. The 韓城鼎
+  cited by 字彙補 for 㽙 is the 晉姜鼎 (集成 2826). 歐陽修 records
+  劉敞’s transcription 畯 and 楊南仲’s 㽙, tentatively read 允.
+  The commentary records the difference and leaves the inherited
+  placement and reading of 㽙 unchanged. Compare
   陳致’s [「允」「㽙」「畯」試釋](https://jas.hkbu.edu.hk/content/dam/jas-assets/publications/bulletin-of-the-jao-tsung-i-academy-of-sinology/inaugural-issue-april-2014/8.pdf)
   and 布之道’s [説字小記（一）](https://www.fdgwz.org.cn/Web/Show/11258);
   they differ over how to read the graph in the 大盂鼎 and 大克鼎.
