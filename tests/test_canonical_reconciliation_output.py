@@ -624,6 +624,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('嘳', body)
         self.assertIn('嘳 also writes the sigh word', commentary)
 
+    def test_kun_distinguishes_the_three_readings_of_the_hand_compound(self):
+        body = self.entry('34-09')
+        hand = body.split('\n捆\n', 1)[1].split('\n稇\n', 1)[0]
+        self.assertIn(r"\textit{khwənX} ‘beat woven material", hand)
+        self.assertIn(r"\textit{khwənH} ‘bind together, as a bundle of arrows’", hand)
+        self.assertIn(r"\textit{hwən} ‘push by hand", hand)
+        wood = body.split(r'\item {\Large{梱}}', 1)[1].split('\n閫\n', 1)[0]
+        self.assertIn(r"\textit{khwənX} ‘a wooden door stop or threshold’", wood)
+        self.assertIn(r"\textit{ṅwən} ‘a tree name", wood)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

@@ -963,3 +963,13 @@ are 5,726 exact, 100 partial, 13 different, and 638 without
 parsed same-series readings. All five 胃 keys match exactly;
 six historical surfaces differ only in display. The placement
 and head-graph dispositions leave 556 unadjudicated flags.
+
+### 34-09 困: distinguish the threshold and bundling readings
+
+The book has 7,872 parsed occurrences across 966 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,729 exact, 102 partial, 13 different, and 633 without
+parsed same-series readings. 困, 悃 and 稇 match exactly;
+梱 and 捆 have additional readings. Six historical surfaces
+differ only in display and four expand. The placement and
+head-graph dispositions leave 551 unadjudicated flags.
