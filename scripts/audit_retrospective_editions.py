@@ -35,6 +35,7 @@ GRAPH_TOKEN = re.compile(GRAPH)
 GRAPH_EXPRESSION = re.compile(rf"(?:{GRAPH}|\s|[,，、/＝=~≈∼()（）\[\]·・:：*†?？])+")
 CODEPOINT_IMAGE = re.compile(r"U\+([0-9A-Fa-f]{4,6})\.png")
 READING = re.compile(r"\\textit\{([^{}]+)\}")
+GLOSS_BEFORE_READING = re.compile(r"\s*‘(?:[^’]|’(?=\w))*’\s*[;,]\s*(?=\\textit\{)")
 ROOT_LINE = re.compile(r"^(?:[=:]\s*)?\{?\\large\{")
 IMAGE = re.compile(r"\\includegraphics(?:\[[^]]*\])?\{([^{}]+)\}")
 FOOTNOTE = re.compile(r"\\(?:footnote|baxtersagartnote)\s*\{")
@@ -66,8 +67,9 @@ def graph_expression(text: str) -> tuple[str, ...]:
 
 
 def reading_forms(text: str) -> tuple[list[str], str]:
-    """Read consecutive italic groups before gloss or note text."""
+    """Read inline forms, including forms separated by quoted glosses."""
     forms = []
+    gloss_tail = ""
     while match := READING.match(text):
         readings = [token.strip() for token in match[1].split(",")]
         if not all(
@@ -78,7 +80,10 @@ def reading_forms(text: str) -> tuple[list[str], str]:
             break
         forms.extend(readings)
         text = text[match.end():].lstrip(" ,;.")
-    return forms, text
+        if gloss := GLOSS_BEFORE_READING.match(text):
+            gloss_tail = gloss_tail or text
+            text = text[gloss.end():]
+    return forms, gloss_tail or text
 
 
 @dataclass

@@ -157,3 +157,9 @@ nor archived comparison classes change. In 16-27, 擾 and monkey 獶
 retain their archive reading sets; the two false placements remain
 deliberately absent. The dog-name 獶 is a separate occurrence under
 13-14, not an additional reading in the 16-27 comparison.
+
+The inline-gloss parser repair changes the original comparison to
+837 exact displays, 55 display-only differences and 20 changed
+reading sets. It recovers the already-printed departing reading
+of 沙 and the rising reading of 娑 after their first glosses. The
+archive counts, occurrence count and canonical TeX are unchanged.

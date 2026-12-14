@@ -76,6 +76,18 @@ class RetrospectiveSurfaceTests(unittest.TestCase):
         self.assertFalse(missing["historical_readings_retained"])
         self.assertTrue(expanded["historical_readings_retained"])
 
+    def test_readings_continue_after_inline_glosses_but_not_prose(self):
+        source = r"""\gsctarget{99-01}
+甲
+\textit{ka} ‘one’s share’; \textit{kaH} ‘an alternate sense’; compare \textit{ki}.
+乙
+\textit{ʔit};"""
+        records, diagnostics = extract_surface(source)
+        self.assertFalse(diagnostics)
+        self.assertEqual(records[0].readings, ["ka", "kaH"])
+        self.assertEqual(records[0].glosses, [source.splitlines()[2]])
+        self.assertEqual(records[1].readings, ["ʔit"])
+
     def test_readings_survive_root_equation_split_over_several_lines(self):
         source = r"""\gsctarget{99-01}
 \begin{itemize}
