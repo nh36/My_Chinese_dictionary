@@ -1081,7 +1081,8 @@
         "display_forms": [
           "dzwən",
           "tshwin",
-          "tṣwin"
+          "tṣwin",
+          "tswən"
         ],
         "mand2mc_nwh_forms": [
           "dzwən"
@@ -1158,9 +1159,24 @@
       "resolved_node_root": null,
       "approved_added_readings": [
         "tshwin",
-        "tṣwin"
+        "tṣwin",
+        "tswən"
       ],
       "reading_glosses": [
+        {
+          "id": "34-23-踆-dzwən",
+          "status": "approved",
+          "reading": "dzwən",
+          "english": "to kick back at someone",
+          "source_gloss_chinese": "以足逆躢曰踆",
+          "fanqie": "徂昆切",
+          "source": {
+            "work": "集韻",
+            "location": "卷二, 平聲, 魂韻, 存小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷02/魂第二十三",
+            "witness": "四庫全書本 transcription"
+          }
+        },
         {
           "id": "34-23-踆-tshwin",
           "status": "approved",
@@ -1186,6 +1202,20 @@
             "work": "集韻",
             "location": "卷二, 平聲二, 諄韻, 壯倫切, following 一均切",
             "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷02/諄第十八",
+            "witness": "四庫全書本 transcription"
+          }
+        },
+        {
+          "id": "34-23-踆-tswən",
+          "status": "approved",
+          "reading": "tswən",
+          "english": "to squat, as in the Zhuangzi",
+          "source_gloss_chinese": "蹲也莊子踆於𥧾水",
+          "fanqie": "租昆切",
+          "source": {
+            "work": "集韻",
+            "location": "卷二, 平聲, 魂韻, 尊小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷02/魂第二十三",
             "witness": "四庫全書本 transcription"
           }
         }
@@ -1410,6 +1440,21 @@
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ager·}lur}},",
       "render_latex": "㽙\t%yun3\n{\\large{\\textsuperscript{ager·}lur}},\n\\textit{yiwinX};\t%0468d",
+      "reading_glosses": [
+        {
+          "id": "34-23-㽙-yiwinX",
+          "status": "approved",
+          "reading": "yiwinX",
+          "english": "old spelling of 允 in the Zihui bu",
+          "source_gloss_chinese": "古允字",
+          "source": {
+            "work": "字彙補",
+            "location": "午集, 田部, 頁134, 下右, 㽙",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=2402&la=0",
+            "witness": "異體字字典 A00265-001"
+          }
+        }
+      ],
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1956,6 +2001,34 @@
             "work": "廣韻",
             "location": "卷一, 上平聲, 諄韻, 逡小韻, 葉五十八至五十九",
             "url": "https://ytenx.org/kyonh/sieux/443/",
+            "witness": "澤存堂本"
+          }
+        },
+        {
+          "id": "34-23-捘-tswəyH",
+          "status": "approved",
+          "reading": "tswəyH",
+          "english": "to push",
+          "source_gloss_chinese": "推也",
+          "fanqie": "子對切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 隊韻, 晬小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2516/",
+            "witness": "澤存堂本"
+          }
+        },
+        {
+          "id": "34-23-捘-tswənH",
+          "status": "approved",
+          "reading": "tswənH",
+          "english": "to push, as in the Zuozhuan account of 涉佗 taking the lord of 衞 by the hand",
+          "source_gloss_chinese": "左傳曰涉佗捘衞侯之手",
+          "fanqie": "子寸切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 慁韻, 焌小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2629/",
             "witness": "澤存堂本"
           }
         }

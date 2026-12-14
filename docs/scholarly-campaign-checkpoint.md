@@ -108,6 +108,16 @@ decisions separately as their inventories are verified.
   陳致’s [「允」「㽙」「畯」試釋](https://jas.hkbu.edu.hk/content/dam/jas-assets/publications/bulletin-of-the-jao-tsung-i-academy-of-sinology/inaugural-issue-april-2014/8.pdf)
   and 布之道’s [説字小記（一）](https://www.fdgwz.org.cn/Web/Show/11258);
   they differ over how to read the graph in the 大盂鼎 and 大克鼎.
+  The original and current `main.tex` and the earlier pilot have no
+  34-23 block. All 25 archived K. 468 graph–reading proposals survive
+  in the same canonical series, including the 16 whose displayed sets
+  have gained readings. Glossed the inherited 㽙 reading as the
+  字彙補 spelling, not a resolution of the bronze reading. Glossed
+  both inherited departing-tone readings of 捘 from 廣韻; distinguished
+  踆 ‘to kick back’ (徂昆切) and ‘to squat’ (租昆切) in 集韻 魂.
+  The remaining membership check starts with the public Shengfu rows
+  for 允, 夋 and 俊 and their corresponding 廣韻 entries, not an
+  open-ended search through later dictionaries.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group

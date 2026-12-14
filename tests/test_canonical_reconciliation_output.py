@@ -126,8 +126,8 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
     def test_yun_series_keeps_glosses_with_their_readings(self):
         body = self.entry('34-23').split(r'\item {\Large{夋}}', 1)[1]
         for marker, readings in (
-            ('\n踆\t', (('dzwən', None), ('tshwin', 'to withdraw'), ('tṣwin', 'variant of 竣 (crouching or lying low)'))),
-            ('\n捘\t', (('tswəyH', None), ('tswənH', None), ('tshwin', 'to push'))),
+            ('\n踆\t', (('dzwən', 'to kick back at someone'), ('tshwin', 'to withdraw'), ('tṣwin', 'variant of 竣 (crouching or lying low)'), ('tswən', 'to squat, as in the Zhuangzi'))),
+            ('\n捘\t', (('tswəyH', 'to push'), ('tswənH', 'to push, as in the Zuozhuan account of 涉佗 taking the lord of 衞 by the hand'), ('tshwin', 'to push'))),
             ('\n逡\t', (('swinH', 'in 逡遒, a county name in 淮南'), ('tshwin', 'to withdraw, in 逡巡'))),
             ('\n㕙\t', (('tshwin', 'a crafty hare, as in 東郭㕙'), ('tswinH', 'a crafty hare'), ('swinH', 'a crafty hare'))),
             ('\n焌\t', (('tswinH', 'to kindle a fire'), ('tswənH', 'to kindle a fire, as in the 周禮 account of divination'), ('tshwit', 'to burn; also for a fire to go out'))),
@@ -153,6 +153,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         body = self.entry('34-23').split(r'\item {\Large{夋}}', 1)[0]
         self.assertIn(r"\textit{yiwinX} ‘to be trustworthy’;", body.split('\n㽙\t', 1)[0])
         for graph, readings in (
+            ('㽙', (('yiwinX', 'old spelling of 允 in the Zihui bu'),)),
             ('狁', (('yiwinX', 'in 獫狁, the name of a people'),)),
             ('鈗', (('yiwinX', 'a weapon carried by a court attendant'), ('yiweyH', 'a weapon carried by a court attendant, also written 鏸'), ('dwayH', 'a type of spear, also written 銳'))),
             ('𡴞', (('yiwinX', 'to advance'),)),
