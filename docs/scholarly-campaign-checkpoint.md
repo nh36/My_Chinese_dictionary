@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 933 are in the
-canonical document plan and 372 remain outside it.
-Of the inactive identifiers, 318 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 934 are in the
+canonical document plan and 371 remain outside it.
+Of the inactive identifiers, 317 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 829 same-series no-reading flags, 799 are in unclosed
+Of 821 same-series no-reading flags, 790 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -777,7 +777,7 @@ The three 25-35 耎 flags at 10-31 需 are accounted for
 in the closed 25-35 review.
 All eight 25-13 奐 flags match the present 23-12 placement.
 This does not settle the division of the two K. 167 groups.
-That leaves 762 unclosed-series no-reading flags outside these
+That leaves 753 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -872,13 +872,34 @@ keys belong at 05-26: 即, 堲, 蝍, 䳭, and 卽, now with
 both its Guangyun 子力切 and Jiyun 子悉切 readings.
 The broader 05-26 review remains open.
 
-**38-27 侵 — next restoration.** The isolated proof separates
-Schuessler's received component 𠬶 from archived 𠎶 and
-keeps the 寢 and 浸 branches distinct. Adjudicate the
-Shengfu fanqie for 寖 and the separate placement of 蘉
-before closing the series.
+**38-27 侵 — bounded review complete.** The 24 graphs and
+37 graph–reading pairs distinguish the 寢 and 浸 branches,
+including the seal spelling 𡪢 and the distinct sickbed word
+𡬓. Retain the level 浸 at 七林切. The Shengfu 子朕切
+label for 寖 represents the Guangyun's 𡩻 spelling; the
+rising reading is assigned to that witness rather than to
+received 寖. The later exact 寖 attestations are 咨林切 and
+子鴆切. The 子朕切 place name in the Jiyun is 𥧲,
+which the Guangyun separately attests at 子鴆切 as a
+Zilin spelling of 浸. Do not assign Mand2MC's archived
+reading of 𠎶 to that unrelated graph or to the received
+component 𠬶 as an independent word. 蘉 remains under
+瞢 at 06-23. 𦭼 has 𠬪 and belongs with the 莩/摽
+comparison, not with 侵; the 酉 compound 䤐 uses 朁.
+The early ox-washing and ox-driving analyses and the -əm,
+-im and -iem historical relationships remain open.
+
+**26-16 屖 and 26-33 犀 — next restoration.** Review the
+two distinct Schuessler placements as a single bounded
+evidence inventory without merging the canonical headings.
 
 ## Deferred expansion beyond the reviewed series
+
+- **38-27 later witnesses:** Collate 唚, 𢙈 and the further
+  rising and departing attestations of 鋟 and other derivatives
+  as a separate expansion. In particular, Jiyun 子朕切 supplies
+  a different gloss for 鋟, not an automatic transfer of the
+  Guangyun 七稔切 gloss.
 
 - **10-31 later attestations:** Collate the additional 臑
   readings and the later 檽 tree-name group separately. Do

@@ -229,6 +229,23 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         li = body.split(r'\item {\Large{櫛}}', 1)[1].split('\n楖\n', 1)[1].split(r'\end{itemize}', 1)[0]
         self.assertEqual(re.findall(r'\\textit\{([^}]+)}', li), ['tṣit', 'tsit', 'tsik'])
 
+    def test_qin_assigns_the_rising_reading_to_the_exact_guangyun_graph(self):
+        body = self.entry('38-27')
+        soak = body.split(r'\item {\Large{浸}}', 1)[1].split(r'\item {\Large{寢}}', 1)[0]
+        self.assertIn(r'\textit{tshim} ‘in 浸淫, spread gradually’', soak)
+        spellings = soak.split('\n寖\n', 1)[1]
+        normalized, witness = spellings.split('\n𡩻\n', 1)
+        readings = r'\\textit\{([^}]+)}'
+        self.assertEqual(re.findall(readings, normalized), ['tsim', 'tsimH'])
+        self.assertEqual(re.findall(readings, witness.split('\n𥧲\n', 1)[0]), ['tsimX'])
+
+    def test_qin_distinguishes_the_seal_sleep_spelling_from_the_sickbed_word(self):
+        body = self.entry('38-27').split(r'\par ', 1)[0]
+        self.assertNotIn('𠎶', body)
+        self.assertNotIn('蘉', body)
+        self.assertIn('\n𡪢\n', body)
+        self.assertRegex(body, r"\n𡬓\n[^\n]+\n\\textit\{tshimX} ‘lie ill in bed’")
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

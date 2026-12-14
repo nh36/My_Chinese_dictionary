@@ -514,3 +514,15 @@ attested `tsit` and `tsik`. 即, 堲, 蝍, 䳭 and 卽 all match
 at 05-26, the last with both `tsik` and `tsit`. Of the 17
 archived surfaces, 11 are cross-series placements, three
 differ only in display, and three have reading-set differences.
+
+### 38-27 侵 and the 0661a encoding error
+
+The book has 7,287 parsed occurrences across 930 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,591 exact, 55 partial, ten different, and 821 without
+parsed same-series readings. Seven of the nine 38-27 keys
+match exactly. 浸 retains `tsimH` and gains independent
+level `tshim`. The remaining key is the unrelated code point
+𠎶, not an omitted reading of 𠬶. Of ten archived surfaces,
+five differ only in display, three have reading-set differences,
+and two show the excluded code-point error.
