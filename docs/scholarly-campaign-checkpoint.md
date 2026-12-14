@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 934 are in the
-canonical document plan and 371 remain outside it.
-Of the inactive identifiers, 317 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 936 are in the
+canonical document plan and 369 remain outside it.
+Of the inactive identifiers, 315 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 821 same-series no-reading flags, 790 are in unclosed
+Of 813 same-series no-reading flags, 778 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -777,7 +777,7 @@ The three 25-35 耎 flags at 10-31 需 are accounted for
 in the closed 25-35 review.
 All eight 25-13 奐 flags match the present 23-12 placement.
 This does not settle the division of the two K. 167 groups.
-That leaves 753 unclosed-series no-reading flags outside these
+That leaves 741 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -889,9 +889,24 @@ comparison, not with 侵; the 酉 compound 䤐 uses 朁.
 The early ox-washing and ox-driving analyses and the -əm,
 -im and -iem historical relationships remain open.
 
-**26-16 屖 and 26-33 犀 — next restoration.** Review the
-two distinct Schuessler placements as a single bounded
-evidence inventory without merging the canonical headings.
+**26-16 屖 and 26-33 犀 — bounded reviews complete.**
+Preserve Schuessler's distinction: 13 graphs and 17 graph–reading
+pairs under 屖, and the sole rhinoceros head at 26-33.
+The received alternation of 屖 and 犀 does not resolve the
+different early graphic analyses or decide the Tibetan comparison.
+The departing `wait for' reading of 遟 is distinct from the
+level `tarry' word; the level entry for 遲 itself cross-refers
+to the reading of 稺. The exact 稺, 稚 and later 穉
+witnesses do not receive the bird word's reading. Keep the
+departing sewing word 𦃘 separate from the checked phonological
+comparisons. The differing readings of the rice pestle 𣹲
+and rubbing word 搱 remain open to further phonetic analysis.
+All 12 frozen keys and 24 surfaces have a disposition across
+the two canonical destinations.
+
+**26-10 癸 — next restoration.** Retain the distinct checked
+and level horse readings of 騤 and multiple witnesses of 湀.
+The subsequent queue starts with 26-26 妻 and 36-21 韱.
 
 ## Deferred expansion beyond the reviewed series
 

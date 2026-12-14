@@ -526,3 +526,16 @@ level `tshim`. The remaining key is the unrelated code point
 𠎶, not an omitted reading of 𠬶. Of ten archived surfaces,
 five differ only in display, three have reading-set differences,
 and two show the excluded code-point error.
+
+### 26-16 屖 and 26-33 犀: reciprocal placements
+
+The book has 7,301 parsed occurrences across 932 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,597 exact, 57 partial, ten different, and 813 without
+parsed same-series readings. At 26-16, five of eight keys
+are exact, 遟 and 遲 retain their archived readings with
+additions, and 犀 matches at 26-33. At 26-33, 犀 is exact
+and 墀, 穉 and 遲 retain their archived readings at 26-16.
+Of 24 archived surfaces across the two headings, 12 differ
+only in display, four differ in reading sets, and eight are
+cross-series placements.

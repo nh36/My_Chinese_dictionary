@@ -246,6 +246,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𡪢\n', body)
         self.assertRegex(body, r"\n𡬓\n[^\n]+\n\\textit\{tshimX} ‘lie ill in bed’")
 
+    def test_xi_keeps_the_rhinoceros_separate_from_the_tarry_family(self):
+        xi, rhinoceros = self.entry('26-16'), self.entry('26-33')
+        self.assertIn(r'\textoversetlarge{26-16}{\huge{屖}}', xi)
+        self.assertIn(r'\textit{sey} ‘rhinoceros; also a surname’', rhinoceros)
+        self.assertNotIn('\n墀\n', rhinoceros)
+        chi = xi.split(r'\item {\Large{遟}}', 1)[1].split(r'\item {\Large{墀}}', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', chi), ['ḍiy', 'ḍiyH', 'ḍiy', 'ḍiyH'])
+        self.assertIn(r'\textit{ḍiyH} ‘wait for’', chi)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)
