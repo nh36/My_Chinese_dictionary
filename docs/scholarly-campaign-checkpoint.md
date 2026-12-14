@@ -91,10 +91,17 @@ decisions separately as their inventories are verified.
   from the 集韻 腨 small rhyme: the heading 豎兖切 follows the 主兖切
   group but lacks a separating circle in the 四庫 transcription.
   The 異體字字典 indexes the same reading at p. 385. The 廣韻
-  cross-reference 徐兖切 is not that fanqie. Still verify the printed
-  粗兖切 for 吮 and whether the 欲雪切 group prints 鈗 or only a form
-  of 銳. The 韓城鼎
-  cited by 字彙補 for 㽙 is the 晉姜鼎 (集成 2826). 歐陽修 records
+  cross-reference 徐兖切 is not that fanqie. The 四庫 transcription
+  and the electronic text of the [曹寅本, 卷六](https://www.shidianguji.com/zh/book/NGJ89241199902392046380/chapter/1lvhos2d272tr)
+  place 吮𦧊 in the 粗兖切 group of 雋. Compare the 廣韻 雋 small
+  rhyme at 徂兖切: both attest the ‘suck’ reading, so keep one
+  `dziwenX` display. Under 欲雪切, the 四庫 transcription has 鋭 and the
+  [曹寅本 electronic text, 卷九](https://www.shidianguji.com/zh/book/NGJ89241199902392046380/chapter/1lvhosrh6b3fs)
+  has 銳, with the gloss 楚宋謂梲曰銚. The 異體字字典 indexes that page
+  under 鈗 as a variant of 銳; the two transcriptions do not directly
+  attest 鈗 in this small rhyme. Do not extend the reading to 鈗
+  without a witness that writes it there. The 韓城鼎 cited by 字彙補
+  for 㽙 is the 晉姜鼎 (集成 2826). 歐陽修 records
   劉敞’s transcription 畯 and 楊南仲’s 㽙, tentatively read 允.
   The commentary records the difference and leaves the inherited
   placement and reading of 㽙 unchanged. Compare
