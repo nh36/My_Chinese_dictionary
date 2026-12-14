@@ -434,6 +434,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotRegex(body, r'\n[榻蹋]\n')
         self.assertIn('K. 628 group (35-07)', commentary)
 
+    def test_nian_separates_the_dental_and_labial_finals(self):
+        body = self.entry('38-24').split(r'\par ', 1)[0]
+        readings = r'\\textit\{([^}]+)}'
+        mouth = body.split('\n唸\n', 1)[1].split('\n惗\n', 1)[0]
+        self.assertEqual(re.findall(readings, mouth), ['tenH', 'temH'])
+        plant = body.split('\n菍\n', 1)[1].split('\n𩐭\n', 1)[0]
+        self.assertEqual(re.findall(readings, plant), ['net', 'nep'])
+        food = body.split('\n䭃\n', 1)[1].split('\n淰\n', 1)[0]
+        self.assertIn(r"\textit{nep} ‘a cake, also written 𪌿’", food)
+        speech = body.split('\n諗\n', 1)[1].split('\n𦁤\n', 1)[0]
+        self.assertEqual(re.findall(readings, speech), ['śimX', 'ñimX'])
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

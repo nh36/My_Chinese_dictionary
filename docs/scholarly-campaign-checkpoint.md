@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 952 are in the
-canonical document plan and 353 remain outside it.
-Of the inactive identifiers, 299 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 953 are in the
+canonical document plan and 352 remain outside it.
+Of the inactive identifiers, 298 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 725 same-series no-reading flags, 685 are in unclosed
+Of 719 same-series no-reading flags, 679 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 644 unclosed-series no-reading flags outside these
+That leaves 638 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 643 flags are in inactive
+the sell word 賣 `meaH`. The other 637 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1123,6 +1123,19 @@ a boat tool; its independent 祥歲切 broom spelling belongs with
 separate under K. 628 (35-07), not as an extension of the 習
 membership. The prehistory of those forms and the comparison with
 35-10 and 35-11 do not require merging the received series.
+
+**38-24 念 — bounded review complete.** The 18 graphs and 26
+graph–reading pairs retain the distinct dental and labial finals on
+唸 (都甸切 and 都念切) and 菍 (奴結切 and 奴協切). The three
+rising-tone groups on 淰 distinguish movement in water, flowing
+water and still water. 如甚切 on 諗 is directly cross-referenced
+within the Guangyun's 式任〈荏〉切 entry. The Jiyun distinguishes
+䭃 ‘cake’ at 諾叶切 from the rising-tone food word. 𠿍 and 𣢁
+are cited spellings, not received 念 compounds. Four frozen keys
+match exactly and two are expanded; all six historical surfaces
+have dispositions. The received Shuowen analysis makes 今 the
+phonetic of 念, but Schuessler rejects this; the reviewed membership
+does not settle the earlier graphic or phonological relationship.
 
 ## Deferred expansion beyond the reviewed series
 

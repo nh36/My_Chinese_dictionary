@@ -779,3 +779,14 @@ and 慴 retain their archived readings with additions. Of twelve
 historical surfaces, four differ only in display and eight gain
 readings. The placement and head-graph dispositions leave 643
 unadjudicated same-series no-reading flags.
+
+### 38-24 念: keep the dental-final and labial-final witnesses separate
+
+The book has 7,601 parsed occurrences across 949 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,662 exact, 85 partial, 11 different, and 719 without
+parsed same-series readings. 念, 稔, 腍 and 敜 match exactly.
+淰 and 諗 retain their archived readings and gain attested
+readings. Four historical surfaces differ only in display;
+the other two gain readings. The placement and head-graph
+dispositions leave 637 unadjudicated same-series no-reading flags.
