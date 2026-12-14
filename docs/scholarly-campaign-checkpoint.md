@@ -558,7 +558,11 @@ separate readings for shuttle, oak and drain trough; the stacked oak
 Schuessler's objection to the historical elephant analysis of 豫 while
 retaining the inherited notation; the early interpretation is unresolved.
 
-**18-09 也/它 — direct inventories published; closeout pending.**
+**18-09 也/它 — bounded review complete.** Compared the original,
+pilot and current materials with Schuessler 18-9 (K. 4), Karlgren,
+Mand2MC, Baxter–Sagart, Shengfu and the received dictionaries. The
+bounded edition displays 77 distinct graphs, including the inherited
+image of 𨠑.
 The split-item parser repair recovers 訑's three printed readings
 under 也 and the descendants of 佗. Restored the graph 他 for the `tha`
 previously printed after 地, and reconciled the received readings of
@@ -581,12 +585,25 @@ rudder reading but have different semantic components. 𩨭 shares the
 received phonetic. The published 也 and 㐌/施 pass now displays all
 65 exact graphs in the bounded direct list. It distinguishes 池 the
 pool from the river name, the two 㐌 personal names, and the 施
-descendants in their inherited branch. Two derived spellings
-𧦭 and 𣵻 and the final historical dispositions are still pending.
+descendants in their inherited branch. The derived 𧦭 and 𣵻 preserve
+the exact received entries at 土禾切 and 徒可切, not the entire
+reading sets of 詑 and 沱. The published reconstructions distinguish
+laryngeal and lateral categories and analyze the retroflex readings
+with clusters; the resemblance and interchange of the received
+spellings do not establish the origins of 也 or its relation to 它.
+That question remains open without blocking completion.
+
+Continue the outstanding **19-01 戈** and **01-57 且/虘** reviews,
+then **29-05 季** and the **01-08/35-01/35-21 去/劫** problem.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series
+
+- **18-09 later spelling families:** A wider study of non-Song
+  variants of 訑, 拖 and the derivatives of 㐌 can extend the received
+  inventory without silently assigning all readings of one spelling
+  to another.
 
 - **01-43 later orthography:** A wider witness collation can test the
   additional attributions to stacked 𣏗 and the interchange of stacked

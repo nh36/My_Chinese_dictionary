@@ -97,6 +97,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for reading in ('śie', 'jiae', 'śieH'):
             self.assertIn(rf"\textit{{{reading}}} ‘a short spear’", spear)
 
+    def test_ta_indexes_derived_variants_at_their_attested_readings(self):
+        body = self.entry('18-09')
+        self.assertRegex(body, r"\n𧦭\n[^\n]+\n\\textit\{thwa\} ‘deceive, also written 詑’")
+        self.assertRegex(body, r"\n𣵻\n[^\n]+\n\\textit\{daX\} ‘in 瀢沱")
+        self.assertNotIn('I need to discuss 它 versus 也', body)
+
     def test_sha_readings_and_nested_suo(self):
         body = self.entry('18-15')
         inherited, additions = body.split('% Proposed additions', 1)

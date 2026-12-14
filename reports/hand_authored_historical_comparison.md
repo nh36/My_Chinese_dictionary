@@ -231,3 +231,11 @@ original occurrences, 800 match exactly, 72 differ only in display,
 and 40 have changed reading sets. These changes are confined to the
 newly glossed and differentiated 18-09 readings. The archived
 comparison classes are unchanged, including the match for 舵.
+
+### After the bounded 也/它 review
+
+The book has 6,923 parsed occurrences in 922 series. The original
+and archived proposal classes are unchanged. The gloss on 舵 makes
+its archived presentation display-only while preserving the exact
+`daX` key. The new attestations 𧦭 and 𣵻 are not in the frozen
+proposal corpus.
