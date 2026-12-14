@@ -755,8 +755,12 @@ same-series no-reading flags, 854
 are in unclosed series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
-That leaves 829 unclosed-series flags outside this adjudicated
-group, still to be classified rather than counted as missing words.
+All four 13-74 冒 flags also match the 05-37 destination.
+That leaves 825 unclosed-series flags outside the two adjudicated
+groups, still to be classified rather than counted as missing words.
+The remaining 19 original display flags outside 區 and 禺 have
+been traced to their individual component-notation changes; none
+changes a graph–reading key or parent path.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 

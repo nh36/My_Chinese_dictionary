@@ -385,3 +385,37 @@ differences. The two newly visible reading-set differences are
 the transfer of `・uw` from 饇 to 樞: the original comment and
 Mand2MC identify 樞 even though the old display placed the form
 before its visible graph.
+
+### Remaining original display flags outside 區 and 禺
+
+The other 19 original flags in series not yet closed preserve both
+the graph–reading key and the parent path. The changed component
+notations are listed here so these cases are not reopened as
+reading omissions. The table records the changes, not a new
+assessment of the semantic or graphic analysis.
+
+| Series | Graph | Original → canonical |
+|---|---|---|
+| 18-13 | 鹺 | `den·` → `sal·` |
+| 18-16 | 簸 | `vannχ` → `bamb:` |
+| 19-07 | 和 | `·os` → `·or` |
+| 19-16 | 墮, 鬌 | `:ter` → `:terr`; `cri:` → `crin:` |
+| 19-21 | 剉 | `·cul` → `·cult` |
+| 01-22 | 刳 | `:cul` → `:cult` |
+| 01-29 | 吾, 圄, 衙 | `:os` → `:or`; `claχ·` → `cla:`; `eoχ` → `eo·` |
+| 01-30 | 禦 | `:spir` → `:spirit` |
+| 01-34 | 衺 | `vestχ` → `vest:` |
+| 01-38 | 闍 | `portχ` → `port:` |
+| 01-42 | 畬, 塗 | `:ag` → `:ager`; `:ter` → `:terr` |
+| 01-56 | 如 | `·os` → `·or` |
+| 01-67 | 簠 | `xxx·` → `bamb:` |
+| 10-01 | 拘 | `manu·` → `man·` |
+| 10-16 | 豎 | `臤:` → `firm:` |
+
+### 13-74 冒 cross-reference disposition
+
+The four archived keys are present at 05-37: 冒 `mawH, mək`,
+and 媢, 帽 and 瑁 `mawH`. Eight of nine historical surfaces
+match those graph–reading sets. The ninth is an 冒 heading with
+no parsed reading. This confirms placement, not an omission or
+a separate decision on Schuessler's two printed K. 1062 tables.
