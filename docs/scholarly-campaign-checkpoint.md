@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 927 are in the
-canonical document plan and 378 remain outside it.
-Of the inactive identifiers, 324 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 929 are in the
+canonical document plan and 376 remain outside it.
+Of the inactive identifiers, 322 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,13 +768,13 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 856 same-series no-reading flags, 846 are in unclosed
+Of 848 same-series no-reading flags, 835 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
 All four 13-74 冒 flags also match the 05-37 destination.
 The three 25-35 耎 flags at 10-31 需 are likewise accounted for.
-That leaves 814 unclosed-series no-reading flags outside these
+That leaves 803 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -795,11 +795,27 @@ of 陾 and 㼲, and Duan's objection to the received 陾.
 The relationship of those irregular readings and of 𦖩 and 𩀋
 to the reconstructed root is unresolved and explicitly noted.
 
-**36-02 敢 — next restoration.** 夏, 厦 and 廈 already
-match at 01-15. Distinguish that placement from the missing
-敢/嚴 core and separate the fanqie witnesses for 闞 and 𠪚.
-The frozen-corpus recipe remains in
-`reports/hand_authored_historical_comparison.md`.
+**36-02 敢/嚴 — bounded review complete.** The 29 graphs and 44
+graph–reading pairs account for the 23 direct-screen graphs, 敢
+and 嚴, Guangyun 𡆑 under 巖, and selected Jiyun comparisons
+矙, 壧 and 讝. The latter has both 之廉切 and 女監切, not two
+different spellings or a choice between sources. The three
+published and archived rising 闞 forms lack separate exact
+Guangyun attestations under 闞; keep 苦濫切 and 許鑑切
+distinct and compare the canine readings actually attested
+under 㺖. The ordinal on the 敢 head and 闞 subgroup distinguishes
+the numbered root; ordinary members omit it by design. 夏,
+厦 and 廈 stay at 01-15, where their readings are present.
+The early composition of 敢 and the historical phonological
+relationship between the received 敢 and 嚴 branches remain
+open. See `reports/hand_authored_historical_comparison.md` for
+the comparison of all 11 frozen keys and 26 historical surfaces.
+
+**10-31 需 — next closeout.** Finish separating the direct
+screen and the weak/soft spellings from the 耎 review, and
+account separately for the name graph 𩆊 and the quoted
+variant 𧝄. Then address Schuessler's distinct 30-19 and 30-20
+entries without duplicating their historical proposal keys.
 
 ## Deferred expansion beyond the reviewed series
 

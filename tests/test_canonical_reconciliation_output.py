@@ -177,6 +177,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertEqual(re.findall(re_reading, rang), ['ñi', 'nuwX', 'ñiṅ'])
         self.assertEqual(re.findall(re_reading, lie), ['liep', 'lep'])
 
+    def test_gan_distinguishes_the_yan_branch_and_retains_immediate_phonetics(self):
+        body = self.entry('36-02')
+        gan, yan = body.split(r'\item {\Large{嚴}}', 1)
+        self.assertIn(r'{\large{kam₂}},', gan)
+        self.assertIn('\n瞰\n' + r'{\large{\textsuperscript{ocul·}kam}},', gan)
+        kan = gan.split(r'\item {\Large{闞}}', 1)[1]
+        self.assertIn(r"\textit{xaemH} ‘the sound of a dog’", kan)
+        self.assertIn('\n矙\n' + r'{\large{\textsuperscript{ocul·}kam}},', kan)
+        yan_peak = yan.split(r'\item {\Large{巖}}', 1)[1]
+        self.assertIn('\n𡆑\n' + r'{\large{\textsuperscript{or·}ṅram}},', yan_peak)
+        self.assertIn(r'under \gsclink{01-15}', body)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

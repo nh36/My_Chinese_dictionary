@@ -445,3 +445,18 @@ The bounded 耎 closeout adds another 19 direct graphs, for
 7,169 parsed occurrences overall and 28 distinct graphs in 25-35.
 Those additions do not change the frozen proposal counts or the
 original comparison.
+
+### 36-02 敢/嚴 restoration and closeout
+
+The book has 7,198 parsed occurrences across 925 series. The
+original comparison is unchanged. The frozen keys are now
+5,569 exact, 51 partial, nine different, and 848 without parsed
+readings at the same series. At 36-02 six meet their archived
+reading sets (敢, 矙, 嚴, 儼, 巖, 玁); 闞 retains `khamH`
+but has the independently attested departing `xaemH`, not
+the three archived rising forms; 𠪚 uses NWH `ṅim` for
+Baxter `ngim` and incorporates the additional `thamX` and
+`khamX` witnesses. 夏, 廈 and 厦 match at 01-15 rather than
+36-02. Of the 26 historical surfaces, 17 have the same
+readings with display differences, five have same-series
+reading differences, and four have other-series placements.
