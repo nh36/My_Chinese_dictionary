@@ -368,6 +368,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n柿\n', body)
         self.assertIn('\n霈\n', body.split(r'\item {\Large{沛}}', 1)[1])
 
+    def test_wu_keeps_the_two_reading_groups_on_exact_graphs(self):
+        body = self.entry('31-10').split(r'\par ', 1)[0]
+        readings = r'\\textit\{([^}]+)}'
+        for graph, next_graph in [('扤', '杌'), ('軏', '屼')]:
+            member = body.split(f'\n{graph}\n', 1)[1].split(f'\n{next_graph}\n', 1)[0]
+            self.assertCountEqual(re.findall(readings, member), ['ṅwət', 'ṅiwət'])
+        variant = body.split('\n𧿁\n', 1)[1]
+        self.assertEqual(re.findall(readings, variant), ['ṅiwət', 'ṅwət'])
+        nose = body.split('\n鼿\n', 1)[1].split('\n䑢\n', 1)[0]
+        self.assertIn(r"\textit{ṅwət} ‘the nose’", nose)
+        self.assertIn(r"\textit{hwəy} ‘of a pig, root up the ground’", nose)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

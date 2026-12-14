@@ -721,3 +721,14 @@ have new readings. The other two are the same three readings of
 肺 reordered so that the lung reading comes first. After the
 four placement-only groups and the adjudicated 14-14 head-graph
 flag, 673 same-series no-reading flags remain unadjudicated.
+
+### 31-10 兀: retain exact variants without moving their comparanda
+
+The book has 7,512 parsed occurrences across 944 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,643 exact, 74 partial, 11 different, and 749 without
+parsed same-series readings. Five 31-10 keys match exactly;
+扤 retains the 五忽切 reading and gains 魚厥切. Five historical
+surfaces differ only in display; the sixth expands 扤.
+The four placement-only groups and the adjudicated 14-14
+head-graph flag leave 667 unadjudicated same-series no-reading flags.
