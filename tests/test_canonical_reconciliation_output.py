@@ -118,7 +118,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{tshwin} ‘to change’;', qian)
         self.assertIn(r'\textit{swin} ‘variant of 恂 (faithful)’;', qian)
 
-    def test_yun_series_distinguishes_level_and_departing_readings(self):
+    def test_yun_series_keeps_glosses_with_their_readings(self):
         body = self.entry('34-23').split(r'\item {\Large{夋}}', 1)[1]
         for marker, readings in (
             ('\n踆\t', (('dzwən', None), ('tshwin', 'to withdraw'))),
@@ -131,6 +131,10 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             ('\n駿\t', (('tswinH', 'an outstanding horse, as in King Mu’s eight steeds'), ('swinH', 'great, also written 峻'))),
             ('\n浚\t', (('swinH', 'a river in 衞; also in the county name 浚儀'), ('tswinH', 'in 浚稽, a mountain name in Xiongnu territory'))),
             ('\n峻\t', (('swinH', 'high, long, precipitous, steep or swift'), ('tswinH', 'great, as in 峻德; also written 駿'))),
+            ('\n狻\t', (('swan', 'in 狻猊, a lion or fierce beast'), ('swinH', 'of a dog, fierce or impetuous'))),
+            ('\n酸\t', (('swan', 'vinegar'),)),
+            ('\n䘒\t', (('tswəy', 'an infant’s penis, as in the Laozi'),)),
+            ('\n朘\t', (('tswəy', 'an infant’s penis, also written 䘒'), ('tsiwen', 'to contract or shrink'), ('siwen', 'to shrink'))),
             (r'\item {\Large{俊}}', (('tswinH', 'a person of outstanding ability'), ('swinH', 'a talented person'), ('śiwinH', 'variant of 舜 (䑞), a trailing plant'))),
         ):
             with self.subTest(graph=marker):

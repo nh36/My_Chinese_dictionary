@@ -74,7 +74,13 @@ decisions separately as their inventories are verified.
   departing-tone readings. Glossed 畯, 餕 and 駿 from the same 子峻切
   small rhyme as 焌. Restored the 集韻 readings of 駿, 峻 and 浚;
   駿 and 峻 overlap as spellings of ‘great’, while the two 浚
-  readings belong to different place names. Continue with 狻, 酸, 䘒 and 朘.
+  readings belong to different place names. Glossed 狻 and 酸 from the
+  廣韻 素官切 group and restored 集韻 須閏切 for 狻. The 集韻 灰 entry
+  groups 朘 and 䘒 for the anatomical sense, distinct from the contraction
+  senses of 朘 at 廣韻 子泉切 (集韻 遵全切) and 集韻 荀縁切. Both 仙
+  readings now appear under 朘. Next compare the 集韻 僊 reading of 竣
+  with its inherited 諄 reading, then review the direct 允 branch,
+  especially 㽙 and its relation to 畯 and the readings of 鈗 and 吮.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group
