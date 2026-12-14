@@ -247,6 +247,28 @@ decisions separately as their inventories are verified.
   identity. Glossed 𢼂 and 𤕝 individually as old spellings of 教.
   The departing-tone 集韻 reading of 䡈 matches 較 in its ‘straight’
   and ‘unequal’ senses, not the checked-tone carriage fitting.
+  **Bounded review complete.** The 26-graph inventory reconciles Schuessler
+  16-07 (p. 196), Karlgren K. 1167, the Mand2MC, Baxter–Sagart and Shengfu
+  records, and the relevant received rhyme-book and 說文 witnesses. No
+  original or pilot block survives. All seven archived graph-reading
+  proposals are retained. The 32 historical presentations break down as
+  five each for 爻, 𢼂, 𤕝, 教 and 䡈, four for 殽, and three for 肴:
+  older root typography and numbering are superseded, the 肴–殽 hierarchy
+  is retained, and expanded reading sets are recorded against their witnesses.
+  The refreshed fixed-corpus comparison leaves the 54 original display
+  differences, 16 changed original reading sets and 864 unmatched archive
+  keys unchanged. Restoring departing 䡈 moves one archive key from exact
+  match to canonical superset, bringing the non-exact review queue to 913
+  keys; the 䡈 case is adjudicated, not newly outstanding.
+  Both linked research dossiers have been reviewed.
+  Entered 說文 𤉧 under 教 at 古巧切, without assuming that the companion
+  graph in the 澤存堂 廣韻 is identical, or transferring 古到切 from 烄.
+  The 集韻 spelling 𤕢 is cited as a variant of 姣 rather than a separate
+  lexical entry. The received 較 and 烄 stay under 交, 𡦳 under 孝, and
+  駁/駮 separately in 17-15. The graphic resemblance of 㸚, 棥, 𤕟 and
+  𤕦 is not sufficient evidence for placing them here. The exact reading
+  history of 𤉧 beyond the attested cut and the early relation between 爻
+  and 駁 remain unresolved, not outstanding work in this inventory.
 - **16-06 交 and 17-15 駁.** Restored 古孝切 for 較 from the 澤存堂本
   and glossed both readings. Restored the level and departing readings of
   鉸, with a scissors gloss shared with the rising reading and the additional
@@ -349,9 +371,11 @@ and hierarchy level, starting with the historical differences in the
 series above. Mark a case resolved once the applicable evidence and its
 canonical disposition have been checked.
 
-The next bounded closeout is **16-07 爻**. Start with the seven matched
-archive proposals and the workbook and manuscript sections, then verify
-the remaining direct 爻 and 肴 members and the 交/駁 boundaries.
+The next bounded closeout is **16-06 交**. The first public comparison
+identifies 24 archived proposals: seven reading supersets, one corrected
+initial (姣), and 16 exact matches against the comparison snapshot.
+Review the remaining 144 historical surface variants and the direct 交
+spellings 筊, 䘨, 㼎 and 𪁉. Treat 駁/駮 as the adjacent 17-15 review.
 Regenerate the retrospective queue using the fixed corpus documented in
 `reports/hand_authored_historical_comparison.md`.
 
@@ -364,3 +388,6 @@ Regenerate the retrospective queue using the fixed corpus documented in
 - **34-23 variant orthography:** A wider study of spellings such
   as 𢓭, 𣜤 and permutations of 鵔 can be pursued separately from
   the reviewed graph and reading inventory.
+- **16-07 peripheral variants:** A wider collation of fire spellings
+  and later 爻-based variants may test the unresolved exact-graph
+  identifications without expanding the bounded K. 1167 review.

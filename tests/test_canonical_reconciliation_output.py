@@ -399,18 +399,28 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
 
     def test_jiao_glosses_follow_their_readings(self):
         entry = self.entry('16-07')
-        start = entry.index('教\t')
-        end = entry.index('䡈\t', start)
+        start = entry.index(r'\item {\Large{教}}')
+        end = entry.index('𤉧', start)
         graph = entry[start:end]
         self.assertIn('\\textit{kaewH} ‘teach; instruct’', graph)
         self.assertIn('\\textit{kaew} ‘imitate’', graph)
-        self.assertNotIn('‘imitate’', entry[end:entry.index('\n訤\n', end)])
+        carriage = entry.index('䡈\t')
+        self.assertNotIn('‘imitate’', entry[carriage:entry.index('\n訤\n', carriage)])
         source = json.loads((ROOT / 'data/entries/canonical_curation/16-07.json').read_text(encoding='utf-8'))
         decision = next(d for d in source['canonical_reading_decisions']
                         if d['id'] == 'guangyun-16-07-jiao-level')
         self.assertIn('肴 rhyme (效攝)', decision['provenance'])
         self.assertIn('\\textcite[203--204]{Jin2005ChineseCharacters}', entry)
         self.assertGreater(entry.index('Early forms of 教'), end)
+
+    def test_yao_keeps_the_teaching_fire_graph_under_教(self):
+        entry = self.entry('16-07')
+        branch = entry.split(r'\item {\Large{教}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        fire = branch.split('\n𤉧\n', 1)[1]
+        self.assertIn(r'\textsuperscript{ign·}', fire)
+        self.assertIn(r"\textit{kaewX} ‘to set crossed pieces of wood alight’;", fire)
+        self.assertNotIn(r'\textit{kaewH}', fire)
+        self.assertIn('the departing 古到切 which the 澤存堂 witness writes 烄', entry)
 
     def test_carriage_body_readings_stay_with_jiao(self):
         entry = self.entry('16-06')
