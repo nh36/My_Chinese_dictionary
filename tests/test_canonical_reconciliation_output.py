@@ -655,6 +655,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𩿼\n' + r'{\large{\textsuperscript{av˸}kap}},', ducks)
         self.assertNotIn('𪁗', ducks)
 
+    def test_nie_separates_the_surname_from_whispering_and_she_at_ease(self):
+        body, commentary = self.entry('35-13').split(r'\par ', 1)
+        head = body.split('\n躡\n', 1)[0]
+        self.assertIn(r"\textit{ṇiep} ‘a surname", head)
+        self.assertIn(r"\textit{ñiep} ‘whisper in someone's ear’", head)
+        she = body.split('\n攝\n', 1)[1].split('\n灄\n', 1)[0]
+        self.assertIn(r"\textit{śiep} ‘grasp or hold", she)
+        self.assertIn(r"\textit{nep} ‘settled or at ease", she)
+        self.assertNotIn('慴', body.replace('懾慴', ''))
+        self.assertIn('under its actual 習 phonetic', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

@@ -993,3 +993,13 @@ parsed same-series readings. 甲, 匣, 柙 and 狎 match
 exactly; 押 expands with 古狎 and 轄甲. Sixteen historical
 surfaces differ only in display and four expand. The placement
 and head-graph dispositions leave 541 unadjudicated flags.
+
+### 35-13 聶: distinguish the surname and whispering readings
+
+The book has 7,941 parsed occurrences across 969 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,737 exact, 109 partial, 13 different, and 618 without
+parsed same-series readings. 躡 matches exactly; 聶, 讘,
+懾 and 攝 have additional readings. Two historical surfaces
+differ only in display and eight expand. The placement and
+head-graph dispositions leave 536 unadjudicated flags.
