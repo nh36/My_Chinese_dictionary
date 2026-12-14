@@ -654,13 +654,28 @@ Yiguang's young-grain reading, and Lung's phonetic 禾 interpretation.
 No claim rests on the unverified additional proposal about the upper
 element.
 
-**01-08 去 — open-rhyme core restored.** Added the seven-graph
-entry 去, 祛, 袪, 麮, 呿, 胠 and 㰦. Unlike the two
-archived placements under 盍, the printed entry keeps the open and
-checked witnesses of 呿 and 胠 side by side. Numbering now gives
-去 `ka₄` without renumbering an existing entry. Next, complete the
-direct-component collation for 去 and 盍/劫 and reconcile the
-remaining reading and structure cases under 35-01 and 35-21.
+**01-08 去 — direct-component pass.** The open series now has 18
+displayed graphs. 丘伽切 gives `khia` for 呿 and 㰦, distinct from
+their departing 魚 reading. 呿 and 胠 retain their checked readings
+here, not as duplicate entries under 盍. Added 11 graphs with direct
+去 and corresponding rhyme-book support: 抾, 𥬔, 阹, 魼, 㭕, 䒧,
+佉, 弆, 𧉧, 鼁 and 𩿟. Leave 佉 unglossed at 丘伽切: the head
+entry supplies a reading but no definition. At 抾 the received
+去其切 and 去劫切 are secure; the conflicting 丘之/丘乏 text
+does not establish another distinct reading.
+
+The public IDS screen joined 35 direct 去 expressions to 53
+《廣韻》 attestations. Sixteen of the 35 graphs belong to the
+18-graph open entry (去 itself and 祛 are outside the join).
+朅 and 却 keep their separate entries. Do not assign 𤳖, 𡕮,
+𠬈 or 䖔 to the open series based on shape alone; 𠳌 has both
+可 and 去, and its readings do not establish which element is
+phonetic. The remaining 12 are checked-branch cases: 劫, 怯,
+法, 盍 and 㧁 already appear in 35-21; 砝, 鉣, 㹤, 㾀,
+䵽, 𠩂 and 𥎰 require individual dispositions, not a bulk
+transfer. Reconcile those together with the direct 盍/劫 screen
+and the 35-01/35-21 historical proposals before closing the
+coupled investigations.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 

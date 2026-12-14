@@ -278,3 +278,33 @@ including the six newly placed under 01-08. Among 81 historical
 different series rather than missing altogether. This is placement,
 not evidence that each archived reading set was complete. The original
 and frozen proposal aggregate comparison classes are unchanged.
+
+### After the direct 去 pass
+
+The book has 6,987 parsed occurrences in 923 series against the same
+frozen corpus. The 11 new graphs and corrected 丘伽切 readings do not
+change the aggregate classes of the 912 original occurrences or the
+6,477 proposal keys. The 864 flags without parsed readings in the
+same series are not a tally of omissions.
+
+For 35-01, all 25 historical presentations are accounted for by
+placement: six graphs now in 01-08 (去, 呿, 祛, 胠, 袪, 麮)
+and 19 presentations of 15 graphs in 35-21. The latter count includes
+three presentations each of 盇 and 葢. The archive has no separate
+35-01 proposal key. This accounts for the archived heading without
+claiming that Schuessler's printed 35-1 and 35-21 tables are identical.
+
+For 35-21 the same six other-series cases leave 75 same-series
+presentations. Of those, eight match, 35 differ in display only
+(刧, 劫, 怯, 榼, 法, 灋, 饁), and 32 differ in the parsed
+readings (嗑, 溘, 盇, 盍, 磕, 葢, 蓋, 闔). The 15 distinct
+proposal keys for these graphs occur in both archived stores:
+
+| Graphs | Reading disposition |
+| --- | --- |
+| 刧, 劫, 怯, 榼, 法, 灋, 饁 | Retain the seven exact sets. Render 刧 as the recorded alternate spelling without treating the repeated display under 劫 as a second reading. |
+| 盇, 盍, 闔 | Archived `hap` and canonical `ḫap` represent the same 胡臘切 reading; the latter distinguishes 匣 from 曉. |
+| 嗑 | Archived `xaep` is the laughter reading now given as `haep`; retain the separately attested 胡臘切 and 古盍切 forms and senses. |
+| 葢, 蓋 | Keep `kayH` and checked `ḫap` (archived `hap`) in both. The 古盍切 surname attestation belongs under 蓋. |
+| 溘 | Keep both archived checked forms. The additional departing `khayH` is the boat-grounding reading. |
+| 磕 | `khaeyH` and `khayH` are transcriptions of 苦蓋切, not separate readings. Retain `khap`, `khat` and `ḫap` as separately evidenced. |

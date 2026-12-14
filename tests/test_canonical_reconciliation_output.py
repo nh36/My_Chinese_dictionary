@@ -67,12 +67,23 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{khiəX} ‘remove, get rid of’', body)
         self.assertIn(r'\textit{khiəH} ‘go away, depart’', body)
         mouth = body.split('\n呿\n', 1)[1].split('\n胠\n', 1)[0]
-        self.assertIn(r'\textit{khiə} ‘open the mouth’', mouth)
+        self.assertIn(r'\textit{khia} ‘open the mouth’', mouth)
+        self.assertIn(r'\textit{khiəH} ‘open the mouth’', mouth)
         self.assertIn(r'\textit{khiaep} ‘a sound made in sleep’', mouth)
         chest = body.split('\n胠\n', 1)[1].split('\n㰦\n', 1)[0]
         self.assertIn(r'\textit{khiəH} ‘the side or ribs’', chest)
         self.assertIn(r'\textit{khiaep} ‘in 胠篋', chest)
         self.assertNotIn('\n胠\n', self.entry('35-21').split(r'\par ', 1)[0])
+
+    def test_qu_direct_members_keep_their_distinct_readings(self):
+        body = self.entry('01-08').split(r'\par ', 1)[0]
+        yawn = body.split('\n㰦\n', 1)[1].split('\n抾\n', 1)[0]
+        self.assertIn(r'\textit{khia} ‘yawn with the mouth open’', yawn)
+        self.assertIn(r'\textit{khiəH} ‘yawn with the mouth open’', yawn)
+        fish = body.split('\n魼\n', 1)[1].split('\n㭕\n', 1)[0]
+        self.assertIn(r'\textit{khiə} ‘a flatfish’', fish)
+        self.assertIn(r'\textit{thap} ‘a flatfish, also called 鰈’', fish)
+        self.assertNotIn('\n𠳌\n', body)
 
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
