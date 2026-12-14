@@ -515,6 +515,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertNotIn(f'\n{graph}\n', body)
             self.assertIn(f'\n{graph}', self.entry('34-23'))
 
+    def test_suan_keeps_the_counting_readings_and_the_received_compound_tree(self):
+        body = self.entry('25-43').split(r'\par ', 1)[0]
+        head = body.split('\n匴\n', 1)[0]
+        readings = r'\\textit\{([^}]+)}'
+        self.assertEqual(re.findall(readings, head), ['swanX', 'swanH', 'dzwanX', 'siwenX'])
+        usurp = body.split(r'\item {\Large{篡}}', 1)[1].split(r'\item ', 1)[0]
+        drink = usurp.split('\n𤂳\n', 1)[1]
+        self.assertEqual(re.findall(readings, drink), ['tshiweyH', 'siwenH'])
+        grains = body.split('\n𥣚\n', 1)[1].split('\n𨏉\n', 1)[0]
+        self.assertEqual(re.findall(readings, grains), ['dzwan', 'tswanX'])
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

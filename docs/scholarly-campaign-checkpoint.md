@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 959 are in the
-canonical document plan and 346 remain outside it.
-Of the inactive identifiers, 292 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 960 are in the
+canonical document plan and 345 remain outside it.
+Of the inactive identifiers, 291 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 688 same-series no-reading flags, 648 are in unclosed
+Of 683 same-series no-reading flags, 643 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 607 unclosed-series no-reading flags outside these
+That leaves 602 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 606 flags are in inactive
+the sell word 賣 `meaH`. The other 601 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1229,7 +1229,28 @@ and Jiyun comparisons do not settle the earlier graphic or phonological
 relationships. All five frozen keys match exactly and all 14 historical
 surfaces are display-only differences.
 
+**25-43 算 — bounded review complete.** The 15 graphs and 25
+graph–reading pairs retain the rising and departing inherited readings
+and add the Jiyun’s 緒纂 and 須兗 on exact 算. Guangyun 蘇貫 is
+under 筭; the Jiyun independently licenses its use on 算. The shared
+reckoning sense does not merge the separately analyzed 筭 (25-42)
+and 算 (25-43) shapes, or bring in 蒜 (25-44). Distinguish the red
+band and gathering senses of 作管 纂. The received hierarchy places
+攥 under 纂, 𤂳 under 篡 and 𨰉 under 𣃍. Preserve the two axle
+readings of 𨏉, the two grain witnesses of 𥣚, and the separate
+Guangyun readings of 䵵, 㔍, 𣃍 and 𣀔. The revised readings of
+𣀔 distinguish the 芳万 group from the 切語 written 芳万 with 叉
+as correction in the edition. The co-occurrence of counting,
+gathering, cutting and usurpation graphs does not establish a single
+etymology. Four frozen keys match exactly and 算 expands; all 15
+historical surfaces have dispositions.
+
 ## Deferred expansion beyond the reviewed series
+
+- **25-43 later cutting and pounding forms:** Compare the several
+  additional Jiyun attributions to 𣀔 and 㔍 with the exact witnesses
+  for 𥳈, 𣫑, 𠟬 and other variant graphs. Do not copy all of the
+  readings between the cutting and grain-pounding words.
 
 - **30-13 later orthography:** Collate alternants of 䪬, including
   the Guangyun's cross-reference to 𥩾, and trace the different

@@ -858,3 +858,14 @@ parsed same-series readings. All five 㕣, 沿, 鉛, 兗 and 船 keys
 match exactly. The 14 historical surfaces differ only in display.
 The placement and head-graph dispositions leave 606 unadjudicated
 same-series no-reading flags.
+
+### 25-43 算: separate counting rods, the count word, and the received compounds
+
+The book has 7,721 parsed occurrences across 956 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,688 exact, 93 partial, 13 different, and 683 without
+parsed same-series readings. 匴, 篹, 纂 and 篡 match exactly.
+算 retains both archived readings and gains the Jiyun’s 緒纂
+and 須兗 readings. Twelve historical surfaces differ only in
+display and three expand. The placement and head-graph dispositions
+leave 601 unadjudicated same-series no-reading flags.
