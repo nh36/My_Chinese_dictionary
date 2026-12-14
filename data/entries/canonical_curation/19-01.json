@@ -155,6 +155,106 @@
           "editorial_note": "The 類篇 gives the same definition and fanqie."
         }
       ]
+    },
+    {
+      "character": "𩾷",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{kuay\\textsuperscript{·av}}},",
+      "render_latex": "𩾷\n{\\large{kuay\\textsuperscript{·av}}},\n\\textit{kwa};",
+      "editorial_decision": {
+        "id": "gsc-19-01-𩾷",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact received graphic with 戈 and the attested reading.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 739",
+            "url": "https://ytenx.org/kyonh/sieux/739/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "kwa"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "19-01-𩾷-kwa",
+          "status": "approved",
+          "reading": "kwa",
+          "english": "a kind of bird",
+          "fanqie": "古禾切",
+          "source_gloss_chinese": "鳥名",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 739",
+            "url": "https://ytenx.org/kyonh/sieux/739/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "av",
+        "position": "suffix-dot",
+        "semantic_component": "鳥",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "㳀",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{aq·}kuay}},",
+      "render_latex": "㳀\n{\\large{\\textsuperscript{aq·}kuay}},\n\\textit{kwaH};",
+      "editorial_decision": {
+        "id": "gsc-19-01-㳀",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact received graphic with 戈 and the attested reading.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2837",
+            "url": "https://ytenx.org/kyonh/sieux/2837/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "kwaH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "19-01-㳀-kwaH",
+          "status": "approved",
+          "reading": "kwaH",
+          "english": "the name of a watercourse",
+          "fanqie": "古臥切",
+          "source_gloss_chinese": "水名",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2837",
+            "url": "https://ytenx.org/kyonh/sieux/2837/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "aq",
+        "position": "prefix-dot",
+        "semantic_component": "氵",
+        "source": "Received graph and existing semantic inventory"
+      }
     }
   ],
   "all_candidates": [
@@ -465,11 +565,33 @@
           }
         }
       ]
+    },
+    {
+      "id": "19-01-戈-received-reading",
+      "status": "approved",
+      "source_block_id": "main.tex:19-01:1",
+      "character": "戈",
+      "before": "\\textit{kwa};\t%kwa\t0007a",
+      "after": "\\textit{kwa} ‘a dagger-axe’;\t%kwa\t0007a",
+      "readings": [
+        {
+          "reading": "kwa",
+          "fanqie": "古禾切",
+          "english_gloss": "a dagger-axe",
+          "source_gloss": "干戈說文云平頭戟也天授年置司戈八品武職古禾切十五",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 739",
+            "url": "https://ytenx.org/kyonh/sieux/739/"
+          }
+        }
+      ]
     }
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The \\textit{Guangyun} distinguishes the boat word 划 at 戶花切 from the cutting verb at 古火切 and the sickle name at 古臥切, also written 鐹. The \\textit{Jiyun} records 找 alongside 划 at 胡瓜切 for the boat word. For 𢦚 the \\textit{Shuowen} gives ‘strike the ankle’ and reads it like 踝. 段玉裁 suspects that 聲 was lost after 戈 in the analysis of 𢦚. The \\textit{Guangyun} entry at 胡瓦切 quotes the \\textit{Shuowen} and also transmits the wording 大口又聲. As 金琪然 documents, 王念孫 argued that the 弋 of 鳶 abbreviates 戈 in the spelling 𬷁, citing 𨳮 and 㡲 for 戈 phonetics with nasal finals. 段玉裁 understood 鳶 as a form of 弋 in his discussion of the bird name. This leaves the historical placement of 鳶 open.",
+    "text": "The \\textit{Guangyun} distinguishes the boat word 划 at 戶花切 from the cutting verb at 古火切 and the sickle name at 古臥切, also written 鐹. The \\textit{Jiyun} records 找 alongside 划 at 胡瓜切 for the boat word. For 𢦚 the \\textit{Shuowen} gives ‘strike the ankle’ and reads it like 踝. 段玉裁 suspects that 聲 was lost after 戈 in the analysis of 𢦚. The \\textit{Guangyun} entry at 胡瓦切 quotes the \\textit{Shuowen} and also transmits the wording 大口又聲. As 金琪然 documents, 王念孫 argued that the 弋 of 鳶 abbreviates 戈 in the spelling 𬷁, citing 𨳮 and 㡲 for 戈 phonetics with nasal finals. 段玉裁 understood 鳶 as a form of 弋 in his discussion of the bird name. This leaves the historical placement of 鳶 open.\\par At 古禾切 the \\textit{Guangyun} distinguishes the weapon name 戈 from the bird name 𩾷. It enters the water name 㳀 at 古臥切. Neither gloss is borrowed from the identically vocalized reading of a neighboring graph. The later use of 𩾷 as a spelling of 鳶 does not make the 古禾切 bird gloss a gloss specifically for the kite.\\par In the received \\textit{Shuowen}, 𩰎 has both 鬥 and 戈, but the analysis does not state that 戈 is phonetic. The \\textit{Guangyun} enters the weight used to test strength as 𨳮〈𩰎〉 at 烏宏切, whereas the \\textit{Shuowen} reads it like 縣 and the \\textit{Jiyun} has 熒絹切. The received \\textit{Shuowen} in turn derives 㡲 from 广 with abbreviated 𩰎 phonetic, not directly from 戈; at 戶關切 the \\textit{Guangyun} glosses it as a roof tile. These are relevant comparisons for the nasal readings, but do not require adding either as a phonetic compound of the level-tone 戈. 戈 in the received 戰 and 伐 is likewise no reason to move those graphs from their separate entries.\\par Schuessler (2009, p. 219, K. 7) groups the dagger-axe with the boat word and the ankle-striking word, but distinguishes the initial of 戈 from the one proposed for both verbs; Baxter and Sagart also distinguish their reconstructed bases for 戈 and the boat verb 划. The dictionary retains the difference between the inherited transcriptions of 戈 and 划.",
     "sources": [
       {
         "work": "廣韻",
@@ -514,6 +636,39 @@
         "work": "金琪然, 〈段氏說文簽記〉所見段王分歧",
         "location": "中央研究院歷史語言研究所集刊 95.4, pp. 728–731",
         "url": "https://www1.ihp.sinica.edu.tw/storage/publish2L/95-4-3%20%E9%87%91%E7%90%AA%E7%84%B6.pdf#page=76"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "小韻 739",
+        "url": "https://ytenx.org/kyonh/sieux/739/"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "小韻 2837",
+        "url": "https://ytenx.org/kyonh/sieux/2837/"
+      },
+      {
+        "work": "異體字字典",
+        "location": "C17504, 𩾷",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=112268&la=0"
+      },
+      {
+        "work": "異體字字典",
+        "location": "C17028, 𩰎",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=111202&la=0"
+      },
+      {
+        "work": "異體字字典",
+        "location": "C03243, 㡲",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=84396&la=0"
+      },
+      {
+        "citation": "Schuessler 2009, p. 219, series 19-1 (K. 7)."
+      },
+      {
+        "citation": "Baxter–Sagart, Reconstructions in GSR order (2011), 0007a and 0007e."
       }
     ]
   }

@@ -40,6 +40,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
 
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
+        self.assertEqual(body.count('U+2299A.png'), 1)
         hua = body.split('划\t%hua2', 1)[1].split('U+2299A.png', 1)[0]
         self.assertIn(r"\textit{ḫwae} ‘propel a boat’", hua)
         self.assertIn(r"\textit{kwaX} ‘cut; reap’", hua)
@@ -53,6 +54,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             + '\n' + r"\textit{ḫwae} ‘propel a boat with a pole’",
             body,
         )
+
+    def test_ge_dagger_axe_bird_and_water_name(self):
+        body = self.entry('19-01').split(r'\par ', 1)[0]
+        self.assertIn(r"\textit{kwa} ‘a dagger-axe’", body.split('划\t', 1)[0])
+        bird, water = body.split('\n𩾷\n', 1)[1].split('\n㳀\n', 1)
+        self.assertIn(r"\textit{kwa} ‘a kind of bird’", bird)
+        self.assertIn(r"\textit{kwaH} ‘the name of a watercourse’", water)
 
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')

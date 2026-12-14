@@ -593,12 +593,30 @@ with clusters; the resemblance and interchange of the received
 spellings do not establish the origins of 也 or its relation to 它.
 That question remains open without blocking completion.
 
-Continue the outstanding **19-01 戈** and **01-57 且/虘** reviews,
+**19-01 戈 — bounded review complete.** Compared the original,
+pilot and current materials with Schuessler 19-01 (K. 7), Karlgren,
+Mand2MC, Baxter–Sagart, Shengfu and the received dictionaries. Reviewed
+six historical presentations and found no frozen proposal key. The
+literal 𢦚 is already represented by `U+2299A.png`; the old one-reading
+display of 划 is superseded, not a missing form. The four exact
+廣韻 groups for 戈, 𩾷, 划 and 㳀 distinguish the dagger-axe, bird,
+cutting verb, sickle, boat verb and water name. Retained the
+ankle-striking reading of the image and the 集韻 boat spelling 找.
+𨳮/𩰎 and 㡲 are relevant comparisons but their received analyses do
+not make simple 戈 the established phonetic. The proposed relationship
+between 戈 and 弋 in 鳶/𬷁 remains unresolved, as does a single
+phonological derivation for the inherited 戈 and 划 words.
+
+Continue the outstanding **01-57 且/虘** review,
 then **29-05 季** and the **01-08/35-01/35-21 去/劫** problem.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series
+
+- **19-01 later and cross-series forms:** Broader collation of the
+  variants of 鳶/𬷁 and the aliases of 𩰎 and 㡲 can refine the graphic
+  history without absorbing semantic 戈 compounds into 19-01.
 
 - **18-09 later spelling families:** A wider study of non-Song
   variants of 訑, 拖 and the derivatives of 㐌 can extend the received

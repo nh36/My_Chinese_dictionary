@@ -239,3 +239,13 @@ and archived proposal classes are unchanged. The gloss on 舵 makes
 its archived presentation display-only while preserving the exact
 `daX` key. The new attestations 𧦭 and 𣵻 are not in the frozen
 proposal corpus.
+
+### After the bounded 戈 review
+
+The book has 6,925 parsed occurrences in 922 series. Of the 912 original
+occurrences, 799 match exactly, 73 differ only in display, and 40 have
+changed reading sets. The dagger-axe gloss on 戈 accounts for the shift
+from exact to display-only. The six historical presentations include an
+older single-reading 划 and the literal 𢦚 already represented by
+`U+2299A.png`; the latter is not an omitted reading. The frozen proposal
+corpus has no 19-01 key, and its aggregate classes are unchanged.
