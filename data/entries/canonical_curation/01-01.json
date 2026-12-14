@@ -219,6 +219,14 @@
         "key_characters": [
           "苦"
         ]
+      },
+      {
+        "display_line": "{\\Large{酤}}\t%gu1",
+        "rhs_snippet": "{\\large{{\\textsuperscript{vin·}}ka}},",
+        "key_character": "酤",
+        "key_characters": [
+          "酤"
+        ]
       }
     ]
   },
@@ -1287,7 +1295,9 @@
         "parent_kind": "inherited_node",
         "source": "published_traditional_graphic_evidence",
         "phonetic_hint": "辜"
-      }
+      },
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
     },
     {
       "character": "㽽",
@@ -2412,6 +2422,1083 @@
           "editorial_note": "卷四, 去聲, 御韻, 據小韻"
         }
       ]
+    },
+    {
+      "character": "𡨢",
+      "in_tex": false,
+      "render_latex": "𡨢\n{\\large{\\textsuperscript{tect·}k\\textoverset{b}{a}}},\n\\textit{kiə};",
+      "transliteration_latex": "{\\large{\\textsuperscript{tect·}k\\textoverset{b}{a}}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-𡨢",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 居 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 魚韻, 居小韻",
+            "url": "https://ytenx.org/kyonh/sieux/229/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "tect",
+        "position": "prefix-dot",
+        "semantic_component": "宀",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "kiə"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-𡨢-kiə",
+          "status": "approved",
+          "reading": "kiə",
+          "english": "in 𡨢儲 (sense uncertain)",
+          "source_gloss_chinese": "𡨢儲",
+          "fanqie": "九魚切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 魚韻, 居小韻",
+            "url": "https://ytenx.org/kyonh/sieux/229/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "居",
+        "parent_display_line": "{\\Large{居}}\t%ju1",
+        "parent_rhs_snippet": "{\\large{k\\textoverset{b}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "居"
+      }
+    },
+    {
+      "character": "𩑶",
+      "in_tex": false,
+      "render_latex": "𩑶\n{\\large{ka\\textsuperscript{·fac}}},\n\\textit{ḫu};",
+      "transliteration_latex": "{\\large{ka\\textsuperscript{·fac}}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-𩑶",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 古 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "fac",
+        "position": "suffix-dot",
+        "semantic_component": "頁",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫu"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-𩑶-ḫu",
+          "status": "approved",
+          "reading": "ḫu",
+          "english": "dewlap of an ox",
+          "source_gloss_chinese": "牛頷垂也",
+          "fanqie": "戶吳切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𠴱",
+      "in_tex": false,
+      "render_latex": "𠴱\n{\\large{\\textsuperscript{or·}k\\textoverset{a}{a}}},\n\\textit{ḫu};",
+      "transliteration_latex": "{\\large{\\textsuperscript{or·}k\\textoverset{a}{a}}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-𠴱",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 固 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "or",
+        "position": "prefix-dot",
+        "semantic_component": "口",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫu"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-𠴱-ḫu",
+          "status": "approved",
+          "reading": "ḫu",
+          "english": "dewlap of an ox, also written 𩑶",
+          "source_gloss_chinese": "上同",
+          "fanqie": "戶吳切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "固",
+        "parent_display_line": "{\\Large{固}}\t%gu4",
+        "parent_rhs_snippet": "{\\large{k\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "固"
+      }
+    },
+    {
+      "character": "瓳",
+      "in_tex": false,
+      "render_latex": "瓳\n{\\large{ka\\textsuperscript{·teg}}},\n\\textit{ḫu};",
+      "transliteration_latex": "{\\large{ka\\textsuperscript{·teg}}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-瓳",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 古 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "teg",
+        "position": "suffix-dot",
+        "semantic_component": "瓦",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫu"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-瓳-ḫu",
+          "status": "approved",
+          "reading": "ḫu",
+          "english": "brick (in 㽃瓳)",
+          "source_gloss_chinese": "㽃瓳博雅曰㼾甎也",
+          "fanqie": "戶吳切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        }
+      ]
+    },
+    {
+      "character": "䊀",
+      "in_tex": false,
+      "render_latex": "䊀\n{\\large{\\textsuperscript{oryz·}ka}},\n\\textit{ḫu};",
+      "transliteration_latex": "{\\large{\\textsuperscript{oryz·}ka}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-䊀",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 古 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "oryz",
+        "position": "prefix-dot",
+        "semantic_component": "米",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫu"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-䊀-ḫu",
+          "status": "approved",
+          "reading": "ḫu",
+          "english": "sticky, also written 𪏻",
+          "source_gloss_chinese": "上同",
+          "fanqie": "戶吳切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𪍒",
+      "in_tex": false,
+      "render_latex": "𪍒\n{\\large{\\textsuperscript{trit·}g\\textoverset{a}{a}}},\n\\textit{ḫu};",
+      "transliteration_latex": "{\\large{\\textsuperscript{trit·}g\\textoverset{a}{a}}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-𪍒",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 胡 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "trit",
+        "position": "prefix-dot",
+        "semantic_component": "麥",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫu"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-𪍒-ḫu",
+          "status": "approved",
+          "reading": "ḫu",
+          "english": "sticky, a variant spelling in the 𪏻 group",
+          "source_gloss_chinese": "並俗",
+          "fanqie": "戶吳切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "胡",
+        "parent_display_line": "{\\Large{胡}}\t%hu2",
+        "parent_rhs_snippet": "{\\large{g\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "胡"
+      }
+    },
+    {
+      "character": "𪕱",
+      "in_tex": false,
+      "render_latex": "𪕱\n{\\large{\\textsuperscript{rod·}g\\textoverset{a}{a}}},\n\\textit{ḫu};",
+      "transliteration_latex": "{\\large{\\textsuperscript{rod·}g\\textoverset{a}{a}}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-𪕱",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 胡 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "rod",
+        "position": "prefix-dot",
+        "semantic_component": "鼠",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫu"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-𪕱-ḫu",
+          "status": "approved",
+          "reading": "ḫu",
+          "english": "an ape-like animal (in 𪖎𪕱)",
+          "source_gloss_chinese": "𪖎𪕱似猨身白𦝫手有長白毛善超坂絕巖也亦作𪕮",
+          "fanqie": "戶吳切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "胡",
+        "parent_display_line": "{\\Large{胡}}\t%hu2",
+        "parent_rhs_snippet": "{\\large{g\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "胡"
+      }
+    },
+    {
+      "character": "㾰",
+      "in_tex": false,
+      "render_latex": "㾰\n{\\large{\\textsuperscript{infirm·}g\\textoverset{a}{a}}},\n\\textit{ḫu};",
+      "transliteration_latex": "{\\large{\\textsuperscript{infirm·}g\\textoverset{a}{a}}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-㾰",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 胡 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "infirm",
+        "position": "prefix-dot",
+        "semantic_component": "疒",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫu"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-㾰-ḫu",
+          "status": "approved",
+          "reading": "ḫu",
+          "english": "something lodged in the throat (in 㾰𤻙)",
+          "source_gloss_chinese": "㾰𤻙物在喉中",
+          "fanqie": "戶吳切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "胡",
+        "parent_display_line": "{\\Large{胡}}\t%hu2",
+        "parent_rhs_snippet": "{\\large{g\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "胡"
+      }
+    },
+    {
+      "character": "𧛞",
+      "in_tex": false,
+      "render_latex": "𧛞\n{\\large{\\textsuperscript{vest·}g\\textoverset{a}{a}}},\n\\textit{ḫu};",
+      "transliteration_latex": "{\\large{\\textsuperscript{vest·}g\\textoverset{a}{a}}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-𧛞",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 胡 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "vest",
+        "position": "prefix-dot",
+        "semantic_component": "衣",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫu"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-𧛞-ḫu",
+          "status": "approved",
+          "reading": "ḫu",
+          "english": "in 𧛞䘸 (sense uncertain)",
+          "source_gloss_chinese": "𧛞䘸",
+          "fanqie": "戶吳切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "胡",
+        "parent_display_line": "{\\Large{胡}}\t%hu2",
+        "parent_rhs_snippet": "{\\large{g\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "胡"
+      }
+    },
+    {
+      "character": "𥶜",
+      "in_tex": false,
+      "render_latex": "𥶜\n{\\large{\\textsuperscript{bamb·}k\\textoverset{a}{a}₂}},\n\\textit{ḫu};",
+      "transliteration_latex": "{\\large{\\textsuperscript{bamb·}k\\textoverset{a}{a}₂}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-𥶜",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 嫴 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "bamb",
+        "position": "prefix-dot",
+        "semantic_component": "竹",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫu"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-𥶜-ḫu",
+          "status": "approved",
+          "reading": "ḫu",
+          "english": "covering (in 𥶜被)",
+          "source_gloss_chinese": "𥶜被也出韻略",
+          "fanqie": "戶吳切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 胡小韻",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "嫴",
+        "parent_kind": "candidate",
+        "source": "Received graphic composition",
+        "phonetic_hint": "嫴"
+      }
+    },
+    {
+      "character": "軲",
+      "in_tex": false,
+      "render_latex": "軲\n{\\large{\\textsuperscript{vehic·}ka}},\n\\textit{khu};",
+      "transliteration_latex": "{\\large{\\textsuperscript{vehic·}ka}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-軲",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 古 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 枯小韻",
+            "url": "https://ytenx.org/kyonh/sieux/292/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "vehic",
+        "position": "prefix-dot",
+        "semantic_component": "車",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "khu"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-軲-khu",
+          "status": "approved",
+          "reading": "khu",
+          "english": "carriage; a mountain name; a surname",
+          "source_gloss_chinese": "車也又山名亦姓出字統",
+          "fanqie": "苦胡切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 枯小韻",
+            "url": "https://ytenx.org/kyonh/sieux/292/"
+          }
+        }
+      ]
+    },
+    {
+      "character": "跍",
+      "in_tex": false,
+      "render_latex": "跍\n{\\large{\\textsuperscript{ped·}ka}},\n\\textit{khu};",
+      "transliteration_latex": "{\\large{\\textsuperscript{ped·}ka}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-跍",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 古 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 枯小韻",
+            "url": "https://ytenx.org/kyonh/sieux/292/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "ped",
+        "position": "prefix-dot",
+        "semantic_component": "足",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "khu"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-跍-khu",
+          "status": "approved",
+          "reading": "khu",
+          "english": "crouching",
+          "source_gloss_chinese": "跍蹲皃",
+          "fanqie": "苦胡切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 模韻, 枯小韻",
+            "url": "https://ytenx.org/kyonh/sieux/292/"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𦙶",
+      "in_tex": false,
+      "render_latex": "𦙶\n{\\large{\\textsuperscript{carn·}ka}},\n\\textit{kuX};",
+      "transliteration_latex": "{\\large{\\textsuperscript{carn·}ka}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-𦙶",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 古 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 姥韻, 古小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1380/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "carn",
+        "position": "prefix-dot",
+        "semantic_component": "肉",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "kuX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-𦙶-kuX",
+          "status": "approved",
+          "reading": "kuX",
+          "english": "thigh, also written 股",
+          "source_gloss_chinese": "上同",
+          "fanqie": "公戶切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 姥韻, 古小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1380/"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𦍩",
+      "in_tex": false,
+      "render_latex": "𦍩\n{\\large{\\textsuperscript{ov·}ka}},\n\\textit{kuX};",
+      "transliteration_latex": "{\\large{\\textsuperscript{ov·}ka}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-𦍩",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 古 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 姥韻, 古小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1380/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "ov",
+        "position": "prefix-dot",
+        "semantic_component": "羊",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "kuX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-𦍩-kuX",
+          "status": "approved",
+          "reading": "kuX",
+          "english": "ram, a variant spelling of 羖",
+          "source_gloss_chinese": "俗",
+          "fanqie": "公戶切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 姥韻, 古小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1380/"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𥯶",
+      "in_tex": false,
+      "render_latex": "𥯶\n{\\large{\\textsuperscript{bamb·}k\\textoverset{a}{a}₃}},\n\\textit{khuX};",
+      "transliteration_latex": "{\\large{\\textsuperscript{bamb·}k\\textoverset{a}{a}₃}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-𥯶",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 苦 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 姥韻, 苦小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1387/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "bamb",
+        "position": "prefix-dot",
+        "semantic_component": "竹",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "khuX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-𥯶-khuX",
+          "status": "approved",
+          "reading": "khuX",
+          "english": "name of a kind of bamboo",
+          "source_gloss_chinese": "竹名",
+          "fanqie": "康杜切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 姥韻, 苦小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1387/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "苦",
+        "parent_display_line": "{\\Large{苦}}\t%ku3",
+        "parent_rhs_snippet": "{\\large{k\\textoverset{a}{a}₃}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "苦"
+      }
+    },
+    {
+      "character": "婟",
+      "in_tex": false,
+      "render_latex": "婟\n{\\large{\\textsuperscript{fem·}k\\textoverset{a}{a}}},\n\\textit{ḫuX};\n\\textit{ḫuH};",
+      "transliteration_latex": "{\\large{\\textsuperscript{fem·}k\\textoverset{a}{a}}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-婟",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 固 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 姥韻, 戶小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1389/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷四, 暮韻, 互小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2349/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "fem",
+        "position": "prefix-dot",
+        "semantic_component": "女",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫuX",
+          "ḫuH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-婟-ḫuX",
+          "status": "approved",
+          "reading": "ḫuX",
+          "english": "reluctant to part with (in 婟惜)",
+          "source_gloss_chinese": "婟惜又音互",
+          "fanqie": "侯古切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 姥韻, 戶小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1389/"
+          }
+        },
+        {
+          "id": "01-01-婟-ḫuH",
+          "status": "approved",
+          "reading": "ḫuH",
+          "english": "be attached to (in 婟嫪)",
+          "source_gloss_chinese": "婟嫪戀惜也出聲類",
+          "fanqie": "胡誤切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷四, 暮韻, 互小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2349/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "固",
+        "parent_display_line": "{\\Large{固}}\t%gu4",
+        "parent_rhs_snippet": "{\\large{k\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "固"
+      }
+    },
+    {
+      "character": "𧣻",
+      "in_tex": false,
+      "render_latex": "𧣻\n{\\large{\\textsuperscript{corn·}k\\textoverset{b}{a}}},\n\\textit{kiəH};",
+      "transliteration_latex": "{\\large{\\textsuperscript{corn·}k\\textoverset{b}{a}}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-𧣻",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 居 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷四, 御韻, 據小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2293/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "corn",
+        "position": "prefix-dot",
+        "semantic_component": "角",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "kiəH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-𧣻-kiəH",
+          "status": "approved",
+          "reading": "kiəH",
+          "english": "horn like a cock’s spur",
+          "source_gloss_chinese": "角似雞距",
+          "fanqie": "居御切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷四, 御韻, 據小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2293/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "居",
+        "parent_display_line": "{\\Large{居}}\t%ju1",
+        "parent_rhs_snippet": "{\\large{k\\textoverset{b}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "居"
+      }
+    },
+    {
+      "character": "稒",
+      "in_tex": false,
+      "render_latex": "稒\n{\\large{\\textsuperscript{gran·}k\\textoverset{a}{a}}},\n\\textit{kuH};",
+      "transliteration_latex": "{\\large{\\textsuperscript{gran·}k\\textoverset{a}{a}}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-稒",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 固 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷四, 暮韻, 故小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2347/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "gran",
+        "position": "prefix-dot",
+        "semantic_component": "禾",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "kuH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-稒-kuH",
+          "status": "approved",
+          "reading": "kuH",
+          "english": "in 稒陽, a county in Wuyuan",
+          "source_gloss_chinese": "稒陽縣在五原",
+          "fanqie": "古暮切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷四, 暮韻, 故小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2347/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "固",
+        "parent_display_line": "{\\Large{固}}\t%gu4",
+        "parent_rhs_snippet": "{\\large{k\\textoverset{a}{a}}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "固"
+      }
+    },
+    {
+      "character": "䔯",
+      "in_tex": false,
+      "render_latex": "䔯\n{\\large{\\textsuperscript{herb·}ka}},\n\\textit{khuH};",
+      "transliteration_latex": "{\\large{\\textsuperscript{herb·}ka}},",
+      "editorial_decision": {
+        "id": "gsc-01-01-䔯",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Keep the received graph with 酤 and the independently attested reading of the exact headword.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷四, 暮韻, 絝小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2357/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "herb",
+        "position": "prefix-dot",
+        "semantic_component": "艹",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "khuH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "01-01-䔯-khuH",
+          "status": "approved",
+          "reading": "khuH",
+          "english": "sour pickles",
+          "source_gloss_chinese": "醋葅",
+          "fanqie": "苦故切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷四, 暮韻, 絝小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2357/"
+          }
+        }
+      ],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "酤",
+        "parent_display_line": "{\\Large{酤}}\t%gu1",
+        "parent_rhs_snippet": "{\\large{{\\textsuperscript{vin·}}ka}},",
+        "parent_kind": "inherited_node",
+        "source": "received_graph_and_Song_Guangyun",
+        "phonetic_hint": "酤"
+      }
     }
   ],
   "all_candidates": [
@@ -5762,7 +6849,7 @@
   },
   "published_series_commentary": {
     "status": "published",
-    "text": "The traditional graphic analyses distinguish 古 as the phonetic of 鴣 and 㽽 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \\textit{Shuowen}). The \\textit{Guangyun} lists 㽽 separately from 痼 under 古暮切; their transmitted glosses differ. For 㼋, the placement of 古 to the left of 瓜 agrees with the gourd sense at 古胡切 in the \\textit{Yupian} and the \\textit{Guangyun}. The \\textit{Guangyun} also lists 㼋 immediately after 茹 at 人渚切 (\\textit{ñiəX}), with ‘dried greens’ under both graphs. Two Dunhuang witnesses already record a form of 㼋 ‘dried greens’ under 汝, P.5531 with 如与反 and S.2071 with 知與反 in Suzuki’s collation. S.2071 writes the right-hand component as 爪. The three Wang recension witnesses in the collation list 茹 with a cooked-greens gloss in this group. The Kōzanji copy of the \\textit{Tenrei banshō meigi} glosses 㼋 with 茹 at 古胡反, where the Song \\textit{Yupian} also gives 菇 as a variant. The \\textit{Jiyun} groups 㼋 with 菇 under 攻乎切 for 王𤓰, a kind of gourd. It gives a vegetable gloss for 茹 under 汝 and omits 㼋 from that group. The overlap in the earlier witnesses leaves open whether the 人渚 reading belongs to 㼋 or arose through early confusion with 茹. These graphic subdivisions do not by themselves establish distinct Old Chinese rhymes. The transmitted analysis also treats 固 as the phonetic of 涸, but its entering-tone reading ḫak differs from the open-syllable readings of 固 and 棝; Ting cites 古, 固 and 涸 among phonetic contacts supporting his hypothesis of Old Chinese voiced finals; the interpretation of such contacts remains disputed \\parencite[1--2]{Ting2014VoicedFinals}. Under 戶吳切 the \\textit{Guangyun} lists 糊 as a common spelling of 𪏻 ‘stick’ and gives 餬 separately. The level and departing readings of 酤 are glossed with a wine transaction and with selling respectively. The departing reading is shared with 沽, which also writes a hydronym and the second syllable of 屠沽. The placement of 居 under 古 agrees with Duan Yucai’s analysis of 尸 as semantic and 古 as phonetic. Liu Chia-cheng’s comparison of transmitted ancient forms discusses the separate graph 凥 ‘dwell’, a word subsequently written 居. The \\textit{Wuyin jiyun} gives the level-tone 踞 the same gloss as 居, whereas the departing-tone 踞 in the \\textit{Jiyun} means ‘crouch’. The departing 裾 is a variant of 倨 ‘disrespectful’ in the \\textit{Jiyun}; the \\textit{Guangyun} gives the garment sense under 九魚切. 腒 ‘dried fowl’ has two level-tone readings in the \\textit{Guangyun}, under 居 and 渠, and a departing reading in the \\textit{Jiyun}. The \\textit{Leipian} gives 䱟 the same creature name found under 蜛 at level tone and the distinct fish gloss at departing tone. The \\textit{Guangyun} attests the latter reading, while the level-tone graph 蜛 uses 虫. The received \\textit{Shuowen} analyzes 䀇 with 皿 and 缶 and takes 古 as phonetic. Park Sung-woo reads a similarly structured bronze graph on the 彭子射兒簠 (\\textit{Tongjian} 5884) as 䀇 and argues that it named a rectangular vessel. The identification of the vessel and the role of 缶 remain disputed.",
+    "text": "The traditional graphic analyses distinguish 古 as the phonetic of 鴣 and 㽽 from 固 in 棝 and 辜 in 嫴 (the analysis of 鴣 is a later addition to the \\textit{Shuowen}). The \\textit{Guangyun} lists 㽽 separately from 痼 under 古暮切; their transmitted glosses differ. For 㼋, the placement of 古 to the left of 瓜 agrees with the gourd sense at 古胡切 in the \\textit{Yupian} and the \\textit{Guangyun}. The \\textit{Guangyun} also lists 㼋 immediately after 茹 at 人渚切 (\\textit{ñiəX}), with ‘dried greens’ under both graphs. Two Dunhuang witnesses already record a form of 㼋 ‘dried greens’ under 汝, P.5531 with 如与反 and S.2071 with 知與反 in Suzuki’s collation. S.2071 writes the right-hand component as 爪. The three Wang recension witnesses in the collation list 茹 with a cooked-greens gloss in this group. The Kōzanji copy of the \\textit{Tenrei banshō meigi} glosses 㼋 with 茹 at 古胡反, where the Song \\textit{Yupian} also gives 菇 as a variant. The \\textit{Jiyun} groups 㼋 with 菇 under 攻乎切 for 王𤓰, a kind of gourd. It gives a vegetable gloss for 茹 under 汝 and omits 㼋 from that group. The overlap in the earlier witnesses leaves open whether the 人渚 reading belongs to 㼋 or arose through early confusion with 茹. These graphic subdivisions do not by themselves establish distinct Old Chinese rhymes. The transmitted analysis also treats 固 as the phonetic of 涸, but its entering-tone reading ḫak differs from the open-syllable readings of 固 and 棝; Ting cites 古, 固 and 涸 among phonetic contacts supporting his hypothesis of Old Chinese voiced finals; the interpretation of such contacts remains disputed \\parencite[1--2]{Ting2014VoicedFinals}. Under 戶吳切 the \\textit{Guangyun} lists 糊 as a common spelling of 𪏻 ‘stick’ and gives 餬 separately. The level and departing readings of 酤 are glossed with a wine transaction and with selling respectively. The departing reading is shared with 沽, which also writes a hydronym and the second syllable of 屠沽. The placement of 居 under 古 agrees with Duan Yucai’s analysis of 尸 as semantic and 古 as phonetic. Liu Chia-cheng’s comparison of transmitted ancient forms discusses the separate graph 凥 ‘dwell’, a word subsequently written 居. The \\textit{Wuyin jiyun} gives the level-tone 踞 the same gloss as 居, whereas the departing-tone 踞 in the \\textit{Jiyun} means ‘crouch’. The departing 裾 is a variant of 倨 ‘disrespectful’ in the \\textit{Jiyun}; the \\textit{Guangyun} gives the garment sense under 九魚切. 腒 ‘dried fowl’ has two level-tone readings in the \\textit{Guangyun}, under 居 and 渠, and a departing reading in the \\textit{Jiyun}. The \\textit{Leipian} gives 䱟 the same creature name found under 蜛 at level tone and the distinct fish gloss at departing tone. The \\textit{Guangyun} attests the latter reading, while the level-tone graph 蜛 uses 虫. The received \\textit{Shuowen} analyzes 䀇 with 皿 and 缶 and takes 古 as phonetic. Park Sung-woo reads a similarly structured bronze graph on the 彭子射兒簠 (\\textit{Tongjian} 5884) as 䀇 and argues that it named a rectangular vessel. The identification of the vessel and the role of 缶 remain disputed.\\par The \\textit{Guangyun} pairs 𩑶 with 𠴱 for the dewlap of an ox under 戶吳切. The former has direct 古 and 頁; the latter has 口 and the full 固. It likewise groups 𪏻 and 䊀 under the same reading and gloss, writing 黍 and 米 respectively. The 澤存堂 transcription groups 𪍒 and 糊 there as colloquial spellings; the empty separate gloss cell for 𪍒 in another transcription does not indicate a distinct sense. In the 古小韻, 𦙶 is listed beside 股 and 𦍩 beside 羖 as corresponding spellings. The same small rhyme writes 𥂩 for a vessel and cites the \\textit{Shuowen} spelling 䀇. This establishes the received lexicographical association without deciding the bronze identification.\\par The \\textit{Guangyun} also lists 𠷞 and 𧇡 at 古胡切. The former occurs in the name of a shrine cited from the \\textit{Han shu} and is also glossed as a spirit associated with childhood illness. The latter appears in 𧇡息, for which the entry cites the \\textit{Liji} spelling with 姑. These attestations do not establish which components are semantic in their received forms. At 苦故切 the same dictionary glosses 䔯 ‘sour pickles’; the graph contains the entire 酤 beneath 艹.",
     "sources": [
       {
         "work": "說文解字",
@@ -5926,6 +7013,41 @@
         "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0225冊.djvu/386",
         "location": "魚部, 平聲, 魚韻",
         "fanqie": "斤於切"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷一, 之韻, 姬小韻",
+        "url": "https://ytenx.org/kyonh/sieux/196/"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷一, 模韻, 胡小韻",
+        "url": "https://ytenx.org/kyonh/sieux/280/"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷一, 模韻, 姑小韻",
+        "url": "https://ytenx.org/kyonh/sieux/281/"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷三, 姥韻, 古小韻",
+        "url": "https://ytenx.org/kyonh/sieux/1380/"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷四, 暮韻, 絝小韻",
+        "url": "https://ytenx.org/kyonh/sieux/2357/"
+      },
+      {
+        "work": "Tshet Uinh Data, 廣韻 transcription",
+        "location": "胡小韻, 𪍒",
+        "url": "https://github.com/nk2028/tshet-uinh-data/blob/21585e22c8a730ca2fd175112f4d18e16d5ce578/韻書/廣韻.csv"
       }
     ],
     "editorial_basis": "Traditional graphic analyses; placement under the existing secondary phonetic nodes."
@@ -6108,7 +7230,7 @@
       "source_block_id": "main.tex:01-01:1",
       "character": "居",
       "before": "    \\item  {\\Large{居}}\t%ju1\n{\\large{{\\textsuperscript{cadaver·}}ka}}\n=\n{\\large{k\\textoverset{b}{a}}},\n\\textit{kiə},\t%kjo\t0049c'\n%居\t%ju1\n\\textit{kiəH};\t%kjoH\t0049c'",
-      "after": "    \\item  {\\Large{居}}\t%ju1\n{\\large{{\\textsuperscript{cadaver·}}ka}}\n=\n{\\large{k\\textoverset{b}{a}}},\n\\textit{kiə} ‘dwell, be at ease’;\t%kjo\t0049c'\n%居\t%ju1\n\\textit{kiəH} ‘dwell; stay aloof in ill will, in 居居’;\t%kjoH\t0049c'",
+      "after": "    \\item  {\\Large{居}}\t%ju1\n{\\large{{\\textsuperscript{cadaver·}}ka}}\n=\n{\\large{k\\textoverset{b}{a}}},\n\\textit{kiə} ‘dwell, be at ease’;\t%kjo\t0049c'\n%居\t%ju1\n\\textit{kiəH} ‘dwell; stay aloof in ill will, in 居居’;\t%kjoH\t0049c'\n\\textit{ki} ‘an introductory particle, as in the Liji’;",
       "readings": [
         {
           "reading": "kiə",
@@ -6134,6 +7256,18 @@
             "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0236冊.djvu/654",
             "location": "卷七, 去聲, 御韻, fols. 18a–b",
             "fanqie": "居御切"
+          }
+        },
+        {
+          "reading": "ki",
+          "fanqie": "居之切",
+          "english_gloss": "an introductory particle, as in the Liji",
+          "source_gloss": "語助見禮",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷一, 之韻, 姬小韻",
+            "url": "https://ytenx.org/kyonh/sieux/196/"
           }
         }
       ]
@@ -6376,6 +7510,109 @@
             "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0236冊.djvu/654",
             "location": "卷七, 去聲, 御韻, fols. 18a–b",
             "fanqie": "居御切"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-01-岵-guangyun-gloss",
+      "status": "approved",
+      "source_block_id": "main.tex:01-01:1",
+      "character": "岵",
+      "before": "岵\t%hu4\n{\\large{{\\textsuperscript{mon·}}ka}},\n\\textit{huX};\t%huX\t0049v",
+      "after": "岵\t%hu4\n{\\large{{\\textsuperscript{mon·}}ka}},\n\\textit{huX} ‘mountain with abundant grass and trees’;\t%huX\t0049v",
+      "readings": [
+        {
+          "reading": "huX",
+          "fanqie": "侯古切",
+          "english_gloss": "mountain with abundant grass and trees",
+          "source_gloss": "山多草木",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 姥韻, 戶小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1389/"
+          }
+        }
+      ],
+      "editorial_note": "Retain the inherited transcription spelling; the transmitted category is 匣 under 侯古切."
+    },
+    {
+      "id": "01-01-怙-guangyun-gloss",
+      "status": "approved",
+      "source_block_id": "main.tex:01-01:1",
+      "character": "怙",
+      "before": "怙\t%hu4\n{\\large{{\\textsuperscript{cor·}}ka}},\n\\textit{huX};\t%huX\t0049x",
+      "after": "怙\t%hu4\n{\\large{{\\textsuperscript{cor·}}ka}},\n\\textit{huX} ‘to rely on’;\t%huX\t0049x",
+      "readings": [
+        {
+          "reading": "huX",
+          "fanqie": "侯古切",
+          "english_gloss": "to rely on",
+          "source_gloss": "恃怙",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 姥韻, 戶小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1389/"
+          }
+        }
+      ],
+      "editorial_note": "Retain the inherited transcription spelling; the transmitted category is 匣 under 侯古切."
+    },
+    {
+      "id": "01-01-祜-guangyun-gloss",
+      "status": "approved",
+      "source_block_id": "main.tex:01-01:1",
+      "character": "祜",
+      "before": "祜\t%hu4\n{\\large{{\\textsuperscript{spirit·}}ka}},\n\\textit{huX};\t%huX\t0049y",
+      "after": "祜\t%hu4\n{\\large{{\\textsuperscript{spirit·}}ka}},\n\\textit{huX} ‘a blessing’;\t%huX\t0049y",
+      "readings": [
+        {
+          "reading": "huX",
+          "fanqie": "侯古切",
+          "english_gloss": "a blessing",
+          "source_gloss": "福也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 姥韻, 戶小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1389/"
+          }
+        }
+      ],
+      "editorial_note": "Retain the inherited transcription spelling; the transmitted category is 匣 under 侯古切."
+    },
+    {
+      "id": "01-01-苦-guangyun-tones",
+      "status": "approved",
+      "source_block_id": "main.tex:01-01:1",
+      "character": "苦",
+      "before": "\\item {\\Large{苦}}\t%ku3\n{\\large{{\\textsuperscript{herb·}}ka}} = {\\large{k\\textoverset{a}{a}₃}},\n\\textit{khuX},\t%khuX\t0049u %苦\t%gu3\n\\textit{kuX};\t%kuX\t0049u",
+      "after": "\\item {\\Large{苦}}\t%ku3\n{\\large{{\\textsuperscript{herb·}}ka}} = {\\large{k\\textoverset{a}{a}₃}},\n\\textit{khuX} ‘coarse; arduous; trouble’;\t%khuX\t0049u %苦\t%gu3\n\\textit{kuX};\t%kuX\t0049u\n\\textit{khuH} ‘to be wearied or distressed’;",
+      "readings": [
+        {
+          "reading": "khuX",
+          "fanqie": "康杜切",
+          "english_gloss": "coarse; arduous; trouble",
+          "source_gloss": "麤也勤也患也說文曰大苦苓也康杜切二",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 姥韻, 苦小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1387/"
+          }
+        },
+        {
+          "reading": "khuH",
+          "fanqie": "苦故切",
+          "english_gloss": "to be wearied or distressed",
+          "source_gloss": "困也今人苦車是",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷四, 暮韻, 絝小韻",
+            "url": "https://ytenx.org/kyonh/sieux/2357/"
           }
         }
       ]

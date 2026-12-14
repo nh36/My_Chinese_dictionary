@@ -131,3 +131,13 @@ queue since the 爻 closeout have been adjudicated:
 | 16-06 | 絞 | Retain both archived readings and add the other attested rising and departing forms. |
 | 16-06 | 骹 | Retain `khaew` and add readings with separately attested glosses. |
 | 17-15 | 駮 | Retain labial `paewk` and add the later attested velar `kaewk`, without projecting it back onto the older reading. |
+
+### After the bounded 重 and 古 reviews
+
+The archive counts are unchanged. The 重 closeout does not change any
+original display comparison. With the 古 closeout, the canonical book
+has 6,839 parsed occurrences. Of 912 original occurrences, 837 match
+the display, 57 differ only in display, and 18 have changed reading
+sets. The shifts are confined to five 古 occurrences: 岵, 怙 and 祜
+retain `huX` with new glosses; 居 adds the `ki` particle reading; and
+苦 adds departing `khuH` without removing the inherited rising forms.

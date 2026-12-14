@@ -397,6 +397,25 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             entry,
         )
 
+    def test_gu_reading_overlays_keep_the_inherited_forms(self):
+        inherited = self.entry('01-01').split('% Proposed additions', 1)[0]
+        ju = re.search(r'\\item\s+\{\\Large\{居\}\}(.*?)(?=\n倨\t)', inherited, re.DOTALL)[1]
+        self.assertIn(r'\textit{kiə}', ju)
+        self.assertIn(r'\textit{kiəH}', ju)
+        self.assertIn(r"\textit{ki} ‘an introductory particle, as in the Liji’", ju)
+        ku = inherited.split(r'\item {\Large{苦}}', 1)[1].split('\n楛\t', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^{}]+)\}', ku), ['khuX', 'kuX', 'khuH'])
+
+    def test_gu_nested_additions_keep_the_whole_attested_phonetics(self):
+        additions = self.entry('01-01').split('% Proposed additions', 1)[1]
+        gu = additions.split(r'\item {\Large{辜}}', 1)[1].split(r'\item {\Large{酤}}', 1)[0]
+        cover = gu.split(r'\item {\Large{嫴}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn('\n𥶜\n', cover)
+        self.assertIn(r"\textit{ḫu} ‘covering (in 𥶜被)’", cover)
+        wine = additions.split(r'\item {\Large{酤}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn('\n䔯\n', wine)
+        self.assertIn(r"\textit{khuH} ‘sour pickles’", wine)
+
     def test_jiao_glosses_follow_their_readings(self):
         entry = self.entry('16-07')
         start = entry.index(r'\item {\Large{教}}')

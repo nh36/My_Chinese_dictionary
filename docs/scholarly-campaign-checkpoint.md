@@ -211,7 +211,28 @@ decisions separately as their inventories are verified.
   readings across 居, 倨, 据, 裾, 踞, 椐 and 腒. The commentary
   distinguishes the two uses of 䱟 and the levels and departing tones
   of 踞, 裾 and 腒.
-  Continue checking the remaining 古 branches and their historical proposals.
+  **Bounded review complete.** The 84 displayed graphs reconcile the
+  original and pilot blocks, Schuessler 01-01, K. 49, Mand2MC,
+  Baxter–Sagart, Shengfu and the received rhyme-book and earlier
+  evidence. The fixed archive has eight proposal keys: seven retained
+  reading sets and the correction of 糊 to `ḫu` at 戶吳切. Reviewed
+  all 57 historical presentations, keeping the inherited semantic
+  labels and nesting and superseding older display and root notation.
+  The workbook and manuscript dossiers were reviewed separately.
+  Added 19 exact spellings in the direct, 固, 胡, 居, 苦, 辜 and 酤
+  branches, including 𥶜 beneath 嫴 and 䔯 beneath the whole 酤.
+  Restored the 居之切 particle reading of 居 and 苦故切 for 苦
+  while preserving all inherited forms. The 侯古切 glosses for
+  岵, 怙 and 祜 retain the author’s `huX` spelling.
+  Cited 𪏻 with 䊀 without extending the existing 黍 label, and
+  recorded the 澤存堂 placement of 𪍒. The received lexicographical
+  association of 𥂩 and 䀇 does not decide the bronze identification.
+  𠷞 and 𧇡 are documented from 古胡切 without assigning unverified
+  semantic components; the received 姑 spelling is a textual comparison,
+  not a separate reading. 𠭖 and 𢽤 are 敢 spellings; 嘏 and 克 keep
+  their own placements; visible 古 in 啇 does not establish membership.
+  The early dry-greens reading of 㼋 and the bronze interpretation of
+  䀇 remain unresolved scholarly questions.
 - **01-57 且.** Retained the handwritten 虘 branch, including the
   image spellings of 𪓐 and 𠭯. The received 說文 identifies 虘 as the
   phonetic of both. Added 㪥, 䶥, 皻, 𤹡, 𥡧, 㢒 and 䣜 beneath 虘
@@ -430,9 +451,10 @@ and hierarchy level, starting with the historical differences in the
 series above. Mark a case resolved once the applicable evidence and its
 canonical disposition have been checked.
 
-The next bounded closeout is **01-01 古**: reconcile the remaining
-received spellings and inherited reading overlays, then continue with
-**16-09 孝** and the remaining campaign inventory. Regenerate the
+The next bounded closeout is **16-09 孝**: index the received animal
+spellings without silently resolving the disputed seal analysis, and
+finish the exact 廣韻 graph inventory. Then continue with **16-08 号**,
+**16-27 擾**, and the remaining campaign inventory. Regenerate the
 retrospective queue using the fixed corpus documented in
 `reports/hand_authored_historical_comparison.md`.
 
