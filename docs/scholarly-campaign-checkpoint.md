@@ -494,11 +494,23 @@ received components; both links are explicit. The early relationship
 between the branches remains unresolved. Neither graphic resemblance
 to 夔 nor the received 肉/頁 of 䐓 establishes membership.
 
-Continue the bounded inventory of **13-14 憂**, then the remaining
-active reviews, including **18-15 沙** and **19-22 𧴪**. The two
-13-14 entries added from the 16-27 comparison are not a full review
-of 憂. Regenerate the retrospective queue using the fixed corpus in
-`reports/hand_authored_historical_comparison.md`.
+**13-14 憂 — bounded review complete.** There is no original or pilot
+block. Collated Schuessler 13-14 (K. 1071), Karlgren, Mand2MC,
+Baxter–Sagart, Shengfu and the received dictionaries. Reviewed all
+18 historical presentations of the six archive keys. Five retain
+the same readings, and 懮 retains the rising-tone 懮受 reading while
+gaining the level-tone spelling of 𢝊 from 集韻. The 15 displayed
+graphs include the six restored exact 廣韻 compounds and the 說文
+spelling 𢝊. The transmitted sources distinguish 𢝊 ‘worry’ from the
+older sense of 憂, 耰 from the implement written 櫌, and the glosses
+of 嚘 and 㱊. The 夒 comparison remains unresolved historically.
+Later variant forms and a further 侯-rhyme attestation ascribed to
+𢝊 in a secondary index, not established in the checked witness,
+are separate from this bounded inventory.
+
+Continue the remaining active reviews, including **18-15 沙** and
+**19-22 𧴪**. Regenerate the retrospective queue using the fixed
+corpus in `reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series
 

@@ -163,3 +163,11 @@ The inline-gloss parser repair changes the original comparison to
 reading sets. It recovers the already-printed departing reading
 of 沙 and the rising reading of 娑 after their first glosses. The
 archive counts, occurrence count and canonical TeX are unchanged.
+
+### After the bounded 憂 review
+
+The book has 6,864 parsed occurrences in 922 series; the original
+comparison is unchanged. Of the 6,477 frozen archive keys, 5,556
+are exact, 49 partial, eight different and 864 without a parsed
+match. 懮 now has the archived `qiuwX` alongside the independently
+attested `qiuw`, the only archive class change in this pass.

@@ -276,6 +276,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n𤛾\n', rao)
         self.assertNotIn('\n㹛\n', you)
 
+    def test_you_distinguishes_the_received_spellings_and_readings(self):
+        body = self.entry('13-14').split(r'\par ', 1)[0]
+        self.assertRegex(body, r"\n𢝊\n[^\n]+\n\\textit\{qiuw\} ‘worry; grief’")
+        self.assertRegex(body, r"\n懮[^\n]*\n[^\n]+\n\\textit\{qiuwX\} ‘unhurried[^\n]+\n"
+                               r"\\textit\{qiuw\} ‘worry, also written 𢝊’")
+        self.assertRegex(body, r"\n耰[^\n]*\n[^\n]+\n\\textit\{qiuw\} ‘cover seed with earth’")
+        self.assertRegex(body, r"\n櫌\n[^\n]+\n\\textit\{qiuw\} ‘a hoe; a mallet for breaking clods’")
+
     def test_xiao_compounds_and_separate_sha_series(self):
         body = self.entry('16-09')
         self.assertIn(r"\textit{haewH} ‘be filial, serve one’s parents well’", body)
