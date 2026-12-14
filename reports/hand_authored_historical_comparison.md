@@ -983,3 +983,13 @@ parsed same-series readings. Three 春 keys match exactly;
 春 and 鬊 expand. Six historical surfaces differ only in
 display and four expand. The placement and head-graph
 dispositions leave 546 unadjudicated flags.
+
+### 35-02 甲: separate signing, fencing, and checking
+
+The book has 7,919 parsed occurrences across 968 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,736 exact, 105 partial, 13 different, and 623 without
+parsed same-series readings. 甲, 匣, 柙 and 狎 match
+exactly; 押 expands with 古狎 and 轄甲. Sixteen historical
+surfaces differ only in display and four expand. The placement
+and head-graph dispositions leave 541 unadjudicated flags.

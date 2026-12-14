@@ -644,6 +644,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{chiwinX} ‘dishevelled hair’", hair)
         self.assertIn(r"\textit{chiwinX} ‘blow or puff out breath’", body)
 
+    def test_jia_distinguishes_the_signature_fence_and_checking_words(self):
+        body = self.entry('35-02')
+        press = body.split('\n押\n', 1)[1].split('\n庘\n', 1)[0]
+        self.assertIn(r"\textit{qaep} ‘sign or authenticate a document’", press)
+        self.assertIn(r"\textit{kaep} ‘a fence or wall’", press)
+        self.assertIn(r"\textit{ḫaep} ‘check or put in order", press)
+        ducks = body.split(r'\item {\Large{鴨}}', 1)[1].split(r'\item', 1)[0]
+        self.assertIn('\n𪀌\n' + r'{\large{\textsuperscript{av·}kap}},', ducks)
+        self.assertIn('\n𩿼\n' + r'{\large{\textsuperscript{av˸}kap}},', ducks)
+        self.assertNotIn('𪁗', ducks)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
