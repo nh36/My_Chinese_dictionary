@@ -922,3 +922,14 @@ parsed same-series readings. 𢼸, 微, 媺 and 徽 match exactly;
 薇 retains 無非 and gains 武悲. Six historical surfaces differ
 only in display and two expand. The placement and head-graph
 dispositions leave 576 unadjudicated same-series no-reading flags.
+
+### 29-10 彗/篲: separate the broom, sun-drying and snow words
+
+The book has 7,807 parsed occurrences across 962 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,713 exact, 98 partial, 13 different, and 653 without
+parsed same-series readings. 篲, 嘒, 慧 and 譿 match exactly;
+彗 retains its inherited readings and gains 于歲. Five
+historical surfaces differ only in display and one expands.
+The placement and head-graph dispositions leave 571 unadjudicated
+same-series no-reading flags.

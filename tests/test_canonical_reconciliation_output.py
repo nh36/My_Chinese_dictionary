@@ -579,6 +579,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{hiwɨy} ‘a banner or pennant’", pennant)
         self.assertIn('季庚子問於孔子', body)
 
+    def test_hui_separates_the_broom_boat_tool_and_snow_words(self):
+        body = self.entry('29-10')
+        self.assertIn(r"\textit{ḫiweyH} ‘dry in the sun, written 熭 in the Hanshu’", body)
+        old_broom = body.split('\n𥱵\n', 1)[1].split(r'\item', 1)[0]
+        self.assertIn(r"\textit{ziweyH} ‘a broom, an old spelling of 篲’", old_broom)
+        self.assertNotIn(r'\textit{zip}', old_broom)
+        boat_tool = self.entry('37-12').split('\n𥱵\n', 1)[1]
+        self.assertIn(r"\textit{zip} ‘a tool for repairing boats", boat_tool)
+        self.assertIn('\n䨮\n' + r'{\large{\textsuperscript{pluv˸}sot}},', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
