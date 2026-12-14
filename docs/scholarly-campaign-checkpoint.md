@@ -558,7 +558,7 @@ separate readings for shuttle, oak and drain trough; the stacked oak
 Schuessler's objection to the historical elephant analysis of 豫 while
 retaining the inherited notation; the early interpretation is unresolved.
 
-**18-09 也/它 — first bounded pass published; series still open.**
+**18-09 也/它 — direct 它 inventory published; series still open.**
 The split-item parser repair recovers 訑's three printed readings
 under 也 and the descendants of 佗. Restored the graph 他 for the `tha`
 previously printed after 地, and reconciled the received readings of
@@ -572,9 +572,15 @@ archive key 舵 still matches. Other differences are the reattribution to
 他, added readings or glosses. The direct-graphic 廣韻 collation for
 它, 也, 㐌 and 施 yielded 65 candidate graphs and 96 distinct
 graph/rhyme-group attestations; this is a finite review queue, not a
-claim that every IDS match constitutes membership. Continue the
-remaining 它 graphs, then the 也 and 㐌/施 branches before closing the
-series. The frozen-corpus recipe remains in
+claim that every IDS match constitutes membership. The 15 remaining
+direct 它 candidates from that list are indexed. 詑 has five exact
+廣韻 entries, not five instances of the one ‘deceive’ gloss; 訑 is
+specifically cited as a variant at 香支切. 柁 and 舵 share the 徒可切
+rudder reading but have different semantic components. 𩨭 shares the
+去靴切 gloss of 𩨷; the lexical equivalence does not imply a shared
+received phonetic. Continue the 也 and 㐌/施 branches and the remaining
+inherited and later-witness questions before closing the series.
+The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series

@@ -77,6 +77,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{yaeX} ‘in the compound surname 虵咥’", variant)
         self.assertNotIn(r'\textit{tha}', variant)
 
+    def test_ta_indexes_the_exact_witness_spellings_for_deceive_and_rudder(self):
+        body = self.entry('18-09').split(r'\par ', 1)[0]
+        shuo = body.split('\n詑\n', 1)[1].split('\n䬁\n', 1)[0]
+        for reading in ('yie', 'hie', 'da', 'thwa', 'daX'):
+            self.assertIn(rf"\textit{{{reading}}} ‘", shuo)
+        self.assertRegex(body, r"\n柁\n[^\n]+\n\\textit\{daX\} ‘a wooden rudder, also written 舵’")
+        self.assertRegex(body, r"\n㸰\n[^\n]+\n\\textit\{dwa\} ‘an ox without horns’;\n"
+                               r"\\textit\{khwa\} ‘an ox without horns’")
+
     def test_sha_readings_and_nested_suo(self):
         body = self.entry('18-15')
         inherited, additions = body.split('% Proposed additions', 1)

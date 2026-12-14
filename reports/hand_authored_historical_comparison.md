@@ -214,3 +214,12 @@ two new glossed displays, attested additions to the readings of 佗,
 headed 地 to 他. The archive comparison classes are unchanged:
 舵 still matches and the literal 𨠑 remains an image-representation
 difference, not an omitted reading.
+
+### After the direct 它 inventory pass
+
+The book has 6,899 parsed occurrences in 922 series. Neither original
+nor archive comparison classes change. The 15 added exact spellings
+were not missing frozen proposals; they come from the bounded received
+dictionary collation. The five 詑 readings belong to that graph, not
+silently to the inherited 訑, and the added 柁 does not duplicate 舵's
+archival placement.
