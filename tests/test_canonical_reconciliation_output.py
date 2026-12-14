@@ -199,6 +199,22 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𡆑\n' + r'{\large{\textsuperscript{or·}ṅram}},', yan_peak)
         self.assertIn(r'under \gsclink{01-15}', body)
 
+    def test_wu_keeps_the_prohibitive_and_banner_as_independent_headings(self):
+        prohibitive, banner = self.entry('30-19'), self.entry('30-20')
+        self.assertIn(r'\textoversetlarge{30-19}{\huge{勿}}', prohibitive)
+        self.assertIn(r'\textit{miut} ‘do not; not’', prohibitive)
+        self.assertNotIn('\n物\n', prohibitive)
+        self.assertIn(r'\textoversetlarge{30-20}{\huge{勿}}', banner)
+        self.assertIn(r'\textit{miut} ‘a district banner with three streamers’', banner)
+        self.assertIn('\n物\n', banner)
+        hu = banner.split(r'\item {\Large{忽}}', 1)[1]
+        self.assertIn('\n惚\n', hu.split(r'\item {\Large{㫚}}', 1)[0])
+
+    def test_mo_and_wu_distinguish_the_two_words_written_with_the_same_graph(self):
+        mo, wu = self.entry('30-18'), self.entry('30-20')
+        self.assertIn('\n歾\n' + r'{\large{mut}},' + '\n' + r'\textit{mwət} ‘die; come to an end’', mo)
+        self.assertIn('\n歾\n' + r'{\large{mut}},' + '\n' + r'\textit{miunX} ‘cut (a spelling of 刎)’', wu)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

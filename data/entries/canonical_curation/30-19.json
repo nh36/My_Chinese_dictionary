@@ -1,0 +1,68 @@
+{
+  "id": "30-19",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "30-19",
+    "rhyme_section": 30,
+    "series_number": 19,
+    "k_tokens": [
+      "503"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 334
+  },
+  "resolved_series_root": {
+    "character": "勿",
+    "root": "mut",
+    "display_root": "mut",
+    "source": "editorial; compare Baxter–Sagart and Schuessler",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "勿",
+      "transliteration_latex": "{\\large{mut}},",
+      "render_latex": "勿\n{\\large{mut}},\n\\textit{miut};",
+      "mc_resolution": {
+        "display_forms": [
+          "miut"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "miut",
+          "english": "do not; not",
+          "fanqie": "文弗切",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 3340",
+              "url": "https://ytenx.org/kyonh/sieux/3340/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "parent_character": null,
+        "source": "Received graphic layout or explicit variant"
+      }
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Schuessler (2009, p. 309) distinguishes the oracle-bone graph for the prohibitive from the graph of the banner series at \\gsclink{30-20}. The received graph 勿 and the Guangyun reading 文弗切 are shared. That does not establish that the negative particle originated as a use of the banner word.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "30-19, p. 309."
+      }
+    ]
+  }
+}

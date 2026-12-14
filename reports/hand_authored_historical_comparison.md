@@ -474,3 +474,19 @@ only in display, and two have
 expanded reading sets. The three 25-35 keys already placed
 here still have their archived readings; 蠕 now has additional
 open and nasal-final readings attested in the Jiyun.
+
+### 30-18 through 30-20: separate the two 勿 entries
+
+The book has 7,247 parsed occurrences across 928 series.
+The original comparison is unchanged. The frozen keys are now
+5,581 exact, 53 partial, ten different, and 833 without parsed
+readings at the same series. At 30-18 all four frozen keys
+match, and all eight archived surfaces differ only in display.
+At 30-19 the sole matching key is the prohibitive 勿; the other
+nine duplicate keys are placements, not nine missing graphs.
+Its 47 archived surfaces yield three display-only cases and 44
+other-series placements. At 30-20 nine keys match; the tenth
+archives `mwət` for 歾, retained at 30-18 for ‘die’. The
+separate later `miunX` at 30-20 is a spelling of 刎.
+The 21 archived surfaces at 30-20 yield 16 display-only
+cases and five same-series reading differences.
