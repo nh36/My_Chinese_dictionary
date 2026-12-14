@@ -812,3 +812,16 @@ parsed same-series readings. 辧, 辯 and 辦 match exactly.
 Of nine historical surfaces, six differ only in display and
 three gain readings. The placement and head-graph dispositions
 leave 626 unadjudicated same-series no-reading flags.
+
+### 24-32 連: distinguish lotus fruit, the county name, and the two 僆 readings
+
+The book has 7,666 parsed occurrences across 952 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,672 exact, 89 partial, 13 different, and 703 without
+parsed same-series readings. 連, 漣 and 璉 match exactly
+and their three historical surfaces differ only in display.
+The two differing reading sets reflect explicit source-based
+corrections: 蓮 `lien` becomes `len` and `lienX` with distinct
+glosses; 僆 `ljenH` becomes `lenH` and `lienX`. The placement
+and head-graph dispositions leave 621 unadjudicated same-series
+no-reading flags.

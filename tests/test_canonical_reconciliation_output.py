@@ -470,6 +470,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𧦪\n', variant)
         self.assertIn('stand between the two halves', commentary)
 
+    def test_lian_distinguishes_the_lotus_and_place_name_and_two_animal_senses(self):
+        body = self.entry('24-32').split(r'\par ', 1)[0]
+        lotus = body.split('\n蓮\n', 1)[1].split('\n僆\n', 1)[0]
+        self.assertIn(r"\textit{len} ‘the fruit of the lotus’", lotus)
+        self.assertIn(r"\textit{lienX} ‘in the county name 蓮芍’", lotus)
+        animals = body.split('\n僆\n', 1)[1].split('\n嗹\n', 1)[0]
+        self.assertIn(r"\textit{lenH} ‘a young chicken’", animals)
+        self.assertIn(r"\textit{lienX} ‘twin offspring of an animal’", animals)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

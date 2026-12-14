@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 955 are in the
-canonical document plan and 350 remain outside it.
-Of the inactive identifiers, 296 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 956 are in the
+canonical document plan and 349 remain outside it.
+Of the inactive identifiers, 295 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 708 same-series no-reading flags, 668 are in unclosed
+Of 703 same-series no-reading flags, 663 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 627 unclosed-series no-reading flags outside these
+That leaves 622 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 626 flags are in inactive
+the sell word 賣 `meaH`. The other 621 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1166,6 +1166,22 @@ do not establish the historical relationship. For the central
 components in 辧, 辦 and 辯, the commentary records their actual
 position rather than retaining the archive's right-side notation.
 Three frozen keys match exactly and 辡 and 辨 expand. The nine
+historical surfaces have dispositions.
+
+**24-32 連 — bounded review complete.** The 18 graphs and 24
+graph–reading pairs retain the Guangyun's 力延切 連 ‘join’
+and the 力展切 use for a vehicle, discussed by Duan Yucai.
+Schuessler's related 聯 and 輦 records remain separate at
+24-33 and 24-34. The bronze 能原鎛 attests 連 ‘make an
+alliance’; a vehicle in the graphic form does not settle the
+historical relationship between the words. Two frozen forms
+need explicit correction: 蓮 `lien` does not distinguish
+the Guangyun's 落賢切 `len` ‘lotus fruit’ from 力展切
+`lienX` in the county name; 僆 `ljenH` becomes `lenH` at
+郎甸切 ‘young chicken’, with 力展切 `lienX` ‘twins’ kept
+separately. Baxter–Sagart likewise transcribe the lotus word
+`len`. 鏈 retains both lead-ore readings and exact 䃛 only
+the 力延切 witness. Three frozen keys match exactly; the five
 historical surfaces have dispositions.
 
 ## Deferred expansion beyond the reviewed series
