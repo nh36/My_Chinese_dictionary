@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 932 are in the
-canonical document plan and 373 remain outside it.
-Of the inactive identifiers, 319 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 933 are in the
+canonical document plan and 372 remain outside it.
+Of the inactive identifiers, 318 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,15 +768,16 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 833 same-series no-reading flags, 811 are in unclosed
+Of 829 same-series no-reading flags, 799 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
 All four 13-74 冒 flags also match the 05-37 destination.
-The three 25-35 耎 flags at 10-31 需 are likewise accounted for.
+The three 25-35 耎 flags at 10-31 需 are accounted for
+in the closed 25-35 review.
 All eight 25-13 奐 flags match the present 23-12 placement.
 This does not settle the division of the two K. 167 groups.
-That leaves 771 unclosed-series no-reading flags outside these
+That leaves 762 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -855,11 +856,27 @@ separate. Shengfu 𤤄 is not an independently verified
 Guangyun witness for the jade word 𤣻. Keep the published
 early-graphic and reading disagreements open, not the whole review.
 
-**29-30 節 — next restoration.** Keep the four archived
-即-branch placements at 05-26; account for the difference
-between GSR 399a 卽 and the separate credential spelling 卪.
-The exact direct screen and Jiyun mountain-word attestation
-are ready for an isolated proof.
+**29-30 節 — bounded review complete.** The 15 graph
+expressions and 20 graph–reading pairs include the nine exact
+Guangyun direct-screen graphs, the head, the two distinct
+credential graphs 𢎛 and 卪, and Jiyun 㦢 and 莭. Keep
+子結切 for the bamboo joint distinct from 昨結切 in
+節巀. Only the 阻瑟切 comb word of 楖 is explicitly a
+spelling of 櫛; the tree and place names are independent.
+The Jiyun 質 forms 㘉 and 㸅 are not substitutions for
+their Guangyun readings. The origin of the differing checked
+finals remains open.
+
+All nine frozen keys and 17 surfaces have a disposition. Five
+keys belong at 05-26: 即, 堲, 蝍, 䳭, and 卽, now with
+both its Guangyun 子力切 and Jiyun 子悉切 readings.
+The broader 05-26 review remains open.
+
+**38-27 侵 — next restoration.** The isolated proof separates
+Schuessler's received component 𠬶 from archived 𠎶 and
+keeps the 寢 and 浸 branches distinct. Adjudicate the
+Shengfu fanqie for 寖 and the separate placement of 蘉
+before closing the series.
 
 ## Deferred expansion beyond the reviewed series
 

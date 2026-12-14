@@ -215,6 +215,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n歾\n' + r'{\large{mut}},' + '\n' + r'\textit{mwət} ‘die; come to an end’', mo)
         self.assertIn('\n歾\n' + r'{\large{mut}},' + '\n' + r'\textit{miunX} ‘cut (a spelling of 刎)’', wu)
 
+    def test_jie_keeps_the_credential_spellings_separate_from_ji(self):
+        jie, ji = self.entry('29-30'), self.entry('05-26')
+        self.assertIn(r'\textit{dzet} ‘lofty or rugged, of a mountain’', jie)
+        self.assertIn('\n𢎛\n', jie)
+        self.assertIn('\n卪\n', jie)
+        self.assertNotIn('\n卽\n', jie)
+        spelling = ji.split('\n卽\n', 1)[1].split('\n蝍', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', spelling), ['tsik', 'tsit'])
+
+    def test_jie_retains_three_readings_of_the_li_graph_under_the_comb(self):
+        body = self.entry('29-30')
+        li = body.split(r'\item {\Large{櫛}}', 1)[1].split('\n楖\n', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', li), ['tṣit', 'tsit', 'tsik'])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

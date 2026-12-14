@@ -450,6 +450,16 @@ def heading_entry_hint(record: dict[str, Any]) -> dict[str, Any]:
     return hint
 
 
+def build_canonical_rendering_plan(
+    curated_entries: list[dict[str, Any]], overrides_path: Path
+) -> dict[str, Any]:
+    overrides = render_curated_series.load_baxter_sagart_rendering_overrides(overrides_path)
+    overrides["merges"] = [
+        merge for merge in overrides["merges"] if not merge.get("canonical_exclusion_reason")
+    ]
+    return render_curated_series.build_baxter_sagart_rendering_plan(curated_entries, overrides)
+
+
 def render_book_document(
     records: list[dict[str, Any]],
     *,
@@ -466,11 +476,7 @@ def render_book_document(
         if isinstance(entry, dict) and str(entry.get("id", "")).strip()
     ]
     curated_entry_by_id = {entry["id"]: entry for entry in curated_entries}
-    bs_overrides = render_curated_series.load_baxter_sagart_rendering_overrides(bs_rendering_overrides_path)
-    bs_overrides["merges"] = [
-        merge for merge in bs_overrides["merges"] if not merge.get("canonical_exclusion_reason")
-    ]
-    bs_plan = render_curated_series.build_baxter_sagart_rendering_plan(curated_entries, bs_overrides)
+    bs_plan = build_canonical_rendering_plan(curated_entries, bs_rendering_overrides_path)
 
     body: list[str] = [
         r"\begin{document}",

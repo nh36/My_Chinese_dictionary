@@ -501,3 +501,16 @@ remaining 奐 surface is a heading without a parsed reading.
 These are not missing words. This check does not resolve
 Schuessler's distinction between the graphic and rhyme groups
 in the two K. 167 tables.
+
+### 29-30 節 and the five 05-26 placements
+
+The book has 7,263 parsed occurrences across 929 series.
+The original comparison remains 727 exact, 122 display-only
+and 63 different reading sets. The frozen curation keys are
+5,584 exact, 54 partial, ten different, and 829 without parsed
+readings in the archived series. At 29-30, three keys match
+exactly and 楖 keeps its archived `tṣit` alongside independently
+attested `tsit` and `tsik`. 即, 堲, 蝍, 䳭 and 卽 all match
+at 05-26, the last with both `tsik` and `tsit`. Of the 17
+archived surfaces, 11 are cross-series placements, three
+differ only in display, and three have reading-set differences.

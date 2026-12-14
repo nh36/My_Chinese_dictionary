@@ -173,7 +173,6 @@ def canonical_entries(path):
 def integrated_entries(path):
     """Index what the canonical builder actually renders, never candidate lists."""
     import build_book
-    import render_curated_series as renderer
     if Path(path).resolve() == (ROOT / build_book.DEFAULT_INTEGRATED_SERIES_DIR).resolve():
         records = build_book.build_authoritative_records(
             ROOT / 'main.tex', ROOT / 'data/entries/integrated_series_manifest.json',
@@ -184,8 +183,7 @@ def integrated_entries(path):
     curated = [r['curated_entry'] for r in records
                if isinstance(r.get('curated_entry'), dict) and r['curated_entry'].get('id')]
     by_id = {e['id']: e for e in curated}
-    overrides = renderer.load_baxter_sagart_rendering_overrides(ROOT / build_book.DEFAULT_BS_RENDERING_OVERRIDES)
-    plan = renderer.build_baxter_sagart_rendering_plan(curated, overrides)
+    plan = build_book.build_canonical_rendering_plan(curated, ROOT / build_book.DEFAULT_BS_RENDERING_OVERRIDES)
     entries = []
     modes = {}
     for r in records:
