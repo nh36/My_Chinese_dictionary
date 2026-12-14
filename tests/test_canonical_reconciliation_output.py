@@ -440,6 +440,36 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{dza} ‘in 蓾蔖', plant)
         self.assertIn(r'\textit{tshuX} ‘withered grass', plant)
 
+    def test_qie_distinguishes_the_ju_readings_and_variants(self):
+        body = self.entry('01-57')
+        inherited = body.split('% Proposed additions', 1)[0]
+        ju = inherited.split(r'\item {\Large{沮}}', 1)[1].split('菹\t', 1)[0]
+        for reading, gloss in (
+            ('dziəX', 'stop'), ('tsiəH', 'in 沮洳'), ('tshiə', 'stop; wrong'),
+            ('tsiə', 'in the compound surname 沮渠'), ('tṣiə', 'a surname, as in 沮誦'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}', ju)
+        maggot = body.split('\n䏣\n', 1)[1].split('\n䢐\n', 1)[0]
+        self.assertIn(r'\textit{tshiə} ‘a maggot in meat’', maggot)
+        self.assertIn(r'\textit{tshiəH} ‘a fly maggot’', maggot)
+        self.assertIn(r'\textit{tsiə} ‘a snake-eating arthropod in 蝍蛆’', inherited)
+        zu = inherited.split('蒩\t', 1)[1].split(r'\item {\Large{沮}}', 1)[0]
+        self.assertIn(r'\textit{tshiə} ‘in 苞蒩, a wrapping or bundle’', zu)
+        self.assertIn(r'\textit{tsuX} ‘a thatch-grass mat’', zu)
+        self.assertNotIn('苞蒩', ju)
+
+    def test_qie_derivatives_keep_their_parent_and_lexical_reading(self):
+        body = self.entry('01-57').split(r'\par ', 1)[0]
+        for parent, graph in [('苴', '䃊'), ('苴', '𢯽'), ('柤', '𦳏'), ('鉏', '𪆷')]:
+            with self.subTest(graph=graph):
+                group = body.split(r'\item {\Large{' + parent + '}}', 1)[1]
+                group = group.split(r'\item ', 1)[0].split(r'\end{itemize}', 1)[0]
+                self.assertIn(f'\n{graph}\n', group)
+        cha = body.split('\n查\n', 1)[1].split('\n渣\n', 1)[0]
+        self.assertIn(r'\textit{dẓea} ‘in 查郎', cha)
+        self.assertIn(r'\textit{dẓae} ‘floating wood', cha)
+        self.assertIn(r'\textit{tṣae} ‘a river in Yiyang', body.split('\n渣\n', 1)[1])
+
     def test_scholarly_decisions_reach_rendering(self):
         entry = self.entry('06-13')
         for value in ('lyṅ', 'lym', '朕', '栚', 'Baxter and Sagart'):

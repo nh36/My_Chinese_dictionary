@@ -612,15 +612,40 @@ with reading-specific glosses. Added nine exact 廣韻 graphs beneath
 虘 and distinguished the 魚 reading of 䶥 from its two 麻 readings.
 Kept the unascertained 子邪切 gloss of 謯 apart from its scolding sense.
 The 集韻 reading of 楂 for floating wood is not assigned to 樝. The
-昨誤切 headgraph, direct 且 compounds and explicitly derived branches
-remain in scope for the closeout.
+昨誤切 headgraph has inconsistent encoded identifications and remains open.
 
-Continue the outstanding **01-57 且/虘** review,
-then **29-05 季** and the **01-08/35-01/35-21 去/劫** problem.
+**01-57 且/虘 — bounded review complete.** Compared the original,
+pilot and current materials with Schuessler 1-57 (K. 46), Karlgren,
+Mand2MC, Baxter–Sagart, Shengfu and the received dictionaries. Reviewed
+40 historical presentations; the four unmatched literal presentations
+are of the two inherited images, and there is no frozen proposal key.
+The direct inventory has 73 distinct printed graphs. The comparison covers
+73 且 attestations for 51 exact graph expressions and 24 虘 attestations
+for 20 exact graph expressions, with overlap. The 爼〈俎〉 entry is
+represented by inherited 俎, 宜 and 亶 stay in their own series, and
+neither conflicting encoding of the 昨誤切 entry is printed as an
+established member. Restored five readings of 沮 and separated the
+level and departing readings of 䏣 from the 蝍蛆 reading of 蛆.
+Kept all three 蒩 readings under 租, separate from the five readings
+of 沮. Eight derived or variant forms bring the total to 81. 䃊 and
+𢯽 follow 苴, 䔃 follows 祖, 𦳏 follows 柤, and 𪆷 follows 鉏.
+𧱑 uses 助 but is a spelling of 豠; 筯 is treated in commentary as
+a spelling of 箸 rather than borrowing the reading of 助. The two
+廣韻 readings of 查 are distinct, and 渣 refers back to the river
+spelling 溠. The doubtful 昨誤切 graph and the precise early
+relationship across the graphic family are unresolved scholarly
+dispositions, not grounds for assuming every member has the same etymon.
+
+Continue **29-05 季** and the **01-08/35-01/35-21 去/劫** problem.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series
+
+- **01-57 later derivatives:** A fuller cross-index of the later
+  variants of 柤/查/楂/槎 and additional spellings from the 集韻 and 類篇
+  can extend the received inventory without transferring every reading
+  among them.
 
 - **19-01 later and cross-series forms:** Broader collation of the
   variants of 鳶/𬷁 and the aliases of 𩰎 and 㡲 can refine the graphic

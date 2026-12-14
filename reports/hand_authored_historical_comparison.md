@@ -258,3 +258,13 @@ changed reading sets. The image glosses are display-only; the additional
 楂 reading changes its reading set. Archive proposal classes remain
 unchanged. The literal 𪓐 and 𠭯 occurrences are to be checked against
 their inherited images rather than treated as omitted readings.
+
+### After the bounded 且/虘 review
+
+The book has 6,969 parsed occurrences in 922 series. Of the 912 original
+occurrences, 767 match exactly, 97 differ only in display, and 48 have
+changed reading sets. The 40 historical 01-57 presentations consist of
+one exact match, 25 display-only differences, ten changed reading
+sets, and four literal-image differences (𪓐 and 𠭯 in two presentations
+each). There is no frozen proposal key for 01-57; aggregate proposal
+classes are unchanged.

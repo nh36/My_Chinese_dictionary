@@ -66,7 +66,7 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         self.assertEqual(revised, {
             'main.tex:01-01:1': 16,
             'main.tex:01-43:1': 10,
-            'main.tex:01-57:1': 5,
+            'main.tex:01-57:1': 34,
             'main.tex:18-09:1': 31,
             'main.tex:18-15:1': 5,
             'main.tex:19-01:1': 3,
