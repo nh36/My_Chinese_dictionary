@@ -666,6 +666,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('慴', body.replace('懾慴', ''))
         self.assertIn('under its actual 習 phonetic', commentary)
 
+    def test_qie_keeps_the_ritual_spelling_and_the_three_rain_readings(self):
+        body = self.entry('35-15')
+        join = body.split('\n接\n', 1)[1].split('\n椄\n', 1)[0]
+        self.assertIn(r"\textit{tsiep} ‘meet, join", join)
+        self.assertIn(r"\textit{ṣaep} ‘a coffin ornament, a spelling of 翣’", join)
+        rain = body.split('\n霎\n', 1)[1].split('\n𤗈\n', 1)[0]
+        for form in ('ṣiep', 'ṣeap', 'ṣaep'):
+            self.assertIn(rf'\textit{{{form}}}', rain)
+        self.assertIn('\n霎\n' + r'{\large{\textsuperscript{pluv˸}srap}},', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

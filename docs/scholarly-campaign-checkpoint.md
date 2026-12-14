@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 973 are in the
-canonical document plan and 332 remain outside it.
-Of the inactive identifiers, 278 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 974 are in the
+canonical document plan and 331 remain outside it.
+Of the inactive identifiers, 277 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 618 same-series no-reading flags, 578 are in unclosed
+Of 613 same-series no-reading flags, 573 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 537 unclosed-series no-reading flags outside these
+That leaves 532 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 536 flags are in inactive
+the sell word 賣 `meaH`. The other 531 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1431,6 +1431,19 @@ as a spelling of 翣 is a lexical comparison with 35-15.
 The early vowel and onset relationships remain open. 躡
 matches exactly; 聶, 讘, 懾 and 攝 expand. Two
 historical surfaces differ only in display and eight expand.
+
+**35-15 妾 — bounded review complete.** The 15 graphs and
+30 graph–reading pairs distinguish the early servant usage from
+the concubine and later uses. Keep both readings of 鯜 and
+separate the readings of 椄 for grafting, a kind of tree,
+and joined timber. At 色甲 preserve the Jiyun's
+coffin-ornament uses of 接, 菨 and 䈉 without assigning
+that sense to the ordinary words. Three 霎 readings preserve
+the 葉, 洽 and 狎 witnesses. Exact 唼 has 妾, while
+its lexical counterpart 啑 has 疌. The small contract graph
+𤗈 has 片 and is not 燮. 妾 and 踥 match their
+frozen keys; 接, 椄 and 翣 expand. Two historical
+surfaces differ only in display and three expand.
 
 ## Deferred expansion beyond the reviewed series
 

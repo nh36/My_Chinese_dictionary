@@ -1003,3 +1003,13 @@ parsed same-series readings. 躡 matches exactly; 聶, 讘,
 懾 and 攝 have additional readings. Two historical surfaces
 differ only in display and eight expand. The placement and
 head-graph dispositions leave 536 unadjudicated flags.
+
+### 35-15 妾: separate ritual spellings from the ordinary words
+
+The book has 7,956 parsed occurrences across 970 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,739 exact, 112 partial, 13 different, and 613 without
+parsed same-series readings. 妾 and 踥 match exactly; 接,
+椄 and 翣 expand. Two historical surfaces differ only in
+display and three expand. The placement and head-graph
+dispositions leave 531 unadjudicated flags.
