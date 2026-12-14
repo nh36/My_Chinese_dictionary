@@ -422,6 +422,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{śie} ‘clear liquid of gruel’", readings)
         self.assertIn(r"\textit{da} ‘become flushed from drinking’", readings)
 
+    def test_xi_keeps_exact_checked_readings_without_absorbing_the_inverted_family(self):
+        body, commentary = self.entry('37-12').split(r'\par ', 1)
+        readings = r'\\textit\{([^}]+)}'
+        firefly = body.split('\n熠\n', 1)[1].split('\n褶\n', 1)[0]
+        self.assertEqual(re.findall(readings, firefly), ['yip', 'hip'])
+        speech = body.split('\n謵\n', 1)[1].split('\n槢\n', 1)[0]
+        self.assertEqual(re.findall(readings, speech), ['zip', 'tshiep', 'ṭhiep'])
+        meat = body.split('\n䐲\n', 1)[1].split('\n㗩\n', 1)[0]
+        self.assertIn(r"\textit{ḍiep} ‘thinly sliced meat, a spelling of 䐑’", meat)
+        self.assertNotRegex(body, r'\n[榻蹋]\n')
+        self.assertIn('K. 628 group (35-07)', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

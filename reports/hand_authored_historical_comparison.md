@@ -768,3 +768,14 @@ satiety, and 擪 gains the checked reading. Of ten historical
 surfaces, five differ only in display and five gain a reading.
 The placement and head-graph dispositions leave 649 unadjudicated
 same-series no-reading flags.
+
+### 37-12 習: distinguish the 𦐇 family and preserve exact checked readings
+
+The book has 7,583 parsed occurrences across 948 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,658 exact, 83 partial, 11 different, and 725 without
+parsed same-series readings. 習 and 槢 match exactly; 謵, 熠, 褶
+and 慴 retain their archived readings with additions. Of twelve
+historical surfaces, four differ only in display and eight gain
+readings. The placement and head-graph dispositions leave 643
+unadjudicated same-series no-reading flags.
