@@ -261,6 +261,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(f'\n{graph}\n', branch)
             self.assertNotIn(f'\n{graph}\n', direct)
 
+    def test_rao_and_you_keep_the_two_readings_and_graphic_branches(self):
+        rao = self.entry('16-27')
+        you = self.entry('13-14')
+        direct, branch = rao.split(r'\item {\Large{夒}}', 1)
+        branch = branch.split(r'\end{itemize}', 1)[0]
+        self.assertRegex(direct, r"\n獶[^\n]*\n[^\n]+\n\\textit\{naw\} ‘monkey’")
+        self.assertRegex(you, r"\n獶\n[^\n]+\n\\textit\{qiuw\} ‘a kind of dog")
+        self.assertRegex(you, r"\n𤛾\n[^\n]+\n\\textit\{ñiewX\} ‘of an ox")
+        self.assertRegex(branch, r"\n㹛\n[^\n]+\n\\textit\{ñiew\}[^\n]+\n\\textit\{ñiewX\}")
+        self.assertIn(r"\textit{nəwṅ} ‘a rapacious animal; a monkey’", branch)
+        self.assertRegex(branch, r"\n獿\n[^\n]+\n(?:\\textit\{[^}]+\}[^\n]+\n){2}"
+                                 r"\\textit\{ṇaew\} ‘of a dog, to bark’;\n\\textit\{nwəy\} ‘a skilled plasterer’")
+        self.assertNotIn('\n𤛾\n', rao)
+        self.assertNotIn('\n㹛\n', you)
+
     def test_xiao_compounds_and_separate_sha_series(self):
         body = self.entry('16-09')
         self.assertIn(r"\textit{haewH} ‘be filial, serve one’s parents well’", body)

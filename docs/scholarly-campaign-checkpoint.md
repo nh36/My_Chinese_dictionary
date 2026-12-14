@@ -478,10 +478,27 @@ analyzes 號 as phonetic in 饕, also giving the 刀 spelling 叨.
 The history of the initial in 饕 and the affiliation of 猇 remain
 unresolved; its received 虎 graph does not justify placing it under 號.
 
-Continue with **16-27 擾/夒**, including the distinct readings and
-graphic forms indexed under **13-14 憂**, then through the remaining
-campaign inventory. Regenerate the retrospective queue using the fixed
-corpus documented in `reports/hand_authored_historical_comparison.md`.
+**16-27 擾/夒 — bounded review complete.** There is no original or
+pilot block. Collated Schuessler 16-27 (K. 1152, with a genuine
+13-14 cross-reference), Karlgren, Mand2MC, Baxter–Sagart, Shengfu and
+the received dictionaries against the current entry. Four archive
+presentations have four keys: 擾 and 獶 are retained, and 𧴪 and 瑣 are
+rejected K. 13 cross-reference placements. Eight displayed graphs
+include 夒 with five children. The 廣韻 pairs 擾 with 𢹎 and reads
+exact 獿 at 奴刀切 and 奴巧切. Its 奴交切 reference has support in
+集韻 尼交切; 集韻 also gives the distinct plasterer word at 奴回切
+and the animal 夒 at 奴冬切. 禮記 and 集韻 support inherited monkey
+獶 `naw`; exact 廣韻 獶 `qiuw` in the dog name remains distinct.
+The ox word links 㹛 and 𤛾, which are indexed by their respective
+received components; both links are explicit. The early relationship
+between the branches remains unresolved. Neither graphic resemblance
+to 夔 nor the received 肉/頁 of 䐓 establishes membership.
+
+Continue the bounded inventory of **13-14 憂**, then the remaining
+active reviews, including **18-15 沙** and **19-22 𧴪**. The two
+13-14 entries added from the 16-27 comparison are not a full review
+of 憂. Regenerate the retrospective queue using the fixed corpus in
+`reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series
 

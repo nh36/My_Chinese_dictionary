@@ -149,3 +149,11 @@ comparison is unchanged. Of the 6,477 frozen archive keys, 5,557 are
 exact, 48 partial, eight different and 864 still have no parsed match.
 The only new class change is 號 (16-08): its archived `ḫaw` remains
 and the attested departing `ḫawH` makes the canonical set a superset.
+
+### After the bounded 擾/夒 review
+
+There are 6,857 parsed occurrences in 922 series. Neither original
+nor archived comparison classes change. In 16-27, 擾 and monkey 獶
+retain their archive reading sets; the two false placements remain
+deliberately absent. The dog-name 獶 is a separate occurrence under
+13-14, not an additional reading in the 16-27 comparison.

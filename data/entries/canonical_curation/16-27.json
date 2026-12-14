@@ -202,7 +202,23 @@
         "semantic_component": "手"
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "id": "16-27-擾-ñiewX",
+          "status": "approved",
+          "reading": "ñiewX",
+          "english": "disturb; bring into order or render docile",
+          "source_gloss_chinese": "亂也順也說文作𢹎煩也而沼切七",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 小韻, 擾小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1682/"
+          },
+          "fanqie": "而沼切"
+        }
+      ]
     },
     {
       "character": "獶",
@@ -380,7 +396,458 @@
         }
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "id": "16-27-獶-naw",
+          "status": "approved",
+          "reading": "naw",
+          "english": "monkey",
+          "source_gloss_chinese": "獶，獼猴也。",
+          "source": {
+            "work": "禮記",
+            "witness": "鄭玄注",
+            "location": "樂記, 獶雜子女",
+            "url": "https://zh.wikisource.org/wiki/禮記/樂記"
+          }
+        }
+      ]
+    },
+    {
+      "character": "夒",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{miw}},",
+      "render_latex": "夒\n{\\large{miw}},\n\\textit{naw};\n\\textit{nəwṅ};",
+      "editorial_decision": {
+        "id": "gsc-16-27-夒",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Preserve the received graph and its separately attested reading and gloss.",
+        "sources": [
+          {
+            "work": "說文解字",
+            "witness": "大徐本 and 段注本",
+            "location": "夊部, 夒",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=56226&la=0"
+          },
+          {
+            "work": "集韻",
+            "witness": "四庫全書本",
+            "location": "卷一, 冬韻, 農小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷01/冬第二"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "說文解字",
+        "display_forms": [
+          "naw",
+          "nəwṅ"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-27-夒-naw",
+          "status": "approved",
+          "reading": "naw",
+          "english": "a rapacious animal; a monkey resembling a person",
+          "source_gloss_chinese": "貪獸也。一曰母猴，似人。",
+          "source": {
+            "work": "說文解字",
+            "witness": "大徐本 and 段注本",
+            "location": "夊部, 夒",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=56226&la=0"
+          },
+          "fanqie": "奴刀切"
+        },
+        {
+          "id": "16-27-夒-nəwṅ",
+          "status": "approved",
+          "reading": "nəwṅ",
+          "english": "a rapacious animal; a monkey",
+          "source_gloss_chinese": "貪獸也一曰母㺅",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本",
+            "location": "卷一, 冬韻, 農小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷01/冬第二"
+          },
+          "fanqie": "奴冬切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "𢹎",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{man·}miw}},",
+      "render_latex": "𢹎\n{\\large{\\textsuperscript{man·}miw}},\n\\textit{ñiewX};",
+      "editorial_decision": {
+        "id": "gsc-16-27-𢹎",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Preserve the received graph and its separately attested reading and gloss.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 小韻, 擾小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1682/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ñiewX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-27-𢹎-ñiewX",
+          "status": "approved",
+          "reading": "ñiewX",
+          "english": "disturb (old spelling of 擾)",
+          "source_gloss_chinese": "上同",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 小韻, 擾小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1682/"
+          },
+          "fanqie": "而沼切"
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "man",
+        "position": "prefix-dot",
+        "semantic_component": "手",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "夒",
+        "parent_kind": "candidate",
+        "source": "Received graphic composition",
+        "phonetic_hint": "夒"
+      }
+    },
+    {
+      "character": "巎",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{mon·}miw}},",
+      "render_latex": "巎\n{\\large{\\textsuperscript{mon·}miw}},\n\\textit{naw};",
+      "editorial_decision": {
+        "id": "gsc-16-27-巎",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Preserve the received graph and its separately attested reading and gloss.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷二, 豪韻, 猱小韻",
+            "url": "https://ytenx.org/kyonh/sieux/721/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "naw"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-27-巎-naw",
+          "status": "approved",
+          "reading": "naw",
+          "english": "a mountain name",
+          "source_gloss_chinese": "山名",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷二, 豪韻, 猱小韻",
+            "url": "https://ytenx.org/kyonh/sieux/721/"
+          },
+          "fanqie": "奴刀切"
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "mon",
+        "position": "prefix-dot",
+        "semantic_component": "山",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "夒",
+        "parent_kind": "candidate",
+        "source": "Received graphic composition",
+        "phonetic_hint": "夒"
+      }
+    },
+    {
+      "character": "𤫕",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{gem·}miw}},",
+      "render_latex": "𤫕\n{\\large{\\textsuperscript{gem·}miw}},\n\\textit{naw};",
+      "editorial_decision": {
+        "id": "gsc-16-27-𤫕",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Preserve the received graph and its separately attested reading and gloss.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷二, 豪韻, 猱小韻",
+            "url": "https://ytenx.org/kyonh/sieux/721/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "naw"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-27-𤫕-naw",
+          "status": "approved",
+          "reading": "naw",
+          "english": "a kind of jade",
+          "source_gloss_chinese": "玉名",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷二, 豪韻, 猱小韻",
+            "url": "https://ytenx.org/kyonh/sieux/721/"
+          },
+          "fanqie": "奴刀切"
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "gem",
+        "position": "prefix-dot",
+        "semantic_component": "玉",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "夒",
+        "parent_kind": "candidate",
+        "source": "Received graphic composition",
+        "phonetic_hint": "夒"
+      }
+    },
+    {
+      "character": "獿",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{can·}miw}},",
+      "render_latex": "獿\n{\\large{\\textsuperscript{can·}miw}},\n\\textit{naw};\n\\textit{ṇaewX};\n\\textit{ṇaew};\n\\textit{nwəy};",
+      "editorial_decision": {
+        "id": "gsc-16-27-獿",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Preserve the received graph and its separately attested reading and gloss.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷二, 豪韻, 猱小韻",
+            "url": "https://ytenx.org/kyonh/sieux/721/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 巧韻, 㺒小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1702/"
+          },
+          {
+            "work": "集韻",
+            "witness": "四庫全書本",
+            "location": "卷三, 爻韻, 鐃小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+          },
+          {
+            "work": "集韻",
+            "witness": "四庫全書本",
+            "location": "卷二, 灰韻, 獿小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷02/灰第十五"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "naw",
+          "ṇaewX",
+          "ṇaew",
+          "nwəy"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-27-獿-naw",
+          "status": "approved",
+          "reading": "naw",
+          "english": "an animal name",
+          "source_gloss_chinese": "獸名",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷二, 豪韻, 猱小韻",
+            "url": "https://ytenx.org/kyonh/sieux/721/"
+          },
+          "fanqie": "奴刀切"
+        },
+        {
+          "id": "16-27-獿-ṇaewX",
+          "status": "approved",
+          "reading": "ṇaewX",
+          "english": "a dog taking fright",
+          "source_gloss_chinese": "犬驚說文又奴交切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 巧韻, 㺒小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1702/"
+          },
+          "fanqie": "奴巧切"
+        },
+        {
+          "id": "16-27-獿-ṇaew",
+          "status": "approved",
+          "reading": "ṇaew",
+          "english": "of a dog, to bark",
+          "source_gloss_chinese": "說文獿㺒也謂犬吠",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本",
+            "location": "卷三, 爻韻, 鐃小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+          },
+          "fanqie": "尼交切"
+        },
+        {
+          "id": "16-27-獿-nwəy",
+          "status": "approved",
+          "reading": "nwəy",
+          "english": "a skilled plasterer",
+          "source_gloss_chinese": "古之善塗暨者一曰獶抆拭也",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本",
+            "location": "卷二, 灰韻, 獿小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷02/灰第十五"
+          },
+          "fanqie": "奴回切"
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "can",
+        "position": "prefix-dot",
+        "semantic_component": "犬",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "夒",
+        "parent_kind": "candidate",
+        "source": "Received graphic composition",
+        "phonetic_hint": "夒"
+      }
+    },
+    {
+      "character": "㹛",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{bos·}miw}},",
+      "render_latex": "㹛\n{\\large{\\textsuperscript{bos·}miw}},\n\\textit{ñiew};\n\\textit{ñiewX};",
+      "editorial_decision": {
+        "id": "gsc-16-27-㹛",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Preserve the received graph and its separately attested reading and gloss.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷二, 宵韻, 饒小韻",
+            "url": "https://ytenx.org/kyonh/sieux/666/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 小韻, 擾小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1682/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ñiew",
+          "ñiewX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-27-㹛-ñiew",
+          "status": "approved",
+          "reading": "ñiew",
+          "english": "of an ox, to be docile",
+          "source_gloss_chinese": "牛馴伏又而沼切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷二, 宵韻, 饒小韻",
+            "url": "https://ytenx.org/kyonh/sieux/666/"
+          },
+          "fanqie": "如招切"
+        },
+        {
+          "id": "16-27-㹛-ñiewX",
+          "status": "approved",
+          "reading": "ñiewX",
+          "english": "of an ox, to be docile",
+          "source_gloss_chinese": "牛馴說文作㹛牛柔謹也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 小韻, 擾小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1682/"
+          },
+          "fanqie": "而沼切"
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "bos",
+        "position": "prefix-dot",
+        "semantic_component": "牛",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "夒",
+        "parent_kind": "candidate",
+        "source": "Received graphic composition",
+        "phonetic_hint": "夒"
+      }
     }
   ],
   "all_candidates": [
@@ -536,5 +1003,86 @@
     "base_root": "miw",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The \\textit{Guangyun} gives 擾 under 而沼切 and records the older spelling 𢹎. The received 擾 has 憂, whereas the older form belongs with 夒. The \\textit{Shuowen} glosses 夒 as a rapacious animal and also as a monkey resembling a person. The \\textit{Jiyun} gives the same animal under 奴冬切, with a different final from 奴刀切. Schuessler compares the human-shaped element in \\gsclink{13-14}, while distinguishing its later interpretation as a monkey. The transmitted graphic relationship does not require the two received components to be interchangeable.\\par The \\textit{Guangyun} gives 㹛 under 如招切 and refers to 而沼切, where it writes 𤛾 and specifically cites 㹛 from the \\textit{Shuowen}. The two spellings are indexed under their received components; see \\gsclink{13-14} for 𤛾. The same dictionary gives 獿 under 奴刀切 and 奴巧切. The latter entry refers to 奴交切, for which the \\textit{Jiyun} has 尼交切 and interprets the \\textit{Shuowen} gloss as barking. It separately gives 奴回切 for a skilled plasterer. These uses are separate from exact 獶 at 於求切 in the dog name 獶獀, also indexed under \\gsclink{13-14}. The inherited \\textit{naw} of 獶 refers to the monkey word written 獶 in the \\textit{Liji} and 猱 in the \\textit{Odes}; the \\textit{Jiyun} groups both with 夒 and 獿 at 奴刀切.",
+    "sources": [
+      {
+        "work": "說文解字",
+        "witness": "大徐本 and 段注本",
+        "location": "夊部, 夒",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=56226&la=0"
+      },
+      {
+        "work": "說文解字",
+        "witness": "大徐本 and 段注本",
+        "location": "牛部, 㹛",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=91856&la=0"
+      },
+      {
+        "work": "禮記",
+        "witness": "鄭玄注",
+        "location": "樂記, 獶雜子女",
+        "url": "https://zh.wikisource.org/wiki/禮記/樂記"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本",
+        "location": "卷一, 冬韻, 農小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷01/冬第二"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本",
+        "location": "卷三, 爻韻, 鐃小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本",
+        "location": "卷二, 灰韻, 獿小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷02/灰第十五"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本",
+        "location": "卷三, 豪韻, 夒小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/豪第六"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷二, 宵韻, 饒小韻",
+        "url": "https://ytenx.org/kyonh/sieux/666/"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷二, 豪韻, 猱小韻",
+        "url": "https://ytenx.org/kyonh/sieux/721/"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷二, 尤韻, 憂小韻",
+        "url": "https://ytenx.org/kyonh/sieux/987/"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷三, 小韻, 擾小韻",
+        "url": "https://ytenx.org/kyonh/sieux/1682/"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷三, 巧韻, 㺒小韻",
+        "url": "https://ytenx.org/kyonh/sieux/1702/"
+      },
+      {
+        "citation": "Schuessler 2009, p. 201, 16-27."
+      }
+    ]
   }
 }
