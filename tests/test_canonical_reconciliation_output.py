@@ -430,6 +430,25 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textit{kaewk} ‘body of a carriage; straight; summary’', graph)
         self.assertIn('\\textit{kaewH} ‘unequal’', graph)
 
+    def test_jiao_fire_readings_keep_both_guangyun_rhymes(self):
+        entry = self.entry('16-06')
+        fire = entry.split('烄\t', 1)[1].split('佼\t', 1)[0]
+        self.assertIn(r"\textit{kaewX} ‘to set crossed pieces of wood alight’", fire)
+        self.assertIn(r"\textit{kawH} ‘to set crossed pieces of wood alight’", fire)
+
+    def test_jiao_distinguishes_direct_and_nested_bamboo_spellings(self):
+        entry = self.entry('16-06')
+        direct, branches = entry.split(r'\begin{itemize}', 1)
+        rope = direct.split('\n筊\n', 1)[1].split('\n㬵\n', 1)[0]
+        self.assertIn(r"\textit{ḫaew} ‘bamboo rope’", rope)
+        self.assertIn(r"\textit{kaewX} ‘bamboo rope’", rope)
+        shin = branches.split(r'\item {\Large{骹}}', 1)[1].split(r'\item', 1)[0]
+        bamboo = shin.split('\n䉰\n', 1)[1].split('\n䕧\n', 1)[0]
+        self.assertIn(r"\textit{kaew} ‘bamboo rope’", bamboo)
+        self.assertIn(r"\textit{kaewX} ‘bamboo shoots’", bamboo)
+        shelter = branches.split(r'\item {\Large{㝔}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn('\n𢯴\n', shelter)
+
     def test_bo_homophones_keep_distinct_glosses(self):
         entry = self.entry('17-15')
         child = entry.index('駮\t')

@@ -299,7 +299,19 @@ decisions separately as their inventories are verified.
   Added 𩎦 under 交, with readings in the 集韻 and 五音集韻. Added 洨
   under 交 with three readings. The commentary distinguishes the northern
   river from the Pei county and the river draining into the Huai. Continue
-  adjudicating historical component labels across the series.
+  with the selected 集韻 reading sets. The historical comparison against
+  the preceding render found 16 exact proposal matches, seven canonical
+  supersets and one corrected initial (姣 under 胡茅切). The 144 historical
+  presentations preserve the inherited semantic labels; only 傚 had
+  competing historical placements. The received graph has 效, so the
+  current nested placement is retained. The numbered equality at 效 is
+  kept, with numbering regenerated rather than fixed to an older edition.
+  Intersected the received graphic components with the 廣韻 transcription:
+  added the 11 missing direct 交 graphs and retained 駮 in 17-15. Added the
+  second-tier 䉰 and 䕧 under 骹 and 𢯴 under 㝔; 礮 with 駮 is not direct 交.
+  The 集韻 spelling 𪁉 preserves 鳥 to the left of 交. Restored the two
+  廣韻 tones of 烄 and the rising 恔 reading, and glossed seven inherited
+  graphs from the received witness.
 - **12-08 重.** Checked the readings and glosses of 瞳, 曈, 潼, 踵, 穜 and
   種. The 四庫全書本 distinguishes 瞳 ‘pupil’ and 曈 ‘dawn’ under 同 and
   records 曈 under 通. The entry records 湯炳正’s proposal of 潼 for the
@@ -371,11 +383,10 @@ and hierarchy level, starting with the historical differences in the
 series above. Mark a case resolved once the applicable evidence and its
 canonical disposition have been checked.
 
-The next bounded closeout is **16-06 交**. The first public comparison
-identifies 24 archived proposals: seven reading supersets, one corrected
-initial (姣), and 16 exact matches against the comparison snapshot.
-Review the remaining 144 historical surface variants and the direct 交
-spellings 筊, 䘨, 㼎 and 𪁉. Treat 駁/駮 as the adjacent 17-15 review.
+The next bounded closeout remains **16-06 交**. With the direct and
+second-tier 廣韻 spellings in place, finish the readings of the 㝔/窔,
+骹 and 絞 branches, record selected 集韻 variant dispositions, and compare
+the public phonological analyses. Treat 駁/駮 as the adjacent 17-15 review.
 Regenerate the retrospective queue using the fixed corpus documented in
 `reports/hand_authored_historical_comparison.md`.
 
