@@ -197,7 +197,7 @@ def extract_surface(text: str) -> tuple[list[Occurrence], Counter]:
             diagnostics["unparsed_item_lines"] += 1
         if not code:
             continue
-        if ROOT_LINE.match(code):
+        if ROOT_LINE.match(code) or code in {"=", ":"}:
             if active:
                 active.roots.append(code)
                 active.evidence.append((number, raw))

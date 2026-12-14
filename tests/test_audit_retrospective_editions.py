@@ -75,3 +75,21 @@ class RetrospectiveSurfaceTests(unittest.TestCase):
         )
         self.assertFalse(missing["historical_readings_retained"])
         self.assertTrue(expanded["historical_readings_retained"])
+
+    def test_readings_survive_root_equation_split_over_several_lines(self):
+        source = r"""\gsctarget{99-01}
+\begin{itemize}
+\item {\Large{甲}}
+{\large{ka}}
+=
+{\large{ki}},
+\textit{ki};
+乙
+\textit{ʔit};
+\end{itemize}"""
+        records, diagnostics = extract_surface(source)
+        self.assertFalse(diagnostics)
+        self.assertEqual(records[0].roots, [r"{\large{ka}}", "=", r"{\large{ki}},"])
+        self.assertEqual(records[0].readings, ["ki"])
+        self.assertEqual(records[1].parent_path, (("甲",),))
+        self.assertEqual(records[1].readings, ["ʔit"])
