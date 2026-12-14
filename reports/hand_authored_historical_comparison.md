@@ -837,3 +837,14 @@ parsed same-series readings. 摜, 慣, 串 and 患 match exactly;
 display and two gain the bow reading. The placement and
 head-graph dispositions leave 616 unadjudicated same-series
 no-reading flags.
+
+### 25-16 丸: distinguish pellets, coating, and the clerical 丮 spelling
+
+The book has 7,694 parsed occurrences across 954 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,679 exact, 92 partial, 13 different, and 693 without
+parsed same-series readings. 紈, 芄 and 𤴯 match exactly;
+丸 and 骫 retain their archived readings and each gains a
+distinct Jiyun reading. Six historical surfaces differ only
+in display and four gain a reading. The placement and head-graph
+dispositions leave 611 unadjudicated same-series no-reading flags.

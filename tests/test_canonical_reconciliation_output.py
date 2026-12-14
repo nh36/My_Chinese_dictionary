@@ -491,6 +491,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertEqual(re.findall(readings, beast), ['hwaen', 'hwaenH', 'hwanH'])
         self.assertIn('\n𢠶\n', huan)
 
+    def test_wan_keeps_the_exact_graphs_and_separate_jiyun_readings(self):
+        body = self.entry('25-16').split(r'\par ', 1)[0]
+        readings = r'\\textit\{([^}]+)}'
+        head = body.split('\n紈\n', 1)[0]
+        self.assertEqual(re.findall(readings, head), ['hwan', 'hwanH'])
+        self.assertIn("a spelling of 垸", head)
+        curved = body.split('\n骫\n', 1)[1].split('\n汍\n', 1)[0]
+        self.assertEqual(re.findall(readings, curved), ['qiweX', 'qiweH'])
+        pellet = body.split('\n䎠\n', 1)[1].split('\n肒\n', 1)[0]
+        self.assertEqual(re.findall(readings, pellet), ['ñi', 'hwan', 'nwa', 'nwaH'])
+        self.assertNotIn('\n𠷏\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 957 are in the
-canonical document plan and 348 remain outside it.
-Of the inactive identifiers, 294 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 958 are in the
+canonical document plan and 347 remain outside it.
+Of the inactive identifiers, 293 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 698 same-series no-reading flags, 658 are in unclosed
+Of 693 same-series no-reading flags, 653 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 617 unclosed-series no-reading flags outside these
+That leaves 612 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 616 flags are in inactive
+the sell word 賣 `meaH`. The other 611 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1198,6 +1198,20 @@ frozen keys match exactly and 貫 expands. All ten historical
 surfaces have dispositions. The interpretation of the bronze
 shell shapes does not settle the origin of the custom and
 calamity words.
+
+**25-16 丸 — bounded review complete.** The 12 graphs and 17
+graph–reading pairs distinguish 丸 ‘pellet’ (胡官切) from the Jiyun's
+胡玩切 spelling of 垸 ‘coat or patch with lacquer and ash’. The Jiyun
+訖逆切 witness explicitly calls 丸 a clerical spelling of 丮 ‘hold’;
+it supplies no additional reading to the pellet family. The four
+readings on 䎠 are not a single phonological set: three are in the
+Guangyun, the Jiyun's fourth is a spelling of 懦, and the Shuowen
+treats 而 as phonetic. Retain the differing yearling and three-year
+deer glosses of 䴟 without choosing between the witnesses. The Jiyun
+adds 於僞切 ‘bent shins’ to the inherited 於詭切 on 骫. The early
+relationship with 委 remains open. Exact 𠷏 (the regurgitated pellet)
+has semantic 丸 and phonetic 咼 according to the Shuowen; review it
+for 19-04, not as a missing 丸 derivative.
 
 ## Deferred expansion beyond the reviewed series
 
