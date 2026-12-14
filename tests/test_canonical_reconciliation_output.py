@@ -302,6 +302,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         insect = self.entry('15-07').split(r'\item {\Large{虫}}', 1)[1]
         self.assertIn(r'\textit{ḍiuwṅ}', insect.split(r'\item ', 1)[0])
 
+    def test_pan_retains_three_head_readings_and_two_bamboo_senses(self):
+        body = self.entry('24-48').split(r'\par ', 1)[0]
+        readings = r'\\textit\{([^}]+)}'
+        head = body.split('\n𦨗\n', 1)[0]
+        self.assertEqual(re.findall(readings, head), ['ban', 'pan', 'paen'])
+        trap = body.split('\n䈲\n', 1)[1].split('\n𤠍\n', 1)[0]
+        self.assertIn(r'\textit{ban} ‘bamboo strips’', trap)
+        self.assertIn(r'\textit{pan} ‘a funnel-shaped fish trap’', trap)
+        basin = body.split(r'\item {\Large{槃}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn('\n盤\n', basin)
+        self.assertIn('\n鎜\n', basin)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

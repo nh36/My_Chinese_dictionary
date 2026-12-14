@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 941 are in the
-canonical document plan and 364 remain outside it.
-Of the inactive identifiers, 310 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 942 are in the
+canonical document plan and 363 remain outside it.
+Of the inactive identifiers, 309 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 791 same-series no-reading flags, 751 are in unclosed
+Of 785 same-series no-reading flags, 745 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,7 +780,7 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 710 unclosed-series no-reading flags outside these
+That leaves 704 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -970,7 +970,25 @@ eight historical surfaces are for the 蟲 family at 15-07.
 The new snake heading makes archived insect 虫 a literal
 reading-set difference at 27-20, not an omitted reading.
 
+**24-48 般 — bounded review complete.** The 19 graphs and
+25 graph–reading pairs retain the three Guangyun head readings
+`ban`, `pan` and `paen`; the last writes the army-returning
+word also written 班, which is not added as a graphic member.
+Keep the bamboo-strip and fish-trap readings of 䈲 separate.
+The Jiyun's 逋潘切 supports the old 攴 spelling 𦨗 for the
+turning or moving word. Preserve 槃, 盤 and 鎜 together and
+cross-reference 柈 at 24-47 半 instead of duplicating its
+`ban` reading. Five frozen keys match exactly; the sixth,
+般, retains both archived readings with the `paen` addition.
+All six archived surfaces have a disposition. The early boat
+and implement interpretation and the competing basin-shaped
+凡 analysis remain open.
+
 ## Deferred expansion beyond the reviewed series
+
+- **24-48 external lexical parallels:** Investigate the Buddhist basin
+  vocabulary and comparisons with 鉢 independently of the inherited
+  graphic inventory; the lexical comparison does not imply membership.
 
 - **27-19 later variants:** Collate 𤳳 separately as a personal-name
   graph with a history of graphic confusion; do not identify it with

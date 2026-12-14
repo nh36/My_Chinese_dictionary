@@ -635,3 +635,14 @@ and one as a same-series reading change. In particular, 虫 at
 27-20 now has the printed snake reading `hiwɨyX`, while the insect
 reading `ḍiuwṅ` remains at 15-07. The placement-adjusted queue
 has 710 unadjudicated same-series no-reading flags.
+
+### 24-48 般: retain the three head readings
+
+The book has 7,383 parsed occurrences across 938 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,620 exact, 61 partial, 11 different, and 785 without
+parsed same-series readings. Five 24-48 keys match exactly.
+般 retains archived `ban` and `pan` and adds `paen`, the
+army-returning word. Five historical surfaces differ only in
+display and one has this expanded reading set. The placement-adjusted
+queue has 704 unadjudicated same-series no-reading flags.
