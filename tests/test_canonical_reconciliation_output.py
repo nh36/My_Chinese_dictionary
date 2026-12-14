@@ -265,6 +265,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertEqual(re.findall(r'\\textit\{([^}]+)}', water),
                          ['khwey', 'giwiyX', 'kiwiyX', 'khwet', 'kwey'])
 
+    def test_qi_does_not_transfer_readings_between_similar_spellings(self):
+        wife, equal = self.entry('26-26'), self.entry('26-27')
+        roost = wife.split(r'\item {\Large{棲}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        tree, variant = roost.split('\n栖\n', 1)
+        readings = r'\\textit\{([^}]+)}'
+        self.assertEqual(re.findall(readings, tree), ['sey'])
+        self.assertEqual(re.findall(readings, variant), ['sey', 'seyH'])
+        self.assertNotIn('\n𨹷\n', wife)
+        self.assertEqual(equal.count('\n𨹷\n'), 1)
+        self.assertEqual(equal.count('\n𪗍\n'), 1)
+        climb = equal.split('\n𨹷\n', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertEqual(re.findall(readings, climb), ['tsey'])
+        self.assertIn('\\textit{tsheyH};\n凄\n', wife)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

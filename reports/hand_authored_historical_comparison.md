@@ -596,3 +596,17 @@ surfaces, eight differ only in display and one has an expanded
 reading set. The restored heading accounts for seven formerly
 unadjudicated no-reading flags, leaving 725 across unclosed
 series after the documented placement-only dispositions.
+
+### 26-26 妻: exact roost spellings and the 26-27 climb variant
+
+The book has 7,337 parsed occurrences across 934 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,607 exact, 60 partial, ten different, and 800 without
+parsed same-series readings. Four of seven 妻 keys match
+exactly, 淒 and 緀 retain their archived readings with additions,
+and 𨹷 has its level `tsey` at 26-27. Its archived `tseyH`
+is not established on exact 𨹷: the departing group attests
+隮 and 躋. Of 14 surfaces, eight differ only in display,
+four have expanded reading sets, and two are cross-series
+placements. There are 718 unadjudicated no-reading flags
+after the documented placement-only dispositions.

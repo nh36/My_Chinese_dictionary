@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 937 are in the
-canonical document plan and 368 remain outside it.
-Of the inactive identifiers, 314 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 938 are in the
+canonical document plan and 367 remain outside it.
+Of the inactive identifiers, 313 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 806 same-series no-reading flags, 771 are in unclosed
+Of 800 same-series no-reading flags, 764 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,7 +780,7 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16, and
 five 27-20 虫 flags match 15-07. The latter are for the
 蟲 family and do not account for the printed snake word.
-That leaves 725 unclosed-series no-reading flags outside these
+That leaves 718 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -928,7 +928,21 @@ The early calendrical graph does not decide between the
 weapon and measurement interpretations. All seven frozen keys
 and nine archived surfaces have a disposition.
 
-The subsequent queue starts with 26-26 妻 and 36-21 韱.
+**26-26 妻 — bounded review complete.** The 13 graphs and
+19 graph–reading pairs retain the level noun and departing
+verb, both county readings of 郪, and the departing roost
+word specifically on 栖, not 棲. The exact 千弟切
+cross-reading of 淒 is not assigned the gloss of 淒浰.
+Four frozen keys match exactly; 淒 and 緀 retain their
+readings with additions. Route 𨹷 and 𪗍 to 26-27 齊.
+The Leipian establishes level 牋西切 for the climb
+variant; the Guangyun and Jiyun departing-rhyme group
+attests 躋 and 隮 but does not establish that reading
+on exact 𨹷. All seven frozen keys and 14 surfaces have
+a disposition. The early graphic scene and the relationship
+between 妻 and 棲 remain open, as does the broader 齊 review.
+
+The subsequent queue starts with 36-21 㦰/韱.
 Review the 27-19/27-20 snake pair separately: Karlgren 1009a
 at 27-20 is not the 蟲 series that the generated archive assigned
 to that identifier.
