@@ -549,6 +549,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertEqual(re.findall(r'\\textit\{([^}]+)}', silk), ['qey', 'qeyH'])
         self.assertIn(r'\textit{qi}', self.entry('04-22'))
 
+    def test_li_distinguishes_the_ritual_vessel_and_body_reading_groups(self):
+        body = self.entry('26-23').split(r'\par ', 1)[0]
+        self.assertIn(r"\textit{leyX} ‘a ritual vessel’", body)
+        leather = body.split('\n䪆\n', 1)[1].split('\n䌡\n', 1)[0]
+        self.assertIn(r"\textit{ṭheyX} ‘soft or pliant, in 䪆𩋪’", leather)
+        variant = body.split(r'\item {\Large{體}}', 1)[1]
+        self.assertIn('\n軆\n', variant)
+        self.assertIn(r"\textit{ṭheyX} ‘a popular spelling of 體", variant)
+        self.assertNotIn('\n鄷\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

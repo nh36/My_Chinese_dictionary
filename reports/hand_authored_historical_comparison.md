@@ -891,3 +891,13 @@ parsed same-series readings. 医, 殹, 翳 and 鷖 match exactly.
 surfaces differ only in display and two expand. The placement
 and head-graph dispositions leave 591 unadjudicated same-series
 no-reading flags.
+
+### 26-23 豊/禮: distinguish the ritual vessel from 豐 and the exact 體 spellings
+
+The book has 7,759 parsed occurrences across 959 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,701 exact, 95 partial, 13 different, and 668 without
+parsed same-series readings. All five frozen 豊-family keys
+for 豊, 禮, 醴, 鱧 and 體 match exactly. The six historical
+surfaces differ only in display. The placement and head-graph
+dispositions leave 586 unadjudicated same-series no-reading flags.
