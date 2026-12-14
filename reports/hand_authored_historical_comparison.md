@@ -848,3 +848,13 @@ parsed same-series readings. 紈, 芄 and 𤴯 match exactly;
 distinct Jiyun reading. Six historical surfaces differ only
 in display and four gain a reading. The placement and head-graph
 dispositions leave 611 unadjudicated same-series no-reading flags.
+
+### 25-29 㕣/兗: distinguish the two headwords and keep exact variant spellings
+
+The book has 7,706 parsed occurrences across 955 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,684 exact, 92 partial, 13 different, and 688 without
+parsed same-series readings. All five 㕣, 沿, 鉛, 兗 and 船 keys
+match exactly. The 14 historical surfaces differ only in display.
+The placement and head-graph dispositions leave 606 unadjudicated
+same-series no-reading flags.

@@ -503,6 +503,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertEqual(re.findall(readings, pellet), ['ñi', 'hwan', 'nwa', 'nwaH'])
         self.assertNotIn('\n𠷏\n', body)
 
+    def test_yan_keeps_the_two_headwords_and_the_exact_renamed_spellings(self):
+        body = self.entry('25-29').split(r'\par ', 1)[0]
+        self.assertIn(r"\textit{yiwenX} ‘mud in a mountain ravine’", body)
+        yan = body.split(r'\item {\Large{兗}}', 1)[1]
+        self.assertIn(r"\textit{yiwenX} ‘the province of Yanzhou; also a surname’", yan)
+        plant = yan.split('\n𦳆\n', 1)[1].split('\n𩘍\n', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', plant), ['yiwenX', 'giwenX'])
+        self.assertIn(r"\textit{źiwen} ‘a boat, a spelling of 船’", body)
+        for graph in ('沇', '抁'):
+            self.assertNotIn(f'\n{graph}\n', body)
+            self.assertIn(f'\n{graph}', self.entry('34-23'))
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

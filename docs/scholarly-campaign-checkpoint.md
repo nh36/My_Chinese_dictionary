@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 958 are in the
-canonical document plan and 347 remain outside it.
-Of the inactive identifiers, 293 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 959 are in the
+canonical document plan and 346 remain outside it.
+Of the inactive identifiers, 292 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 693 same-series no-reading flags, 653 are in unclosed
+Of 688 same-series no-reading flags, 648 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 612 unclosed-series no-reading flags outside these
+That leaves 607 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 611 flags are in inactive
+the sell word 賣 `meaH`. The other 606 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1212,6 +1212,22 @@ adds 於僞切 ‘bent shins’ to the inherited 於詭切 on 骫. The early
 relationship with 委 remains open. Exact 𠷏 (the regurgitated pellet)
 has semantic 丸 and phonetic 咼 according to the Shuowen; review it
 for 19-04, not as a missing 丸 derivative.
+
+**25-29 㕣/兗 — bounded review complete.** The 12 graphs and 13
+graph–reading pairs distinguish 㕣 ‘ravine mud’ from 兗 ‘Yanzhou’
+in the shared 以轉切 group. The Shuowen’s provincial spelling 沇州
+does not collapse the headwords; the received 允 spellings 沇 and
+抁 remain under 34-23. Their Guangyun counterparts 渷 and 𢯻
+are here under 兗, as are 𦳆 (both 以轉 and 渠篆) and 𩘍.
+沿 and 鉛 are at 與專; 船 and exact 舩 at 食川. Exact 鈆 at
+與專 is a spelling of 鉛, but its 職容切 ‘iron’ belongs to the
+comparison with 公. 㔯 at 似宣 is the rice-straining vessel, with
+enclosing 匚. 袞, 兌 and the 筮 spelling 簭 are comparanda, not
+automatic phonetic members. The MOE index’s 公 use of 㕣 is a
+graphic variant, not another reading of the mud word. The Shuowen
+and Jiyun comparisons do not settle the earlier graphic or phonological
+relationships. All five frozen keys match exactly and all 14 historical
+surfaces are display-only differences.
 
 ## Deferred expansion beyond the reviewed series
 
