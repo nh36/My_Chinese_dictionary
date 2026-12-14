@@ -393,8 +393,25 @@ decisions separately as their inventories are verified.
   the compound spelling 䆹寵 in the 四庫全書本 集韻. Added 𧄓, 𣿅,
   𦡂 and 嬞 beneath 董 from the 覩動切 small rhyme in the National
   Library facsimile. The same witness attests 懂 in 懵懂 and allows a
-  direct comparison with the separate 𢤦 spelling under 蕫. Check the
-  sources for 㯵 and 𬛞 and the later 東谷切 reported for 董.
+  direct comparison with the separate 𢤦 spelling under 蕫.
+  **Bounded review complete.** The 94 displayed graphs were checked
+  against Schuessler (pp. 164–165), K. 1188, Mand2MC, Baxter–Sagart,
+  Shengfu, the collated 廣韻 and relevant 集韻 and earlier witnesses.
+  There is no original or pilot block. The 24 archived proposal keys
+  comprise 14 exact sets, nine canonical supersets, and the correction
+  of 瞳 to `duwṅ` at 徒紅切; all 42 archived presentations have been
+  reconciled. The workbook and manuscript dossiers were reviewed
+  separately. Added exact 廣韻 𨿿 and 畽 under 重, 疃 under 童, 籦
+  under 鍾, 𢡹 under 㣫, and 𢤤 under 憧. The transmitted 自要 gloss
+  of 𢡹 has not been silently reinterpreted. Restored 曈 under 他紅切
+  in the received spelling; priority between 曈 and 潼 in the earlier
+  sources remains unresolved. The shared reading of 鍾 and 鐘 does not
+  collapse the 重 and 童 branches or establish a common reconstructed
+  onset. 濌 is excluded on the checked reading and the 重沓 analysis
+  in 顏之推; 臐 and its 𤋱 counterpart belong with 熏. No Song reading
+  was established for 㯵 or 𬛞. The late 東谷切 for 董 is not counted
+  as a Song reading. No archive key changed retrospective class in this
+  pass.
 - **29-05 季.** Added the attested cluster 季, 悸, 痵, 㳵 and 㻑.
   Commentary distinguishes later variants, the early phonetic compound
   in 郭店《性自命出》, the received analysis by 稚, and the proposed 禾
@@ -413,11 +430,10 @@ and hierarchy level, starting with the historical differences in the
 series above. Mark a case resolved once the applicable evidence and its
 canonical disposition have been checked.
 
-The next bounded closeout remains **16-06 交**. With the direct and
-second-tier 廣韻 spellings in place, finish the readings of the 㝔/窔,
-骹 and 絞 branches, record selected 集韻 variant dispositions, and compare
-the public phonological analyses. Treat 駁/駮 as the adjacent 17-15 review.
-Regenerate the retrospective queue using the fixed corpus documented in
+The next bounded closeout is **01-01 古**: reconcile the remaining
+received spellings and inherited reading overlays, then continue with
+**16-09 孝** and the remaining campaign inventory. Regenerate the
+retrospective queue using the fixed corpus documented in
 `reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series
@@ -437,3 +453,6 @@ Regenerate the retrospective queue using the fixed corpus documented in
   炮 falls outside the reviewed Song membership and selected earlier
   evidence. The different spellings should not be given each other's
   readings merely because their later uses overlap.
+- **12-08 later attestations:** The plant-name spelling 㯵, modern
+  name graph 𬛞, and the 東谷切 reading of 董 cited from 字彙補 can
+  be studied separately without assigning them Song readings.

@@ -785,9 +785,9 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
     def test_zhong_readings_stay_with_their_graphs(self):
         entry = self.entry('12-08')
         for character, next_character, readings in (
-            ('踵', '鍾', ('ciəwṅX', 'ṭhiəwṅH')),
+            ('踵', '衝', ('ciəwṅX', 'ṭhiəwṅH')),
             ('瞳', '曈', ('duwṅ',)),
-            ('曈', '潼', ('duwṅ', 'thuwṅX')),
+            ('曈', '潼', ('duwṅ', 'thuwṅX', 'thuwṅ')),
             ('潼', '穜', ('duwṅ', 'chiəwṅ')),
             ('穜', '𣦟', ('ḍiəwṅ', 'duwṅ')),
         ):
@@ -800,7 +800,6 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertEqual(list(dict.fromkeys(displayed)), list(readings), character)
         self.assertIn('\\textit{duwṅ} ‘pupil of the eye’', entry)
         self.assertIn('\\textit{ṭhiəwṅH} ‘walk unsteadily, in 躘踵’', entry)
-        self.assertNotIn('\\textit{thuwṅ}', entry)
         branch = entry[entry.index(r'\item {\Large{童}}'):]
         branch = branch[:branch.index(r'\end{itemize}')]
         self.assertIn('\n曈\n{\\large{\\textsuperscript{sol·}toṅ}},', branch)
@@ -808,14 +807,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
 
     def test_zhong_vessel_and_bell_follow_their_received_phonetics(self):
         entry = self.entry('12-08')
-        direct, tong = entry.split(r'\item {\Large{童}}', 1)
+        _, tong = entry.split(r'\item {\Large{童}}', 1)
         tong = tong.split(r'\end{itemize}', 1)[0]
-        vessel = direct[direct.index('\n鍾\t'):direct.index('\n衝\t')]
+        vessel_branch = entry.split(r'\item {\Large{鍾}}', 1)[1].split(r'\item', 1)[0]
+        vessel, bamboo = vessel_branch.split('\n籦\n', 1)
         bell = tong[tong.index('\n鐘\t'):tong.index('\n䡴\n')]
         for node in (vessel, bell):
             self.assertIn(r'\textsuperscript{met·}toṅ', node)
         self.assertIn(r'\textit{ciəwṅ} ‘wine vessel; a measure of capacity; surname’', vessel)
         self.assertIn(r'\textit{ciəwṅH} ‘wine vessel; bell (musical instrument)’', vessel)
+        self.assertIn(r'\textit{ciəwṅ} ‘a bamboo used for flutes (in 籠籦)’', bamboo)
         self.assertIn(r'\textit{ciəwṅ} ‘bell (musical instrument)’', bell)
         self.assertNotIn(r'\textit{ciəwṅH}', bell)
         self.assertIn(r'\textit{duwṅ} ‘child, one who has not established a household; surname’', tong[:tong.index('\n𠟍\t')])
@@ -839,11 +840,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ḍaewṅH} ‘a kind of short boat’', boat)
         self.assertIn(r'\textit{duwṅ} ‘warship, in 艨艟’', boat)
 
+    def test_zhong_and_tong_keep_their_nested_heart_graphs_separate(self):
+        entry = self.entry('12-08')
+        chong = entry.split(r'\item {\Large{憧}}', 1)[1].split(r'\item', 1)[0]
+        zhong = entry.split(r'\item {\Large{㣫}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn('\n𢤤\n', chong)
+        self.assertIn(r"\textit{ḍaewṅH} ‘fierce and obstinate, a variant of 憧’", chong)
+        self.assertIn('\n𢡹\n', zhong)
+        self.assertIn(r"\textit{jiəwṅX} ‘sense uncertain; glossed 自要 in the Guangyun’", zhong)
+
     def test_tong_and_zhong_variant_spellings_stay_in_their_branches(self):
         direct, tong = self.entry('12-08').split(r'\item {\Large{童}}', 1)
         tong = tong.split(r'\end{itemize}', 1)[0]
         for branch, character, following, semantic, gloss in (
-            (direct, '踵', '鍾', 'ped·', r'\textit{ciəwṅX} ‘heel; foot; follow;'),
+            (direct, '踵', '衝', 'ped·', r'\textit{ciəwṅX} ‘heel; foot; follow;'),
             (direct, '尰', '𨔝', 'claud·', r'\textit{jiəwṅX} ‘swelling of the feet’'),
             (tong, '𤺄', '幢', 'infirm·', r'\textit{jiəwṅX} ‘swelling of the feet’'),
             (tong, '𣦟', '鐘', 'cess·', r'\textit{ciəwṅX} ‘heel (variant also written 歱 and 踵)’'),
@@ -886,9 +896,9 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         begin = r'\begin{itemize}[noitemsep]'
         end = r'\end{itemize}'
         direct, after_tong = self.entry('12-08').split(r'\item {\Large{童}}', 1)
-        tong, after_plant = after_tong.split(begin + '\n' + r'\item {\Large{蕫}}', 1)
-        plant, after_dong = after_plant.split(end + '\n' + end + '\n' + begin + '\n' + r'\item {\Large{董}}', 1)
-        dong = after_dong.split(r'\item {\Large{動}}', 1)[0]
+        tong, children = after_tong.split(begin, 1)
+        plant = children.split(r'\item {\Large{蕫}}', 1)[1].split(end, 1)[0]
+        dong = after_tong.split(r'\item {\Large{董}}', 1)[1].split(r'\item {\Large{動}}', 1)[0]
         for branch, graph, label, gloss in (
             (direct, '箽', 'bamb˸', 'bamboo utensil; surname'),
             (tong, '𥳘', 'bamb˸', 'bamboo utensil; a kind of bamboo'),
@@ -916,7 +926,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                 ('chiəwṅ', 'face; head toward; charge; thoroughfare'),
                 ('chiəwṅX', 'intermingle, in 衝蓯'),
             )),
-            (tong, '𠟍', '憧', (('chiəwṅ', 'prick; stab'),)),
+            (tong, '𠟍', '罿', (('chiəwṅ', 'prick; stab'),)),
             (tong, '𤺄', '幢', (
                 ('jiəwṅX', 'swelling of the feet'), ('duwṅ', 'ulceration of a wound'),
             )),
