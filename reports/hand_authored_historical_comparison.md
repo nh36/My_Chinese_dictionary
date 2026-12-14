@@ -744,3 +744,15 @@ Nine historical surfaces differ only in display; the two 芊
 surfaces have expanded readings. After the placement-only groups
 and the adjudicated 14-14 head-graph flag, 661 same-series
 no-reading flags remain unadjudicated.
+
+### 35-04 劦: separate the two readings of 脅 and the linked 搚 spellings
+
+The book has 7,546 parsed occurrences across 946 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,653 exact, 76 partial, 11 different, and 737 without
+parsed same-series readings. Five 35-04 keys match exactly;
+脅 retains the checked reading and gains the separately glossed
+departing 許欠切. Eight historical surfaces differ only in
+display; the two 脅 surfaces gain a reading. The audited
+placement and head-graph dispositions leave 655 unadjudicated
+same-series no-reading flags.

@@ -392,6 +392,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         grass = numeral.split('\n芊\n', 1)[1].split('\n谸\n', 1)[0]
         self.assertEqual(re.findall(r'\\textit\{([^}]+)}', grass), ['tshen', 'tshenH'])
 
+    def test_xie_does_not_transfer_slap_readings_to_the_other_spelling(self):
+        body = self.entry('35-04').split(r'\par ', 1)[0]
+        checked = body.split('\n拹\n', 1)[1].split('\n𣢩\n', 1)[0]
+        readings = r'\\textit\{([^}]+)}'
+        self.assertEqual(re.findall(readings, checked), ['xiaep'])
+        branch = body.split(r'\item {\Large{脅}}', 1)[1]
+        chest = branch.split('\n𣣲\n', 1)[0]
+        self.assertEqual(re.findall(readings, chest), ['xiaep', 'xiaemH'])
+        variant = branch.split('\n搚\n', 1)[1]
+        self.assertEqual(re.findall(readings, variant), ['ləp', 'lap', 'xiaep'])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)
