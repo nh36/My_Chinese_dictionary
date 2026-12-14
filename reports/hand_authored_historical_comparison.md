@@ -268,3 +268,13 @@ one exact match, 25 display-only differences, ten changed reading
 sets, and four literal-image differences (𪓐 and 𠭯 in two presentations
 each). There is no frozen proposal key for 01-57; aggregate proposal
 classes are unchanged.
+
+### After reinstating the open-rhyme 去 entry
+
+The book has 6,976 parsed occurrences in 923 series. All 25 historical
+35-01 presentations now have a graph in another canonical series,
+including the six newly placed under 01-08. Among 81 historical
+35-21 presentations, those six are likewise now detected in a
+different series rather than missing altogether. This is placement,
+not evidence that each archived reading set was complete. The original
+and frozen proposal aggregate comparison classes are unchanged.

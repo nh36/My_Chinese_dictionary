@@ -24,6 +24,7 @@ SECTION_01_REQUIRED_IDS = [
     "01-05",
     "01-06",
     "01-07",
+    "01-08",
     "01-09",
 ]
 INTRO_MARK = r"\markright{Introduction}"
@@ -69,8 +70,11 @@ def parse_pdf_entry_ids(pdf_path: Path) -> tuple[list[str], dict[str, int], list
         words = WORD_RE.findall(chunk)
         left_ids: list[tuple[str, float]] = []
         right_ids: list[tuple[str, float]] = []
-        for x_min, y_min, x_max, _y_max, word in words:
+        for x_min, y_min, x_max, y_max, word in words:
             if not ENTRY_ID_RE.fullmatch(word):
+                continue
+            # Entry IDs above head graphs are scriptsize; prose also cites series IDs.
+            if float(y_max) - float(y_min) > 9:
                 continue
             x_center = (float(x_min) + float(x_max)) / 2
             if x_center < width / 2:

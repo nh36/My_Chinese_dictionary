@@ -62,6 +62,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{kwa} ‘a kind of bird’", bird)
         self.assertIn(r"\textit{kwaH} ‘the name of a watercourse’", water)
 
+    def test_qu_keeps_open_and_checked_readings_outside_he(self):
+        body = self.entry('01-08').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{khiəX} ‘remove, get rid of’', body)
+        self.assertIn(r'\textit{khiəH} ‘go away, depart’', body)
+        mouth = body.split('\n呿\n', 1)[1].split('\n胠\n', 1)[0]
+        self.assertIn(r'\textit{khiə} ‘open the mouth’', mouth)
+        self.assertIn(r'\textit{khiaep} ‘a sound made in sleep’', mouth)
+        chest = body.split('\n胠\n', 1)[1].split('\n㰦\n', 1)[0]
+        self.assertIn(r'\textit{khiəH} ‘the side or ribs’', chest)
+        self.assertIn(r'\textit{khiaep} ‘in 胠篋', chest)
+        self.assertNotIn('\n胠\n', self.entry('35-21').split(r'\par ', 1)[0])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

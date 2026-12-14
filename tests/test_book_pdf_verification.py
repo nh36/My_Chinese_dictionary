@@ -4,11 +4,17 @@ import json
 import re
 import shutil
 import subprocess
+import sys
 import unittest
 from pathlib import Path
-
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from verify_book_pdf import parse_pdf_entry_ids
+
+
 SECTION_01_REQUIRED_IDS = [
     "01-01",
     "01-02",
@@ -17,9 +23,26 @@ SECTION_01_REQUIRED_IDS = [
     "01-05",
     "01-06",
     "01-07",
+    "01-08",
     "01-09",
 ]
 SUBSCRIPT_DIGITS = "₀₁₂₃₄₅₆₇₈₉"
+
+
+class PdfEntryIdExtractionTests(unittest.TestCase):
+    def test_inline_series_reference_is_not_a_heading(self):
+        bbox = (
+            '<page width="595" height="842">'
+            '<word xMin="73" yMin="25" xMax="101" yMax="37">35-21</word>'
+            '<word xMin="73" yMin="42" xMax="93" yMax="50">01-08</word>'
+            '<word xMin="73" yMin="90" xMax="93" yMax="98">35-21</word>'
+            '</page>'
+        )
+        with patch("verify_book_pdf.subprocess.run", return_value=subprocess.CompletedProcess(
+            args=[], returncode=0, stdout=bbox
+        )):
+            ids, _, _ = parse_pdf_entry_ids(Path("book.pdf"))
+        self.assertEqual(ids, ["01-08", "35-21"])
 
 
 class BookPdfVerificationTests(unittest.TestCase):

@@ -2,8 +2,8 @@
 
 - Canonical TeX: `build/book.tex`
 - Canonical PDF: `build/book.pdf`
-- TeX entry IDs: 924
-- PDF-extracted entry IDs: 929
+- TeX entry IDs: 925
+- PDF-extracted entry IDs: 923
 - PDF order matches TeX visible subsequence: True
 
 ## Front matter and section framing checks
@@ -19,7 +19,7 @@
 
 ## Section 01 order check
 
-- Required IDs: `01-01`, `01-02`, `01-03`, `01-04`, `01-05`, `01-06`, `01-07`, `01-09`
+- Required IDs: `01-01`, `01-02`, `01-03`, `01-04`, `01-05`, `01-06`, `01-07`, `01-08`, `01-09`
 - Present in TeX order: True
 - Present in PDF extraction order: True
 - Missing from PDF extraction: None
@@ -34,7 +34,7 @@
 | ---: | --- |
 | 1 | — |
 | 2 | — |
-| 3 | `01-01` |
+| 3 | — |
 | 4 | — |
 | 5 | — |
 | 6 | — |
