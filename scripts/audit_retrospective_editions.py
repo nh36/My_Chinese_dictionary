@@ -36,7 +36,8 @@ GRAPH_EXPRESSION = re.compile(rf"(?:{GRAPH}|\s|[,，、/＝=~≈∼()（）\[\]�
 CODEPOINT_IMAGE = re.compile(r"U\+([0-9A-Fa-f]{4,6})\.png")
 READING = re.compile(r"\\textit\{([^{}]+)\}")
 GLOSS_BEFORE_READING = re.compile(r"\s*‘(?:[^’]|’(?=\w))*’\s*[;,]\s*(?=\\textit\{)")
-ROOT_LINE = re.compile(r"^(?:[=:]\s*)?\{?\\large\{")
+ROOT_LINE = re.compile(r"^(?:[=:]\s*)?(?:\{+(?:\\textsuperscript\{[^{}]+\}\}*)?)?\\large\{")
+ROOT_PREFIX_LINE = re.compile(r"^\{+\\textsuperscript\{[^{}]+\}\}*$")
 IMAGE = re.compile(r"\\includegraphics(?:\[[^]]*\])?\{([^{}]+)\}")
 FOOTNOTE = re.compile(r"\\(?:footnote|baxtersagartnote)\s*\{")
 
@@ -130,18 +131,19 @@ def extract_surface(text: str) -> tuple[list[Occurrence], Counter]:
     stack: list[tuple[str, ...]] = []
     active = None
     secondary_depth = None
+    pending_item = False
 
     for number, (raw, code) in enumerate(zip(original_lines, visible_lines, strict=True), 1):
         code = code.strip()
         target = TARGET.match(code)
         if target:
             series, context = target[1], "edition"
-            active, secondary_depth = None, None
+            active, secondary_depth, pending_item = None, None, False
             stack.clear()
             code = code[target.end():].strip()
         if code.startswith(r"\paragraph"):
             heading = extract_paragraph_metadata(code)
-            active, secondary_depth = None, None
+            active, secondary_depth, pending_item = None, None, False
             stack.clear()
             if heading and heading["gsc_number"] and re.fullmatch(SERIES, heading["gsc_number"]):
                 series, context = heading["gsc_number"], "edition"
@@ -157,24 +159,24 @@ def extract_surface(text: str) -> tuple[list[Occurrence], Counter]:
             continue
         addendum = ADDITION.match(raw)
         if addendum:
-            context, active = "marked_addendum", None
+            context, active, pending_item = "marked_addendum", None, False
             stack.clear()
             continue
         if not code:
             continue
         if code.startswith(r"\begin{itemize}"):
             stack.append(())
-            active = None
+            active, pending_item = None, False
             continue
         if code.startswith(r"\end{itemize}"):
             if secondary_depth == len(stack):
                 secondary_depth = None
             if stack:
                 stack.pop()
-            active = None
+            active, pending_item = None, False
             continue
         if code.startswith(r"\item"):
-            active = None
+            active, pending_item = None, False
             nested_series = SECONDARY.match(code)
             if nested_series:
                 secondary_depth = len(stack)
@@ -184,9 +186,12 @@ def extract_surface(text: str) -> tuple[list[Occurrence], Counter]:
             if secondary_depth == len(stack):
                 secondary_depth = None
             code = code.removeprefix(r"\item").strip()
+            if not code:
+                pending_item = True
+                continue
             is_item = True
         else:
-            is_item = False
+            is_item, pending_item = pending_item, False
         # A graph can share the line with a root or a reading.
         prefix = re.split(r"\{?\\large\{|\\textit\{|\s+=\s+\{?\\large", code, maxsplit=1)[0].strip()
         graphs = graph_expression(prefix)
@@ -202,7 +207,7 @@ def extract_surface(text: str) -> tuple[list[Occurrence], Counter]:
             diagnostics["unparsed_item_lines"] += 1
         if not code:
             continue
-        if ROOT_LINE.match(code) or code in {"=", ":"}:
+        if ROOT_LINE.match(code) or ROOT_PREFIX_LINE.fullmatch(code) or code in {"=", ":"}:
             if active:
                 active.roots.append(code)
                 active.evidence.append((number, raw))

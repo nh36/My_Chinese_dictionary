@@ -181,3 +181,14 @@ the archive. The ten historical presentations of 19-22 include
 literal 𧴪 where the book has its inherited PNG; that presentation
 difference is not a missing reading. 鎖, the sole 19-22 archive key,
 still matches.
+
+### After the split-item and semantic-prefix parser repair
+
+The canonical TeX and the aggregate original and archive classes are
+unchanged. The comparison now preserves the parent graph after a
+standalone `\item` and recognizes split or prefixed root lines. In
+18-09, the three already-printed readings of 訑 are now parsed
+under 也, and the descendants of 佗 are again assigned to its
+branch. The `tha` printed after 地 remains a separate editorial
+problem: the original comments out the graph 他, and the parser
+cannot establish that reading's attribution from the visible text.

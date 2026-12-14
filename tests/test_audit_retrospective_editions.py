@@ -105,3 +105,23 @@ class RetrospectiveSurfaceTests(unittest.TestCase):
         self.assertEqual(records[0].readings, ["ki"])
         self.assertEqual(records[1].parent_path, (("甲",),))
         self.assertEqual(records[1].readings, ["ʔit"])
+
+    def test_split_item_head_and_semantic_prefix_preserve_the_reading_and_parent(self):
+        source = r"""\gsctarget{99-01}
+\begin{itemize}
+\item
+% comment between item command and graph
+甲
+{{\textsuperscript{hom·}}
+\large{ka}},
+\textit{kaX};
+乙
+{{\textsuperscript{dic·}}\large{ka}},
+\textit{ki};
+\end{itemize}"""
+        records, diagnostics = extract_surface(source)
+        self.assertFalse(diagnostics)
+        self.assertEqual(records[0].roots, [r"{{\textsuperscript{hom·}}", r"\large{ka}},"])
+        self.assertEqual(records[0].readings, ["kaX"])
+        self.assertEqual(records[1].parent_path, (("甲",),))
+        self.assertEqual(records[1].readings, ["ki"])
