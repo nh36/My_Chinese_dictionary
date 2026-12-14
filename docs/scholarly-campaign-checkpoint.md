@@ -774,7 +774,9 @@ been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
 All four 13-74 冒 flags also match the 05-37 destination.
 The three 25-35 耎 flags at 10-31 需 are likewise accounted for.
-That leaves 779 unclosed-series no-reading flags outside these
+All eight 25-13 奐 flags match the present 23-12 placement.
+This does not settle the division of the two K. 167 groups.
+That leaves 771 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none

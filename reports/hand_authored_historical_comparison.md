@@ -490,3 +490,14 @@ archives `mwət` for 歾, retained at 30-18 for ‘die’. The
 separate later `miunX` at 30-20 is a spelling of 刎.
 The 21 archived surfaces at 30-20 yield 16 display-only
 cases and five same-series reading differences.
+
+### 25-13 奐 placements in the present 23-12 block
+
+All eight frozen keys match at 23-12: 奐, 渙 and 煥 `hwanH`;
+寏 `ḫwan`; 換 `ḫwanH`; 敻 `hwenH` and `hyiweṅH`;
+讂 `hwenH`; and 瓊 `gyiweṅ`. Of 17 archived surfaces,
+16 match graph and reading sets at that placement. The
+remaining 奐 surface is a heading without a parsed reading.
+These are not missing words. This check does not resolve
+Schuessler's distinction between the graphic and rhyme groups
+in the two K. 167 tables.
