@@ -108,6 +108,8 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textsuperscript{bamb·}lur}', bamboo)
         self.assertIn(r"\textit{swaX} ‘a kind of bamboo’", bamboo)
         self.assertIn(r'\gsclink{19-22}', body)
+        self.assertIn('pairs 葰 and 𦹿 as spellings of the county name', body)
+        self.assertNotIn('\n𦹿\n', body)
 
     def test_qian_preserves_guangyun_reading_and_adds_jiyun_readings(self):
         body = self.entry('34-23')
@@ -126,7 +128,9 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             ('\n焌\t', (('tswinH', 'to kindle a fire'), ('tswənH', 'to kindle a fire, as in the 周禮 account of divination'), ('tshwit', 'to burn; also for a fire to go out'))),
             ('\n畯\t', (('tswinH', 'a farmer; in the Odes commentary, a field official'),)),
             ('\n餕\t', (('tswinH', 'leftover food'),)),
-            ('\n駿\t', (('tswinH', 'an outstanding horse, as in King Mu’s eight steeds'),)),
+            ('\n駿\t', (('tswinH', 'an outstanding horse, as in King Mu’s eight steeds'), ('swinH', 'great, also written 峻'))),
+            ('\n浚\t', (('swinH', 'a river in 衞; also in the county name 浚儀'), ('tswinH', 'in 浚稽, a mountain name in Xiongnu territory'))),
+            ('\n峻\t', (('swinH', 'high, long, precipitous, steep or swift'), ('tswinH', 'great, as in 峻德; also written 駿'))),
             (r'\item {\Large{俊}}', (('tswinH', 'a person of outstanding ability'), ('swinH', 'a talented person'), ('śiwinH', 'variant of 舜 (䑞), a trailing plant'))),
         ):
             with self.subTest(graph=marker):

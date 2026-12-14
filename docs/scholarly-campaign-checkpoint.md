@@ -66,13 +66,15 @@ decisions separately as their inventories are verified.
   允 and the phonetic in 畯, and explains how the received 夋 can contain
   允 under competing accounts of its origin. Added two 集韻 readings of
   悛: 七倫切, glossed 改也, and 須倫切 as a variant of 恂; retained the
-  inherited 廣韻 此緣切 reading. The Dictionary of Chinese Character
-  Variants lists 𦶬, 𦵭 and 䕑 with 龍龕手鑑, 草部, but the exact graph
-  and reading in the printed witness remain to be checked against the scan.
+  inherited 廣韻 此緣切 reading. The Ming 龍龕手鑒 scan, 卷二, 草部,
+  葉二十八左, pairs 葰 and 𦹿 for the county name at 蘇果 and 沙瓦.
+  The commentary records the variant without duplicating those readings
+  or extending the witness to the herb sense.
   Restored the 廣韻 倉聿切 reading of 焌 and glossed it and both inherited
   departing-tone readings. Glossed 畯, 餕 and 駿 from the same 子峻切
-  small rhyme as 焌. The 廣韻 points to 峻 for another reading of 駿;
-  check the corresponding entries for 駿, 峻 and 浚 next.
+  small rhyme as 焌. Restored the 集韻 readings of 駿, 峻 and 浚;
+  駿 and 峻 overlap as spellings of ‘great’, while the two 浚
+  readings belong to different place names. Continue with 狻, 酸, 䘒 and 朘.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group
