@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 950 are in the
-canonical document plan and 355 remain outside it.
-Of the inactive identifiers, 301 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 951 are in the
+canonical document plan and 354 remain outside it.
+Of the inactive identifiers, 300 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 737 same-series no-reading flags, 697 are in unclosed
+Of 731 same-series no-reading flags, 691 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 656 unclosed-series no-reading flags outside these
+That leaves 650 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 655 flags are in inactive
+the sell word 賣 `meaH`. The other 649 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1094,6 +1094,20 @@ Do not transfer the two Guangyun readings to 拹 itself.
 is expanded. All ten historical surfaces have dispositions.
 The early phonological relation with 夾 and the history of the
 different ‘break’ spellings remain open.
+
+**36-10 猒/厭 — bounded review complete.** The 14 graphs
+and 23 graph–reading pairs retain the open satiety readings on
+猒 and 饜. The Jiyun directly supports the old generated level
+reading for exact 厭 ‘at ease’, while the Guangyun places the
+distinct satiety reading at 於豔切. Keep the rising warding
+word and the checked pressure word separate on 厭. 魘 and 擪
+each have distinct rising and checked witnesses; 壓 at 烏甲切
+is not their 於葉切 reading. Use the existing Mand2MC displays
+for inherited forms without treating all differing transcriptions
+as different rhyme-book groups. Three frozen keys are exact, and
+厭, 饜 and 擪 expand. All ten historical surfaces have
+dispositions. The ancient relationship between satiety, warding
+and pressure remains open.
 
 ## Deferred expansion beyond the reviewed series
 

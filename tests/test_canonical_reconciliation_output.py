@@ -403,6 +403,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         variant = branch.split('\n搚\n', 1)[1]
         self.assertEqual(re.findall(readings, variant), ['ləp', 'lap', 'xiaep'])
 
+    def test_yan_keeps_the_level_contentment_and_departing_satiety_readings(self):
+        body = self.entry('36-10').split(r'\par ', 1)[0]
+        branch = body.split(r'\item {\Large{厭}}', 1)[1]
+        press = branch.split('\n懕\n', 1)[0]
+        self.assertIn(r"\textit{qyiem} ‘be tranquil or contented’", press)
+        self.assertIn(r"\textit{qyiemH} ‘be satisfied; have enough’", press)
+        nightmare = branch.split('\n魘\n', 1)[1].split('\n厴\n', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', nightmare), ['qyiemX', 'qyiep'])
+        pressure = branch.split('\n壓\n', 1)[1]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', pressure), ['qaep'])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

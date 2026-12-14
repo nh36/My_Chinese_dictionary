@@ -756,3 +756,15 @@ departing 許欠切. Eight historical surfaces differ only in
 display; the two 脅 surfaces gain a reading. The audited
 placement and head-graph dispositions leave 655 unadjudicated
 same-series no-reading flags.
+
+### 36-10 猒/厭: distinguish level contentment, departing satiety and checked pressure
+
+The book has 7,560 parsed occurrences across 947 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,656 exact, 79 partial, 11 different, and 731 without
+parsed same-series readings. 猒, 檿 and 壓 match exactly.
+厭 gains the departing satiety reading, 饜 gains level
+satiety, and 擪 gains the checked reading. Of ten historical
+surfaces, five differ only in display and five gain a reading.
+The placement and head-graph dispositions leave 649 unadjudicated
+same-series no-reading flags.
