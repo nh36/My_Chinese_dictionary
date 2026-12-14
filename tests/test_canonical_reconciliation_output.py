@@ -291,6 +291,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertEqual(re.findall(readings, garment), ['ṣim', 'siem', 'ṣiem'])
         self.assertIn(r'\textit{siem} ‘a short jacket’', garment)
 
+    def test_snake_spellings_do_not_take_the_insect_reading(self):
+        hui, chong = (self.entry(series).split(r'\par ', 1)[0]
+                      for series in ('27-19', '27-20'))
+        head, rain = hui.split('\n𩄁\n', 1)
+        readings = r'\\textit\{([^}]+)}'
+        self.assertEqual(re.findall(readings, head), ['hiwɨyX', 'xweay', 'hwəy'])
+        self.assertIn(r'\textit{hiwɨyX} ‘thunder’', rain)
+        self.assertEqual(re.findall(readings, chong), ['hiwɨyX'])
+        insect = self.entry('15-07').split(r'\item {\Large{虫}}', 1)[1]
+        self.assertIn(r'\textit{ḍiuwṅ}', insect.split(r'\item ', 1)[0])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

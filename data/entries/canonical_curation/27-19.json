@@ -1,0 +1,141 @@
+{
+  "id": "27-19",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "27-19",
+    "rhyme_section": 27,
+    "series_number": 19,
+    "k_tokens": [
+      "572"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 314
+  },
+  "resolved_series_root": {
+    "character": "虺",
+    "root": "hmy",
+    "display_root": "hmy",
+    "source": "editorial transliteration of Schuessler's tentative snake-word comparison",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "虺",
+      "transliteration_latex": "{\\large{hmy}},",
+      "render_latex": "虺\n{\\large{hmy}},\n\\textit{hiwɨyX};\n\\textit{xweay};\n\\textit{hwəy};",
+      "mc_resolution": {
+        "display_forms": [
+          "hiwɨyX",
+          "xweay",
+          "hwəy"
+        ],
+        "authoritative_source": "廣韻; compare Mand2MC"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hiwɨyX",
+          "english": "a snake, especially a viper",
+          "fanqie": "許偉切",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 1319",
+              "url": "https://ytenx.org/kyonh/sieux/1319/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "xweay",
+          "english": "of a horse, be ill, in 虺尵",
+          "fanqie": "呼懷切",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 349",
+              "url": "https://ytenx.org/kyonh/sieux/349/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "hwəy",
+          "english": "of a horse, be ill, in 虺尵",
+          "fanqie": "呼恢切",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 364",
+              "url": "https://ytenx.org/kyonh/sieux/364/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "parent_character": null,
+        "source": "Received graphic layout"
+      }
+    },
+    {
+      "character": "𩄁",
+      "transliteration_latex": "{\\large{\\textsuperscript{pluv˸}hmy}},",
+      "render_latex": "𩄁\n{\\large{\\textsuperscript{pluv˸}hmy}},\n\\textit{hiwɨyX};",
+      "mc_resolution": {
+        "display_forms": [
+          "hiwɨyX"
+        ],
+        "authoritative_source": "廣韻; compare Mand2MC"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hiwɨyX",
+          "english": "thunder",
+          "fanqie": "許偉切",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 1319",
+              "url": "https://ytenx.org/kyonh/sieux/1319/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "虺",
+        "source": "Received graphic layout"
+      }
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Schuessler distinguishes the snake, the reduplicated word imitating thunder and the expression 虺尵. The Guangyun attests the rain compound 𩄁 for thunder at 許偉切, and gives two different level readings of 虺 for the horse's illness. The three senses need not belong to one Old Chinese etymon: Schuessler separates the thunder and exhaustion words from the tentative snake reconstruction. Baxter and Sagart instead reconstruct a voiceless liquid for the snake and exhaustion words, distinguishing them by syllable type and the rising-tone coda. The displayed head is provisional for the snake word. Compare the earlier snake spelling 虫 at \\gsclink{27-20}. The Shuowen takes 兀 as phonetic in 虺; the Xu Xuan commentary expressly doubts that analysis. The Guangyun lists 䖶 and 鼿 for a pig rooting, and 豗 for striking, in the 呼恢切 group; sharing that reading with 虺尵 does not make them members of the snake family.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "27-19 and 27-20, p. 289"
+      },
+      {
+        "work": "漢語多功能字庫",
+        "location": "虺",
+        "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%99%BA"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "GSR 0572a, snake and exhaustion readings"
+      }
+    ]
+  }
+}

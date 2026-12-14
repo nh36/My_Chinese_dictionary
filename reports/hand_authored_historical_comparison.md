@@ -622,3 +622,16 @@ The restored 𩃔 and 𩆷 preserve distinct graphic and reading
 evidence. The wetting words 漸 and 湛 remain at 36-22 and
 38-11. The placement-adjusted queue has 711 unadjudicated
 same-series no-reading flags.
+
+### 27-19/27-20 虺 and 虫: distinguish the snake and insect readings
+
+The book has 7,364 parsed occurrences across 937 series. The
+original comparison is unchanged. The frozen curation keys are
+5,615 exact, 60 partial, 11 different, and 791 without parsed
+same-series readings. The one frozen 27-19 key is exact, with
+two display-only variants. All five archived 27-20 keys match
+at 15-07; seven of the eight surfaces are flagged as cross-series
+and one as a same-series reading change. In particular, 虫 at
+27-20 now has the printed snake reading `hiwɨyX`, while the insect
+reading `ḍiuwṅ` remains at 15-07. The placement-adjusted queue
+has 710 unadjudicated same-series no-reading flags.

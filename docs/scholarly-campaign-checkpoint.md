@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 939 are in the
-canonical document plan and 366 remain outside it.
-Of the inactive identifiers, 312 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 941 are in the
+canonical document plan and 364 remain outside it.
+Of the inactive identifiers, 310 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 793 same-series no-reading flags, 757 are in unclosed
+Of 791 same-series no-reading flags, 751 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -777,10 +777,10 @@ The three 25-35 耎 flags at 10-31 需 are accounted for
 in the closed 25-35 review.
 All eight 25-13 奐 flags match the present 23-12 placement.
 This does not settle the division of the two K. 167 groups.
-Four 26-32 屖 flags retain their readings at 26-16, and
-five 27-20 虫 flags match 15-07. The latter are for the
-蟲 family and do not account for the printed snake word.
-That leaves 711 unclosed-series no-reading flags outside these
+Four 26-32 屖 flags retain their readings at 26-16.
+The five archived insect keys assigned to 27-20 are accounted for
+in the closed snake review below, not in this placement-only subtotal.
+That leaves 710 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -955,11 +955,26 @@ all 12 archived surfaces differ only in display. The sense
 of the oracle-bone witness and the historical choice
 between *-am and *-em remain open.
 
-Review the 27-19/27-20 snake pair separately: Karlgren 1009a
-at 27-20 is not the 蟲 series that the generated archive assigned
-to that identifier.
+**27-19 虺 and 27-20 虫 — bounded reviews complete.** Keep the
+snake reading `hiwɨyX` of both spellings and the separate rain
+graph 𩄁 for thunder. The *Guangyun* attests 虺尵 at both
+呼懷切 and 呼恢切; the pig-rooting and striking words in the
+latter group are not thereby members of the snake family.
+Schuessler's provisional abstraction for the snake does not
+reconstruct the thunder or exhaustion words. Comparison with
+Baxter–Sagart and the disagreement over 兀 in the *Shuowen*
+leave the early phonological and graphic relationships open.
+The one frozen 27-19 key is exact; its two historical surfaces
+differ only in display. All five archived 27-20 keys and all
+eight historical surfaces are for the 蟲 family at 15-07.
+The new snake heading makes archived insect 虫 a literal
+reading-set difference at 27-20, not an omitted reading.
 
 ## Deferred expansion beyond the reviewed series
+
+- **27-19 later variants:** Collate 𤳳 separately as a personal-name
+  graph with a history of graphic confusion; do not identify it with
+  the rain spelling 𩄁 merely because both have been linked to 虺.
 
 - **36-21 later witnesses:** Collate the additional Jiyun
   readings of 䑎, the fine or pointed vocabulary at 思廉切

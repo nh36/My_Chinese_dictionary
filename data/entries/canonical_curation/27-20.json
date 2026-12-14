@@ -1,0 +1,73 @@
+{
+  "id": "27-20",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "27-20",
+    "rhyme_section": 27,
+    "series_number": 20,
+    "k_tokens": [
+      "1009"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 314
+  },
+  "resolved_series_root": {
+    "character": "虫",
+    "root": "hmy",
+    "display_root": "hmy",
+    "source": "editorial transliteration of Schuessler's tentative snake-word comparison",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "虫",
+      "transliteration_latex": "{\\large{hmy}},",
+      "render_latex": "虫\n{\\large{hmy}},\n\\textit{hiwɨyX};",
+      "mc_resolution": {
+        "display_forms": [
+          "hiwɨyX"
+        ],
+        "authoritative_source": "廣韻; compare Mand2MC"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hiwɨyX",
+          "english": "a general name for scaly or shelled creatures; an early spelling of the snake word",
+          "fanqie": "許偉切",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 1319",
+              "url": "https://ytenx.org/kyonh/sieux/1319/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "parent_character": null,
+        "source": "Received graphic layout"
+      }
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The Guangyun places this use of 虫 at 許偉切 with 虺 (\\gsclink{27-19}). The early single snake graph and the graph with added 兀 write the snake word, but the received spelling 虫 also writes the distinct insect word `ḍiuwṅ' with 蟲 at \\gsclink{15-07}. Karlgren's K. 1009 groups the forms; Schuessler identifies the snake word independently here. The Tibeto-Burman parallels support comparison of the snake word; they do not establish an etymology for the insect word.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "27-19 and 27-20, p. 289"
+      },
+      {
+        "work": "漢語多功能字庫",
+        "location": "虺",
+        "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%99%BA"
+      }
+    ]
+  }
+}
