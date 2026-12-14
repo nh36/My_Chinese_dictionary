@@ -954,3 +954,12 @@ parsed same-series readings. 骨, 鶻 and 猾 match exactly.
 Six historical surfaces differ only in display and four expand.
 The placement and head-graph dispositions leave 561 unadjudicated
 same-series no-reading flags.
+
+### 31-05 胃: keep departing and checked wind readings distinct
+
+The book has 7,859 parsed occurrences across 965 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,726 exact, 100 partial, 13 different, and 638 without
+parsed same-series readings. All five 胃 keys match exactly;
+six historical surfaces differ only in display. The placement
+and head-graph dispositions leave 556 unadjudicated flags.

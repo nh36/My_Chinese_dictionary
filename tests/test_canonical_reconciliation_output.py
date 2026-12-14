@@ -613,6 +613,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         tooth = tooth_family.split('\n𩪲\n', 1)[1]
         self.assertIn(r"\textit{ḫeat} ‘a gnawing sound’", tooth)
 
+    def test_wei_stomach_distinguishes_the_two_wind_readings(self):
+        body, commentary = self.entry('31-05').split(r'\par ', 1)
+        wind = body.split('\n䬑\n', 1)[1].split('\n𢯮\n', 1)[0]
+        self.assertIn(r"\textit{hiwɨyH} ‘a strong wind’", wind)
+        self.assertIn(r"\textit{ḫiut} ‘the sound of wind’", wind)
+        sigh = body.split('\n喟\n', 1)[1].split('\n㥜\n', 1)[0]
+        self.assertIn(r'\textit{khweayH}', sigh)
+        self.assertIn(r'\textit{khwiyH}', sigh)
+        self.assertNotIn('嘳', body)
+        self.assertIn('嘳 also writes the sigh word', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
