@@ -722,13 +722,22 @@ immediate phonetics, and public witnesses support the new readings.
 The early axe-handle comparison and the placement of 𠳌 remain
 open questions, not missing reviews.
 
-**18-04 加 — next bounded inventory.** There are seven original
-graph expressions, seven historical presentations, and no frozen
-proposal key. The public direct screen has 20 加 expressions
-and 24 exact attestations; the 枷, 哿 and 賀 branches add
-four initial comparisons. Evaluate the received 架 derivatives
-and the two inherited 哿 placements without changing the prior
-root analysis on graphic similarity alone.
+**18-04 加 — bounded review complete.** Seven original graphs
+and seven archived presentations; no frozen proposal key. The
+entry has 26 distinct graphs and 31 distinct graph–reading pairs.
+The 20 direct 加 expressions are accounted for; 𨔣, 𥰮, 㵑,
+𧝂 and 𢉤 remain under 枷, 哿, 賀 or 架 rather than being
+flattened into direct compounds. 枷 has two penal-restraint
+readings and a distinct departing rack reading; 茄 distinguishes
+eggplant from a lotus stalk, and 伽 and 迦 preserve their separate
+transcription witnesses. 𧝂 cross-refers to 袔 for the same
+sleeve term. Keep the two inherited 哿 displays under 18-04
+and the 加 branch in 18-18 rather than duplicating it under 可.
+瘸 is not a direct 加 compound. The received 《說文》 analyzes
+加 as 力 and 口 and glosses it in terms of verbal exaggeration
+(compare the 大徐 and 段注 texts, 異體字字典 A00380). That
+explains the received analysis without settling the earliest graphic
+function of the elements or the exact relation to early 嘉.
 
 **Remaining frozen comparison.** Joining the deduplicated queue
 to the campaign ledger leaves 42 original display cases in

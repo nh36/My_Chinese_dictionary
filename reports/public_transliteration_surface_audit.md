@@ -8,20 +8,20 @@
 
 ## After commit `060d8c43`
 
-- Generated at (UTC): `2026-12-14T20:01:29.708677+00:00`
-- Source commit at audit time: `d9fbe43ae`
+- Generated at (UTC): `2026-12-14T20:05:27.304795+00:00`
+- Source commit at audit time: `50e2a154b`
 - Canonical book TeX: `build/book.tex`
-- Canonical book TeX line count: `29698`
-- Canonical book TeX SHA-256: `bb423ee640cf43906ab278fd18e2c72f4de90e148b8e2c092c63a7a6ca2952b7`
+- Canonical book TeX line count: `29769`
+- Canonical book TeX SHA-256: `61c5a499c70df22000f21535f25af81eaa487e0c084143605e296630423998fa`
 
 | Context category | Count | Raw `ŋ` count | Subscript count |
 | --- | ---: | ---: | ---: |
 | headword root | 878 | 0 | 424 |
 | subentry-headword root | 390 | 0 | 312 |
-| ordinary member transliteration | 5923 | 0 | 280 |
-| MC display | 8961 | 0 | 0 |
+| ordinary member transliteration | 5942 | 0 | 280 |
+| MC display | 8984 | 0 | 0 |
 | source quotation / note | 28 | 0 | 7 |
-| diagnostic/source field | 12824 | 0 | 6 |
+| diagnostic/source field | 12825 | 0 | 6 |
 
 - Remaining raw engma in public roots/transliterations (headword/subentry/member): `0`
 - Remaining ordinary-member numeric subscripts: `279`

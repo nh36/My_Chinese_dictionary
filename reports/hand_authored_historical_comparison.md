@@ -366,3 +366,12 @@ and 饇 `ed`. In 10-11 they are 寓 `tect`, 嵎 `mon`, 愚 `cor`,
 隅 `tum`, 腢 `carn`, 髃 `oss`, 齵 `dent`, 喁 `or`, 偶 `hom`,
 耦 `aratr` and 顒 `fac`. Their flag remains in the literal
 benchmark, but none is a lost original reading.
+
+### After the bounded 加 review
+
+The book has 7,101 parsed occurrences in 923 series. Of the 912
+original occurrences, 735 match exactly, 117 differ only in display
+and 60 have revised reading sets. Six of the seven original 加
+graphs receive glosses only; 枷 adds the independently attested
+求迦切 reading alongside its inherited forms. There are seven
+historical presentations of 18-04 and no frozen proposal for it.

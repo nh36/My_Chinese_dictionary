@@ -135,6 +135,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         shoreline = qi.split('\n碕\n', 1)[1].split('\n躸\n', 1)[0]
         self.assertEqual(re.findall(r'\\textit\{([^}]+)}', shoreline), ['gie', 'khie', 'giɨy', 'khieX'])
 
+    def test_jia_distinguishes_the_rack_cangue_and_sleeve_spellings(self):
+        body = self.entry('18-04').split(r'\par ', 1)[0]
+        cangue = body.split('\n枷\t', 1)[1].split('\n珈\t', 1)[0]
+        self.assertIn(r'\textit{kae} ‘a cangue;', cangue)
+        self.assertIn(r'\textit{gia} ‘a cangue or penal restraint’', cangue)
+        self.assertIn(r'\textit{kaeH} ‘a rack (a spelling of 架)’', cangue)
+        sleeve = body.split(r'\item {\Large{賀}}', 1)[1]
+        self.assertIn('\n𧝂\n', sleeve)
+        self.assertIn(r'\textit{ḫaH} ‘the sleeve at the armpit, also written 袔’', sleeve)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)
