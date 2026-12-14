@@ -1257,6 +1257,10 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         ))))
         self.assertIn('吉器切', commentary)
         self.assertIn('古器切', commentary)
+        self.assertIn('level 渠追切 and rising 求癸切', commentary)
+        self.assertIn('Lin Yiguang', commentary)
+        self.assertNotIn('\n瞡\n', body)
+        self.assertNotIn('\n𢜽\n', body)
 
     def test_standalone_curated_preview_uses_effective_reading(self):
         with tempfile.TemporaryDirectory() as name:

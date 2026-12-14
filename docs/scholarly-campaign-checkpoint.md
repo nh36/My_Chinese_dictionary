@@ -449,8 +449,8 @@ decisions separately as their inventories are verified.
   Commentary distinguishes later variants, the early phonetic compound
   in 郭店《性自命出》, the received analysis by 稚, and the proposed 禾
   phonetic. The abstract value and broader placement are provisional.
-  Verify the published analysis of the upper component of 季 by 鄔可晶
-  and compare the early forms of 禾, 季 and 穗 before changing the hierarchy.
+  The hierarchy does not assume a historical derivation from 禾, 季
+  or 穗 on visual resemblance alone.
   The comparison with 26-10 in Schuessler concerns the Late Han medial.
   Added 鯚 under 季 with a fish gloss and recorded its later fanqie in
   the commentary. An attested Middle Chinese reading remains unverified.
@@ -636,11 +636,32 @@ spelling 溠. The doubtful 昨誤切 graph and the precise early
 relationship across the graphic family are unresolved scholarly
 dispositions, not grounds for assuming every member has the same etymon.
 
-Continue **29-05 季** and the **01-08/35-01/35-21 去/劫** problem.
+**29-05 季 — bounded review complete.** Schuessler 29-5 (K. 538)
+prints 季 and 悸. There is no original, pilot or frozen historical
+presentation and no frozen proposal key. Reviewed six displayed graphs
+and five supported readings with Karlgren, Mand2MC, Baxter–Sagart,
+Shengfu and the received dictionaries. Guangyun 至 groups contain
+members with other phonetics, such as 瞡, not compounds of 季. 𢜽 has
+separate level and rising Guangyun entries and a departing Jiyun
+reading corresponding to 悸. 𡬄 is read like 悸 in the Shuowen but
+has 水 as phonetic. Kept the later 鯚 without back-projecting its
+rhyme-book reading. The analysis of the upper element in 季 and the
+exact word behind the Guodian/Shanghai Museum correspondence remain
+open. The note distinguishes the received 稚 explanation, Lin
+Yiguang's young-grain reading, and Lung's phonetic 禾 interpretation.
+No claim rests on the unverified additional proposal about the upper
+element.
+
+Continue the **01-08/35-01/35-21 去/劫** problem.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series
+
+- **29-05 early graphic comparisons:** Further direct collation of
+  禾, 季 and 穗 and verification of 鄔可晶's proposal may sharpen the
+  palaeographic discussion. Later aliases such as 𩐖 can be catalogued
+  without adding unattested Middle Chinese readings.
 
 - **01-57 later derivatives:** A fuller cross-index of the later
   variants of 柤/查/楂/槎 and additional spellings from the 集韻 and 類篇
