@@ -428,3 +428,15 @@ different reading sets. 敺 now includes the `quwX` ‘strike’
 reading attested as a spelling of 毆 at 烏后切. The 27 archived
 區 presentations and 24 禺 presentations have been checked;
 neither series contributes a frozen proposal key.
+
+### 25-35 耎 restoration and 10-31 需 placements
+
+The book now has 7,150 parsed occurrences across 924 series.
+The original comparison is unchanged. The frozen keys are now
+5,563 exact, 50 partial, eight different, and 856 without parsed
+readings at the same series. At 25-35 seven keys match exactly
+(㨎, 渜, 煗, 瑌, 耎, 蝡 and 輭), and 偄 preserves `nwanH`
+while adding `ñiwenX`. At 10-31, 瓀 and 蠕 match the archived
+reading sets; 擩 retains the archived `ñiwet` with four additional
+readings. These three flags remain in the literal benchmark
+as cross-series placements, not omissions.

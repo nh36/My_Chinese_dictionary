@@ -161,6 +161,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         fish = ou.split('\n鰅\n', 1)[1].split('\n㷒\n', 1)[0]
         self.assertEqual(re.findall(r'\\textit\{([^}]+)}', fish), ['ṅiəwṅ', 'ṅiu'])
 
+    def test_ruan_and_xu_distinguish_the_two_spellings_and_their_attestations(self):
+        ruan, xu = self.entry('25-35'), self.entry('10-31')
+        self.assertIn('\n㨎\n', ruan)
+        self.assertNotIn('\n擩\n', ruan)
+        self.assertIn('\n瓀\n', xu)
+        ru = xu.split('\n擩\n', 1)[1].split(r'\par ', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', ru), ['ñiwiy', 'ñiuX', 'ñiuH', 'nuwH', 'ñiwet'])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

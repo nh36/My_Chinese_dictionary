@@ -768,24 +768,31 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 864
-same-series no-reading flags, 854
-are in unclosed series. All 25 flags under 04-29 止 have now
+Of 856 same-series no-reading flags, 846 are in unclosed
+series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
 All four 13-74 冒 flags also match the 05-37 destination.
-That leaves 825 unclosed-series flags outside the two adjudicated
-groups, still to be classified rather than counted as missing words.
+The three 25-35 耎 flags at 10-31 需 are likewise accounted for.
+That leaves 814 unclosed-series no-reading flags outside these
+adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
 changes a graph–reading key or parent path.
 
-**Next proposal groups.** Neither 25-35 耎 nor 36-02 敢 is
-active; each has 11 frozen flags. Start with 耎. The received
-耎/需 spellings split between the restored series and the
-existing 10-31 需 rather than duplicating three variants.
-For 36-02, 夏, 厦 and 廈 already match at 01-15; distinguish
-that placement from the missing 敢/嚴 core.
+**25-35 耎 — restored, direct review in progress.** Nine
+graphs in 25-35; 瓀, 蠕 and 擩 are now in the existing 10-31
+需, whose broader membership remains in scope separately.
+All 11 frozen keys and 11 historical surfaces have a disposition:
+seven exact, 偄 gains an independent rising reading, and three
+use the 需 placement with their archived readings retained.
+The Jiyun attests the checked reading of 擩; the Guangyun
+instead gives 㨎 for the checked form, and four other readings
+of 擩. The direct 耎 inventory now needs its finished review.
+
+**36-02 敢 — next restoration.** 夏, 厦 and 廈 already
+match at 01-15. Distinguish that placement from the missing
+敢/嚴 core and separate the fanqie witnesses for 闞 and 𠪚.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 
