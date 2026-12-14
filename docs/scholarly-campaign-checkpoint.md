@@ -239,6 +239,14 @@ decisions separately as their inventories are verified.
   reading and the separate 女加切 for 訤. Added 𣏠, 𩾾 and 𩎔 directly
   under 爻. The commentary links the 鳥 variants to 16-06 and pairs the
   韋 forms 𩎔 and 𩎦 under their respective phonetics.
+  Added 笅, 䋂, 䒝 and 𡥈 directly under 爻, and 𦺔 below 殽.
+  The 廣韻 attests the small pipe instrument and the color sense;
+  the 集韻 pairs the two grass spellings without collapsing their
+  different graphic structures. Recorded both rhyme categories of 𡥈
+  and the spelling 𡥉 in the 四庫 transcription without assuming graphic
+  identity. Glossed 𢼂 and 𤕝 individually as old spellings of 教.
+  The departing-tone 集韻 reading of 䡈 matches 較 in its ‘straight’
+  and ‘unequal’ senses, not the checked-tone carriage fitting.
 - **16-06 交 and 17-15 駁.** Restored 古孝切 for 較 from the 澤存堂本
   and glossed both readings. Restored the level and departing readings of
   鉸, with a scissors gloss shared with the rising reading and the additional

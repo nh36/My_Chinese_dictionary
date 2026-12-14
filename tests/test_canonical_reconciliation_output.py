@@ -404,7 +404,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         graph = entry[start:end]
         self.assertIn('\\textit{kaewH} ‘teach; instruct’', graph)
         self.assertIn('\\textit{kaew} ‘imitate’', graph)
-        self.assertNotIn('‘imitate’', entry[end:entry.index('Early forms of 教')])
+        self.assertNotIn('‘imitate’', entry[end:entry.index('\n訤\n', end)])
         source = json.loads((ROOT / 'data/entries/canonical_curation/16-07.json').read_text(encoding='utf-8'))
         decision = next(d for d in source['canonical_reading_decisions']
                         if d['id'] == 'guangyun-16-07-jiao-level')
@@ -548,12 +548,25 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\\textit{ḫaew} ‘line of a hexagram’', head)
         self.assertIn('\\textit{ḫaewH} ‘variant of 效’', head)
         parent = entry.index('{肴}')
-        mixed = entry.index('殽\t', parent)
+        mixed = entry.index(r'\item {\Large{殽}}', parent)
         self.assertIn('\\textit{ḫaew} ‘prepared food other than grain; pickled vegetables’',
                       entry[parent:mixed])
-        mixed_entry = entry[mixed:entry.index('\n淆\n', mixed)]
+        mixed_entry = entry[mixed:entry.index('\n𦺔\n', mixed)]
         self.assertIn('\\textit{ḫaew} ‘to mix; to blend; disorder;', mixed_entry)
         self.assertIn('\\textit{ḫaewH} ‘variant of 效’', mixed_entry)
+
+    def test_yao_keeps_the_two_grass_spellings_at_distinct_levels(self):
+        entry = self.entry('16-07')
+        direct, nested = entry.split(r'\item {\Large{肴}}', 1)
+        _, mixed = nested.split(r'\item {\Large{殽}}', 1)
+        self.assertIn(r"\textit{ḫaew} ‘variant of 𦺔, a yellow grass", direct.split('\n䒝\n', 1)[1])
+        self.assertIn(r"\textit{ḫaew} ‘the root of a kind of grass’;", mixed.split('\n𦺔\n', 1)[1])
+        teaching = direct.split('\n𡥈\n', 1)[1].splitlines()
+        self.assertIn(r'\textsuperscript{·fili}', teaching[0])
+        self.assertEqual(teaching[1:3], [
+            r"\textit{kaew} ‘to imitate’;",
+            r"\textit{kaewH} ‘to imitate’;",
+        ])
 
     def test_yao_distinguishes_direct_members_from_the_肴_subgroup(self):
         entry = self.entry('16-07')
@@ -706,6 +719,8 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         carriage = entry.index('䡈\t')
         graph = entry[carriage:entry.index(';', carriage)]
         self.assertIn('\\textit{kaewk} ‘curved fitting on a carriage side rail’', graph)
+        fitting = entry[carriage:entry.index('\n訤\n', carriage)]
+        self.assertIn(r"\textit{kaewH} ‘straight; unequal, also written 較’;", fitting)
 
     def test_jiao_jiyun_readings_stay_with_their_graphs(self):
         entry = self.entry('16-06')

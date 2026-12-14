@@ -1294,7 +1294,23 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "爻"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "id": "16-07-𢼂-kaewH",
+          "status": "approved",
+          "reading": "kaewH",
+          "english": "old spelling of 教",
+          "source_gloss_chinese": "古文",
+          "fanqie": "古孝切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 效韻, 敎小韻, 葉四十二",
+            "url": "https://ytenx.org/kyonh/sieux/2791/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
     },
     {
       "character": "𤕝",
@@ -1368,7 +1384,22 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "爻"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "id": "16-07-𤕝-kaewH",
+          "status": "approved",
+          "reading": "kaewH",
+          "english": "old spelling of 教",
+          "source_gloss_chinese": "古文敎",
+          "fanqie": "古孝切",
+          "source": {
+            "work": "說文解字",
+            "location": "卷三, 攴部, 敎, 古文 𤕝",
+            "witness": "大徐本"
+          }
+        }
+      ]
     },
     {
       "character": "教",
@@ -1665,7 +1696,26 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "爻"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "approved_added_readings": [
+        "kaewH"
+      ],
+      "reading_glosses": [
+        {
+          "id": "16-07-䡈-kaewH",
+          "status": "approved",
+          "reading": "kaewH",
+          "english": "straight; unequal, also written 較",
+          "source_gloss_chinese": "直也一曰不等或从爻",
+          "fanqie": "居效切",
+          "source": {
+            "work": "集韻",
+            "location": "卷八, 去聲, 效韻, 居效切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六",
+            "witness": "四庫全書本 transcription"
+          }
+        }
+      ]
     },
     {
       "character": "訤",
@@ -1974,6 +2024,338 @@
           }
         ]
       }
+    },
+    {
+      "character": "笅",
+      "in_tex": false,
+      "render_latex": "笅\n{\\large{\\textsuperscript{bamb·}k\\textoverset{a}{a}w}},\n\\textit{ḫaew};",
+      "editorial_decision": {
+        "id": "gsc-16-07-笅",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Guangyun glosses a small sixteen-pipe instrument; Jiyun records it as a spelling of 筊.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 肴小韻, 葉十四",
+            "url": "https://ytenx.org/kyonh/sieux/687/",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Retain the inherited 爻 and 肴 analysis for their received graphic branches.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "bamb",
+        "position": "prefix-dot",
+        "semantic_component": "竹",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "爻",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "爻"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{bamb·}k\\textoverset{a}{a}w}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫaew"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-07-笅-ḫaew",
+          "status": "approved",
+          "reading": "ḫaew",
+          "english": "a small panpipe with sixteen pipes",
+          "source_gloss_chinese": "小簫一十六管",
+          "fanqie": "胡茅切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 肴小韻, 葉十四",
+            "url": "https://ytenx.org/kyonh/sieux/687/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "䋂",
+      "in_tex": false,
+      "render_latex": "䋂\n{\\large{\\textsuperscript{ser·}k\\textoverset{a}{a}w}},\n\\textit{ḫaew};",
+      "editorial_decision": {
+        "id": "gsc-16-07-䋂",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Jiyun explicitly distinguishes the spelling with 爻 from 絞.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 肴小韻, 葉十四",
+            "url": "https://ytenx.org/kyonh/sieux/687/",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "集韻",
+            "location": "卷三, 平聲, 爻韻, 何交切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五",
+            "witness": "四庫全書本 transcription"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Retain the inherited 爻 and 肴 analysis for their received graphic branches.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "ser",
+        "position": "prefix-dot",
+        "semantic_component": "糸",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "爻",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "爻"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{ser·}k\\textoverset{a}{a}w}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫaew"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-07-䋂-ḫaew",
+          "status": "approved",
+          "reading": "ḫaew",
+          "english": "yellow",
+          "source_gloss_chinese": "黃色",
+          "fanqie": "胡茅切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 肴小韻, 葉十四",
+            "url": "https://ytenx.org/kyonh/sieux/687/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𦺔",
+      "in_tex": false,
+      "render_latex": "𦺔\n{\\large{\\textsuperscript{herb·}k\\textoverset{a}{a}w}},\n\\textit{ḫaew};",
+      "editorial_decision": {
+        "id": "gsc-16-07-𦺔",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The received graph has 艸 above 殽. Jiyun records the variant with simple 爻, 䒝.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 肴小韻, 葉十四",
+            "url": "https://ytenx.org/kyonh/sieux/687/",
+            "witness": "澤存堂本"
+          },
+          {
+            "work": "集韻",
+            "location": "卷三, 平聲, 爻韻, 何交切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五",
+            "witness": "四庫全書本 transcription"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Retain the inherited 爻 and 肴 analysis for their received graphic branches.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "herb",
+        "position": "prefix-dot",
+        "semantic_component": "艸",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "殽",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "殽"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{herb·}k\\textoverset{a}{a}w}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḫaew"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-07-𦺔-ḫaew",
+          "status": "approved",
+          "reading": "ḫaew",
+          "english": "the root of a kind of grass",
+          "source_gloss_chinese": "茅根",
+          "fanqie": "胡茅切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 肴韻, 肴小韻, 葉十四",
+            "url": "https://ytenx.org/kyonh/sieux/687/",
+            "witness": "澤存堂本"
+          }
+        }
+      ]
+    },
+    {
+      "character": "䒝",
+      "in_tex": false,
+      "render_latex": "䒝\n{\\large{\\textsuperscript{herb·}k\\textoverset{a}{a}w}},\n\\textit{ḫaew};",
+      "editorial_decision": {
+        "id": "gsc-16-07-䒝",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The Jiyun lists the graph as a variant of 𦺔 with 爻 rather than the whole graph 殽.",
+        "sources": [
+          {
+            "work": "集韻",
+            "location": "卷三, 平聲, 爻韻, 何交切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五",
+            "witness": "四庫全書本 transcription"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Retain the inherited 爻 and 肴 analysis for their received graphic branches.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "herb",
+        "position": "prefix-dot",
+        "semantic_component": "艸",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "爻",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "爻"
+      },
+      "transliteration_latex": "{\\large{\\textsuperscript{herb·}k\\textoverset{a}{a}w}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "集韻",
+        "display_forms": [
+          "ḫaew"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-07-䒝-ḫaew",
+          "status": "approved",
+          "reading": "ḫaew",
+          "english": "variant of 𦺔, a yellow grass whose root relieves thirst",
+          "source_gloss_chinese": "黄茅也根可治渴或作䒝",
+          "fanqie": "何交切",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 平聲, 爻韻, 何交切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五",
+            "witness": "四庫全書本 transcription"
+          }
+        }
+      ]
+    },
+    {
+      "character": "𡥈",
+      "in_tex": false,
+      "render_latex": "𡥈\n{\\large{k\\textoverset{a}{a}w\\textsuperscript{·fili}}},\n\\textit{kaew};\n\\textit{kaewH};",
+      "editorial_decision": {
+        "id": "gsc-16-07-𡥈",
+        "status": "independently-verified-and-incorporated",
+        "justification": "The level-tone Jiyun gloss quotes the Shuowen. The Guangyun attests the departing category and refers to the level reading with 又音交.",
+        "sources": [
+          {
+            "work": "集韻",
+            "location": "卷三, 平聲, 爻韻, 居肴切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五",
+            "witness": "四庫全書本 transcription"
+          },
+          {
+            "work": "康熙字典",
+            "location": "寅集上, 子部, 𡥈 (citing 廣韻 古孝切)",
+            "url": "https://kangxizidian.com/kxhans/%F0%A1%A5%88"
+          },
+          {
+            "work": "廣韻",
+            "location": "卷四, 去聲, 效韻, 敎小韻, 葉四十二",
+            "url": "https://ytenx.org/kyonh/sieux/2791/",
+            "witness": "澤存堂本"
+          }
+        ],
+        "canonical_integration": "incorporated",
+        "existing_analysis": "Retain the inherited 爻 and 肴 analysis for their received graphic branches.",
+        "contradictory_evidence": []
+      },
+      "semantic_assignment": {
+        "abbreviation": "fili",
+        "position": "suffix-dot",
+        "semantic_component": "子",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "爻",
+        "parent_kind": "candidate",
+        "source": "received graphic composition",
+        "phonetic_hint": "爻"
+      },
+      "transliteration_latex": "{\\large{k\\textoverset{a}{a}w\\textsuperscript{·fili}}},",
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "集韻",
+        "display_forms": [
+          "kaew",
+          "kaewH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "16-07-𡥈-kaew",
+          "status": "approved",
+          "reading": "kaew",
+          "english": "to imitate",
+          "source_gloss_chinese": "説文倣也謂放效也",
+          "fanqie": "居肴切",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 平聲, 爻韻, 居肴切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五",
+            "witness": "四庫全書本 transcription"
+          }
+        },
+        {
+          "id": "16-07-𡥈-kaewH",
+          "status": "approved",
+          "reading": "kaewH",
+          "english": "to imitate",
+          "source_gloss_chinese": "義同",
+          "fanqie": "古孝切",
+          "source": {
+            "work": "康熙字典",
+            "location": "寅集上, 子部, 𡥈 (citing 廣韻 古孝切)",
+            "url": "https://kangxizidian.com/kxhans/%F0%A1%A5%88"
+          }
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2894,7 +3276,7 @@
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "Early forms of 教 contain 爻 and 攴, sometimes with 子. Following 李孝定, \\textcite[203--204]{Jin2005ChineseCharacters} identifies 爻 as the phonetic on the evidence of those forms. The \\textit{Guangyun} glosses level-tone 敎 ‘imitate’ and connects departing-tone 敎 ‘teach’ to imitation. It records 𢼂 as an old form of 敎 under 古孝切. The \\textit{Shuowen} records the corresponding old form as 𤕝. The \\textit{Shuowen} analyses 肴 with 爻 as phonetic and 殽 with 肴 as phonetic. The received forms 淆, 餚, 崤, 郩 and 㮁 likewise contain 肴. The \\textit{Shuowen} also identifies 肴 as the phonetic in 倄. For the rising-tone reading of 倄, \\textcite[359]{Long1965ExceptionalFanqie} compares the Tang spelling 羽罪反 and the \\textit{Guangyun} 于罪切 with the \\textit{Jiyun} 戶賄切 and the level-tone 胡茅切. He interprets 于 and 羽 in these fanqie as exceptional spellings of the voiced velar fricative in the first-division 賄 rhyme. The \\textit{Jiyun} places the level-tone 倄 in two small rhymes under 何交切 and 于包切, both transcribed ḫaew. The \\textit{Jiyun} records 㤊 with 爻 as a variant of 恔 (16-06), which the \\textit{Shuowen} analyses with 交 as phonetic. The \\textit{Jiyun} groups 誵 with 訤 under 何交切 and gives 訤 separately as a variant of 詉 under 女加切. It identifies 𩎔 ‘bag’ as the spelling with 爻 of 𩎦 (16-06). It pairs 𩾾 with 鵁 under 虛交切 and with 𪁉 under 居肴切. The \\textit{Guangyun} treats 餚 as a variant of 肴. The \\textit{Jiyun} records 殽 as another spelling of the mountain name 崤. Under 後教切 it groups both 爻 and 殽 with 效 (16-06), distinct from the level-tone readings for a hexagram line and for mixing. Both level-tone readings of 崤 refer to the mountain in Hongnong, although the \\textit{Guangyun} places them in different rhymes (肴 and 豪). The same dictionary lists 䡈 and 較 (16-06) together under 古岳切. Duan Yucai interprets 䡈 as a curved hook on the side of a carriage, emending the transmitted 銅 to 鉤 on the evidence of Li Shan’s quotations. Xu Xuan and his colleagues questioned the \\textit{Shuowen}’s identification of 爻 as phonetic in 駁 (17-15). Wang Jingsong (2024, abstract) distinguishes the early velar or laryngeal forms from a separate labial graph for mottling, which also served as a phonetic in Chu writing.",
+    "text": "Early forms of 教 contain 爻 and 攴, sometimes with 子. Following 李孝定, \\textcite[203--204]{Jin2005ChineseCharacters} identifies 爻 as the phonetic on the evidence of those forms. The \\textit{Guangyun} glosses level-tone 敎 ‘imitate’ and connects departing-tone 敎 ‘teach’ to imitation. It records 𢼂 as an old form of 敎 under 古孝切. The \\textit{Shuowen} records the corresponding old form as 𤕝. The \\textit{Shuowen} analyses 肴 with 爻 as phonetic and 殽 with 肴 as phonetic. The received forms 淆, 餚, 崤, 郩 and 㮁 likewise contain 肴. The \\textit{Shuowen} also identifies 肴 as the phonetic in 倄. For the rising-tone reading of 倄, \\textcite[359]{Long1965ExceptionalFanqie} compares the Tang spelling 羽罪反 and the \\textit{Guangyun} 于罪切 with the \\textit{Jiyun} 戶賄切 and the level-tone 胡茅切. He interprets 于 and 羽 in these fanqie as exceptional spellings of the voiced velar fricative in the first-division 賄 rhyme. The \\textit{Jiyun} places the level-tone 倄 in two small rhymes under 何交切 and 于包切, both transcribed ḫaew. The \\textit{Jiyun} records 㤊 with 爻 as a variant of 恔 (16-06), which the \\textit{Shuowen} analyses with 交 as phonetic. The \\textit{Jiyun} groups 誵 with 訤 under 何交切 and gives 訤 separately as a variant of 詉 under 女加切. It identifies 𩎔 ‘bag’ as the spelling with 爻 of 𩎦 (16-06). It pairs 𩾾 with 鵁 under 虛交切 and with 𪁉 under 居肴切. The \\textit{Guangyun} treats 餚 as a variant of 肴. The \\textit{Jiyun} records 殽 as another spelling of the mountain name 崤. Under 後教切 it groups both 爻 and 殽 with 效 (16-06), distinct from the level-tone readings for a hexagram line and for mixing. Both level-tone readings of 崤 refer to the mountain in Hongnong, although the \\textit{Guangyun} places them in different rhymes (肴 and 豪). The same dictionary lists 䡈 and 較 (16-06) together under 古岳切. Duan Yucai interprets 䡈 as a curved hook on the side of a carriage, emending the transmitted 銅 to 鉤 on the evidence of Li Shan’s quotations. Xu Xuan and his colleagues questioned the \\textit{Shuowen}’s identification of 爻 as phonetic in 駁 (17-15). Wang Jingsong (2024, abstract) distinguishes the early velar or laryngeal forms from a separate labial graph for mottling, which also served as a phonetic in Chu writing. \\par The \\textit{Guangyun} also gives 𡥈 at 古孝切 and refers to a reading like 交. At 居肴切 the \\textit{Jiyun} quotes the \\textit{Shuowen} ‘to imitate’ for the spelling with 爻 above 子. The 四庫 \\textit{Jiyun} transcription at 居效切 instead writes 𡥉 with the gloss ‘imitate’; the \\textit{Kangxi zidian} assigns that gloss to both readings of 𡥈. At 居效切, the \\textit{Jiyun} pairs 䡈 and 較 for senses ‘straight’ and ‘unequal’, distinct from the carriage fitting at 古岳切. It also pairs 𦺔 with 䒝, distinguishing the forms with 殽 and simple 爻 beneath 艸.",
     "sources": [
       {
         "citation": "金真姬. 2005. 常用漢字二百字探源. 國立臺灣師範大學碩士論文, 203–204, §149 教.",
@@ -2963,6 +3345,36 @@
       {
         "citation": "集韻 平聲 爻韻, 爻小韻 (何交切) and 猇小韻 (于包切)",
         "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷二, 下平聲, 肴韻, 肴小韻, 葉十四",
+        "url": "https://ytenx.org/kyonh/sieux/687/",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷四, 去聲, 效韻, 敎小韻, 葉四十二",
+        "url": "https://ytenx.org/kyonh/sieux/2791/",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "集韻",
+        "location": "卷三, 平聲, 爻韻, 何交切",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五",
+        "witness": "四庫全書本 transcription"
+      },
+      {
+        "work": "集韻",
+        "location": "卷三, 平聲, 爻韻, 居肴切",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五",
+        "witness": "四庫全書本 transcription"
+      },
+      {
+        "work": "集韻",
+        "location": "卷八, 去聲, 效韻, 居效切",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六",
+        "witness": "四庫全書本 transcription"
       }
     ],
     "editorial_basis": "The commentary distinguishes received graphic containment, analyses in the Shuowen, a Qing textual emendation and a modern argument about early graphic origins. Series numbering follows the existing dictionary."
