@@ -354,3 +354,15 @@ prints `ciX`. Keep the 25 flags in the literal same-series benchmark
 but classify them as cross-reference placements, not omissions.
 This does not decide the separate historical question of whether
 止 was added as a phonetic to 齒.
+
+### 10-10 區 and 10-11 禺 original display dispositions
+
+The 23 original flags in these two series reflect replacement of
+`xxx` with an approved component label, in the same position. The
+parsed reading sets and parent paths are unchanged. In 10-10 they
+are 驅 `equ`, 敺 `fer`, 軀 `corp`, 摳 `man`, 嘔 `or`,
+毆 `hast`, 漚 `aq`, 甌 `teg`, 謳 `dic`, 傴 `hom`, 嫗 `fem`
+and 饇 `ed`. In 10-11 they are 寓 `tect`, 嵎 `mon`, 愚 `cor`,
+隅 `tum`, 腢 `carn`, 髃 `oss`, 齵 `dent`, 喁 `or`, 偶 `hom`,
+耦 `aratr` and 顒 `fac`. Their flag remains in the literal
+benchmark, but none is a lost original reading.
