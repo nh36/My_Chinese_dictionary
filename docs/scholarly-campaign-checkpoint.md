@@ -558,11 +558,23 @@ separate readings for shuttle, oak and drain trough; the stacked oak
 Schuessler's objection to the historical elephant analysis of 豫 while
 retaining the inherited notation; the early interpretation is unresolved.
 
-Continue the remaining active reviews, beginning with **18-09 也/它**.
-The split-item parser repair now recognizes 訑's three printed readings
-under 也 and the descendants of 佗. The `tha` typography after 地 is
-an attribution problem, not an extra reading of 地. Regenerate the
-retrospective queue from the fixed corpus in
+**18-09 也/它 — first bounded pass published; series still open.**
+The split-item parser repair recovers 訑's three printed readings
+under 也 and the descendants of 佗. Restored the graph 他 for the `tha`
+previously printed after 地, and reconciled the received readings of
+佗, 拕, 沱, and 蛇/虵 without conflating the two snake spellings.
+Added 駝/駞, 鮀, 酡 and 袉. The received dictionaries' evidence for
+interchange of 也 and 它 in some spellings does not settle their
+early graphic origins. Compared the 35 historical presentations: the
+literal 𨠑 is represented by the inherited image with three readings,
+the head-only 它 display does not omit its printed reading, and the sole
+archive key 舵 still matches. Other differences are the reattribution to
+他, added readings or glosses. The direct-graphic 廣韻 collation for
+它, 也, 㐌 and 施 yielded 65 candidate graphs and 96 distinct
+graph/rhyme-group attestations; this is a finite review queue, not a
+claim that every IDS match constitutes membership. Continue the
+remaining 它 graphs, then the 也 and 㐌/施 branches before closing the
+series. The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series

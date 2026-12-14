@@ -62,6 +62,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{śie} ‘clear liquid of gruel’", readings)
         self.assertIn(r"\textit{da} ‘become flushed from drinking’", readings)
 
+    def test_ta_assigns_the_level_reading_to_ta_not_di(self):
+        body = self.entry('18-09')
+        di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
+        self.assertIn(r'\textit{diyH}', di)
+        self.assertNotIn(r'\textit{tha}', di)
+        self.assertIn(r"\textit{tha} ‘other, a common spelling of 佗’", ta.split('\n髢', 1)[0])
+
+    def test_ta_distinguishes_the_reading_sets_of_the_two_snake_spellings(self):
+        body = self.entry('18-09')
+        she = body.split('\n蛇\t', 1)[1].split('\n鉈', 1)[0]
+        variant = body.split('\n虵\n', 1)[1].split('\n駝', 1)[0]
+        self.assertIn(r"\textit{tha} ‘a snake, also written 它’", she)
+        self.assertIn(r"\textit{yaeX} ‘in the compound surname 虵咥’", variant)
+        self.assertNotIn(r'\textit{tha}', variant)
+
     def test_sha_readings_and_nested_suo(self):
         body = self.entry('18-15')
         inherited, additions = body.split('% Proposed additions', 1)

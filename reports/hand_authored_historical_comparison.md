@@ -203,3 +203,14 @@ archive classes are unchanged. The one frozen 01-43 proposal key, 𨑦,
 has no recorded archive reading and duplicates the inherited walking
 graph image; its absence as a literal graph is deliberate, not a
 missing canonical reading.
+
+### After the first 也/它 pass
+
+The book has 6,884 parsed occurrences in 922 series. Of the 912
+original occurrences, 820 match exactly, 62 are display-only
+differences, and 30 have changed reading sets. The 18-09 changes are
+two new glossed displays, attested additions to the readings of 佗,
+拕, 沱, 蛇 and 鉈, and the reattribution of `tha` from the occurrence
+headed 地 to 他. The archive comparison classes are unchanged:
+舵 still matches and the literal 𨠑 remains an image-representation
+difference, not an omitted reading.
