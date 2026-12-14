@@ -540,11 +540,37 @@ separate. The received 說文 gloss of 䐝 is problematic: the commentary
 records Duan's emendation from the 玉篇 and 廣韻 without presenting it
 as the transmitted text. The 䈗 and 葰 placements under 俊 are unchanged.
 
-Continue the remaining active reviews, beginning with **01-43 予**
-and **18-09 也/它**. Regenerate the retrospective queue using the
-fixed corpus in `reports/hand_authored_historical_comparison.md`.
+**01-43 予 — bounded review complete.** Compared the original,
+pilot and current materials with Schuessler 1-43 (K. 83), Karlgren,
+Mand2MC, Baxter–Sagart, Shengfu and the received dictionaries. Reviewed
+22 historical presentations and the one frozen proposal key against
+25 displayed graphs. The inherited image named `U+24282.png` shows
+𨑦, not the character encoded by the filename; its new gloss identifies
+the walking word also written 徐. Removed the redundant unvocalized
+proposal, not the inherited image or its reading. The separate old 野
+image retains `yiaeX`; the 廣韻 gives 壄〈𡐨〉 as an old spelling. Both
+received readings of 野 mean open country, distinct from 墅 ‘field
+dwelling’. Added the two footwear readings of 𡱣 and restored the
+contrast between 芧 the fibre plant and 芧 the oak or acorn. 杼 has
+separate readings for shuttle, oak and drain trough; the stacked oak
+𣏗 does not inherit the entire inventory of lateral 杼. Displayed 蕷 and
+澦 under 預, and kept received 與 compounds under 01-45. The note records
+Schuessler's objection to the historical elephant analysis of 豫 while
+retaining the inherited notation; the early interpretation is unresolved.
+
+Continue the remaining active reviews, beginning with **18-09 也/它**.
+The split-item parser repair now recognizes 訑's three printed readings
+under 也 and the descendants of 佗. The `tha` typography after 地 is
+an attribution problem, not an extra reading of 地. Regenerate the
+retrospective queue from the fixed corpus in
+`reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series
+
+- **01-43 later orthography:** A wider witness collation can test the
+  additional attributions to stacked 𣏗 and the interchange of stacked
+  and lateral oak spellings. Do not copy readings solely from a
+  dictionary's cross-reference to 杼.
 
 - **K. 469 and K. 466:** Review 舜/䑞 and their graphic family as a
   separate inventory, and give 濬 its own treatment when 34-32 is

@@ -192,3 +192,14 @@ under 也, and the descendants of 佗 are again assigned to its
 branch. The `tha` printed after 地 remains a separate editorial
 problem: the original comments out the graph 他, and the parser
 cannot establish that reading's attribution from the visible text.
+
+### After the bounded 予 review
+
+The book has 6,877 parsed occurrences in 922 series. Of the 912
+original occurrences, 828 have exact displays, 60 differ only in
+display, and 24 have changed reading sets. The four newly changed
+reading sets are 予, 豫, 抒 and 芧; 野 was already in that class. The
+archive classes are unchanged. The one frozen 01-43 proposal key, 𨑦,
+has no recorded archive reading and duplicates the inherited walking
+graph image; its absence as a literal graph is deliberate, not a
+missing canonical reading.

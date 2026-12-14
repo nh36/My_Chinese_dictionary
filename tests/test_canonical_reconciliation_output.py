@@ -291,6 +291,24 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(rf"\textit{{{reading}}} ‘in 硰石", stone)
         self.assertRegex(body, r"\n𣜤\n[^\n]+\n\\textit\{swa\} ‘a weaving shuttle, also written 梭’")
 
+    def test_yu_keeps_the_legacy_image_and_distinguishes_the_oak_and_shuttle(self):
+        body = self.entry('01-43').split(r'\par ', 1)[0]
+        self.assertEqual(body.count('U+24282.png'), 1)
+        self.assertNotIn('\n𨑦\n', body)
+        self.assertRegex(body, r"U\+24282\.png[^\n]*\n[^\n]+\n\\textit\{ziə\} ‘walk unhurriedly")
+        self.assertRegex(body, r"\n杼[^\n]*\n[^\n]+\n\\textit\{ḍiəX\} ‘a weaving shuttle’[^\n]*\n"
+                               r"[^\n]*\n\\textit\{jiəH\} ‘a trough for draining water’[^\n]*\n"
+                               r"[^\n]*\n\\textit\{jiəX\} ‘an oak’")
+        self.assertRegex(body, r"\n芧[^\n]*\n[^\n]+\n\\textit\{ziəX\} ‘an oak; its acorns’[^\n]*\n"
+                               r"\\textit\{ḍiəX\} ‘a plant whose fibres can be made into rope’")
+
+    def test_yu_preserves_the_received_footwear_readings_and_yu_subgroup(self):
+        body = self.entry('01-43').split(r'\par ', 1)[0]
+        self.assertRegex(body, r"\n𡱣\n[^\n]+\n\\textit\{ziəX\} ‘a kind of shoe’;\n"
+                               r"\\textit\{yiəH\} ‘a kind of shoe’")
+        self.assertRegex(body, r"\\item \{\\Large\{預\}\}\n[^\n]*·fac[^\n]*\n[^\n]+\n"
+                               r"蕷\n[^\n]+\n[^\n]+\n澦\n")
+
     def test_xiao_compounds_and_separate_sha_series(self):
         body = self.entry('16-09')
         self.assertIn(r"\textit{haewH} ‘be filial, serve one’s parents well’", body)
