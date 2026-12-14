@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 960 are in the
-canonical document plan and 345 remain outside it.
-Of the inactive identifiers, 291 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 961 are in the
+canonical document plan and 344 remain outside it.
+Of the inactive identifiers, 290 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 683 same-series no-reading flags, 643 are in unclosed
+Of 678 same-series no-reading flags, 638 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 602 unclosed-series no-reading flags outside these
+That leaves 597 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 601 flags are in inactive
+the sell word 賣 `meaH`. The other 596 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1244,6 +1244,20 @@ as correction in the edition. The co-occurrence of counting,
 gathering, cutting and usurpation graphs does not establish a single
 etymology. Four frozen keys match exactly and 算 expands; all 15
 historical surfaces have dispositions.
+
+**26-08 几 — bounded review complete.** The 10 graphs and 11
+graph–reading pairs retain 居履切 on the stand and both the level
+and rising Guangyun tree readings of 机. The attested Han spelling
+机 for the stand is not the 機 word. Exact 𩨒 is a textual variant
+of 肌 and the inherited `kiy` represents that flesh word, not a
+Guangyun headword or an inference from the later 堅溪切. Exact 虮 in
+密虮 is not the 幾-derived 蟣 word. Keep the rising 㞦 and 䢳
+place names, the fabulous 𤜝 and the separate muntjac 麂; the latter’s
+early alternative with 𠤔 explains the comparison with 旨. The Shiji
+variant 𨸔 is a 阜 spelling, not an exact match for the received
+邑 spelling 䢳. The Jiyun variant cluster at 渠伊切 is a separate
+collation issue. 凥 and 凭 use semantic 几. Four frozen keys match
+exactly and 机 expands; all 12 historical surfaces have dispositions.
 
 ## Deferred expansion beyond the reviewed series
 

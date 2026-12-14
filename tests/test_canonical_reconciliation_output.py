@@ -526,6 +526,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         grains = body.split('\n𥣚\n', 1)[1].split('\n𨏉\n', 1)[0]
         self.assertEqual(re.findall(readings, grains), ['dzwan', 'tswanX'])
 
+    def test_ji_keeps_both_tree_readings_and_the_exact_flesh_spelling(self):
+        body = self.entry('26-08').split(r'\par ', 1)[0]
+        tree = body.split('\n机\n', 1)[1].split('\n飢\n', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', tree), ['kiyX', 'kiy'])
+        self.assertIn("a kind of tree resembling an elm", tree)
+        flesh = body.split(r'\item {\Large{肌}}', 1)[1]
+        self.assertIn(r"\textit{kiy} ‘flesh, a spelling of 肌’", flesh)
+        self.assertIn('\n𩨒\n', flesh)
+        self.assertNotIn('\n𨸔\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

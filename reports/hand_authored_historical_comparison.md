@@ -869,3 +869,14 @@ parsed same-series readings. 匴, 篹, 纂 and 篡 match exactly.
 and 須兗 readings. Twelve historical surfaces differ only in
 display and three expand. The placement and head-graph dispositions
 leave 601 unadjudicated same-series no-reading flags.
+
+### 26-08 几: retain both 机 readings and distinguish exact variants
+
+The book has 7,731 parsed occurrences across 957 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,692 exact, 94 partial, 13 different, and 678 without
+parsed same-series readings. 几, 肌, 𩨒 and 飢 match exactly.
+机 retains 居履切 and gains the separately attested 居夷切
+tree word. Ten historical surfaces differ only in display and
+two expand. The placement and head-graph dispositions leave 596
+unadjudicated same-series no-reading flags.
