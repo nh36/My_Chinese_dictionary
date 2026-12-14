@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 946 are in the
-canonical document plan and 359 remain outside it.
-Of the inactive identifiers, 305 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 947 are in the
+canonical document plan and 358 remain outside it.
+Of the inactive identifiers, 304 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 761 same-series no-reading flags, 721 are in unclosed
+Of 755 same-series no-reading flags, 715 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 680 unclosed-series no-reading flags outside these
+That leaves 674 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 679 flags are in inactive
+the sell word 賣 `meaH`. The other 673 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1039,6 +1039,21 @@ received *Shuowen* and Duan Yucai analyses of its phonetic. The two
 𩣡 readings remain distinct. All six frozen proposals and twelve
 historical surfaces have dispositions. The relation between the comet,
 growth, dust and suddenness senses remains open.
+
+**30-16 巿 — bounded review complete.** The 23 graphs and 35
+graph–reading pairs retain the checked knee-covering word and
+distinguish the two departing smallness readings of 芾 from its
+checked vegetation reading. The Guangyun assigns 方〈芳〉廢切 to
+肺 ‘lungs’; both 普貝反 and 蒲貝反 belong to the exact 肺肺
+in the *Mao Shi Zhengyi* pronunciation notes, meaning luxuriant
+foliage. The Jiyun separately supports 普蓋切 for 肺 and 蒲蓋切
+for the marsh vegetation word written 沛; keep 霈 below 沛.
+Do not conflate 巿 or 𣎵 with 市; 杮 denotes wood chips, not
+柿. Treat 𢺷 as a spelling of 㩽, and 𢂷 as a spelling of
+韐 with 合 as phonetic (compare 37-01), not as evidence for
+incoming readings on 巿. All six frozen keys and twelve
+historical surfaces have dispositions. The historical phonological
+relationship between the knee-covering and lung words remains open.
 
 ## Deferred expansion beyond the reviewed series
 

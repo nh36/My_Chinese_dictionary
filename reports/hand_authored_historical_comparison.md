@@ -708,3 +708,16 @@ historical surfaces are flagged because the literal archived
 unchanged; of the 680 placement-adjusted flags, this was the
 only one in an active series. The remaining 679 are in inactive
 series. The wider 14-14 series review is not closed by this decision.
+
+### 30-16 巿: retain the three 肺 readings but distinguish their senses
+
+The book has 7,497 parsed occurrences across 943 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,638 exact, 73 partial, 11 different, and 755 without
+parsed same-series readings. 巿, 旆 and 肺 match exactly;
+芾, 㤄 and 沛 retain their readings with additions. Of twelve
+historical surfaces, four are display-only differences and six
+have new readings. The other two are the same three readings of
+肺 reordered so that the lung reading comes first. After the
+four placement-only groups and the adjudicated 14-14 head-graph
+flag, 673 same-series no-reading flags remain unadjudicated.

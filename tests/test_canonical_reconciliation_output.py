@@ -359,6 +359,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𢠜\n', branch)
         self.assertIn('\n𦸦\n', branch)
 
+    def test_fu_retains_literal_fei_graphs_and_reading_specific_senses(self):
+        body = self.entry('30-16').split(r'\par ', 1)[0]
+        lung = body.split('\n肺\n', 1)[1].split('\n杮\n', 1)[0]
+        self.assertIn(r"\textit{phiəyH} ‘the lungs,", lung)
+        self.assertIn(r"\textit{phayH} ‘of leafy growth,", lung)
+        self.assertIn(r"\textit{bayH} ‘of leafy growth,", lung)
+        self.assertNotIn('\n柿\n', body)
+        self.assertIn('\n霈\n', body.split(r'\item {\Large{沛}}', 1)[1])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)
