@@ -156,7 +156,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             ('狁', (('yiwinX', 'in 獫狁, the name of a people'),)),
             ('鈗', (('yiwinX', 'a weapon carried by a court attendant'), ('yiweyH', 'a weapon carried by a court attendant, also written 鏸'), ('dwayH', 'a type of spear, also written 銳'))),
             ('𡴞', (('yiwinX', 'to advance'),)),
-            ('吮', (('źiwinX', 'to lick'), ('dziwenX', 'to suck'), ('yiwenX', 'to suck'))),
+            ('吮', (('źiwinX', 'to lick'), ('dziwenX', 'to suck'), ('yiwenX', 'to suck'), ('jiwenX', 'to lick'))),
             ('沇', (('yiwenX', 'another name for the 濟 River, which rises at 王屋山'), ('yiwinX', 'a river name'))),
         ):
             with self.subTest(graph=graph):

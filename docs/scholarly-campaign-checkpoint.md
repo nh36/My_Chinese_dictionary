@@ -87,9 +87,13 @@ decisions separately as their inventories are verified.
   Glossed 允, 狁 and 𡴞 from 廣韻 余準切, and restored five readings
   for 鈗, 吮 and 沇 with distinct glosses: a court attendant’s weapon
   versus a type of spear, licking versus sucking, and the 濟 River versus
-  a river not identified in the 集韻 entry. Check the printed 吮 獮
-  readings where the transcribed and indexed fanqie differ, and verify
-  whether the 欲雪切 group prints 鈗 or only a form of 銳. The 韓城鼎
+  a river not identified in the 集韻 entry. Added 吮 `jiwenX` ‘to lick’
+  from the 集韻 腨 small rhyme: the heading 豎兖切 follows the 主兖切
+  group but lacks a separating circle in the 四庫 transcription.
+  The 異體字字典 indexes the same reading at p. 385. The 廣韻
+  cross-reference 徐兖切 is not that fanqie. Still verify the printed
+  粗兖切 for 吮 and whether the 欲雪切 group prints 鈗 or only a form
+  of 銳. The 韓城鼎
   cited by 字彙補 for 㽙 is the 晉姜鼎 (集成 2826). 歐陽修 records
   劉敞’s transcription 畯 and 楊南仲’s 㽙, tentatively read 允.
   The commentary records the difference and leaves the inherited
