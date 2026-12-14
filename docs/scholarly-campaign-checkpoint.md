@@ -781,7 +781,10 @@ Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
 That leaves 680 unclosed-series no-reading flags outside these
-adjudicated groups, still to be classified rather than counted as missing words.
+placement-only groups. One is the already corrected head graph
+at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
+the sell word 賣 `meaH`. The other 679 flags are in inactive
+series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
 changes a graph–reading key or parent path.

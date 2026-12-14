@@ -694,3 +694,17 @@ distinct attestation. Six historical surfaces differ only in
 display and six have expanded reading sets, not just reordered
 readings. The placement-adjusted queue has 680 unadjudicated
 same-series no-reading flags.
+
+### 14-14 𧶠: the active-series flag is a head spelling, not a missing reading
+
+The archive copied exact 賣 `yuwk` from Mand2MC's K. 1023a
+row. The current head 𧶠 carries the same reading and the same
+source identifier. The [Ministry of Education variant dictionary](https://dict.variants.moe.edu.tw/dictView.jsp?ID=104325&la=1)
+distinguishes the *Shuowen* 𧷏 ‘peddle’ at 余六切 (read like 育)
+from 賣 ‘sell’. The Guangyun attests the latter at 莫懈切,
+corresponding to Mand2MC `meaH`, preserved at 18-03. Four
+historical surfaces are flagged because the literal archived
+賣 matches only that different word. The frozen benchmark is
+unchanged; of the 680 placement-adjusted flags, this was the
+only one in an active series. The remaining 679 are in inactive
+series. The wider 14-14 series review is not closed by this decision.
