@@ -11,7 +11,8 @@ The canonical source-preservation audit separately tracks the disposition of the
 Run the comparison against the historical editions and proposal snapshots at the campaign handover. The output retains source blob and line locators, raw lines, reading lists, and the parsed hierarchy for investigations of individual cases.
 
 ```sh
-python3 scripts/audit_retrospective_editions.py --history fe412a7d --out /tmp/retrospective-editions.json
+python3 scripts/audit_retrospective_editions.py --history fe412a7d \
+  --out /tmp/retrospective-editions.json --queue-out /tmp/retrospective-queue.json
 ```
 
 The comparison through the revision of 瞳, 曈 and 潼 covered 401 distinct tracked TeX blobs across the three historical generated edition paths. It recovered 912 graph occurrences from the earliest hand-authored source. All 912 matched the canonical series, graph expression and reading set. Of those, 864 also matched on the parsed display fields and 48 had display differences to review. The parser recognized 6,626 occurrences across 921 canonical series. It reports unassigned readings and other unparsed lines separately.
@@ -19,6 +20,39 @@ The comparison through the revision of 瞳, 曈 and 潼 covered 401 distinct tra
 The generated editions yielded 16,636 distinct parsed surface variants, including 69 identified by the imported-additions markers. Of those 69, 55 matched the canonical series, graph expression and readings, three matched the series and graph but had different readings, three had the same expression elsewhere, and eight had no parsed match. The structured proposal snapshots together yielded 6,477 unique series, graph and reading-set combinations. In the archived curation directory, 5,616 matched the present reading set, five partially matched, and one differed. For the other 855, the comparison found no parsed canonical readings under the same series and graph. The integrated snapshot contains a subset of those keys.
 
 The match categories locate evidence for review. A missed parse, changed graph expression or changed grouping can account for a missing match. A match can still conceal a scholarly problem with the inherited analysis. Individual editorial dispositions belong in the curation and campaign ledger.
+
+### Refreshed benchmark at `ed1985c74`
+
+The historical inventory was held fixed at `fe412a7d`: 401 TeX blobs,
+16,636 surface variants and 6,477 unique structured proposal keys. The
+canonical `build/book.tex` at `ed1985c74` (SHA-256
+`1c706e7cb8c3f3f07e3fdb9d1394a18d10b41c11c3a7a7c3d608f318d7d5f9cd`)
+contains 6,768 parsed occurrences in 922 series. Of the 912 original
+occurrences, 842 match display as parsed, 54 have the same graph and
+reading set but differ in display, and 16 match series and graph but
+differ in readings. The 16 are in 18-09, 18-15, 19-01, 19-22, 01-01
+(ten cases), 01-43 and 01-57. Differences include newly attested
+readings, so these 70 cases are not a count of lost original material.
+
+The archived curation counts are 5,565 exact reading sets, 41 partial
+matches, seven different sets and 864 without a parsed canonical reading
+at the same series and graph. The increase from 855 to 864 is entirely
+the nine rejected placements documented below (three in 16-08, two in
+16-27 and four in 16-09); they are resolved editorial cases, not pending
+omissions. No previously unmatched curation key was recovered in this
+benchmark. The other 855 flags still require classification, including
+cases already explained by a different representation or placement.
+
+The compact queue keeps original occurrences by line and deduplicates
+non-exact archive proposals by series, graph and reading set while
+retaining both archive locators where applicable. At this comparison
+point it has 70 original occurrences and 912 archive keys; for 38 of the
+41 partial matches the canonical reading set includes every archived
+reading. A code-point image,
+multi-graph expression, other-series occurrence or expanded reading set
+is a lead, not an automatic match or editorial disposition. Historical
+surface variants, including hierarchy or notation differences that an
+exact proposal reading match cannot detect, remain in the full audit.
 
 ### 01-01 古 and the 居 branch
 

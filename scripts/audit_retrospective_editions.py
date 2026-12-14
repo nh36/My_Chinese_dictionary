@@ -33,6 +33,7 @@ ADDITION = re.compile(rf"^% Proposed additions from imported sources for ({SERIE
 GRAPH = r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\U00020000-\U0002ee5f\U0002f800-\U0002fa1f\U00030000-\U000323af][\ufe00-\ufe0f\U000e0100-\U000e01ef]?"
 GRAPH_TOKEN = re.compile(GRAPH)
 GRAPH_EXPRESSION = re.compile(rf"(?:{GRAPH}|\s|[,，、/＝=~≈∼()（）\[\]·・:：*†?？])+")
+CODEPOINT_IMAGE = re.compile(r"U\+([0-9A-Fa-f]{4,6})\.png")
 READING = re.compile(r"\\textit\{([^{}]+)\}")
 ROOT_LINE = re.compile(r"^(?:[=:]\s*)?\{?\\large\{")
 IMAGE = re.compile(r"\\includegraphics(?:\[[^]]*\])?\{([^{}]+)\}")
@@ -318,6 +319,63 @@ def compare_archived_proposals(revision: str, canonical: list[Occurrence]) -> di
     }
 
 
+def build_review_queue(
+    hand_rows: list[dict], proposals: list[dict], canonical: list[Occurrence],
+) -> dict:
+    by_graph = defaultdict(list)
+    for record in canonical:
+        for token in record.graphs:
+            if not token.startswith("image:"):
+                kind = "exact" if record.graphs == (token,) else "compound_expression"
+                by_graph[token].append((kind, record))
+            elif match := CODEPOINT_IMAGE.fullmatch(Path(token.removeprefix("image:")).name):
+                point = int(match[1], 16)
+                if point <= 0x10FFFF and GRAPH_TOKEN.fullmatch(chr(point)):
+                    by_graph[chr(point)].append(("codepoint_image", record))
+
+    def candidate(kind: str, record: Occurrence) -> dict:
+        return {
+            "kind": kind, "series": record.series, "line": record.line,
+            "graphs": record.graphs, "readings": record.readings,
+        }
+
+    by_expression = defaultdict(list)
+    for record in canonical:
+        by_expression[record.series, record.graphs].append(record)
+    original = []
+    for row in hand_rows:
+        if row["comparison"] == "matching_display":
+            continue
+        candidates = by_expression[row["series"], tuple(row["graphs"])]
+        original.append({
+            "series": row["series"], "graphs": row["graphs"], "line": row["line"],
+            "readings": row["readings"], "comparison": row["comparison"],
+            "canonical_candidates": [candidate("same_expression", record) for record in candidates],
+        })
+
+    archived = {}
+    for row in proposals:
+        if row["comparison"] == "same_reading_set":
+            continue
+        key = row["series"], row["graph"], tuple(sorted(set(row["readings"])))
+        if key not in archived:
+            series, graph, readings = key
+            archived[key] = {
+                "series": series, "graph": graph, "readings": readings,
+                "comparison": row["comparison"], "canonical_readings": row["canonical_readings"],
+                "historical_readings_retained": bool(readings) and set(readings) <= set(row["canonical_readings"]),
+                "canonical_candidates": [
+                    candidate(kind, record) for kind, record in by_graph[graph]
+                ],
+                "sources": [],
+            }
+        archived[key]["sources"].append({"path": row["path"], "proposal_index": row["proposal_index"]})
+    return {
+        "original_display_cases": original,
+        "archived_proposal_cases": [archived[key] for key in sorted(archived)],
+    }
+
+
 def run(history: str, hand_ref: str, book: Path) -> dict:
     current_tex = book.read_text(encoding="utf-8")
     current, diagnostics = extract_surface(current_tex)
@@ -369,6 +427,7 @@ def run(history: str, hand_ref: str, book: Path) -> dict:
             "series": record.series, "graphs": record.graphs, "line": record.line,
             "readings": record.readings, "comparison": status, **record.presentation(),
         })
+    archived = compare_archived_proposals(history, current)
     return {
         "history": git("rev-parse", history).strip(),
         "hand_source": f"{git('rev-parse', hand_ref).strip()}:main.tex",
@@ -382,7 +441,8 @@ def run(history: str, hand_ref: str, book: Path) -> dict:
         "edition_snapshots": snapshots,
         "original_hand_surfaces": hand_rows,
         "historical_surface_variants": list(variants.values()),
-        "archived_proposal_snapshot": compare_archived_proposals(history, current),
+        "archived_proposal_snapshot": archived,
+        "review_queue": build_review_queue(hand_rows, archived["proposals"], current),
     }
 
 
@@ -392,9 +452,14 @@ def main() -> None:
     parser.add_argument("--hand-ref", default="94c2b4c62")
     parser.add_argument("--book", type=Path, default=ROOT / "build/book.tex")
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--queue-out", type=Path, help="Also write only the review queue and source identifiers")
     args = parser.parse_args()
     audit = run(args.history, args.hand_ref, args.book)
     args.out.write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if args.queue_out:
+        queue = {key: audit[key] for key in ("history", "hand_source", "canonical")}
+        queue.update(audit["review_queue"])
+        args.queue_out.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({
         "comparison_counts": audit["comparison_counts"],
         "archived_proposal_counts": audit["archived_proposal_snapshot"]["comparison_counts_by_directory"],

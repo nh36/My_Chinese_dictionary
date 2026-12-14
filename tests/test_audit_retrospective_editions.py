@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from audit_retrospective_editions import extract_surface, graph_expression
+from audit_retrospective_editions import build_review_queue, extract_surface, graph_expression
 
 
 class RetrospectiveSurfaceTests(unittest.TestCase):
@@ -37,3 +37,41 @@ class RetrospectiveSurfaceTests(unittest.TestCase):
         self.assertEqual(member.parent_path, (("乙",),))
         self.assertEqual(member.readings, ["ʔit", "ʔitH"])
         self.assertEqual([number for number, _ in member.evidence], [9, 11])
+
+    def test_queue_deduplicates_archives_but_preserves_possible_image_and_series_matches(self):
+        source = r"""\gsctarget{99-01}
+\includegraphics[height=1em]{hard-character-images/U+7532.png}
+\textit{kaX};
+\gsctarget{99-02}
+甲
+\textit{kaX};
+乙
+\textit{ʔitX};
+\textit{ʔitH};"""
+        canonical, _ = extract_surface(source)
+        first = {
+            "series": "99-01", "graph": "甲", "readings": ["kaX"],
+            "canonical_readings": [], "comparison": "no_parsed_canonical_readings_here",
+            "path": "curation/99-01.json", "proposal_index": 0,
+        }
+        expanded = {
+            **first, "series": "99-02", "graph": "乙", "readings": ["ʔitX"],
+            "canonical_readings": ["ʔitX", "ʔitH"], "comparison": "partially_matching_reading_sets",
+            "path": "curation/99-02.json", "proposal_index": 1,
+        }
+        hand = {
+            "series": "99-02", "graphs": ["乙"], "line": 10, "readings": ["ʔitX"],
+            "comparison": "same_series_graph_reading_differs",
+        }
+        queue = build_review_queue(
+            [hand], [first, {**first, "path": "integrated/99-01.json"}, expanded], canonical,
+        )
+        self.assertEqual(queue["original_display_cases"][0]["canonical_candidates"][0]["line"], 7)
+        missing, expanded = queue["archived_proposal_cases"]
+        self.assertEqual(len(missing["sources"]), 2)
+        self.assertEqual(
+            [(r["kind"], r["series"], r["readings"]) for r in missing["canonical_candidates"]],
+            [("codepoint_image", "99-01", ["kaX"]), ("exact", "99-02", ["kaX"])],
+        )
+        self.assertFalse(missing["historical_readings_retained"])
+        self.assertTrue(expanded["historical_readings_retained"])
