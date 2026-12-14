@@ -599,6 +599,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𦡸\n', oily)
         self.assertIn(r"\textit{ṇiyH} ‘oily, a spelling of 膩", oily)
 
+    def test_gu_distinguishes_the_bird_dig_and_slippery_readings(self):
+        body = self.entry('31-01')
+        bird, dig = body.split('\n鶻\n', 1)[1].split('\n搰\n', 1)
+        for form in ('hweat', 'hwət', 'kwət'):
+            self.assertIn(rf'\textit{{{form}}}', bird)
+        dig = dig.split('\n猾\n', 1)[0]
+        self.assertIn(r"\textit{hwət} ‘dig up or dig out’", dig)
+        self.assertIn(r"\textit{khwət} ‘dig out; exert oneself", dig)
+        self.assertIn(r"\textit{kwət} ‘facetious or witty, in 滑稽’", body)
+        tooth_family = body.split(r'\item {\Large{䶤}}', 1)[1]
+        self.assertIn(r'\textsuperscript{dent·}', tooth_family)
+        tooth = tooth_family.split('\n𩪲\n', 1)[1]
+        self.assertIn(r"\textit{ḫeat} ‘a gnawing sound’", tooth)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

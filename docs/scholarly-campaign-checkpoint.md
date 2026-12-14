@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 967 are in the
-canonical document plan and 338 remain outside it.
-Of the inactive identifiers, 284 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 968 are in the
+canonical document plan and 337 remain outside it.
+Of the inactive identifiers, 283 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 648 same-series no-reading flags, 608 are in unclosed
+Of 643 same-series no-reading flags, 603 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 567 unclosed-series no-reading flags outside these
+That leaves 562 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 566 flags are in inactive
+the sell word 賣 `meaH`. The other 561 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1346,6 +1346,24 @@ Schuessler's K. 838a comparison 佞 has 乃定, and its
 received and edited Shuowen graphic analyses differ; it is
 not another numeral spelling. All five frozen keys match
 exactly and the 14 historical surfaces differ only in display.
+
+**31-01 骨 — bounded review complete.** The 24 graphs and
+34 graph–reading pairs retain all three Guangyun readings
+of 鶻 and 滑. 古忽 鶻 may reflect the phonetic's reading
+but is an exact headword. Preserve Guangyun 戶骨 ‘dig’
+beside Jiyun 苦骨 on 搰. Keep the 滑 readings with their
+separate slippery, confused and 滑稽 glosses. The two
+尳 readings do not transfer wholesale to exact 㾶, which
+is cited under 古忽. Exact 𡰅 keeps the separate 𡰅露
+gloss. Keep ‘exert oneself’ 䯇 apart from the swallowing
+words 䯉 and 嗗. The Shuowen's 䶤 with left 齒 has 戶八;
+the Guangyun's exact 𩪲 has 胡八. 冎 is an early form of the bone
+word and remains a comparison with 19-04; the received
+古瓦 reading and 咼 branch are not merged. 淈 and 扢
+have different phonetics, and 骨 in 𩪜 is semantic. The
+liquid-medial relationship remains open. Three frozen keys
+match exactly; 搰 and 滑 expand. Six historical surfaces
+differ only in display and four reflect additional readings.
 
 ## Deferred expansion beyond the reviewed series
 

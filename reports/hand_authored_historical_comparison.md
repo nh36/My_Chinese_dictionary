@@ -943,3 +943,14 @@ parsed same-series readings. 二, 弍, 貳, 樲 and 膩 match
 exactly. All 14 historical surfaces differ only in display.
 The placement and head-graph dispositions leave 566 unadjudicated
 same-series no-reading flags.
+
+### 31-01 骨: distinguish the three bird and 滑 readings
+
+The book has 7,839 parsed occurrences across 964 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,721 exact, 100 partial, 13 different, and 643 without
+parsed same-series readings. 骨, 鶻 and 猾 match exactly.
+搰 adds the Guangyun's 戶骨 and 滑 adds 古忽 and 戶骨.
+Six historical surfaces differ only in display and four expand.
+The placement and head-graph dispositions leave 561 unadjudicated
+same-series no-reading flags.
