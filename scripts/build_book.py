@@ -163,6 +163,9 @@ def build_authoritative_records(main_tex_path: Path, manifest_path: Path,
             curated = json.loads(path.read_text(encoding="utf-8"))
             if curated.get("id") != entry_id:
                 raise ValueError(f"Curation ID does not match document plan: {path}")
+            hand_entries = cs or ps
+            if curated.get("packet_kind") == "existing_addendum" and hand_entries:
+                curated["tex_entry"] = hand_entries[-1]
         record = build_integrated_series.build_record(
             entry_id, (cs or [None])[-1], (ps or [None])[-1], curated, pilot_identity)
         # A build timestamp is not scholarly content and makes otherwise

@@ -699,12 +699,16 @@ differ between the graph indexed as 𠩧 and the cliff-word spelling
 𠩂; retain only the secure 去劫切 reading of exact 𠩂 here
 pending a facsimile reconciliation.
 
-**18-01 可 — next bounded inventory.** The original has 31
+**18-01 可 — inherited-reading pass.** The original has 31
 parsed occurrences, of which only 畸 differs in display (the
-semantic label, not the reading). There are 32 historical
+semantic label, not the reading) before the new overlays. There are 32 historical
 presentations and no frozen proposal key. The public direct
 screen gives 35 可, one 何, four 哥 and 34 奇 graph expressions;
-these are starting candidates, not a membership decision.
+these are starting candidates, not a membership decision. The first
+pass adjusts 呵, 訶, 荷, 騎, 掎, 攲, 觭, 倚 and 陭 without
+changing the hand source. 虎何切 is 曉, not 匣; 呼箇切 of 呵
+is ‘breathe out’, not the reprimand sense. The subseries keep
+their inherited positions and glosses are tied to the exact reading.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 

@@ -104,6 +104,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𨶩\n', door)
         self.assertNotIn('\n𨶩\n', cover)
 
+    def test_ke_reading_glosses_follow_the_inherited_graphs(self):
+        body = self.entry('18-01')
+        speech = body.split('\n呵\t', 1)[1].split('\n阿\t', 1)[0]
+        self.assertIn(r'\textit{ha} ‘reprimand’', speech)
+        self.assertIn(r'\textit{haH} ‘breathe out’', speech)
+        self.assertNotIn(r'\textit{ḫa}', speech)
+        utensil = body.split('\n攲\t', 1)[1].split('\n觭\t', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', utensil), ['khie', 'kie', 'kieX'])
+        horse = body.split('\n騎\t', 1)[1].split('\n錡\t', 1)[0]
+        self.assertIn(r'\textit{gieH} ‘ride; also a surname’', horse)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

@@ -316,3 +316,13 @@ added graphs include four 於蓋切 compounds now under 蓋 and the
 common spelling 𨶩 under 闔. These are additions from the
 rhyme-book collation, not recovered frozen proposals. The
 original and archived proposal aggregate classes remain unchanged.
+
+### After the inherited 可 readings pass
+
+The book still has 7,017 occurrences in 923 series. Of the 912
+original occurrences, 758 match exactly, 97 differ only in display,
+and 57 have revised reading sets. The nine new differences are
+呵, 訶, 荷, 騎, 掎, 攲, 觭, 倚 and 陭. The two 曉 corrections
+replace inherited 匣 spellings on the evidence of 虎何切;
+the other seven add readings without removing the inherited ones.
+The original source and the 6,477 frozen proposal keys are unchanged.
