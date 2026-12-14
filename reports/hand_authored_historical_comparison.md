@@ -1023,3 +1023,13 @@ parsed same-series readings. 毚, 讒 and 鑱 match exactly;
 欃 and 儳 expand. Three historical surfaces differ only in
 display and twelve expand. The placement and head-graph
 dispositions leave 526 unadjudicated flags.
+
+### 36-27 犯: keep the exact cart, cup and insect spellings
+
+The book has 7,985 parsed occurrences across 972 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,746 exact, 115 partial, 13 different, and 603 without
+parsed same-series readings. 犯, 𨊠, 範 and 范 match
+exactly; 氾 expands. Five historical surfaces differ only
+in display and one expands. The placement and head-graph
+dispositions leave 521 unadjudicated flags.

@@ -689,6 +689,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n嶃\n', body)
         self.assertIn('巉 and the related 嶃', commentary)
 
+    def test_fan_keeps_the_three_water_readings_and_exact_spellings(self):
+        body, commentary = self.entry('36-27').split(r'\par ', 1)
+        cart, water = body.split(r'\item {\Large{氾}}', 1)
+        self.assertIn(r'\item {\Large{𨊠}}', cart)
+        self.assertIn('\n範\n', cart)
+        self.assertNotIn('\n範\n', water)
+        readings = water.split('\n笵\n', 1)[0]
+        self.assertIn(r"\textit{biəm} ‘a state name", readings)
+        self.assertIn(r"\textit{phiəmH} ‘overflow or inundate’", readings)
+        self.assertIn(r"\textit{biəmH} ‘disperse’", readings)
+        self.assertIn('\n䀀\n', water)
+        self.assertIn('\n𧍙\n', water)
+        self.assertIn('𥁔 contains 乏', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

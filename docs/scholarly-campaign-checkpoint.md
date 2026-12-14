@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 975 are in the
-canonical document plan and 330 remain outside it.
-Of the inactive identifiers, 276 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 976 are in the
+canonical document plan and 329 remain outside it.
+Of the inactive identifiers, 275 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 608 same-series no-reading flags, 568 are in unclosed
+Of 603 same-series no-reading flags, 563 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 527 unclosed-series no-reading flags outside these
+That leaves 522 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 526 flags are in inactive
+the sell word 賣 `meaH`. The other 521 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1458,6 +1458,19 @@ word written 纔 is included here; the relation to the adverb
 at 04-46 and the early rhyme vowel remain open. Three
 frozen keys match exactly; 欃 and 儳 expand. Three
 historical surfaces differ only in display and twelve expand.
+
+**36-27 犯/㔾 — bounded review complete.** The ten graphs and
+twelve graph–reading pairs preserve exact 𢒿 and 𤝑,
+and keep 𨊠 with 㔾 distinct from 軓 with 凡. 範 contains
+𨊠; 笵 contains 氾. Keep the level name reading, the
+aspirated departing ‘overflow’ reading, and the separately
+transmitted departing ‘disperse’ reading of 氾. The
+cup written 䀀 differs from the Guangyun's 𥁔 with 乏.
+The ritual writing 范 does not erase the distinction between
+the surname and the insect 𧍙. The early identification of
+㔾 versus 巳 remains open. Four frozen keys are exact, and
+氾 expands; five historical surfaces differ only in display
+and one expands.
 
 ## Deferred expansion beyond the reviewed series
 
