@@ -67,7 +67,7 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             'main.tex:01-01:1': 16,
             'main.tex:01-43:1': 10,
             'main.tex:01-57:1': 34,
-            'main.tex:18-01:1': 9,
+            'main.tex:18-01:1': 31,
             'main.tex:18-09:1': 31,
             'main.tex:18-15:1': 5,
             'main.tex:19-01:1': 3,
@@ -102,9 +102,10 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             directory = Path(tmp)
             source = (ROOT / 'main.tex').read_text(encoding='utf-8')
-            original = r'\textit{khaX};'
+            original = "\\end{spacing}\n\\end{itemize}\n\n" + r"\paragraph{\textoversetlarge{18-03}"
             self.assertEqual(source.count(original), 1)
-            (directory / 'main.tex').write_text(source.replace(original, r'\textit{khaH};'), encoding='utf-8')
+            modified = source.replace(original, "% additional source comment\n" + original)
+            (directory / 'main.tex').write_text(modified, encoding='utf-8')
             (directory / 'build').mkdir()
             (directory / 'build/book.tex').write_text((ROOT / 'build/book.tex').read_text(encoding='utf-8'), encoding='utf-8')
             curation = Path('data/entries/canonical_curation')
@@ -130,10 +131,11 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             directory = Path(tmp)
             source = (ROOT / 'main.tex').read_text(encoding='utf-8')
-            original = r'\textit{khaX};'
+            original = "\\end{spacing}\n\\end{itemize}\n\n" + r"\paragraph{\textoversetlarge{18-03}"
             self.assertEqual(source.count(original), 1)
             altered = directory / 'main.tex'
-            altered.write_text(source.replace(original, r'\textit{khaH};'), encoding='utf-8')
+            comment = "% additional source comment"
+            altered.write_text(source.replace(original, comment + "\n" + original), encoding='utf-8')
             output = directory / 'book.tex'
             subprocess.run([sys.executable, str(ROOT / 'scripts/build_book.py'),
                             '--main-tex', str(altered), '--output-tex', str(output),
@@ -141,7 +143,7 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
                            cwd=ROOT, check=True, capture_output=True, text=True)
             manifest = json.loads(output.with_suffix('.manifest.json').read_text(encoding='utf-8'))
             self.assertEqual(manifest['unresolved_source_blocks'], [])
-            self.assertIn(r'\textit{khaH};', output.read_text(encoding='utf-8'))
+            self.assertIn(comment, output.read_text(encoding='utf-8'))
 
     def test_source_manifest_does_not_guess_at_missing_or_duplicate_matches(self) -> None:
         grouped = build_integrated_series.group_source_entries([{'id': '01-18', 'raw_block': 'abc'}], 'main.tex')

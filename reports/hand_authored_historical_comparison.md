@@ -332,3 +332,12 @@ series and 51 distinct graphs in 18-01. The 20 additions are not
 recovered archive proposals and do not alter the original comparison
 classes. The two inherited 加-family displays of 哿 are not omissions
 from the 可 series.
+
+The bounded 可 closeout has 7,079 parsed occurrences in 923
+series. The 912 original occurrences now consist of 742 exact
+matches, 111 display-only differences and 59 changed reading
+sets. The 16 newly non-exact original cases are all in 18-01:
+14 add glosses without changing readings and two expand reading
+sets. 哥 and 奇 also recur as headings for their derived branches.
+The 6,477 frozen proposal categories
+are unchanged. Repeated headings are occurrences, not new graphs.

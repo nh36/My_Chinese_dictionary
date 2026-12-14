@@ -124,6 +124,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n哿\n', body)
         self.assertNotIn('\n𠳌\n', body)
 
+    def test_ke_derived_phonetics_keep_their_own_children(self):
+        body = self.entry('18-01').split('% Proposed additions', 1)[1]
+        qi = body.split(r'\item {\Large{奇}}', 1)[1].split(r'\item {\Large{阿}}', 1)[0]
+        yi = qi.split(r'\item {\Large{旖}}', 1)[1]
+        self.assertIn('\n檹\n', yi)
+        self.assertIn('\n𩕲\n', yi)
+        self.assertNotIn('\n漪\n', qi)
+        self.assertIn('\n漪\n', body.split(r'\item {\Large{猗}}', 1)[1])
+        shoreline = qi.split('\n碕\n', 1)[1].split('\n躸\n', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', shoreline), ['gie', 'khie', 'giɨy', 'khieX'])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

@@ -699,7 +699,7 @@ differ between the graph indexed as 𠩧 and the cliff-word spelling
 𠩂; retain only the secure 去劫切 reading of exact 𠩂 here
 pending a facsimile reconciliation.
 
-**18-01 可 — inherited-reading pass.** The original has 31
+**18-01 可 — bounded review complete.** The original has 31
 parsed occurrences, of which only 畸 differs in display (the
 semantic label, not the reading) before the new overlays. There are 32 historical
 presentations and no frozen proposal key. The public direct
@@ -711,10 +711,32 @@ is ‘breathe out’, not the reprimand sense. The subseries keep
 their inherited positions and glosses are tied to the exact reading.
 The direct pass adds 20 graphs, including the three distinct 㰤
 readings, the two 蚵 attestations, and the level, rising and departing
-readings of 軻. It does not duplicate 哿 from 18-04 or settle
-the identity of the phonetic in 𠳌. Compare the remaining direct cases
-and the selected secondary spellings under 哥, 奇, 阿 and other
-inherited branches before closing 18-01.
+readings of 軻. The completed entry has 88 distinct graphs and
+122 distinct displayed graph–reading pairs. The 35 screened direct
+可 graphs are all accounted for: 33 are in the entry, 哿 is retained
+in the 加 family, and 𠳌 has unresolved phonetic affiliation.
+The screen of 何, 哥 and 奇 yielded 39 direct comparisons with
+all corresponding received forms accounted for. The secondary
+spellings keep 阿, 河, 猗, 旖, 閜 and 䶗 distinguishable as
+immediate phonetics, and public witnesses support the new readings.
+The early axe-handle comparison and the placement of 𠳌 remain
+open questions, not missing reviews.
+
+**18-04 加 — next bounded inventory.** There are seven original
+graph expressions, seven historical presentations, and no frozen
+proposal key. The public direct screen has 20 加 expressions
+and 24 exact attestations; the 枷, 哿 and 賀 branches add
+four initial comparisons. Evaluate the received 架 derivatives
+and the two inherited 哿 placements without changing the prior
+root analysis on graphic similarity alone.
+
+**Remaining frozen comparison.** Joining the deduplicated queue
+to the campaign ledger leaves 42 original display cases in
+unclosed series; 12 are in 10-10 區 and 11 in 10-11 禺.
+Review those after 加. Of 864 same-series no-reading flags, 854
+are in unclosed series. The largest group, 25 under 04-29 止,
+is currently a cross-reference to 04-26 齒. Compare those graphs
+and reading sets at the destination before treating any as absent.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 
