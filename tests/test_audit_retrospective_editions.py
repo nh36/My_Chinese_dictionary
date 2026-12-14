@@ -6,10 +6,16 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from audit_retrospective_editions import build_review_queue, extract_surface, graph_expression
+from audit_retrospective_editions import build_review_queue, extract_surface, graph_expression, reading_forms
 
 
 class RetrospectiveSurfaceTests(unittest.TestCase):
+    def test_leading_glottal_dot_is_part_of_the_literal_reading(self):
+        readings, _ = reading_forms(r"\textit{・uw} ‘a surname’, \textit{khiu};")
+        self.assertEqual(readings, ["・uw", "khiu"])
+        self.assertEqual(reading_forms(r"\textit{{\sil{ꞏ}}uw};")[0], ["・uw"])
+        self.assertEqual(reading_forms(r"\textit{u・w};")[0], [])
+
     def test_graph_variation_selector_and_image(self):
         self.assertEqual(graph_expression("𠀀\U000e0100"), ("𠀀\U000e0100",))
         self.assertEqual(graph_expression(r"\includegraphics[height=1em]{glyph.png}"), ("image:glyph.png",))

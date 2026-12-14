@@ -377,8 +377,11 @@ graphs receive glosses only; 枷 adds the independently attested
 historical presentations of 18-04 and no frozen proposal for it.
 
 The inherited 區 and 禺 pass leaves 7,101 parsed occurrences
-unchanged. The literal parser now reports 730 exact original
-matches, 122 display differences and 60 reading-set differences.
-It does not parse the leading `・` in forms such as `・uw`, so
-that unchanged reading-set count does not capture its reassignment
-from 饇 to 樞. The original comment and Mand2MC identify 樞.
+unchanged. The parser now recognizes both the original `{\sil{ꞏ}}`
+and canonical `・` at the start of an italicized reading. Counting
+these equivalent typesettings as the same reading gives 727 exact
+original matches, 123 display differences and 62 reading-set
+differences. The two newly visible reading-set differences are
+the transfer of `・uw` from 饇 to 樞: the original comment and
+Mand2MC identify 樞 even though the old display placed the form
+before its visible graph.

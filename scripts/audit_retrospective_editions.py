@@ -69,13 +69,14 @@ def graph_expression(text: str) -> tuple[str, ...]:
 
 def reading_forms(text: str) -> tuple[list[str], str]:
     """Read inline forms, including forms separated by quoted glosses."""
+    text = text.replace(r"\textit{{\sil{ꞏ}}", r"\textit{・")
     forms = []
     gloss_tail = ""
     while match := READING.match(text):
         readings = [token.strip() for token in match[1].split(",")]
         if not all(
             value and any(category(char).startswith("L") for char in value)
-            and all(category(char)[0] in "LM" or char in "ː'’" for char in value)
+            and all(category(char)[0] in "LM" or char in "ː'’" for char in value.removeprefix("・"))
             for value in readings
         ):
             break
