@@ -777,7 +777,10 @@ The three 25-35 耎 flags at 10-31 需 are accounted for
 in the closed 25-35 review.
 All eight 25-13 奐 flags match the present 23-12 placement.
 This does not settle the division of the two K. 167 groups.
-That leaves 741 unclosed-series no-reading flags outside these
+Four 26-32 屖 flags retain their readings at 26-16, and
+five 27-20 虫 flags match 15-07. The latter are for the
+蟲 family and do not account for the printed snake word.
+That leaves 732 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -894,6 +897,10 @@ Preserve Schuessler's distinction: 13 graphs and 17 graph–reading
 pairs under 屖, and the sole rhinoceros head at 26-33.
 The received alternation of 屖 and 犀 does not resolve the
 different early graphic analyses or decide the Tibetan comparison.
+Schuessler's 26-32 entry treats 屖 as a semantic extension of
+the roost word and proposes a synonymous graphic borrowing in
+遟, not a regular phonetic correspondence. Keep that analysis
+distinct from the Shuowen's component analysis.
 The departing `wait for' reading of 遟 is distinct from the
 level `tarry' word; the level entry for 遲 itself cross-refers
 to the reading of 稺. The exact 稺, 稚 and later 穉
@@ -907,6 +914,9 @@ the two canonical destinations.
 **26-10 癸 — next restoration.** Retain the distinct checked
 and level horse readings of 騤 and multiple witnesses of 湀.
 The subsequent queue starts with 26-26 妻 and 36-21 韱.
+Review the 27-19/27-20 snake pair separately: Karlgren 1009a
+at 27-20 is not the 蟲 series that the generated archive assigned
+to that identifier.
 
 ## Deferred expansion beyond the reviewed series
 

@@ -539,3 +539,15 @@ and 墀, 穉 and 遲 retain their archived readings at 26-16.
 Of 24 archived surfaces across the two headings, 12 differ
 only in display, four differ in reading sets, and eight are
 cross-series placements.
+
+### Placement-only review: 26-32 屖 and 27-20 虫
+
+The four 26-32 keys are already present at 26-16. 屖, 稺
+and 𦃘 match exactly; 遟 also has its separately attested
+departing reading. All eight archive surfaces are cross-series
+placements. In 27-20 the five keys 虫 `ḍiuwṅ`, 融 `yuwṅ`,
+蟲 `ḍiuwṅ`, 赨 `dəwṅ`, and 𢥞 `dəwṅ` match 15-07;
+all eight archive surfaces are cross-series placements. The
+printed 27-20 is instead 虫 ‘snake’, explicitly compared
+with 27-19 虺. Its rising reading is not one of these five
+archived keys and still needs canonical treatment.
