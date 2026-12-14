@@ -126,7 +126,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
     def test_yun_series_keeps_glosses_with_their_readings(self):
         body = self.entry('34-23').split(r'\item {\Large{夋}}', 1)[1]
         for marker, readings in (
-            ('\n踆\t', (('dzwən', None), ('tshwin', 'to withdraw'))),
+            ('\n踆\t', (('dzwən', None), ('tshwin', 'to withdraw'), ('tṣwin', 'variant of 竣 (crouching or lying low)'))),
             ('\n捘\t', (('tswəyH', None), ('tswənH', None), ('tshwin', 'to push'))),
             ('\n逡\t', (('swinH', 'in 逡遒, a county name in 淮南'), ('tshwin', 'to withdraw, in 逡巡'))),
             ('\n㕙\t', (('tshwin', 'a crafty hare, as in 東郭㕙'), ('tswinH', 'a crafty hare'), ('swinH', 'a crafty hare'))),
@@ -140,7 +140,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             ('\n酸\t', (('swan', 'vinegar'),)),
             ('\n䘒\t', (('tswəy', 'an infant’s penis, as in the Laozi'),)),
             ('\n朘\t', (('tswəy', 'an infant’s penis, also written 䘒'), ('tsiwen', 'to contract or shrink'), ('siwen', 'to shrink'))),
-            ('\n竣\t', (('tshwin', 'to stop, to squat, or to change'), ('tshiwen', 'to withdraw after finishing a task; also to change'))),
+            ('\n竣\t', (('tshwin', 'to stop, to squat, or to change'), ('tshiwen', 'to withdraw after finishing a task; also to change'), ('tṣwin', 'crouching or lying low, also written 踆 or 𠣟'))),
             (r'\item {\Large{俊}}', (('tswinH', 'a person of outstanding ability'), ('swinH', 'a talented person'), ('śiwinH', 'variant of 舜 (䑞), a trailing plant'))),
         ):
             with self.subTest(graph=marker):

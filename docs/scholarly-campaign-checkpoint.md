@@ -80,8 +80,10 @@ decisions separately as their inventories are verified.
   senses of 朘 at 廣韻 子泉切 (集韻 遵全切) and 集韻 荀縁切. Both 仙
   readings now appear under 朘. Glossed the inherited 廣韻 此緣切
   reading of 悛 and added 集韻 逡縁切 for 竣 alongside its inherited
-  七倫切 reading. The 集韻 also groups 竣, 踆 and 𠣟 at 壯倫切
-  under 伏皃; check the assignment of that reading before displaying it.
+  七倫切 reading. Added the separate 集韻 壯倫切 reading `tṣwin`
+  for 竣 and 踆 (伏皃), using the initial of 壯 and rhyme of 倫.
+  The 四庫 transcription names 𠣟 as another spelling; it is recorded
+  under 竣 rather than added as a separate entry.
   Glossed 允, 狁 and 𡴞 from 廣韻 余準切, and restored five readings
   for 鈗, 吮 and 沇 with distinct glosses: a court attendant’s weapon
   versus a type of spear, licking versus sucking, and the 濟 River versus
