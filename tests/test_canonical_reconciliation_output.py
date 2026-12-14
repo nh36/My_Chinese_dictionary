@@ -166,8 +166,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n㨎\n', ruan)
         self.assertNotIn('\n擩\n', ruan)
         self.assertIn('\n瓀\n', xu)
-        ru = xu.split('\n擩\n', 1)[1].split(r'\par ', 1)[0]
+        ru = xu.split('\n擩\n', 1)[1].split('\n嚅\n', 1)[0]
         self.assertEqual(re.findall(r'\\textit\{([^}]+)}', ru), ['ñiwiy', 'ñiuX', 'ñiuH', 'nuwH', 'ñiwet'])
+
+    def test_xu_keeps_the_river_readings_and_the_foreleg_distinct(self):
+        body = self.entry('10-31')
+        river = body.split('\n濡\t', 1)[1].split('\n𣽉\t', 1)[0]
+        self.assertIn(r'\textit{ñiu} ‘moisten or soak; also the name of a river in Zhuo’;', river)
+        self.assertIn(r'\textit{nwan} ‘the name of a river in Zhuo’;', river)
+        leg = body.split('\n臑\t', 1)[1].split('\n襦\t', 1)[0]
+        self.assertIn(r'\textit{ñiu} ‘tender or soft’;', leg)
+        self.assertIn(r'\textit{nawH} ‘the upper joint of the foreleg’;', leg)
+        self.assertIn(r'\textit{ñiu} ‘a short coat; also written 𧝄’;', body)
 
     def test_ruan_retains_open_nasal_and_checked_witnesses_separately(self):
         body = self.entry('25-35')

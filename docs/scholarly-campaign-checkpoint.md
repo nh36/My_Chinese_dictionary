@@ -811,13 +811,35 @@ relationship between the received 敢 and 嚴 branches remain
 open. See `reports/hand_authored_historical_comparison.md` for
 the comparison of all 11 frozen keys and 26 historical surfaces.
 
-**10-31 需 — next closeout.** Finish separating the direct
-screen and the weak/soft spellings from the 耎 review, and
-account separately for the name graph 𩆊 and the quoted
-variant 𧝄. Then address Schuessler's distinct 30-19 and 30-20
-entries without duplicating their historical proposal keys.
+**10-31 需 — bounded review complete.** The 26 displayed graphs
+and 42 graph–reading pairs account for the original generated
+membership, the three 耎 comparisons already placed here, and
+the 23 exact Guangyun direct-screen graphs. Of the latter,
+22 are displayed; 𩆊 at 無販切 is separately discussed. Its
+name gloss and divergent reading do not establish that its
+visible 需 is phonetic, despite comparison with 䨲. 𧝄 is an
+alternate quoted in the 襦 gloss, not an independent headword
+in the checked witness. 𣽉 is supported as a spelling of 濡
+by the Jiyun. Keep the two river readings of 濡 and the
+softness and foreleg readings of 臑 distinct. The phonological
+relationship among the open and nasal-final words remains
+unresolved; the graphic alternation in 蝡/蠕 and 愞/懦 does
+not settle it. Use the independent Jiyun entering-tone witness
+for 擩 rather than transferring the Guangyun reading of 㨎.
+
+**30-19/30-20 勿/物 — next restorations.** The ten frozen
+keys are duplicated under both series numbers. Separate the
+prohibitive 勿 from the banner and its graphic derivatives.
+Keep the death reading of 歾 with the comparison to
+30-18 歿, not a second death word inferred from the received 勿.
 
 ## Deferred expansion beyond the reviewed series
+
+- **10-31 later attestations:** Collate the additional 臑
+  readings and the later 檽 tree-name group separately. Do
+  not transfer readings from 䎠 (received 而 and 丸) or from
+  the rest of the 25-35 耎 group merely because both branches
+  are conflated in the source index.
 
 - **01-08/35-21 variant witnesses:** Compare 𠩧/𠩂 and 𢩘/㧁
   directly across facsimiles, and investigate 𥎰 and the drum term

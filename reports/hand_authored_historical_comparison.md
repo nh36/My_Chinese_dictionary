@@ -460,3 +460,17 @@ Baxter `ngim` and incorporates the additional `thamX` and
 36-02. Of the 26 historical surfaces, 17 have the same
 readings with display differences, five have same-series
 reading differences, and four have other-series placements.
+
+### 10-31 需 closeout
+
+The book has 7,211 parsed occurrences across 925 series. The
+original comparison is unchanged. The frozen keys are now
+5,567 exact, 53 partial, nine different, and 848 without parsed
+readings at the same series. Eight of the ten 10-31 curation
+keys match exactly. 濡 and 臑 are partial only because they
+retain their archived readings while adding independent
+attestations. Of the 11 historical surfaces, nine differ
+only in display, and two have
+expanded reading sets. The three 25-35 keys already placed
+here still have their archived readings; 蠕 now has additional
+open and nasal-final readings attested in the Jiyun.
