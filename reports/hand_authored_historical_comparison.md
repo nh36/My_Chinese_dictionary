@@ -682,3 +682,15 @@ reading and gains the Guangyun's departing 烏繢切. Nine
 historical surfaces differ only in display; four have expanded
 readings. The placement-adjusted queue has 686 unadjudicated
 same-series no-reading flags.
+
+### 30-13 孛: retain separate portent, growth and disorder readings
+
+The book has 7,474 parsed occurrences across 942 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,635 exact, 70 partial, 11 different, and 761 without
+parsed same-series readings. 勃, 浡 and 綍 match exactly. 孛,
+悖 and 誖 retain their archived readings and each gains a
+distinct attestation. Six historical surfaces differ only in
+display and six have expanded reading sets, not just reordered
+readings. The placement-adjusted queue has 680 unadjudicated
+same-series no-reading flags.

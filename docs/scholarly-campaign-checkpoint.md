@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 945 are in the
-canonical document plan and 360 remain outside it.
-Of the inactive identifiers, 306 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 946 are in the
+canonical document plan and 359 remain outside it.
+Of the inactive identifiers, 305 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 767 same-series no-reading flags, 727 are in unclosed
+Of 761 same-series no-reading flags, 721 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,7 +780,7 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 686 unclosed-series no-reading flags outside these
+That leaves 680 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1025,7 +1025,24 @@ reading, in addition to its level water-bend reading. Schuessler's
 All 13 historical surfaces have a disposition. The early
 graphic analysis and relationship with 威 remain open.
 
+**30-13 孛 — bounded review complete.** The 28 graphs and 40
+graph–reading pairs retain the checked and departing comet readings
+and add the Jiyun's 敷勿切 for luxuriant growth. The disorder readings
+of 哱 do not replace Guangyun 普沒切 ‘the sound of blowing’. Keep 綍
+at 分勿切 here and its alternative spelling 紼 under 弗 at 30-14.
+The branch under 㪍 contains exact 𢠜 and 𦸦 at 蒲沒切; 𩱚
+has the same fanqie and denotes a pot boiling over. Do not elide the
+received *Shuowen* and Duan Yucai analyses of its phonetic. The two
+𩣡 readings remain distinct. All six frozen proposals and twelve
+historical surfaces have dispositions. The relation between the comet,
+growth, dust and suddenness senses remains open.
+
 ## Deferred expansion beyond the reviewed series
+
+- **30-13 later orthography:** Collate alternants of 䪬, including
+  the Guangyun's cross-reference to 𥩾, and trace the different
+  transmitted forms of the pottery word independently of the
+  received 𩱚 spelling.
 
 - **24-48 external lexical parallels:** Investigate the Buddhist basin
   vocabulary and comparisons with 鉢 independently of the inherited

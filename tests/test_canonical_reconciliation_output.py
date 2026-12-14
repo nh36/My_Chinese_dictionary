@@ -345,6 +345,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         water = body.split('\n隈\n', 1)[1].split('\n煨\n', 1)[0]
         self.assertEqual(re.findall(readings, water), ['qwəy', 'qwəyH'])
 
+    def test_bo_distinguishes_the_blowing_and_disorder_readings(self):
+        body = self.entry('30-13').split(r'\par ', 1)[0]
+        readings = r'\\textit\{([^}]+)}'
+        puff = body.split('\n哱\n', 1)[1].split('\n㛘\n', 1)[0]
+        self.assertIn(r"\textit{phwət} ‘the sound of blowing’", puff)
+        self.assertEqual(re.findall(readings, puff), ['phwət', 'bwət', 'bwəyH', 'pwəyH'])
+        dust = body.split('\n𡋯\n', 1)[1].split('\n馞\n', 1)[0]
+        self.assertEqual(re.findall(readings, dust), ['bwət'])
+        growth = body.split('\n悖\n', 1)[0]
+        self.assertIn(r"\textit{phiut} ‘of vegetation, luxuriant’", growth)
+        branch = body.split(r'\item {\Large{㪍}}', 1)[1]
+        self.assertIn('\n𢠜\n', branch)
+        self.assertIn('\n𦸦\n', branch)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)
