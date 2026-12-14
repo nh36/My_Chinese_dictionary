@@ -126,6 +126,17 @@ decisions separately as their inventories are verified.
   a direct 允 branch from the similar forms or the shared small rhyme.
   Review the associated 渷, 萒 and 𢯻 spellings without duplicating
   their recognized 允 variants, then finish the 夋 membership inventory.
+  Added ten direct 夋 graphs from the 澤存堂本 廣韻:
+  荾 in 綏 (息遺), 皴 in 逡 (七倫), 痠 in 酸 (素官), 唆 and 梭
+  in 莎 (蘇禾), 陖, 鵕 and 𢏤 in 𡺲 (私閏), 𪕞 in 儁 (子峻),
+  and 晙 in both 𡺲 and 儁. 鵕 and 皴 put the semantic component
+  after 夋. The two 晙 readings share the gloss ‘early’.
+  The remaining received-form decisions concern variants (脧, 𡱥,
+  𠣟, 䝜, 鋑, 埈, 𡺲 and 鵔), nested 𩆑 under 酸, and the
+  集韻 readings of 睃 and the 宥/諄 evidence for 䞭. Do not treat
+  濬, 寯 or 儁 as direct 夋 merely because they share a small rhyme.
+  Then close the historical hierarchy and notation cases separately
+  from the unresolved origins of 夋.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group

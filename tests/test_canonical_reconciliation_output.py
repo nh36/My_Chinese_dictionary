@@ -182,6 +182,23 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                     self.assertTrue(line.startswith(rf'\textit{{{form}}} ‘'), line)
                 self.assertNotIn(f'\n{graph}\n', nested)
 
+    def test_qun_members_preserve_component_order_and_rhyme_readings(self):
+        body = self.entry('34-23')
+        outer, nested = body.split(r'\item {\Large{夋}}', 1)
+        qun, jun = nested.split(r'\item {\Large{俊}}', 1)
+        for graph, root, forms in (
+            ('皴', r'lur\textsuperscript{·pell}', ('tshwin',)),
+            ('唆', r'\textsuperscript{or·}lur', ('swa',)),
+            ('晙', r'\textsuperscript{sol·}lur', ('swinH', 'tswinH')),
+            ('鵕', r'lur\textsuperscript{·av}', ('swinH',)),
+        ):
+            with self.subTest(graph=graph):
+                block = qun.split(f'\n{graph}\n', 1)[1].splitlines()
+                self.assertIn(root, block[0])
+                for line, form in zip(block[1:1 + len(forms)], forms, strict=True):
+                    self.assertTrue(line.startswith(rf'\textit{{{form}}} ‘'), line)
+                self.assertNotIn(f'\n{graph}\n', outer + jun)
+
     def test_suo_branch_and_its_attested_readings(self):
         body = self.entry('19-22')
         inherited, additions = body.split('% Proposed additions', 1)
