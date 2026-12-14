@@ -646,3 +646,14 @@ parsed same-series readings. Five 24-48 keys match exactly.
 army-returning word. Five historical surfaces differ only in
 display and one has this expanded reading set. The placement-adjusted
 queue has 704 unadjudicated same-series no-reading flags.
+
+### 24-55 卞/弁: distinguish the cap and the clapping, sweeping and flying words
+
+The book has 7,405 parsed occurrences across 939 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,622 exact, 65 partial, 11 different, and 779 without
+parsed same-series readings. Two 24-55 keys match exactly.
+拚, 抃, 笲 and 犿 preserve the archived readings with
+additions. Four historical surfaces differ only in display;
+eight have expanded reading sets. The placement-adjusted queue
+has 698 unadjudicated same-series no-reading flags.

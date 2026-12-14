@@ -314,6 +314,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n盤\n', basin)
         self.assertIn('\n鎜\n', basin)
 
+    def test_bian_keeps_the_clapping_sweeping_and_flying_readings(self):
+        body = self.entry('24-55').split(r'\par ', 1)[0]
+        clapping = body.split(r'\item {\Large{拚}}', 1)[1].split('\n抃\n', 1)[0]
+        self.assertRegex(clapping, r"\\textit\{bienH} ‘clap")
+        self.assertRegex(clapping, r"\\textit\{piun} ‘sweep")
+        self.assertRegex(clapping, r"\\textit\{phiən} ‘fly")
+        animal = body.split('\n犿\n', 1)[1].split('\n笇\n', 1)[0]
+        self.assertIn(r'\textit{hwan} ‘a wild pig', animal)
+        self.assertIn(r'\textit{phiən} ‘turn circuitously', animal)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)
