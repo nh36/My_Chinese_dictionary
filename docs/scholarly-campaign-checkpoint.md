@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 966 are in the
-canonical document plan and 339 remain outside it.
-Of the inactive identifiers, 285 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 967 are in the
+canonical document plan and 338 remain outside it.
+Of the inactive identifiers, 284 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 653 same-series no-reading flags, 613 are in unclosed
+Of 648 same-series no-reading flags, 608 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 572 unclosed-series no-reading flags outside these
+That leaves 567 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 571 flags are in inactive
+the sell word 賣 `meaH`. The other 566 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1334,6 +1334,18 @@ has the snow reading and root of 雪, not the broom root.
 graphic analyses. Four frozen keys match exactly; 彗
 expands. Five historical surfaces differ only in display
 and one reflects the additional reading.
+
+**29-28 二 — bounded review complete.** The eight graphs and
+nine graph–reading pairs retain the old numeral spelling 弍
+and its branch 貳, with 樲, the Jiyun variant 㒃 at 而至,
+𢴧 at 直利 and 而至, and 膩 with exact 𦡸 at 女利.
+The early graphic relationship of 貳 to 貣 does not make
+the latter's checked loan word a reading of 貳. Neither
+髶 in 而至 nor 䁊 and 䣵 in 女利 has 貳 as phonetic.
+Schuessler's K. 838a comparison 佞 has 乃定, and its
+received and edited Shuowen graphic analyses differ; it is
+not another numeral spelling. All five frozen keys match
+exactly and the 14 historical surfaces differ only in display.
 
 ## Deferred expansion beyond the reviewed series
 

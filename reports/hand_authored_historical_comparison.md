@@ -933,3 +933,13 @@ parsed same-series readings. 篲, 嘒, 慧 and 譿 match exactly;
 historical surfaces differ only in display and one expands.
 The placement and head-graph dispositions leave 571 unadjudicated
 same-series no-reading flags.
+
+### 29-28 二: restore the numeral spellings and the 貳 branch
+
+The book has 7,815 parsed occurrences across 963 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,718 exact, 98 partial, 13 different, and 648 without
+parsed same-series readings. 二, 弍, 貳, 樲 and 膩 match
+exactly. All 14 historical surfaces differ only in display.
+The placement and head-graph dispositions leave 566 unadjudicated
+same-series no-reading flags.

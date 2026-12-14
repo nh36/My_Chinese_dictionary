@@ -589,6 +589,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{zip} ‘a tool for repairing boats", boat_tool)
         self.assertIn('\n䨮\n' + r'{\large{\textsuperscript{pluv˸}sot}},', body)
 
+    def test_er_keeps_the_two_readings_of_the_hand_compound(self):
+        body = self.entry('29-28').split(r'\par ', 1)[0]
+        branch = body.split(r'\item {\Large{貳}}', 1)[1]
+        hand = branch.split('\n𢴧\n', 1)[1].split(r'\item', 1)[0]
+        for form in ('ḍiyH', 'ñiyH'):
+            self.assertIn(rf"\textit{{{form}}} ‘be equivalent to or correspond to’", hand)
+        oily = branch.split(r'\item {\Large{膩}}', 1)[1]
+        self.assertIn('\n𦡸\n', oily)
+        self.assertIn(r"\textit{ṇiyH} ‘oily, a spelling of 膩", oily)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
