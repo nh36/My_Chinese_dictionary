@@ -64,9 +64,12 @@ decisions separately as their inventories are verified.
   廣韻 and 集韻 readings for 踆, 捘, 逡, 㕙 and 俊 and added twelve
   reading-specific glosses. The commentary compares the early forms of
   允 and the phonetic in 畯, and explains how the received 夋 can contain
-  允 under competing accounts of its origin. Continue with the variants
-  of 葰 in the 龍龕手鏡 and the remaining readings of 悛 and the other
-  members of the 夋 branch.
+  允 under competing accounts of its origin. Added two 集韻 readings of
+  悛: 七倫切, glossed 改也, and 須倫切 as a variant of 恂; retained the
+  inherited 廣韻 此緣切 reading. The Dictionary of Chinese Character
+  Variants lists 𦶬, 𦵭 and 䕑 with 龍龕手鑑, 草部, but the exact graph
+  and reading in the printed witness remain to be checked against the scan.
+  Continue with that witness and the remaining members and readings of 夋.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group

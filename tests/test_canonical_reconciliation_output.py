@@ -109,6 +109,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{swaX} ‘a kind of bamboo’", bamboo)
         self.assertIn(r'\gsclink{19-22}', body)
 
+    def test_qian_preserves_guangyun_reading_and_adds_jiyun_readings(self):
+        body = self.entry('34-23')
+        qian = body.split('\n悛\t%quan1\n', 1)[1].split('\n狻\t', 1)[0]
+        self.assertIn(r'\textit{tshiwen};', qian)
+        self.assertIn(r'\textit{tshwin} ‘to change’;', qian)
+        self.assertIn(r'\textit{swin} ‘variant of 恂 (faithful)’;', qian)
+
     def test_yun_series_distinguishes_level_and_departing_readings(self):
         body = self.entry('34-23').split(r'\item {\Large{夋}}', 1)[1]
         for marker, readings in (

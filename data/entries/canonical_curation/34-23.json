@@ -1137,7 +1137,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "tshiwen"
+          "tshiwen",
+          "tshwin",
+          "swin"
         ],
         "mand2mc_nwh_forms": [
           "tshiwen"
@@ -1150,6 +1152,40 @@
         "mand2mc_not_in_bs_gsr": [],
         "needs_investigation": false
       },
+      "approved_added_readings": [
+        "tshwin",
+        "swin"
+      ],
+      "reading_glosses": [
+        {
+          "id": "34-23-悛-tshwin",
+          "status": "approved",
+          "reading": "tshwin",
+          "english": "to change",
+          "source_gloss_chinese": "改也",
+          "fanqie": "七倫切",
+          "source": {
+            "work": "集韻",
+            "location": "卷二, 平聲二, 諄韻, 逡小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷02/諄第十八",
+            "witness": "四庫全書本 transcription"
+          }
+        },
+        {
+          "id": "34-23-悛-swin",
+          "status": "approved",
+          "reading": "swin",
+          "english": "variant of 恂 (faithful)",
+          "source_gloss_chinese": "說文信心也一曰均也樂也懹也或作悛通作詢恂",
+          "fanqie": "須倫切",
+          "source": {
+            "work": "集韻",
+            "location": "卷二, 平聲二, 諄韻, 荀小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷02/諄第十八",
+            "witness": "四庫全書本 transcription"
+          }
+        }
+      ],
       "mand2mc_rows": [
         {
           "source_row_number": "3394",
