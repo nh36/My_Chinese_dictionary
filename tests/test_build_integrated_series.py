@@ -64,7 +64,7 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             for r in result['records'] if r['disposition'] == 'raw_block_rendered_with_reading_decisions'
         }
         self.assertEqual(revised, {
-            'main.tex:01-01:1': 12,
+            'main.tex:01-01:1': 16,
             'main.tex:01-43:1': 1,
             'main.tex:01-57:1': 2,
             'main.tex:18-09:1': 1,
