@@ -145,6 +145,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𧝂\n', sleeve)
         self.assertIn(r'\textit{ḫaH} ‘the sleeve at the armpit, also written 袔’', sleeve)
 
+    def test_qu_places_the_inherited_hou_reading_with_shu_not_yu(self):
+        body = self.entry('10-10')
+        yu, shu = body.split('\n樞\t', 1)
+        yu = yu.split('\n饇\t', 1)[1]
+        shu = shu.split('\n貙\t', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', yu), ['・iuH'])
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', shu), ['chiu', '・uw'])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

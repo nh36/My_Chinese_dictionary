@@ -743,7 +743,14 @@ function of the elements or the exact relation to early 嘉.
 to the campaign ledger leaves 42 original display cases in
 unclosed series. The 12 in 10-10 區 and 11 in 10-11 禺 are
 now adjudicated as `xxx` replacements, not missing readings.
-Review the two full source inventories after 加. Of 864
+The first reading pass glosses 15 inherited 區 graphs and 12
+禺 graphs. The original comment and Mand2MC assign the level
+侯 form to 樞, not 饇; the book now displays it there. 喁
+and 顒 share the explicit 魚容切 witnesses, without deciding
+the Old Chinese nasal-final analysis. Next review the direct
+Guangyun screens (33 區 graphs/46 attestations; 26 禺 graphs/
+30 attestations) and the inherited forms lacking an exact
+Guangyun witness. Of 864
 same-series no-reading flags, 854
 are in unclosed series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.

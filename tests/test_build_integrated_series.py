@@ -67,6 +67,8 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             'main.tex:01-01:1': 16,
             'main.tex:01-43:1': 10,
             'main.tex:01-57:1': 34,
+            'main.tex:10-10:1': 15,
+            'main.tex:10-11:1': 12,
             'main.tex:18-01:1': 31,
             'main.tex:18-04:1': 7,
             'main.tex:18-09:1': 31,
@@ -75,7 +77,7 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             'main.tex:19-22:1': 2,
         })
         self.assertEqual(
-            sum(r['disposition'] == 'raw_block_rendered' for r in result['records']), 117
+            sum(r['disposition'] == 'raw_block_rendered' for r in result['records']), 115
         )
 
     def test_inherited_reading_decisions_render_with_their_graphs(self) -> None:

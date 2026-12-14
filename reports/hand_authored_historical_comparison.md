@@ -375,3 +375,10 @@ and 60 have revised reading sets. Six of the seven original 加
 graphs receive glosses only; 枷 adds the independently attested
 求迦切 reading alongside its inherited forms. There are seven
 historical presentations of 18-04 and no frozen proposal for it.
+
+The inherited 區 and 禺 pass leaves 7,101 parsed occurrences
+unchanged. The literal parser now reports 730 exact original
+matches, 122 display differences and 60 reading-set differences.
+It does not parse the leading `・` in forms such as `・uw`, so
+that unchanged reading-set count does not capture its reassignment
+from 饇 to 樞. The original comment and Mand2MC identify 樞.
