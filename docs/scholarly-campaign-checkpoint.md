@@ -118,6 +118,14 @@ decisions separately as their inventories are verified.
   The remaining membership check starts with the public Shengfu rows
   for 允, 夋 and 俊 and their corresponding 廣韻 entries, not an
   open-ended search through later dictionaries.
+  Added the received direct 允 compounds 玧, 馻, 𧉃, 抁 and 阭 with
+  reading-specific glosses. The 廣韻 余準切 and 以轉切 groups attest
+  both readings of 馻 and the shared spelling pair 抁 and 𢯻.
+  The 集韻 distinguishes 阭 ‘stone’ in 準 from its place-name glosses.
+  䪳 writes 尹 beside 頁, not 允. 兗 writes 兌 below 亠; do not infer
+  a direct 允 branch from the similar forms or the shared small rhyme.
+  Review the associated 渷, 萒 and 𢯻 spellings without duplicating
+  their recognized 允 variants, then finish the 夋 membership inventory.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group

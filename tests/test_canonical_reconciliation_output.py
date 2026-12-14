@@ -165,6 +165,23 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                 for line, (reading, gloss) in zip(block, readings, strict=True):
                     self.assertTrue(line.startswith(rf"\textit{{{reading}}} ‘{gloss}’;"), line)
 
+    def test_attested_yun_additions_stay_above_the_junzi_branch(self):
+        body = self.entry('34-23')
+        direct, nested = body.split(r'\item {\Large{夋}}', 1)
+        for graph, label, forms in (
+            ('玧', 'gem', ('yiwinX', 'yiwen', 'mwən')),
+            ('馻', 'equ', ('yiwinX', 'yiwenX')),
+            ('𧉃', 'serp', ('yiwinX',)),
+            ('抁', 'man', ('yiwenX', 'dziwenX')),
+            ('阭', 'tum', ('yiwinX', 'yiwenX', 'dziwenX', 'ywəyX')),
+        ):
+            with self.subTest(graph=graph):
+                block = direct.split(f'\n{graph}\n', 1)[1].splitlines()
+                self.assertIn(rf'\textsuperscript{{{label}·}}lur', block[0])
+                for line, form in zip(block[1:1 + len(forms)], forms, strict=True):
+                    self.assertTrue(line.startswith(rf'\textit{{{form}}} ‘'), line)
+                self.assertNotIn(f'\n{graph}\n', nested)
+
     def test_suo_branch_and_its_attested_readings(self):
         body = self.entry('19-22')
         inherited, additions = body.split('% Proposed additions', 1)
