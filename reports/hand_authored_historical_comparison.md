@@ -1013,3 +1013,13 @@ parsed same-series readings. 妾 and 踥 match exactly; 接,
 椄 and 翣 expand. Two historical surfaces differ only in
 display and three expand. The placement and head-graph
 dispositions leave 531 unadjudicated flags.
+
+### 36-23 毚: preserve the two rhymes and the exact sluice form
+
+The book has 7,975 parsed occurrences across 971 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,742 exact, 114 partial, 13 different, and 608 without
+parsed same-series readings. 毚, 讒 and 鑱 match exactly;
+欃 and 儳 expand. Three historical surfaces differ only in
+display and twelve expand. The placement and head-graph
+dispositions leave 526 unadjudicated flags.

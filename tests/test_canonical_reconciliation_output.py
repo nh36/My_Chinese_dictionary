@@ -676,6 +676,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(rf'\textit{{{form}}}', rain)
         self.assertIn('\n霎\n' + r'{\large{\textsuperscript{pluv˸}srap}},', body)
 
+    def test_chan_keeps_both_hare_readings_and_the_exact_sluice_variant(self):
+        body, commentary = self.entry('36-23').split(r'\par ', 1)
+        head = body.split('\n儳\n', 1)[0]
+        self.assertIn(r"\textit{dẓeam} ‘a cunning hare’", head)
+        self.assertIn(r"\textit{dẓaem} ‘a cunning hare’", head)
+        sluice = body.split(r'\item {\Large{欃}}', 1)[1]
+        tree, variant = sluice.split('\n㸥\n', 1)
+        self.assertIn(r"\textit{dẓeam} ‘another name for the 檀 tree’", tree)
+        self.assertIn(r"\textit{dẓaemH} ‘a sluice gate", variant)
+        self.assertNotIn(r'\textit{dẓeam}', variant.split(r'\item', 1)[0])
+        self.assertNotIn('\n嶃\n', body)
+        self.assertIn('巉 and the related 嶃', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
