@@ -801,3 +801,14 @@ parsed same-series readings. 驂, 慘, 糝 and 摻 match exactly;
 twelve historical surfaces, eight differ only in display and
 four gain readings. The placement and head-graph dispositions
 leave 631 unadjudicated same-series no-reading flags.
+
+### 23-28 辡: distinguish interior components and the bridle-strap word
+
+The book has 7,648 parsed occurrences across 951 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,669 exact, 89 partial, 11 different, and 708 without
+parsed same-series readings. 辧, 辯 and 辦 match exactly.
+辡 and 辨 retain their inherited readings and gain witnesses.
+Of nine historical surfaces, six differ only in display and
+three gain readings. The placement and head-graph dispositions
+leave 626 unadjudicated same-series no-reading flags.

@@ -459,6 +459,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         unfilled = body.split('\n穇\n', 1)[1].split('\n墋\n', 1)[0]
         self.assertEqual(re.findall(readings, unfilled), ['ṣam', 'tṣhim'])
 
+    def test_bian_distinguishes_the_bridle_strap_and_popular_speech_spelling(self):
+        body, commentary = self.entry('23-28').split(r'\par ', 1)
+        readings = r'\\textit\{([^}]+)}'
+        head = body.split('\n辨\n', 1)[0]
+        self.assertEqual(re.findall(readings, head), ['pienX', 'bienX'])
+        distinguish = body.split('\n辨\n', 1)[1].split('\n辧\n', 1)[0]
+        self.assertEqual(re.findall(readings, distinguish), ['bienX', 'beanH', 'phenH'])
+        variant = body.split(r'\item {\Large{辯}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn('\n𧦪\n', variant)
+        self.assertIn('stand between the two halves', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
