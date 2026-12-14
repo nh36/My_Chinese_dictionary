@@ -419,3 +419,12 @@ and 媢, 帽 and 瑁 `mawH`. Eight of nine historical surfaces
 match those graph–reading sets. The ninth is an 冒 heading with
 no parsed reading. This confirms placement, not an omission or
 a separate decision on Schuessler's two printed K. 1062 tables.
+
+### 區 and 禺 closeout
+
+The closed entries bring the book to 7,138 parsed occurrences.
+The original comparison is 727 exact, 122 display-only and 63
+different reading sets. 敺 now includes the `quwX` ‘strike’
+reading attested as a spelling of 毆 at 烏后切. The 27 archived
+區 presentations and 24 禺 presentations have been checked;
+neither series contributes a frozen proposal key.

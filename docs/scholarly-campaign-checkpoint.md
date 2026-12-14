@@ -743,14 +743,32 @@ function of the elements or the exact relation to early 嘉.
 to the campaign ledger leaves 42 original display cases in
 unclosed series. The 12 in 10-10 區 and 11 in 10-11 禺 are
 now adjudicated as `xxx` replacements, not missing readings.
-The first reading pass glosses 15 inherited 區 graphs and 12
-禺 graphs. The original comment and Mand2MC assign the level
-侯 form to 樞, not 饇; the book now displays it there. 喁
-and 顒 share the explicit 魚容切 witnesses, without deciding
-the Old Chinese nasal-final analysis. Next review the direct
-Guangyun screens (33 區 graphs/46 attestations; 26 禺 graphs/
-30 attestations) and the inherited forms lacking an exact
-Guangyun witness. Of 864
+**10-10 區 and 10-11 禺 — bounded reviews complete.** The book
+has 36 and 28 distinct graphs respectively. The 33 區 expressions
+(46 Guangyun attestations) and 26 禺 expressions (30 attestations),
+plus the inherited branches and targeted later witnesses, have
+dispositions. The original comment and Mand2MC identify 樞,
+not 饇, as the bearer of the level 侯 reading; Schuessler further
+distinguishes an elm word from the door pivot. The departing forms
+inherited under 敺 and 軀 are not independently attested in the
+Guangyun, while 毆 explicitly identifies 敺 for the separate
+烏后切 ‘strike’ word. Keep the two doubtful inherited forms
+visible and flagged rather than assigning new glosses to them.
+蓲 and its derivative 櫙 are nested; 䁱 is a gloss comparison,
+not another direct 區 derivative. The later graph 䳼 and the
+Shengfu-listed 𨄅 are deferred as potential expansion.
+
+The 魚容切 of 喁, 顒 and 鰅 is distinct from the open 虞
+and 侯 groupings. The Jiyun supports glosses for both inherited
+readings of 腢 and the inherited open 喁 readings. The source
+also has additional 喁, 腢 and 禺 readings worth a later
+expansion pass; they are not required to close this inventory.
+藕 is under 耦. 萬 is not a phonetic derivative of 禺, 𦦔
+belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
+句, not 禺, in its received shape. The historical phonology
+of the nasal-final readings remains unresolved.
+
+Of 864
 same-series no-reading flags, 854
 are in unclosed series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
@@ -761,6 +779,13 @@ groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
 changes a graph–reading key or parent path.
+
+**Next proposal groups.** Neither 25-35 耎 nor 36-02 敢 is
+active; each has 11 frozen flags. Start with 耎. The received
+耎/需 spellings split between the restored series and the
+existing 10-31 需 rather than duplicating three variants.
+For 36-02, 夏, 厦 and 廈 already match at 01-15; distinguish
+that placement from the missing 敢/嚴 core.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 

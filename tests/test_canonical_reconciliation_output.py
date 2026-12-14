@@ -153,6 +153,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertEqual(re.findall(r'\\textit\{([^}]+)}', yu), ['・iuH'])
         self.assertEqual(re.findall(r'\\textit\{([^}]+)}', shu), ['chiu', '・uw'])
 
+    def test_qu_and_ou_keep_immediate_phonetics_and_distinct_rhyme_witnesses(self):
+        qu = self.entry('10-10')
+        ou = self.entry('10-11')
+        self.assertIn('\n櫙\n', qu.split(r'\item {\Large{蓲}}', 1)[1])
+        self.assertIn('\n藕\n', ou.split(r'\item {\Large{耦}}', 1)[1])
+        fish = ou.split('\n鰅\n', 1)[1].split('\n㷒\n', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', fish), ['ṅiəwṅ', 'ṅiu'])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

@@ -68,7 +68,7 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             'main.tex:01-43:1': 10,
             'main.tex:01-57:1': 34,
             'main.tex:10-10:1': 15,
-            'main.tex:10-11:1': 12,
+            'main.tex:10-11:1': 13,
             'main.tex:18-01:1': 31,
             'main.tex:18-04:1': 7,
             'main.tex:18-09:1': 31,

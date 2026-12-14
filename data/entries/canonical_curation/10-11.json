@@ -302,7 +302,7 @@
       "source_block_id": "main.tex:10-11:1",
       "character": "喁",
       "before": "喁\t%yong2\n{\\large{{\\textsuperscript{or·}}ṅo}},\n\\textit{ṅiəwṅ},\t%ngjowng\t0124m\n%喁\t%yu2\n\\textit{ṅiu},\t%ngju\t0124m\n%喁\t%yong2\n\\textit{ṅuwX};\t%nguwX\t0124m",
-      "after": "喁\t%yong2\n{\\large{{\\textsuperscript{or·}}ṅo}},\n\\textit{ṅiəwṅ} ‘in 噞喁, a fish opening its mouth at the surface’,\t%ngjowng\t0124m\n%喁\t%yu2\n\\textit{ṅiu},\t%ngju\t0124m\n%喁\t%yong2\n\\textit{ṅuwX};\t%nguwX\t0124m",
+      "after": "喁\t%yong2\n{\\large{{\\textsuperscript{or·}}ṅo}},\n\\textit{ṅiəwṅ} ‘in 噞喁, a fish opening its mouth at the surface’,\t%ngjowng\t0124m\n%喁\t%yu2\n\\textit{ṅiu} ‘a fish moving its mouth; a responding sound’,\t%ngju\t0124m\n%喁\t%yong2\n\\textit{ṅuwX} ‘a responding sound’;\t%nguwX\t0124m",
       "readings": [
         {
           "reading": "ṅiəwṅ",
@@ -314,6 +314,26 @@
             "witness": "澤存堂本",
             "location": "小韻 53",
             "url": "https://ytenx.org/kyonh/sieux/53/"
+          }
+        },
+        {
+          "reading": "ṅiu",
+          "english_gloss": "a fish moving its mouth; a responding sound",
+          "fanqie": "元俱切",
+          "source": {
+            "work": "集韻",
+            "location": "平聲虞韻",
+            "url": "https://www.zdic.net/hant/喁"
+          }
+        },
+        {
+          "reading": "ṅuwX",
+          "english_gloss": "a responding sound",
+          "fanqie": "語口切",
+          "source": {
+            "work": "集韻",
+            "location": "上聲厚韻",
+            "url": "https://www.zdic.net/hant/喁"
           }
         }
       ]
@@ -395,16 +415,591 @@
           }
         }
       ]
+    },
+    {
+      "id": "10-11-腢-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:10-11:1",
+      "character": "腢",
+      "before": "腢\t%ou3\n{\\large{{\\textsuperscript{carn·}}ṅo}}, \\textit{ṅiu},\t%ngju\t0124j\n%腢\t%ou3\n\\textit{ṅuwX};\t%nguwX\t0124j",
+      "after": "腢\t%ou3\n{\\large{{\\textsuperscript{carn·}}ṅo}}, \\textit{ṅiu} ‘the front of the shoulder’,\t%ngju\t0124j\n%腢\t%ou3\n\\textit{ṅuwX} ‘the point of the shoulder’;\t%nguwX\t0124j",
+      "readings": [
+        {
+          "reading": "ṅiu",
+          "english_gloss": "the front of the shoulder",
+          "fanqie": "元俱切",
+          "source": {
+            "work": "集韻",
+            "location": "平聲虞韻; 異體字字典 B03683",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=-67909&la=0"
+          }
+        },
+        {
+          "reading": "ṅuwX",
+          "english_gloss": "the point of the shoulder",
+          "fanqie": "語口切",
+          "source": {
+            "work": "集韻",
+            "location": "上聲厚韻; 異體字字典 B03683",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=-67909&la=0"
+          }
+        }
+      ]
     }
   ],
-  "proposed_additions": [],
+  "proposed_additions": [
+    {
+      "character": "堣",
+      "transliteration_latex": "{\\large{\\textsuperscript{terr·}ṅo}},",
+      "render_latex": "堣\n{\\large{\\textsuperscript{terr·}ṅo}},\n\\textit{ṅiu};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiu"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiu",
+          "english": "in 堣夷, the place of sunrise; also written 嵎",
+          "fanqie": "遇俱切",
+          "source_gloss_chinese": "堣夷日所出處書亦作嵎",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 250",
+              "url": "https://ytenx.org/kyonh/sieux/250/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "媀",
+      "transliteration_latex": "{\\large{\\textsuperscript{fem·}ṅo}},",
+      "render_latex": "媀\n{\\large{\\textsuperscript{fem·}ṅo}},\n\\textit{ṅiuH};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiuH"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiuH",
+          "english": "of a woman, be jealous of a man",
+          "fanqie": "牛具切",
+          "source_gloss_chinese": "媀妬也女子妬男子",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 2316",
+              "url": "https://ytenx.org/kyonh/sieux/2316/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "庽",
+      "transliteration_latex": "{\\large{\\textsuperscript{lax·}ṅo}},",
+      "render_latex": "庽\n{\\large{\\textsuperscript{lax·}ṅo}},\n\\textit{ṅiuH};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiuH"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiuH",
+          "english": "lodge or sojourn (also written 寓)",
+          "fanqie": "牛具切",
+          "source_gloss_chinese": "上同",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 2316",
+              "url": "https://ytenx.org/kyonh/sieux/2316/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "湡",
+      "transliteration_latex": "{\\large{\\textsuperscript{aq·}ṅo}},",
+      "render_latex": "湡\n{\\large{\\textsuperscript{aq·}ṅo}},\n\\textit{ṅiu};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiu"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiu",
+          "english": "a marsh in Qi, also written 隅; also a river in Xiangguo",
+          "fanqie": "遇俱切",
+          "source_gloss_chinese": "齊藪名亦作隅爾雅曰齊有海湡又水名在襄國",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 250",
+              "url": "https://ytenx.org/kyonh/sieux/250/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "鍝",
+      "transliteration_latex": "{\\large{\\textsuperscript{met·}ṅo}},",
+      "render_latex": "鍝\n{\\large{\\textsuperscript{met·}ṅo}},\n\\textit{ṅiu};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiu"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiu",
+          "english": "a saw",
+          "fanqie": "遇俱切",
+          "source_gloss_chinese": "鋸也",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 250",
+              "url": "https://ytenx.org/kyonh/sieux/250/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "鰅",
+      "transliteration_latex": "{\\large{\\textsuperscript{pis·}ṅo}},",
+      "render_latex": "鰅\n{\\large{\\textsuperscript{pis·}ṅo}},\n\\textit{ṅiəwṅ};\n\\textit{ṅiu};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiəwṅ",
+          "ṅiu"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiəwṅ",
+          "english": "a patterned fish said to occur in Lelang",
+          "fanqie": "魚容切",
+          "source_gloss_chinese": "魚名說文曰皮有文出樂浪又音隅",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 53",
+              "url": "https://ytenx.org/kyonh/sieux/53/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṅiu",
+          "english": "a patterned fish said to occur in Lelang",
+          "fanqie": "遇俱切",
+          "source_gloss_chinese": "魚名有文出樂浪",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 250",
+              "url": "https://ytenx.org/kyonh/sieux/250/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "㷒",
+      "transliteration_latex": "{\\large{\\textsuperscript{ign·}ṅo}},",
+      "render_latex": "㷒\n{\\large{\\textsuperscript{ign·}ṅo}},\n\\textit{ṅiu};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiu"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiu",
+          "english": "cook food",
+          "fanqie": "遇俱切",
+          "source_gloss_chinese": "拔器煑食",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 250",
+              "url": "https://ytenx.org/kyonh/sieux/250/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "㼴",
+      "transliteration_latex": "{\\large{ṅo\\textsuperscript{·teg}}},",
+      "render_latex": "㼴\n{\\large{ṅo\\textsuperscript{·teg}}},\n\\textit{ṅuwX};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅuwX"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅuwX",
+          "english": "a kind of jar",
+          "fanqie": "五口切",
+          "source_gloss_chinese": "盎名",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 1961",
+              "url": "https://ytenx.org/kyonh/sieux/1961/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "𤸒",
+      "transliteration_latex": "{\\large{\\textsuperscript{infirm·}ṅo}},",
+      "render_latex": "𤸒\n{\\large{\\textsuperscript{infirm·}ṅo}},\n\\textit{ṅiuH};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiuH"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiuH",
+          "english": "a wart",
+          "fanqie": "牛具切",
+          "source_gloss_chinese": "疣病",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 2316",
+              "url": "https://ytenx.org/kyonh/sieux/2316/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "𧍪",
+      "transliteration_latex": "{\\large{\\textsuperscript{serp·}ṅo}},",
+      "render_latex": "𧍪\n{\\large{\\textsuperscript{serp·}ṅo}},\n\\textit{ṅiu};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiu"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiu",
+          "english": "in 𧑒𧍪, an edible cicada-like insect, also called 青蚨",
+          "fanqie": "遇俱切",
+          "source_gloss_chinese": "搜神記曰𧑒𧍪似蟬而長味辛美可食一名青蚨異物志云𧑒𧍪子如蠶子著草葉得其子母自飛來就之",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 250",
+              "url": "https://ytenx.org/kyonh/sieux/250/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "𨜖",
+      "transliteration_latex": "{\\large{ṅo}},",
+      "render_latex": "𨜖\n{\\large{ṅo}},\n\\textit{ṅiu};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiu"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiu",
+          "english": "a place name",
+          "fanqie": "遇俱切",
+          "source_gloss_chinese": "地名",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 250",
+              "url": "https://ytenx.org/kyonh/sieux/250/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "𩤛",
+      "transliteration_latex": "{\\large{\\textsuperscript{equ·}ṅo}},",
+      "render_latex": "𩤛\n{\\large{\\textsuperscript{equ·}ṅo}},\n\\textit{ṅiəwṅ};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiəwṅ"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiəwṅ",
+          "english": "cited from the Guangcang as another spelling of 顒",
+          "fanqie": "魚容切",
+          "source_gloss_chinese": "上同見廣蒼",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 53",
+              "url": "https://ytenx.org/kyonh/sieux/53/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "𪃍",
+      "transliteration_latex": "{\\large{ṅo\\textsuperscript{·av}}},",
+      "render_latex": "𪃍\n{\\large{ṅo\\textsuperscript{·av}}},\n\\textit{ṅiu};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiu"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiu",
+          "english": "an owl-like bird from the Shanhaijing with a human face and four eyes",
+          "fanqie": "遇俱切",
+          "source_gloss_chinese": "鳥名狀如梟人面四目而有耳見則天下大旱出山海經",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 250",
+              "url": "https://ytenx.org/kyonh/sieux/250/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "藕",
+      "transliteration_latex": "{\\large{\\textsuperscript{herb·}ṅo}},",
+      "render_latex": "藕\n{\\large{\\textsuperscript{herb·}ṅo}},\n\\textit{ṅuwX};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅuwX"
+        ],
+        "authoritative_source": "廣韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅuwX",
+          "english": "lotus root",
+          "fanqie": "五口切",
+          "source_gloss_chinese": "爾雅曰荷芙蕖其根藕五口切六",
+          "sources": [
+            {
+              "work": "廣韻",
+              "witness": "澤存堂本",
+              "location": "小韻 1961",
+              "url": "https://ytenx.org/kyonh/sieux/1961/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "source": "Received graphic composition",
+        "parent_character": "耦"
+      }
+    },
+    {
+      "character": "㥥",
+      "transliteration_latex": "{\\large{ṅo\\textsuperscript{·cor}}},",
+      "render_latex": "㥥\n{\\large{ṅo\\textsuperscript{·cor}}},\n\\textit{ṅiu};",
+      "mc_resolution": {
+        "display_forms": [
+          "ṅiu"
+        ],
+        "authoritative_source": "集韻"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiu",
+          "english": "be glad; also a place name",
+          "fanqie": "元俱切",
+          "sources": [
+            {
+              "work": "集韻",
+              "location": "虞韻; 異體字字典 C03795",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=85417&la=0"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-top-level",
+        "source": "Received graphic composition"
+      }
+    }
+  ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The velar-nasal readings of both 喁 and 顒 are explicitly attested together at 魚容切 in 鍾. This is separate from the open 虞 of 禺 and the 侯 readings of 偶 and 耦. The coexistence of these readings does not by itself establish the Old Chinese relationship between the open and nasal-final groups.",
+    "text": "The velar-nasal readings of both 喁 and 顒 are explicitly attested together at 魚容切 in 鍾. This is separate from the open 虞 of 禺 and the 侯 readings of 偶 and 耦. The coexistence of these readings does not by itself establish the Old Chinese relationship between the open and nasal-final groups. 鰅 likewise has separate rhyme-book attestations at 魚容切 and 遇俱切. 萬 is not assigned to a 禺 phonetic series merely on the basis of its received shape. 藕 is placed under 耦, its immediate phonetic. The \\textit{Jiyun} attests the two inherited open readings of 喁 as well as a rising 虞 reading outside this entry's inherited set. It treats 腢 and 髃 as spellings of a shoulder term. This is not a reason to import every late reading of either graph into the other.",
     "sources": [
       {
         "work": "廣韻",
         "witness": "澤存堂本"
+      },
+      {
+        "work": "Schuessler 2009",
+        "citation": "10-10 (K. 122), pp. 147–148; 10-11 (K. 124), p. 148."
+      },
+      {
+        "work": "集韻",
+        "citation": "Selected readings collated against 教育部異體字字典."
+      }
+    ]
+  },
+  "entry_hierarchy": {
+    "nodes": [
+      {
+        "display_line": "{\\Large{耦}}",
+        "key_character": "耦",
+        "key_characters": [
+          "耦"
+        ]
       }
     ]
   }
