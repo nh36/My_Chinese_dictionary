@@ -790,3 +790,14 @@ parsed same-series readings. 念, 稔, 腍 and 敜 match exactly.
 readings. Four historical surfaces differ only in display;
 the other two gain readings. The placement and head-graph
 dispositions leave 637 unadjudicated same-series no-reading flags.
+
+### 38-29 參: retain five head readings and keep 𥤇 under 篸
+
+The book has 7,636 parsed occurrences across 950 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,666 exact, 87 partial, 11 different, and 713 without
+parsed same-series readings. 驂, 慘, 糝 and 摻 match exactly;
+參 and 槮 retain their inherited readings with additions. Of
+twelve historical surfaces, eight differ only in display and
+four gain readings. The placement and head-graph dispositions
+leave 631 unadjudicated same-series no-reading flags.

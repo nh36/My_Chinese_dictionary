@@ -446,6 +446,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         speech = body.split('\n諗\n', 1)[1].split('\n𦁤\n', 1)[0]
         self.assertEqual(re.findall(readings, speech), ['śimX', 'ñimX'])
 
+    def test_san_keeps_exact_witnesses_and_the_grain_graph_under_zan(self):
+        body = self.entry('38-29').split(r'\par ', 1)[0]
+        readings = r'\\textit\{([^}]+)}'
+        head = body.split('\n曑\n', 1)[0]
+        self.assertEqual(re.findall(readings, head), ['śim', 'tshəm', 'tṣhim', 'sam', 'tshəmH'])
+        trees = body.split('\n槮\n', 1)[1].split('\n驂\n', 1)[0]
+        self.assertEqual(re.findall(readings, trees), ['ṣim', 'tṣhim', 'ṣimX', 'səmX'])
+        spelling = body.split(r'\item {\Large{篸}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        tall_grain = spelling.split('\n𥤇\n', 1)[1]
+        self.assertIn(r"\textit{tṣhim} ‘tall, of a grain plant’", tall_grain)
+        unfilled = body.split('\n穇\n', 1)[1].split('\n墋\n', 1)[0]
+        self.assertEqual(re.findall(readings, unfilled), ['ṣam', 'tṣhim'])
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
