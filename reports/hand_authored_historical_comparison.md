@@ -223,3 +223,11 @@ were not missing frozen proposals; they come from the bounded received
 dictionary collation. The five 詑 readings belong to that graph, not
 silently to the inherited 訑, and the added 柁 does not duplicate 舵's
 archival placement.
+
+### After the direct 也 and 施 inventory pass
+
+The book has 6,921 parsed occurrences in 922 series. Of the 912
+original occurrences, 800 match exactly, 72 differ only in display,
+and 40 have changed reading sets. These changes are confined to the
+newly glossed and differentiated 18-09 readings. The archived
+comparison classes are unchanged, including the match for 舵.

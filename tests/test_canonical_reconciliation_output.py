@@ -86,6 +86,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(body, r"\n㸰\n[^\n]+\n\\textit\{dwa\} ‘an ox without horns’;\n"
                                r"\\textit\{khwa\} ‘an ox without horns’")
 
+    def test_ta_indexes_the_exact_pool_readings_and_shi_descendants(self):
+        body = self.entry('18-09').split(r'\par ', 1)[0]
+        pool = body.split('\n池\t', 1)[1].split('\n竾', 1)[0]
+        self.assertIn(r"\textit{ḍie} ‘a pool of standing water; a surname’", pool)
+        self.assertIn(r"\textit{da} ‘in 虖池, a name of a river in Bingzhou’", pool)
+        subgroup = body.split(r'\item {\Large{施}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertRegex(subgroup, r"\n箷\n[^\n]+\n\\textit\{yie\} ‘a rack for clothes’")
+        spear = subgroup.split('\n鍦\n', 1)[1].split('\n䗐', 1)[0]
+        for reading in ('śie', 'jiae', 'śieH'):
+            self.assertIn(rf"\textit{{{reading}}} ‘a short spear’", spear)
+
     def test_sha_readings_and_nested_suo(self):
         body = self.entry('18-15')
         inherited, additions = body.split('% Proposed additions', 1)

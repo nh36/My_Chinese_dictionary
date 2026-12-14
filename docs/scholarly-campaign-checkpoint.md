@@ -558,7 +558,7 @@ separate readings for shuttle, oak and drain trough; the stacked oak
 Schuessler's objection to the historical elephant analysis of 豫 while
 retaining the inherited notation; the early interpretation is unresolved.
 
-**18-09 也/它 — direct 它 inventory published; series still open.**
+**18-09 也/它 — direct inventories published; closeout pending.**
 The split-item parser repair recovers 訑's three printed readings
 under 也 and the descendants of 佗. Restored the graph 他 for the `tha`
 previously printed after 地, and reconciled the received readings of
@@ -578,8 +578,11 @@ direct 它 candidates from that list are indexed. 詑 has five exact
 specifically cited as a variant at 香支切. 柁 and 舵 share the 徒可切
 rudder reading but have different semantic components. 𩨭 shares the
 去靴切 gloss of 𩨷; the lexical equivalence does not imply a shared
-received phonetic. Continue the 也 and 㐌/施 branches and the remaining
-inherited and later-witness questions before closing the series.
+received phonetic. The published 也 and 㐌/施 pass now displays all
+65 exact graphs in the bounded direct list. It distinguishes 池 the
+pool from the river name, the two 㐌 personal names, and the 施
+descendants in their inherited branch. Two derived spellings
+𧦭 and 𣵻 and the final historical dispositions are still pending.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 

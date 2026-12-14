@@ -207,7 +207,12 @@
   },
   "entry_hierarchy": {
     "top_level_head": "它",
-    "nodes": []
+    "nodes": [
+      {
+        "key_character": "施",
+        "display_line": "{\\Large{施}}"
+      }
+    ]
   },
   "candidate_source_strategy": "tex_gsr_prefixes",
   "candidate_source_tokens": [
@@ -1043,6 +1048,11 @@
             "witness": "澤存堂本",
             "location": "小韻 729",
             "url": "https://ytenx.org/kyonh/sieux/729/"
+          },
+          {
+            "work": "集韻",
+            "location": "卷三, 戈韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/戈第八"
           }
         ]
       },
@@ -1067,6 +1077,19 @@
             "witness": "澤存堂本",
             "location": "小韻 729",
             "url": "https://ytenx.org/kyonh/sieux/729/"
+          }
+        },
+        {
+          "id": "18-09-𡩆-da-jiyun",
+          "status": "approved",
+          "reading": "da",
+          "english": "a sack or joined saddlebags",
+          "fanqie": "唐何切",
+          "source_gloss_chinese": "囊也一曰馬上連囊",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 戈韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/戈第八"
           }
         }
       ]
@@ -1408,6 +1431,11 @@
             "witness": "澤存堂本",
             "location": "小韻 729",
             "url": "https://ytenx.org/kyonh/sieux/729/"
+          },
+          {
+            "work": "集韻",
+            "location": "卷三, 戈韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/戈第八"
           }
         ]
       },
@@ -1432,6 +1460,19 @@
             "witness": "澤存堂本",
             "location": "小韻 729",
             "url": "https://ytenx.org/kyonh/sieux/729/"
+          }
+        },
+        {
+          "id": "18-09-𩉺-da-jiyun",
+          "status": "approved",
+          "reading": "da",
+          "english": "a harness strap at the tail of a horse",
+          "fanqie": "唐何切",
+          "source_gloss_chinese": "説文馬尾𩉺也今之般緧或从㐌",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 戈韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/戈第八"
           }
         }
       ],
@@ -1579,6 +1620,11 @@
             "witness": "澤存堂本",
             "location": "小韻 758",
             "url": "https://ytenx.org/kyonh/sieux/758/"
+          },
+          {
+            "work": "集韻",
+            "location": "卷三, 戈韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/戈第八"
           }
         ]
       },
@@ -1604,6 +1650,19 @@
             "location": "小韻 758",
             "url": "https://ytenx.org/kyonh/sieux/758/"
           }
+        },
+        {
+          "id": "18-09-𩨭-khiwa-jiyun",
+          "status": "approved",
+          "reading": "khiwa",
+          "english": "ailment of the feet",
+          "fanqie": "丘靴切",
+          "source_gloss_chinese": "足病皃",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 戈韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/戈第八"
+          }
         }
       ],
       "semantic_assignment": {
@@ -1617,7 +1676,7 @@
       "character": "柁",
       "in_tex": false,
       "transliteration_latex": "{\\large{\\textsuperscript{arb·}lay}},",
-      "render_latex": "柁\n{\\large{\\textsuperscript{arb·}lay}},\n\\textit{daX};",
+      "render_latex": "柁\n{\\large{\\textsuperscript{arb·}lay}},\n\\textit{daX};\n\\textit{da};",
       "editorial_decision": {
         "id": "gsc-18-09-柁",
         "status": "independently-verified-and-incorporated",
@@ -1629,6 +1688,11 @@
             "witness": "澤存堂本",
             "location": "小韻 1735",
             "url": "https://ytenx.org/kyonh/sieux/1735/"
+          },
+          {
+            "work": "集韻",
+            "location": "卷三, 戈韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/戈第八"
           }
         ]
       },
@@ -1636,7 +1700,8 @@
         "status": "independently-verified",
         "authoritative_source": "廣韻",
         "display_forms": [
-          "daX"
+          "daX",
+          "da"
         ],
         "needs_investigation": false
       },
@@ -1654,6 +1719,19 @@
             "location": "小韻 1735",
             "url": "https://ytenx.org/kyonh/sieux/1735/"
           }
+        },
+        {
+          "id": "18-09-柁-da-jiyun",
+          "status": "approved",
+          "reading": "da",
+          "english": "of leaves, to fall",
+          "fanqie": "唐何切",
+          "source_gloss_chinese": "木葉落",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 戈韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/戈第八"
+          }
         }
       ],
       "semantic_assignment": {
@@ -1661,6 +1739,1264 @@
         "position": "prefix-dot",
         "semantic_component": "木",
         "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "䄬",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{gran·}lay}},",
+      "render_latex": "䄬\n{\\large{\\textsuperscript{gran·}lay}},\n\\textit{yie};",
+      "editorial_decision": {
+        "id": "gsc-18-09-䄬",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "yie"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-䄬-yie",
+          "status": "approved",
+          "reading": "yie",
+          "english": "move or transfer, also written 移",
+          "fanqie": "弋支切",
+          "source_gloss_chinese": "上同",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "gran",
+        "position": "prefix-dot",
+        "semantic_component": "禾",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "衪",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{vest·}lay}},",
+      "render_latex": "衪\n{\\large{\\textsuperscript{vest·}lay}},\n\\textit{yie};\n\\textit{yieX};",
+      "editorial_decision": {
+        "id": "gsc-18-09-衪",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1222",
+            "url": "https://ytenx.org/kyonh/sieux/1222/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "yie",
+          "yieX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-衪-yie",
+          "status": "approved",
+          "reading": "yie",
+          "english": "a sleeve",
+          "fanqie": "弋支切",
+          "source_gloss_chinese": "衣袖",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        },
+        {
+          "id": "18-09-衪-yieX",
+          "status": "approved",
+          "reading": "yieX",
+          "english": "an inner sleeve",
+          "fanqie": "移爾切",
+          "source_gloss_chinese": "衣中袖也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1222",
+            "url": "https://ytenx.org/kyonh/sieux/1222/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "vest",
+        "position": "prefix-dot",
+        "semantic_component": "衣",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "𢻫",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{lay\\textsuperscript{·fer}}},",
+      "render_latex": "𢻫\n{\\large{lay\\textsuperscript{·fer}}},\n\\textit{śie};",
+      "editorial_decision": {
+        "id": "gsc-18-09-𢻫",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 118",
+            "url": "https://ytenx.org/kyonh/sieux/118/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "śie"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-𢻫-śie",
+          "status": "approved",
+          "reading": "śie",
+          "english": "spread out",
+          "fanqie": "式支切",
+          "source_gloss_chinese": "說文敷也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 118",
+            "url": "https://ytenx.org/kyonh/sieux/118/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "fer",
+        "position": "suffix-dot",
+        "semantic_component": "攴",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "䪧",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{son·}lay}},",
+      "render_latex": "䪧\n{\\large{\\textsuperscript{son·}lay}},\n\\textit{ḍie};",
+      "editorial_decision": {
+        "id": "gsc-18-09-䪧",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 126",
+            "url": "https://ytenx.org/kyonh/sieux/126/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḍie"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-䪧-ḍie",
+          "status": "approved",
+          "reading": "ḍie",
+          "english": "in 咸䪧, the name of a musical work",
+          "fanqie": "直離切",
+          "source_gloss_chinese": "咸䪧黃帝樂名樂記作池",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 126",
+            "url": "https://ytenx.org/kyonh/sieux/126/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "son",
+        "position": "prefix-dot",
+        "semantic_component": "音",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "䶔",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{dent·}lay}},",
+      "render_latex": "䶔\n{\\large{\\textsuperscript{dent·}lay}},\n\\textit{ḍie};",
+      "editorial_decision": {
+        "id": "gsc-18-09-䶔",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 126",
+            "url": "https://ytenx.org/kyonh/sieux/126/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "ḍie"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-䶔-ḍie",
+          "status": "approved",
+          "reading": "ḍie",
+          "english": "the gums",
+          "fanqie": "直離切",
+          "source_gloss_chinese": "齒齗",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 126",
+            "url": "https://ytenx.org/kyonh/sieux/126/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "dent",
+        "position": "prefix-dot",
+        "semantic_component": "齒",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "忚",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{cor·}lay}},",
+      "render_latex": "忚\n{\\large{\\textsuperscript{cor·}lay}},\n\\textit{hey};",
+      "editorial_decision": {
+        "id": "gsc-18-09-忚",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 307",
+            "url": "https://ytenx.org/kyonh/sieux/307/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "hey"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-忚-hey",
+          "status": "approved",
+          "reading": "hey",
+          "english": "contemptuous or deceitful in appearance",
+          "fanqie": "呼雞切",
+          "source_gloss_chinese": "欺慢之皃",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 307",
+            "url": "https://ytenx.org/kyonh/sieux/307/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "cor",
+        "position": "prefix-dot",
+        "semantic_component": "心",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "𤜣",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{can·}lay}},",
+      "render_latex": "𤜣\n{\\large{\\textsuperscript{can·}lay}},\n\\textit{jieX};\n\\textit{źieX};",
+      "editorial_decision": {
+        "id": "gsc-18-09-𤜣",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1201",
+            "url": "https://ytenx.org/kyonh/sieux/1201/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1235",
+            "url": "https://ytenx.org/kyonh/sieux/1235/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "jieX",
+          "źieX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-𤜣-jieX",
+          "status": "approved",
+          "reading": "jieX",
+          "english": "in the animal name 𤜣狼",
+          "fanqie": "承紙切",
+          "source_gloss_chinese": "𤜣狼",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1201",
+            "url": "https://ytenx.org/kyonh/sieux/1201/"
+          }
+        },
+        {
+          "id": "18-09-𤜣-źieX",
+          "status": "approved",
+          "reading": "źieX",
+          "english": "a fabulous fox-like animal whose appearance portends war",
+          "fanqie": "神帋（紙）切",
+          "source_gloss_chinese": "獸名似狐出則有兵",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1235",
+            "url": "https://ytenx.org/kyonh/sieux/1235/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "can",
+        "position": "prefix-dot",
+        "semantic_component": "犬",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "肔",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{carn·}lay}},",
+      "render_latex": "肔\n{\\large{\\textsuperscript{carn·}lay}},\n\\textit{yieX};",
+      "editorial_decision": {
+        "id": "gsc-18-09-肔",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1222",
+            "url": "https://ytenx.org/kyonh/sieux/1222/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "yieX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-肔-yieX",
+          "status": "approved",
+          "reading": "yieX",
+          "english": "draw out the intestines",
+          "fanqie": "移爾切",
+          "source_gloss_chinese": "引腸莊子云萇弘肔崔譔注云肔裂也又敕紙切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1222",
+            "url": "https://ytenx.org/kyonh/sieux/1222/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "carn",
+        "position": "prefix-dot",
+        "semantic_component": "肉",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "𦧇",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{lingu·}lay}},",
+      "render_latex": "𦧇\n{\\large{\\textsuperscript{lingu·}lay}},\n\\textit{źieX};",
+      "editorial_decision": {
+        "id": "gsc-18-09-𦧇",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1235",
+            "url": "https://ytenx.org/kyonh/sieux/1235/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "źieX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-𦧇-źieX",
+          "status": "approved",
+          "reading": "źieX",
+          "english": "lick, also written 舓",
+          "fanqie": "神帋（紙）切",
+          "source_gloss_chinese": "上同",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1235",
+            "url": "https://ytenx.org/kyonh/sieux/1235/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "lingu",
+        "position": "prefix-dot",
+        "semantic_component": "舌",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "灺",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{ign·}lay}},",
+      "render_latex": "灺\n{\\large{\\textsuperscript{ign·}lay}},\n\\textit{dziaeX};",
+      "editorial_decision": {
+        "id": "gsc-18-09-灺",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1771",
+            "url": "https://ytenx.org/kyonh/sieux/1771/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "dziaeX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-灺-dziaeX",
+          "status": "approved",
+          "reading": "dziaeX",
+          "english": "the burnt end of a candlewick",
+          "fanqie": "徐野切",
+          "source_gloss_chinese": "燭㶳徐野切三",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1771",
+            "url": "https://ytenx.org/kyonh/sieux/1771/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "ign",
+        "position": "prefix-dot",
+        "semantic_component": "火",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "貤",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{conch·}lay}},",
+      "render_latex": "貤\n{\\large{\\textsuperscript{conch·}lay}},\n\\textit{yieH};\n\\textit{yiyH};\n\\textit{jiyH};",
+      "editorial_decision": {
+        "id": "gsc-18-09-貤",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2167",
+            "url": "https://ytenx.org/kyonh/sieux/2167/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2239",
+            "url": "https://ytenx.org/kyonh/sieux/2239/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2240",
+            "url": "https://ytenx.org/kyonh/sieux/2240/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "yieH",
+          "yiyH",
+          "jiyH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-貤-yieH",
+          "status": "approved",
+          "reading": "yieH",
+          "english": "the order of things laid one over another",
+          "fanqie": "以豉切",
+          "source_gloss_chinese": "物之重次也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2167",
+            "url": "https://ytenx.org/kyonh/sieux/2167/"
+          }
+        },
+        {
+          "id": "18-09-貤-yiyH",
+          "status": "approved",
+          "reading": "yiyH",
+          "english": "the order of things laid one over another",
+          "fanqie": "羊至切",
+          "source_gloss_chinese": "重物次第",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2239",
+            "url": "https://ytenx.org/kyonh/sieux/2239/"
+          }
+        },
+        {
+          "id": "18-09-貤-jiyH",
+          "status": "approved",
+          "reading": "jiyH",
+          "english": "the order of things laid one over another",
+          "fanqie": "神至切",
+          "source_gloss_chinese": "重物次第",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2240",
+            "url": "https://ytenx.org/kyonh/sieux/2240/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "conch",
+        "position": "prefix-dot",
+        "semantic_component": "貝",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "拸",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{man·}lay}},",
+      "render_latex": "拸\n{\\large{\\textsuperscript{man·}lay}},\n\\textit{yie};",
+      "editorial_decision": {
+        "id": "gsc-18-09-拸",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "yie"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-拸-yie",
+          "status": "approved",
+          "reading": "yie",
+          "english": "add",
+          "fanqie": "弋支切",
+          "source_gloss_chinese": "加也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "man",
+        "position": "prefix-dot",
+        "semantic_component": "手",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "絁",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{ser·}lay}},",
+      "render_latex": "絁\n{\\large{\\textsuperscript{ser·}lay}},\n\\textit{śie};",
+      "editorial_decision": {
+        "id": "gsc-18-09-絁",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 118",
+            "url": "https://ytenx.org/kyonh/sieux/118/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "śie"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-絁-śie",
+          "status": "approved",
+          "reading": "śie",
+          "english": "coarse silk, also written 䌳",
+          "fanqie": "式支切",
+          "source_gloss_chinese": "俗",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 118",
+            "url": "https://ytenx.org/kyonh/sieux/118/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "ser",
+        "position": "prefix-dot",
+        "semantic_component": "糸",
+        "source": "Received graph and existing semantic inventory"
+      }
+    },
+    {
+      "character": "箷",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{bamb·}lay}},",
+      "render_latex": "箷\n{\\large{\\textsuperscript{bamb·}lay}},\n\\textit{yie};",
+      "editorial_decision": {
+        "id": "gsc-18-09-箷",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "yie"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-箷-yie",
+          "status": "approved",
+          "reading": "yie",
+          "english": "a rack for clothes",
+          "fanqie": "弋支切",
+          "source_gloss_chinese": "衣架",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "bamb",
+        "position": "prefix-dot",
+        "semantic_component": "竹",
+        "source": "Received graph and existing semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "施",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "𥠥",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{gran·}lay}},",
+      "render_latex": "𥠥\n{\\large{\\textsuperscript{gran·}lay}},\n\\textit{yie};",
+      "editorial_decision": {
+        "id": "gsc-18-09-𥠥",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "yie"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-𥠥-yie",
+          "status": "approved",
+          "reading": "yie",
+          "english": "a rack for clothes; a low stand in front of a couch",
+          "fanqie": "弋支切",
+          "source_gloss_chinese": "上同又榻前几",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "gran",
+        "position": "prefix-dot",
+        "semantic_component": "禾",
+        "source": "Received graph and existing semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "施",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "暆",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{sol·}lay}},",
+      "render_latex": "暆\n{\\large{\\textsuperscript{sol·}lay}},\n\\textit{yie};",
+      "editorial_decision": {
+        "id": "gsc-18-09-暆",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "yie"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-暆-yie",
+          "status": "approved",
+          "reading": "yie",
+          "english": "in 東暆, the name of a county in Lelang",
+          "fanqie": "弋支切",
+          "source_gloss_chinese": "東暆縣在樂浪",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "sol",
+        "position": "prefix-dot",
+        "semantic_component": "日",
+        "source": "Received graph and existing semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "施",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "鍦",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{met·}lay}},",
+      "render_latex": "鍦\n{\\large{\\textsuperscript{met·}lay}},\n\\textit{śie};\n\\textit{jiae};\n\\textit{śieH};",
+      "editorial_decision": {
+        "id": "gsc-18-09-鍦",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 118",
+            "url": "https://ytenx.org/kyonh/sieux/118/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 789",
+            "url": "https://ytenx.org/kyonh/sieux/789/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2178",
+            "url": "https://ytenx.org/kyonh/sieux/2178/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "śie",
+          "jiae",
+          "śieH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-鍦-śie",
+          "status": "approved",
+          "reading": "śie",
+          "english": "a short spear",
+          "fanqie": "式支切",
+          "source_gloss_chinese": "短矛",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 118",
+            "url": "https://ytenx.org/kyonh/sieux/118/"
+          }
+        },
+        {
+          "id": "18-09-鍦-jiae",
+          "status": "approved",
+          "reading": "jiae",
+          "english": "a short spear",
+          "fanqie": "視遮切",
+          "source_gloss_chinese": "",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 789",
+            "url": "https://ytenx.org/kyonh/sieux/789/"
+          }
+        },
+        {
+          "id": "18-09-鍦-śieH",
+          "status": "approved",
+          "reading": "śieH",
+          "english": "a short spear",
+          "fanqie": "施智切",
+          "source_gloss_chinese": "短矛",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2178",
+            "url": "https://ytenx.org/kyonh/sieux/2178/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "met",
+        "position": "prefix-dot",
+        "semantic_component": "金",
+        "source": "Received graph and existing semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "施",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "䗐",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{lay\\textsuperscript{·serp}}},",
+      "render_latex": "䗐\n{\\large{lay\\textsuperscript{·serp}}},\n\\textit{śie};\n\\textit{śieH};",
+      "editorial_decision": {
+        "id": "gsc-18-09-䗐",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 118",
+            "url": "https://ytenx.org/kyonh/sieux/118/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2178",
+            "url": "https://ytenx.org/kyonh/sieux/2178/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "śie",
+          "śieH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-䗐-śie",
+          "status": "approved",
+          "reading": "śie",
+          "english": "a grain pest",
+          "fanqie": "式支切",
+          "source_gloss_chinese": "米榖中蟲",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 118",
+            "url": "https://ytenx.org/kyonh/sieux/118/"
+          }
+        },
+        {
+          "id": "18-09-䗐-śieH",
+          "status": "approved",
+          "reading": "śieH",
+          "english": "a small black insect infesting stored grain",
+          "fanqie": "施智切",
+          "source_gloss_chinese": "爾雅曰蛄䗐強䖹郭璞云今米穀中蠹小黑蟲是也建平人呼爲䖹子",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2178",
+            "url": "https://ytenx.org/kyonh/sieux/2178/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "serp",
+        "position": "suffix-dot",
+        "semantic_component": "虫",
+        "source": "Received graph and existing semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "施",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "𥍸",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{iacul·}lay}},",
+      "render_latex": "𥍸\n{\\large{\\textsuperscript{iacul·}lay}},\n\\textit{jiae};",
+      "editorial_decision": {
+        "id": "gsc-18-09-𥍸",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 789",
+            "url": "https://ytenx.org/kyonh/sieux/789/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "jiae"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-𥍸-jiae",
+          "status": "approved",
+          "reading": "jiae",
+          "english": "a short spear",
+          "fanqie": "視遮切",
+          "source_gloss_chinese": "並上同",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 789",
+            "url": "https://ytenx.org/kyonh/sieux/789/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "iacul",
+        "position": "prefix-dot",
+        "semantic_component": "矛",
+        "source": "Received graph and existing semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "施",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "崺",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{mon·}lay}},",
+      "render_latex": "崺\n{\\large{\\textsuperscript{mon·}lay}},\n\\textit{yieX};",
+      "editorial_decision": {
+        "id": "gsc-18-09-崺",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1222",
+            "url": "https://ytenx.org/kyonh/sieux/1222/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "yieX"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-崺-yieX",
+          "status": "approved",
+          "reading": "yieX",
+          "english": "in 峛崺, the appearance of a sand hill",
+          "fanqie": "移爾切",
+          "source_gloss_chinese": "峛崺沙丘狀峛音邐",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1222",
+            "url": "https://ytenx.org/kyonh/sieux/1222/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "mon",
+        "position": "prefix-dot",
+        "semantic_component": "山",
+        "source": "Received graph and existing semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "施",
+        "source": "Received graphic composition"
+      }
+    },
+    {
+      "character": "㒾",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{pile·}lay}},",
+      "render_latex": "㒾\n{\\large{\\textsuperscript{pile·}lay}},\n\\textit{yieH};\n\\textit{śieH};",
+      "editorial_decision": {
+        "id": "gsc-18-09-㒾",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Retain the exact 18-09 spelling and its attested lexical readings.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2167",
+            "url": "https://ytenx.org/kyonh/sieux/2167/"
+          },
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2178",
+            "url": "https://ytenx.org/kyonh/sieux/2178/"
+          }
+        ]
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "yieH",
+          "śieH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-09-㒾-yieH",
+          "status": "approved",
+          "reading": "yieH",
+          "english": "a face covering",
+          "fanqie": "以豉切",
+          "source_gloss_chinese": "㒾𠕦面衣又失智切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2167",
+            "url": "https://ytenx.org/kyonh/sieux/2167/"
+          }
+        },
+        {
+          "id": "18-09-㒾-śieH",
+          "status": "approved",
+          "reading": "śieH",
+          "english": "a face covering",
+          "fanqie": "施智切",
+          "source_gloss_chinese": "㒾𠕦面衣",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2178",
+            "url": "https://ytenx.org/kyonh/sieux/2178/"
+          }
+        }
+      ],
+      "semantic_assignment": {
+        "abbreviation": "pile",
+        "position": "prefix-dot",
+        "semantic_component": "冃",
+        "source": "Received graph and existing semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-inherited-node",
+        "parent_character": "施",
+        "source": "Received graphic composition"
       }
     }
   ],
@@ -5007,11 +6343,562 @@
           }
         }
       ]
+    },
+    {
+      "id": "18-09-匜-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "匜",
+      "before": "匜\t%yi2\n\\textit{yie}\t%0004n",
+      "after": "匜\t%yi2\n\\textit{yie} ‘a pouring vessel’\t%0004n\n\\textit{yieX} ‘a handled vessel for pouring water’;",
+      "readings": [
+        {
+          "reading": "yie",
+          "fanqie": "弋支切",
+          "english_gloss": "a pouring vessel",
+          "source_gloss": "杯匜似桸可以注水又羊氏切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        },
+        {
+          "reading": "yieX",
+          "fanqie": "移爾切",
+          "english_gloss": "a handled vessel for pouring water",
+          "source_gloss": "杯匜有柄可以注水又音移",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1222",
+            "url": "https://ytenx.org/kyonh/sieux/1222/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-也-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "也",
+      "before": "也\n{\\large{lay}},\n%ye3\n\\textit{yaeX};\t\t%0004g",
+      "after": "也\n{\\large{lay}},\n%ye3\n\\textit{yaeX} ‘a sentence-final particle’;\t\t%0004g",
+      "readings": [
+        {
+          "reading": "yaeX",
+          "fanqie": "羊者切",
+          "english_gloss": "a sentence-final particle",
+          "source_gloss": "語助辝之終也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1766",
+            "url": "https://ytenx.org/kyonh/sieux/1766/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-迆-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "迆",
+      "before": "迆\t%yi2\n{\\large{{\\textsuperscript{amb·}}lay}},\n\\textit{yie};\t\t%0004r",
+      "after": "迆\t%yi2\n{\\large{{\\textsuperscript{amb·}}lay}},\n\\textit{yie} ‘in 逶迆, winding or trailing’;\t\t%0004r\n\\textit{yieX} ‘in 邐迆, extending continuously’;",
+      "readings": [
+        {
+          "reading": "yie",
+          "fanqie": "弋支切",
+          "english_gloss": "in 逶迆, winding or trailing",
+          "source_gloss": "逶迆又移爾切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        },
+        {
+          "reading": "yieX",
+          "fanqie": "移爾切",
+          "english_gloss": "in 邐迆, extending continuously",
+          "source_gloss": "邐迆連接",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1222",
+            "url": "https://ytenx.org/kyonh/sieux/1222/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-酏-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "酏",
+      "before": "酏\t%yi2\n{\\large{{\\textsuperscript{vin·}}lay}},\n\\textit{yie};\t\t%0004s",
+      "after": "酏\t%yi2\n{\\large{{\\textsuperscript{vin·}}lay}},\n\\textit{yie} ‘an alcoholic drink’;\t\t%0004s\n\\textit{yieX} ‘in 酏酒, a kind of alcoholic drink’;",
+      "readings": [
+        {
+          "reading": "yie",
+          "fanqie": "弋支切",
+          "english_gloss": "an alcoholic drink",
+          "source_gloss": "酒也又羊氏切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        },
+        {
+          "reading": "yieX",
+          "fanqie": "移爾切",
+          "english_gloss": "in 酏酒, a kind of alcoholic drink",
+          "source_gloss": "酏酒移爾切九",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1222",
+            "url": "https://ytenx.org/kyonh/sieux/1222/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-池-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "池",
+      "before": "池\t%chi2\n{\\large{{\\textsuperscript{aq·}}lay}},\n\\textit{ḍie};\t\t%0004t",
+      "after": "池\t%chi2\n{\\large{{\\textsuperscript{aq·}}lay}},\n\\textit{ḍie} ‘a pool of standing water; a surname’;\t\t%0004t\n\\textit{da} ‘in 虖池, a name of a river in Bingzhou’;",
+      "readings": [
+        {
+          "reading": "ḍie",
+          "fanqie": "直離切",
+          "english_gloss": "a pool of standing water; a surname",
+          "source_gloss": "停水曰池廣雅曰沼也又姓漢有中牟令池瑗出風俗通又有池仲魚城門失火仲魚燒死故諺曰城門失火殃及池魚",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 126",
+            "url": "https://ytenx.org/kyonh/sieux/126/"
+          }
+        },
+        {
+          "reading": "da",
+          "fanqie": "徒河切",
+          "english_gloss": "in 虖池, a name of a river in Bingzhou",
+          "source_gloss": "虖池水名在并州界出周禮又音馳",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 729",
+            "url": "https://ytenx.org/kyonh/sieux/729/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-馳-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "馳",
+      "before": "馳\t%chi2\n{\\large{{\\textsuperscript{equ·}}lay}},\n\\textit{ḍie};\t\t%0004x",
+      "after": "馳\t%chi2\n{\\large{{\\textsuperscript{equ·}}lay}},\n\\textit{ḍie} ‘gallop; drive at speed; a surname’;\t\t%0004x",
+      "readings": [
+        {
+          "reading": "ḍie",
+          "fanqie": "直離切",
+          "english_gloss": "gallop; drive at speed; a surname",
+          "source_gloss": "馳騖也疾驅也又姓出姓苑直離切十三",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 126",
+            "url": "https://ytenx.org/kyonh/sieux/126/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-杝-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "杝",
+      "before": "杝\t%zhi4\n{\\large{{\\textsuperscript{arb·}}lay}},\n\\textit{ḍieX},\t\t%0004y\n%杝\t%yi2\n\\textit{yie};\t\t%0004y",
+      "after": "杝\t%zhi4\n{\\large{{\\textsuperscript{arb·}}lay}},\n\\textit{ḍieX} ‘split firewood’,\t\t%0004y\n%杝\t%yi2\n\\textit{yie} ‘a kind of tree’;\t\t%0004y",
+      "readings": [
+        {
+          "reading": "ḍieX",
+          "fanqie": "池爾切",
+          "english_gloss": "split firewood",
+          "source_gloss": "析薪又敕氏切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1220",
+            "url": "https://ytenx.org/kyonh/sieux/1220/"
+          }
+        },
+        {
+          "reading": "yie",
+          "fanqie": "弋支切",
+          "english_gloss": "a kind of tree",
+          "source_gloss": "木名",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 88",
+            "url": "https://ytenx.org/kyonh/sieux/88/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-阤-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "阤",
+      "before": "阤\t%zhi4\n{\\large{{\\textsuperscript{tum·}}lay}},\n\\textit{ḍieX};\t\t%0004z",
+      "after": "阤\t%zhi4\n{\\large{{\\textsuperscript{tum·}}lay}},\n\\textit{ḍieX} ‘fall; a small collapse’;\t\t%0004z\n\\textit{śieX} ‘collapse; break down’;",
+      "readings": [
+        {
+          "reading": "ḍieX",
+          "fanqie": "池爾切",
+          "english_gloss": "fall; a small collapse",
+          "source_gloss": "落也說文云小崩也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1220",
+            "url": "https://ytenx.org/kyonh/sieux/1220/"
+          }
+        },
+        {
+          "reading": "śieX",
+          "fanqie": "施是切",
+          "english_gloss": "collapse; break down",
+          "source_gloss": "壞也又音豸",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1230",
+            "url": "https://ytenx.org/kyonh/sieux/1230/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-弛-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "弛",
+      "before": "弛\t%chi2\n{\\large{{\\textsuperscript{arc·}}lay}},\n\\textit{śie},\t\t%0004a'\n%弛\t%chi2\n\\textit{śieX};\t\t%0004a'",
+      "after": "弛\t%chi2\n{\\large{{\\textsuperscript{arc·}}lay}},\n\\textit{śie},\t\t%0004a'\n%弛\t%chi2\n\\textit{śieX} ‘unstring a bow; release’;\t\t%0004a'",
+      "readings": [
+        {
+          "reading": "śieX",
+          "fanqie": "施是切",
+          "english_gloss": "unstring a bow; release",
+          "source_gloss": "釋也說文云弓解也施是切三",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1230",
+            "url": "https://ytenx.org/kyonh/sieux/1230/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-髢-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "髢",
+      "before": "髢\t%di2\n{\\large{{\\textsuperscript{crin·}}lay}},\n\\textit{deyH};\t\t%0004e'",
+      "after": "髢\t%di2\n{\\large{{\\textsuperscript{crin·}}lay}},\n\\textit{deyH} ‘false hair’;\t\t%0004e'",
+      "readings": [
+        {
+          "reading": "deyH",
+          "fanqie": "特計切",
+          "english_gloss": "false hair",
+          "source_gloss": "髲也",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2365",
+            "url": "https://ytenx.org/kyonh/sieux/2365/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-扡-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "扡",
+      "before": "扡\t%tuo1\n\\textit{tha};\t%0004d'",
+      "after": "扡\t%tuo1\n\\textit{tha};\t%0004d'\n\\textit{yieX} ‘add; separate, also written 拸’;",
+      "readings": [
+        {
+          "reading": "yieX",
+          "fanqie": "移爾切",
+          "english_gloss": "add; separate, also written 拸",
+          "source_gloss": "加也又離也又弋支切或作拸",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 1222",
+            "url": "https://ytenx.org/kyonh/sieux/1222/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-拖-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "拖",
+      "before": "拖\t%tuo1\n\\textit{tha},\t\t%0004f'\n%拖\t%tuo4\n\\textit{thaH};\t\t%0004f'",
+      "after": "拖\t%tuo1\n\\textit{tha},\t\t%0004f'\n%拖\t%tuo4\n\\textit{thaH} ‘pull a cart’;\t\t%0004f'",
+      "readings": [
+        {
+          "reading": "thaH",
+          "fanqie": "吐邏切",
+          "english_gloss": "pull a cart",
+          "source_gloss": "牽車吐邏切一",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2836",
+            "url": "https://ytenx.org/kyonh/sieux/2836/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-施-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "施",
+      "before": "施\t%shi1\n\\textit{śie};\t\t%0004l'\n%施\t%shi1\n\\textit{yieH};\t\t%0004l'",
+      "after": "施\t%shi1\n\\textit{śie} ‘set out or put in effect; a surname’;\t\t%0004l'\n%施\t%shi1\n\\textit{yieH};\t\t%0004l'\n\\textit{śieH} ‘spread down as rain’;",
+      "readings": [
+        {
+          "reading": "śie",
+          "fanqie": "式支切",
+          "english_gloss": "set out or put in effect; a surname",
+          "source_gloss": "施設亦姓左傳魯大夫施伯何氏姓苑云今沛人又式豉以寘二切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 118",
+            "url": "https://ytenx.org/kyonh/sieux/118/"
+          }
+        },
+        {
+          "reading": "śieH",
+          "fanqie": "施智切",
+          "english_gloss": "spread down as rain",
+          "source_gloss": "易曰雲行雨施又式支切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 2178",
+            "url": "https://ytenx.org/kyonh/sieux/2178/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-葹-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "葹",
+      "before": "葹\t%shi1\n\\textit{śie};\t\t%0004m'",
+      "after": "葹\t%shi1\n\\textit{śie} ‘in 卷葹, a plant said to survive uprooting’;\t\t%0004m'",
+      "readings": [
+        {
+          "reading": "śie",
+          "fanqie": "式支切",
+          "english_gloss": "in 卷葹, a plant said to survive uprooting",
+          "source_gloss": "卷葹草名拔心不死",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "小韻 118",
+            "url": "https://ytenx.org/kyonh/sieux/118/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-㐌-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "㐌",
+      "before": "㐌\t%ta1\n\\textit{tha};\t\t%0004f",
+      "after": "㐌\t%ta1\n\\textit{tha};\t\t%0004f\n\\textit{yie} ‘in the name of the chanyu 猗㐌’;\n\\textit{da} ‘in the name of the Northern Wei ruler 猗㐌’;",
+      "readings": [
+        {
+          "reading": "yie",
+          "english_gloss": "in the name of the chanyu 猗㐌",
+          "fanqie": "余支切",
+          "source_gloss": "猗㐌單于名",
+          "source": {
+            "work": "集韻",
+            "location": "卷一, 支韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷01/支第五"
+          }
+        },
+        {
+          "reading": "da",
+          "english_gloss": "in the name of the Northern Wei ruler 猗㐌",
+          "fanqie": "唐何切",
+          "source_gloss": "闕人名後魏桓帝猗㐌",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 戈韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/戈第八"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-袘-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "袘",
+      "before": "袘\t%yi2\n\\textit{yie};\t\t%0004h'",
+      "after": "袘\t%yi2\n\\textit{yie} ‘an inner sleeve’;\t\t%0004h'",
+      "readings": [
+        {
+          "reading": "yie",
+          "english_gloss": "an inner sleeve",
+          "fanqie": "余支切",
+          "source_gloss": "衣中謂之袘",
+          "source": {
+            "work": "集韻",
+            "location": "卷一, 支韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷01/支第五"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-迤-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "迤",
+      "before": "迤\t%yi2\n\\textit{yie};\t\t%0004i'",
+      "after": "迤\t%yi2\n\\textit{yie} ‘in 委迤, winding or self-possessed’;\t\t%0004i'\n\\textit{da} ‘in 逶迤, the manner of walking’;",
+      "readings": [
+        {
+          "reading": "yie",
+          "english_gloss": "in 委迤, winding or self-possessed",
+          "fanqie": "余支切",
+          "source_gloss": "委蛇委曲自得貌或作虵迤",
+          "source": {
+            "work": "集韻",
+            "location": "卷一, 支韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷01/支第五"
+          }
+        },
+        {
+          "reading": "da",
+          "english_gloss": "in 逶迤, the manner of walking",
+          "fanqie": "唐何切",
+          "source_gloss": "逶迱行皃或作迤通作佗他",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 戈韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/戈第八"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-訑-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "訑",
+      "before": "訑\t%yi2\n{{\\textsuperscript{dic·}}\\large{lay}},\n\\textit{tha},\t\t%0004q\n%訑\t%yi2\n\\textit{thwa},\t\t%0004q\n%訑\t%yi2\n\\textit{yie};\t\t%0004q",
+      "after": "訑\t%yi2\n{{\\textsuperscript{dic·}}\\large{lay}},\n\\textit{tha} ‘deceive’,\t\t%0004q\n%訑\t%yi2\n\\textit{thwa},\t\t%0004q\n%訑\t%yi2\n\\textit{yie};\t\t%0004q\n\\textit{da} ‘deceive, also written 詑’;",
+      "readings": [
+        {
+          "reading": "tha",
+          "english_gloss": "deceive",
+          "fanqie": "湯河切",
+          "source_gloss": "説文沇州謂欺曰詑故从也",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 戈韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/戈第八"
+          }
+        },
+        {
+          "reading": "da",
+          "english_gloss": "deceive, also written 詑",
+          "fanqie": "唐何切",
+          "source_gloss": "欺也或作訑",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 戈韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/戈第八"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-㢮-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "㢮",
+      "before": "㢮\t%chi2\n\\textit{śieX};\t\t%0004j'",
+      "after": "㢮\t%chi2\n\\textit{śieX} ‘unstring a bow, also written 弛’;\t\t%0004j'",
+      "readings": [
+        {
+          "reading": "śieX",
+          "english_gloss": "unstring a bow, also written 弛",
+          "fanqie": "施是切",
+          "source_gloss": "弛之異體",
+          "source": {
+            "work": "異體字字典",
+            "location": "A01250-002, citing 漢隸字源 and 類篇; cut of 弛 in 廣韻",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=13769&la=0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-09-竾-received-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:18-09:1",
+      "character": "竾",
+      "before": "竾\t%chi2\n{\\large{lay}},\n\\textit{ḍie};\t\t%0004v",
+      "after": "竾\t%chi2\n{\\large{lay}},\n\\textit{ḍie} ‘a bamboo wind instrument, also written 篪’;\t\t%0004v",
+      "readings": [
+        {
+          "reading": "ḍie",
+          "english_gloss": "a bamboo wind instrument, also written 篪",
+          "fanqie": "陳知切",
+          "source_gloss": "篪之異體",
+          "source": {
+            "work": "異體字字典",
+            "location": "B03248-001, citing 集韻",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=65976&la=0"
+          }
+        }
+      ]
     }
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The received form of 𨠑 has 酉 and 㐌. The \\textit{Jiyun} and \\textit{Leipian} record both 余支切 and 商支切 for gruel liquor. The \\textit{Jiyun} attributes the latter reading of 酏 in the \\textit{Zhouli} to 劉昌宗. 鄭玄’s gloss describes the clear liquid of thin gruel. The \\textit{Longkan shoujian} gives ‘drink alcohol’ with 音移 and also records 音陀. The \\textit{Jiyun} gives 唐何切 for the spelling of 酡 ‘become flushed from drinking’, also listed as a variant in the Yuan \\textit{Yupian}.\\par The \\textit{Shuowen} treats 它 as a depiction of a snake, in keeping with the early forms. For 也 it gives a different pictographic explanation, while the received 匜 entry analyzes 也 as phonetic. The Ministry of Education's \\textit{Dictionary of Chinese Character Variants} instead records the proposal that the unaugmented vessel spelling in the bronze inscriptions is an early form of 匜 and underlies 也. That comparison does not establish a common origin with the snake graph.\\par At 託何切 the \\textit{Guangyun} treats 他, written with 也, as the common spelling of 佗. The 託何切 reading belongs to 他, not the preceding 地, which is at 徒四切. The received snake spellings 蛇 and 虵 differ in the same graphic component. The \\textit{Guangyun} explicitly links 蛇 to 它 at 託何切 and gives 虵 as a variant of 蛇 at 弋支切 and 食遮切. Similarly, 駞 with 也 is cited as a common spelling of 駝 with 它. These received spelling relations do not by themselves establish that 也 and 它 had the same graphic origin.\\par The received 詑 with 它 and 訑 with 也 must be distinguished. At 香支切 the \\textit{Guangyun} specifically calls 訑 a common spelling of 詑 ‘think too highly of oneself’. The 欺 gloss of 詑 occurs at 徒河切 and 土禾切; the latter is identified as a Yanzhou usage. This is not the gloss of all five entries for 詑.\\par At 徒可切 the \\textit{Guangyun} enters 柁 before its synonym 舵. The two spellings name a rudder, but use 木 and 舟 respectively. The dictionary also describes a common spelling of 柁 with 㐌. For 𩨭 at 去靴切 it instead cites the preceding 𩨷: the shared gloss does not make the received phonetics of those two spellings identical.",
+    "text": "The received form of 𨠑 has 酉 and 㐌. The \\textit{Jiyun} and \\textit{Leipian} record both 余支切 and 商支切 for gruel liquor. The \\textit{Jiyun} attributes the latter reading of 酏 in the \\textit{Zhouli} to 劉昌宗. 鄭玄’s gloss describes the clear liquid of thin gruel. The \\textit{Longkan shoujian} gives ‘drink alcohol’ with 音移 and also records 音陀. The \\textit{Jiyun} gives 唐何切 for the spelling of 酡 ‘become flushed from drinking’, also listed as a variant in the Yuan \\textit{Yupian}.\\par The \\textit{Shuowen} treats 它 as a depiction of a snake, in keeping with the early forms. For 也 it gives a different pictographic explanation, while the received 匜 entry analyzes 也 as phonetic. The Ministry of Education's \\textit{Dictionary of Chinese Character Variants} instead records the proposal that the unaugmented vessel spelling in the bronze inscriptions is an early form of 匜 and underlies 也. That comparison does not establish a common origin with the snake graph.\\par At 託何切 the \\textit{Guangyun} treats 他, written with 也, as the common spelling of 佗. The 託何切 reading belongs to 他, not the preceding 地, which is at 徒四切. The received snake spellings 蛇 and 虵 differ in the same graphic component. The \\textit{Guangyun} explicitly links 蛇 to 它 at 託何切 and gives 虵 as a variant of 蛇 at 弋支切 and 食遮切. Similarly, 駞 with 也 is cited as a common spelling of 駝 with 它. These received spelling relations do not by themselves establish that 也 and 它 had the same graphic origin.\\par The received 詑 with 它 and 訑 with 也 must be distinguished. At 香支切 the \\textit{Guangyun} specifically calls 訑 a common spelling of 詑 ‘think too highly of oneself’. The 欺 gloss of 詑 occurs at 徒河切 and 土禾切; the latter is identified as a Yanzhou usage. This is not the gloss of all five entries for 詑.\\par At 徒可切 the \\textit{Guangyun} enters 柁 before its synonym 舵. The two spellings name a rudder, but use 木 and 舟 respectively. The dictionary also describes a common spelling of 柁 with 㐌. For 𩨭 at 去靴切 it instead cites the preceding 𩨷: the shared gloss does not make the received phonetics of those two spellings identical.\\par The \\textit{Guangyun} distinguishes a pool 池 at 直離切 from the river name 虖池 at 徒河切. 䪧 in 咸䪧 names a musical work; the \\textit{Liji} writes 池 in this title. The same tradition distinguishes two readings and senses of 杝, a tree and the splitting of firewood. 𤜣 occurs in two different small-rhyme groups with different definitions; the generic reference to an animal name and the account of the fox-like omen are retained separately.\\par 㐌 is not a head in the received \\textit{Guangyun}; the \\textit{Jiyun} has two personal-name readings. Do not infer the original composition of 施 or 拖 simply from the present shape of 㐌. The garment, walking and bow spellings with 㐌 also have relatives with the shorter 也 component. 椸 appears in the \\textit{Guangyun} gloss for 架, not as the head at 弋支切, where the wardrobe spelling is 箷. The received 施 is kept as a subgroup for forms such as 箷, 暆 and 鍦.",
     "sources": [
       {
         "work": "集韻",
