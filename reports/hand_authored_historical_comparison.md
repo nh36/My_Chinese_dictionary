@@ -657,3 +657,15 @@ parsed same-series readings. Two 24-55 keys match exactly.
 additions. Four historical surfaces differ only in display;
 eight have expanded reading sets. The placement-adjusted queue
 has 698 unadjudicated same-series no-reading flags.
+
+### 24-57 㒼: distinguish the tree and resin readings of 樠
+
+The book has 7,423 parsed occurrences across 940 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,628 exact, 65 partial, 11 different, and 773 without
+parsed same-series readings. All six 24-57 keys match exactly.
+Seven historical surfaces differ only in display. Three are flagged
+as reading differences because the ordered surface key changes:
+two for 樠 and one for 懣. Each retains the same unordered
+reading set on one canonical occurrence. The placement-adjusted
+queue has 692 unadjudicated same-series no-reading flags.

@@ -324,6 +324,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{hwan} ‘a wild pig', animal)
         self.assertIn(r'\textit{phiən} ‘turn circuitously', animal)
 
+    def test_man_keeps_the_resin_reading_distinct_from_the_tree_readings(self):
+        body = self.entry('24-57').split(r'\par ', 1)[0]
+        readings = r'\\textit\{([^}]+)}'
+        tree = body.split('\n樠\n', 1)[1].split('\n䤍\n', 1)[0]
+        self.assertEqual(re.findall(readings, tree), ['man', 'mwən', 'miən', 'manH'])
+        self.assertIn(r'\textit{manH} ‘resin or sap seeping out', tree)
+        waterless = body.split('\n𢟮\n', 1)[1].split(r'\begin{itemize}', 1)[0]
+        self.assertEqual(re.findall(readings, waterless), ['manX'])
+        distressed = body.split('\n懣\n', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertEqual(re.findall(readings, distressed), ['mwənX', 'manX', 'mwənH'])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 943 are in the
-canonical document plan and 362 remain outside it.
-Of the inactive identifiers, 308 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 944 are in the
+canonical document plan and 361 remain outside it.
+Of the inactive identifiers, 307 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 779 same-series no-reading flags, 739 are in unclosed
+Of 773 same-series no-reading flags, 733 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,7 +780,7 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 698 unclosed-series no-reading flags outside these
+That leaves 692 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -997,6 +997,19 @@ with its 被〈披〉 annotation. Two frozen keys match exactly;
 All 12 historical surfaces have a disposition. The early
 relationship among these words is not established by the
 later spellings.
+
+**24-57 㒼 — bounded review complete.** The 18 graphs and 25
+graph–reading pairs retain the three Guangyun level readings
+of 樠. Schuessler's departing resin reading agrees with
+Mand2MC `manH`; it is not a fourth Guangyun entry. Keep 懣
+under 滿, and keep only the attested 莫旱切 on waterless
+𢟮. The Guangyun attests 䝡 and 獌 as alternants at 無販切,
+which does not transfer the latter's other readings to 䝡.
+Wang Niansun's comparison with 芇 is lexical, not a received
+graphic derivation. All six frozen keys are exact, and all
+ten historical surfaces have a disposition. The early
+balance interpretation and the distinct Old Chinese finals
+of 瞞 and 璊 remain open.
 
 ## Deferred expansion beyond the reviewed series
 
