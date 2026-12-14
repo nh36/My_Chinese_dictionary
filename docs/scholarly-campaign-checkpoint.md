@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 944 are in the
-canonical document plan and 361 remain outside it.
-Of the inactive identifiers, 307 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 945 are in the
+canonical document plan and 360 remain outside it.
+Of the inactive identifiers, 306 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 773 same-series no-reading flags, 733 are in unclosed
+Of 767 same-series no-reading flags, 727 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,7 +780,7 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 692 unclosed-series no-reading flags outside these
+That leaves 686 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1010,6 +1010,20 @@ graphic derivation. All six frozen keys are exact, and all
 ten historical surfaces have a disposition. The early
 balance interpretation and the distinct Old Chinese finals
 of 瞞 and 璊 remain open.
+
+**28-09 畏 — bounded review complete.** The 23 graphs and
+30 graph–reading pairs retain three Guangyun readings on 嵔.
+The exact left–right spelling 㟪 has the two Mand2MC rising
+readings, supported by Jiyun 羽鬼切 and 鄔賄切. It also
+has direct Jiyun level evidence at 於非切 for a mountain name
+and 烏回切 for a mountain bend. These are not inferred from
+graphic interchange. Keep 烏繢切 on exact 隈 as the departing
+reading, in addition to its level water-bend reading. Schuessler's
+喂 and 餵 forms are distinct witnesses from the Guangyun
+於僞切 of 餧 at 19-10. Four frozen keys are exact, and
+㟪 and 隈 keep their archived readings with additions.
+All 13 historical surfaces have a disposition. The early
+graphic analysis and relationship with 威 remain open.
 
 ## Deferred expansion beyond the reviewed series
 

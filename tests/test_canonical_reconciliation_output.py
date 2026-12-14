@@ -335,6 +335,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         distressed = body.split('\n懣\n', 1)[1].split(r'\end{itemize}', 1)[0]
         self.assertEqual(re.findall(readings, distressed), ['mwənX', 'manX', 'mwənH'])
 
+    def test_wei_keeps_the_two_mountain_spellings_and_their_own_readings(self):
+        body = self.entry('28-09').split(r'\par ', 1)[0]
+        readings = r'\\textit\{([^}]+)}'
+        mountain = body.split(r'\item {\Large{嵔}}', 1)[1]
+        tall, bend = mountain.split('\n㟪\n', 1)
+        self.assertEqual(re.findall(readings, tall), ['qiwɨy', 'qiwɨyX', 'qwəyX'])
+        self.assertEqual(re.findall(readings, bend), ['qiwɨyX', 'qwəyX', 'qiwɨy', 'qwəy'])
+        water = body.split('\n隈\n', 1)[1].split('\n煨\n', 1)[0]
+        self.assertEqual(re.findall(readings, water), ['qwəy', 'qwəyH'])
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

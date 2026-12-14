@@ -669,3 +669,16 @@ as reading differences because the ordered surface key changes:
 two for 樠 and one for 懣. Each retains the same unordered
 reading set on one canonical occurrence. The placement-adjusted
 queue has 692 unadjudicated same-series no-reading flags.
+
+### 28-09 畏: preserve exact mountain and water-bend witnesses
+
+The book has 7,446 parsed occurrences across 941 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,632 exact, 67 partial, 11 different, and 767 without
+parsed same-series readings. Four 28-09 keys match exactly.
+㟪 retains its two rising readings and gains two independently
+attested Jiyun level readings. 隈 retains its archived level
+reading and gains the Guangyun's departing 烏繢切. Nine
+historical surfaces differ only in display; four have expanded
+readings. The placement-adjusted queue has 686 unadjudicated
+same-series no-reading flags.
