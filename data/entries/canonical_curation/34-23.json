@@ -1192,6 +1192,20 @@
       ],
       "reading_glosses": [
         {
+          "id": "34-23-悛-tshiwen",
+          "status": "approved",
+          "reading": "tshiwen",
+          "english": "to change or stop",
+          "source_gloss_chinese": "改也止也",
+          "fanqie": "此緣切",
+          "source": {
+            "work": "廣韻",
+            "location": "卷二, 下平聲, 仙韻, 詮小韻, 葉八",
+            "url": "https://ytenx.org/kyonh/sieux/629/",
+            "witness": "澤存堂本"
+          }
+        },
+        {
           "id": "34-23-悛-tshwin",
           "status": "approved",
           "reading": "tshwin",
@@ -2916,7 +2930,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "tshwin"
+          "tshwin",
+          "tshiwen"
         ],
         "mand2mc_nwh_forms": [
           "tshwin"
@@ -3068,6 +3083,9 @@
         "phonetic_hint": "夋"
       },
       "resolved_node_root": null,
+      "approved_added_readings": [
+        "tshiwen"
+      ],
       "reading_glosses": [
         {
           "id": "34-23-竣-tshwin",
@@ -3081,6 +3099,20 @@
             "location": "卷一, 上平聲, 諄韻, 逡小韻, 葉五十八至五十九",
             "url": "https://ytenx.org/kyonh/sieux/443/",
             "witness": "澤存堂本"
+          }
+        },
+        {
+          "id": "34-23-竣-tshiwen",
+          "status": "approved",
+          "reading": "tshiwen",
+          "english": "to withdraw after finishing a task; also to change",
+          "source_gloss_chinese": "退也國語已事而竣一曰改也",
+          "fanqie": "逡縁切",
+          "source": {
+            "work": "集韻",
+            "location": "卷三, 平聲, 僊韻, 逡縁切",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/僊第二",
+            "witness": "四庫全書本 transcription"
           }
         }
       ]

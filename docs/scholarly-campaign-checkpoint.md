@@ -78,9 +78,12 @@ decisions separately as their inventories are verified.
   廣韻 素官切 group and restored 集韻 須閏切 for 狻. The 集韻 灰 entry
   groups 朘 and 䘒 for the anatomical sense, distinct from the contraction
   senses of 朘 at 廣韻 子泉切 (集韻 遵全切) and 集韻 荀縁切. Both 仙
-  readings now appear under 朘. Next compare the 集韻 僊 reading of 竣
-  with its inherited 諄 reading, then review the direct 允 branch,
-  especially 㽙 and its relation to 畯 and the readings of 鈗 and 吮.
+  readings now appear under 朘. Glossed the inherited 廣韻 此緣切
+  reading of 悛 and added 集韻 逡縁切 for 竣 alongside its inherited
+  七倫切 reading. The 集韻 also groups 竣, 踆 and 𠣟 at 壯倫切
+  under 伏皃; check the assignment of that reading before displaying it.
+  Continue with the direct 允 branch, especially 㽙 and its relation to
+  畯 and the readings of 鈗, 吮 and 沇.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group

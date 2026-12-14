@@ -114,7 +114,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
     def test_qian_preserves_guangyun_reading_and_adds_jiyun_readings(self):
         body = self.entry('34-23')
         qian = body.split('\n悛\t%quan1\n', 1)[1].split('\n狻\t', 1)[0]
-        self.assertIn(r'\textit{tshiwen};', qian)
+        self.assertIn(r"\textit{tshiwen} ‘to change or stop’;", qian)
         self.assertIn(r'\textit{tshwin} ‘to change’;', qian)
         self.assertIn(r'\textit{swin} ‘variant of 恂 (faithful)’;', qian)
 
@@ -135,6 +135,7 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             ('\n酸\t', (('swan', 'vinegar'),)),
             ('\n䘒\t', (('tswəy', 'an infant’s penis, as in the Laozi'),)),
             ('\n朘\t', (('tswəy', 'an infant’s penis, also written 䘒'), ('tsiwen', 'to contract or shrink'), ('siwen', 'to shrink'))),
+            ('\n竣\t', (('tshwin', 'to stop, to squat, or to change'), ('tshiwen', 'to withdraw after finishing a task; also to change'))),
             (r'\item {\Large{俊}}', (('tswinH', 'a person of outstanding ability'), ('swinH', 'a talented person'), ('śiwinH', 'variant of 舜 (䑞), a trailing plant'))),
         ):
             with self.subTest(graph=marker):
