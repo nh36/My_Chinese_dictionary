@@ -144,6 +144,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                     expected = rf"\textit{{{reading}}}" + (f" ‘{gloss}’" if gloss else "")
                     self.assertTrue(line.startswith(expected + ';'), line)
 
+    def test_direct_yun_members_keep_their_distinct_readings(self):
+        body = self.entry('34-23').split(r'\item {\Large{夋}}', 1)[0]
+        self.assertIn(r"\textit{yiwinX} ‘to be trustworthy’;", body.split('\n㽙\t', 1)[0])
+        for graph, readings in (
+            ('狁', (('yiwinX', 'in 獫狁, the name of a people'),)),
+            ('鈗', (('yiwinX', 'a weapon carried by a court attendant'), ('yiweyH', 'a weapon carried by a court attendant, also written 鏸'), ('dwayH', 'a type of spear, also written 銳'))),
+            ('𡴞', (('yiwinX', 'to advance'),)),
+            ('吮', (('źiwinX', 'to lick'), ('dziwenX', 'to suck'), ('yiwenX', 'to suck'))),
+            ('沇', (('yiwenX', 'another name for the 濟 River, which rises at 王屋山'), ('yiwinX', 'a river name'))),
+        ):
+            with self.subTest(graph=graph):
+                block = body.split(f'\n{graph}\t', 1)[1].splitlines()[2:2 + len(readings)]
+                for line, (reading, gloss) in zip(block, readings, strict=True):
+                    self.assertTrue(line.startswith(rf"\textit{{{reading}}} ‘{gloss}’;"), line)
+
     def test_suo_branch_and_its_attested_readings(self):
         body = self.entry('19-22')
         inherited, additions = body.split('% Proposed additions', 1)

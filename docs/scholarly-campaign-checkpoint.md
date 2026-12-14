@@ -82,8 +82,17 @@ decisions separately as their inventories are verified.
   reading of 悛 and added 集韻 逡縁切 for 竣 alongside its inherited
   七倫切 reading. The 集韻 also groups 竣, 踆 and 𠣟 at 壯倫切
   under 伏皃; check the assignment of that reading before displaying it.
-  Continue with the direct 允 branch, especially 㽙 and its relation to
-  畯 and the readings of 鈗, 吮 and 沇.
+  Glossed 允, 狁 and 𡴞 from 廣韻 余準切, and restored five readings
+  for 鈗, 吮 and 沇 with distinct glosses: a court attendant’s weapon
+  versus a type of spear, licking versus sucking, and the 濟 River versus
+  a river not identified in the 集韻 entry. Check the printed 吮 獮
+  readings where the transcribed and indexed fanqie differ, and verify
+  whether the 欲雪切 group prints 鈗 or only a form of 銳. The proposed
+  relation of 㽙 to both 允 and 畯 still requires comparing the 字彙補
+  citation of the 韓城鼎 with the early forms read 畯. Start with
+  陳致’s [「允」「㽙」「畯」試釋](https://jas.hkbu.edu.hk/content/dam/jas-assets/publications/bulletin-of-the-jao-tsung-i-academy-of-sinology/inaugural-issue-april-2014/8.pdf)
+  and 布之道’s [説字小記（一）](https://www.fdgwz.org.cn/Web/Show/11258);
+  they differ over how to read the graph in the 大盂鼎 and 大克鼎.
 - **18-15 沙.** Added eight graphs and restored the 廣韻 readings 所嫁切
   for 沙 and 蘇可切 for 娑, with seven reading-specific glosses for the four
   inherited graphs. The received form of 䓾 and its 廣韻 rhyme group
