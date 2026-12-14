@@ -536,6 +536,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𩨒\n', flesh)
         self.assertNotIn('\n𨸔\n', body)
 
+    def test_yi_keeps_medical_yi_separate_and_nests_the_two_written_branches(self):
+        body = self.entry('26-12').split(r'\par ', 1)[0]
+        self.assertIn(r"\textit{qeyH} ‘a case for bows, crossbows or arrows’", body)
+        prudent, strike = body.split(r'\item {\Large{殹}}', 1)
+        self.assertIn('\n嫕\n', prudent)
+        self.assertIn('\n嫛\n', strike)
+        wing = strike.split(r'\item {\Large{翳}}', 1)[1]
+        self.assertIn('\n蘙\n', wing)
+        self.assertIn('\n蠮\n', wing)
+        silk = strike.split('\n繄\n', 1)[1].split('\n鷖\n', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', silk), ['qey', 'qeyH'])
+        self.assertIn(r'\textit{qi}', self.entry('04-22'))
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

@@ -880,3 +880,14 @@ parsed same-series readings. 几, 肌, 𩨒 and 飢 match exactly.
 tree word. Ten historical surfaces differ only in display and
 two expand. The placement and head-graph dispositions leave 596
 unadjudicated same-series no-reading flags.
+
+### 26-12 医/殹: separate the weapon case and the medical word
+
+The book has 7,749 parsed occurrences across 958 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,696 exact, 95 partial, 13 different, and 673 without
+parsed same-series readings. 医, 殹, 翳 and 鷖 match exactly.
+繄 retains its level reading and gains 於計切. Six historical
+surfaces differ only in display and two expand. The placement
+and head-graph dispositions leave 591 unadjudicated same-series
+no-reading flags.
