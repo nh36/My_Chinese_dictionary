@@ -901,3 +901,14 @@ parsed same-series readings. All five frozen 豊-family keys
 for 豊, 禮, 醴, 鱧 and 體 match exactly. The six historical
 surfaces differ only in display. The placement and head-graph
 dispositions leave 586 unadjudicated same-series no-reading flags.
+
+### 27-05 衣/依/哀: distinguish the garment, screen and grief readings
+
+The book has 7,771 parsed occurrences across 960 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,705 exact, 96 partial, 13 different, and 663 without
+parsed same-series readings. 衣, 依, 哀 and 偯 match exactly;
+扆 retains its rising reading and gains a level one. Five
+historical surfaces differ only in display and two expand.
+The placement and head-graph dispositions leave 581 unadjudicated
+same-series no-reading flags.

@@ -559,6 +559,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{ṭheyX} ‘a popular spelling of 體", variant)
         self.assertNotIn('\n鄷\n', body)
 
+    def test_yi_preserves_exact_cry_graphs_and_the_screen_reading(self):
+        body = self.entry('27-05').split(r'\par ', 1)[0]
+        support, grief = body.split(r'\item {\Large{依}}', 1)[1].split(r'\item {\Large{哀}}', 1)
+        self.assertIn(r"\textit{qiɨyX} ‘something to lean against; in 斧依", support)
+        self.assertIn('\n㥋\n', support)
+        self.assertNotIn('\n偯\n', support)
+        self.assertIn('\n偯\n', grief)
+        cover = grief.split('\n㕈\n', 1)[1]
+        for form in ('qiɨyX', 'qəyX', 'qwəyH'):
+            self.assertIn(rf'\textit{{{form}}}', cover)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

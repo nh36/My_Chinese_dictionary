@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 963 are in the
-canonical document plan and 342 remain outside it.
-Of the inactive identifiers, 288 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 964 are in the
+canonical document plan and 341 remain outside it.
+Of the inactive identifiers, 287 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 668 same-series no-reading flags, 628 are in unclosed
+Of 663 same-series no-reading flags, 623 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 587 unclosed-series no-reading flags outside these
+That leaves 582 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 586 flags are in inactive
+the sell word 賣 `meaH`. The other 581 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1288,6 +1288,20 @@ the early 豊 and the relationship of the ritual and body words
 are recorded without claiming a single etymology. All five
 frozen keys match exactly and the six historical surfaces
 differ only in display.
+
+**27-05 衣/依/哀 — bounded review complete.** The 12 graphs
+and 19 graph–reading pairs distinguish level 衣 ‘garment’ from
+departing ‘wear’, and level 依 ‘rely on’ from rising 依 in
+斧依. The Jiyun adds level 扆, the hill reading of 䧇 and
+隱豈切 㕈 beside 庡; 㕈 also retains 於改 and 烏繢.
+The Yupian and Jiyun attest river-name 㳖. Keep exact 㥋 under
+依 and 偯 under 哀 despite the Xiaojing variant, and keep the
+enclosed 火 of exact 𤇯 without imposing a lateral marker.
+郼 has 韋 and 僾 and 靉 have 愛, not 衣. The graphic
+inclusion of 衣 in 哀 does not settle their historical
+phonological relation. Four frozen keys match exactly; 扆
+expands. Five historical surfaces differ only in display and
+two reflect additional readings.
 
 ## Deferred expansion beyond the reviewed series
 
