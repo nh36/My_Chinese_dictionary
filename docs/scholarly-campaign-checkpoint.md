@@ -508,9 +508,41 @@ Later variant forms and a further 侯-rhyme attestation ascribed to
 𢝊 in a secondary index, not established in the checked witness,
 are separate from this bounded inventory.
 
-Continue the remaining active reviews, including **18-15 沙** and
-**19-22 𧴪**. Regenerate the retrospective queue using the fixed
-corpus in `reports/hand_authored_historical_comparison.md`.
+**18-15 沙 — bounded review complete.** The 24 distinct graphs
+include all four original and pilot graphs and the verified received
+additions. Compared Schuessler 18-15 (K. 16), Karlgren, Mand2MC,
+Baxter–Sagart, Shengfu and the received rhyme books. Four historical
+presentations have been adjudicated; there is no frozen archive key
+under 18-15 itself, and the four misfiled 16-09 keys duplicate its
+original graphs. The departing 沙 and rising 娑 were already present
+in the book before the inline parser repair. For 硰石, the 澤存堂
+facsimile distinguishes 千可切 (fol. 39) from 作可切 (fol. 40).
+The 集韻 supports the open rising reading and adds distinct rounded
+rising and departing forms for the same locality, not separate
+glosses. The received shuttle spelling 𣜤 has 沙 through 𬕍 but is
+explicitly a variant of 梭 in the 廣韻; the graphic and lexical
+classifications are distinct. 䓾 remains under 娑, and the received
+莏 has 抄, not 沙, despite the verb shared with 莎. The interpretation
+of individual abbreviated early graphs as 沙 rather than 少 remains
+a historical question, not a reason to indiscriminately add the
+received 少 family.
+
+**19-22 𧴪 — bounded review complete.** Compared the original,
+pilot and current book with Schuessler 19-22 (K. 13), Karlgren,
+Mand2MC, Baxter–Sagart, Shengfu and the received rhyme books. Ten
+historical presentations have been adjudicated against ten graphs.
+The sole frozen archive key, 鎖, matches. The apparent misses for
+literal 𧴪 are the inherited codepoint image, which retains `swaX`.
+The historical `swaeX` of 瑣 duplicates the same 蘇果切 reading;
+鏁 is a separately composed spelling cited by the 廣韻 and 集韻,
+not a compound with 𧴪. The two attested readings of 䵀 and 䐝 remain
+separate. The received 說文 gloss of 䐝 is problematic: the commentary
+records Duan's emendation from the 玉篇 and 廣韻 without presenting it
+as the transmitted text. The 䈗 and 葰 placements under 俊 are unchanged.
+
+Continue the remaining active reviews, beginning with **01-43 予**
+and **18-09 也/它**. Regenerate the retrospective queue using the
+fixed corpus in `reports/hand_authored_historical_comparison.md`.
 
 ## Deferred expansion beyond the reviewed series
 

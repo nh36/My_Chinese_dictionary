@@ -801,7 +801,7 @@
     {
       "character": "硰",
       "in_tex": false,
-      "render_latex": "硰\n{\\large{\\textsuperscript{lap·}say}},\n\\textit{ṣae};",
+      "render_latex": "硰\n{\\large{\\textsuperscript{lap·}say}},\n\\textit{ṣae};\n\\textit{tshaX};\n\\textit{tswaX};\n\\textit{tshwaX};\n\\textit{swaH};\n\\textit{tshwaH};\n\\textit{tswaH};",
       "editorial_decision": {
         "id": "gsc-18-15-硰",
         "status": "independently-verified-and-incorporated",
@@ -829,7 +829,13 @@
         "status": "independently-verified",
         "authoritative_source": "廣韻",
         "display_forms": [
-          "ṣae"
+          "ṣae",
+          "tshaX",
+          "tswaX",
+          "tshwaX",
+          "swaH",
+          "tshwaH",
+          "tswaH"
         ],
         "needs_investigation": false
       },
@@ -846,6 +852,90 @@
             "location": "卷二, 平聲, 麻韻, 鯊小韻",
             "url": "https://static.ytenx.org/img/DrakDzuonDang/volume2/p022.jpg",
             "witness": "澤存堂本"
+          }
+        },
+        {
+          "id": "18-15-硰-tshaX",
+          "status": "approved",
+          "reading": "tshaX",
+          "english": "in 硰石, a place name",
+          "source_gloss_chinese": "硰石地名",
+          "fanqie": "千可切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 哿韻, 瑳小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1732/"
+          }
+        },
+        {
+          "id": "18-15-硰-tswaX",
+          "status": "approved",
+          "reading": "tswaX",
+          "english": "in 硰石, a place name",
+          "source_gloss_chinese": "硰石地名作可切一",
+          "fanqie": "作可切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷三, 果韻, 硰小韻",
+            "url": "https://ytenx.org/kyonh/sieux/1763/"
+          }
+        },
+        {
+          "id": "18-15-硰-tshwaX",
+          "status": "approved",
+          "reading": "tshwaX",
+          "english": "in 硰石, a place name",
+          "source_gloss_chinese": "硰石地名",
+          "fanqie": "取果切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本",
+            "location": "卷六, 果韻, 脞小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/果第三十四"
+          }
+        },
+        {
+          "id": "18-15-硰-swaH",
+          "status": "approved",
+          "reading": "swaH",
+          "english": "in 硰石, a place name",
+          "source_gloss_chinese": "硰石地名",
+          "fanqie": "蘇臥切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本",
+            "location": "卷八, 過韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/過第三十九"
+          }
+        },
+        {
+          "id": "18-15-硰-tshwaH",
+          "status": "approved",
+          "reading": "tshwaH",
+          "english": "in 硰石, a place name",
+          "source_gloss_chinese": "地名",
+          "fanqie": "寸臥切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本",
+            "location": "卷八, 過韻, 剉小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/過第三十九"
+          }
+        },
+        {
+          "id": "18-15-硰-tswaH",
+          "status": "approved",
+          "reading": "tswaH",
+          "english": "in 硰石, a place name",
+          "source_gloss_chinese": "地名史記擊韓信軍于硰石",
+          "fanqie": "祖臥切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本",
+            "location": "卷八, 過韻, 挫小韻",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/過第三十九"
           }
         }
       ]
@@ -1202,6 +1292,61 @@
           }
         }
       ]
+    },
+    {
+      "character": "𣜤",
+      "in_tex": false,
+      "transliteration_latex": "{\\large{\\textsuperscript{arb·}say}},",
+      "render_latex": "𣜤\n{\\large{\\textsuperscript{arb·}say}},\n\\textit{swa};",
+      "editorial_decision": {
+        "id": "gsc-18-15-𣜤",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "Distinct received spelling with 沙 through 𬕍; the rhyme dictionary identifies it with 梭.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷二, 戈韻, 莎小韻",
+            "url": "https://ytenx.org/kyonh/sieux/742/"
+          },
+          {
+            "work": "異體字字典",
+            "location": "C05480, 𣜤",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=88658&la=0"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "arb",
+        "position": "prefix-dot",
+        "semantic_component": "木",
+        "source": "Received graph and existing semantic inventory"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "swa"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "18-15-𣜤-swa",
+          "status": "approved",
+          "reading": "swa",
+          "english": "a weaving shuttle, also written 梭",
+          "source_gloss_chinese": "上同",
+          "fanqie": "蘇禾切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷二, 戈韻, 莎小韻",
+            "url": "https://ytenx.org/kyonh/sieux/742/"
+          }
+        }
+      ]
     }
   ],
   "notes": [],
@@ -1367,7 +1512,7 @@
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "In 魦 the received 說文 recognizes abbreviated 沙 as phonetic. The 廣韻 makes 魦 a spelling of 鯊 in 麻 and gives it a separate fish gloss in 戈. 沙 also has a departing-tone reading for the hoarse cry in 周禮. The full 沙 in 娑 is retained in the plant graph 䓾, with both in the same 歌 rhyme group. 陸德明 reads 莎 like 沙 in 莎雞 in the 詩, alongside a reading attributed to 徐邈 with 素和反. The plant gloss belongs to the 戈 entry. 蘇建洲 (pp. 127–130) discusses early graphs for sand in which dots stand for grains. He follows 陳劍 and 李家浩 in distinguishing the ancestral sand graph from the later written distinction between 小 and 少. That analysis provides a historical context for the abbreviation in 魦 and for early spellings of 徙, even though received 徙 has a different graphic structure. 野原将揮 (pp. 63–64) interprets the 少-like forms writing 沙 in 包山 61 and 徙 in 繫年 9 as abbreviated 沙, comparing 魦. The received 紗 has 少 on the right, and the 廣韻 places it with 沙 and 魦 under 所加切. The use of 沙 for the textile word also supports the analysis of 紗 with abbreviated 沙. The full 沙 in 髿 and 𩊮 occurs with both second- and first-division readings. The 廣韻 distinguishes a shoe under 所加切 from an instrument or horse’s tail under 素何切 for 𩊮. For 䤬, the 集韻 adds 師加切 beside the 廣韻 reading 素何切 and retains the copper-implement gloss. The 集韻 records 粆 for a cane sweet with 沙 as an interchangeable spelling. It gives 髿 an unrounded 歌 reading under 桑何切 alongside its rounded 廣韻 reading in 戈. Under 師咸切, 鬖 is the entry and 髿 occurs in the gloss as part of 鬖髿. The 廣韻 uses the abbreviated 䯯 in its gloss of 髿 in 麻. The 康熙字典 likewise links 䩖 with 𩊮 in 麻 and records the musical instrument under 桑何切. The 集韻 and 類篇 link 莎 with 莏 in 捼莏 under 蘇禾切 and 宣為切 respectively. This is a spelling relationship for the verb. The received 莏 has 抄 below 艹, while 莎 contains 沙.",
+    "text": "In 魦 the received 說文 recognizes abbreviated 沙 as phonetic. The 廣韻 makes 魦 a spelling of 鯊 in 麻 and gives it a separate fish gloss in 戈. 沙 also has a departing-tone reading for the hoarse cry in 周禮. The full 沙 in 娑 is retained in the plant graph 䓾, with both in the same 歌 rhyme group. 陸德明 reads 莎 like 沙 in 莎雞 in the 詩, alongside a reading attributed to 徐邈 with 素和反. The plant gloss belongs to the 戈 entry. 蘇建洲 (pp. 127–130) discusses early graphs for sand in which dots stand for grains. He follows 陳劍 and 李家浩 in distinguishing the ancestral sand graph from the later written distinction between 小 and 少. That analysis provides a historical context for the abbreviation in 魦 and for early spellings of 徙, even though received 徙 has a different graphic structure. 野原将揮 (pp. 63–64) interprets the 少-like forms writing 沙 in 包山 61 and 徙 in 繫年 9 as abbreviated 沙, comparing 魦. The received 紗 has 少 on the right, and the 廣韻 places it with 沙 and 魦 under 所加切. The use of 沙 for the textile word also supports the analysis of 紗 with abbreviated 沙. The full 沙 in 髿 and 𩊮 occurs with both second- and first-division readings. The 廣韻 distinguishes a shoe under 所加切 from an instrument or horse’s tail under 素何切 for 𩊮. For 䤬, the 集韻 adds 師加切 beside the 廣韻 reading 素何切 and retains the copper-implement gloss. The 集韻 records 粆 for a cane sweet with 沙 as an interchangeable spelling. It gives 髿 an unrounded 歌 reading under 桑何切 alongside its rounded 廣韻 reading in 戈. Under 師咸切, 鬖 is the entry and 髿 occurs in the gloss as part of 鬖髿. The 廣韻 uses the abbreviated 䯯 in its gloss of 髿 in 麻. The 康熙字典 likewise links 䩖 with 𩊮 in 麻 and records the musical instrument under 桑何切. The 集韻 and 類篇 link 莎 with 莏 in 捼莏 under 蘇禾切 and 宣為切 respectively. This is a spelling relationship for the verb. The received 莏 has 抄 below 艹, while 莎 contains 沙.\\par The \\textit{Guangyun} records three readings for 硰 in the place name 硰石: 所加切 in 麻, 千可切 in 哿, and 作可切 in 果. The 澤存堂 facsimile has 作 at the last cut (卷三, fol. 40), distinct from 千可切 on the preceding folio. The \\textit{Jiyun} has the open rising reading under 此我切 and the rounded rising reading under 取果切; the same place name has departing readings under 蘇臥切, 寸臥切 and 祖臥切. The last entry cites the \\textit{Shiji} account of the fighting at 硰石.\\par At 蘇禾切 the \\textit{Guangyun} gives 𣜤, with 沙 inside 𬕍, as a spelling of the shuttle word 梭. The latter is indexed by its distinct received component 夋 under \\gsclink{34-23}; the spelling equivalence does not merge the branches.",
     "sources": [
       {
         "work": "廣韻",
@@ -1477,6 +1622,53 @@
         "location": "艸部, p. 14, 莏 and 莎, 宣為切",
         "witness": "國立中央圖書館藏本",
         "url": "https://dict.variants.moe.edu.tw/book_piece/028/1234368.png"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷三, 哿韻, 瑳小韻",
+        "url": "https://ytenx.org/kyonh/sieux/1732/"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷三, 果韻, 硰小韻",
+        "url": "https://ytenx.org/kyonh/sieux/1763/"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本",
+        "location": "卷六, 果韻, 脞小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/果第三十四"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本",
+        "location": "卷八, 過韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/過第三十九"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本",
+        "location": "卷八, 過韻, 剉小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/過第三十九"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本",
+        "location": "卷八, 過韻, 挫小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/過第三十九"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷二, 戈韻, 莎小韻",
+        "url": "https://ytenx.org/kyonh/sieux/742/"
+      },
+      {
+        "work": "異體字字典",
+        "location": "C05480, 𣜤",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=88658&la=0"
       }
     ]
   }

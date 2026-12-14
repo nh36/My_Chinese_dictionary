@@ -171,3 +171,13 @@ comparison is unchanged. Of the 6,477 frozen archive keys, 5,556
 are exact, 49 partial, eight different and 864 without a parsed
 match. 懮 now has the archived `qiuwX` alongside the independently
 attested `qiuw`, the only archive class change in this pass.
+
+### After the bounded 沙 and 𧴪 reviews
+
+The book has 6,865 parsed occurrences in 922 series. Neither original
+nor archived comparison classes change. The additional 硰 readings
+do not affect an archived key, and 𣜤 is an attested spelling not in
+the archive. The ten historical presentations of 19-22 include
+literal 𧴪 where the book has its inherited PNG; that presentation
+difference is not a missing reading. 鎖, the sole 19-22 archive key,
+still matches.

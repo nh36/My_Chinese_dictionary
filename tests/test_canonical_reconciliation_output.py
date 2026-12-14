@@ -284,6 +284,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(body, r"\n耰[^\n]*\n[^\n]+\n\\textit\{qiuw\} ‘cover seed with earth’")
         self.assertRegex(body, r"\n櫌\n[^\n]+\n\\textit\{qiuw\} ‘a hoe; a mallet for breaking clods’")
 
+    def test_sha_keeps_the_two_guangyun_rising_readings_of_the_place_name(self):
+        body = self.entry('18-15').split(r'\par ', 1)[0]
+        stone = body.split('\n硰\n', 1)[1].split('\n𠈱\n', 1)[0]
+        for reading in ('ṣae', 'tshaX', 'tswaX', 'tshwaX', 'swaH', 'tshwaH', 'tswaH'):
+            self.assertIn(rf"\textit{{{reading}}} ‘in 硰石", stone)
+        self.assertRegex(body, r"\n𣜤\n[^\n]+\n\\textit\{swa\} ‘a weaving shuttle, also written 梭’")
+
     def test_xiao_compounds_and_separate_sha_series(self):
         body = self.entry('16-09')
         self.assertIn(r"\textit{haewH} ‘be filial, serve one’s parents well’", body)
