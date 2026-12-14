@@ -271,6 +271,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertNotIn(graph, body)
             self.assertIn(graph, self.entry('18-15'))
 
+    def test_xiao_received_animal_spellings_do_not_share_unattested_readings(self):
+        body = self.entry('16-09')
+        right, left, ugliness = re.split(r'\n(?:𡦳|𡦱|𩳔)\n', body, maxsplit=3)[1:]
+        self.assertIn(r'\textit{haewH}', right)
+        self.assertIn(r'\textit{kaewH}', right)
+        self.assertIn(r'\textit{haewH}', left)
+        self.assertNotIn(r'\textit{kaewH}', left)
+        self.assertIn(r"\textit{ṅaewH} ‘ugly in appearance’", ugliness)
+
     def test_xiao_jiyun_pig_variants(self):
         body = self.entry('16-09')
         dog, pig = body.split('\n𧱐\n', 1)

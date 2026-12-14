@@ -38,8 +38,20 @@ decisions separately as their inventories are verified.
   and 許教切 and restored the latter reading of 㹲. The glosses distinguish
   the startled pig’s cry from the way a pig runs. The commentary records
   both readings of 𡦳, the two positions of the animal component, and
-  the disagreement over the phonetic in the seal. The entry-level
-  representation of the seal and the received variants remains open.
+  the   disagreement over the phonetic in the seal.
+  **Bounded review complete.** The 11 displayed graphs were checked
+  against Schuessler 16-09, K. 1168, Mand2MC, Baxter–Sagart, Shengfu and
+  the received 廣韻, 集韻, 玉篇 and 說文 witnesses. No original or
+  pilot block survives. Both valid historical proposals are retained;
+  the four erroneous 沙 placements remain in 18-15. All 11 historical
+  presentations have dispositions. The workbook and manuscript
+  rows were checked independently. The received 𡦳 now displays both
+  attested readings, while exact 𡦱 retains only the aspirated reading.
+  Added 𩳔 ‘ugly in appearance’ at 五敎切, with the distinct 疑 initial.
+  教 remains in 16-07: its early writing cannot be assigned to 孝
+  from the received graph alone. The discrepancy between the seal form
+  of 𡦳 and the received animal spellings remains unresolved; neither
+  received orientation is imposed on the seal.
 - **19-01 戈.** Restored the cutting and sickle readings of 划, glossed
   the inherited boat reading, and added its 集韻 spelling 找 with Hand
   as the semantic component. Glossed 𢦚 within its inherited display.
@@ -451,10 +463,9 @@ and hierarchy level, starting with the historical differences in the
 series above. Mark a case resolved once the applicable evidence and its
 canonical disposition have been checked.
 
-The next bounded closeout is **16-09 孝**: index the received animal
-spellings without silently resolving the disputed seal analysis, and
-finish the exact 廣韻 graph inventory. Then continue with **16-08 号**,
-**16-27 擾**, and the remaining campaign inventory. Regenerate the
+The next bounded closeouts are **16-08 号** and **16-27 擾**.
+Collate their received descendants and textual and phonological
+dispositions, then continue through the remaining campaign inventory. Regenerate the
 retrospective queue using the fixed corpus documented in
 `reports/hand_authored_historical_comparison.md`.
 
