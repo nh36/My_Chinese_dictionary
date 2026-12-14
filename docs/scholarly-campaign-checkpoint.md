@@ -297,11 +297,11 @@ decisions separately as their inventories are verified.
   lotus-root spelling from the water caltrop and deception compounds.
   Added three 集韻 readings of 佼 and a rising-tone reading of 轇.
   Added 𩎦 under 交, with readings in the 集韻 and 五音集韻. Added 洨
-  under 交 with three readings. The commentary distinguishes the northern
-  river from the Pei county and the river draining into the Huai. Continue
-  with the selected 集韻 reading sets. The historical comparison against
-  the preceding render found 16 exact proposal matches, seven canonical
-  supersets and one corrected initial (姣 under 胡茅切). The 144 historical
+  under 交   with three readings. The commentary distinguishes the northern
+  river from the Pei county and the river draining into the Huai. The
+  historical comparison against the preceding render found 16 exact
+  proposal matches, seven canonical supersets and one corrected
+  initial (姣 under 胡茅切). The 144 historical
   presentations preserve the inherited semantic labels; only 傚 had
   competing historical placements. The received graph has 效, so the
   current nested placement is retained. The numbered equality at 效 is
@@ -312,6 +312,36 @@ decisions separately as their inventories are verified.
   The 集韻 spelling 𪁉 preserves 鳥 to the left of 交. Restored the two
   廣韻 tones of 烄 and the rising 恔 reading, and glossed seven inherited
   graphs from the received witness.
+  **16-06 bounded review complete.** The 47 displayed graphs were checked
+  against Schuessler 16-06, K. 1166, Mand2MC, Baxter–Sagart, Shengfu and
+  the independently collated 廣韻 transcription at Tshet Uinh revision
+  `21585e22c8a730ca2fd175112f4d18e16d5ce578`. No original or pilot
+  block survives. The last selected 集韻 readings distinguish exact
+  rising 㝔 at 伊鳥切 from departing 㝔 and 窔, replacing the inherited
+  level transcription of 㝔. Six readings of 骹 distinguish the knee,
+  shin and whistling arrow; four readings of 絞 distinguish colour,
+  binding and strangling. Added the departing readings of 頝, 䉰 and
+  䕧. All 24 archived proposals and 144 presentations have dispositions:
+  the 姣 initial and 㝔 tone required correction, and expanded reading
+  sets, typography, ordinal numbering and the 傚 hierarchy have been
+  reconciled. The [updated retrospective comparison](../reports/hand_authored_historical_comparison.md#after-the-bounded-交-and-駁-reviews)
+  documents the six adjudicated cases newly moved to the 919-key
+  non-exact queue. The 864 archive keys without parsed matches are
+  unchanged. The linked spreadsheet and manuscript evidence was assessed
+  separately. The early graphic relationship between 交 and
+  爻 and the competing Old Chinese analyses of 絞 remain open; the
+  current graphic placement does not require a single reconstruction.
+
+  **17-15 bounded review complete.** No original or pilot block survives.
+  Both archived proposals retain the labial reading and all four
+  historical presentations were reconciled. K. 1127 and Schuessler
+  17-15 were reviewed with the source inventories and the received
+  說文, 廣韻, 集韻 and Odes evidence. The two interpretations of
+  六駮 in the Odes are distinguished. The 集韻 velar reading under
+  訖岳切 belongs to 駮, not 駁; 礮 is placed under the whole 駮.
+  The linked private-source review is complete. The historical
+  relationship of 駁 and 駮 and the source of the older labial
+  reading remain unresolved, not unfinished inventory work.
 - **12-08 重.** Checked the readings and glosses of 瞳, 曈, 潼, 踵, 穜 and
   種. The 四庫全書本 distinguishes 瞳 ‘pupil’ and 曈 ‘dawn’ under 同 and
   records 曈 under 通. The entry records 湯炳正’s proposal of 潼 for the
@@ -402,3 +432,8 @@ Regenerate the retrospective queue using the fixed corpus documented in
 - **16-07 peripheral variants:** A wider collation of fire spellings
   and later 爻-based variants may test the unresolved exact-graph
   identifications without expanding the bounded K. 1167 review.
+- **16-06 and 17-15 later variants:** A full collation of later
+  交-compound spellings and the orthographic history of 礮, 砲 and
+  炮 falls outside the reviewed Song membership and selected earlier
+  evidence. The different spellings should not be given each other's
+  readings merely because their later uses overlap.

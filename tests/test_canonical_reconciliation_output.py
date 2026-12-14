@@ -449,15 +449,28 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         shelter = branches.split(r'\item {\Large{㝔}}', 1)[1].split(r'\end{itemize}', 1)[0]
         self.assertIn('\n𢯴\n', shelter)
 
-    def test_bo_homophones_keep_distinct_glosses(self):
+    def test_jiao_keeps_the_rising_shelter_reading_on_its_attested_graph(self):
+        entry = self.entry('16-06')
+        yao = entry.split('\n窔\t', 1)[1].split('\n較\t', 1)[0]
+        branch = entry.split(r'\item {\Large{㝔}}', 1)[1].split('\n𢯴\n', 1)[0]
+        self.assertIn(r'\textit{qewH}', yao)
+        self.assertNotIn(r'\textit{qewX}', yao)
+        self.assertIn(r"\textit{qewX} ‘southeastern corner of a room’", branch)
+        self.assertIn(r'\textit{qewH}', branch)
+        self.assertNotIn(r'\textit{qew}', branch)
+
+    def test_bo_keeps_distinct_glosses_and_the_whole_daughter_phonetic(self):
         entry = self.entry('17-15')
-        child = entry.index('駮\t')
-        commentary = entry.index('\\par The')
-        self.assertIn('\\large{puk₄}', entry[:child])
-        self.assertIn('\\textit{paewk} ‘horse with a mottled coat’', entry[:child])
-        self.assertIn('\\textsuperscript{equ·}', entry[child:commentary])
-        self.assertIn('\\textit{paewk} ‘horse-like beast with serrated teeth that eats tigers and leopards’',
-                      entry[child:commentary])
+        head, children = entry.split(r'\begin{itemize}', 1)
+        branch = children.split(r'\item {\Large{駮}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        daughter, projectile = branch.split('\n礮\n', 1)
+        self.assertIn(r'\large{puk₄}', head)
+        self.assertIn(r"\textit{paewk} ‘horse with a mottled coat’", head)
+        self.assertNotIn(r'\textit{kaewk}', head)
+        self.assertIn(r'\textsuperscript{equ·}', daughter)
+        self.assertIn(r"\textit{paewk} ‘horse-like beast with serrated teeth", daughter)
+        self.assertIn(r"\textit{kaewk} ‘mixed; horse-like beast with one horn", daughter)
+        self.assertIn(r"\textit{phaewH} ‘stone projectile’", projectile)
 
     def test_scissors_and_colonel_glosses_are_scoped_to_jiao_series(self):
         entry = self.entry('16-06')

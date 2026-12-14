@@ -5625,7 +5625,24 @@
             "location": "卷二, 肴韻, 敲小韻, 葉十四",
             "url": "https://ytenx.org/kyonh/sieux/696/"
           }
+        },
+        {
+          "id": "16-06-頝-khaewH",
+          "status": "approved",
+          "reading": "khaewH",
+          "english": "ill-favored",
+          "source_gloss_chinese": "不媚",
+          "fanqie": "口教切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本 transcription",
+            "location": "卷08/效第三十六",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+          }
         }
+      ],
+      "approved_added_readings": [
+        "khaewH"
       ]
     },
     {
@@ -5979,6 +5996,20 @@
             "location": "卷三, 巧韻, 絞小韻, 葉三十七",
             "url": "https://ytenx.org/kyonh/sieux/1704/"
           }
+        },
+        {
+          "id": "16-06-䉰-ḫaewH",
+          "status": "approved",
+          "reading": "ḫaewH",
+          "english": "bamboo shoots",
+          "source_gloss_chinese": "竹萌也",
+          "fanqie": "後教切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本 transcription",
+            "location": "卷08/效第三十六",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+          }
         }
       ],
       "hierarchy_assignment": {
@@ -5987,7 +6018,10 @@
         "parent_kind": "candidate",
         "source": "Received graphic composition",
         "phonetic_hint": "骹"
-      }
+      },
+      "approved_added_readings": [
+        "ḫaewH"
+      ]
     },
     {
       "character": "䕧",
@@ -6059,6 +6093,20 @@
             "location": "卷三, 巧韻, 絞小韻, 葉三十七",
             "url": "https://ytenx.org/kyonh/sieux/1704/"
           }
+        },
+        {
+          "id": "16-06-䕧-ḫaewH",
+          "status": "approved",
+          "reading": "ḫaewH",
+          "english": "plant root",
+          "source_gloss_chinese": "艸根",
+          "fanqie": "後教切",
+          "source": {
+            "work": "集韻",
+            "witness": "四庫全書本 transcription",
+            "location": "卷08/效第三十六",
+            "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+          }
         }
       ],
       "hierarchy_assignment": {
@@ -6067,7 +6115,10 @@
         "parent_kind": "candidate",
         "source": "Received graphic composition",
         "phonetic_hint": "骹"
-      }
+      },
+      "approved_added_readings": [
+        "ḫaewH"
+      ]
     },
     {
       "character": "𢯴",
@@ -8561,6 +8612,150 @@
       "add_display_forms": [
         "kewX"
       ]
+    },
+    {
+      "id": "jiyun-16-06-㝔-qewX",
+      "status": "approved",
+      "scope": "verify and update displayed Middle Chinese readings",
+      "provenance": "卷06/筱第二十九, 伊鳥切: 室之東南隅.",
+      "target": {
+        "character": "㝔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8559"
+        }
+      },
+      "replace_display_forms": {
+        "qew": "qewX"
+      }
+    },
+    {
+      "id": "jiyun-16-06-㝔-qewH",
+      "status": "approved",
+      "scope": "verify and update displayed Middle Chinese readings",
+      "provenance": "卷08/嘯第三十四, 一叫切: 䆞窔深也一曰室中東南隅謂之窔.",
+      "target": {
+        "character": "㝔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8559"
+        }
+      },
+      "add_display_forms": [
+        "qewH"
+      ]
+    },
+    {
+      "id": "jiyun-16-06-絞-kewX",
+      "status": "approved",
+      "scope": "verify and update displayed Middle Chinese readings",
+      "provenance": "卷06/筱第二十九, 吉了切: 繚也.",
+      "target": {
+        "character": "絞",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8546"
+        }
+      },
+      "add_display_forms": [
+        "kewX"
+      ]
+    },
+    {
+      "id": "jiyun-16-06-絞-kaewH",
+      "status": "approved",
+      "scope": "verify and update displayed Middle Chinese readings",
+      "provenance": "卷08/效第三十六, 居效切: 繒黒黄色一曰縊也.",
+      "target": {
+        "character": "絞",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8546"
+        }
+      },
+      "add_display_forms": [
+        "kaewH"
+      ]
+    },
+    {
+      "id": "jiyun-16-06-骹-kaew",
+      "status": "approved",
+      "scope": "verify and update displayed Middle Chinese readings",
+      "provenance": "卷03/爻第五, 居肴切: 膝骨也.",
+      "target": {
+        "character": "骹",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8552"
+        }
+      },
+      "add_display_forms": [
+        "kaew"
+      ]
+    },
+    {
+      "id": "jiyun-16-06-骹-haew",
+      "status": "approved",
+      "scope": "verify and update displayed Middle Chinese readings",
+      "provenance": "卷03/爻第五, 虛交切: 鳴鏑也或作骹.",
+      "target": {
+        "character": "骹",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8552"
+        }
+      },
+      "add_display_forms": [
+        "haew"
+      ]
+    },
+    {
+      "id": "jiyun-16-06-骹-ḫaewX",
+      "status": "approved",
+      "scope": "verify and update displayed Middle Chinese readings",
+      "provenance": "卷06/巧第三十一, 下巧切: 脛下也.",
+      "target": {
+        "character": "骹",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8552"
+        }
+      },
+      "add_display_forms": [
+        "ḫaewX"
+      ]
+    },
+    {
+      "id": "jiyun-16-06-骹-ḫaewH",
+      "status": "approved",
+      "scope": "verify and update displayed Middle Chinese readings",
+      "provenance": "卷08/效第三十六, 後教切: 脛下也.",
+      "target": {
+        "character": "骹",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8552"
+        }
+      },
+      "add_display_forms": [
+        "ḫaewH"
+      ]
+    },
+    {
+      "id": "jiyun-16-06-骹-khaewH",
+      "status": "approved",
+      "scope": "verify and update displayed Middle Chinese readings",
+      "provenance": "卷08/效第三十六, 口教切: 脛近足.",
+      "target": {
+        "character": "骹",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8552"
+        }
+      },
+      "add_display_forms": [
+        "khaewH"
+      ]
     }
   ],
   "canonical_reading_glosses": [
@@ -9512,11 +9707,242 @@
           "source_row_number": "8557"
         }
       }
+    },
+    {
+      "id": "16-06-㝔-qewX",
+      "status": "approved",
+      "reading": "qewX",
+      "english": "southeastern corner of a room",
+      "source_gloss_chinese": "室之東南隅",
+      "fanqie": "伊鳥切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷06/筱第二十九",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/筱第二十九"
+      },
+      "target": {
+        "character": "㝔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8559"
+        }
+      }
+    },
+    {
+      "id": "16-06-㝔-qewH",
+      "status": "approved",
+      "reading": "qewH",
+      "english": "deep or secluded; southeastern corner of a room",
+      "source_gloss_chinese": "䆞窔深也一曰室中東南隅謂之窔",
+      "fanqie": "一叫切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷08/嘯第三十四",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/嘯第三十四"
+      },
+      "target": {
+        "character": "㝔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8559"
+        }
+      }
+    },
+    {
+      "id": "16-06-窔-qewH",
+      "status": "approved",
+      "reading": "qewH",
+      "english": "deep or secluded; southeastern corner of a room",
+      "source_gloss_chinese": "䆞窔深也一曰室中東南隅謂之窔",
+      "fanqie": "一叫切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷08/嘯第三十四",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/嘯第三十四"
+      },
+      "target": {
+        "character": "窔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8529"
+        }
+      }
+    },
+    {
+      "id": "16-06-絞-ḫaew",
+      "status": "approved",
+      "reading": "ḫaew",
+      "english": "bluish yellow, also written 䋂",
+      "source_gloss_chinese": "蒼黄色或从爻",
+      "fanqie": "何交切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷03/爻第五",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+      },
+      "target": {
+        "character": "絞",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8546"
+        }
+      }
+    },
+    {
+      "id": "16-06-絞-kewX",
+      "status": "approved",
+      "reading": "kewX",
+      "english": "to wind around",
+      "source_gloss_chinese": "繚也",
+      "fanqie": "吉了切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷06/筱第二十九",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/筱第二十九"
+      },
+      "target": {
+        "character": "絞",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8546"
+        }
+      }
+    },
+    {
+      "id": "16-06-絞-kaewH",
+      "status": "approved",
+      "reading": "kaewH",
+      "english": "dark yellow silk; to strangle",
+      "source_gloss_chinese": "繒黒黄色一曰縊也",
+      "fanqie": "居效切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷08/效第三十六",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+      },
+      "target": {
+        "character": "絞",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8546"
+        }
+      }
+    },
+    {
+      "id": "16-06-骹-kaew",
+      "status": "approved",
+      "reading": "kaew",
+      "english": "knee bone",
+      "source_gloss_chinese": "膝骨也",
+      "fanqie": "居肴切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷03/爻第五",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+      },
+      "target": {
+        "character": "骹",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8552"
+        }
+      }
+    },
+    {
+      "id": "16-06-骹-haew",
+      "status": "approved",
+      "reading": "haew",
+      "english": "whistling arrowhead, also written 髇",
+      "source_gloss_chinese": "鳴鏑也或作骹",
+      "fanqie": "虛交切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷03/爻第五",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+      },
+      "target": {
+        "character": "骹",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8552"
+        }
+      }
+    },
+    {
+      "id": "16-06-骹-ḫaewX",
+      "status": "approved",
+      "reading": "ḫaewX",
+      "english": "lower part of the shin",
+      "source_gloss_chinese": "脛下也",
+      "fanqie": "下巧切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷06/巧第三十一",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/巧第三十一"
+      },
+      "target": {
+        "character": "骹",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8552"
+        }
+      }
+    },
+    {
+      "id": "16-06-骹-ḫaewH",
+      "status": "approved",
+      "reading": "ḫaewH",
+      "english": "lower part of the shin",
+      "source_gloss_chinese": "脛下也",
+      "fanqie": "後教切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷08/效第三十六",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+      },
+      "target": {
+        "character": "骹",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8552"
+        }
+      }
+    },
+    {
+      "id": "16-06-骹-khaewH",
+      "status": "approved",
+      "reading": "khaewH",
+      "english": "part of the shin near the foot",
+      "source_gloss_chinese": "脛近足",
+      "fanqie": "口教切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷08/效第三十六",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+      },
+      "target": {
+        "character": "骹",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8552"
+        }
+      }
     }
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The early forms of 交 depict a person with crossed legs. The \\textit{Shuowen} records 䢒 with 辵 and phonetic 交 for ‘come together’. Duan Yucai takes 交 in this sense as a loan of the graph for crossed legs. The \\textit{Shuowen} gives 𪁉, with 鳥 on the left, for the bird name now written 鵁鶄. Both positions of 鳥 occur with 交 as phonetic.\\par The received form 較 contains 車 and 交. The bronze forms catalogued with 䡈 (16-07) contain 車 and 爻, with an additional 攴 in one bronze form. The \\textit{Shuowen} also analyses 䡈 with 爻 as phonetic. The \\textit{Guangyun} groups both graphs under 古岳切. It further gives 較 a departing-tone reading under 古孝切, glossed ‘unequal’ with a cross-reference to the reading of 角. The two entries index the received forms under their respective components and cross-reference the older graphic evidence. For 駮 with 交, see 17-15.\\par 歐佳 reads 挍 on the Cao Wei tomb tags from Xizhucun, Luoyang, as a verb for attaching ornament. The tags name materials that include pearls, making a single metalworking technique too narrow an explanation. The transmitted \\textit{Nan Qi shu} has 校飾 for ornamental fittings on carriages where the later \\textit{Tongdian} has 鉸飾. The Famen Temple inventory of 874 uses 裝鉸 for a reliquary case whose gilded silver edging survives. 歐佳 takes the metal radical in this use of 鉸 as a later differentiation of 校, converging with the existing graph for ‘scissors’.\\par The \\textit{Guangyun} glosses 傚 with 敎 and quotes the \\textit{Odes} with Mao's explanation ‘take as a model’. The Mao Gong ding has 效 in an injunction addressed to the king's appointee. Wang Guowei read the verb as ‘instruct’, while Yu Xingwu took it as ‘emulate’. Zhu Guofan argues for Wang's reading from parallel bronze injunctions and from 效 in the \\textit{Shangshu} chapter ‘Zi cai’, where a ruler acts upon his officials. The two senses occur within the same departing-tone group. Compare 教 in 16-07.\\par The \\textit{Shuowen} analyses 齩 ‘gnaw a bone’ as 齒 and phonetic 交. Duan Yucai observes that 咬, which the \\textit{Guangyun} uses for a bird call under 古肴切, also came to write this verb. The \\textit{Jiyun} groups both graphs under 五巧切 for that sense.\\par The \\textit{Guangyun} places 姣 ‘licentious’ under 胡茅切 and 姣 ‘beautiful or alluring’ under 古巧切. The \\textit{Jiyun} also has ‘licentious’ under 後教切, and under 何交切 it cites the \\textit{Shuowen} gloss 好. The level and departing tones thus share one sense, while the level and rising tones share another.\\par The \\textit{Shuowen} analyses 洨 with 水 and phonetic 交 and records both the river in Changshan and a county in Pei. Yan Shigu gives both 效 and 爻 as readings for the northern river, in agreement with the departing and level readings in the \\textit{Jiyun}. In the Pei section, Yan gives 肴 for a different river, named by Ying Shao as flowing south into the Huai. The \\textit{Jiyun} also records 居肴切 for the settlement associated with the Han marquisate.\\par The \\textit{Guangyun} gives 筊 ‘bamboo rope’ under both 胡茅切 and 古巧切, but gives 笅 in 16-07 the pipe gloss. The \\textit{Jiyun} groups 筊, 笅 and 䉰, with 交, 爻 and 骹 respectively, and includes both senses. It writes 胶 with the shinbone gloss, whereas the \\textit{Guangyun} has 㬵 with a note referring to the sound of 胶. The \\textit{Guangyun} puts both 跤 and 骹 under 口交切 with the same gloss. The received graphs 䉰 and 䕧 have 骹, not direct 交; the latter is explicitly paired with 茭 in the lotus-root sense. It writes 烄 under both 古巧切 and 古到切 with the same fire gloss; compare 𤉧, entered under 教 in \\gsclink{16-07} only at 古巧切.",
+    "text": "The early forms of 交 depict a person with crossed legs. The \\textit{Shuowen} records 䢒 with 辵 and phonetic 交 for ‘come together’. Duan Yucai takes 交 in this sense as a loan of the graph for crossed legs. The \\textit{Shuowen} gives 𪁉, with 鳥 on the left, for the bird name now written 鵁鶄. Both positions of 鳥 occur with 交 as phonetic.\\par The received form 較 contains 車 and 交. The bronze forms catalogued with 䡈 (16-07) contain 車 and 爻, with an additional 攴 in one bronze form. The \\textit{Shuowen} also analyses 䡈 with 爻 as phonetic. The \\textit{Guangyun} groups both graphs under 古岳切. It further gives 較 a departing-tone reading under 古孝切, glossed ‘unequal’ with a cross-reference to the reading of 角. The two entries index the received forms under their respective components and cross-reference the older graphic evidence. For 駮 with 交, see 17-15.\\par 歐佳 reads 挍 on the Cao Wei tomb tags from Xizhucun, Luoyang, as a verb for attaching ornament. The tags name materials that include pearls, making a single metalworking technique too narrow an explanation. The transmitted \\textit{Nan Qi shu} has 校飾 for ornamental fittings on carriages where the later \\textit{Tongdian} has 鉸飾. The Famen Temple inventory of 874 uses 裝鉸 for a reliquary case whose gilded silver edging survives. 歐佳 takes the metal radical in this use of 鉸 as a later differentiation of 校, converging with the existing graph for ‘scissors’.\\par The \\textit{Guangyun} glosses 傚 with 敎 and quotes the \\textit{Odes} with Mao's explanation ‘take as a model’. The Mao Gong ding has 效 in an injunction addressed to the king's appointee. Wang Guowei read the verb as ‘instruct’, while Yu Xingwu took it as ‘emulate’. Zhu Guofan argues for Wang's reading from parallel bronze injunctions and from 效 in the \\textit{Shangshu} chapter ‘Zi cai’, where a ruler acts upon his officials. The two senses occur within the same departing-tone group. Compare 教 in 16-07.\\par The \\textit{Shuowen} analyses 齩 ‘gnaw a bone’ as 齒 and phonetic 交. Duan Yucai observes that 咬, which the \\textit{Guangyun} uses for a bird call under 古肴切, also came to write this verb. The \\textit{Jiyun} groups both graphs under 五巧切 for that sense.\\par The \\textit{Guangyun} places 姣 ‘licentious’ under 胡茅切 and 姣 ‘beautiful or alluring’ under 古巧切. The \\textit{Jiyun} also has ‘licentious’ under 後教切, and under 何交切 it cites the \\textit{Shuowen} gloss 好. The level and departing tones thus share one sense, while the level and rising tones share another.\\par The \\textit{Shuowen} analyses 洨 with 水 and phonetic 交 and records both the river in Changshan and a county in Pei. Yan Shigu gives both 效 and 爻 as readings for the northern river, in agreement with the departing and level readings in the \\textit{Jiyun}. In the Pei section, Yan gives 肴 for a different river, named by Ying Shao as flowing south into the Huai. The \\textit{Jiyun} also records 居肴切 for the settlement associated with the Han marquisate.\\par The \\textit{Guangyun} gives 筊 ‘bamboo rope’ under both 胡茅切 and 古巧切, but gives 笅 in 16-07 the pipe gloss. The \\textit{Jiyun} groups 筊, 笅 and 䉰, with 交, 爻 and 骹 respectively, and includes both senses. It writes 胶 with the shinbone gloss, whereas the \\textit{Guangyun} has 㬵 with a note referring to the sound of 胶. The \\textit{Guangyun} puts both 跤 and 骹 under 口交切 with the same gloss. The received graphs 䉰 and 䕧 have 骹, not direct 交; the latter is explicitly paired with 茭 in the lotus-root sense. It writes 烄 under both 古巧切 and 古到切 with the same fire gloss; compare 𤉧, entered under 教 in \\gsclink{16-07} only at 古巧切.\\par The \\textit{Guangyun} defines 窔 under 烏叫切 as a dark or secluded place, and also records the southeastern corner of a room. It gives 㝔 as an alternative spelling. The \\textit{Jiyun} groups both graphs under 一叫切 but writes 㝔 with the southeastern-corner gloss under the rising 伊鳥切. The rising and departing categories are therefore distinguished, without assigning the rising cut to every spelling. Compare 穾 in \\gsclink{16-10}. The same dictionary distinguishes the shin and knee readings of 骹 from the reading for a whistling arrowhead. Its level-tone 絞 ‘bluish yellow’ is a spelling of 䋂 in \\gsclink{16-07}; the rising ‘to bind’ and departing ‘dark yellow silk’ or ‘to strangle’ are separately attested. Schuessler suggests that much of the series could share Old Chinese *-iau. Baxter and Sagart reconstruct *[k]ˤraw for 交 and 郊 and *m-[k]ˤraw-s for 效 ‘imitate’, but *k-rˤ[i]wʔ for 絞 ‘twist, strangle’. The graphic series need not imply a single reconstructed vowel or onset cluster.",
     "sources": [
       {
         "citation": "香港中文大學, 漢語多功能字庫, 較 and 䡈, bronze graphs and analysis.",
@@ -9633,6 +10059,49 @@
         "witness": "四庫全書本 transcription",
         "location": "卷三, 爻韻, 何交切 and 居肴切",
         "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷03/爻第五",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷03/爻第五"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷06/巧第三十一",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/巧第三十一"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷06/筱第二十九",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷06/筱第二十九"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷08/嘯第三十四",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/嘯第三十四"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷08/效第三十六",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷08/效第三十六"
+      },
+      {
+        "work": "廣韻",
+        "location": "卷四, 嘯韻, 窔小韻, 烏叫切",
+        "witness": "澤存堂本"
+      },
+      {
+        "work": "Axel Schuessler, Minimal Old Chinese and Later Han Chinese",
+        "location": "2009, pp. 195–196, 16-06"
+      },
+      {
+        "work": "William Baxter and Laurent Sagart, Reconstructions in GSR order",
+        "location": "2011-02-20, p. 177, K. 1166a, k, n, r"
       }
     ],
     "editorial_basis": "Preserve the received graphic indexing and distinguish it from the historical analysis of the carriage word. Attribute the interpretation of the tomb tags and the differentiation of 鉸 to 歐佳. Keep inscriptional usage separate from individual rhyme-book readings."

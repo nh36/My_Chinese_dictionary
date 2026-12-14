@@ -106,3 +106,28 @@ The four archived 孝 placements 沙, 鯊, 娑 and 莎 follow an imported
 K. 16. The printed heading (Schuessler 2009, p. 196) gives K. 1168
 and then a reference to 16-7/1167. The source correction applies to
 that heading. All four graphs retain their placements under 18-15 沙.
+
+### After the bounded 交 and 駁 reviews
+
+The fixed `fe412a7d` corpus compared against 6,812 canonical occurrences
+in 922 parsed series. Of the 912 original occurrences, 841 match the
+display, 55 differ in display but retain their reading set, and 16 have
+changed reading sets. The split-root parser repair accounts for the one
+additional display difference: it recovers the original 魚 and 御
+readings of 居 on both sides and exposes an existing difference in
+glosses. It reduces unassigned canonical reading lines from 96 to 90.
+No new scholarly change to 居 is implied by that diagnostic.
+
+Of the 6,477 unique archived curation keys, 5,558 match, 47 match
+partially, eight have different reading sets, and 864 still have no
+parsed reading match. The six cases added to the 919-key non-exact
+queue since the 爻 closeout have been adjudicated:
+
+| Series | Graph | Disposition |
+| --- | --- | --- |
+| 16-06 | 㝔 | Replace the archived level form with the attested rising and departing forms; retain only the departing form for exact 窔. |
+| 16-06 | 恔 | Retain departing-tone `ḫaewH` and add rising `kewX`. |
+| 16-06 | 烄 | Retain 古巧切 and restore the distinct 古到切 form. |
+| 16-06 | 絞 | Retain both archived readings and add the other attested rising and departing forms. |
+| 16-06 | 骹 | Retain `khaew` and add readings with separately attested glosses. |
+| 17-15 | 駮 | Retain labial `paewk` and add the later attested velar `kaewk`, without projecting it back onto the older reading. |

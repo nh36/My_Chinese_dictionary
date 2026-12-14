@@ -333,6 +333,63 @@
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
       "resolved_node_root": null
+    },
+    {
+      "character": "礮",
+      "in_tex": false,
+      "render_latex": "礮\n{\\large{\\textsuperscript{lap·}puk}},\n\\textit{phaewH};",
+      "transliteration_latex": "{\\large{\\textsuperscript{lap·}puk}},",
+      "editorial_decision": {
+        "id": "gsc-17-15-礮",
+        "status": "independently-verified-and-incorporated",
+        "canonical_integration": "incorporated",
+        "justification": "The received graph has 石 and the full 駮, not direct 交.",
+        "sources": [
+          {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷四, 效韻, 奅小韻, 葉四十三",
+            "url": "https://ytenx.org/kyonh/sieux/2797/"
+          }
+        ]
+      },
+      "semantic_assignment": {
+        "abbreviation": "lap",
+        "position": "prefix-dot",
+        "semantic_component": "石",
+        "source": "Received graph and existing dictionary semantic inventory"
+      },
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "駮",
+        "parent_kind": "candidate",
+        "source": "Received graphic composition",
+        "phonetic_hint": "駮"
+      },
+      "mc_resolution": {
+        "status": "independently-verified",
+        "authoritative_source": "廣韻",
+        "display_forms": [
+          "phaewH"
+        ],
+        "needs_investigation": false
+      },
+      "reading_glosses": [
+        {
+          "id": "17-15-礮-phaewH",
+          "status": "approved",
+          "reading": "phaewH",
+          "english": "stone projectile",
+          "source_gloss_chinese": "礮石軍戰石也",
+          "fanqie": "匹皃切",
+          "source": {
+            "work": "廣韻",
+            "witness": "澤存堂本",
+            "location": "卷四, 效韻, 奅小韻, 葉四十三",
+            "url": "https://ytenx.org/kyonh/sieux/2797/"
+          }
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -526,11 +583,52 @@
         "witness": "四庫全書本 卷五 覺韻, 剥小韻",
         "url": "https://zh.wikisource.org/zh/原本廣韻_(四庫全書本)/卷5/1"
       }
+    },
+    {
+      "id": "17-15-駮-kaewk",
+      "status": "approved",
+      "target": {
+        "character": "駮",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8150"
+        }
+      },
+      "reading": "kaewk",
+      "english": "mixed; horse-like beast with one horn and serrated teeth",
+      "source_gloss_chinese": "雜也一曰獸名如馬一角鋸牙",
+      "fanqie": "訖岳切",
+      "source": {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷九, 覺韻, 覺小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷09/覺第四"
+      }
+    },
+    {
+      "id": "17-15-駮-paewk-odes",
+      "status": "approved",
+      "target": {
+        "character": "駮",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8150"
+        }
+      },
+      "reading": "paewk",
+      "english": "a tree called 梓榆 (an interpretation of 六駮 in the Odes)",
+      "source_gloss_chinese": "草木疏云駮馬木名梓榆也",
+      "fanqie": "邦角反",
+      "source": {
+        "work": "毛詩正義",
+        "location": "秦風, 晨風, 第二章, 陸德明音義引陸璣草木疏",
+        "url": "https://www.shidianguji.com/mid-page/7427223978793566258"
+      }
     }
   ],
   "published_series_commentary": {
     "status": "published",
-    "text": "The \\textit{Guangyun} gives 駁 and 駮 the same reading under 北角切 and distinguishes a mottled horse from a horse-like beast. The \\textit{Shuowen} assigns 爻 to the former and 交 to the latter. Xu Xuan and his colleagues questioned the phonetic role of 爻 in 駁 and suggested that it represents the mottling. The two graphs share a reading and a 馬 component. Their different right-hand components leave the historical relationship between their forms open. See 爻 (16-07) and 交 (16-06).",
+    "text": "The \\textit{Guangyun} gives 駁 and 駮 the same reading under 北角切 and distinguishes a mottled horse from a horse-like beast. The \\textit{Shuowen} assigns 爻 to the former and 交 to the latter. Xu Xuan and his colleagues questioned the phonetic role of 爻 in 駁 and suggested that it represents the mottling. The two graphs share a reading and a 馬 component. Their different right-hand components leave the historical relationship between their forms open. See 爻 (16-07) and 交 (16-06).\\par Lu Deming gives 邦角反 for 駮 in the \\textit{Odes} ‘Chen feng’. The Mao commentary identifies 六駮 there with the beast, while Lu Ji identifies the word as a tree called 梓榆. Karlgren records both and also notes the use of 駮 as a spelling of 駁. The \\textit{Jiyun} retains the labial reading of 駮 and also records it under 訖岳切 with the gloss ‘mixed’ or a one-horned beast. Schuessler tentatively compares 16-06 as a possible phonetic series. The later velar reading establishes another transmitted use of 駮, not that 交 was the source of the older labial reading or that the crossed lines in 駁 are phonetic. The \\textit{Guangyun} gives 礮 under 匹皃切. Its 石 is added to the whole graph 駮, so it is placed beneath 駮 rather than as a direct member of \\gsclink{16-06}.",
     "sources": [
       {
         "citation": "廣韻 四庫全書本 卷五 覺韻, 剥小韻.",
@@ -543,8 +641,51 @@
       {
         "citation": "說文解字, 馬部, 駮, 大徐本 and 段注本, as reproduced by Taiwan’s Ministry of Education.",
         "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=75788&la=1"
+      },
+      {
+        "work": "毛詩正義",
+        "location": "秦風, 晨風, 第二章, 陸德明音義引陸璣草木疏",
+        "url": "https://www.shidianguji.com/mid-page/7427223978793566258"
+      },
+      {
+        "work": "集韻",
+        "witness": "四庫全書本 transcription",
+        "location": "卷九, 覺韻, 覺小韻",
+        "url": "https://zh.wikisource.org/wiki/集韻_(四庫全書本)/卷09/覺第四"
+      },
+      {
+        "work": "廣韻",
+        "witness": "澤存堂本",
+        "location": "卷四, 效韻, 奅小韻, 葉四十三",
+        "url": "https://ytenx.org/kyonh/sieux/2797/"
+      },
+      {
+        "work": "Bernhard Karlgren, Grammata Serica Recensa",
+        "location": "1957, K. 1127"
+      },
+      {
+        "work": "Axel Schuessler, Minimal Old Chinese and Later Han Chinese",
+        "location": "2009, p. 208, 17-15"
       }
     ],
     "editorial_basis": "Keep together the two homophonous received entries in the existing series, with separate lexical glosses and links to the graphic components."
-  }
+  },
+  "canonical_reading_decisions": [
+    {
+      "id": "jiyun-17-15-駮-kaewk",
+      "status": "approved",
+      "scope": "restore independently witnessed Middle Chinese reading",
+      "provenance": "集韻 四庫全書本 卷九 覺韻 覺小韻 訖岳切, 駮〈雜也一曰獸名如馬一角鋸牙〉.",
+      "target": {
+        "character": "駮",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8150"
+        }
+      },
+      "add_display_forms": [
+        "kaewk"
+      ]
+    }
+  ]
 }
