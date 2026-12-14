@@ -341,3 +341,16 @@ sets. The 16 newly non-exact original cases are all in 18-01:
 sets. 哥 and 奇 also recur as headings for their derived branches.
 The 6,477 frozen proposal categories
 are unchanged. Repeated headings are occurrences, not new graphs.
+
+### 04-29 止 cross-reference disposition
+
+All 25 frozen 04-29 graph–reading keys match exactly at the
+canonical 04-26 齒 destination. Of the 88 historical surfaces,
+85 have the same literal graph and reading set there. The two
+archived 特 surfaces with `dok` use the Baxter transcription of
+canonical `dək`; Mand2MC gives both side by side. The remaining
+surface is a 止 heading with no parsed reading; the destination
+prints `ciX`. Keep the 25 flags in the literal same-series benchmark
+but classify them as cross-reference placements, not omissions.
+This does not decide the separate historical question of whether
+止 was added as a phonetic to 齒.

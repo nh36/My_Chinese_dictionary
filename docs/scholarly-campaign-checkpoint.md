@@ -734,9 +734,11 @@ root analysis on graphic similarity alone.
 to the campaign ledger leaves 42 original display cases in
 unclosed series; 12 are in 10-10 區 and 11 in 10-11 禺.
 Review those after 加. Of 864 same-series no-reading flags, 854
-are in unclosed series. The largest group, 25 under 04-29 止,
-is currently a cross-reference to 04-26 齒. Compare those graphs
-and reading sets at the destination before treating any as absent.
+are in unclosed series. All 25 flags under 04-29 止 have now
+been verified at the canonical 04-26 齒 cross-reference destination.
+They remain flags in the literal benchmark, but not omissions.
+That leaves 829 unclosed-series flags outside this adjudicated
+group, still to be classified rather than counted as missing words.
 The frozen-corpus recipe remains in
 `reports/hand_authored_historical_comparison.md`.
 
