@@ -279,6 +279,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertEqual(re.findall(readings, climb), ['tsey'])
         self.assertIn('\\textit{tsheyH};\n凄\n', wife)
 
+    def test_xian_keeps_the_rain_spellings_and_garment_readings_distinct(self):
+        body = self.entry('36-21').split(r'\par ', 1)[0]
+        readings = r'\\textit\{([^}]+)}'
+        self.assertIn(r'\item {\Large{韱}}' '\n' r'{\large{sam\textsuperscript{˸porr}}}', body)
+        rain = body.split(r'\item {\Large{𩃔}}', 1)[1]
+        base, extended = rain.split('\n𩆷\n', 1)
+        self.assertEqual(re.findall(readings, base), ['tsiem', 'ṣeam', 'siem'])
+        self.assertEqual(re.findall(readings, extended), ['ṣeam', 'siem', 'tsiem', 'ṣiem'])
+        garment = body.split('\n襳\n', 1)[1].split('\n㡨\n', 1)[0]
+        self.assertEqual(re.findall(readings, garment), ['ṣim', 'siem', 'ṣiem'])
+        self.assertIn(r'\textit{siem} ‘a short jacket’', garment)
+
     def test_you_image_retains_its_three_readings(self):
         body = self.entry('18-09')
         self.assertEqual(body.count('U+28811.png'), 1)

@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 938 are in the
-canonical document plan and 367 remain outside it.
-Of the inactive identifiers, 313 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 939 are in the
+canonical document plan and 366 remain outside it.
+Of the inactive identifiers, 312 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 800 same-series no-reading flags, 764 are in unclosed
+Of 793 same-series no-reading flags, 757 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,7 +780,7 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16, and
 five 27-20 虫 flags match 15-07. The latter are for the
 蟲 family and do not account for the printed snake word.
-That leaves 718 unclosed-series no-reading flags outside these
+That leaves 711 unclosed-series no-reading flags outside these
 adjudicated groups, still to be classified rather than counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -942,12 +942,30 @@ on exact 𨹷. All seven frozen keys and 14 surfaces have
 a disposition. The early graphic scene and the relationship
 between 妻 and 棲 remain open, as does the broader 齊 review.
 
-The subsequent queue starts with 36-21 㦰/韱.
+**36-21 㦰/韱 — bounded review complete.** The 24 graphs and
+36 graph–reading pairs retain the three 襳 readings and the
+different wedge and delicate-hand readings of 櫼. Place 𩃔
+with graphic 㦰; place 𩆷 beside it as a transmitted variant
+with explicit 韱. The Jiyun lists both fine-rain spellings
+at 思廉切 and 將廉切 and exact 𩆷 at 師炎切. This
+does not collapse the Guangyun's 所咸切 and 子廉切.
+Compare the wetting senses of 漸 and 湛 at 36-22 and 38-11
+without moving either. All seven frozen keys are exact, and
+all 12 archived surfaces differ only in display. The sense
+of the oracle-bone witness and the historical choice
+between *-am and *-em remain open.
+
 Review the 27-19/27-20 snake pair separately: Karlgren 1009a
 at 27-20 is not the 蟲 series that the generated archive assigned
 to that identifier.
 
 ## Deferred expansion beyond the reviewed series
+
+- **36-21 later witnesses:** Collate the additional Jiyun
+  readings of 䑎, the fine or pointed vocabulary at 思廉切
+  and 千廉切, and the variant graphs 𧃖 and 𩅼/𩆯
+  against their own entries. Similar glosses alone do not
+  establish that all of them belong to the same early series.
 
 - **38-27 later witnesses:** Collate 唚, 𢙈 and the further
   rising and departing attestations of 鋟 and other derivatives

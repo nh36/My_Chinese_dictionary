@@ -610,3 +610,15 @@ is not established on exact 𨹷: the departing group attests
 four have expanded reading sets, and two are cross-series
 placements. There are 718 unadjudicated no-reading flags
 after the documented placement-only dispositions.
+
+### 36-21 㦰/韱: exact proposal keys and differentiated rain witnesses
+
+The book has 7,361 parsed occurrences across 935 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,614 exact, 60 partial, ten different, and 793 without
+parsed same-series readings. All seven 36-21 keys match
+exactly, and all 12 archived surfaces differ only in display.
+The restored 𩃔 and 𩆷 preserve distinct graphic and reading
+evidence. The wetting words 漸 and 湛 remain at 36-22 and
+38-11. The placement-adjusted queue has 711 unadjudicated
+same-series no-reading flags.
