@@ -479,6 +479,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{lenH} ‘a young chicken’", animals)
         self.assertIn(r"\textit{lienX} ‘twin offspring of an animal’", animals)
 
+    def test_guan_keeps_the_bow_word_and_the_nested_huan_readings(self):
+        body = self.entry('25-03').split(r'\par ', 1)[0]
+        head = body.split('\n毌\n', 1)[0]
+        readings = r'\\textit\{([^}]+)}'
+        self.assertEqual(re.findall(readings, head), ['kwan', 'kwanH', 'kwaenH', 'qwaen'])
+        self.assertIn(r"\textit{qwaen} ‘draw a bow, a spelling of 彎’", head)
+        chuan = body.split(r'\item {\Large{串}}', 1)[1]
+        huan = chuan.split(r'\item {\Large{患}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        beast = huan.split('\n䍺\n', 1)[1].split('\n槵\n', 1)[0]
+        self.assertEqual(re.findall(readings, beast), ['hwaen', 'hwaenH', 'hwanH'])
+        self.assertIn('\n𢠶\n', huan)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

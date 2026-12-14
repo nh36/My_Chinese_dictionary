@@ -825,3 +825,15 @@ corrections: 蓮 `lien` becomes `len` and `lienX` with distinct
 glosses; 僆 `ljenH` becomes `lenH` and `lienX`. The placement
 and head-graph dispositions leave 621 unadjudicated same-series
 no-reading flags.
+
+### 25-03 貫/串: distinguish the two piercing readings, custom, and drawing a bow
+
+The book has 7,682 parsed occurrences across 953 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,676 exact, 90 partial, 13 different, and 698 without
+parsed same-series readings. 摜, 慣, 串 and 患 match exactly;
+貫 retains all three archived readings and gains the Jiyun's
+烏關切 bow word. Eight historical surfaces differ only in
+display and two gain the bow reading. The placement and
+head-graph dispositions leave 616 unadjudicated same-series
+no-reading flags.
