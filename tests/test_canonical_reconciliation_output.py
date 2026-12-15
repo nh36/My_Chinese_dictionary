@@ -533,6 +533,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{mu} ‘in 膜拜, a form of ceremonial prostration’', negative)
         self.assertIn(r'\textit{mak} ‘a bodily membrane’', negative)
 
+    def test_kang_and_jiang_keep_ritual_and_graphic_comparisons_distinct(self):
+        neck = self.entry('03-01')
+        self.assertIn(r'\textit{khaeṅ} ‘a pit, hollow or ditch’', neck)
+        self.assertIn(r'\textit{khaṅH} ‘a gate’', neck)
+        boundary = self.entry('03-03')
+        self.assertIn(r'\textit{giaṅX} ‘strong, especially of a bow’', boundary)
+        self.assertIn(r'\textit{kiaṅH} ‘the stiffness of a corpse', boundary)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

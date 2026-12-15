@@ -2874,3 +2874,12 @@ Exact additions make 魄, 嗼 and 膜 partial matches without
 dropping the archived readings. The frozen counts are 6,062
 exact, 280 partial, 29 different and 106 literal no-reading keys,
 all adjudicated. The original comparison is unchanged.
+
+### Chapter 3: 亢, 岡, 畺, 强/強 and 姜
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+Exact additions make 忼, 抗, 沆, 阬, 頏 and 彊 partial
+matches without dropping any archived reading. The frozen
+counts are 6,056 exact, 286 partial, 29 different and 106
+literal no-reading keys, all adjudicated. The original comparison
+is unchanged.

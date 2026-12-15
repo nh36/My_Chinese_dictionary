@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 456 bounded series
+It covers 1,305 historical series identifiers, with 461 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3145,8 +3145,13 @@ corporeal 魄 from destitution, and lunar 霸 from hegemony,
 without assigning a precise lunar phase to every early witness.
 Separate the two cuts each of 膜 and 嗼 within the 莫 series.
 
-**Next review batches.** Continue with 03-01–03-05
-(亢, 岡, 畺, 强/強 and 姜), then through the other
+**Chapter three opens with 亢, 岡, 畺, 强/強 and 姜.**
+Separate the pit and gate cuts of 阬 and keep both steel cuts
+of 鋼. Distinguish corpse-stiffness 彊 from the strong words
+and the surname 姜 from ginger.
+
+**Next review batches.** Continue with 03-06–03-10
+(羌, 竟, 慶, 競 and 京), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
