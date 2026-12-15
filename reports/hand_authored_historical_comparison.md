@@ -1844,3 +1844,13 @@ are 5,942 exact, 198 partial, 15 different, and 322 without
 parsed same-series readings. 眔 and 遝 match; 嚃 expands.
 Two local surfaces differ in readings and three in display only.
 Prior dispositions leave 240 unadjudicated no-reading flags.
+
+### 38-13 審: separate the exact liquid cut from the later vessel use
+
+The book has 8,809 parsed occurrences across 1,055 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,943 exact, 199 partial, 16 different, and 319 without
+parsed same-series readings. 審 matches; 瀋 expands; 嬸
+changes from comparative `syimX` to dictionary `śimX`.
+Four local surfaces differ in readings and two in display only.
+Prior dispositions leave 237 unadjudicated no-reading flags.

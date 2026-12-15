@@ -1540,6 +1540,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𣝋\n', reach)
         self.assertNotIn('\n沓\n', body)
 
+    def test_shen_keeps_the_liquid_glosses_and_later_kin_spelling(self):
+        body = self.entry('38-13')
+        liquid = body.split('\n瀋\n', 1)[1].split('\n㰂\n', 1)[0]
+        kin = body.split('\n嬸\n', 1)[1].split('\n讅\n', 1)[0]
+        self.assertIn('\n宷\n', body)
+        self.assertIn(r'\textit{chimX} ‘juice or liquid', liquid)
+        self.assertIn(r'\textit{chimH} ‘put water into a vessel', liquid)
+        self.assertIn(r"\textit{śimX} ‘one's father", kin)
+        self.assertNotIn(r'\textit{syimX}', kin)
+        self.assertNotIn('\n瞫\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 156 bounded series
-reviews complete. Of the 1,305 identifiers, 1,058 are in the canonical
-document plan and 247 remain outside it.
-Of the inactive identifiers, 193 have a historical generated record and
+It covers 1,305 historical series identifiers, with 157 bounded series
+reviews complete. Of the 1,305 identifiers, 1,059 are in the canonical
+document plan and 246 remain outside it.
+Of the inactive identifiers, 192 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 322 same-series no-reading flags, 282 are in unclosed
+Of 319 same-series no-reading flags, 279 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 241 unclosed-series no-reading flags outside these
+That leaves 238 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 240 flags are in inactive
+the sell word 賣 `meaH`. The other 237 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2280,6 +2280,17 @@ departing cuts. Both flight heads and the cloth spelling
 𣯉 remain distinct. 沓, 鰥 and 褱 stay in their own series.
 眔 and 遝 match; 嚃 expands. The chronology of the proposed
 weeping sense remains open.
+
+**38-13 審 — bounded review complete.** Nine graphs and ten
+graph–reading pairs. Preserve the exact heads 宷, 審, 㰂
+and 𧀯 in the group at printed 式任 with 荏 annotated.
+瀋 has exact 昌枕 ‘juice’ and later 鴟禁 ‘put water in a
+vessel’; do not transfer these to the state-name head 沈.
+嬸 is later and uses the dictionary's `śimX`, corresponding
+to comparative `syimX`. Do not equate 覾 and 瞫. 審
+matches, 瀋 expands and 嬸 differs in transcription.
+The early graphic motivation and the origin of the liquid
+word remain open.
 
 ## Deferred expansion beyond the reviewed series
 
