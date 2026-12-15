@@ -1966,6 +1966,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{yit} ‘a unit of weight', yue)
         self.assertIn(r'\textit{cit} ‘a male horse', self.entry('05-14'))
 
+    def test_k1241_restores_xi_and_keeps_displaced_readings_in_their_own_series(self):
+        xi = self.entry('26-05').split(r'\par ', 1)[0]
+        self.assertIn(r'\huge{兮}', xi)
+        self.assertIn('\n盻\n', xi)
+        for series, graph in [('26-03', '計'), ('26-11', '醯'), ('29-14', '替'),
+                              ('29-24', '盭'), ('07-02', '繼'), ('07-23', '荔')]:
+            self.assertNotIn(graph, xi)
+            self.assertIn(f'\\huge{{{graph}}}', self.entry(series))
+        li = self.entry('29-24')
+        self.assertIn(r'\textit{let} ‘a color used for seal ribbons’', li)
+        self.assertIn(r'\textit{leyH} ‘perverse or obstinate', li)
+        self.assertIn('\n隸\n', self.entry('30-11'))
+        self.assertIn('\n沴\n', self.entry('33-15'))
+        self.assertIn('\n細\n', self.entry('32-34'))
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

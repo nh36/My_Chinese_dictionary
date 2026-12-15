@@ -1,0 +1,151 @@
+{
+  "id": "29-24",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "29-24",
+    "rhyme_section": 29,
+    "series_number": 24,
+    "k_tokens": [
+      "1241n"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 326
+  },
+  "resolved_series_root": {
+    "character": "盭",
+    "root": "ryt",
+    "display_root": "ryt",
+    "source": "Retained from the historical proposal for 29-24",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "盭",
+      "transliteration_latex": "{\\large{ryt}},",
+      "render_latex": "盭\n{\\large{ryt}},\n\\textit{let};\n\\textit{leyH};",
+      "mc_resolution": {
+        "display_forms": [
+          "let",
+          "leyH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "let",
+          "english": "a color used for seal ribbons",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3490",
+              "url": "https://ytenx.org/kyonh/sieux/3490/"
+            }
+          ],
+          "fanqie": "練結切"
+        },
+        {
+          "status": "approved",
+          "reading": "leyH",
+          "english": "perverse or obstinate; twist or bend",
+          "sources": [
+            {
+              "work": "說文解字 (大徐本)",
+              "location": "弦部, 盭",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=64527&la=1"
+            }
+          ],
+          "fanqie": "郎計切"
+        }
+      ],
+      "mand2mc_rows": [
+        {
+          "source_row_number": "9077",
+          "character": "盭",
+          "pinyin": "li4",
+          "mc_nwh": "leyH",
+          "mc_bs": "lejH",
+          "gsr": "1241n"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "8488",
+          "character": "盭",
+          "phonetic_component": "盭",
+          "component_level": "1",
+          "secondary_component": null,
+          "fanqie": "練結",
+          "source": "广韵",
+          "oc_initial": "r",
+          "oc_rhyme": "ɯ̠d",
+          "oc_syllable": "rɯ̠d"
+        },
+        {
+          "source_row_number": "8489",
+          "character": "盭",
+          "phonetic_component": "盭",
+          "component_level": "1",
+          "secondary_component": null,
+          "fanqie": "郎計",
+          "source": "广韵",
+          "oc_initial": "r",
+          "oc_rhyme": "ɯ̠ds",
+          "oc_syllable": "rɯ̠ds"
+        }
+      ],
+      "shengfu_component_rows": [
+        {
+          "source_row_number": "8488",
+          "character": "盭",
+          "phonetic_component": "盭",
+          "component_level": "1",
+          "secondary_component": null,
+          "fanqie": "練結",
+          "source": "广韵",
+          "oc_initial": "r",
+          "oc_rhyme": "ɯ̠d",
+          "oc_syllable": "rɯ̠d"
+        },
+        {
+          "source_row_number": "8489",
+          "character": "盭",
+          "phonetic_component": "盭",
+          "component_level": "1",
+          "secondary_component": null,
+          "fanqie": "郎計",
+          "source": "广韵",
+          "oc_initial": "r",
+          "oc_rhyme": "ɯ̠ds",
+          "oc_syllable": "rɯ̠ds"
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The physical Guangyun lists 盭 under 練結 and gives the color of a ribbon as its gloss. At the same cut, 戾 separately denotes crookedness or culpability. The received Shuowen gives the perversity gloss and compares 戾, with 郎計 in the Xu Xuan edition. The later Jiyun also files a variant under 郎計. This supports retaining the Mand2MC departing reading without treating it as a second exact Guangyun head in the collated text. The Han shu account of 盭綬 and its dye commentary elucidate the ribbon gloss. The existence of received spellings shared with 戾 does not make the color the same word as ‘crooked’. Preserve the independent 戾 series (\\gsclink{29-25}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "29-24 (K. 1241n), p. 301"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1241n"
+      },
+      {
+        "work": "漢語多功能字庫",
+        "location": "盭",
+        "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%9B%AD"
+      },
+      {
+        "work": "集韻",
+        "location": "去聲・霽韻・郎計; variant of 盭",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=64536&la=0"
+      }
+    ]
+  }
+}

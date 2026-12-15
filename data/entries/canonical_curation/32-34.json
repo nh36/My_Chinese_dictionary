@@ -1,0 +1,158 @@
+{
+  "id": "32-34",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "32-34",
+    "rhyme_section": 32,
+    "series_number": 34,
+    "k_tokens": [
+      "1241l"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 348
+  },
+  "resolved_series_root": {
+    "character": "囟",
+    "root": "syn",
+    "display_root": "syn",
+    "source": "Provisional label for 囟 based on exact 息晉 and the printed GSC 32-34 head",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "囟",
+      "transliteration_latex": "{\\large{syn}},",
+      "render_latex": "囟\n{\\large{syn}},\n\\textit{sinH};",
+      "mc_resolution": {
+        "display_forms": [
+          "sinH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "sinH",
+          "english": "the fontanel or crown of the skull",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2552",
+              "url": "https://ytenx.org/kyonh/sieux/2552/"
+            }
+          ],
+          "fanqie": "息晉切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "顖",
+      "transliteration_latex": "{\\large{syn\\textsuperscript{·cap}}},",
+      "render_latex": "顖\n{\\large{syn\\textsuperscript{·cap}}},\n\\textit{sinH};",
+      "mc_resolution": {
+        "display_forms": [
+          "sinH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "sinH",
+          "english": "the fontanel, also written 囟",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2552",
+              "url": "https://ytenx.org/kyonh/sieux/2552/"
+            }
+          ],
+          "fanqie": "息晉切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "細",
+      "transliteration_latex": "{\\large{\\textsuperscript{ser·}syn}},",
+      "render_latex": "細\n{\\large{\\textsuperscript{ser·}syn}},\n\\textit{seyH};",
+      "mc_resolution": {
+        "display_forms": [
+          "seyH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "seyH",
+          "english": "fine, small or slender",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2367",
+              "url": "https://ytenx.org/kyonh/sieux/2367/"
+            }
+          ],
+          "fanqie": "蘇計切"
+        }
+      ],
+      "mand2mc_rows": [
+        {
+          "source_row_number": "9075",
+          "character": "細",
+          "pinyin": "xi4",
+          "mc_nwh": "seyH",
+          "mc_bs": "sejH",
+          "gsr": "1241l"
+        }
+      ],
+      "bs_gsr_rows": [
+        {
+          "source_page_number": "186",
+          "character": "細",
+          "pinyin": "xì",
+          "mc_bs": "sejH",
+          "mc_analyzed": "(s- + -ej C)",
+          "oc_bs": "*sˤər-s {*[s]ˤər-s}",
+          "gloss": "small, minute",
+          "gsr": "1241l",
+          "unicode_utf16": "U+7D30"
+        }
+      ],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "14395",
+          "character": "細",
+          "phonetic_component": "囟",
+          "component_level": "1",
+          "secondary_component": null,
+          "fanqie": "蘇計",
+          "source": "广韵",
+          "oc_initial": "sˡ",
+          "oc_rhyme": "ɯ̠ls",
+          "oc_syllable": "sˡɯ̠ls"
+        }
+      ],
+      "shengfu_component_rows": []
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The Guangyun pairs 囟 and 顖 at 息晉. Schuessler reports a phonetic interpretation of 囟 in the finer word; received 細 is written with a 田-shaped right side and is exact at 蘇計. His comparison with words for small size illuminates the meaning of 細 without identifying its older rhyme with that of the skull word. Do not give 細 the departing reading of 囟.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "32-34 (K. 1241l), p. 323"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1241l"
+      }
+    ]
+  }
+}

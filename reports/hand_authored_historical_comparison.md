@@ -2207,3 +2207,16 @@ Seven new literal flags at 29-33 record moves, not omissions:
 and 騭 to 05-14. The old 夷質 reading of 欥 remains; adding
 the exact 餘律 reading expands the frozen set to a partial match.
 There are 163 unadjudicated flags across 148 series.
+
+### K. 1241: restore 兮/盻 and retire the aggregate placement
+
+The book has 8,997 parsed occurrences across 1,100 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,989 exact, 207 partial, 20 different, and 261 without
+parsed same-series readings. Four inactive-heading flags retire.
+The ten new literal flags at 26-05 are all adjudicated: 計 to
+26-03, 醯 to 26-11, 替/暜 to 29-14, 盭 to 29-24, 細 to
+32-34, 隸 to 30-11, 沴 to 33-15, and the duplicates 繼 and
+荔 already at 07-02 and 07-23. The 盭 key expands because
+its exact checked cut was absent from the historical proposal.
+There are 159 unadjudicated flags across 144 series.

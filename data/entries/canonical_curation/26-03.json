@@ -1,0 +1,107 @@
+{
+  "id": "26-03",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "26-03",
+    "rhyme_section": 26,
+    "series_number": 3,
+    "k_tokens": [
+      "1241a"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 301
+  },
+  "resolved_series_root": {
+    "character": "計",
+    "root": "kiy₇",
+    "display_root": "kiy₇",
+    "source": "Retained from the historical proposal for 26-03",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "計",
+      "transliteration_latex": "{\\large{kiy₇}},",
+      "render_latex": "計\n{\\large{kiy₇}},\n\\textit{keyH};",
+      "mc_resolution": {
+        "display_forms": [
+          "keyH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "keyH",
+          "english": "calculate or reckon; plan or deliberate; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2369",
+              "url": "https://ytenx.org/kyonh/sieux/2369/"
+            }
+          ],
+          "fanqie": "古詣切"
+        }
+      ],
+      "mand2mc_rows": [
+        {
+          "source_row_number": "9067",
+          "character": "計",
+          "pinyin": "ji4",
+          "mc_nwh": "keyH",
+          "mc_bs": "kejH",
+          "gsr": "1241a"
+        }
+      ],
+      "bs_gsr_rows": [
+        {
+          "source_page_number": "186",
+          "character": "計",
+          "pinyin": "jì",
+          "mc_bs": "kejH",
+          "mc_analyzed": "(k- + -ej C)",
+          "oc_bs": "*kˤij-s",
+          "gloss": "calculate",
+          "gsr": "1241a",
+          "unicode_utf16": "U+8A08"
+        }
+      ],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "12118",
+          "character": "計",
+          "phonetic_component": "十",
+          "component_level": "1",
+          "secondary_component": null,
+          "fanqie": "古詣",
+          "source": "广韵",
+          "oc_initial": "k",
+          "oc_rhyme": "i̠ds",
+          "oc_syllable": "ki̠ds"
+        }
+      ],
+      "shengfu_component_rows": []
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The Shuowen analyzes 言 and 十 and glosses totalling and calculating. The Qin legal manuscripts use the verb in reckoning service or years. In transmitted texts it also denotes making a plan. The Guangyun appends a Han surname example under the same cut. Do not infer direct graphic kinship from the independent same-cut 係, 繼, 繫 or 髻. The gloss with 筭 (\\gsclink{25-42}) compares the operation, not the written forms. 醯 is treated separately by Schuessler despite the related Karlgren number (\\gsclink{26-11}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "26-03 (K. 1241a), p. 276"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1241a"
+      },
+      {
+        "work": "漢語多功能字庫",
+        "location": "計",
+        "url": "https://peach.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%A8%88"
+      }
+    ]
+  }
+}
