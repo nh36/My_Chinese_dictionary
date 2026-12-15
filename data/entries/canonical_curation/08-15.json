@@ -417,5 +417,133 @@
     "base_root": "tsek",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "08-15-册-tṣheak",
+      "status": "approved",
+      "target": {
+        "character": "册",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6253"
+        }
+      },
+      "reading": "tṣheak",
+      "english": "a bound set of tablets; written 冊 in the received head",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3634",
+        "url": "https://ytenx.org/kyonh/sieux/3634/"
+      },
+      "fanqie": "楚革切"
+    },
+    {
+      "id": "08-15-栅-tṣheak",
+      "status": "approved",
+      "target": {
+        "character": "栅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6254"
+        }
+      },
+      "reading": "tṣheak",
+      "english": "an enclosure of upright timbers, written 柵 in the received head",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3634",
+        "url": "https://ytenx.org/kyonh/sieux/3634/"
+      },
+      "fanqie": "楚革切"
+    },
+    {
+      "id": "08-15-栅-tṣhaek",
+      "status": "approved",
+      "target": {
+        "character": "栅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6254"
+        }
+      },
+      "reading": "tṣhaek",
+      "english": "a village stockade, written 柵 in the received head",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3603",
+        "url": "https://ytenx.org/kyonh/sieux/3603/"
+      },
+      "fanqie": "測戟切"
+    },
+    {
+      "id": "08-15-栅-ṣaenH",
+      "status": "approved",
+      "target": {
+        "character": "栅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6254"
+        }
+      },
+      "reading": "ṣaenH",
+      "english": "a fence, in 籬柵, written 柵 in the received head",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2671",
+        "url": "https://ytenx.org/kyonh/sieux/2671/"
+      },
+      "fanqie": "所晏切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "08-15-栅-tṣhaek-add",
+      "status": "approved",
+      "target": {
+        "character": "栅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6254"
+        }
+      },
+      "add_display_forms": [
+        "tṣhaek"
+      ],
+      "provenance": "Exact Guangyun 測戟 witness."
+    },
+    {
+      "id": "08-15-栅-ṣaenH-add",
+      "status": "approved",
+      "target": {
+        "character": "栅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6254"
+        }
+      },
+      "add_display_forms": [
+        "ṣaenH"
+      ],
+      "provenance": "Exact Guangyun 所晏 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received table has 冊 and cites 笧 as its old form. Its bound tablets and the upright timbers in 柵 are separate words in the same cut. The received 柵 also has 測戟 and 所晏 entries; distinguish these from the printed comparisons without treating the canonical spellings as other heads. Compare \\gsclink{08-14} and \\gsclink{08-16}.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "08-15, p. 132"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 845"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2671, 3603, 3634"
+      }
+    ]
   }
 }

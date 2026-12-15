@@ -3528,6 +3528,14 @@ inherited 易-series comparisons or changing any frozen key.
 The original counts remain 333 identical, 440 display-only and
 139 reading-set differences.
 
+### Chapter 8: 朿, 冊 and 筴
+
+Exact additions make four frozen keys partial: `08-14.json[8]`
+(嘖), `08-14.json[17]` (債), `08-15.json[1]` (栅), and
+`08-16.json[0]` (筴). The frozen counts are 5,829 exact,
+506 partial, 36 different and 106 adjudicated literal no-reading
+keys. The parsed and original counts are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

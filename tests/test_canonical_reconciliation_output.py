@@ -1139,6 +1139,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{theyH};', cloth)
         self.assertIn(r'\textit{theyH};', garment)
 
+    def test_tablet_series_keeps_three_received_fence_cuts_and_three_stalk_cuts(self):
+        tablets, fence = self.entry('08-15').split('\n栅', 1)
+        stalks = self.entry('08-16')
+        self.assertIn('a bound set of tablets', tablets)
+        self.assertIn(r'\textit{tṣheak} ‘an enclosure of upright timbers', fence)
+        self.assertIn(r'\textit{tṣhaek} ‘a village stockade', fence)
+        self.assertIn(r'\textit{ṣaenH} ‘a fence', fence)
+        self.assertIn(r'\textit{tṣheak} ‘a divination stalk or tally’', stalks)
+        self.assertIn(r'\textit{kep} ‘chopsticks’', stalks)
+        self.assertIn(r'\textit{keap} ‘chopsticks; also implements', stalks)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

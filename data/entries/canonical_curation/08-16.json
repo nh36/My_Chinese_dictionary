@@ -273,5 +273,114 @@
     "base_root": "kep",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "08-16-筴-tṣheak",
+      "status": "approved",
+      "target": {
+        "character": "筴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6255"
+        }
+      },
+      "reading": "tṣheak",
+      "english": "a divination stalk or tally",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3634",
+        "url": "https://ytenx.org/kyonh/sieux/3634/"
+      },
+      "fanqie": "楚革切"
+    },
+    {
+      "id": "08-16-筴-kep",
+      "status": "approved",
+      "target": {
+        "character": "筴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6255"
+        }
+      },
+      "reading": "kep",
+      "english": "chopsticks",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3832",
+        "url": "https://ytenx.org/kyonh/sieux/3832/"
+      },
+      "fanqie": "古協切"
+    },
+    {
+      "id": "08-16-筴-keap",
+      "status": "approved",
+      "target": {
+        "character": "筴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6255"
+        }
+      },
+      "reading": "keap",
+      "english": "chopsticks; also implements for needles or arrows",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3846",
+        "url": "https://ytenx.org/kyonh/sieux/3846/"
+      },
+      "fanqie": "古洽切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "08-16-筴-kep-add",
+      "status": "approved",
+      "target": {
+        "character": "筴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6255"
+        }
+      },
+      "add_display_forms": [
+        "kep"
+      ],
+      "provenance": "Exact Guangyun 古協 witness."
+    },
+    {
+      "id": "08-16-筴-keap-add",
+      "status": "approved",
+      "target": {
+        "character": "筴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6255"
+        }
+      },
+      "add_display_forms": [
+        "keap"
+      ],
+      "provenance": "Exact Guangyun 古洽 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The divination cut is in the same received small rhyme as 策 and 冊 but is separately glossed. The two labial-final cuts concern implements and do not make the divination reading labial-final. Compare \\gsclink{08-15}.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "08-16, p. 132"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 846"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3634, 3832, 3846"
+      }
+    ]
   }
 }
