@@ -1209,6 +1209,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n湌\n', body)
         self.assertNotIn('\n飡\n', body)
 
+    def test_qian_does_not_transfer_both_dancing_cuts_to_jian(self):
+        body = self.entry('24-42').split(r'\par ', 1)[0]
+        short = body.split('\n蹮\n', 1)[1].split('\n𨝍\n', 1)[0]
+        long = body.split('\n躚\n', 1)[1].split('\n櫏\n', 1)[0]
+        self.assertIn(r'\textit{sen}', short)
+        self.assertNotIn(r'\textit{sien}', short)
+        self.assertIn(r'\textit{sen}', long)
+        self.assertIn(r'\textit{sien}', long)
+        self.assertIn('\n𨙙\n', body)
+        self.assertNotIn('\n仙\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

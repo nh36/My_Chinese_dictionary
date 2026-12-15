@@ -1544,3 +1544,12 @@ are 5,875 exact, 171 partial, 13 different, and 418 without
 parsed same-series readings. 𣦼, 粲 and 餐 match exactly.
 Six local surfaces differ only in display. Prior dispositions
 leave 336 unadjudicated no-reading flags.
+
+### 24-42 𠨧: separate the migration and immortal spellings and keep both 躚 cuts
+
+The book has 8,502 parsed occurrences across 1,023 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,878 exact, 171 partial, 13 different, and 415 without
+parsed same-series readings. 𠨧, 僊 and 遷 match exactly.
+Six local surfaces differ only in display. Prior dispositions
+leave 333 unadjudicated no-reading flags.
