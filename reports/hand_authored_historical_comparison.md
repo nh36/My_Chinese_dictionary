@@ -3110,6 +3110,14 @@ indefinite and plum comparisons remain separate, as do the
 independent field measure and its graphic comparison.
 Parsed, frozen and original counts are unchanged from 不.
 
+### Chapter 4: 毋, 母 and 每
+
+The inherited 毋 block retains its head and `miu`. Its gloss moves
+one original match to display-only, for **333 identical, 440
+display-only and 139 reading-set differences**. The 母 and 每
+branches bring the parsed total to **9,688 occurrences across
+1,250 series**. Frozen curated proposal classifications are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

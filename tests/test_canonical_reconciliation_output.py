@@ -915,6 +915,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{biuwX} ‘a wife;', self.entry('04-63'))
         self.assertIn(r'\textit{muwX} ‘a unit of field area;', self.entry('04-66'))
 
+    def test_mother_branches_preserve_the_hand_authored_prohibition(self):
+        entry = self.entry('04-64')
+        self.assertIn(r'\huge{毋}', entry)
+        self.assertIn(r'\textit{miu} ‘a prohibitive particle;', entry)
+        self.assertIn(r'\item {\Large{母}}', entry)
+        self.assertIn(r'\item {\Large{每}}', entry)
+        self.assertIn(r'\textit{muwH} ‘a woman who teaches;', entry)
+        for reading, gloss in (('hwəyX', 'regret'), ('hwəyH', "change one's mind")):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}', entry)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

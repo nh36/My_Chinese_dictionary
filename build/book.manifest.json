@@ -3416,8 +3416,8 @@
     {
       "gsc_id": "04-64",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{04-64}\n\\paragraph{\\textoversetlarge{04-64}{\\huge{毋}}}\t{\\large{xx\\textoverset{x}{x}}},\n%wu2\n\\textit{miu}.\t%mju\t0107a",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{04-64}\n\\paragraph{\\textoversetlarge{04-64}{\\huge{毋}}}\t{\\large{xx\\textoverset{x}{x}}},\n%wu2\n\\textit{miu} ‘a prohibitive particle; also a surname’.\t%mju\t0107a\n\n% Proposed additions from imported sources for 04-64\n\\begin{itemize}[noitemsep]\n\\item {\\Large{母}}\n{\\large{my}},\n\\textit{muwX} ‘mother’;\n姆\n{\\large{my}},\n\\textit{muwH} ‘a woman who teaches; the Shuowen writes 娒’;\n拇\n{\\large{my}},\n\\textit{muwX} ‘the thumb’;\n苺\n{\\large{my}},\n\\textit{muwH} ‘the fruit named 覆盆’;\n坶\n{\\large{my}},\n\\textit{miuwk} ‘a place outside the Shang capital, cited under 㙁’;\n\\item {\\Large{每}}\n{\\large{my}},\n\\textit{mwəyX} ‘a concessive particle; also repeatedly, and a Shuowen comparison for luxuriant growth’;\n\\textit{mwəyH} ‘frequently, with a reference to the rising cut’;\n敏\n{\\large{my}},\n\\textit{minX} ‘quick, diligent or perceptive’;\n梅\n{\\large{my}},\n\\textit{mwəy} ‘plum; also a surname’;\n脢\n{\\large{my}},\n\\textit{mwəy} ‘flesh at the side of the spine’;\n\\textit{mwəyH} ‘flesh on the back, with a reference to the level cut’;\n鋂\n{\\large{my}},\n\\textit{mwəy} ‘a large ring linking two other rings’;\n畮\n{\\large{my}},\n\\textit{muwX} ‘a spelling of the land measure 畝 in the same group’;\n晦\n{\\large{my}},\n\\textit{hwəyH} ‘dark; also the last day of the lunar month’;\n誨\n{\\large{my}},\n\\textit{hwəyH} ‘teach or instruct’;\n痗\n{\\large{my}},\n\\textit{mwəyH} ‘be ill, with a reference to the 晦 reading’;\n\\textit{hwəyH} ‘be ill’;\n悔\n{\\large{my}},\n\\textit{hwəyX} ‘regret, in 悔吝’;\n\\textit{hwəyH} ‘change one's mind or repent’;\n海\n{\\large{my}},\n\\textit{həyX} ‘the sea into which the rivers flow; also a prefecture name’;\n侮\n{\\large{my}},\n\\textit{miuX} ‘treat with contempt, insult or encroach on’;\n\\end{itemize}\n\\par Retain the hand-authored 毋 heading. Schuessler begins the printed table with 母 and treats the prohibition and cap comparisons separately. The received 母 explanation contrasts the breast marks with the strokes of the prohibitive figure; it does not make the two words homophones. Group the visible 母 and 每 compounds separately without settling the early relation of the two components. The received departing teacher head 姆 is not the same evidence as the printed rising comparison. The printed 坶 appears as a Shuowen spelling under exact 㙁 莫六, a place outside the Shang capital; do not assign that exact head to every occurrence of 坶. Distinguish both 脢, 痗 and 悔 cuts. See \\gsclink{04-65} for the plum comparison and \\gsclink{04-66} for the independent table of the land measure.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:04-64:1",
@@ -3431,7 +3431,10 @@
               "毋"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "04-64-毋-negative"
+          ]
         }
       ]
     },

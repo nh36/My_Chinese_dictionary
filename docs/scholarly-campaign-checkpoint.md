@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 590 bounded series
+It covers 1,305 historical series identifiers, with 591 bounded series
 reviews complete. Of the 1,305 identifiers, 1,253 are in the canonical
 document plan and 52 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3380,8 +3380,14 @@ the plum comparison from indefinite 某 and distinguish
 媒 matchmaking from 謀 and 慕. Retain the independent
 land-measure table and its 畮 cross-reference.
 
-**Next review batches.** Complete the hand-preserving
-04-64 毋/母 review and proceed to 05-01. Clearing the frozen
+**Chapter 4 complete: 毋/母.** Gloss the inherited
+prohibition without replacing the heading or reading.
+Group 母 and 每 separately without settling their early
+relation. Distinguish exact departing 姆 from the printed
+rising comparison and cited 坶 from its exact host 㙁.
+Keep both cuts of 脢, 痗 and 悔 and the links to 某 and 畝.
+
+**Next review batches.** Continue at 05-01. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
