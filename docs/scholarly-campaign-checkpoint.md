@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 693 bounded series
-reviews complete. Of the 1,305 identifiers, 1,259 are in the canonical
-document plan and 46 remain outside it.
+It covers 1,305 historical series identifiers, with 694 bounded series
+reviews complete. Of the 1,305 identifiers, 1,260 are in the canonical
+document plan and 45 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-44 have none. The three originally flagged as cross-reference-only have
+43 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3645,7 +3645,12 @@ the checked and departing 阸 heads. Both exact 縊 cuts concern
 hanging; keep them apart from checked grasping, narrowness,
 and the inherited distress comparison.
 
-**Next review batches.** Continue at 08-06. Clearing the frozen
+**狊 reviewed.** Restore the independent checked table. Both
+exact cuts describe a dog looking; only 古闃 gives the ape
+gloss. Distinguish the received shrike 鶪 and printed 鵙
+from aspirated 闃, the silence word.
+
+**Next review batches.** Continue at 08-07. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

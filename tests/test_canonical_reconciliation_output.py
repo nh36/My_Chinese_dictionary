@@ -1121,6 +1121,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
+        dog, birds = self.entry('08-06').split('\n鶪', 1)
+        exact, variant = birds.split('\n鵙', 1)
+        self.assertIn(r'\textit{kwek} ‘a dog looking; also a kind of ape’', dog)
+        self.assertIn(r'\textit{hwek} ‘the appearance of a dog looking’', dog)
+        self.assertIn('in the received spelling', exact)
+        self.assertIn('in the printed variant spelling', variant)
+        self.assertIn(r'\textit{khwek} ‘still or silent’', variant)
+
     def test_chapter_eight_keeps_yokes_and_obstruction_under_distinct_graphs(self):
         yoke, obstruction = self.entry('08-04').split('\n軶', 1)[1].split('\n阸', 1)
         self.assertIn(r'\textit{qeak} ‘the yoke of a vehicle’', yoke)

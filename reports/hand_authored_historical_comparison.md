@@ -3505,6 +3505,13 @@ without transferring the checked distress comparison
 to exact 隘. The parsed, original, and frozen counts
 are unchanged.
 
+### Chapter 8: 狊
+
+Restoring 狊, 鶪, 鵙 and 闃 brings the book to 9,741
+parsed occurrences across 1,259 series. The printed
+shrike variant does not become a second exact head.
+The original and frozen comparisons are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
