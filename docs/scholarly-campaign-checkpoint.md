@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 1,002 are in the
-canonical document plan and 303 remain outside it.
-Of the inactive identifiers, 249 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 1,003 are in the
+canonical document plan and 302 remain outside it.
+Of the inactive identifiers, 248 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 497 same-series no-reading flags, 457 are in unclosed
+Of 496 same-series no-reading flags, 456 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 416 unclosed-series no-reading flags outside these
+That leaves 415 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 415 flags are in inactive
+the sell word 賣 `meaH`. The other 414 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1754,7 +1754,21 @@ relationship to the flight word remains open. 訊 and 䒖 match
 their frozen keys exactly; 卂 and 迅 retain their old readings
 and add independently attested cuts.
 
+**32-36 信 — bounded review complete.** The three graphs and
+four graph–reading pairs retain the two Shuowen spellings
+㐰 and 訫 and distinguish departing 信 from the level
+reading writing 伸. The Guangyun attests exact 信 only at
+息晉; the level reading is independently supported by the
+Jiyun and the attested use of the graph to write ‘extend’.
+The relationship of the sincerity and duration uses remains
+open. The single frozen key retains its departing reading
+and adds the level one.
+
 ## Deferred expansion beyond the reviewed series
+
+- **32-36 later alternate spellings:** Compare the transmitted
+  variants 𡥪 and 䚱 and the separate modern simplification
+  伩 without assigning them the level reading of 信 by default.
 
 - **32-35 later lexical spellings:** Compare the Guangyun's
   louse variant 𧈲 with 虱 and verify the rounded citation of

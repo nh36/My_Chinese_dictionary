@@ -1293,3 +1293,13 @@ are partial because each adds an exact Guangyun reading.
 Two local historical surfaces flag the additions and two differ
 only in display. The prior dispositions leave 415 unadjudicated
 no-reading flags.
+
+### 32-36 信: distinguish the sincerity word and the spelling of 伸
+
+The book has 8,269 parsed occurrences across 999 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,822 exact, 146 partial, 13 different, and 496 without
+parsed same-series readings. 信 is partial because the level
+reading joins the retained departing reading; the one local
+historical surface flags that addition. The prior dispositions
+leave 414 unadjudicated no-reading flags.

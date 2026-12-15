@@ -962,6 +962,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n奞\n', body)
         self.assertNotIn('\n𢏤\n', body)
 
+    def test_xin_keeps_the_level_reading_off_the_two_archaic_sincerity_spellings(self):
+        body = self.entry('32-36').split(r'\par ', 1)[0]
+        head, variants = body.split('\n㐰\n', 1)
+        mouth, heart = variants.split('\n訫\n', 1)
+        self.assertIn(r'\textit{śin} ‘extend or straighten', head)
+        self.assertIn(r'\textit{sinH} ‘sincere', mouth)
+        self.assertIn(r'\textit{sinH} ‘sincere', heart)
+        self.assertNotIn(r'\textit{śin}', variants)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
