@@ -586,7 +586,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}nek}},",
-      "render_latex": "溺\t%ni4 / niao4 / nì / niào\n{\\large{\\textsuperscript{aq·}nek}},\n\\textit{nek};\t%1123d\n\\textit{newH};",
+      "render_latex": "溺\t%ni4 / niao4 / nì / niào\n{\\large{\\textsuperscript{aq·}nek}},\n\\textit{nek};\t%1123d\n\\textit{newH};\n\\textit{ñiak};",
       "wiktionary_semantic_validation": {
         "semantic_component": "水",
         "phonetic_component": "弱",
@@ -1187,5 +1187,156 @@
     "base_root": "nek",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "17-09-弱-ñiak",
+      "status": "approved",
+      "target": {
+        "character": "弱",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8100"
+        }
+      },
+      "reading": "ñiak",
+      "english": "weak or inferior",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3545",
+        "url": "https://ytenx.org/kyonh/sieux/3545/"
+      },
+      "fanqie": "而灼切"
+    },
+    {
+      "id": "17-09-蒻-ñiak",
+      "status": "approved",
+      "target": {
+        "character": "蒻",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8101"
+        }
+      },
+      "reading": "ñiak",
+      "english": "the part of a lotus stalk in the mud; also a vegetable",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3545",
+        "url": "https://ytenx.org/kyonh/sieux/3545/"
+      },
+      "fanqie": "而灼切"
+    },
+    {
+      "id": "17-09-愵-nek",
+      "status": "approved",
+      "target": {
+        "character": "愵",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8102"
+        }
+      },
+      "reading": "nek",
+      "english": "the appearance of sorrow",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3683",
+        "url": "https://ytenx.org/kyonh/sieux/3683/"
+      },
+      "fanqie": "奴歷切"
+    },
+    {
+      "id": "17-09-溺-nek",
+      "status": "approved",
+      "target": {
+        "character": "溺",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8103"
+        }
+      },
+      "reading": "nek",
+      "english": "sink or drown in water; old spelling 㲻; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3683",
+        "url": "https://ytenx.org/kyonh/sieux/3683/"
+      },
+      "fanqie": "奴歷切"
+    },
+    {
+      "id": "17-09-溺-ñiak",
+      "status": "approved",
+      "target": {
+        "character": "溺",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8103"
+        }
+      },
+      "reading": "ñiak",
+      "english": "a river from Longdao Mountain said not to support a feather",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3545",
+        "url": "https://ytenx.org/kyonh/sieux/3545/"
+      },
+      "fanqie": "而灼切"
+    },
+    {
+      "id": "17-09-嫋-newX",
+      "status": "approved",
+      "target": {
+        "character": "嫋",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8105"
+        }
+      },
+      "reading": "newX",
+      "english": "long and delicate in appearance",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1671",
+        "url": "https://ytenx.org/kyonh/sieux/1671/"
+      },
+      "fanqie": "奴鳥切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "17-09-溺-ñiak-add",
+      "status": "approved",
+      "target": {
+        "character": "溺",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8103"
+        }
+      },
+      "add_display_forms": [
+        "ñiak"
+      ],
+      "provenance": "Exact Guangyun 而灼 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The river name and drowning have separate exact checked heads. The departing urine usage of 溺 is the cited spelling under 尿 (\\gsclink{17-10}), not a third exact head for 溺. Do not transfer the plant or grief glosses to their shared phonetic.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "17-09, p. 208"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1123"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1671, 2761, 3545, 3683"
+      }
+    ]
   }
 }

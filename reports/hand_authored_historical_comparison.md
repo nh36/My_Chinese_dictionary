@@ -3799,6 +3799,16 @@ has its own printed place at 17-16. The other two keys are
 少 and 箾 under 小 (16-33); both retain their full archived sets
 at 16-22. The literal count retains these flags as audit history.
 
+### Chapter 17: 隺 through 豹
+
+Restoring 卓 and 尿 brings the book to 9,817 parsed occurrences
+across 1,279 parsed series. The hand-authored comparison is unchanged.
+Nineteen frozen keys become partial; all retain their full archived
+readings. The frozen counts are 5,515 exact, 796 partial, 36
+different and 130 adjudicated literal no-reading keys. The received
+checked river and drowning heads of 溺 stay under 弱; its urine
+usage is cited under exact 尿.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

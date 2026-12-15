@@ -1420,6 +1420,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṣaewk} ‘strike with a pole;', pole)
         self.assertNotIn('\n箾', self.entry('16-33'))
 
+    def test_chapter_seventeen_distinguishes_the_river_and_urine_witnesses(self):
+        weak = self.entry('17-09')
+        drown = weak.split('\n溺', 1)[1].split('\n嫋', 1)[0]
+        self.assertIn(r'\textit{nek} ‘sink or drown in water;', drown)
+        self.assertIn(r'\textit{ñiak} ‘a river from Longdao Mountain', drown)
+        self.assertNotIn(r"\textit{newH} ‘", drown)
+        self.assertIn(r'\textit{newH} ‘urine; urinate’', self.entry('17-10'))
+
+    def test_chapter_seventeen_keeps_the_rice_and_white_stone_heads_separate(self):
+        section = self.entry('17-11')
+        chisel, rice = section.split('\n糳', 1)
+        self.assertIn(r'\textit{tsak} ‘as in 白石鑿鑿', chisel)
+        self.assertTrue(rice.startswith('\n' + r'\textit{tsak} ‘finely hulled rice’'))
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

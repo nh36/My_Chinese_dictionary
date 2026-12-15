@@ -702,5 +702,87 @@
     "base_root": "tek",
     "ordinal": 5,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "17-03-弔-tek",
+      "status": "approved",
+      "target": {
+        "character": "弔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8525"
+        }
+      },
+      "reading": "tek",
+      "english": "reach or arrive",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3676",
+        "url": "https://ytenx.org/kyonh/sieux/3676/"
+      },
+      "fanqie": "都歷切"
+    },
+    {
+      "id": "17-03-弔-tewH",
+      "status": "approved",
+      "target": {
+        "character": "弔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8525"
+        }
+      },
+      "reading": "tewH",
+      "english": "offer condolences for a death",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2759",
+        "url": "https://ytenx.org/kyonh/sieux/2759/"
+      },
+      "fanqie": "多嘯切"
+    },
+    {
+      "id": "17-03-盄-ciew",
+      "status": "approved",
+      "target": {
+        "character": "盄",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8527"
+        }
+      },
+      "reading": "ciew",
+      "english": "a vessel, according to the Yupian",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 670",
+        "url": "https://ytenx.org/kyonh/sieux/670/"
+      },
+      "fanqie": "止遙切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The checked reaching and departing condolence cuts both have independent heads. The source distinguishes condoling the living (唁) from mourning the dead (弔). Schuessler's bronze use of 弔 for 叔 (\\gsclink{14-18}) does not establish an additional Guangyun reading of the mourning word. The exact 盄 gloss identifies a vessel without specifying its use.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "17-03, p. 206"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1165"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 670, 2759, 3676"
+      },
+      {
+        "work": "玉篇",
+        "citation": "盄, cited in 廣韻"
+      }
+    ]
   }
 }

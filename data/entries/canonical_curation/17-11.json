@@ -233,7 +233,7 @@
         "semantic_component": "金"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{met˸}ts\\textoverset{a}{a}k₃}},",
-      "render_latex": "鑿\t%zao2 / záo\n{\\large{\\textsuperscript{met˸}ts\\textoverset{a}{a}k₃}},\n\\textit{dzak};\t%1128a",
+      "render_latex": "鑿\t%zao2 / záo\n{\\large{\\textsuperscript{met˸}ts\\textoverset{a}{a}k₃}},\n\\textit{dzak};\t%1128a\n\\textit{tsak};\n\\textit{dzuwk};",
       "wiktionary_semantic_validation": {
         "semantic_component": "金",
         "phonetic_component": "𥽿",
@@ -367,6 +367,23 @@
         "ordinal": 3,
         "numbering_source": "document_order_occurrence"
       }
+    },
+    {
+      "character": "糳",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "18364"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "tsak"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "render_latex": "糳\n\\textit{tsak};"
     }
   ],
   "all_candidates": [
@@ -533,5 +550,141 @@
     "base_root": "tsak",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "17-11-鑿-dzak",
+      "status": "approved",
+      "target": {
+        "character": "鑿",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8151"
+        }
+      },
+      "reading": "dzak",
+      "english": "a chisel",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3585",
+        "url": "https://ytenx.org/kyonh/sieux/3585/"
+      },
+      "fanqie": "在各切"
+    },
+    {
+      "id": "17-11-鑿-tsak",
+      "status": "approved",
+      "target": {
+        "character": "鑿",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8151"
+        }
+      },
+      "reading": "tsak",
+      "english": "as in 白石鑿鑿, white stones bright or distinct",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3574",
+        "url": "https://ytenx.org/kyonh/sieux/3574/"
+      },
+      "fanqie": "則落切"
+    },
+    {
+      "id": "17-11-鑿-dzuwk",
+      "status": "approved",
+      "target": {
+        "character": "鑿",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8151"
+        }
+      },
+      "reading": "dzuwk",
+      "english": "carve floral or leaf ornament, in 鑿鏤",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3193",
+        "url": "https://ytenx.org/kyonh/sieux/3193/"
+      },
+      "fanqie": "昨木切"
+    },
+    {
+      "id": "17-11-糳-tsak",
+      "status": "approved",
+      "target": {
+        "character": "糳",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "18364"
+        }
+      },
+      "reading": "tsak",
+      "english": "finely hulled rice",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3574",
+        "url": "https://ytenx.org/kyonh/sieux/3574/"
+      },
+      "fanqie": "則落切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "17-11-鑿-tsak-add",
+      "status": "approved",
+      "target": {
+        "character": "鑿",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8151"
+        }
+      },
+      "add_display_forms": [
+        "tsak"
+      ],
+      "provenance": "Exact Guangyun 則落 witness."
+    },
+    {
+      "id": "17-11-鑿-dzuwk-add",
+      "status": "approved",
+      "target": {
+        "character": "鑿",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8151"
+        }
+      },
+      "add_display_forms": [
+        "dzuwk"
+      ],
+      "provenance": "Exact Guangyun 昨木 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The three exact 鑿 cuts distinguish the chisel, carved ornament and the Ode's description of white stones. Karlgren registers boring and a hole separately from the rice word. The exact head for finely hulled rice writes 糳, alongside printed 𥽿; do not make the poem under exact 鑿 a definition of rice.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "17-11, p. 208"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1128"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3193, 3574, 3585"
+      },
+      {
+        "work": "詩經",
+        "citation": "唐風・揚之水"
+      },
+      {
+        "work": "說文解字",
+        "citation": "米部 糳"
+      }
+    ]
   }
 }

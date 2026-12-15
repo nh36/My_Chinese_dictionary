@@ -995,7 +995,7 @@
         "semantic_component": "車"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{vehic·}rek₄}},",
-      "render_latex": "轢\t%li4 / lì\n{\\large{\\textsuperscript{vehic·}rek₄}},\n\\textit{lak};\t%1125d\n\\textit{lek};",
+      "render_latex": "轢\t%li4 / lì\n{\\large{\\textsuperscript{vehic·}rek₄}},\n\\textit{lak};\t%1125d\n\\textit{lek};\n\\textit{lat};",
       "wiktionary_semantic_validation": {
         "semantic_component": "車",
         "phonetic_component": "樂",
@@ -1342,7 +1342,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}rek₄}},",
-      "render_latex": "濼\t%luo4\n{\\large{\\textsuperscript{aq·}rek₄}},\n\\textit{ləwk};\t%1125g",
+      "render_latex": "濼\t%luo4\n{\\large{\\textsuperscript{aq·}rek₄}},\n\\textit{ləwk};\t%1125g\n\\textit{luwk};\n\\textit{phuwk};\n\\textit{lak};\n\\textit{phak};\n\\textit{lek};",
       "wiktionary_semantic_validation": {
         "semantic_component": "水",
         "phonetic_component": "樂",
@@ -1560,7 +1560,7 @@
         "semantic_component": "木"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{arb·}rek₄}},",
-      "render_latex": "櫟\t%li4 / lì\n{\\large{\\textsuperscript{arb·}rek₄}},\n\\textit{lek};\t%1125i",
+      "render_latex": "櫟\t%li4 / lì\n{\\large{\\textsuperscript{arb·}rek₄}},\n\\textit{lek};\t%1125i\n\\textit{yak};",
       "wiktionary_semantic_validation": {
         "semantic_component": "木",
         "phonetic_component": "樂",
@@ -1959,7 +1959,7 @@
         "semantic_component": "足"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ped·}rek₄}},",
-      "render_latex": "躒\t%li4\n{\\large{\\textsuperscript{ped·}rek₄}},\n\\textit{lek};\t%1125k",
+      "render_latex": "躒\t%li4\n{\\large{\\textsuperscript{ped·}rek₄}},\n\\textit{lek};\t%1125k\n\\textit{lak};",
       "wiktionary_semantic_validation": {
         "semantic_component": "足",
         "phonetic_component": "樂",
@@ -2126,7 +2126,7 @@
         "semantic_component": "走"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{curr·}rek₄}},",
-      "render_latex": "䟏\t%li4 / lì\n{\\large{\\textsuperscript{curr·}rek₄}},\n\\textit{śiak};\t%1125l",
+      "render_latex": "䟏\t%li4 / lì\n{\\large{\\textsuperscript{curr·}rek₄}},\n\\textit{śiak};\t%1125l\n\\textit{lek};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -4280,15 +4280,13 @@
         }
       },
       "reading": "lak",
-      "english": "joy",
-      "source_gloss_chinese": "喜樂",
-      "fanqie": "盧各切",
+      "english": "joy or delight",
       "source": {
         "work": "廣韻",
-        "witness": "澤存堂本 digital transcription",
+        "location": "小韻 3572",
         "url": "https://ytenx.org/kyonh/sieux/3572/"
       },
-      "editorial_note": "Sense associated with this reading; not a semantic-component label."
+      "fanqie": "盧各切"
     },
     {
       "id": "17-08-樂-ṅaewH",
@@ -4301,15 +4299,13 @@
         }
       },
       "reading": "ṅaewH",
-      "english": "to like",
-      "source_gloss_chinese": "好也",
-      "fanqie": "五敎切",
+      "english": "like or be fond of",
       "source": {
         "work": "廣韻",
-        "witness": "澤存堂本 digital transcription",
-        "url": "https://ytenx.org/zim?dzih=%E6%A8%82&dzyen=1&jtdt=1&jtkb=1"
+        "location": "小韻 2806",
+        "url": "https://ytenx.org/kyonh/sieux/2806/"
       },
-      "editorial_note": "Sense associated with this reading; not a semantic-component label."
+      "fanqie": "五教切"
     },
     {
       "id": "17-08-樂-ṅaewk",
@@ -4322,15 +4318,548 @@
         }
       },
       "reading": "ṅaewk",
-      "english": "music",
-      "source_gloss_chinese": "音樂",
-      "fanqie": "五角切",
+      "english": "music; also a surname",
       "source": {
         "work": "廣韻",
-        "witness": "澤存堂本 digital transcription",
-        "url": "https://ytenx.org/zim?dzih=%E6%A8%82&dzyen=1&jtdt=1&jtkb=1"
+        "location": "小韻 3267",
+        "url": "https://ytenx.org/kyonh/sieux/3267/"
       },
-      "editorial_note": "Sense associated with this reading; not a semantic-component label."
+      "fanqie": "五角切"
+    },
+    {
+      "id": "17-08-轢-lak",
+      "status": "approved",
+      "target": {
+        "character": "轢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8126"
+        }
+      },
+      "reading": "lak",
+      "english": "trample or press down",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3572",
+        "url": "https://ytenx.org/kyonh/sieux/3572/"
+      },
+      "fanqie": "盧各切"
+    },
+    {
+      "id": "17-08-轢-lek",
+      "status": "approved",
+      "target": {
+        "character": "轢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8126"
+        }
+      },
+      "reading": "lek",
+      "english": "run over with a vehicle",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3675",
+        "url": "https://ytenx.org/kyonh/sieux/3675/"
+      },
+      "fanqie": "郎擊切"
+    },
+    {
+      "id": "17-08-轢-lat",
+      "status": "approved",
+      "target": {
+        "character": "轢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8126"
+        }
+      },
+      "reading": "lat",
+      "english": "of a vehicle, press against something",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3397",
+        "url": "https://ytenx.org/kyonh/sieux/3397/"
+      },
+      "fanqie": "盧達切"
+    },
+    {
+      "id": "17-08-𧭥-lak",
+      "status": "approved",
+      "target": {
+        "character": "𧭥",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8128"
+        }
+      },
+      "reading": "lak",
+      "english": "speak wildly, in 𧭥謊",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3572",
+        "url": "https://ytenx.org/kyonh/sieux/3572/"
+      },
+      "fanqie": "盧各切"
+    },
+    {
+      "id": "17-08-濼-luwk",
+      "status": "approved",
+      "target": {
+        "character": "濼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8129"
+        }
+      },
+      "reading": "luwk",
+      "english": "a river name",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3191",
+        "url": "https://ytenx.org/kyonh/sieux/3191/"
+      },
+      "fanqie": "盧谷切"
+    },
+    {
+      "id": "17-08-濼-phuwk",
+      "status": "approved",
+      "target": {
+        "character": "濼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8129"
+        }
+      },
+      "reading": "phuwk",
+      "english": "a river between Qi and Lu",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3197",
+        "url": "https://ytenx.org/kyonh/sieux/3197/"
+      },
+      "fanqie": "普木切"
+    },
+    {
+      "id": "17-08-濼-ləwk",
+      "status": "approved",
+      "target": {
+        "character": "濼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8129"
+        }
+      },
+      "reading": "ləwk",
+      "english": "a river at Jinan",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3242",
+        "url": "https://ytenx.org/kyonh/sieux/3242/"
+      },
+      "fanqie": "盧毒切"
+    },
+    {
+      "id": "17-08-濼-lak",
+      "status": "approved",
+      "target": {
+        "character": "濼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8129"
+        }
+      },
+      "reading": "lak",
+      "english": "a river at Jinan",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3572",
+        "url": "https://ytenx.org/kyonh/sieux/3572/"
+      },
+      "fanqie": "盧各切"
+    },
+    {
+      "id": "17-08-濼-phak",
+      "status": "approved",
+      "target": {
+        "character": "濼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8129"
+        }
+      },
+      "reading": "phak",
+      "english": "in 陂濼, a pool or marsh",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3579",
+        "url": "https://ytenx.org/kyonh/sieux/3579/"
+      },
+      "fanqie": "匹各切"
+    },
+    {
+      "id": "17-08-濼-lek",
+      "status": "approved",
+      "target": {
+        "character": "濼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8129"
+        }
+      },
+      "reading": "lek",
+      "english": "a kind of fern called 貫眾",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3675",
+        "url": "https://ytenx.org/kyonh/sieux/3675/"
+      },
+      "fanqie": "郎擊切"
+    },
+    {
+      "id": "17-08-櫟-yak",
+      "status": "approved",
+      "target": {
+        "character": "櫟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8130"
+        }
+      },
+      "reading": "yak",
+      "english": "in 櫟陽, a county of Jingzhao",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3540",
+        "url": "https://ytenx.org/kyonh/sieux/3540/"
+      },
+      "fanqie": "以灼切"
+    },
+    {
+      "id": "17-08-櫟-lek",
+      "status": "approved",
+      "target": {
+        "character": "櫟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8130"
+        }
+      },
+      "reading": "lek",
+      "english": "a kind of oak; also in the district name 櫟陽",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3675",
+        "url": "https://ytenx.org/kyonh/sieux/3675/"
+      },
+      "fanqie": "郎擊切"
+    },
+    {
+      "id": "17-08-礫-lek",
+      "status": "approved",
+      "target": {
+        "character": "礫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8131"
+        }
+      },
+      "reading": "lek",
+      "english": "a small stone",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3675",
+        "url": "https://ytenx.org/kyonh/sieux/3675/"
+      },
+      "fanqie": "郎擊切"
+    },
+    {
+      "id": "17-08-躒-lak",
+      "status": "approved",
+      "target": {
+        "character": "躒",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8132"
+        }
+      },
+      "reading": "lak",
+      "english": "in the name of the Jin official 輔躒",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3572",
+        "url": "https://ytenx.org/kyonh/sieux/3572/"
+      },
+      "fanqie": "盧各切"
+    },
+    {
+      "id": "17-08-躒-lek",
+      "status": "approved",
+      "target": {
+        "character": "躒",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8132"
+        }
+      },
+      "reading": "lek",
+      "english": "move",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3675",
+        "url": "https://ytenx.org/kyonh/sieux/3675/"
+      },
+      "fanqie": "郎擊切"
+    },
+    {
+      "id": "17-08-䟏-śiak",
+      "status": "approved",
+      "target": {
+        "character": "䟏",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8133"
+        }
+      },
+      "reading": "śiak",
+      "english": "move",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3544",
+        "url": "https://ytenx.org/kyonh/sieux/3544/"
+      },
+      "fanqie": "書藥切"
+    },
+    {
+      "id": "17-08-䟏-lek",
+      "status": "approved",
+      "target": {
+        "character": "䟏",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8133"
+        }
+      },
+      "reading": "lek",
+      "english": "move, as for preceding 躒",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3675",
+        "url": "https://ytenx.org/kyonh/sieux/3675/"
+      },
+      "fanqie": "郎擊切"
+    },
+    {
+      "id": "17-08-爍-śiak",
+      "status": "approved",
+      "target": {
+        "character": "爍",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8134"
+        }
+      },
+      "reading": "śiak",
+      "english": "shine or burn brightly, in 灼爍",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3544",
+        "url": "https://ytenx.org/kyonh/sieux/3544/"
+      },
+      "fanqie": "書藥切"
+    },
+    {
+      "id": "17-08-鑠-śiak",
+      "status": "approved",
+      "target": {
+        "character": "鑠",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8135"
+        }
+      },
+      "reading": "śiak",
+      "english": "melt or smelt",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3544",
+        "url": "https://ytenx.org/kyonh/sieux/3544/"
+      },
+      "fanqie": "書藥切"
+    },
+    {
+      "id": "17-08-藥-yak",
+      "status": "approved",
+      "target": {
+        "character": "藥",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8136"
+        }
+      },
+      "reading": "yak",
+      "english": "a medicinal plant or remedy; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3540",
+        "url": "https://ytenx.org/kyonh/sieux/3540/"
+      },
+      "fanqie": "以灼切"
     }
-  ]
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "17-08-轢-lat-add",
+      "status": "approved",
+      "target": {
+        "character": "轢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8126"
+        }
+      },
+      "add_display_forms": [
+        "lat"
+      ],
+      "provenance": "Exact Guangyun 盧達 witness."
+    },
+    {
+      "id": "17-08-濼-luwk-add",
+      "status": "approved",
+      "target": {
+        "character": "濼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8129"
+        }
+      },
+      "add_display_forms": [
+        "luwk"
+      ],
+      "provenance": "Exact Guangyun 盧谷 witness."
+    },
+    {
+      "id": "17-08-濼-phuwk-add",
+      "status": "approved",
+      "target": {
+        "character": "濼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8129"
+        }
+      },
+      "add_display_forms": [
+        "phuwk"
+      ],
+      "provenance": "Exact Guangyun 普木 witness."
+    },
+    {
+      "id": "17-08-濼-lak-add",
+      "status": "approved",
+      "target": {
+        "character": "濼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8129"
+        }
+      },
+      "add_display_forms": [
+        "lak"
+      ],
+      "provenance": "Exact Guangyun 盧各 witness."
+    },
+    {
+      "id": "17-08-濼-phak-add",
+      "status": "approved",
+      "target": {
+        "character": "濼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8129"
+        }
+      },
+      "add_display_forms": [
+        "phak"
+      ],
+      "provenance": "Exact Guangyun 匹各 witness."
+    },
+    {
+      "id": "17-08-濼-lek-add",
+      "status": "approved",
+      "target": {
+        "character": "濼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8129"
+        }
+      },
+      "add_display_forms": [
+        "lek"
+      ],
+      "provenance": "Exact Guangyun 郎擊 witness."
+    },
+    {
+      "id": "17-08-櫟-yak-add",
+      "status": "approved",
+      "target": {
+        "character": "櫟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8130"
+        }
+      },
+      "add_display_forms": [
+        "yak"
+      ],
+      "provenance": "Exact Guangyun 以灼 witness."
+    },
+    {
+      "id": "17-08-躒-lak-add",
+      "status": "approved",
+      "target": {
+        "character": "躒",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8132"
+        }
+      },
+      "add_display_forms": [
+        "lak"
+      ],
+      "provenance": "Exact Guangyun 盧各 witness."
+    },
+    {
+      "id": "17-08-䟏-lek-add",
+      "status": "approved",
+      "target": {
+        "character": "䟏",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8133"
+        }
+      },
+      "add_display_forms": [
+        "lek"
+      ],
+      "provenance": "Exact Guangyun 郎擊 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact joy, liking and music cuts under 樂 do not establish Schuessler's oak and curing comparisons as additional exact heads. Keep the printed curing comparison beside 療 (\\gsclink{16-24}). The six 濼 cuts spread across river names, a pool expression and a fern; the two Jinan definitions do not justify inventing another river. The place-name and oak uses occur under 櫟, and the same-cut movement gloss of 䟏 refers back to 躒.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "17-08, p. 207"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1125"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2806, 3191, 3197, 3242, 3267, 3397, 3540, 3544, 3572, 3579, 3675"
+      }
+    ]
+  }
 }

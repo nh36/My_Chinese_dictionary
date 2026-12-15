@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 990 bounded series
-reviews complete and 315 remaining. Of the 1,305 identifiers, 1,280 are
-in the canonical document plan and 25 remain outside it.
+It covers 1,305 historical series identifiers, with 1,005 bounded series
+reviews complete and 300 remaining. Of the 1,305 identifiers, 1,282 are
+in the canonical document plan and 23 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-23 have none. The three originally flagged as cross-reference-only have
+21 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3895,11 +3895,19 @@ Keep 少 and 箾 at 16-22, apart from 小. Close the 16-36 cross-reference
 to 13-71 髟 and 36-24 彡 without adding another lexical table.
 Do not recount 16-06–09 or 16-27.
 
-**Next review batches.** Chapter 17 is rendered and audited on the
-chapter 16 ancestry; review its full proof before publication.
-Chapter 18 retains the original comparative 羅 grouping even though
-Schuessler prints 羈 at 18-03, and the restored 叉/杈 table is in
-draft. Clearing the frozen no-reading queue is not campaign completion.
+**Chapter 17 complete.** Restore 卓 and 尿 without recounting
+17-15. Distinguish the two 搉 cuts, and the crane from the height
+word. Under 卓 distinguish limping and leaping, and the three
+exact 掉 cuts. Separate the two exact checked 溺 readings from
+the spelling cited under 尿. Keep finely hulled 糳 beside printed
+𥽿 and apart from the three 鑿 cuts. The two received 瀑 cuts
+distinguish rain from falling water.
+
+**Next review batches.** Review the chapter 18 proof before
+publication. It retains the original comparative 羅 grouping
+alongside exact 羈 at 18-03 and restores 叉/杈. Chapter 19's
+evidence inventory is in progress. Clearing the frozen no-reading
+queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27
@@ -3914,6 +3922,11 @@ built on 閵 and the vehicle graph built on whole 藺.
 The source does not establish an earlier equivalence with 粦.
 
 ## Deferred expansion beyond the reviewed series
+
+- **17-11 鑿:** Trace the departing hole or socket reading in
+  Schuessler against additional transmitted witnesses. The three
+  received Guangyun cuts are checked; none establishes that
+  departing comparison.
 
 - **Chapter 4 lettered supplements:** Assess the printed 4-4A,
   4-19A and 4-22A tables separately from the 1,305 numbered

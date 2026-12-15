@@ -1,0 +1,60 @@
+{
+  "id": "17-10",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "17-10",
+    "rhyme_section": 17,
+    "series_number": 10,
+    "k_tokens": [],
+    "is_cross_reference_only": false,
+    "source_page_number": 233
+  },
+  "proposed_additions": [
+    {
+      "character": "尿",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "10030"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "newH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "render_latex": "尿\n\\textit{newH};",
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "newH",
+          "english": "urine; urinate",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2761, 奴弔切",
+              "url": "https://ytenx.org/kyonh/sieux/2761/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received 奴弔 head is 尿 and cites 溺 as an alternative spelling. Preserve the separate printed position and cross-link the urine usage of 溺 under 弱 (\\gsclink{17-09}), without moving its two checked cuts to 尿. Schuessler's comparative form leaves open whether the historical rhyme had a final stop.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "17-10, p. 208"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2761, 3545, 3683"
+      }
+    ]
+  }
+}

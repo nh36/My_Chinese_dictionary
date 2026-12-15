@@ -435,7 +435,7 @@
         "semantic_component": "火"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ign·}tsek₅}},",
-      "render_latex": "爝\t%jue2\n{\\large{\\textsuperscript{ign·}tsek₅}},\n\\textit{dziak};\t%1121e",
+      "render_latex": "爝\t%jue2\n{\\large{\\textsuperscript{ign·}tsek₅}},\n\\textit{dziak};\t%1121e\n\\textit{tsiak};\n\\textit{tsiewH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -673,7 +673,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}tsek₅}},",
-      "render_latex": "灂\t%jiao4\n{\\large{\\textsuperscript{aq·}tsek₅}},\n\\textit{tsiewH};\t%1121g",
+      "render_latex": "灂\t%jiao4\n{\\large{\\textsuperscript{aq·}tsek₅}},\n\\textit{tsiewH};\t%1121g\n\\textit{tṣaewk};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -804,6 +804,23 @@
         "phonetic_hint": "爵"
       },
       "resolved_node_root": null
+    },
+    {
+      "character": "嚼",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "7706"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "dziak"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "render_latex": "嚼\n\\textit{dziak};"
     }
   ],
   "all_candidates": [
@@ -1293,5 +1310,228 @@
     "base_root": "tsek",
     "ordinal": 5,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "17-12-爵-tsiak",
+      "status": "approved",
+      "target": {
+        "character": "爵",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8094"
+        }
+      },
+      "reading": "tsiak",
+      "english": "a title of nobility; also a ritual wine vessel",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3554",
+        "url": "https://ytenx.org/kyonh/sieux/3554/"
+      },
+      "fanqie": "即略切"
+    },
+    {
+      "id": "17-12-嚼-dziak",
+      "status": "approved",
+      "target": {
+        "character": "嚼",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "7706"
+        }
+      },
+      "reading": "dziak",
+      "english": "bite or chew",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3555",
+        "url": "https://ytenx.org/kyonh/sieux/3555/"
+      },
+      "fanqie": "在爵切"
+    },
+    {
+      "id": "17-12-爝-tsiak",
+      "status": "approved",
+      "target": {
+        "character": "爝",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8095"
+        }
+      },
+      "reading": "tsiak",
+      "english": "a torch",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3554",
+        "url": "https://ytenx.org/kyonh/sieux/3554/"
+      },
+      "fanqie": "即略切"
+    },
+    {
+      "id": "17-12-爝-dziak",
+      "status": "approved",
+      "target": {
+        "character": "爝",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8095"
+        }
+      },
+      "reading": "dziak",
+      "english": "a torch",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3555",
+        "url": "https://ytenx.org/kyonh/sieux/3555/"
+      },
+      "fanqie": "在爵切"
+    },
+    {
+      "id": "17-12-爝-tsiewH",
+      "status": "approved",
+      "target": {
+        "character": "爝",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8095"
+        }
+      },
+      "reading": "tsiewH",
+      "english": "fire",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2782",
+        "url": "https://ytenx.org/kyonh/sieux/2782/"
+      },
+      "fanqie": "子肖切"
+    },
+    {
+      "id": "17-12-穱-tṣaewk",
+      "status": "approved",
+      "target": {
+        "character": "穱",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8096"
+        }
+      },
+      "reading": "tṣaewk",
+      "english": "sow wheat where rice was grown",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3269",
+        "url": "https://ytenx.org/kyonh/sieux/3269/"
+      },
+      "fanqie": "側角切"
+    },
+    {
+      "id": "17-12-灂-tṣaewk",
+      "status": "approved",
+      "target": {
+        "character": "灂",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8097"
+        }
+      },
+      "reading": "tṣaewk",
+      "english": "in 瀺灂, a water expression",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3268",
+        "url": "https://ytenx.org/kyonh/sieux/3268/"
+      },
+      "fanqie": "士角切"
+    },
+    {
+      "id": "17-12-釂-tsiewH",
+      "status": "approved",
+      "target": {
+        "character": "釂",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8098"
+        }
+      },
+      "reading": "tsiewH",
+      "english": "drain a cup of wine",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2782",
+        "url": "https://ytenx.org/kyonh/sieux/2782/"
+      },
+      "fanqie": "子肖切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "17-12-爝-tsiak-add",
+      "status": "approved",
+      "target": {
+        "character": "爝",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8095"
+        }
+      },
+      "add_display_forms": [
+        "tsiak"
+      ],
+      "provenance": "Exact Guangyun 即略 witness."
+    },
+    {
+      "id": "17-12-爝-tsiewH-add",
+      "status": "approved",
+      "target": {
+        "character": "爝",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8095"
+        }
+      },
+      "add_display_forms": [
+        "tsiewH"
+      ],
+      "provenance": "Exact Guangyun 子肖 witness."
+    },
+    {
+      "id": "17-12-灂-tṣaewk-add",
+      "status": "approved",
+      "target": {
+        "character": "灂",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8097"
+        }
+      },
+      "add_display_forms": [
+        "tṣaewk"
+      ],
+      "provenance": "Exact Guangyun 士角 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The three torch and fire cuts of 爝 are distinct witnesses. The exact checked 灂 is not the departing contrast printed beside 釂. The received group keeps draining a cup apart from chewing and from a title or ritual vessel. The comparison with the sparrow (\\gsclink{17-13}) is graphic and historical, not a transfer of the bird gloss.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "17-12, p. 208"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1121"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2782, 3268–3269, 3554–3555"
+      },
+      {
+        "work": "莊子",
+        "citation": "逍遙遊"
+      }
+    ]
   }
 }

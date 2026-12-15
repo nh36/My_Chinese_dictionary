@@ -815,7 +815,7 @@
         "semantic_component": "手"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{man·}k\\textoverset{a}{a}k₄}},",
-      "render_latex": "搉\t%que4\n{\\large{\\textsuperscript{man·}k\\textoverset{a}{a}k₄}},\n\\textit{kaewk};\t%1117c",
+      "render_latex": "搉\t%que4\n{\\large{\\textsuperscript{man·}k\\textoverset{a}{a}k₄}},\n\\textit{kaewk};\t%1117c\n\\textit{khaewk};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1672,5 +1672,137 @@
     "base_root": "k\\textoverset{a}{a}k",
     "ordinal": 4,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "17-01-隺-həwk",
+      "status": "approved",
+      "target": {
+        "character": "隺",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8063"
+        }
+      },
+      "reading": "həwk",
+      "english": "high or lofty",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3233",
+        "url": "https://ytenx.org/kyonh/sieux/3233/"
+      },
+      "fanqie": "胡沃切"
+    },
+    {
+      "id": "17-01-鶴-hak",
+      "status": "approved",
+      "target": {
+        "character": "鶴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8064"
+        }
+      },
+      "reading": "hak",
+      "english": "a crane",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3584",
+        "url": "https://ytenx.org/kyonh/sieux/3584/"
+      },
+      "fanqie": "下各切"
+    },
+    {
+      "id": "17-01-搉-kaewk",
+      "status": "approved",
+      "target": {
+        "character": "搉",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8066"
+        }
+      },
+      "reading": "kaewk",
+      "english": "set out the main points, in 揚搉",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3266",
+        "url": "https://ytenx.org/kyonh/sieux/3266/"
+      },
+      "fanqie": "古岳切"
+    },
+    {
+      "id": "17-01-搉-khaewk",
+      "status": "approved",
+      "target": {
+        "character": "搉",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8066"
+        }
+      },
+      "reading": "khaewk",
+      "english": "strike or knock",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3276",
+        "url": "https://ytenx.org/kyonh/sieux/3276/"
+      },
+      "fanqie": "苦角切"
+    },
+    {
+      "id": "17-01-確-khaewk",
+      "status": "approved",
+      "target": {
+        "character": "確",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8067"
+        }
+      },
+      "reading": "khaewk",
+      "english": "firm or unyielding; also written 碻",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3276",
+        "url": "https://ytenx.org/kyonh/sieux/3276/"
+      },
+      "fanqie": "苦角切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "17-01-搉-khaewk-add",
+      "status": "approved",
+      "target": {
+        "character": "搉",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8066"
+        }
+      },
+      "add_display_forms": [
+        "khaewk"
+      ],
+      "provenance": "Exact Guangyun 苦角 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The crane and height glosses belong to separate exact cuts. Mand2MC attaches both inherited forms of 鶴 to one witness; the 唐 cut does not attest a second 江 head. The two exact 搉 cuts distinguish summarizing from striking. The latter shares a cut with 確, not its gloss. Schuessler leaves the historical relationship between the vowels of 隺 and 鶴 open.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "17-01, p. 206"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1117"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3233, 3266, 3276, 3584"
+      }
+    ]
   }
 }
