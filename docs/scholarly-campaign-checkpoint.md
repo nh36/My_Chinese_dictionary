@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 486 bounded series
+It covers 1,305 historical series identifiers, with 491 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3178,8 +3178,14 @@ the three 汪 cuts, and exact departing 况 and 仰 from
 their rising witnesses. Keep the early graphic readings
 of 永 and 宕 distinct from the received glosses.
 
-**Next review batches.** Continue with 03-31–03-35
-(章, 尚, 上, 昌 and 長), then through the other
+**章, 尚, 上, 昌 and 長 reviewed.** Distinguish both
+障 and 倡 cuts, the level 尚 office title, the three
+攩 cuts and the exact departing 儻. Separate 上 ascent
+from sovereign and preserve the three 長 cuts without
+settling the early graph's interpretation.
+
+**Next review batches.** Continue with 03-36–03-40
+(丈, 鬯, 昜, 羊 and 商), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

@@ -591,6 +591,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         ):
             self.assertIn(rf'\textit{{{form}}} ‘{gloss}', king)
 
+    def test_shang_and_chang_keep_office_and_performer_readings(self):
+        office = self.entry('03-32')
+        self.assertIn(r'\textit{jiaṅ} ‘the official title 尚書’', office)
+        self.assertIn(r'\textit{thaṅX} ‘unrestrained, in 倜儻’', office)
+        self.assertIn(r'\textit{thaṅH} ‘luck or chance’', office)
+        flourishing = self.entry('03-34')
+        self.assertIn(r'\textit{chiaṅ} ‘a musician or performer’', flourishing)
+        self.assertIn(r'\textit{chiaṅH} ‘lead or guide’', flourishing)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

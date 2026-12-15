@@ -2924,3 +2924,11 @@ Exact additions make 㞷, 狂, 汪, 况 and 仰 partial matches
 without removing archived readings. The frozen counts are
 6,032 exact, 310 partial, 29 different and 106 literal no-reading
 keys, all adjudicated. The original comparison is unchanged.
+
+### Chapter 3: 章, 尚, 上, 昌 and 長
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+Exact additions make 尚, 攩, 儻, 倡 and 倀 partial matches
+without removing archived readings. The frozen counts are
+6,027 exact, 315 partial, 29 different and 106 literal no-reading
+keys, all adjudicated. The original comparison is unchanged.
