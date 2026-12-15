@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 712 bounded series
+It covers 1,305 historical series identifiers, with 714 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3702,7 +3702,14 @@ together as blood-vessel spellings, apart from the rain word
 follows seeking 覓. The other graph of 霢霂 is cross-referenced
 to 11-24. The historical root remains open.
 
-**Next review batches.** Continue at 09-01. Clearing the frozen
+**巠 and 殸 reviewed.** Distinguish the two 經, shin, neck,
+metal-sound and stem cuts. Preserve voiced 誙 as inherited
+alongside exact voiceless 口莖. The level opponent gloss of
+殸 does not explain its use as a spelling of the stone chime
+磬. Keep this apart from emptying, clearing the throat,
+fragrance and sound.
+
+**Next review batches.** Continue at 09-03. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

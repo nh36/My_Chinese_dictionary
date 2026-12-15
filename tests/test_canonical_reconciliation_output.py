@@ -1194,6 +1194,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{mek} ‘seek, as for preceding 覓;', looking)
         self.assertIn(r'\gsclink{11-24}', looking)
 
+    def test_chapter_nine_distinguishes_shin_stem_and_chime_cuts(self):
+        stem = self.entry('09-01')
+        self.assertIn(r'\textit{ḫeṅX} ‘the shin’', stem)
+        self.assertIn(r'\textit{ḫeaṅ} ‘the stem of a plant’', stem)
+        self.assertIn(r'\textit{qeaṅ} ‘in 姚莖, a plant name', stem)
+        chime = self.entry('09-02').split('\n磬', 1)[0]
+        self.assertIn(r'\textit{kheṅH} ‘a stone chime, the large-seal spelling', chime)
+        self.assertIn(r'\textit{kheaṅ} ‘an opponent or match’', chime)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

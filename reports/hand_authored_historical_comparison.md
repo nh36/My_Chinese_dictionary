@@ -3576,6 +3576,14 @@ both 覛 cuts are distinguished in the rendering. Chapter 8
 closes at 9,743 parsed occurrences across 1,261 series; the
 original and frozen comparisons are unchanged.
 
+### Chapter 9: 巠 and 殸
+
+Exact additions make six frozen keys partial without dropping the
+archived forms: `09-01.json[1]`, `[7]`, `[15]`, `[16]`, `[17]`
+and `09-02.json[0]`. The frozen counts are 5,819 exact, 516
+partial, 36 different and 106 adjudicated literal no-reading
+keys. The parsed and original counts are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
