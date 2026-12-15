@@ -1724,3 +1724,13 @@ are 5,919 exact, 184 partial, 13 different, and 361 without
 parsed same-series readings. 聿, 律 and 筆 match exactly;
 six local surfaces differ in display only. Prior dispositions
 leave 279 unadjudicated no-reading flags.
+
+### 32-39 頻: distinguish the riverbank spellings and exact 嚬
+
+The book has 8,683 parsed occurrences across 1,042 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,921 exact, 184 partial, 14 different, and 358 without
+parsed same-series readings. 頻 and 蘋 match exactly; the
+comparative `bin` for 嚬 differs from the attested `byin`.
+Two local surfaces differ in readings and four in display only.
+Prior dispositions leave 276 unadjudicated no-reading flags.

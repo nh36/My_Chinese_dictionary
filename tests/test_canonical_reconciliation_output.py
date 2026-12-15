@@ -1404,6 +1404,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{pit} ‘strain off the dregs’', brush.split('\n潷\n', 1)[1])
         self.assertIn('\n𨅗\n', brush)
 
+    def test_pin_keeps_both_riverbank_readings_and_the_attested_smile_reading(self):
+        body = self.entry('32-39')
+        riverbank, smile = body.split('\n瀕\n', 1)[1].split('\n嚬\n', 1)
+        smile = smile.split('\n顰\n', 1)[0]
+        self.assertIn(r'\textit{pyin} ‘riverbank', riverbank)
+        self.assertIn(r'\textit{byin} ‘riverbank', riverbank)
+        self.assertIn(r'\textit{byin} ‘smile in the Guangyun; knit the brows', smile)
+        self.assertNotIn(r'\textit{bin}', smile)
+        self.assertNotIn('\n濱\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

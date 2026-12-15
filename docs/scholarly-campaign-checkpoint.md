@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 143 bounded series
-reviews complete. Of the 1,305 identifiers, 1,045 are in the canonical
-document plan and 260 remain outside it.
-Of the inactive identifiers, 206 have a historical generated record and
+It covers 1,305 historical series identifiers, with 144 bounded series
+reviews complete. Of the 1,305 identifiers, 1,046 are in the canonical
+document plan and 259 remain outside it.
+Of the inactive identifiers, 205 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 361 same-series no-reading flags, 321 are in unclosed
+Of 358 same-series no-reading flags, 318 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 280 unclosed-series no-reading flags outside these
+That leaves 277 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 279 flags are in inactive
+the sell word 賣 `meaH`. The other 276 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2162,6 +2162,15 @@ The Meng Tian story does not date the invention of the brush:
 excavated examples are earlier. The older initials and the
 relation of brush and particle remain open. The three frozen
 sets match.
+
+**32-39 頻 — bounded review complete.** Eleven graphs and
+twelve graph–reading pairs. Keep exact 頻, cited 𩔤 and
+seal 𩕘 distinct, and preserve both 集韻 cuts of 瀕.
+濱 remains under 賓, and 薲 is distinct from 蘋. Exact 嚬
+has 符真. The 廣韻 gloss ‘smile’ differs from its use for
+frowning in the 韓非子; the difference remains unresolved.
+The historical `bin` is comparative, not a second exact cut.
+頻 and 蘋 match the frozen sets; 嚬 differs.
 
 ## Deferred expansion beyond the reviewed series
 
