@@ -729,6 +729,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𠘡\n', granary)
         self.assertNotIn(r'\textit{pimX}', granary)
 
+    def test_mian_keeps_the_basket_and_bamboo_strip_witnesses_distinct(self):
+        body = self.entry('23-26').split(r'\par ', 1)[0]
+        strips, bian = body.split(r'\item {\Large{邊}}', 1)
+        self.assertIn('\n𥵨\n', strips)
+        self.assertIn(r"\textit{myie} ‘split bamboo strips’", strips)
+        self.assertNotIn('\n𥵨\n', bian)
+        basket = bian.split(r'\item {\Large{籩}}', 1)[1]
+        self.assertIn(r"\textit{pen} ‘a bamboo vessel for serving food", basket)
+        self.assertIn(r"\textit{pyien} ‘a bamboo serving vessel’", basket)
+        self.assertIn('\n𥸅\n', basket)
+        self.assertNotIn('\n蝙\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

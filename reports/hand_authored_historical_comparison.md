@@ -1053,3 +1053,13 @@ parsed same-series readings. 稟, 禀, 廩 and 懍 match
 exactly; 凜 expands. Eight historical surfaces differ only
 in display and two expand. The placement and head-graph
 dispositions leave 511 unadjudicated flags.
+
+### 23-26 臱: separate the 臱 and 邊 branches and their witnesses
+
+The book has 8,033 parsed occurrences across 975 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,755 exact, 120 partial, 13 different, and 589 without
+parsed same-series readings. 臱, 櫋 and 邊 match exactly;
+籩 expands. Three historical surfaces differ only in display
+and two expand. The placement and head-graph dispositions
+leave 507 unadjudicated flags.
