@@ -1,0 +1,451 @@
+{
+  "id": "01-45",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-45",
+    "rhyme_section": 1,
+    "series_number": 45,
+    "k_tokens": [
+      "89",
+      "75"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 80
+  },
+  "proposed_additions": [
+    {
+      "character": "舉",
+      "render_latex": "舉\n\\textit{kiəX};",
+      "mc_resolution": {
+        "display_forms": [
+          "kiəX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kiəX",
+          "fanqie": "居許切",
+          "english": "lift, raise or set in motion; also speak or cite",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1344",
+              "url": "https://ytenx.org/kyonh/sieux/1344/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-45-舁-attested-readings-yiəX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "舁",
+      "before": "\\textit{yiəX};\t%yoX\t0089a",
+      "after": "\\textit{yiə} ‘lift together’;\n\\textit{yiəX};\t%yoX\t0089a",
+      "readings": [
+        {
+          "reading": "yiə",
+          "fanqie": "以諸切",
+          "english_gloss": "lift together",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 231",
+            "url": "https://ytenx.org/kyonh/sieux/231/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-與-attested-readings-yiə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "與",
+      "before": "{\\Large{與}}\t{\\large{{xxx\\textsuperscript{χmolar}}}} = yyy,\n%與\t%yu2\n\\textit{yiə},\t%yo\t0089b",
+      "after": "{\\Large{與}}\n%與\t%yu2\n\\textit{yiə} ‘a final particle, also written 歟’,\t%yo\t0089b",
+      "readings": [
+        {
+          "reading": "yiə",
+          "fanqie": "以諸切",
+          "english_gloss": "a final particle, also written 歟",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 231",
+            "url": "https://ytenx.org/kyonh/sieux/231/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-與-attested-readings-yiəH",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "與",
+      "before": "\\textit{yiəH},\t%yoH\t0089b",
+      "after": "\\textit{yiəH} ‘participate or take part’,\t%yoH\t0089b",
+      "readings": [
+        {
+          "reading": "yiəH",
+          "fanqie": "羊洳切",
+          "english_gloss": "participate or take part",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2309",
+            "url": "https://ytenx.org/kyonh/sieux/2309/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-與-attested-readings-yiəX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "與",
+      "before": "\\textit{yiəX};\t%yoX\t0089b",
+      "after": "\\textit{yiəX} ‘approve or treat well; also associate with or give’;\t%yoX\t0089b",
+      "readings": [
+        {
+          "reading": "yiəX",
+          "fanqie": "余呂切",
+          "english_gloss": "approve or treat well; also associate with or give",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1327",
+            "url": "https://ytenx.org/kyonh/sieux/1327/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-歟-attested-readings-yiə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "歟",
+      "before": "\\textit{yiə};\t%yo\t0089e",
+      "after": "\\textit{yiə} ‘a final particle, also written 與’;\t%yo\t0089e\n\\textit{yiəX} ‘a sigh or exclamation’;\n\\textit{yiəH} ‘a sigh or exclamation’;",
+      "readings": [
+        {
+          "reading": "yiə",
+          "fanqie": "以諸切",
+          "english_gloss": "a final particle, also written 與",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 231",
+            "url": "https://ytenx.org/kyonh/sieux/231/"
+          }
+        },
+        {
+          "reading": "yiəX",
+          "fanqie": "余呂切",
+          "english_gloss": "a sigh or exclamation",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1327",
+            "url": "https://ytenx.org/kyonh/sieux/1327/"
+          }
+        },
+        {
+          "reading": "yiəH",
+          "fanqie": "羊洳切",
+          "english_gloss": "a sigh or exclamation",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2309",
+            "url": "https://ytenx.org/kyonh/sieux/2309/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-璵-attested-readings-yiə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "璵",
+      "before": "\\textit{yiə};\t%yo\t0089f",
+      "after": "\\textit{yiə} ‘a precious jade of Lu’;\t%yo\t0089f",
+      "readings": [
+        {
+          "reading": "yiə",
+          "fanqie": "以諸切",
+          "english_gloss": "a precious jade of Lu",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 231",
+            "url": "https://ytenx.org/kyonh/sieux/231/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-䑂-attested-readings-yiəX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "䑂",
+      "before": "\\textit{yiəX};\t%yoX\t0089g",
+      "after": "\\textit{yiəX} ‘fat or plump’;\t%yoX\t0089g",
+      "readings": [
+        {
+          "reading": "yiəX",
+          "fanqie": "演女切",
+          "english_gloss": "fat or plump",
+          "source": {
+            "work": "集韻",
+            "location": "語, cited in 康熙字典",
+            "url": "https://zi.tools/zi/%E4%91%82"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-譽-attested-readings-yiə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "譽",
+      "before": "\\textit{yiə},\t%yo\t0089i",
+      "after": "\\textit{yiə} ‘praise or commend’,\t%yo\t0089i",
+      "readings": [
+        {
+          "reading": "yiə",
+          "fanqie": "以諸切",
+          "english_gloss": "praise or commend",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 231",
+            "url": "https://ytenx.org/kyonh/sieux/231/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-譽-attested-readings-yiəH",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "譽",
+      "before": "\\textit{yiəH};\t%yoH\t0089i",
+      "after": "\\textit{yiəH} ‘speak highly of; also a surname’;\t%yoH\t0089i",
+      "readings": [
+        {
+          "reading": "yiəH",
+          "fanqie": "羊洳切",
+          "english_gloss": "speak highly of; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2309",
+            "url": "https://ytenx.org/kyonh/sieux/2309/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-輿-attested-readings-yiə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "輿",
+      "before": "\\textit{yiə};\t%yo\t0089j",
+      "after": "\\textit{yiə} ‘a carriage; also the multitude, or a surname’;\t%yo\t0089j\n\\textit{yiəH} ‘a carriage; also in 方輿, a county name’;",
+      "readings": [
+        {
+          "reading": "yiə",
+          "fanqie": "以諸切",
+          "english_gloss": "a carriage; also the multitude, or a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 231",
+            "url": "https://ytenx.org/kyonh/sieux/231/"
+          }
+        },
+        {
+          "reading": "yiəH",
+          "fanqie": "羊洳切",
+          "english_gloss": "a carriage; also in 方輿, a county name",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2309",
+            "url": "https://ytenx.org/kyonh/sieux/2309/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-鸒-attested-readings-yiəH",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "鸒",
+      "before": "\\textit{yiəH};\t%yoH\t0089k",
+      "after": "\\textit{yiəH} ‘in 鸒斯, a small flocking bird’;\t%yoH\t0089k\n\\textit{yiə} ‘in 鸒斯, also called 雅烏’;",
+      "readings": [
+        {
+          "reading": "yiəH",
+          "fanqie": "羊洳切",
+          "english_gloss": "in 鸒斯, a small flocking bird",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2309",
+            "url": "https://ytenx.org/kyonh/sieux/2309/"
+          }
+        },
+        {
+          "reading": "yiə",
+          "fanqie": "以諸切",
+          "english_gloss": "in 鸒斯, also called 雅烏",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 231",
+            "url": "https://ytenx.org/kyonh/sieux/231/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-旟-attested-readings-yiə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "旟",
+      "before": "\\textit{yiə};\t%yo\t0089l",
+      "after": "\\textit{yiə} ‘a banner with a bird or falcon design’;\t%yo\t0089l",
+      "readings": [
+        {
+          "reading": "yiə",
+          "fanqie": "以諸切",
+          "english_gloss": "a banner with a bird or falcon design",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 231",
+            "url": "https://ytenx.org/kyonh/sieux/231/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-藇-attested-readings-yiəX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "藇",
+      "before": "\\textit{yiəX},\t%yoX\t0089n",
+      "after": "\\textit{yiəX} ‘overgrown with vegetation’,\t%yoX\t0089n",
+      "readings": [
+        {
+          "reading": "yiəX",
+          "fanqie": "余呂切",
+          "english_gloss": "overgrown with vegetation",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1327",
+            "url": "https://ytenx.org/kyonh/sieux/1327/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-藇-attested-readings-ziəX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "藇",
+      "before": "\\textit{ziəX};\t%zjoX\t0089n",
+      "after": "\\textit{ziəX} ‘a surname’;\t%zjoX\t0089n\n\\textit{yiə} ‘a fragrant plant, in 芞藇’;\n\\textit{siə} ‘a surname’;\n\\textit{yiəH} ‘in 藷藇, a yam’;",
+      "readings": [
+        {
+          "reading": "ziəX",
+          "fanqie": "徐呂切",
+          "english_gloss": "a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1345",
+            "url": "https://ytenx.org/kyonh/sieux/1345/"
+          }
+        },
+        {
+          "reading": "yiə",
+          "fanqie": "以諸切",
+          "english_gloss": "a fragrant plant, in 芞藇",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 231",
+            "url": "https://ytenx.org/kyonh/sieux/231/"
+          }
+        },
+        {
+          "reading": "siə",
+          "fanqie": "相居切",
+          "english_gloss": "a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 232",
+            "url": "https://ytenx.org/kyonh/sieux/232/"
+          }
+        },
+        {
+          "reading": "yiəH",
+          "fanqie": "羊洳切",
+          "english_gloss": "in 藷藇, a yam",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2309",
+            "url": "https://ytenx.org/kyonh/sieux/2309/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-45-鱮-attested-readings-ziəX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-45:1",
+      "character": "鱮",
+      "before": "\\textit{ziəX}.\t%zjoX\t0089o",
+      "after": "\\textit{ziəX} ‘a fish’.\t%zjoX\t0089o",
+      "readings": [
+        {
+          "reading": "ziəX",
+          "fanqie": "徐呂切",
+          "english_gloss": "a fish",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1345",
+            "url": "https://ytenx.org/kyonh/sieux/1345/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The Guangyun heads 舁 at level 以諸 for lifting together, and lists 擧 there with the same gloss. The received Shuowen also gives the level reading. The inherited rising yiəX agrees with Mand2MC and the Baxter–Sagart row but is not the exact Song cut. The Jiyun records a separate rising 苟許 comparison. The edited heading does not force those witnesses into a single reading. K. 75 舉 has exact 居許 and remains distinct from the level 擧 entry and the inherited block at \\gsclink{01-34}. The received 與 has three readings: the final particle, the rising word of association and giving, and departing participation. The particle 歟 also has rising and departing exclamatory cuts. Separate both readings of 譽, 輿 and 鸒 rather than transferring glosses between them. In 藇 distinguish the fragrant plant, the surname cuts and the departure in the yam name; the early good-wine comparison does not replace the Song glosses. The inherited 䑂 reading agrees with the Jiyun 演女, whereas exact Guangyun 與改 is a different cut for the same sense. The received analysis relates 與 to 舁. The early central element and the choice among rival root initials remain open; the hand comparison with a tooth element is not treated as an established identification.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-45, p. 55"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 89, 75"
+      },
+      {
+        "work": "說文解字",
+        "citation": "舁部 舁、與、擧"
+      },
+      {
+        "work": "教育部異體字字典",
+        "citation": "B03740 舁",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=68115&la=0"
+      },
+      {
+        "work": "康熙字典",
+        "citation": "肉部 䑂，引集韻 演女"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0075a, 0089a, 0089b, 0089i, 0089j, 0089k"
+      }
+    ]
+  }
+}

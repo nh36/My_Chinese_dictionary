@@ -1508,8 +1508,8 @@
     {
       "gsc_id": "01-45",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-45}\n\\paragraph{\\textoversetlarge{01-45}{\\huge{舁}}}\n%舁\t%yu2\n\\textit{yiəX};\t%yoX\t0089a\n\\begin{itemize}\n    \\item\n{\\Large{與}}\t{\\large{{xxx\\textsuperscript{χmolar}}}} = yyy,\n%與\t%yu2\n\\textit{yiə},\t%yo\t0089b\n%與\t%yu4\n\\textit{yiəH},\t%yoH\t0089b\n%與\t%yu3\n\\textit{yiəX};\t%yoX\t0089b\n歟\t%yu2\n\\textit{yiə};\t%yo\t0089e\n璵\t%yu2\n\\textit{yiə};\t%yo\t0089f\n䑂\t%yu3?\n\\textit{yiəX};\t%yoX\t0089g\n譽\t%yu4\n\\textit{yiə},\t%yo\t0089i\n%譽\t%yu4\n\\textit{yiəH};\t%yoH\t0089i\n輿\t%yu2\n\\textit{yiə};\t%yo\t0089j\n鸒\t%yu4\n\\textit{yiəH};\t%yoH\t0089k\n旟\t%yu2\n\\textit{yiə};\t%yo\t0089l\n藇\t%yu3\n\\textit{yiəX},\t%yoX\t0089n\n%藇\t%xu4\n\\textit{ziəX};\t%zjoX\t0089n\n鱮\t%xu4\n\\textit{ziəX}.\t%zjoX\t0089o\n\\end{itemize}\nI find this a hard one, because I do not see how we can decide between l- or q-, or y- for that matter. Probably better to use y- to be agnostic.",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-45}\n\\paragraph{\\textoversetlarge{01-45}{\\huge{舁}}}\n%舁\t%yu2\n\\textit{yiə} ‘lift together’;\n\\textit{yiəX};\t%yoX\t0089a\n\\begin{itemize}\n    \\item\n{\\Large{與}}\n%與\t%yu2\n\\textit{yiə} ‘a final particle, also written 歟’,\t%yo\t0089b\n%與\t%yu4\n\\textit{yiəH} ‘participate or take part’,\t%yoH\t0089b\n%與\t%yu3\n\\textit{yiəX} ‘approve or treat well; also associate with or give’;\t%yoX\t0089b\n歟\t%yu2\n\\textit{yiə} ‘a final particle, also written 與’;\t%yo\t0089e\n\\textit{yiəX} ‘a sigh or exclamation’;\n\\textit{yiəH} ‘a sigh or exclamation’;\n璵\t%yu2\n\\textit{yiə} ‘a precious jade of Lu’;\t%yo\t0089f\n䑂\t%yu3?\n\\textit{yiəX} ‘fat or plump’;\t%yoX\t0089g\n譽\t%yu4\n\\textit{yiə} ‘praise or commend’,\t%yo\t0089i\n%譽\t%yu4\n\\textit{yiəH} ‘speak highly of; also a surname’;\t%yoH\t0089i\n輿\t%yu2\n\\textit{yiə} ‘a carriage; also the multitude, or a surname’;\t%yo\t0089j\n\\textit{yiəH} ‘a carriage; also in 方輿, a county name’;\n鸒\t%yu4\n\\textit{yiəH} ‘in 鸒斯, a small flocking bird’;\t%yoH\t0089k\n\\textit{yiə} ‘in 鸒斯, also called 雅烏’;\n旟\t%yu2\n\\textit{yiə} ‘a banner with a bird or falcon design’;\t%yo\t0089l\n藇\t%yu3\n\\textit{yiəX} ‘overgrown with vegetation’,\t%yoX\t0089n\n%藇\t%xu4\n\\textit{ziəX} ‘a surname’;\t%zjoX\t0089n\n\\textit{yiə} ‘a fragrant plant, in 芞藇’;\n\\textit{siə} ‘a surname’;\n\\textit{yiəH} ‘in 藷藇, a yam’;\n鱮\t%xu4\n\\textit{ziəX} ‘a fish’.\t%zjoX\t0089o\n\\end{itemize}\nI find this a hard one, because I do not see how we can decide between l- or q-, or y- for that matter. Probably better to use y- to be agnostic.\n\n% Proposed additions from imported sources for 01-45\n舉\n\\textit{kiəX} ‘lift, raise or set in motion; also speak or cite’;\n\\par The Guangyun heads 舁 at level 以諸 for lifting together, and lists 擧 there with the same gloss. The received Shuowen also gives the level reading. The inherited rising yiəX agrees with Mand2MC and the Baxter–Sagart row but is not the exact Song cut. The Jiyun records a separate rising 苟許 comparison. The edited heading does not force those witnesses into a single reading. K. 75 舉 has exact 居許 and remains distinct from the level 擧 entry and the inherited block at \\gsclink{01-34}. The received 與 has three readings: the final particle, the rising word of association and giving, and departing participation. The particle 歟 also has rising and departing exclamatory cuts. Separate both readings of 譽, 輿 and 鸒 rather than transferring glosses between them. In 藇 distinguish the fragrant plant, the surname cuts and the departure in the yam name; the early good-wine comparison does not replace the Song glosses. The inherited 䑂 reading agrees with the Jiyun 演女, whereas exact Guangyun 與改 is a different cut for the same sense. The received analysis relates 與 to 舁. The early central element and the choice among rival root initials remain open; the hand comparison with a tooth element is not treated as an established identification.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-45:1",
@@ -1523,7 +1523,24 @@
               "舁"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-45-舁-attested-readings-yiəX",
+            "01-45-與-attested-readings-yiə",
+            "01-45-與-attested-readings-yiəH",
+            "01-45-與-attested-readings-yiəX",
+            "01-45-歟-attested-readings-yiə",
+            "01-45-璵-attested-readings-yiə",
+            "01-45-䑂-attested-readings-yiəX",
+            "01-45-譽-attested-readings-yiə",
+            "01-45-譽-attested-readings-yiəH",
+            "01-45-輿-attested-readings-yiə",
+            "01-45-鸒-attested-readings-yiəH",
+            "01-45-旟-attested-readings-yiə",
+            "01-45-藇-attested-readings-yiəX",
+            "01-45-藇-attested-readings-ziəX",
+            "01-45-鱮-attested-readings-ziəX"
+          ]
         }
       ]
     },

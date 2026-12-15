@@ -2665,3 +2665,13 @@ the place name. The frozen 01-46 菟 key now partially matches
 because the same additional cut is present in that separate
 printed series. The frozen counts are 6,097 exact, 246 partial,
 28 different and 106 literal no-reading keys, all adjudicated.
+
+### Chapter 1: 舁, 與 and 舉
+
+The book has 9,638 parsed occurrences across 1,246 series.
+The original comparison now has 465 identical displays,
+334 display-only differences and 113 reading-set differences.
+The five new flags concern 舁, 歟, 輿, 鸒 and 藇. The extra
+occurrence is the printed K. 75 舉, independently attested
+at 居許 rather than the level cut of 擧. Frozen counts and
+no-reading dispositions are unchanged.

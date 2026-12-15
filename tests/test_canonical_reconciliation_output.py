@@ -306,6 +306,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\gsclink{01-43}', inherited)
         self.assertIn(r'\gsclink{01-44}', printed)
 
+    def test_lift_keeps_the_level_and_rising_witnesses_distinct(self):
+        body, commentary = self.entry('01-45').split(r'\par ', 1)
+        level, rest = body.split(r'{\Large{與}}', 1)
+        self.assertIn(r'\textit{yiə} ‘lift together’', level)
+        self.assertIn(r'\textit{yiəX};', level)
+        self.assertNotIn('xxx', rest)
+        self.assertNotIn('yyy', rest)
+        self.assertIn(r'\textit{kiəX} ‘lift, raise or set in motion', rest.split('\n舉', 1)[1])
+        self.assertIn('the level 擧 entry', commentary)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

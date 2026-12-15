@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 389 bounded series
+It covers 1,305 historical series identifiers, with 390 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3010,8 +3010,14 @@ Both rabbit witnesses distinguish 同都 菟丘
 from 湯故 菟絲. The earlier plant and animal
 relationship remains open.
 
+**舁/與/舉 reviewed.** Distinguish exact level
+舁 and inherited rising 舁 from K. 75 舉 at 居許.
+The 與 placeholder is no longer displayed; the
+central element and early root remain open.
+Separate the attested cuts of 歟, 輿, 鸒 and 藇.
+
 **Next review batches.** Continue in Schuessler order
-with 01-45 舁/與/舉, then the
+with 01-47 邪 and 01-48 舍, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
