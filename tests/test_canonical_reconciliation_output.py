@@ -1497,6 +1497,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n疀\n', body)
         self.assertNotIn('\n䎎\n', body)
 
+    def test_qian_keeps_the_rising_plant_and_the_two_board_and_spade_senses(self):
+        body = self.entry('36-04')
+        plant, implement = body.split(r'\item {\Large{芡}}', 1)[1].split(r'\item {\Large{杴}}', 1)
+        self.assertIn(r'\textit{giemX} ‘fox nut', plant)
+        self.assertNotIn(r'\textit{giemH}', plant)
+        self.assertIn(r'\textsuperscript{gran·}\textsuperscript{herb˸}', plant)
+        alternate = implement.split('\n㸝\n', 1)[1]
+        self.assertIn(r'\textit{xiaem} ‘a spade', alternate)
+        self.assertIn(r'\textit{khəmX} ‘a board', alternate)
+        self.assertNotIn('\n埳\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

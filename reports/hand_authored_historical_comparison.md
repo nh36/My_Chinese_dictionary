@@ -1807,3 +1807,13 @@ are 5,935 exact, 193 partial, 15 different, and 334 without
 parsed same-series readings. 插 and 歃 match; 臿 expands.
 Two local surfaces differ in readings and four in display only.
 Prior dispositions leave 252 unadjudicated no-reading flags.
+
+### 36-04 欠: retain the exact yawn, plant and pit cuts
+
+The book has 8,768 parsed occurrences across 1,051 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,936 exact, 195 partial, 15 different, and 331 without
+parsed same-series readings. 坎 matches; 欠 and 芡 retain
+their exact readings but not the unsupported extra transcriptions.
+Five local surfaces differ in readings and two in display only.
+Prior dispositions leave 249 unadjudicated no-reading flags.
