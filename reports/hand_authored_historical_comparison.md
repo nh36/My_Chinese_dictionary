@@ -3245,6 +3245,13 @@ The frozen curated totals are **5,906 exact, 433 partial,
 32 different and 106 literal no-reading**. The original
 and parsed totals are unchanged.
 
+### Chapter 6: 擤
+
+Restoring inactive 06-07 brings the book to **9,704 parsed
+occurrences across 1,252 series**. The departing form is
+the printed comparison, not an exact 廣韻 head. The
+original-hand and frozen curated counts are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

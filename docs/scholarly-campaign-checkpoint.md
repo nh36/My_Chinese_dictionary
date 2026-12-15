@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 636 bounded series
-reviews complete. Of the 1,305 identifiers, 1,254 are in the canonical
-document plan and 51 remain outside it.
+It covers 1,305 historical series identifiers, with 637 bounded series
+reviews complete. Of the 1,305 identifiers, 1,255 are in the canonical
+document plan and 50 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-49 have none. The three originally flagged as cross-reference-only have
+48 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3476,7 +3476,12 @@ from the received 肱 and the 胡肱 carriage head 鞃
 from 古弘 𩉦. Keep the level 興 gloss apart from the
 departing cross-reference and classical elation.
 
-**Next review batches.** Continue at 06-07. Clearing the frozen
+**擤 restored.** Activate 06-07 with the printed
+departing comparison. Later lexicography explains
+the nose-clearing gloss and gives a rising reading;
+neither is evidence of an exact 廣韻 head.
+
+**Next review batches.** Continue at 06-08. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

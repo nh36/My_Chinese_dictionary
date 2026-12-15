@@ -1023,6 +1023,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ḫwəṅ} ‘a handhold in the middle of a carriage crossbar’', handhold)
         self.assertIn('exact 古弘 writes 𩉦, not 鞃', handhold)
 
+    def test_xing_keeps_the_restored_departing_form_as_a_comparison(self):
+        nose = self.entry('06-07')
+        self.assertIn(r'\textit{xiṅH} ‘blow or clear the nose’', nose)
+        self.assertIn('the long-standing rising reading in later lexicography', nose)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
