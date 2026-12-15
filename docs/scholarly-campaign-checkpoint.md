@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 657 bounded series
+It covers 1,305 historical series identifiers, with 660 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3528,7 +3528,13 @@ binding, and distinguish the three readings each of 跂
 and 伎. Restore 妓, 鬾, 庋 and 屐; the two 庋 cuts
 distinguish the shelf from the mountain sacrifice.
 
-**Next review batches.** Continue at 07-04. Clearing the frozen
+**企, 只 and 氏 reviewed.** Keep both 企 cuts, the
+level restrictive 只 and rising particle, and the
+three 氏 readings distinct. In the received collation
+疷 follows 胝; 疧 gives illness. 舐 belongs to the
+spelling group headed by 舓.
+
+**Next review batches.** Continue at 07-07. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

@@ -1624,5 +1624,175 @@
     "base_root": "ke",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "07-05-只-cie",
+      "status": "approved",
+      "target": {
+        "character": "只",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6378"
+        }
+      },
+      "reading": "cie",
+      "english": "a restrictive word, only or merely",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 87",
+        "url": "https://ytenx.org/kyonh/sieux/87/"
+      },
+      "fanqie": "章移切"
+    },
+    {
+      "id": "07-05-只-cieX",
+      "status": "approved",
+      "target": {
+        "character": "只",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6378"
+        }
+      },
+      "reading": "cieX",
+      "english": "a particle",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1200",
+        "url": "https://ytenx.org/kyonh/sieux/1200/"
+      },
+      "fanqie": "諸氏切"
+    },
+    {
+      "id": "07-05-胑-cie",
+      "status": "approved",
+      "target": {
+        "character": "胑",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6379"
+        }
+      },
+      "reading": "cie",
+      "english": "a limb, as in the spellings grouped under 肢",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 87",
+        "url": "https://ytenx.org/kyonh/sieux/87/"
+      },
+      "fanqie": "章移切"
+    },
+    {
+      "id": "07-05-軹-cieX",
+      "status": "approved",
+      "target": {
+        "character": "軹",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6380"
+        }
+      },
+      "reading": "cieX",
+      "english": "a hole in the axle end; also a county name",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1200",
+        "url": "https://ytenx.org/kyonh/sieux/1200/"
+      },
+      "fanqie": "諸氏切"
+    },
+    {
+      "id": "07-05-咫-cieX",
+      "status": "approved",
+      "target": {
+        "character": "咫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6381"
+        }
+      },
+      "reading": "cieX",
+      "english": "a length of eight 寸",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1200",
+        "url": "https://ytenx.org/kyonh/sieux/1200/"
+      },
+      "fanqie": "諸氏切"
+    },
+    {
+      "id": "07-05-枳-cieX",
+      "status": "approved",
+      "target": {
+        "character": "枳",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6382"
+        }
+      },
+      "reading": "cieX",
+      "english": "a tree described as a citrus growing north of the Huai",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1200",
+        "url": "https://ytenx.org/kyonh/sieux/1200/"
+      },
+      "fanqie": "諸氏切"
+    },
+    {
+      "id": "07-05-枳-kyieX",
+      "status": "approved",
+      "target": {
+        "character": "枳",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6382"
+        }
+      },
+      "reading": "kyieX",
+      "english": "a tree resembling an orange tree",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1250",
+        "url": "https://ytenx.org/kyonh/sieux/1250/"
+      },
+      "fanqie": "居帋切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "07-05-只-cie-add",
+      "status": "approved",
+      "target": {
+        "character": "只",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6378"
+        }
+      },
+      "add_display_forms": [
+        "cie"
+      ],
+      "provenance": "Exact Guangyun 章移 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received dictionary distinguishes a level restrictive word from a rising particle, while the printed 'only' comparison gives the rising reading. Retain that evidence without relabelling the two exact heads. The 肢 limb comparison is at \\gsclink{07-03}. Both 枳 cuts are headed, but a classical botanical identification is not part of either exact fanqie.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "07-05, p. 121"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 865"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 87, 1200, 1250"
+      }
+    ]
   }
 }

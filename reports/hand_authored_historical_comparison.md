@@ -3326,6 +3326,16 @@ comparison is **5,884 exact, 452 partial, 35 different
 and 106 literal no-reading**. The original comparison
 is unchanged.
 
+### Chapter 7: 企, 只 and 氏
+
+Added readings make `07-05.json[0]` and
+`07-06.json[0]`, `[5]` partial. Under 紙 the Hill
+`cieX` replaces equivalent `tsyeX`; `07-06.json[8]`
+is literally different, not missing. The frozen curation
+comparison is **5,880 exact, 455 partial, 36 different
+and 106 literal no-reading**. The original comparison
+and parsed totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

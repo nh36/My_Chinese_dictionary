@@ -1074,6 +1074,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kieX} ‘a food shelf or cupboard’', shelf)
         self.assertIn(r'\textit{kiweX} ‘a sacrifice to mountains', shelf)
 
+    def test_shi_separates_clan_and_names(self):
+        clan = self.entry('07-06').split('\n坁', 1)[0]
+        self.assertIn(r'\textit{jieX} ‘a clan or lineage’', clan)
+        self.assertIn(r'\textit{cie} ‘a syllable in names', clan)
+        self.assertIn(r'\textit{tsieṅ} ‘in the county name', clan)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
