@@ -2017,3 +2017,28 @@ are 5,972 exact, 205 partial, 17 different, and 283 without
 parsed same-series readings. 匕 and 朼 both match. All four
 local differences are display-only.
 Prior dispositions leave 201 unadjudicated no-reading flags.
+
+### 27-13 枚: do not normalize the stone head to 玫
+
+The book has 8,909 parsed occurrences across 1,074 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,973 exact, 205 partial, 17 different, and 282 without
+parsed same-series readings. 枚 matches, with one display-only
+difference. Three historical surfaces for 玫 remain unmatched
+here: the physical 莫杯 stone head is 玟 and later 玫
+does not establish an 枚 derivative. The stone reading still
+awaits review under 33-36; it is not counted as restored.
+Prior dispositions leave 199 unadjudicated same-series flags.
+
+The canonical parser still reports 13 unparsed item lines,
+6 unassigned root lines and 14 unassigned or unparsed
+reading lines. A line-by-line check separates the 13 inline
+柬/闌 comparison items printed after 周 (13-26), six roots
+and four readings in the embedded references at 18-03,
+and one reading quoted in editorial prose (01-62).
+The remaining nine reading lines belong to printed entries:
+怖, 彫, 可, 柯, 我, 俄, 娥, 峨 and 睋. Their notation
+defeats the conservative parser, but the readings are present
+in the book. None of the affected series contributes a
+frozen no-reading key at this checkpoint, so this diagnosis
+does not change the remaining queue.

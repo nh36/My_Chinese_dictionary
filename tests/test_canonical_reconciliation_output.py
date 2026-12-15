@@ -1764,6 +1764,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         bi = self.entry('26-38').split('\n枇\t', 1)[1].split('\n妣\t', 1)[0]
         self.assertIn(r'\textit{pyiyX}', bi)
 
+    def test_mei_does_not_absorb_the_mobei_stone_spelling(self):
+        body, commentary = self.entry('27-13').split(r'\par ', 1)
+        self.assertIn(r'\textit{mwəy} ‘a branch or stem', body)
+        self.assertNotIn('\n玫\n', body)
+        self.assertNotIn('\n玟\n', body)
+        self.assertIn('writes the stone word as 玟, not 玫', commentary)
+        self.assertIn(r'\gsclink{33-36}', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
