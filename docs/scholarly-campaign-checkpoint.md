@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 189 bounded series
-reviews complete. Of the 1,305 identifiers, 1,091 are in the canonical
-document plan and 214 remain outside it.
-Of the inactive identifiers, 160 have a historical generated record and
+It covers 1,305 historical series identifiers, with 190 bounded series
+reviews complete. Of the 1,305 identifiers, 1,092 are in the canonical
+document plan and 213 remain outside it.
+Of the inactive identifiers, 159 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 256 same-series no-reading flags, 215 are in unclosed
+Of 254 same-series no-reading flags, 213 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 174 unclosed-series no-reading flags outside these
+That leaves 172 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 173 flags are in inactive
+the sell word 賣 `meaH`. The other 171 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2562,6 +2562,14 @@ suggested 丁 phonetic is an analysis of the early graph,
 not an equation with the received 丁 series. The graphic
 resemblance of 忝 does not supersede its separate printed
 36-17 heading and labial-final rhyme. Both frozen proposals match.
+
+**32-23 身 — bounded review complete.** Four graphs and
+four graph–reading pairs. Exact 失人 distinguishes the body,
+spirit, and groaning words; 𠲳 is equated with 呻, which
+uses 申 rather than 身. Exact 徒年 𨌈 has the delighted
+expression, not the sound annotation for 敐. The reason for
+車 and the relation between the two rhyme groups remain open.
+Both frozen proposals match.
 
 **Pending placement within campaign scope.** Review the
 莫杯 stone word under 33-36 文, distinguishing exact 玟

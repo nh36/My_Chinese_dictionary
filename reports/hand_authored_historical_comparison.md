@@ -2166,3 +2166,12 @@ are 5,996 exact, 205 partial, 20 different, and 256 without
 parsed same-series readings. Both frozen proposals match.
 The four local differences are display-only.
 Prior dispositions leave 173 unadjudicated no-reading flags.
+
+### 32-23 身: separate the body family from homophonous 申
+
+The book has 8,981 parsed occurrences across 1,088 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,998 exact, 205 partial, 20 different, and 254 without
+parsed same-series readings. Both frozen proposals match.
+The two local differences are display-only.
+Prior dispositions leave 171 unadjudicated no-reading flags.

@@ -1927,6 +1927,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n忝\n', body)
         self.assertIn('36-17 (K. 1247c)', commentary)
 
+    def test_shen_keeps_the_groaning_variant_and_distinct_che_compound(self):
+        body, commentary = self.entry('32-23').split(r'\par ', 1)
+        groan, delighted = body.split('\n𠲳\n', 1)[1].split('\n𨌈\n', 1)
+        self.assertIn(r'\textit{śin} ‘moan or groan', groan)
+        self.assertIn(r'\textit{den} ‘look delighted', delighted)
+        self.assertNotIn(r'\textit{śin}', delighted)
+        self.assertIn('where 呻 uses 申', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
