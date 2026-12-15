@@ -1,0 +1,102 @@
+{
+  "id": "29-40",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "29-40",
+    "rhyme_section": 29,
+    "series_number": 40,
+    "k_tokens": [
+      "1237m"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 328
+  },
+  "resolved_series_root": {
+    "character": "自",
+    "root": "bit",
+    "display_root": "bit",
+    "source": "Provisional transliteration from Schuessler 2009, p. 303, OCM *bits",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "自",
+      "transliteration_latex": "{\\large{bit}},",
+      "render_latex": "自\n{\\large{bit}},\n\\textit{byiyH};",
+      "mc_resolution": {
+        "display_forms": [
+          "byiyH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "byiyH",
+          "english": "the nose, early spelling of 鼻",
+          "sources": [
+            {
+              "work": "Schuessler 2009",
+              "location": "p. 303, 29-40, nose (old graph)",
+              "url": ""
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "䫁",
+      "transliteration_latex": "{\\large{bit\\textsuperscript{·fac}}},",
+      "render_latex": "䫁\n{\\large{bit\\textsuperscript{·fac}}},\n\\textit{byiyH};",
+      "mc_resolution": {
+        "display_forms": [
+          "byiyH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "byiyH",
+          "english": "a first-born child",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2233",
+              "url": "https://ytenx.org/kyonh/sieux/2233/"
+            }
+          ],
+          "fanqie": "毗至切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Schuessler gives the old nose spelling 自 its own printed table and compares the OCM form of both the nose word and the first-born word. The departing Middle Chinese form for the old nose spelling is the historical comparison printed there, not an additional exact Guangyun head for 自. Exact 䫁 stands at 毗至 with 鼻, but has 自 beside 頁, not the whole received nose graph. The Jiyun compares 𦤫; later works also compare 頭, which does not give 䫁 a level cut in the Guangyun. Compare the independent exact entry 鼻 under 畀 (\\gsclink{29-39}), and the different word 自 at 疾二 (\\gsclink{26-30}). The early nose attestations do not determine the derivation of the reflexive word.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "29-40 (K. 1237m), p. 303"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1237m"
+      },
+      {
+        "work": "說文解字",
+        "citation": "頁部, first-born spelling"
+      },
+      {
+        "work": "教育部異體字字典",
+        "location": "䫁",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=109154&la=0"
+      }
+    ]
+  }
+}

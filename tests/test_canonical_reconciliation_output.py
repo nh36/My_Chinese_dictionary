@@ -58,6 +58,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(diverge, r'\n㔞\n[^\n]+\n\\textit\{khweay\} ‘strong')
         self.assertRegex(diverge, r'\n䓙\n[^\n]+\n\\textit\{khwea\} ‘mixed')
 
+    def test_self_nose_and_ji_keep_their_own_printed_tables(self):
+        body = self.entry('26-30')
+        self_part = body.split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{dziyH} ‘from, by, or follow', self_part)
+        self.assertNotIn('\n䫁\n', self_part)
+        self.assertNotIn('\n洎\n', self_part)
+        self.assertIn('荒內 with 休市 and 胡對 with 胡市', body)
+        nose = self.entry('29-40').split(r'\par ', 1)[0]
+        self.assertRegex(nose, r'\n䫁\n[^\n]+\n\\textit\{byiyH\} ‘a first-born child’')
+        ji = self.entry('30-04')
+        self.assertIn(r'\textit{kiyH} ‘broth or cooking liquid’', ji)
+        self.assertRegex(ji, r'\n郋\n[^\n]+\n\\textit\{hey\} ‘a village name’')
+        self.assertIn('\n𣽍\n', ji.split(r'\item {\Large{臮}}', 1)[1])
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
