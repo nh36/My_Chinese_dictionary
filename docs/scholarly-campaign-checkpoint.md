@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 634 bounded series
+It covers 1,305 historical series identifiers, with 636 bounded series
 reviews complete. Of the 1,305 identifiers, 1,254 are in the canonical
 document plan and 51 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3471,7 +3471,12 @@ reference and the distinction between caution and
 strength in 兢. The bow and vault comparisons keep
 their separate received cuts.
 
-**Next review batches.** Continue at 06-05. Clearing the frozen
+**厷 and 興 reviewed.** Distinguish the arm spelling
+from the received 肱 and the 胡肱 carriage head 鞃
+from 古弘 𩉦. Keep the level 興 gloss apart from the
+departing cross-reference and classical elation.
+
+**Next review batches.** Continue at 06-07. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

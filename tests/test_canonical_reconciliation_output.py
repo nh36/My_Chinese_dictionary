@@ -1018,6 +1018,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kəṅH} ‘stretch taut; also written 絚’', rope)
         self.assertIn('level rhyme-book head writes the alternate as 絙', rope)
 
+    def test_gong_keeps_the_exact_carriage_reading_beside_comparisons(self):
+        handhold = self.entry('06-05').split('\n鞃', 1)[1]
+        self.assertIn(r'\textit{ḫwəṅ} ‘a handhold in the middle of a carriage crossbar’', handhold)
+        self.assertIn('exact 古弘 writes 𩉦, not 鞃', handhold)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

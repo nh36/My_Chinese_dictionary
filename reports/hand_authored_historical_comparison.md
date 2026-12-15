@@ -3237,6 +3237,14 @@ reading. The frozen curated totals are **5,907 exact,
 432 partial, 32 different and 106 literal no-reading**.
 The original and parsed totals are unchanged.
 
+### Chapter 6: 厷 and 興
+
+Exact 胡肱 鞃 adds the carriage handhold to
+`06-05.json[8]` without discarding either comparison.
+The frozen curated totals are **5,906 exact, 433 partial,
+32 different and 106 literal no-reading**. The original
+and parsed totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
