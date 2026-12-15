@@ -235,6 +235,23 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         driver = self.entry('01-33').split(r'\par ', 1)[0]
         self.assertIn(r'\textit{ṅiəH} ‘drive or control horses’', driver)
 
+    def test_tooth_keeps_the_second_inherited_heading_and_corrects_ye(self):
+        tooth = self.entry('01-34')
+        first, lift = tooth.split(r'\huge{舉}', 1)
+        particle = first.split('\n耶', 1)[1].split('\n衺', 1)[0]
+        self.assertIn(r'\textit{yae} ‘a question particle; a spelling of 邪’', particle)
+        self.assertNotIn(r'\textit{yiae}', particle)
+        self.assertIn(r'\textit{kiəX} ‘lift, raise or set in motion', lift)
+        self.assertIn(r'\gsclink{01-45}', lift)
+
+    def test_wu_distinguishes_entertainment_and_deer_readings(self):
+        wu = self.entry('01-35')
+        amusement, deer = wu.split('\n娛', 1)[1].split('\n麌', 1)
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)\}', amusement), ['ṅiu', 'ṅuH'])
+        deer = deer.split(r'\begin{itemize}', 1)[0]
+        self.assertIn(r'\textit{ṅiuX} ‘a stag', deer)
+        self.assertIn(r'\textit{ṅu} ‘a female deer’', deer)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

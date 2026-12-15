@@ -2600,3 +2600,14 @@ The seven changes are glosses, not altered reading sets:
 five in 魚/穌, rising 圉 and departing 馭. The
 unverified departing 圉 is retained without a gloss.
 Frozen counts and no-reading dispositions are unchanged.
+
+### Chapter 1: 牙 and 吳
+
+The book has 9,636 parsed occurrences across 1,246 series.
+The original comparison now has 536 identical displays,
+283 display-only differences and 93 reading-set differences.
+The three changes to reading sets are 耶 (`yiae` to exact
+`yae`), the added departing `ṅuH` reading of 娛 and the
+added level `ṅu` reading of 麌. Both inherited 01-34 blocks
+remain, with 舉 identified as a separate K. 75 witness.
+Frozen counts and no-reading dispositions are unchanged.
