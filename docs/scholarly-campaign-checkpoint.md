@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 752 bounded series
+It covers 1,305 historical series identifiers, with 755 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3791,7 +3791,14 @@ from the arrowhead and the fitted arrow. The two 厚 cuts
 both concern thickness; their definitions do not require a
 strict division between adjective and noun.
 
-**Next review batches.** Continue at 10-08. Clearing the frozen
+**後, 具 and 兜 reviewed.** Keep the departing kinship
+reading of 後 separate from rising ‘behind or later’ and
+from the ruler graph 后. Distinguish preparing, togetherness
+and the 枳椇 tree. Exact 兜鍪 gives head armour; the Buddhist
+transcription does not establish another cut. Preserve the
+inherited author note and do not recount 區 or 禺.
+
+**Next review batches.** Continue at 10-13. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

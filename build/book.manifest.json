@@ -4604,8 +4604,8 @@
     {
       "gsc_id": "10-08",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{10-08}\n\\paragraph{\\textoversetlarge{10-08}{\\huge{後}}}\t{\\large{xx\\textoverset{x}{x}}},\n%hou4\n\\textit{ḫuwH},\t%huwH\t0115a\n%後\t%hou4\n\\textit{ḫuwX}.\t%huwX\t0115a",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{10-08}\n\\paragraph{\\textoversetlarge{10-08}{\\huge{後}}}\t{\\large{xx\\textoverset{x}{x}}},\n%hou4\n\\textit{ḫuwH} ‘in 先後, wives of brothers, as in 娣姒’,\t%huwH\t0115a\n%後\t%hou4\n\\textit{ḫuwX} ‘behind or later, as in 先後’.\t%huwX\t0115a\n\n% Proposed additions from imported sources for 10-08\n\\par The exact rising 後 denotes what follows or comes later. The departing entry cites the Fangyan usage for wives of brothers, distinct from the printed support comparison. Keep this table separate from the ruler and empress under 后 (\\gsclink{10-05}).",
       "source_blocks": [
         {
           "source_block_id": "main.tex:10-08:1",
@@ -4619,15 +4619,19 @@
               "後"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "10-08-後-ḫuwH",
+            "10-08-後-ḫuwX"
+          ]
         }
       ]
     },
     {
       "gsc_id": "10-09",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{10-09}\n\\paragraph{\\textoversetlarge{10-09}{\\huge{具}}}\t{\\large{xx\\textoverset{x}{x}}},\n%ju4\n\\textit{giuH};\t%gjuH\t0121a\n俱\t%ju4\n\\textit{kiu}; %kju\t0121d\n椇\t%ju3\n\\textit{kiuX}.\t%kjuX\t0121e",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{10-09}\n\\paragraph{\\textoversetlarge{10-09}{\\huge{具}}}\t{\\large{xx\\textoverset{x}{x}}},\n%ju4\n\\textit{giuH} ‘provide, prepare or equip; also a surname’;\t%gjuH\t0121a\n俱\t%ju4\n\\textit{kiu} ‘all or together; also a surname’; %kju\t0121d\n椇\t%ju3\n\\textit{kiuX} ‘a tree, in 枳椇’.\t%kjuX\t0121e\n\n% Proposed additions from imported sources for 10-09\n\\par The received departing 具 concerns providing or preparing; the level 俱 includes all or together. The exact rising 椇 gives the tree name 枳椇. The shared graphic material does not transfer the voiced departing cut to the two voiceless heads.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:10-09:1",
@@ -4641,7 +4645,12 @@
               "具"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "10-09-具-giuH",
+            "10-09-俱-kiu",
+            "10-09-椇-kiuX"
+          ]
         }
       ]
     },
@@ -4724,8 +4733,8 @@
     {
       "gsc_id": "10-12",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{10-12}\n\\paragraph{\\textoversetlarge{10-12}{\\huge{兜}}}\t{\\large{xx\\textoverset{x}{x}}},\n%dou1\n\\textit{tuw}.\t%tuw\t0117a\nI have left off at GSR 100",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{10-12}\n\\paragraph{\\textoversetlarge{10-12}{\\huge{兜}}}\t{\\large{xx\\textoverset{x}{x}}},\n%dou1\n\\textit{tuw} ‘a helmet, in 兜鍪’.\t%tuw\t0117a\nI have left off at GSR 100\n\n% Proposed additions from imported sources for 10-12\n\\par The exact level entry explains 兜鍪 as head armour. The Buddhist transcription 兜術陀 supplies evidence for the syllable, not another received sense or a separate rhyme-book cut.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:10-12:1",
@@ -4739,7 +4748,10 @@
               "兜"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "10-12-兜-tuw"
+          ]
         }
       ]
     },

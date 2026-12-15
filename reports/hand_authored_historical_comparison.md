@@ -3670,6 +3670,12 @@ The hand-authored comparison is now 284 matching displays,
 476 display-only differences and 152 reading-set differences.
 The parsed counts and frozen comparison are unchanged.
 
+### Chapter 10: 後, 具 and 兜
+
+The hand-authored comparison is now 279 matching displays,
+481 display-only differences and 152 reading-set differences.
+The parsed counts and frozen comparison are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
