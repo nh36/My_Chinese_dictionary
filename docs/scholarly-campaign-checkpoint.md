@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 512 bounded series
+It covers 1,305 historical series identifiers, with 517 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3211,7 +3211,15 @@ through their adjacent 𠸶 witnesses. Separate looking
 and office senses of 相 from the frost subgroup, and
 keep 𡙁 as a comparison with received 爽.
 
-**Next review batches.** Continue through 03-57–03-69, then the other
+**方, 匚, 彭, 烹 and 丙 reviewed.** Distinguish the
+direction and county heads for 方, and keep the boat,
+horse and fitting readings separate. Rising 放 refers
+to preceding 倣, not 昉. The received container 匚
+does not settle the sacrificial comparison. Separate
+the drum 彭 from 𥛱, the cited cooking spelling 烹
+from other 亨 cuts, and the sign 丙 from voiced 病.
+
+**Next review batches.** Continue through 03-62–03-69, then the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

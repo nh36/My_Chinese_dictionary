@@ -2917,6 +2917,15 @@ series. The printed 床 position has no frozen proposal and
 refers to the same 士莊 reading as 牀 at 03-49. The frozen counts
 and original comparison are unchanged.
 
+### Chapter 3: 方, 匚, 彭, 烹 and 丙
+
+The book still has 9,658 parsed occurrences across 1,247 series.
+Exact additions make 方, 汸, 彷, 騯, 邡, 徬, 榜, 妨, 蒡,
+坊, 房, 防 and 邴 partial without removing archived readings.
+The frozen counts are 5,993 exact, 349 partial, 29 different
+and 106 literal no-reading keys, all adjudicated. The original
+comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

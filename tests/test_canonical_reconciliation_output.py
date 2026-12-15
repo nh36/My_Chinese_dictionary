@@ -648,6 +648,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{saṅ} ‘death or mourning, also written 𠸶’', mourning)
         self.assertIn(r'\textit{saṅH} ‘lose or perish, also written 𠸶’', mourning)
 
+    def test_fang_distinguishes_neighbour_glosses_and_peng_cited_spelling(self):
+        direction = self.entry('03-57')
+        for gloss in ('learn or imitate, referred back to 倣', 'bright'):
+            self.assertIn(rf'\textit{{piaṅX}} ‘{gloss}’', direction)
+        self.assertIn(r'\textit{paṅH} ‘a boatman experienced in handling water’', direction)
+        self.assertIn(r'\textit{piaṅH} ‘two boats joined side by side’', direction)
+        cooking = self.entry('03-60')
+        self.assertIn(r'\textit{phaeṅ} ‘cook or boil, a spelling cited under 亨’', cooking)
+        self.assertIn(r'\gsclink{03-17}', cooking)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
