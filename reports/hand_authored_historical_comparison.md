@@ -1379,3 +1379,14 @@ parsed same-series readings. 蓀, 遜 and 愻 match exactly;
 reading. Two local surfaces flag the addition and six differ
 only in display. The prior dispositions leave 389 unadjudicated
 no-reading flags.
+
+### 35-16 疌: retain both 寁 rhymes and classify the exact branches
+
+The book has 8,342 parsed occurrences across 1,007 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,843 exact, 154 partial, 13 different, and 467 without
+parsed same-series readings. 疌, 捷 and 睫 match exactly;
+寁 is partial because the rising 子感 cut joins the entering
+疾葉 cut. One local surface flags the addition and four
+differ only in display. The prior dispositions leave 385
+unadjudicated no-reading flags.

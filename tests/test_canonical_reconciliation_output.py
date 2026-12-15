@@ -1039,6 +1039,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{swən} ‘an aromatic herb', herb)
         self.assertNotIn('\n潠\n', body)
 
+    def test_jie_distinguishes_the_rising_zan_and_nests_the_sow_under_the_fan(self):
+        body = self.entry('35-16').split(r'\par ', 1)[0]
+        zan = body.split('\n寁\n', 1)[1].split('\n睫\n', 1)[0]
+        fan = body.split(r'\item {\Large{箑}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn(r'\textit{dziep} ‘quick', zan)
+        self.assertIn(r'\textit{tsəmX} ‘quick', zan)
+        self.assertIn('\n𧲌\n', fan)
+        self.assertIn(r'\textit{ṣaep} ‘a sow', fan)
+        self.assertNotIn('\n䀹\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
