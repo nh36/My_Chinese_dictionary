@@ -921,6 +921,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{jiṅH} ‘a chariot, read as 乘', domain)
         self.assertNotIn('\n乘\n', body)
 
+    def test_yin_keeps_the_three_meat_graph_glosses_apart(self):
+        body = self.entry('32-20').split(r'\par ', 1)[0]
+        meat = body.split('\n䏖\n', 1)[1].split('\n䀕\n', 1)[0]
+        self.assertIn(r'\textit{ḍinX} ‘a swollen welt', meat)
+        self.assertIn(r'\textit{yinX} ‘meat along the spine', meat)
+        self.assertIn(r'\textit{yinH} ‘a meat term, written 春肉', meat)
+        worm = body.split('\n蚓\n', 1)[1].split('\n紖\n', 1)[0]
+        self.assertIn(r'\textit{yinH} ‘earthworm, the additional cut cited', worm)
+        self.assertNotIn('\n螾\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

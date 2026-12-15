@@ -1251,3 +1251,14 @@ are 5,812 exact, 139 partial, 13 different, and 513 without
 parsed same-series readings. 田, 佃, 畋 and 甸 match exactly.
 All eight historical surfaces differ only in display. The placement
 and head-graph dispositions leave 431 unadjudicated flags.
+
+### 32-20 引: distinguish exact heads from cited alternate cuts
+
+The book has 8,240 parsed occurrences across 995 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,813 exact, 142 partial, 13 different, and 509 without
+parsed same-series readings. 紖 matches exactly; 引, 靷 and 蚓
+are partial because the canonical book adds a second reading
+without dropping the old one. Six historical surfaces flag
+these additions and two differ only in display. The prior
+dispositions leave 427 unadjudicated no-reading flags.
