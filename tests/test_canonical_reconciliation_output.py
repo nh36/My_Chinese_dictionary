@@ -1300,6 +1300,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n䆷\n', body)
         self.assertNotIn('\n洫\n', body)
 
+    def test_zhi_keeps_the_two_later_ti_readings_and_labels_inherited_aspiration(self):
+        body = self.entry('29-16')
+        anger = body.split('\n懥\n', 1)[1].split('\n嚏\n', 1)[0]
+        later = body.split('\n嚔\n', 1)[1].split('\n𢷟\n', 1)[0]
+        self.assertIn(r'\textit{ṭhiyH} ‘be angry, the inherited aspirated transcription’', anger)
+        self.assertIn(r'\textit{ḍiyH} ‘be angry or resentful’', anger)
+        self.assertIn(r'\textit{teyH} ‘sneeze, another spelling of 嚏’', later)
+        self.assertIn(r'\textit{ṭiyH} ‘be obstructed, a spelling of 疐’', later)
+        self.assertNotIn('\n啑\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

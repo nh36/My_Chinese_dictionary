@@ -1629,3 +1629,13 @@ parsed same-series readings. 血 and 恤 match exactly; 卹
 adds the rubbing reading. Two local surfaces differ in
 readings and four in display only. Prior dispositions leave
 309 unadjudicated no-reading flags.
+
+### 29-16 疐: distinguish the fruit stem, obstruction and sneezing
+
+The book has 8,569 parsed occurrences across 1,032 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,897 exact, 179 partial, 13 different, and 388 without
+parsed same-series readings. 疐 and 嚏 match exactly; 懥
+adds readings. Four local surfaces differ in readings and
+two in display only. Prior dispositions leave 306 unadjudicated
+no-reading flags.
