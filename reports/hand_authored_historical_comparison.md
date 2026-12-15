@@ -1495,3 +1495,13 @@ are 5,866 exact, 165 partial, 13 different, and 433 without
 parsed same-series readings. 善, 膳 and 繕 match exactly.
 Seven local surfaces differ only in display. The prior
 dispositions leave 351 unadjudicated no-reading flags.
+
+### 24-26 展: separate the turning and mill words and keep all three 蹍 cuts
+
+The book has 8,457 parsed occurrences across 1,018 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,867 exact, 167 partial, 13 different, and 430 without
+parsed same-series readings. 展 matches exactly; 輾 adds its
+mill reading and 蹍 adds separate rising and level cuts.
+Three local surfaces flag reading differences. The prior
+dispositions leave 348 unadjudicated no-reading flags.

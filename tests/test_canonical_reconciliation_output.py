@@ -1158,6 +1158,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n譱\n', body)
         self.assertNotIn('\n𢵈\n', body)
 
+    def test_zhan_keeps_the_mill_word_and_the_level_spelling_of_chan(self):
+        body = self.entry('24-26').split(r'\par ', 1)[0]
+        mill = body.split('\n輾\n', 1)[1].split('\n碾\n', 1)[0]
+        tread = body.split('\n蹍\n', 1)[1].split('\n㜊\n', 1)[0]
+        self.assertIn(r'\textit{ṭienX} ‘turn over', mill)
+        self.assertIn(r'\textit{ṇienH} ‘a water-powered mill’', mill)
+        self.assertIn(r'\textit{ṇienX} ‘trample', tread)
+        self.assertIn(r'\textit{ṭienX} ‘tread or trample’', tread)
+        self.assertIn(r'\textit{ḍien} ‘tread or follow a course', tread)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
