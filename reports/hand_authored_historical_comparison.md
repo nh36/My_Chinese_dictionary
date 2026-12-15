@@ -2343,3 +2343,12 @@ The exact rising cut replaces the frozen level reading of 鯀.
 The partial keys for 鰥 and 瘝 reflect the additional
 Guangyun and Jiyun witnesses, respectively.
 58 flags across 48 series remain unadjudicated.
+
+### Chapter 35: seven bounded reviews
+
+The book has 9,348 parsed occurrences across 1,205 series.
+The original comparison is unchanged. Frozen curation has 6,066
+exact, 231 partial, 25 different, and 155 no-reading keys.
+The additional witnessed readings of 涉, 苶 and 扱 account for
+the three new partial keys. 50 flags across 41 series remain
+unadjudicated.

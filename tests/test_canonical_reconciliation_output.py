@@ -129,6 +129,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\huge{壼}', palace)
         self.assertRegex(palace, r'\n𡈋\n[^\n]+\n\\textit\{khwənX\}')
 
+    def test_chapter_35_separates_crossing_blood_and_rubbing_readings(self):
+        crossing = self.entry('35-06').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{jiep} ‘cross on foot', crossing)
+        self.assertIn(r'\textit{tep} ‘of blood, flow;', crossing)
+        tiles = self.entry('35-07').split(r'\par ', 1)[0]
+        self.assertRegex(tiles, r'\n搨\n[^\n]+\n\\textit\{tap\} ‘strike[^\n]+\n\\textit\{thop\} ‘take a rubbing')
+        self.assertRegex(tiles, r'\n蹋\n[^\n]+\n\\textit\{dap\} ‘tread or trample')
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
