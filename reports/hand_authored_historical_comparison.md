@@ -3388,6 +3388,13 @@ not a second reading. Frozen curation totals are
 no-reading**. The original comparison and parsed totals
 are unchanged.
 
+### Chapter 7: 廌
+
+Restoring inactive 07-17 brings the book to **9,731 parsed
+occurrences across 1,255 series**. Both exact 廌 cuts are
+now rendered. There are no frozen curated keys for the
+slot; the original and frozen totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

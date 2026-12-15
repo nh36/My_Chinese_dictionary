@@ -1115,6 +1115,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ḍieX} ‘a creature without legs', animal)
         self.assertIn(r'\textit{ḍeaX} ‘the fabulous animal 解廌', animal)
 
+    def test_zhi_restores_the_independent_xiezhi_head(self):
+        animal = self.entry('07-17')
+        self.assertIn(r'\huge{廌}', animal)
+        self.assertIn(r'\textit{ḍieX} ‘the fabulous animal 解廌', animal)
+        self.assertIn(r'\textit{ḍeaX} ‘the fabulous animal 解廌', animal)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

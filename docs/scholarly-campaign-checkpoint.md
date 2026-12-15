@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 670 bounded series
+It covers 1,305 historical series identifiers, with 671 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3566,7 +3566,12 @@ as well as the boundary and embankment uses. Restore 騠.
 creature and stalking gloss from the 宅買 spelling
 under the fabulous animal 廌.
 
-**Next review batches.** Continue at 07-17. Clearing the frozen
+**廌 restored.** Both exact cuts gloss 解廌. In 宅買
+the spelling group includes 豸 and 𧳋; 池爾 has a
+separate 豸 head with its own gloss. The external deer
+comparison does not identify the fabulous animal.
+
+**Next review batches.** Continue at 07-18. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

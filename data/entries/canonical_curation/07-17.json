@@ -1,0 +1,104 @@
+{
+  "id": "07-17",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "07-17",
+    "rhyme_section": 7,
+    "series_number": 17,
+    "k_tokens": [],
+    "is_cross_reference_only": false,
+    "source_page_number": 150
+  },
+  "resolved_series_root": {
+    "character": "廌",
+    "root": "tre",
+    "base_root": "tre",
+    "display_root": "tre",
+    "status": "provisional",
+    "source": "Schuessler's printed 廌 form; provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "廌",
+      "transliteration_latex": "{\\large{tre}},",
+      "render_latex": "廌\n{\\large{tre}},\n\\textit{ḍieX};\n\\textit{ḍeaX};",
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "17965"
+        },
+        {
+          "source_row_number": "17964"
+        }
+      ],
+      "mc_resolution": {
+        "display_forms": [
+          "ḍieX",
+          "ḍeaX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      }
+    }
+  ],
+  "canonical_reading_glosses": [
+    {
+      "id": "07-17-廌-ḍieX",
+      "status": "approved",
+      "target": {
+        "character": "廌",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "17965"
+        }
+      },
+      "reading": "ḍieX",
+      "english": "the fabulous animal 解廌; also written 𧣭",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1220",
+        "url": "https://ytenx.org/kyonh/sieux/1220/"
+      },
+      "fanqie": "池爾切"
+    },
+    {
+      "id": "07-17-廌-ḍeaX",
+      "status": "approved",
+      "target": {
+        "character": "廌",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "17965"
+        }
+      },
+      "reading": "ḍeaX",
+      "english": "the fabulous animal 解廌",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1412",
+        "url": "https://ytenx.org/kyonh/sieux/1412/"
+      },
+      "fanqie": "宅買切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Restore the independent printed table. Both received cuts explicitly give 解廌, and the 宅買 branch gives 豸 and 𧳋 as spellings in the same group. In 池爾 the separate 豸 head has its own gloss. The received animal is not identified with an ordinary deer merely because Schuessler compares deer words. See \\gsclink{07-16} and \\gsclink{07-07}.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "07-17, p. 125"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1238b (comparison)"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1220, 1412"
+      }
+    ]
+  }
+}
