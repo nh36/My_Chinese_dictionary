@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 554 bounded series
+It covers 1,305 historical series identifiers, with 555 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3281,8 +3281,14 @@ placement and cross-reference. Keep both 洔 and three
 persimmon spellings to 26-28 rather than importing a
 second reading into market 市.
 
-**Next review batches.** Continue with 04-30 㠯/以 and
-04-31–04-34 已, 巳, 辭 and 頤, then the other unclosed
+**㠯/以 reviewed.** Distinguish the place name 盱眙 from
+the exact and textual staring cuts. Keep both 駘 and all
+three 治 heads. Exact rising 𨽿 refers to 迨. The
+夷在 cut of 佁 has a different rhyme category from
+羊己, notwithstanding the shared foolishness gloss.
+
+**Next review batches.** Continue with 04-31–04-34
+已, 巳, 辭 and 頤, then the other unclosed
 identifiers. Clearing the frozen no-reading queue is
 not campaign completion.
 

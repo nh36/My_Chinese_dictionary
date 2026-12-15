@@ -768,6 +768,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'see 止~\gsclink{04-26}', self.entry('04-29'))
         self.assertIn(r'柹 and 柿 at \gsclink{26-28}', self.entry('04-28'))
 
+    def test_yi_separates_the_added_exact_heads_from_textual_readings(self):
+        use = self.entry('04-30')
+        for reading, gloss in (
+            ('yi', 'in the place name 盱眙'),
+            ('ṭhiH', 'stare straight ahead'),
+            ('ḍiṅH', 'stare, a textual comparison'),
+            ('yiəyX', 'stupid or foolish, referred to by the 羊己 head'),
+            ('dəyX', 'reach or come to, as for preceding 迨'),
+            ('ḍiyH', 'govern or put in order'),
+            ('ḍiH', 'govern or put in order, with a reference to the level cut'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', use)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
