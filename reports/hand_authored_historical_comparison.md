@@ -1515,3 +1515,13 @@ parsed same-series readings. 廛 and 躔 match; 纏 adds the
 departing cut. Three local surfaces differ in readings and
 seven in display only. Prior dispositions leave 345
 unadjudicated no-reading flags.
+
+### 24-29 衍: preserve the narrow-rhyme cuts and separate the gruel witnesses
+
+The book has 8,473 parsed occurrences across 1,020 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,871 exact, 169 partial, 13 different, and 424 without
+parsed same-series readings. 衍 and 愆 match exactly; 餰 adds
+its Jiyun cut. Seven local surfaces differ in readings and
+three in display only. Prior dispositions leave 342
+unadjudicated no-reading flags.

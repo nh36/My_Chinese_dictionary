@@ -1177,6 +1177,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n鱣\n', body)
         self.assertNotIn('\n緾\n', body)
 
+    def test_yan_separates_the_narrow_rhyme_and_gruel_attestations(self):
+        body = self.entry('24-29').split(r'\par ', 1)[0]
+        narrow = body.split('\n𢯼\n', 1)[1].split(r'\begin{itemize}', 1)[0]
+        grain = body.split(r'\item {\Large{餰}}', 1)[1]
+        inherited, rotated = grain.split('\n𩜾\n', 1)
+        self.assertIn(r'\textit{yinX}', narrow)
+        self.assertIn(r'\textit{yinH}', narrow)
+        self.assertIn(r'\textit{khien} ‘gruel, the inherited transcription’', inherited)
+        self.assertIn(r'\textit{cien} ‘thick gruel', inherited)
+        self.assertIn(r'\textit{kjon} ‘gruel’', rotated)
+        self.assertNotIn(r'\textit{khien}', rotated)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
