@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 408 bounded series
+It covers 1,305 historical series identifiers, with 410 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3057,8 +3057,14 @@ the same cut in a different transcription. Keep the difficult
 齊 reading of 壻 and distinguish inherited 所 `hiəX` from its
 exact cut. 普 and 步 retain their inherited readings.
 
-**Next review batches.** Continue in Schuessler order
-with 01-66 夫, 01-67 父/甫 and 01-68 巴, then the
+**夫 and 巴 reviewed.** Distinguish the particle from
+the adult man and assistance from the palm-width measure.
+Keep the inherited rising 鈇 and aspirated 扶 distinct
+from exact cuts. Restore the departing line to 杷, with
+白駕 and 傍卦 separately displayed; retain level 耙.
+
+**Next review batches.** Continue with 01-67 父/甫,
+including the checked K. 771 branch, then 01-69–01-73 and the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

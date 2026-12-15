@@ -2072,8 +2072,8 @@
     {
       "gsc_id": "01-66",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-66}\n\\paragraph{\\textoversetlarge{01-66}{\\huge{夫}}}\t{\\large{p\\textoverset{b}{a}}},\n%夫\t%fu2\n\\textit{biu}\t%bju\t0101a\n%夫\t%fu1\n\\textit{piu};\t%pju\t0101a\n鈇\t%fu1\n{\\large{{\\textsuperscript{met·}}p\\textoverset{b}{a}}},\n\\textit{piu}\t%pju\t0101e\n%鈇\t%fu3\n\\textit{piuX};\t%pjuX\t0101e\n扶\t%fu2\n{\\large{{\\textsuperscript{man·}}p\\textoverset{b}{a}}},\n\\textit{biu},\t%bju\t0101f\n%扶\t%fu2\n\\textit{phu},\t%phu\t0101f\n%扶\t%fu2\n\\textit{piu};\t%pju\t0101f\n枎\t%fu2\n{\\large{{\\textsuperscript{arb·}}p\\textoverset{b}{a}}},\n\\textit{biu};\t%bju\t0101g\n芙\t%fu2\n{\\large{{\\textsuperscript{herb·}}p\\textoverset{b}{a}}},\n\\textit{biu}.\t%bju\t0101h",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-66}\n\\paragraph{\\textoversetlarge{01-66}{\\huge{夫}}}\t{\\large{p\\textoverset{b}{a}}},\n%夫\t%fu2\n\\textit{biu} ‘a particle’\t%bju\t0101a\n%夫\t%fu1\n\\textit{piu} ‘an adult man, in 丈夫; also a surname’;\t%pju\t0101a\n鈇\t%fu1\n{\\large{{\\textsuperscript{met·}}p\\textoverset{b}{a}}},\n\\textit{piu} ‘an axe or hatchet’\t%pju\t0101e\n%鈇\t%fu3\n\\textit{piuX};\t%pjuX\t0101e\n扶\t%fu2\n{\\large{{\\textsuperscript{man·}}p\\textoverset{b}{a}}},\n\\textit{biu} ‘support or assist; also place names and a surname’,\t%bju\t0101f\n%扶\t%fu2\n\\textit{phu},\t%phu\t0101f\n%扶\t%fu2\n\\textit{piu} ‘the breadth of the hand, in 扶寸’;\t%pju\t0101f\n枎\t%fu2\n{\\large{{\\textsuperscript{arb·}}p\\textoverset{b}{a}}},\n\\textit{biu} ‘spread luxuriantly, in 枎疏’;\t%bju\t0101g\n芙\t%fu2\n{\\large{{\\textsuperscript{herb·}}p\\textoverset{b}{a}}},\n\\textit{biu} ‘the lotus, in 芙蓉’.\t%bju\t0101h\n\n% Proposed additions from imported sources for 01-66\n\\par The two exact 夫 cuts distinguish the particle at 防無 from the adult man at 甫無. Karlgren distinguishes the deictic and sentence-particle uses in early texts and reads the early graph as a man with a mark above the head; the interpretation of the mark is not certain. 鈇 at 甫無 names the axe. The inherited rising reading is also given by Mand2MC, Karlgren and Baxter–Sagart for the axe, but is not a second exact Guangyun cut. For 扶, exact 防無 is assistance and exact 甫無 is the palm-width measure. Karlgren separately gives the inherited voiceless aspirated form for the crawling comparison. The Jiyun's rounded 模 witness 蓬逋 is voiced and does not establish that aspirated pronunciation. Keep 枎 in the spreading-tree expression and 芙 in 芙蓉, rather than borrowing a gloss from 扶.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-66:1",
@@ -2087,7 +2087,16 @@
               "夫"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-66-夫-attested-readings-biu",
+            "01-66-夫-attested-readings-piu",
+            "01-66-鈇-attested-readings-piu",
+            "01-66-扶-attested-readings-biu",
+            "01-66-扶-attested-readings-piu",
+            "01-66-枎-attested-readings-biu",
+            "01-66-芙-attested-readings-biu"
+          ]
         }
       ]
     },
@@ -2118,8 +2127,8 @@
     {
       "gsc_id": "01-68",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-68}\n\\paragraph{\\textoversetlarge{01-68}{\\huge{巴}}}\n{\\large{pr\\textoverset{a}{a}}},\n%巴\t%ba1\n\\textit{pae};\t%pae\t0039a\n把\t%ba3\n{\\large{{\\textsuperscript{man·}}pr\\textoverset{a}{a}}},\n\\textit{paeX};\t%paeX\t0039b\n芭\t%ba1\n{\\large{\\textsuperscript{bamb:}pr\\textoverset{a}{a}}},\n\\textit{pae};\t%pae\t0039c\n豝\t%ba1\n{\\large{{\\textsuperscript{porc·}}pr\\textoverset{a}{a}}},\n\\textit{pae};\t%pae\t0039d\n杷\t%pa2\n{\\large{{\\textsuperscript{arb·}}pr\\textoverset{a}{a}}},\n\\textit{bae};\t%bae\t0039e\n耙\t%pa2\n{\\large{{\\textsuperscript{aratr·}}pr\\textoverset{a}{a}}},\n\\textit{bae},\t%bae\t0039e\n%杷\t%ba4\n\\textit{baeH}.\t%baeH\t0039e\n%耙\t%ba4\n%\\textit{baeH};\t%baeH\t0039e",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-68}\n\\paragraph{\\textoversetlarge{01-68}{\\huge{巴}}}\n{\\large{pr\\textoverset{a}{a}}},\n%巴\t%ba1\n\\textit{pae} ‘Ba, in 巴蜀; also a creature name and surname’;\t%pae\t0039a\n把\t%ba3\n{\\large{{\\textsuperscript{man·}}pr\\textoverset{a}{a}}},\n\\textit{paeX} ‘grasp or hold’;\t%paeX\t0039b\n芭\t%ba1\n{\\large{\\textsuperscript{bamb:}pr\\textoverset{a}{a}}},\n\\textit{pae} ‘the banana or plantain, in 芭蕉’;\t%pae\t0039c\n豝\t%ba1\n{\\large{{\\textsuperscript{porc·}}pr\\textoverset{a}{a}}},\n\\textit{pae} ‘a pig; in earlier texts, a sow’;\t%pae\t0039d\n杷\t%pa2\n{\\large{{\\textsuperscript{arb·}}pr\\textoverset{a}{a}}},\n\\textit{bae} ‘the loquat, in 枇杷; also a rake for wheat’;\t%bae\t0039e\n耙\t%pa2\n{\\large{{\\textsuperscript{aratr·}}pr\\textoverset{a}{a}}},\n\\textit{bae},\t%bae\t0039e\n杷\t%ba4\n\\textit{baeH} ‘an implement for working fields’.\t%baeH\t0039e\n\\textit{beaH} ‘an implement for working fields’;\n%耙\t%ba4\n%\\textit{baeH};\t%baeH\t0039e\n\n% Proposed additions from imported sources for 01-68\n\\par Exact 伯加 gives the Ba name in 巴蜀 and the creature and surname senses. The received Shuowen describes a snake; Karlgren and Baxter–Sagart cite that word and the place name separately. Exact 博下 is grasping. Exact 芭 is the plant in 芭蕉, not necessarily Karlgren's earlier aromatic herb. 豝 names a pig and has the more specific sow sense in the earlier textual tradition. Level 蒲巴 杷 has the loquat and the wheat-gathering tool, while exact 白駕 and 傍卦 have an agricultural implement. The latter is in 佳, not 麻. The original marks the displayed departing line as 杷 even though it follows 耙. Restore its graph attribution and leave the commented departing 耙 line unpromoted. The Baxter–Sagart level rake word 耙 remains independent; later 耙 sources recognize two pronunciations but do not make it an exact Guangyun head.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-68:1",
@@ -2133,7 +2142,15 @@
               "巴"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-68-巴-attested-readings-pae",
+            "01-68-把-attested-readings-paeX",
+            "01-68-芭-attested-readings-pae",
+            "01-68-豝-attested-readings-pae",
+            "01-68-杷-attested-readings-bae",
+            "01-68-杷-attested-readings-baeH"
+          ]
         }
       ]
     },

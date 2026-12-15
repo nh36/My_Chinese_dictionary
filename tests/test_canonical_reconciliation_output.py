@@ -378,6 +378,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṣiəX} ‘a place; the sound of cutting wood', place)
         self.assertIn('not an independently cut Song reading', place)
 
+    def test_ba_assigns_the_departing_readings_to_the_written_mu_graph(self):
+        rake, departing = self.entry('01-68').split('\n耙', 1)[1].split('\n杷', 1)
+        self.assertIn(r'\textit{bae}', rake)
+        self.assertNotIn(r'\textit{baeH}', rake)
+        for form in ('baeH', 'beaH'):
+            self.assertIn(rf'\textit{{{form}}} ‘an implement for working fields’', departing)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

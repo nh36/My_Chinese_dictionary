@@ -2742,3 +2742,13 @@ The frozen 梳 key differs because `srjo` is now NWH
 existing Shengfu anchor at row 12377. Frozen counts are
 6,096 exact, 246 partial, 29 different and 106 literal
 no-reading keys, all adjudicated.
+
+### Chapter 1: 夫 and 巴
+
+The book has 9,639 parsed occurrences across 1,246 series.
+The original comparison now has 399 identical displays,
+386 display-only differences and 127 reading-set differences.
+The new flag is 耙: the inherited departing line belongs
+to 杷 and no longer parses under the level rake graph.
+The distinct 傍卦 cut is added under 杷. Frozen counts and
+no-reading dispositions are unchanged.
