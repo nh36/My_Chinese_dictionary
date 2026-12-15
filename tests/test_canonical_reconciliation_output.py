@@ -1049,6 +1049,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṣaep} ‘a sow', fan)
         self.assertNotIn('\n䀹\n', body)
 
+    def test_fa_keeps_the_three_fan_readings_and_both_coffin_cuts(self):
+        body = self.entry('35-20').split(r'\par ', 1)[0]
+        water = body.split('\n泛\n', 1)[1].split('\n窆\n', 1)[0]
+        burial = body.split('\n窆\n', 1)[1].split('\n貶\n', 1)[0]
+        self.assertIn(r'\textit{phiəmH} ‘overflow', water)
+        self.assertIn(r'\textit{biəp} ‘the sound of water', water)
+        self.assertIn(r'\textit{piəwṅX} ‘overturn, a cited spelling', water)
+        self.assertIn(r'\textit{piemH} ‘lower the coffin', burial)
+        self.assertIn(r'\textit{pəṅH} ‘lower the coffin', burial)
+        self.assertIn('\n𪀐\n', body)
+        self.assertNotIn('\n𩾳\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

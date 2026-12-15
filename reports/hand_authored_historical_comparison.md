@@ -1390,3 +1390,14 @@ parsed same-series readings. 疌, 捷 and 睫 match exactly;
 疾葉 cut. One local surface flags the addition and four
 differ only in display. The prior dispositions leave 385
 unadjudicated no-reading flags.
+
+### 35-20 乏: separate the exact water reading and cited overturn spelling
+
+The book has 8,358 parsed occurrences across 1,008 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,846 exact, 155 partial, 13 different, and 463 without
+parsed same-series readings. 乏, 窆 and 貶 match exactly;
+泛 retains the departing reading and adds the entering cut
+and the cited rising reading. Two local surfaces flag additions
+and two differ only in display. The prior dispositions leave
+381 unadjudicated no-reading flags.

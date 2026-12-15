@@ -973,6 +973,7 @@
     "35-13",
     "35-15",
     "35-16",
+    "35-20",
     "35-21",
     "36-01",
     "36-02",
@@ -1982,6 +1983,7 @@
     "35-13",
     "35-15",
     "35-16",
+    "35-20",
     "35-21",
     "36-01",
     "36-02",
@@ -2991,7 +2993,8 @@
     "35-13": 182,
     "35-15": 183,
     "35-16": 183,
-    "35-21": 184,
+    "35-20": 184,
+    "35-21": 185,
     "36-01": 187,
     "36-02": 187,
     "36-05": 187,
@@ -4879,12 +4882,14 @@
     {
       "page_number": 184,
       "entry_ids_left_then_right": [
-        "35-21"
+        "35-20"
       ]
     },
     {
       "page_number": 185,
-      "entry_ids_left_then_right": []
+      "entry_ids_left_then_right": [
+        "35-21"
+      ]
     },
     {
       "page_number": 186,
@@ -5030,5 +5035,5 @@
   ],
   "pdf_only_ids_not_in_tex": [],
   "order_mismatch_samples": [],
-  "expected_visible_subsequence_length": 1007
+  "expected_visible_subsequence_length": 1008
 }
