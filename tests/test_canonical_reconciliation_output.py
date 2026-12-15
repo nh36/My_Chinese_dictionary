@@ -1373,6 +1373,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{phyieyH} ‘the sound of rushing water', nose)
         self.assertNotIn('\n䫁\n', nose)
 
+    def test_yi_keeps_both_boar_cuts_and_separates_the_two_spice_branches(self):
+        body = self.entry('30-09')
+        head = body.split('\n𧱏\n', 1)[0]
+        resolve, dull = body.split(r'\item {\Large{毅}}', 1)[1].split(r'\item {\Large{顡}}', 1)
+        self.assertIn(r'\textit{ṅiɨyH} ‘a pig bristling in anger’', head)
+        self.assertIn(r'\textit{ṅiH} ‘a pig bristling in anger’', head)
+        self.assertIn('\n藙\n', resolve)
+        self.assertIn('\n𧅙\n', dull)
+        self.assertNotIn(r'\textit{ṅiH}', resolve)
+        self.assertIn('怪-rhyme entry', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
