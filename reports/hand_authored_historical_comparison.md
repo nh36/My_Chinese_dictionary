@@ -3018,6 +3018,17 @@ archived readings. The frozen counts are 5,959 exact, 383 partial,
 29 different and 106 literal no-reading keys, all adjudicated.
 The original comparison is unchanged.
 
+### Chapter 4: 里, 𠭰 and 李
+
+Restoring printed 荲, 𠩺 and 漦 brings the book to 9,662
+parsed occurrences across 1,247 series. Exact additions make
+氂, 犛 and 斄 partial. 薶 becomes a literal reading-set
+difference: the exact 莫皆 reference to 埋 verifies `meay`,
+the Hill equivalent of the archived Baxter spelling `meaj`.
+The frozen counts are 5,955 exact, 386 partial, 30 different and
+106 literal no-reading keys, all adjudicated. The original
+comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

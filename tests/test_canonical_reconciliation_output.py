@@ -795,6 +795,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{yi} ‘cease or finish, glossed by 已’', ended)
         self.assertIn(r'\textit{yiH} ‘an exclamation, in 异哉; also withdraw or raise’', ended)
 
+    def test_li_restores_the_printed_checked_graph_and_separate_cracking_head(self):
+        village = self.entry('04-35')
+        plant = village.split('\n荲\n', 1)[1].split(r'\begin{itemize}', 1)[0]
+        for reading in ('ṭhik', 'hiuwk', 'ṭhiuwk'):
+            self.assertIn(rf'\textit{{{reading}}}', plant)
+        burial = village.split('\n薶', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn(r'\textit{meay} ‘bury or conceal, as for preceding 埋’', burial)
+        self.assertNotIn(r'\textit{meaj}', burial)
+        pull = self.entry('04-36')
+        split = pull.split('\n𠩺\n', 1)[1].split('\n漦\n', 1)[0]
+        self.assertIn(r'\textit{xi} ‘crack or split’', split)
+        self.assertIn(r'\textit{li} ‘draw or pull’', pull)
+        self.assertIn(r'\textit{ẓi} ‘saliva or froth; also flow downstream’', pull)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

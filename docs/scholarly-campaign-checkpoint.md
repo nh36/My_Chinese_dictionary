@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 559 bounded series
+It covers 1,305 historical series identifiers, with 562 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3295,10 +3295,18 @@ Retain both 姬 and 茝 cuts; the 昌紿 rhyme is 廢, not
 the inherited `chiX` comparison. The initials of 姬
 and 熙 remain an open problem for the chin series.
 
-**Next review batches.** Continue with 04-35–04-40
-(里, 𠭰, 李, 乃, 迺 and 耳), then the other unclosed
-identifiers. Clearing the frozen no-reading queue is
-not campaign completion.
+**里, 𠭰 and 李 reviewed.** Restore 荲 with its three
+checked heads; its Old Chinese relationship to 里 is
+open. 薶 refers to 埋 at 莫皆; its archived `meaj`
+is Baxter notation, not a second reading. Restore
+𠩺 and 漦: cracking at 許其 is distinct from 𠭰
+pulling, and 俟甾 saliva differs from the printed
+lateral comparison. Distinguish the hair, measure,
+ox and Fufeng place heads. Keep 李 independent.
+
+**Next review batches.** Continue with 04-38–04-40
+(乃, 迺 and 耳), then 04-41 onward. Clearing the
+frozen no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27
