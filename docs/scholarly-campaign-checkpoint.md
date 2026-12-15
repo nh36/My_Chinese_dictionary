@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 708 bounded series
+It covers 1,305 historical series identifiers, with 710 bounded series
 reviews complete. Of the 1,305 identifiers, 1,261 are in the canonical
 document plan and 44 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3686,7 +3686,13 @@ for. Keep it distinct from following 覛, which refers back to 覓
 and adds the Shuowen looking gloss. The printed dialect comparisons
 do not add another exact cut for 覓.
 
-**Next review batches.** Continue at 08-21. Clearing the frozen
+**鼏 and 簚 reviewed.** The exact 鼏 denotes a cauldron lid.
+Keep the independent 簚 table as a printed cover comparison,
+not an exact Guangyun head. The received 幎 cites 幂, but
+this does not make all the cover spellings interchangeable.
+The proposed contribution of 蔑 to the sound remains open.
+
+**Next review batches.** Continue at 08-23. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

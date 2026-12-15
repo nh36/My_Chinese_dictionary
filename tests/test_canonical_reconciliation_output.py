@@ -1173,6 +1173,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{mek} ‘seek or look for’', seeking)
         self.assertNotIn(r'\textit{meak}', seeking)
 
+    def test_chapter_eight_distinguishes_the_lid_from_the_cover_comparison(self):
+        self.assertIn(r'\textit{mek} ‘a lid for a cauldron’', self.entry('08-21'))
+        cover = self.entry('08-22')
+        self.assertIn(r'\textit{mek} ‘a cover, in the printed comparison’', cover)
+        self.assertIn('does not supply an exact Guangyun head', cover)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

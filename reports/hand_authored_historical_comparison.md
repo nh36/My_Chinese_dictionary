@@ -3557,6 +3557,12 @@ Restoring exact 覓 separately from 覛 brings the book to 9,742
 parsed occurrences across 1,260 series. Neither the original
 comparison nor the frozen proposal counts change.
 
+### Chapter 8: 鼏 and 簚
+
+The exact cauldron lid 鼏 is distinct from the printed 簚
+comparison. The book remains at 9,742 parsed occurrences across
+1,260 series; the original and frozen comparisons are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
