@@ -2108,3 +2108,12 @@ archived labial readings. Exact 朏 has `phiɨyX` and `phəyX`;
 its archived key preserves only a Baxter-style representation
 of the former. All three local surfaces differ in reading.
 Prior dispositions leave 185 unadjudicated no-reading flags.
+
+### 31-04 㕟/蒯: preserve the two readings of bamboo 䈛
+
+The book has 8,946 parsed occurrences across 1,082 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,986 exact, 205 partial, 20 different, and 266 without
+parsed same-series readings. Both frozen proposals match.
+The three local differences are display-only.
+Prior dispositions leave 183 unadjudicated no-reading flags.

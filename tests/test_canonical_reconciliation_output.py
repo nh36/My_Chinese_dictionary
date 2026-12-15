@@ -1856,6 +1856,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n𦜇\n', body)
         self.assertIn('𦜇 cited as a popular form', commentary)
 
+    def test_kuai_distinguishes_the_grass_sigh_and_bamboo_cuts(self):
+        body, commentary = self.entry('31-04').split(r'\par ', 1)
+        sigh, rest = body.split('\n蒯\n', 1)
+        grass, bamboo = rest.split('\n䈛\n', 1)
+        self.assertIn(r'\textit{khweayH} ‘sigh', sigh)
+        self.assertIn(r'\textit{khweayH} ‘a kind of thatching grass', grass)
+        self.assertNotIn(r'\textit{kwaeyH}', grass)
+        self.assertIn(r'\textit{khweayH} ‘a bamboo used for arrows', bamboo)
+        self.assertIn(r'\textit{kwaeyH} ‘a kind of bamboo', bamboo)
+        self.assertIn('annotated with 邁', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
