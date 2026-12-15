@@ -3103,6 +3103,13 @@ are 5,926 exact, 414 partial, 31 different and 106 literal
 no-reading keys, all adjudicated. The original comparison
 is unchanged.
 
+### Chapter 4: 負, 婦, 某 and 畝
+
+The distinct glosses under 房久 do not add readings. The
+indefinite and plum comparisons remain separate, as do the
+independent field measure and its graphic comparison.
+Parsed, frozen and original counts are unchanged from 不.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

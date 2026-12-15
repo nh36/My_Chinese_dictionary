@@ -905,6 +905,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{bu} ‘in the Buddhist transcription 菩提’', bu)
         self.assertIn(r'\textit{bək} ‘a plant, with a reference to the bu reading’', bu)
 
+    def test_shared_fangjiu_cut_keeps_distinct_burden_and_wife_glosses(self):
+        fu = self.entry('04-62')
+        for gloss in (
+            'carry or bear a load; also fail to repay a debt or requite a kindness',
+            'the plant named 王萯',
+        ):
+            self.assertIn(rf'\textit{{biuwX}} ‘{gloss}’', fu)
+        self.assertIn(r'\textit{biuwX} ‘a wife;', self.entry('04-63'))
+        self.assertIn(r'\textit{muwX} ‘a unit of field area;', self.entry('04-66'))
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

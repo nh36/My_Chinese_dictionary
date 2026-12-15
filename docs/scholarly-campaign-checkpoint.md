@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 586 bounded series
+It covers 1,305 historical series identifiers, with 590 bounded series
 reviews complete. Of the 1,305 identifiers, 1,253 are in the canonical
 document plan and 52 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3373,7 +3373,15 @@ Restore 邳, 陪, 菩 and 胚 while identifying the
 received embryo spelling as 肧. The older bird
 explanation does not settle the negation's origin.
 
-**Next review batches.** Continue with 04-62 onward. Clearing the frozen
+**負, 婦, 某 and 畝 reviewed.** Distinguish the
+shared 房久 cut from the different glosses of carrying,
+ritual conformity, the plant name and wife. Separate
+the plum comparison from indefinite 某 and distinguish
+媒 matchmaking from 謀 and 慕. Retain the independent
+land-measure table and its 畮 cross-reference.
+
+**Next review batches.** Complete the hand-preserving
+04-64 毋/母 review and proceed to 05-01. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
