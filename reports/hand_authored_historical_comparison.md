@@ -1873,3 +1873,12 @@ parsed same-series readings. 嘕 matches; 焉 partially matches,
 with comparative `hien` kept outside its exact inventory.
 Three local surfaces differ in readings and three in display only.
 Prior dispositions leave 233 unadjudicated no-reading flags.
+
+### 24-18 憲: distinguish the river and running graphs and rising cuts
+
+The book has 8,825 parsed occurrences across 1,058 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,947 exact, 201 partial, 16 different, and 313 without
+parsed same-series readings. 瀗 matches; 憲 expands.
+Two local surfaces differ in readings and one in display only.
+Prior dispositions leave 231 unadjudicated no-reading flags.

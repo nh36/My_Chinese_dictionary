@@ -1574,6 +1574,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{yien} ‘a river said to rise in Xihe', rivers)
         self.assertIn(r'\textit{qiənH} ‘a river in Yicheng', rivers)
 
+    def test_xian_keeps_the_two_later_rising_cuts_with_the_running_graph(self):
+        body = self.entry('24-18')
+        head = body.split('\n𢞩\n', 1)[0]
+        river, running = body.split('\n瀗\n', 1)[1].split('\n𧾨\n', 1)
+        self.assertIn(r'\textit{hiənH} ‘a law or rule', head)
+        self.assertIn(r'\textit{henX} ‘flourishing or conspicuous', head)
+        self.assertIn(r'\textit{hiənH} ‘a river name', river)
+        for reading in ('hiənH', 'hiənX', 'ṅiwənX'):
+            self.assertIn(rf'\textit{{{reading}}} ‘show the motion', running)
+        self.assertNotIn('\n獻\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
