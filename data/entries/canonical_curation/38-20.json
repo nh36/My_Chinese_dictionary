@@ -1,0 +1,180 @@
+{
+  "id": "38-20",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "38-20",
+    "rhyme_section": 38,
+    "series_number": 20,
+    "k_tokens": [
+      "669"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 390
+  },
+  "resolved_series_root": {
+    "character": "品",
+    "root": "pum",
+    "display_root": "pum",
+    "source": "Retained from the historical proposal for 38-20",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "品",
+      "transliteration_latex": "{\\large{pum}},",
+      "render_latex": "品\n{\\large{pum}},\n\\textit{phimX};",
+      "mc_resolution": {
+        "display_forms": [
+          "phimX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "phimX",
+          "english": "a rank or grade; a class, kind or standard; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1999",
+              "url": "https://ytenx.org/kyonh/sieux/1999/"
+            }
+          ],
+          "fanqie": "丕飲切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "臨",
+      "transliteration_latex": "{\\large{pum}},",
+      "render_latex": "臨\n{\\large{pum}},\n\\textit{lim};\n\\textit{limH};",
+      "mc_resolution": {
+        "display_forms": [
+          "lim",
+          "limH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lim",
+          "english": "approach, oversee or preside over; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1047",
+              "url": "https://ytenx.org/kyonh/sieux/1047/"
+            }
+          ],
+          "fanqie": "力尋切"
+        },
+        {
+          "status": "approved",
+          "reading": "limH",
+          "english": "wail in mourning; face to one side",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3100",
+              "url": "https://ytenx.org/kyonh/sieux/3100/"
+            }
+          ],
+          "fanqie": "良鴆切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "瀶",
+      "transliteration_latex": "{\\large{\\textsuperscript{aq·}pum}},",
+      "render_latex": "瀶\n{\\large{\\textsuperscript{aq·}pum}},\n\\textit{lim};",
+      "mc_resolution": {
+        "display_forms": [
+          "lim"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lim",
+          "english": "water emerging; in the cited alternative glosses, a valley or cold",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1047",
+              "url": "https://ytenx.org/kyonh/sieux/1047/"
+            }
+          ],
+          "fanqie": "力尋切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "臨"
+      }
+    },
+    {
+      "character": "𠐼",
+      "transliteration_latex": "{\\large{\\textsuperscript{hom·}pum}},",
+      "render_latex": "𠐼\n{\\large{\\textsuperscript{hom·}pum}},\n\\textit{limH};",
+      "mc_resolution": {
+        "display_forms": [
+          "limH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "limH",
+          "english": "incline the head forward, in 𠐼侺",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3100",
+              "url": "https://ytenx.org/kyonh/sieux/3100/"
+            }
+          ],
+          "fanqie": "良鴆切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "hierarchy_assignment": {
+        "status": "assigned-to-candidate-node",
+        "parent_character": "臨"
+      }
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 品 small rhyme is a singleton. The exact level and departing heads of 臨 correspond to the printed oversight and mourning distinctions, with independently headed 瀶 and 𠐼. Received 臨 has the whole 品 shape, which the Shuowen calls phonetic. Lin Yiguang instead takes the early form as someone looking down at several objects. Keep the printed grouping without making the shape prove a common early root. Preserve 林 (\\gsclink{38-18}) and its derivatives as graphic neighbors, not derivatives of 臨. Similarly, received 碞 (\\gsclink{38-10}) and 偘 (\\gsclink{24-03}) have different exact cuts and remain in their own series.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "38-20 (K. 669), p. 365"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 669"
+      },
+      {
+        "work": "說文解字",
+        "citation": "品部 品; 臥部 臨"
+      },
+      {
+        "work": "林義光",
+        "citation": "文源, 臨"
+      }
+    ]
+  }
+}

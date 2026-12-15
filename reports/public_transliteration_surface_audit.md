@@ -8,23 +8,23 @@
 
 ## After commit `060d8c43`
 
-- Generated at (UTC): `2026-12-15T09:25:35.745815+00:00`
-- Source commit at audit time: `7b368f6eb`
+- Generated at (UTC): `2026-12-15T09:29:08.317301+00:00`
+- Source commit at audit time: `bde35fd7f`
 - Canonical book TeX: `build/book.tex`
-- Canonical book TeX line count: `39368`
-- Canonical book TeX SHA-256: `7c99efd436b5488b995d2e133130a61c136582fa543c4a7d9db54beebad7bc86`
+- Canonical book TeX line count: `39493`
+- Canonical book TeX SHA-256: `b7c7cc062803271fb9fd357f14a365888270b6bb6a7a61d93c93a44e3b331e03`
 
 | Context category | Count | Raw `ŋ` count | Subscript count |
 | --- | ---: | ---: | ---: |
-| headword root | 1180 | 0 | 621 |
+| headword root | 1187 | 0 | 627 |
 | subentry-headword root | 387 | 0 | 312 |
-| ordinary member transliteration | 7995 | 0 | 364 |
-| MC display | 12130 | 0 | 0 |
+| ordinary member transliteration | 8016 | 0 | 365 |
+| MC display | 12162 | 0 | 0 |
 | source quotation / note | 28 | 0 | 7 |
 | diagnostic/source field | 12797 | 0 | 6 |
 
 - Remaining raw engma in public roots/transliterations (headword/subentry/member): `0`
-- Remaining ordinary-member numeric subscripts: `359`
+- Remaining ordinary-member numeric subscripts: `360`
 - Public-root surfaces containing reconstruction marker `*`: `14`
 
 ### Canonical-book surface checks (`build/book.tex`)
@@ -66,7 +66,7 @@
 | `01-18` | 1399 | `{\large{ra₃\textsuperscript{·fac}}},` |
 | `01-18` | 1402 | `{\large{\textsuperscript{lax·}ra₃}},` |
 | `01-18` | 1405 | `{\large{\textsuperscript{carn·}ra₃}},` |
-| — | — | … 339 more rows omitted |
+| — | — | … 340 more rows omitted |
 
 ### Public root lines containing source reconstruction marker `*`
 

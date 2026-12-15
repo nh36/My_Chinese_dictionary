@@ -2395,3 +2395,12 @@ Seven formerly unmatched keys now have a reading in the same
 series: five match, 碞 expands to two cuts, and the frozen level
 儑 is replaced by three attested cuts. 22 flags across 20 series
 remain unadjudicated.
+
+### Chapter 38: final seven frozen-flag series
+
+The book has 9,486 parsed occurrences across 1,233 series.
+The original comparison is unchanged. Frozen curation has 6,096
+exact, 237 partial, 26 different, and 118 no-reading keys.
+Nine previously unmatched keys now match. The book keeps both
+臨 cuts and both tones of 三. 13 flags across 13 series remain
+unadjudicated; none is in chapter 38.

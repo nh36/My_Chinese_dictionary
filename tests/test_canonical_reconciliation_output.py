@@ -171,6 +171,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(body, r"\n燖\n[^\n]+\n\\textit\{ziem\} [^\n]+heat meat")
         self.assertRegex(body, r"\n撏\n[^\n]+\n\\textit\{zim\} [^\n]+\n\\textit\{dzəm\} [^\n]+\n\\textit\{jiem\}")
 
+    def test_chapter_38_keeps_both_lin_readings_with_nested_derivatives(self):
+        body = self.entry('38-20').split(r'\par ', 1)[0]
+        branch = body.split(r'\item {\Large{臨}}', 1)[1]
+        branch, rest = branch.split(r'\end{itemize}', 1)
+        self.assertRegex(branch, r'\n\\textit\{lim\} [^\n]+\n\\textit\{limH\} [^\n]+mourning')
+        self.assertRegex(branch, r'\n瀶\n[^\n]+\n\\textit\{lim\} [^\n]+water emerging')
+        self.assertRegex(branch, r'\n𠐼\n[^\n]+\n\\textit\{limH\} [^\n]+incline')
+        self.assertFalse(rest.strip())
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
