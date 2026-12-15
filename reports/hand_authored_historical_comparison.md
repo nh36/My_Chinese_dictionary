@@ -3543,6 +3543,14 @@ the exact complexion gloss remains under 皙 rather than 晳.
 The book still has 9,741 parsed occurrences across 1,259 series;
 the original and frozen comparisons are unchanged.
 
+### Chapter 8: 辟
+
+Exact additions under 辟, 躄, 僻 and 薜 make `08-19.json[0]`,
+`[3]`, `[4]` and `[16]` partial matches without displacing
+their archived forms. The frozen counts are 5,825 exact,
+510 partial, 36 different and 106 adjudicated literal no-reading
+keys. The parsed and original counts are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

@@ -1158,6 +1158,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{sek} ‘fair in complexion’', complexion)
         self.assertIn(r'\textit{sek} ‘wash or rinse rice’', rinsing)
 
+    def test_bi_distinguishes_the_lameness_and_deviance_cuts(self):
+        _, body = self.entry('08-19').split('\n躄', 1)
+        lame, deviant = body.split('\n僻', 1)
+        deviant = deviant.split('\n擗', 1)[0]
+        self.assertIn(r'\textit{pyiek} ‘lame or unable to walk’', lame)
+        self.assertIn(r'\textit{byiek} ‘fall down’', lame)
+        self.assertIn(r'\textit{phyiek} ‘mistaken or deviant’', deviant)
+        self.assertIn(r'\textit{phek} ‘deviant or eccentric’', deviant)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

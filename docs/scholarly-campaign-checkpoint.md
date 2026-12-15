@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 706 bounded series
+It covers 1,305 historical series identifiers, with 707 bounded series
 reviews complete. Of the 1,305 identifiers, 1,260 are in the canonical
 document plan and 45 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3676,7 +3676,12 @@ received glosses for 瘠 and 膌. The shared cut of 析, 皙 and
 淅 does not merge splitting, complexion and washing rice.
 The retained 晳 is not a second exact complexion head.
 
-**Next review batches.** Continue at 08-19. Clearing the frozen
+**辟 reviewed.** Distinguish the ruler and law cuts, keep the
+two exact 躄 cuts alongside the inherited 躃 spelling, and
+separate the checked and departing plant readings under 薜.
+The carriage-rail cover 幦 is not the sacrificial vessel lid.
+
+**Next review batches.** Continue at 08-20. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
