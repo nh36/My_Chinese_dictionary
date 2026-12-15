@@ -1093,3 +1093,13 @@ parsed same-series readings. 彥, 諺 and 顏 match exactly;
 喭 expands. Three historical surfaces differ only in display
 and one expands. The placement and head-graph dispositions
 leave 495 unadjudicated flags.
+
+### 24-43 孱: separate the place-name reading and the exact 孨 spelling
+
+The book has 8,080 parsed occurrences across 979 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,764 exact, 127 partial, 13 different, and 573 without
+parsed same-series readings. 轏 matches exactly; 孱, 潺 and
+僝 expand. Two historical surfaces differ only in display and
+six expand. The placement and head-graph dispositions leave
+491 unadjudicated flags.

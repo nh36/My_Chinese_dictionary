@@ -770,6 +770,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𩠪\n', face)
         self.assertNotIn('\n甗\n', body)
 
+    def test_chan_keeps_the_place_reading_and_exact_sun_spelling(self):
+        body = self.entry('24-43').split(r'\par ', 1)[0]
+        head = body.split('\n潺\n', 1)[0]
+        self.assertIn(r'\textit{dẓaenX} ‘in 孱陵', head)
+        completion = body.split('\n𠊩\n', 1)[1]
+        self.assertIn(r'\textit{dẓaenX} ‘make manifest or prepare’', completion)
+        self.assertIn(r'\textit{dẓiwenH} ‘prepare, the Shuowen spelling with 孨’', completion)
+        self.assertNotIn('\n輚\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 982 are in the
-canonical document plan and 323 remain outside it.
-Of the inactive identifiers, 269 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 983 are in the
+canonical document plan and 322 remain outside it.
+Of the inactive identifiers, 268 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 577 same-series no-reading flags, 537 are in unclosed
+Of 573 same-series no-reading flags, 533 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 496 unclosed-series no-reading flags outside these
+That leaves 492 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 495 flags are in inactive
+the sell word 賣 `meaH`. The other 491 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1549,7 +1549,24 @@ Keep exact 偐, 齴 and 遃 and both 嵃 readings, not co-rhyming
 甗, 讞 or 𤜵. Three frozen keys and three historical surfaces
 preserve their reading sets; 喭 expands in both comparisons.
 
+**24-43 孱 — bounded review complete.** The eight graphs and
+19 graph–reading pairs distinguish the weakness readings from
+the place name 孱陵, and preserve both readings of 潺. Keep
+the abuse gloss of 僝 separate from the completion word in
+the *Yaodian*; exact 𠊩 and the *Shuowen*'s water-name comparison
+𣹏 have 孨, not full 孱. The carriage 轏 retains the inherited
+rising forms separately and does not absorb 輚 or 䡲. The chisel
+𨬖 has three readings and exact 樼 has a later fruit reading.
+The early role of 尸 and the origin of the rhyme alternations
+remain open. The frozen 轏 key matches; 孱, 潺 and 僝 expand.
+Two historical surfaces differ only in display and six expand.
+
 ## Deferred expansion beyond the reviewed series
+
+- **24-43 later carriage and riding witnesses:** Collate the Jiyun's
+  additional 轏/輚 spellings and cuts separately. The received Tang poem
+  cited for 驏 attests the bareback-riding word, but the *Zhengzitong*'s
+  鉏版 cut is a much later witness and does not add a Guangyun reading.
 
 - **24-19 later variants:** Collate additional 彥/彦 forms and
   their derivative spellings against the actual witnesses, rather
