@@ -1,0 +1,277 @@
+{
+  "id": "01-25",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-25",
+    "rhyme_section": 1,
+    "series_number": 25,
+    "k_tokens": [
+      "99"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 76
+  },
+  "proposed_additions": [
+    {
+      "character": "瑀",
+      "transliteration_latex": "{\\large{\\textsuperscript{gem·}wa}},",
+      "render_latex": "瑀\n{\\large{\\textsuperscript{gem·}wa}},\n\\textit{ḫiuX};",
+      "mc_resolution": {
+        "display_forms": [
+          "ḫiuX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫiuX",
+          "fanqie": "王矩切",
+          "english": "a stone resembling jade",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1352",
+              "url": "https://ytenx.org/kyonh/sieux/1352/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "鄅",
+      "transliteration_latex": "{\\large{\\textsuperscript{urb·}wa}},",
+      "render_latex": "鄅\n{\\large{\\textsuperscript{urb·}wa}},\n\\textit{ḫiuX};",
+      "mc_resolution": {
+        "display_forms": [
+          "ḫiuX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫiuX",
+          "fanqie": "王矩切",
+          "english": "a state in Langya; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1352",
+              "url": "https://ytenx.org/kyonh/sieux/1352/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "聥",
+      "transliteration_latex": "{\\large{\\textsuperscript{aur·}wa}},",
+      "render_latex": "聥\n{\\large{\\textsuperscript{aur·}wa}},\n\\textit{ḫiuX};\n\\textit{kiuX};",
+      "mc_resolution": {
+        "display_forms": [
+          "ḫiuX",
+          "kiuX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫiuX",
+          "fanqie": "王矩切",
+          "english": "to hear something, with the ear held alert",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1352",
+              "url": "https://ytenx.org/kyonh/sieux/1352/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kiuX",
+          "fanqie": "俱雨切",
+          "english": "to hear something, with the ear held alert",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1369",
+              "url": "https://ytenx.org/kyonh/sieux/1369/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-25-禹-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-25:1",
+      "character": "禹",
+      "before": "\\textit{ḫiuX};\t%hjuX\t0099a",
+      "after": "\\textit{ḫiuX} ‘a creeping creature; Yu, ruler of Xia; also a surname’;\t%hjuX\t0099a",
+      "readings": [
+        {
+          "reading": "ḫiuX",
+          "fanqie": "王矩切",
+          "english_gloss": "a creeping creature; Yu, ruler of Xia; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1352",
+            "url": "https://ytenx.org/kyonh/sieux/1352/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-25-偊-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-25:1",
+      "character": "偊",
+      "before": "\\textit{ḫiuX};\t%hjuX\t0099d",
+      "after": "\\textit{ḫiuX} ‘walk alone or walk stooped, in 偊偊 and 偊旅’;\t%hjuX\t0099d",
+      "readings": [
+        {
+          "reading": "ḫiuX",
+          "fanqie": "王矩切",
+          "english_gloss": "walk alone or walk stooped, in 偊偊 and 偊旅",
+          "source": {
+            "work": "集韻",
+            "location": "噳, p. 333",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=54321&la=0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-25-楀-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-25:1",
+      "character": "楀",
+      "before": "\\textit{kiuX};\t%kjuX\t0099e",
+      "after": "\\textit{kiuX} ‘a tree name; also in 楀氏’;\t%kjuX\t0099e\n\\textit{ḫiuX} ‘a kind of tree’;",
+      "readings": [
+        {
+          "reading": "kiuX",
+          "fanqie": "俱雨切",
+          "english_gloss": "a tree name; also in 楀氏",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1369",
+            "url": "https://ytenx.org/kyonh/sieux/1369/"
+          }
+        },
+        {
+          "reading": "ḫiuX",
+          "fanqie": "王矩切",
+          "english_gloss": "a kind of tree",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1352",
+            "url": "https://ytenx.org/kyonh/sieux/1352/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-25-萭-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-25:1",
+      "character": "萭",
+      "before": "\\textit{kiuX};\t%kjuX\t0099f",
+      "after": "\\textit{kiuX} ‘a surname’;\t%kjuX\t0099f\n\\textit{ḫiuX} ‘a kind of plant’;",
+      "readings": [
+        {
+          "reading": "kiuX",
+          "fanqie": "俱雨切",
+          "english_gloss": "a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1369",
+            "url": "https://ytenx.org/kyonh/sieux/1369/"
+          }
+        },
+        {
+          "reading": "ḫiuX",
+          "fanqie": "王矩切",
+          "english_gloss": "a kind of plant",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1352",
+            "url": "https://ytenx.org/kyonh/sieux/1352/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-25-踽-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-25:1",
+      "character": "踽",
+      "before": "\\textit{kiuX};\t%kjuX\t0099g",
+      "after": "\\textit{kiuX} ‘walk alone, in 踽踽’;\t%kjuX\t0099g\n\\textit{khiuX} ‘the appearance of walking alone’;",
+      "readings": [
+        {
+          "reading": "kiuX",
+          "fanqie": "俱雨切",
+          "english_gloss": "walk alone, in 踽踽",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1369",
+            "url": "https://ytenx.org/kyonh/sieux/1369/"
+          }
+        },
+        {
+          "reading": "khiuX",
+          "fanqie": "驅雨切",
+          "english_gloss": "the appearance of walking alone",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1364",
+            "url": "https://ytenx.org/kyonh/sieux/1364/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 禹 has the inherited 王矩 reading. The Guangyun cites the Zilin insect or creeping creature gloss and links the surname to Xia Yu. The received Shuowen also interprets the shape through a creature; the graphic account does not derive the ruler's name. The Jiyun attests the walking or stooping word 偊 at 王矩. Exact 踽 is independently headed at 俱雨 and 驅雨. Both concern walking alone, but the graphic and semantic overlap does not transfer every cut to 偊. The Guangyun gives 楀 and 萭 at both 王矩 and 俱雨; retain the plant and surname evidence separately. Schuessler distinguishes the voiced and voiceless branches; their older derivation is unresolved. Do not merge 禹 with 羽 or 雨 because all three have the 王矩 reading (\\gsclink{01-24}, \\gsclink{01-26}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-25, p. 51"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 99"
+      },
+      {
+        "work": "說文解字",
+        "citation": "禸部 禹；足部 踽"
+      },
+      {
+        "work": "教育部異體字字典",
+        "location": "B00118 偊",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=54321&la=0"
+      },
+      {
+        "work": "詩經",
+        "citation": "唐風 杕杜"
+      }
+    ]
+  }
+}

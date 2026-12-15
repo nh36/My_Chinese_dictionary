@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 369 bounded series
+It covers 1,305 historical series identifiers, with 371 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2946,8 +2946,13 @@ exclamation readings receive separate glosses. 羽 and 栩
 each retain two readings; 䨒 is the sound of water, not
 the wing or musical-tone word.
 
+**禹 and 雨 reviewed.** Distinguish the two cuts of
+楀, 萭 and 踽, and keep the independently sourced 偊
+separate. Both inherited 雨 blocks distinguish the
+rising noun from the departing verb.
+
 **Next review batches.** Continue in Schuessler order
-with 01-25 禹 and 01-26 雨, then the
+with 01-27 華 and 01-28 烏/於, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

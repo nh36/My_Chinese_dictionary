@@ -831,8 +831,8 @@
     {
       "gsc_id": "01-25",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-25}\n\\paragraph{\\textoversetlarge{01-25}{\\huge{禹}}}\n%禹\t%yu3\n\\textit{ḫiuX};\t%hjuX\t0099a\n偊\t%yu3\n\\textit{ḫiuX};\t%hjuX\t0099d\n楀\t%ju3\n\\textit{kiuX};\t%kjuX\t0099e\n萭\t%ki3\n\\textit{kiuX};\t%kjuX\t0099f\n踽\t%ju3\n\\textit{kiuX};\t%kjuX\t0099g",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-25}\n\\paragraph{\\textoversetlarge{01-25}{\\huge{禹}}}\n%禹\t%yu3\n\\textit{ḫiuX} ‘a creeping creature; Yu, ruler of Xia; also a surname’;\t%hjuX\t0099a\n偊\t%yu3\n\\textit{ḫiuX} ‘walk alone or walk stooped, in 偊偊 and 偊旅’;\t%hjuX\t0099d\n楀\t%ju3\n\\textit{kiuX} ‘a tree name; also in 楀氏’;\t%kjuX\t0099e\n\\textit{ḫiuX} ‘a kind of tree’;\n萭\t%ki3\n\\textit{kiuX} ‘a surname’;\t%kjuX\t0099f\n\\textit{ḫiuX} ‘a kind of plant’;\n踽\t%ju3\n\\textit{kiuX} ‘walk alone, in 踽踽’;\t%kjuX\t0099g\n\\textit{khiuX} ‘the appearance of walking alone’;\n\n% Proposed additions from imported sources for 01-25\n瑀\n{\\large{\\textsuperscript{gem·}wa}},\n\\textit{ḫiuX} ‘a stone resembling jade’;\n鄅\n{\\large{\\textsuperscript{urb·}wa}},\n\\textit{ḫiuX} ‘a state in Langya; also a surname’;\n聥\n{\\large{\\textsuperscript{aur·}wa}},\n\\textit{ḫiuX} ‘to hear something, with the ear held alert’;\n\\textit{kiuX} ‘to hear something, with the ear held alert’;\n\\par Exact 禹 has the inherited 王矩 reading. The Guangyun cites the Zilin insect or creeping creature gloss and links the surname to Xia Yu. The received Shuowen also interprets the shape through a creature; the graphic account does not derive the ruler's name. The Jiyun attests the walking or stooping word 偊 at 王矩. Exact 踽 is independently headed at 俱雨 and 驅雨. Both concern walking alone, but the graphic and semantic overlap does not transfer every cut to 偊. The Guangyun gives 楀 and 萭 at both 王矩 and 俱雨; retain the plant and surname evidence separately. Schuessler distinguishes the voiced and voiceless branches; their older derivation is unresolved. Do not merge 禹 with 羽 or 雨 because all three have the 王矩 reading (\\gsclink{01-24}, \\gsclink{01-26}).",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-25:1",
@@ -846,7 +846,14 @@
               "禹"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-25-禹-attested-readings",
+            "01-25-偊-attested-readings",
+            "01-25-楀-attested-readings",
+            "01-25-萭-attested-readings",
+            "01-25-踽-attested-readings"
+          ]
         }
       ]
     },
@@ -864,7 +871,7 @@
         "image_refs": []
       },
       "source_line": 2114,
-      "rendered_latex": "\\paragraph{\\textoversetlarge{01-26}{\\huge{雨}}}\n%雨\t%yu4\n\\textit{ḫiuH},\t%hjuH\t0100a\n%雨\t%yu3\n\\textit{ḫiuX};\t%hjuX\t0100a",
+      "rendered_latex": "\\paragraph{\\textoversetlarge{01-26}{\\huge{雨}}}\n%雨\t%yu4\n\\textit{ḫiuH} ‘rain or fall, of precipitation such as snow’,\t%hjuH\t0100a\n%雨\t%yu3\n\\textit{ḫiuX} ‘rain, as a noun’;\t%hjuX\t0100a",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-26:1",
@@ -878,15 +885,19 @@
               "雨"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-26-雨-1-verb",
+            "01-26-雨-1-noun"
+          ]
         }
       ]
     },
     {
       "gsc_id": "01-26",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\paragraph{\\textoversetlarge{01-26}{\\huge{雨}}}\n%{\\large{xx\\textoverset{x}{x}}},\n%雨\t%yu4\n\\textit{ḫiuH},\t%hjuH\t0100a\n%雨\t%yu3\n\\textit{ḫiuX},\t%hjuX\t0100a",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\paragraph{\\textoversetlarge{01-26}{\\huge{雨}}}\n%{\\large{xx\\textoverset{x}{x}}},\n%雨\t%yu4\n\\textit{ḫiuH} ‘rain or fall, of precipitation such as snow’,\t%hjuH\t0100a\n%雨\t%yu3\n\\textit{ḫiuX} ‘rain, as a noun’,\t%hjuX\t0100a\n\n% Proposed additions from imported sources for 01-26\n\\par The rising 王矩 is the rain noun; the departing 王遇 is the precipitation verb, including the Shi line in which snow is falling. The Guangyun cites the Shuowen account of drops falling out of a cloud. Schuessler and Baxter–Sagart distinguish the two tone values rather than making the verb another spelling of the noun. The wider derivational comparison and possible cognates do not decide exact membership of graphs with the rain radical. Keep the rain rite 雩 under \\gsclink{01-23} and the water-sound word 䨒 under \\gsclink{01-24}; their association with water does not make 雨 their phonetic.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-26:2",
@@ -900,7 +911,11 @@
               "雨"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-26-雨-2-verb",
+            "01-26-雨-2-noun"
+          ]
         }
       ]
     },

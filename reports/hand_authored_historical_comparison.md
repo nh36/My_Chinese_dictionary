@@ -2558,3 +2558,14 @@ cuts, the level growth reading of 芋, the rising curvature
 reading of 迂, the place-name reading of 雩, the departing
 exclamation 吁, and the second cuts of 羽 and 栩. The
 frozen counts and no-reading dispositions are unchanged.
+
+### Chapter 1: 禹 and 雨
+
+The book has 9,626 parsed occurrences across 1,246 series.
+The original comparison now has 589 identical displays,
+236 display-only differences and 87 reading-set differences.
+The three new flags concern the added 王矩 readings of
+楀 and 萭 and the 驅雨 reading of 踽. The two inherited
+雨 blocks retain their reading sets, with separate noun
+and verb glosses in both. Frozen counts and no-reading
+dispositions are unchanged.
