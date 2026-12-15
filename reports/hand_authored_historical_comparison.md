@@ -3520,6 +3520,14 @@ The frozen comparison has 5,833 exact, 502 partial,
 36 different and 106 adjudicated literal no-reading
 keys. The parsed and original counts are unchanged.
 
+### Chapter 8: 狄, 隻, 易 and 秝
+
+The book still has 9,741 parsed occurrences across 1,259 series.
+Exact readings receive their own glosses without promoting the
+inherited 易-series comparisons or changing any frozen key.
+The original counts remain 333 identical, 440 display-only and
+139 reading-set differences.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

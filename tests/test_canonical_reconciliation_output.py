@@ -1128,6 +1128,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{yiwek} ‘an earthen stove', stove)
         self.assertIn(r'\textit{yiwek} ‘an epidemic affecting the people’', epidemic)
 
+    def test_yi_distinguishes_ease_and_change_and_leaves_cloth_comparisons_unglossed(self):
+        ease, cloth = self.entry('08-12').split('\n緆', 1)
+        cloth, garment = cloth.split('\n裼', 1)
+        garment = garment.split('\n錫', 1)[0]
+        self.assertIn(r'\textit{yieH} ‘easy or simple; also clear away vegetation’', ease)
+        self.assertIn(r'\textit{yiek} ‘change, alter or exchange;', ease)
+        self.assertIn(r'\textit{sek} ‘fine cloth’', cloth)
+        self.assertIn(r'\textit{sek} ‘bare the upper body or shoulder’', garment)
+        self.assertIn(r'\textit{theyH};', cloth)
+        self.assertIn(r'\textit{theyH};', garment)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

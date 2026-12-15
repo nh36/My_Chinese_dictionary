@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 697 bounded series
+It covers 1,305 historical series identifiers, with 701 bounded series
 reviews complete. Of the 1,305 identifiers, 1,260 are in the canonical
 document plan and 45 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3656,7 +3656,15 @@ Distinguish frontier service, epidemic and the clay stove; exact
 Departing 畫 depicts, while the checked form plans or divides;
 both 繣 cuts describe discord.
 
-**Next review batches.** Continue at 08-10. Clearing the frozen
+**狄, 隻, 易 and 秝 reviewed.** Distinguish the voiced people and
+reed from aspirated weariness and distance. The single bird of
+隻 contrasts with 雙, not with another exact cut. Under 易,
+separate checked change from departing ease, and keep the exact
+cloth, baring and hair glosses apart from inherited comparisons.
+Five graphs share 郎擊 under 秝, but retain distinct glosses
+and the subordinate 厤 group.
+
+**Next review batches.** Continue at 08-14. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
