@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 624 bounded series
+It covers 1,305 historical series identifiers, with 627 bounded series
 reviews complete. Of the 1,305 identifiers, 1,254 are in the canonical
 document plan and 51 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3452,7 +3452,13 @@ assistant head. Restore 愊 and 蝠; the received
 sincerity head is separate from the printed voiced
 comparison.
 
-**Next review batches.** Continue at 05-34. Clearing the frozen
+**備, 𠬝 and 伏 reviewed.** Distinguish preparation,
+quiver, service and brooding. The received 𠬝 entry
+is placed under 子結 and expressly cites 房六 as its
+original reading; the placement alone does not settle
+whether a separate 子結 pronunciation was in use.
+
+**Next review batches.** Continue at 05-37. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

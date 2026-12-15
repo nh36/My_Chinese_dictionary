@@ -3210,6 +3210,15 @@ partial. The frozen curated totals are **5,910 exact,
 429 partial, 32 different and 106 literal no-reading**.
 The original-hand comparison is unchanged.
 
+### Chapter 5: 備, 𠬝 and 伏
+
+The 子結 host for 𠬝 is documented separately from
+the explicit 房六 reference. Retain the inherited checked
+display and distinguish both 服 and both 伏 meanings
+without treating the carriage-box comparison as another
+exact received head. The original, parsed and frozen
+curated totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

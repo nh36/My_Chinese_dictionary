@@ -999,6 +999,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{phiuwk} ‘split, with a reference to the departing cut’', deputy)
         self.assertIn(r'\textit{phiuwH} ‘a second or assistant', deputy)
 
+    def test_fu_distinguishes_service_carriage_and_quiver(self):
+        service, quiver = self.entry('05-35').split('\n箙', 1)
+        self.assertIn(r'\textit{biuwk} ‘serve; clothing', service)
+        self.assertIn(r'\textit{biuwX} ‘a carriage box', service)
+        self.assertIn(r'\textit{biuwk} ‘a container for a bow or crossbow’', quiver)
+        self.assertIn('子結 with 治 and an explicit 房六 reference', quiver)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
