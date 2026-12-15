@@ -1678,6 +1678,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{khwən} ‘the body or buttocks', flesh)
         self.assertIn(r'\textit{khwan} ‘the hinge of the thighs', flesh)
 
+    def test_guan_nests_the_gate_under_the_weaving_graph_and_keeps_bow_distinct(self):
+        body, commentary = self.entry('25-09').split(r'\par ', 1)
+        hair, branch = body.split(r'\item {\Large{𢇇}}', 1)
+        weaving, gate = branch.split('\n關\n', 1)
+        gate, variant = gate.split('\n関\n', 1)
+        self.assertIn(r'\textit{kwaenH} ‘a child', hair)
+        self.assertIn(r'\textit{kwaen} ‘thread the shuttle', weaving)
+        self.assertIn(r'\textit{kwaen} ‘a bar across a door', gate)
+        self.assertIn(r'\textit{qwaen} ‘bend or draw a bow', gate)
+        self.assertNotIn(r'\textit{qwaen}', variant)
+        self.assertIn('exact head for it is 彎', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

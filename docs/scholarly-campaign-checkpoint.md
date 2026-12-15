@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 168 bounded series
-reviews complete. Of the 1,305 identifiers, 1,070 are in the canonical
-document plan and 235 remain outside it.
-Of the inactive identifiers, 181 have a historical generated record and
+It covers 1,305 historical series identifiers, with 169 bounded series
+reviews complete. Of the 1,305 identifiers, 1,071 are in the canonical
+document plan and 234 remain outside it.
+Of the inactive identifiers, 180 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 297 same-series no-reading flags, 257 are in unclosed
+Of 295 same-series no-reading flags, 255 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 216 unclosed-series no-reading flags outside these
+That leaves 214 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 215 flags are in inactive
+the sell word 賣 `meaH`. The other 213 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2385,6 +2385,14 @@ nine graph–reading pairs. Separate exact 萈/𦏊 from later
 ‘hip’ from 苦昆 ‘body or buttocks’, and retain the Jiyun
 枯官 hip witness for 臗. Both frozen proposals match.
 The early graphic analysis and onset relationship remain open.
+
+**25-09 丱/關 — bounded review complete.** Four graphs and
+five graph–reading pairs. Preserve exact 古患 丱 and
+古還 𢇇, 關 and 関, and distinguish later 烏關 for
+the bow from the exact gate reading. Keep 卝, 𠴨,
+癏 and 擐 as comparanda rather than derivatives. Both
+frozen proposals match. The graphic chronology and the
+relationship of the hair, weaving and bar words remain open.
 
 ## Deferred expansion beyond the reviewed series
 

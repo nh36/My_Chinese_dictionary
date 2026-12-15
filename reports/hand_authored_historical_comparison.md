@@ -1954,3 +1954,12 @@ are 5,960 exact, 203 partial, 17 different, and 297 without
 parsed same-series readings. 萈 and 寬 both match. All four
 local differences are display-only.
 Prior dispositions leave 215 unadjudicated no-reading flags.
+
+### 25-09 丱/關: distinguish the hair, weaving, gate, and bow readings
+
+The book has 8,882 parsed occurrences across 1,067 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,962 exact, 203 partial, 17 different, and 295 without
+parsed same-series readings. 丱 and 關 both match. Three local
+surfaces differ in readings and two in display only.
+Prior dispositions leave 213 unadjudicated no-reading flags.
