@@ -1891,3 +1891,12 @@ are 5,949 exact, 201 partial, 16 different, and 311 without
 parsed same-series readings. 丹 and 旃 both match. All six
 local differences are display-only.
 Prior dispositions leave 229 unadjudicated no-reading flags.
+
+### 24-31 羨: separate coveting, advance, the county and the tomb passage
+
+The book has 8,840 parsed occurrences across 1,060 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,949 exact, 202 partial, 17 different, and 309 without
+parsed same-series readings. 羡 partially matches and 羨 differs
+in readings. All seven local surfaces differ in readings.
+Prior dispositions leave 227 unadjudicated no-reading flags.

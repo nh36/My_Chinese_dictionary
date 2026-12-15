@@ -1595,6 +1595,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n㮵\n', banner)
         self.assertNotIn('\n旜\n', body)
 
+    def test_xian_separates_county_and_tomb_readings_and_nests_the_sipping_graph(self):
+        body = self.entry('24-31')
+        head, rest = body.split('\n羡\n', 1)
+        county = rest.split('\n𣶙\n', 1)[0]
+        self.assertIn(r'\textit{yiy} ‘the county of Shayi in Jiangxia', head)
+        self.assertIn(r'\textit{yien} ‘a passage into a tomb', head)
+        self.assertIn(r'\textit{yiy} ‘the county of Shayi in Jiangxia', county)
+        self.assertNotIn(r'\textit{yien}', county)
+        saliva = body.split(r'\item {\Large{㳄}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn('\n𠩗\n', saliva)
+        self.assertNotIn('\n𠻤\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
