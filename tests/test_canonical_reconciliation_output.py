@@ -977,6 +977,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for graph in ('莘', '詵', '燊'):
             self.assertNotIn(f'\n{graph}\n', body)
 
+    def test_tun_keeps_the_two_dian_branches_and_their_readings_distinct(self):
+        body = self.entry('33-12').split(r'\par ', 1)[0]
+        head, branches = body.split(r'\item {\Large{𣪍}}', 1)
+        striking, palace = branches.split(r'\item {\Large{殿}}', 1)
+        self.assertIn(r'\textit{denH} ‘the thigh', head)
+        self.assertIn('\n𩪔\n', striking)
+        self.assertIn(r'\textit{denH} ‘a hall or palace', palace)
+        self.assertIn(r'\textit{tenH} ‘bring up the rear', palace)
+        self.assertIn('\n臀\n', palace)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

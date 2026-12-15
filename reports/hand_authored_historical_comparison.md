@@ -1312,3 +1312,14 @@ are 5,823 exact, 146 partial, 13 different, and 495 without
 parsed same-series readings. 甡 matches exactly; the one
 historical surface differs only in display. The prior
 dispositions leave 413 unadjudicated no-reading flags.
+
+### 33-12 𡱂 and 殿: distinguish exact body readings and the two 殿 cuts
+
+The book has 8,281 parsed occurrences across 1,001 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,826 exact, 147 partial, 13 different, and 491 without
+parsed same-series readings. 臋, 臀 and 殿 match exactly; 𡱂
+is partial because the departing body reading joins the retained
+level one. One local historical surface flags the addition and
+six differ only in display. The prior dispositions leave
+409 unadjudicated no-reading flags.
