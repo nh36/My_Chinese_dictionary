@@ -1305,6 +1305,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{tsuwX} ‘hasten or run’', motion)
         self.assertIn(r'\textit{tsuwH} ‘go at speed’', motion)
 
+    def test_chapter_ten_keeps_the_mixing_spelling_distinct_from_the_urination_cut(self):
+        old_man = self.entry('10-37')
+        variant = old_man.split('\n𣸈', 1)[1].split(r'\begin{itemize}', 1)[0]
+        water = old_man.split('\n溲', 1)[1].split('\n獀', 1)[0]
+        self.assertIn(r'\textit{ṣiuwX} ‘mix flour with liquid, a quoted spelling of 溲’', variant)
+        self.assertNotIn(r'\textit{ṣiuw}', variant)
+        self.assertIn(r'\textit{ṣiuw} ‘urinate’', water)
+        self.assertIn(r'\textit{ṣiuwX} ‘mix flour with liquid, in 溲麪’', water)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

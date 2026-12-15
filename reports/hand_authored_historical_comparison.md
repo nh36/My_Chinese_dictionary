@@ -3711,6 +3711,13 @@ The hand-authored comparison is now 201 matching displays,
 The frozen comparison has 5,773 exact, 562 partial, 36 different
 and 106 adjudicated literal no-reading keys.
 
+### Chapter 10: 取, 芻 and 叜
+
+The parsed counts and hand-authored comparison are unchanged.
+Additional exact readings move fifteen archived keys from exact
+to partial: 5,758 exact, 577 partial and 36 different, with
+106 adjudicated literal no-reading keys.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
