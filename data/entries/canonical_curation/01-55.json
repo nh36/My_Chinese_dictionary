@@ -1,0 +1,115 @@
+{
+  "id": "01-55",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-55",
+    "rhyme_section": 1,
+    "series_number": 55,
+    "k_tokens": [
+      "77"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 82
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-55-旅-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-55:1",
+      "character": "旅",
+      "before": "\\textit{liəX};\t%ljoX\t0077a",
+      "after": "\\textit{liəX} ‘a troop of five hundred; also a surname’;\t%ljoX\t0077a",
+      "readings": [
+        {
+          "reading": "liəX",
+          "fanqie": "力舉切",
+          "english_gloss": "a troop of five hundred; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1325",
+            "url": "https://ytenx.org/kyonh/sieux/1325/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-55-膂-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-55:1",
+      "character": "膂",
+      "before": "\\textit{liəX};\t%ljoX\t0077e",
+      "after": "\\textit{liəX} ‘the spine, also written 呂’;\t%ljoX\t0077e",
+      "readings": [
+        {
+          "reading": "liəX",
+          "fanqie": "力舉切",
+          "english_gloss": "the spine, also written 呂",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1325",
+            "url": "https://ytenx.org/kyonh/sieux/1325/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-55-玈-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-55:1",
+      "character": "玈",
+      "before": "\\textit{lu};\t%lu\t0077f",
+      "after": "\\textit{lu} ‘a black bow’;\t%lu\t0077f",
+      "readings": [
+        {
+          "reading": "lu",
+          "fanqie": "落胡切",
+          "english_gloss": "a black bow",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 287",
+            "url": "https://ytenx.org/kyonh/sieux/287/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 力舉 gives the military group 旅 and also a surname. The received Shuowen specifies five hundred men, while Karlgren identifies figures under a banner in the early graph. Distinguish earlier travel, lodging and mountain-sacrifice uses from the exact head's military gloss; the Guangyun records the separate sacrifice spelling 祣 and cites the Analects writing 旅. Exact 膂 refers back to 呂 (\\gsclink{01-54}), not to the military entry that follows it. The written 旅 in 膂 supports the received graphic comparison; the troop word does not thereby mean ‘spine’. Exact 玈 at 落胡 has the black bow and the Jiyun cites the graph under 龍都. The Shuowen supplement gives the colour word and takes abbreviated 旅 as phonetic. Keep the printed rounded comparison with \\gsclink{01-51} without merging the reconstructed roots.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-55, p. 57"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 77"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 287, 1325"
+      },
+      {
+        "work": "說文解字",
+        "citation": "㫃部 旅；呂部 膂；玄部新附 玈"
+      },
+      {
+        "work": "集韻",
+        "citation": "模, 龍都, p. 87; 語, 兩舉"
+      },
+      {
+        "work": "論語",
+        "citation": "八佾 3.6"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0077a"
+      }
+    ]
+  }
+}

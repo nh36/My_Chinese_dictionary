@@ -3,8 +3,8 @@
 Exact comparison with canonical TeX after sanitizing each source block and applying any approved reading decisions.
 
 - Source blocks: 126
-- Exact sanitized blocks rendered: 66
-- Blocks rendered with approved reading decisions: 60
+- Exact sanitized blocks rendered: 64
+- Blocks rendered with approved reading decisions: 62
 - Requiring content comparison: 0
 
 | Source block | Head | Disposition |
@@ -89,8 +89,8 @@ Exact comparison with canonical TeX after sanitizing each source block and apply
 | `main.tex:01-50:1` | 黍 | raw_block_rendered_with_reading_decisions |
 | `main.tex:01-52:1` | 魯 | raw_block_rendered_with_reading_decisions |
 | `main.tex:01-53:1` | 鹵 | raw_block_rendered_with_reading_decisions |
-| `main.tex:01-54:1` | 呂 | raw_block_rendered |
-| `main.tex:01-55:1` | 旅 | raw_block_rendered |
+| `main.tex:01-54:1` | 呂 | raw_block_rendered_with_reading_decisions |
+| `main.tex:01-55:1` | 旅 | raw_block_rendered_with_reading_decisions |
 | `main.tex:01-56:1` | 女 | raw_block_rendered |
 | `main.tex:01-57:1` | 且 | raw_block_rendered_with_reading_decisions |
 | `main.tex:01-58:1` | 觕 | raw_block_rendered |

@@ -2702,3 +2702,12 @@ The original comparison now has 456 identical displays,
 魯, 櫓 and 鹵 retain their inherited reading sets; stable
 source anchors distinguish the 18 K. 69 presentations.
 Frozen counts and no-reading dispositions are unchanged.
+
+### Chapter 1: 呂 and 旅
+
+The book has 9,638 parsed occurrences across 1,246 series.
+The original comparison now has 446 identical displays,
+352 display-only differences and 114 reading-set differences.
+All ten changes are display-only, including the spine gloss for
+the inherited 膂 under 旅. Frozen counts and no-reading
+dispositions are unchanged.

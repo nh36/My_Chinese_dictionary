@@ -341,6 +341,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                       self.entry('01-52'))
         self.assertIn(r'\textit{luX} ‘in 鹵簿, a ceremonial procession’', self.entry('01-53'))
 
+    def test_lu_and_lyu_preserve_the_inherited_spine_spelling(self):
+        self.assertIn(r'\textit{liəX} ‘the spine; also a surname’', self.entry('01-54'))
+        troop, rest = self.entry('01-55').split('\n膂', 1)
+        self.assertIn(r'\textit{liəX} ‘a troop of five hundred', troop)
+        self.assertIn(r'\textit{liəX} ‘the spine, also written 呂’', rest)
+        self.assertIn(r'\textit{lu} ‘a black bow’', rest)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

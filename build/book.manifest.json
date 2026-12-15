@@ -1694,8 +1694,8 @@
     {
       "gsc_id": "01-54",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-54}\n\\paragraph{\\textoversetlarge{01-54}{\\huge{呂}}}\n {\\large{r\\textoverset{b}{a}}},\n%呂\t%lü3\n\\textit{liəX};\t%ljoX\t0076a\n侶\t%lü3\n {\\large{{\\textsuperscript{hom·}}r\\textoverset{b}{a}}},\n\\textit{liəX};\t%ljoX\t0076d\n梠\t%lü3\n {\\large{{\\textsuperscript{arb·}}r\\textoverset{b}{a}}},\n\\textit{liəX};\t%ljoX\t0076e\n閭\t%lü2\n {\\large{{\\textsuperscript{port:}}r\\textoverset{b}{a}}},\n\\textit{liə};\t%ljo\t0076g\n郘\t%lü3\n {\\large{r\\textoverset{b}{a}{\\textsuperscript{·tum}}}},\n\\textit{liəX};\t%ljoX\t0076h\n筥\t%ju3\n {\\large{{\\textsuperscript{bamb:}}r\\textoverset{b}{a}}},\n\\textit{kiəX};\t%kjoX\t0076j\n莒\t%ju3\n {\\large{{\\textsuperscript{herb:}}r\\textoverset{b}{a}}},\n\\textit{kiəX}.\t%kjoX\t0076l",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-54}\n\\paragraph{\\textoversetlarge{01-54}{\\huge{呂}}}\n {\\large{r\\textoverset{b}{a}}},\n%呂\t%lü3\n\\textit{liəX} ‘the spine; also a surname’;\t%ljoX\t0076a\n侶\t%lü3\n {\\large{{\\textsuperscript{hom·}}r\\textoverset{b}{a}}},\n\\textit{liəX} ‘a companion’;\t%ljoX\t0076d\n梠\t%lü3\n {\\large{{\\textsuperscript{arb·}}r\\textoverset{b}{a}}},\n\\textit{liəX} ‘a timber joining the ends of rafters’;\t%ljoX\t0076e\n閭\t%lü2\n {\\large{{\\textsuperscript{port:}}r\\textoverset{b}{a}}},\n\\textit{liə} ‘reside; a village gate or group of households’;\t%ljo\t0076g\n郘\t%lü3\n {\\large{r\\textoverset{b}{a}{\\textsuperscript{·tum}}}},\n\\textit{liəX} ‘the name of a pavilion’;\t%ljoX\t0076h\n筥\t%ju3\n {\\large{{\\textsuperscript{bamb:}}r\\textoverset{b}{a}}},\n\\textit{kiəX} ‘a round basket’;\t%kjoX\t0076j\n莒\t%ju3\n {\\large{{\\textsuperscript{herb:}}r\\textoverset{b}{a}}},\n\\textit{kiəX} ‘a plant; also a state name and surname’.\t%kjoX\t0076l\n\n% Proposed additions from imported sources for 01-54\n\\par Exact 力舉 gives the spine and the surname 呂. The pitch-pipe sense is an earlier textual comparison, not another reading here. The received Shuowen gives 膂 as the seal form of the spine word; exact Guangyun and the Jiyun 兩舉 head likewise join the spellings. Keep the inherited 膂 under 旅 (\\gsclink{01-55}) while cross-referencing the spine word. 梠 at 力舉 denotes a member along the rafter ends, and 郘 names a pavilion. Level 閭 denotes residence and a grouping of households; it is not the same gloss as 侶 ‘companion’ despite the rhyme-book comparison. Exact 居許 has the basket 筥 and the plant and state name 莒. Karlgren compares their early attestations; the transmitted cuts alone do not determine the origin of the velar onset.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-54:1",
@@ -1709,15 +1709,24 @@
               "呂"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-54-呂-attested-readings",
+            "01-54-侶-attested-readings",
+            "01-54-梠-attested-readings",
+            "01-54-閭-attested-readings",
+            "01-54-郘-attested-readings",
+            "01-54-筥-attested-readings",
+            "01-54-莒-attested-readings"
+          ]
         }
       ]
     },
     {
       "gsc_id": "01-55",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-55}\n\\paragraph{\\textoversetlarge{01-55}{\\huge{旅}}}\n{\\large{ra}},\n%旅\t%lü3\n\\textit{liəX};\t%ljoX\t0077a\n膂\t%lü3\n{\\large{ra{\\textsuperscript{:carn}}}},\n\\textit{liəX};\t%ljoX\t0077e\n玈\t%lu2\n {\\large{{\\textsuperscript{profund·}}ra}},\n\\textit{lu};\t%lu\t0077f",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-55}\n\\paragraph{\\textoversetlarge{01-55}{\\huge{旅}}}\n{\\large{ra}},\n%旅\t%lü3\n\\textit{liəX} ‘a troop of five hundred; also a surname’;\t%ljoX\t0077a\n膂\t%lü3\n{\\large{ra{\\textsuperscript{:carn}}}},\n\\textit{liəX} ‘the spine, also written 呂’;\t%ljoX\t0077e\n玈\t%lu2\n {\\large{{\\textsuperscript{profund·}}ra}},\n\\textit{lu} ‘a black bow’;\t%lu\t0077f\n\n% Proposed additions from imported sources for 01-55\n\\par Exact 力舉 gives the military group 旅 and also a surname. The received Shuowen specifies five hundred men, while Karlgren identifies figures under a banner in the early graph. Distinguish earlier travel, lodging and mountain-sacrifice uses from the exact head's military gloss; the Guangyun records the separate sacrifice spelling 祣 and cites the Analects writing 旅. Exact 膂 refers back to 呂 (\\gsclink{01-54}), not to the military entry that follows it. The written 旅 in 膂 supports the received graphic comparison; the troop word does not thereby mean ‘spine’. Exact 玈 at 落胡 has the black bow and the Jiyun cites the graph under 龍都. The Shuowen supplement gives the colour word and takes abbreviated 旅 as phonetic. Keep the printed rounded comparison with \\gsclink{01-51} without merging the reconstructed roots.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-55:1",
@@ -1731,7 +1740,12 @@
               "旅"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-55-旅-attested-readings",
+            "01-55-膂-attested-readings",
+            "01-55-玈-attested-readings"
+          ]
         }
       ]
     },
