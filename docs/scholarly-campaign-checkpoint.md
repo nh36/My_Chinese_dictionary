@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 732 bounded series
+It covers 1,305 historical series identifiers, with 736 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3753,7 +3753,14 @@ place names and a compound surname distinct. Keep the exact
 甯 has candidate-local provenance rather than a matching source-row
 anchor; the inherited form is retained and spelling priority remains open.
 
-**Next review batches.** Continue at 09-21. Clearing the frozen
+**晶, 井, 爭 and 觲 reviewed.** Brightness and the well
+have independent exact heads. The surname 丼 is not the
+inherited well reading. Keep the two 穽 cuts and the spelling
+reference under 阱 distinct, as well as both mountain cuts of
+崢. The received bow spelling is 觪; graphic resemblance is
+not enough to merge the printed root with 辛.
+
+**Next review batches.** Continue at 09-25. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

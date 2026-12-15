@@ -1436,5 +1436,171 @@
     "base_root": "tseṅ",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "09-22-井-tsieṅX",
+      "status": "approved",
+      "target": {
+        "character": "井",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6035"
+        }
+      },
+      "reading": "tsieṅX",
+      "english": "a well; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1892",
+        "url": "https://ytenx.org/kyonh/sieux/1892/"
+      },
+      "fanqie": "子郢切"
+    },
+    {
+      "id": "09-22-妌-dzieṅX",
+      "status": "approved",
+      "target": {
+        "character": "妌",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6037"
+        }
+      },
+      "reading": "dzieṅX",
+      "english": "chaste or steadfast, of a woman",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1882",
+        "url": "https://ytenx.org/kyonh/sieux/1882/"
+      },
+      "fanqie": "疾郢切"
+    },
+    {
+      "id": "09-22-阱-dzieṅX",
+      "status": "approved",
+      "target": {
+        "character": "阱",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6039"
+        }
+      },
+      "reading": "dzieṅX",
+      "english": "a pit, as for preceding 穽",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1882",
+        "url": "https://ytenx.org/kyonh/sieux/1882/"
+      },
+      "fanqie": "疾郢切"
+    },
+    {
+      "id": "09-22-穽-dzieṅX",
+      "status": "approved",
+      "target": {
+        "character": "穽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6038"
+        }
+      },
+      "reading": "dzieṅX",
+      "english": "a pit",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1882",
+        "url": "https://ytenx.org/kyonh/sieux/1882/"
+      },
+      "fanqie": "疾郢切"
+    },
+    {
+      "id": "09-22-穽-dzieṅH",
+      "status": "approved",
+      "target": {
+        "character": "穽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6038"
+        }
+      },
+      "reading": "dzieṅH",
+      "english": "a pitfall or trap",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2987",
+        "url": "https://ytenx.org/kyonh/sieux/2987/"
+      },
+      "fanqie": "疾政切"
+    },
+    {
+      "id": "09-22-丼-tomX",
+      "status": "approved",
+      "target": {
+        "character": "丼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6036"
+        }
+      },
+      "reading": "tomX",
+      "english": "a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2018",
+        "url": "https://ytenx.org/kyonh/sieux/2018/"
+      },
+      "fanqie": "都感切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "09-22-穽-dzieṅH-add",
+      "status": "approved",
+      "target": {
+        "character": "穽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6038"
+        }
+      },
+      "add_display_forms": [
+        "dzieṅH"
+      ],
+      "provenance": "Exact Guangyun 疾政 witness."
+    },
+    {
+      "id": "09-22-丼-tomX-add",
+      "status": "approved",
+      "target": {
+        "character": "丼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6036"
+        }
+      },
+      "add_display_forms": [
+        "tomX"
+      ],
+      "provenance": "Exact Guangyun 都感 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The 子郢 head cites 丼 as an earlier spelling of the well word. The exact 都感 surname under 丼 is a separate reading and does not replace the inherited well form. The pit spelling reference runs from 阱 to preceding 穽; the exact departing trap gloss is under 穽.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "09-22, p. 140"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 819"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1882, 1892, 2018, 2987"
+      }
+    ]
   }
 }

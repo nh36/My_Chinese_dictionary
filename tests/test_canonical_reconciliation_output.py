@@ -1239,6 +1239,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{leṅH} ‘fall, in 零落’', rain)
         self.assertIn(r'\textit{len} ‘in the name of the Xianling Qiang’', rain)
 
+    def test_chapter_nine_separates_the_well_spelling_and_surname(self):
+        surname, pit = self.entry('09-22').split(r'\item {\Large{丼}}', 1)[1].split('\n穽', 1)
+        self.assertIn(r'\textit{tsieṅX}', surname)
+        self.assertIn(r'\textit{tomX} ‘a surname’', surname)
+        self.assertIn(r'\textit{dzieṅH} ‘a pitfall or trap’', pit)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
