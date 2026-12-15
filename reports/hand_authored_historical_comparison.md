@@ -3417,6 +3417,17 @@ In the received 息淺 group, the spelling cited under 獮 is
 ‘kill’ under 獮; it does not settle the relationship between
 the two rare spellings.
 
+### Chapter 7: 麗, 蠡, 荔 and 詈
+
+The restoration of printed 曬 brings the book to 9,732
+parsed occurrences across 1,255 series. Exact cuts under
+麗, 欐, 釃, 灑, 躧, 蠡 and 劙 make `07-21.json[0]`,
+`[3]`, `[6]`, `[7]`, `[8]` and `07-22.json[0]`, `[1]`
+partial without displacing their archived readings. The
+frozen counts are 5,849 exact, 486 partial, 36 different
+and 106 adjudicated literal no-reading keys. The original
+comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

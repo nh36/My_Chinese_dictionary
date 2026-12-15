@@ -1121,6 +1121,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_li_keeps_sprinkling_separate_from_sun_exposure(self):
+        li = self.entry('07-21')
+        sprinkling = li.split('\n灑', 1)[1].split('\n躧', 1)[0]
+        exposure = li.split('\n曬', 1)[1].split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{ṣaeX} ‘sprinkle water’', sprinkling)
+        self.assertIn(r'\textit{ṣeaX} ‘sprinkle water; also a large zither’', sprinkling)
+        self.assertIn(r'\textit{ṣieH} ‘expose to the sun’', exposure)
+        self.assertIn(r'\textit{ṣeaH} ‘expose to the sun’', exposure)
+
     def test_er_distinguishes_exact_glosses_from_comparisons(self):
         er = self.entry('07-20')
         self.assertIn(r'\textit{ñieX} ‘you;', er)

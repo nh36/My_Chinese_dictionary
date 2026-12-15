@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 674 bounded series
+It covers 1,305 historical series identifiers, with 678 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3582,7 +3582,17 @@ luxuriance comparison is not a second exact head. Keep both
 seal from the autumn hunt. Retain printed 𤣔 without
 claiming identity with received 𤣗.
 
-**Next review batches.** Continue at 07-21. Clearing the frozen
+**麗, 蠡, 荔 and 詈 reviewed.** Distinguish the two 麗 heads,
+the ridgepole and boat, and the different horse glosses.
+The four exact 灑 cuts do not displace the inherited
+departing comparison. Restore printed 曬 with both headed
+departing cuts. The exact 蠡 entries distinguish place names,
+the title and the ladle; the printed itch reading remains a
+comparison. Keep the two 荔 plant names and the 詈 abuse
+word separate. The historical lateral-final analysis of 蠡
+and 荔 remains provisional.
+
+**Next review batches.** Continue at 07-25. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
