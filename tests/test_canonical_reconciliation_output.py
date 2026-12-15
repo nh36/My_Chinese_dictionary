@@ -1631,6 +1631,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṇaenX} ‘warm and damp', blush)
         self.assertIn(r'\textit{naenH} ‘slightly red', blush)
 
+    def test_fan_keeps_the_foot_plant_and_hand_glosses_on_their_own_graphs(self):
+        body = self.entry('24-51')
+        head, rest = body.split('\n𨆌\n', 1)
+        foot, rest = rest.split('\n薠\n', 1)
+        plant, hand = rest.split('\n𢶃\n', 1)
+        self.assertIn(r'\textit{biən} ‘be troubled or weary', head)
+        self.assertIn(r'\textit{biən} ‘a foot with a pattern', foot)
+        self.assertIn(r'\textit{biən} ‘a plant resembling 蘋', plant)
+        self.assertIn(r'\textit{biən} ‘rub or knead', hand)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

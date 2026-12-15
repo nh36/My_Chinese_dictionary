@@ -1918,3 +1918,12 @@ are 5,952 exact, 203 partial, 17 different, and 305 without
 parsed same-series readings. 㞋 expands and 赧 matches.
 One local surface differs in readings and two in display only.
 Prior dispositions leave 223 unadjudicated no-reading flags.
+
+### 24-51 煩: keep the exact foot, plant, and hand glosses apart
+
+The book has 8,861 parsed occurrences across 1,063 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,954 exact, 203 partial, 17 different, and 303 without
+parsed same-series readings. 煩 and 𨆌 both match. All six local
+differences are display-only.
+Prior dispositions leave 221 unadjudicated no-reading flags.
