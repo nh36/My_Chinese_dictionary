@@ -1591,3 +1591,12 @@ are 5,887 exact, 174 partial, 13 different, and 403 without
 parsed same-series readings. 段, 鍛 and 腶 match exactly.
 Three local surfaces differ in readings and six in display
 only. Prior dispositions leave 321 unadjudicated no-reading flags.
+
+### 26-07 示: separate the deity and presentation readings and retain both departing 眎 cuts
+
+The book has 8,544 parsed occurrences across 1,028 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,888 exact, 176 partial, 13 different, and 400 without
+parsed same-series readings. 視 matches exactly; 示 and 祁
+add readings. Five local surfaces differ in readings. Prior
+dispositions leave 318 unadjudicated no-reading flags.

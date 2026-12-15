@@ -1259,6 +1259,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{dwanX} ‘a shoe heel patch', patch)
         self.assertNotIn(r'\textit{dwanH}', patch)
 
+    def test_shi_separates_the_deity_spelling_from_the_two_departing_witnesses(self):
+        body = self.entry('26-07')
+        head = body.split('\n𥘅\n', 1)[0]
+        eye = body.split('\n眎\n', 1)[1].split('\n祁\n', 1)[0]
+        self.assertIn(r'\textit{jiyH} ‘show or set before someone’', head)
+        self.assertIn(r'\textit{gyie} ‘an earth deity', head)
+        self.assertIn(r'\textit{jiyH} ‘look or see; at 神至, show or present’', eye)
+        self.assertIn('常利 for looking and 神至 for presenting', body)
+        self.assertNotIn('\n眡\n', body)
+        self.assertNotIn('\n眂\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
