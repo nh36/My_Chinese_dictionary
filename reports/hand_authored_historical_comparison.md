@@ -1990,3 +1990,12 @@ are 5,967 exact, 204 partial, 17 different, and 289 without
 parsed same-series readings. 祘 and 蒜 both match. All four
 local differences are display-only.
 Prior dispositions leave 207 unadjudicated no-reading flags.
+
+### 26-13 伊: distinguish the river, prefecture and derivative glosses
+
+The book has 8,902 parsed occurrences across 1,071 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,969 exact, 204 partial, 17 different, and 287 without
+parsed same-series readings. 伊 and 咿 both match. All three
+local differences are display-only.
+Prior dispositions leave 205 unadjudicated no-reading flags.

@@ -1729,6 +1729,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n笇\n', body)
         self.assertIn('狼狄 means of plants, grow sparsely', commentary)
 
+    def test_yi_distinguishes_the_river_from_the_prefecture_and_derivatives(self):
+        body = self.entry('26-13').split(r'\par ', 1)[0]
+        head, old = body.split('\n𠈽\n', 1)
+        old, vocal = old.split('\n咿\n', 1)
+        vocal, insect = vocal.split('\n蛜\n', 1)
+        insect, river = insect.split('\n洢\n', 1)
+        self.assertIn('Yi River and Yi prefecture', head)
+        self.assertIn('\n𦯴\n', old)
+        self.assertIn(r'\textit{qyiy} ‘a vocal sound', vocal)
+        self.assertIn(r'\textit{qyiy} ‘a woodlouse', insect)
+        self.assertIn(r'\textit{qyiy} ‘the Yi River in Henan', river)
+        self.assertNotIn('prefecture', river)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
