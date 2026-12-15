@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 665 bounded series
+It covers 1,305 historical series identifiers, with 666 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3551,7 +3551,12 @@ cuts from the inherited level comparison. 窺 follows
 surname readings, the three rainbow cuts, and the lion
 and fawn evidence distinct.
 
-**Next review batches.** Continue at 07-12. Clearing the frozen
+**帝 reviewed.** Keep the departing sovereign word
+apart from the checked branch and preserve the open
+question of its final. Distinguish the three 適 cuts
+and restore 滴 without equating its gloss with the hoof.
+
+**Next review batches.** Continue at 07-13. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

@@ -1098,6 +1098,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṅet} ‘a rainbow’', rainbow)
         self.assertIn(r'\textit{ṅeyH} ‘a rainbow’', rainbow)
 
+    def test_di_distinguishes_the_three_appropriate_readings(self):
+        suitable = self.entry('07-12').split(r'{\Large{適}}', 1)[1].split('\n擿', 1)[0]
+        self.assertIn(r'\textit{śiek} ‘enjoy, be agreeable', suitable)
+        self.assertIn(r'\textit{ciek} ‘go to’', suitable)
+        self.assertIn(r'\textit{tek} ‘follow’', suitable)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

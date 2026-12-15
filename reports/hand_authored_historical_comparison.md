@@ -3360,6 +3360,15 @@ comparison is **5,870 exact, 465 partial, 36 different
 and 106 literal no-reading**. The original comparison
 and parsed totals are unchanged.
 
+### Chapter 7: 帝
+
+Added exact forms make `07-12.json[1]` (揥) and
+`[14]` (適) partial. Restored 滴 brings the book to
+**9,729 parsed occurrences across 1,254 series**.
+Frozen curation totals are **5,868 exact, 467 partial,
+36 different and 106 literal no-reading**. The original
+comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
