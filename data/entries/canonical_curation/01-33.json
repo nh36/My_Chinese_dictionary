@@ -1,0 +1,68 @@
+{
+  "id": "01-33",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-33",
+    "rhyme_section": 1,
+    "series_number": 33,
+    "k_tokens": [
+      "80"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 77
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-33-馭-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-33:1",
+      "character": "馭",
+      "before": "\\textit{ṅiəH};\t%ngjoH\t0080a",
+      "after": "\\textit{ṅiəH} ‘drive or control horses’;\t%ngjoH\t0080a",
+      "readings": [
+        {
+          "reading": "ṅiəH",
+          "fanqie": "牛倨切",
+          "english_gloss": "drive or control horses",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2291",
+            "url": "https://ytenx.org/kyonh/sieux/2291/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 牛倨 defines 馭 as driving horses. It immediately follows 御 and 語 in the same small rhyme, but likeness of sound does not unite all their words. The received Shuowen cites the horse-and-hand graph as an old writing of 御. The Guangyun still lists the two separately and its 馭 gloss is narrower. Retain the independent K. 80 heading and cross-reference the written 午 branch (\\gsclink{01-30}). Do not transfer the ‘meet’ comparison or the rising 禦 reading to 馭.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-33, p. 52"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 80"
+      },
+      {
+        "work": "說文解字",
+        "citation": "彳部 御，古文馭"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2291"
+      },
+      {
+        "work": "教育部異體字字典",
+        "citation": "A04621 馭",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=51267&la=0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": "01-31",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-31",
+    "rhyme_section": 1,
+    "series_number": 31,
+    "k_tokens": [
+      "79",
+      "67"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 77
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-31-魚-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-31:1",
+      "character": "魚",
+      "before": "\\textit{ṅiə};\t%ngjo\t0079a",
+      "after": "\\textit{ṅiə} ‘fish; also a surname’;\t%ngjo\t0079a",
+      "readings": [
+        {
+          "reading": "ṅiə",
+          "fanqie": "語居切",
+          "english_gloss": "fish; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 226",
+            "url": "https://ytenx.org/kyonh/sieux/226/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-31-漁-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-31:1",
+      "character": "漁",
+      "before": "\\textit{ṅiə};\t%ngjo\t0079g",
+      "after": "\\textit{ṅiə} ‘catch fish; also a water name in Yuyang’;\t%ngjo\t0079g",
+      "readings": [
+        {
+          "reading": "ṅiə",
+          "fanqie": "語居切",
+          "english_gloss": "catch fish; also a water name in Yuyang",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 226",
+            "url": "https://ytenx.org/kyonh/sieux/226/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-31-䱷-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-31:1",
+      "character": "䱷",
+      "before": "\\textit{ṅiə};\t%ngjo\t0079m",
+      "after": "\\textit{ṅiə} ‘fish, also in the expression fishing and hunting’;\t%ngjo\t0079m",
+      "readings": [
+        {
+          "reading": "ṅiə",
+          "fanqie": "語居切",
+          "english_gloss": "fish, also in the expression fishing and hunting",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 226",
+            "url": "https://ytenx.org/kyonh/sieux/226/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-31-穌-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-31:1",
+      "character": "穌",
+      "before": "\\textit{su};\t%su\t0067a",
+      "after": "\\textit{su} ‘rest, recover or come back to life’;\t%su\t0067a",
+      "readings": [
+        {
+          "reading": "su",
+          "fanqie": "素姑切",
+          "english_gloss": "rest, recover or come back to life",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 288",
+            "url": "https://ytenx.org/kyonh/sieux/288/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-31-蘇-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-31:1",
+      "character": "蘇",
+      "before": "\\textit{su}.\t%su\t0067c",
+      "after": "\\textit{su} ‘perilla or sappanwood; also a surname’.\t%su\t0067c",
+      "readings": [
+        {
+          "reading": "su",
+          "fanqie": "素姑切",
+          "english_gloss": "perilla or sappanwood; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 288",
+            "url": "https://ytenx.org/kyonh/sieux/288/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 魚 names fish and also occurs as a surname. Under 語居 the Guangyun has 漁 for catching fish and for a water name; 𩼪 and 䰻 refer back to 漁. Its exact 䱷 gives fishing and hunting, then refers back to the same word. This supports the inherited reading and keeps 䱷 distinct from 獻 ‘present’, despite the graphic similarity. Karlgren groups the old tiger-bearing variant here but leaves the role of the tiger uncertain. Do not infer that 虍 is its phonetic. The separate 素姑 branch has 穌 ‘rest or revive’ and 蘇 for the herb and the sappanwood. The received Shuowen also interprets the 穌 graph through gathering grain; that does not make ‘sheaf’ the Guangyun gloss. Schuessler and Baxter–Sagart distinguish the K. 67 reconstruction from the ordinary fish word. Preserve the inherited subgroup and leave the original function of the fish element in 穌 open.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-31, p. 52"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 79, 67"
+      },
+      {
+        "work": "說文解字",
+        "citation": "魚部 魚、漁、穌；艸部 蘇"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 226, 288"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0067a, 0067c, 0079g, 0079m"
+      }
+    ]
+  }
+}

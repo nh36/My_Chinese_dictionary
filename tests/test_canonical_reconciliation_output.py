@@ -224,6 +224,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{huX} ‘the sound of exertion, in 許許’', assent)
         self.assertIn(r'\textit{huX} ‘the bank of a body of water’', bank)
 
+    def test_fish_subgroup_and_two_horse_entries_keep_their_own_glosses(self):
+        fish = self.entry('01-31').split(r'\par ', 1)[0]
+        fishing, recovery = fish.split(r'\item {\Large{穌}}', 1)
+        self.assertIn(r'\textit{ṅiə} ‘fish, also in the expression fishing and hunting’', fishing)
+        self.assertIn(r'\textit{su} ‘rest, recover or come back to life’', recovery)
+        keeper = self.entry('01-32').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{ṅiəH},', keeper)
+        self.assertIn(r'\textit{ṅiəX} ‘keep horses; also a surname’', keeper)
+        driver = self.entry('01-33').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{ṅiəH} ‘drive or control horses’', driver)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

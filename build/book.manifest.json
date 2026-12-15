@@ -1059,8 +1059,8 @@
     {
       "gsc_id": "01-31",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-31}\n\\paragraph{\\textoversetlarge{01-31}{\\huge{魚}}}\n{\\large{ṅa}},\n%魚\t%yu2\n\\textit{ṅiə};\t%ngjo\t0079a\n漁\t%yu2\n{\\large{\\textsuperscript{aq·}ṅa}},\n\\textit{ṅiə};\t%ngjo\t0079g\n䱷\\footnote{I need to look into this character more.}\t%yu2\n\\textit{ṅiə};\t%ngjo\t0079m\n%\\paragraph{\\textoversetlarge{01-31}\n\\begin{itemize}[noitemsep]\n    \\item {\\Large{穌}}\n{\\large{ṅa\\textsuperscript{·gran}}} = {\\large{sa}},\n%穌\t%su1\n\\textit{su};\t%su\t0067a\n蘇\t%su1\n{\\large{\\textsuperscript{herb·}sa}},\n\\textit{su}.\t%su\t0067c\n\\end{itemize}",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-31}\n\\paragraph{\\textoversetlarge{01-31}{\\huge{魚}}}\n{\\large{ṅa}},\n%魚\t%yu2\n\\textit{ṅiə} ‘fish; also a surname’;\t%ngjo\t0079a\n漁\t%yu2\n{\\large{\\textsuperscript{aq·}ṅa}},\n\\textit{ṅiə} ‘catch fish; also a water name in Yuyang’;\t%ngjo\t0079g\n䱷\\footnote{I need to look into this character more.}\t%yu2\n\\textit{ṅiə} ‘fish, also in the expression fishing and hunting’;\t%ngjo\t0079m\n%\\paragraph{\\textoversetlarge{01-31}\n\\begin{itemize}[noitemsep]\n    \\item {\\Large{穌}}\n{\\large{ṅa\\textsuperscript{·gran}}} = {\\large{sa}},\n%穌\t%su1\n\\textit{su} ‘rest, recover or come back to life’;\t%su\t0067a\n蘇\t%su1\n{\\large{\\textsuperscript{herb·}sa}},\n\\textit{su} ‘perilla or sappanwood; also a surname’.\t%su\t0067c\n\\end{itemize}\n\n% Proposed additions from imported sources for 01-31\n\\par Exact 魚 names fish and also occurs as a surname. Under 語居 the Guangyun has 漁 for catching fish and for a water name; 𩼪 and 䰻 refer back to 漁. Its exact 䱷 gives fishing and hunting, then refers back to the same word. This supports the inherited reading and keeps 䱷 distinct from 獻 ‘present’, despite the graphic similarity. Karlgren groups the old tiger-bearing variant here but leaves the role of the tiger uncertain. Do not infer that 虍 is its phonetic. The separate 素姑 branch has 穌 ‘rest or revive’ and 蘇 for the herb and the sappanwood. The received Shuowen also interprets the 穌 graph through gathering grain; that does not make ‘sheaf’ the Guangyun gloss. Schuessler and Baxter–Sagart distinguish the K. 67 reconstruction from the ordinary fish word. Preserve the inherited subgroup and leave the original function of the fish element in 穌 open.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-31:1",
@@ -1074,15 +1074,22 @@
               "魚"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-31-魚-attested-readings",
+            "01-31-漁-attested-readings",
+            "01-31-䱷-attested-readings",
+            "01-31-穌-attested-readings",
+            "01-31-蘇-attested-readings"
+          ]
         }
       ]
     },
     {
       "gsc_id": "01-32",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-32}\n\\paragraph{\\textoversetlarge{01-32}{\\huge{圉}}}\n%圉\t%yu3\n\\textit{ṅiəH},\t%ngjoH\t0081a\n%圉\t%yu3\n\\textit{ṅiəX};\t%ngjoX\t0081a",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-32}\n\\paragraph{\\textoversetlarge{01-32}{\\huge{圉}}}\n%圉\t%yu3\n\\textit{ṅiəH},\t%ngjoH\t0081a\n%圉\t%yu3\n\\textit{ṅiəX} ‘keep horses; also a surname’;\t%ngjoX\t0081a\n\n% Proposed additions from imported sources for 01-32\n\\par Exact 魚巨 gives horse keeping and a surname. The received Shuowen explains the confinement graph and separately gives the keeper of horses. The Jiyun still has a rising cut. Compare 圄 ‘prison’ in \\gsclink{01-29}; their overlap in the enclosure word does not identify their written phonetics. Karlgren discusses the early manacle and enclosure forms and the loan for the instrument otherwise written 敔. The inherited departing form also occurs in Mand2MC, but its listed Guangyun evidence does not establish a departing head. It is retained as unverified, not assigned the rising gloss. Schuessler prints only the rising form.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-32:1",
@@ -1096,15 +1103,18 @@
               "圉"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-32-圉-attested-readings"
+          ]
         }
       ]
     },
     {
       "gsc_id": "01-33",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-33}\n\\paragraph{\\textoversetlarge{01-33}{\\huge{馭}}}\n%馭\t%yu4\n\\textit{ṅiəH};\t%ngjoH\t0080a",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-33}\n\\paragraph{\\textoversetlarge{01-33}{\\huge{馭}}}\n%馭\t%yu4\n\\textit{ṅiəH} ‘drive or control horses’;\t%ngjoH\t0080a\n\n% Proposed additions from imported sources for 01-33\n\\par Exact 牛倨 defines 馭 as driving horses. It immediately follows 御 and 語 in the same small rhyme, but likeness of sound does not unite all their words. The received Shuowen cites the horse-and-hand graph as an old writing of 御. The Guangyun still lists the two separately and its 馭 gloss is narrower. Retain the independent K. 80 heading and cross-reference the written 午 branch (\\gsclink{01-30}). Do not transfer the ‘meet’ comparison or the rising 禦 reading to 馭.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-33:1",
@@ -1118,7 +1128,10 @@
               "馭"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-33-馭-attested-readings"
+          ]
         }
       ]
     },

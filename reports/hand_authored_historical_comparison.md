@@ -2590,3 +2590,13 @@ The new cuts are 五加 `ṅae` for 吾 in 允吾 and 魚巨
 `ṅiəX` for the walking word 衙. The 仵 and 許 pairs
 retain their inherited forms with separately cited glosses.
 Frozen counts and no-reading dispositions are unchanged.
+
+### Chapter 1: 魚/穌, 圉 and 馭
+
+The book has 9,636 parsed occurrences across 1,246 series.
+The original comparison now has 554 identical displays,
+268 display-only differences and 90 reading-set differences.
+The seven changes are glosses, not altered reading sets:
+five in 魚/穌, rising 圉 and departing 馭. The
+unverified departing 圉 is retained without a gloss.
+Frozen counts and no-reading dispositions are unchanged.

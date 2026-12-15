@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 375 bounded series
+It covers 1,305 historical series identifiers, with 378 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2964,8 +2964,16 @@ independent Jiyun evidence; the waterbank word 滸 is not
 a gloss of 許. Keep the 御 driving and meeting
 comparisons distinct.
 
+**魚/穌, 圉 and 馭 reviewed.** Keep exact 䱷 ‘fish and
+hunt’ distinct from 獻 and the recovery word 穌; the
+early use of the fish element in 穌 remains open. Only
+the exact rising 圉 receives the horse-keeper gloss;
+the inherited departing form remains unverified.
+Keep the independent K. 80 馭 despite its relationship
+to 御, and do not transfer the ‘meet’ sense.
+
 **Next review batches.** Continue in Schuessler order
-with 01-31 魚/穌, 01-32 圉 and 01-33 馭, then the
+with 01-34 牙 and 01-35 吳, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
