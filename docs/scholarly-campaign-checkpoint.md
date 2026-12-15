@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 506 bounded series
-reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
-document plan and 55 remain outside it.
+It covers 1,305 historical series identifiers, with 512 bounded series
+reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
+document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-53 have none. The three previously flagged as cross-reference-only have
+52 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3201,8 +3201,17 @@ beam and grain, the burial and storage words, the three
 The separate 廧 position refers to the same received
 wall head in 爿; the early meaning of 爿 remains open.
 
-**Next review batches.** Adjudicate the printed 03-51
-reference to 03-49 and continue through 03-52–03-69, then the other
+**床, 匠, 桑/顙, 喪, 相 and 𡙁 reviewed.** Schuessler
+p. 86 prints 床 at 03-51 and explicitly equates it with
+03-49/727r 牀. Guangyun lists 床 as the popular spelling
+under 士莊; retain the reading at 03-49 without a second
+entry. Restore the independent split 03-53 table with
+level 桑 and rising 顙. Keep the two 喪 cuts distinct
+through their adjacent 𠸶 witnesses. Separate looking
+and office senses of 相 from the frost subgroup, and
+keep 𡙁 as a comparison with received 爽.
+
+**Next review batches.** Continue through 03-57–03-69, then the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

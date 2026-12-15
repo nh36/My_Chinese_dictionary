@@ -2909,6 +2909,14 @@ keys partial without dropping the archived forms. The frozen counts
 are 6,006 exact, 336 partial, 29 different and 106 literal no-reading
 keys, all adjudicated. The original comparison is unchanged.
 
+### Chapter 3: 床, 匠, 桑/顙, 喪, 相 and 𡙁
+
+Restoring the split K. 704 table adds two occurrences and one
+series, bringing the book to 9,658 occurrences across 1,247
+series. The printed 床 position has no frozen proposal and
+refers to the same 士莊 reading as 牀 at 03-49. The frozen counts
+and original comparison are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

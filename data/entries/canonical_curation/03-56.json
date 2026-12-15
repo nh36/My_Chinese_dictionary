@@ -88,8 +88,8 @@
       },
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
-      "transliteration_latex": "{\\large{saṅ₃}},",
-      "render_latex": "𡙁\t%shuang3\n{\\large{saṅ₃}},\n\\textit{ṣiaṅX};\t%0733a",
+      "transliteration_latex": "{\\large{saṅ₄}},",
+      "render_latex": "𡙁\t%shuang3\n{\\large{saṅ₄}},\n\\textit{ṣiaṅX};\t%0733a",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -175,9 +175,47 @@
     ],
     "head_gloss": "variant of 爽",
     "head_note": "Local Wiktionary data treats 𡙁 as a variant of 爽, so the missing-series head can inherit the 爽-series root.",
-    "display_root": "saṅ₃",
+    "display_root": "saṅ₄",
     "base_root": "saṅ",
-    "ordinal": 3,
+    "ordinal": 4,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "03-56-𡙁-ṣiaṅX",
+      "status": "approved",
+      "target": {
+        "character": "𡙁",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5412"
+        }
+      },
+      "reading": "ṣiaṅX",
+      "english": "bright or go astray, compared with received 爽",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 733"
+      }
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The printed head is 𡙁. The received 疎兩 material gives 爽 following 𤕤, with brightness and discrepancy among the glosses. Preserve the printed earlier graph and the comparison rather than styling it an independently headed Guangyun reading. Karlgren's dancing-person interpretation remains tentative.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "03-56, p. 87"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 733"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1810, under 𤕤 and 爽"
+      }
+    ]
   }
 }

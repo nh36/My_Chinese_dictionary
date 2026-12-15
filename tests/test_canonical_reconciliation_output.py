@@ -636,6 +636,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(wall, bed)
         self.assertIn(wall, self.entry('03-50'))
 
+    def test_sang_restores_split_table_without_duplicating_bed_reading(self):
+        self.assertNotIn(r'\gsctarget{03-51}', self.book)
+        self.assertIn(r'\textit{dẓiaṅ} ‘a bed or sleeping platform’', self.entry('03-49'))
+        tree = self.entry('03-53')
+        self.assertIn(r'\large{saṅ₃}', tree)
+        self.assertIn(r'\textit{saṅ} ‘a mulberry tree; also a surname’', tree)
+        self.assertIn(r'\textit{saṅX} ‘the forehead’', tree)
+        self.assertIn(r'\large{saṅ₄}', self.entry('03-56'))
+        mourning = self.entry('03-54')
+        self.assertIn(r'\textit{saṅ} ‘death or mourning, also written 𠸶’', mourning)
+        self.assertIn(r'\textit{saṅH} ‘lose or perish, also written 𠸶’', mourning)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

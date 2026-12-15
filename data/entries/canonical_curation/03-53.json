@@ -1,0 +1,101 @@
+{
+  "id": "03-53",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "03-53",
+    "rhyme_section": 3,
+    "series_number": 53,
+    "k_tokens": [
+      "704"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 112
+  },
+  "resolved_series_root": {
+    "character": "桑",
+    "root": "saṅ",
+    "display_root": "saṅ₃",
+    "source": "Schuessler's OCM reconstruction of the printed K. 704 head; provisional",
+    "status": "provisional",
+    "base_root": "saṅ",
+    "ordinal": 3,
+    "numbering_source": "document_order_occurrence"
+  },
+  "proposed_additions": [
+    {
+      "character": "桑",
+      "transliteration_latex": "{\\large{saṅ₃}},",
+      "render_latex": "桑\n{\\large{saṅ₃}},\n\\textit{saṅ};",
+      "mc_resolution": {
+        "display_forms": [
+          "saṅ"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "saṅ",
+          "english": "a mulberry tree; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 842",
+              "url": "https://ytenx.org/kyonh/sieux/842/"
+            }
+          ],
+          "fanqie": "息郎切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "顙",
+      "transliteration_latex": "{\\large{saṅ}},",
+      "render_latex": "顙\n{\\large{saṅ}},\n\\textit{saṅX};",
+      "mc_resolution": {
+        "display_forms": [
+          "saṅX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "saṅX",
+          "english": "the forehead",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1833",
+              "url": "https://ytenx.org/kyonh/sieux/1833/"
+            }
+          ],
+          "fanqie": "蘇朗切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Schuessler's split heading introduces the two entries under K. 704. The received heads distinguish the tree at 息郎 and the forehead at 蘇朗. 桒 is a popular spelling of the tree word. Keep the forehead compound with its independently cut reading, and do not merge the mourning word 喪 into the botanical head (\\gsclink{03-54}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "03-53 (K. 704), p. 87"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 704"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 842, 1833"
+      }
+    ]
+  }
+}
