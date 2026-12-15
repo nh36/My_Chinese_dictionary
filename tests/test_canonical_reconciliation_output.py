@@ -1121,6 +1121,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_chapter_eight_keeps_yokes_and_obstruction_under_distinct_graphs(self):
+        yoke, obstruction = self.entry('08-04').split('\n軶', 1)[1].split('\n阸', 1)
+        self.assertIn(r'\textit{qeak} ‘the yoke of a vehicle’', yoke)
+        self.assertIn(r'\textit{qeaH} ‘block;', obstruction)
+        self.assertIn(r'\textit{qeak} ‘obstruct or confine;', obstruction)
+        hanging = self.entry('08-05').split('\n縊', 1)[1].split('\n隘', 1)[0]
+        self.assertIn(r'\textit{qeyH} ‘hang oneself’', hanging)
+        self.assertIn(r'\textit{qyieH} ‘die by hanging oneself’', hanging)
+
     def test_chapter_eight_distinguishes_the_vessel_and_vehicle_cuts(self):
         locality = self.entry('08-02').split('\n搹', 1)[0]
         self.assertIn(r'\textit{keak} ‘a county, ford or surname;', locality)

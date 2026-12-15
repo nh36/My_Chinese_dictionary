@@ -3498,6 +3498,13 @@ displacing the archived departing form. Frozen totals are
 literal no-reading keys. The parsed and original counts
 are unchanged.
 
+### Chapter 8: 戹 and 益
+
+The two exact 阸 and 縊 cuts are separately glossed,
+without transferring the checked distress comparison
+to exact 隘. The parsed, original, and frozen counts
+are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

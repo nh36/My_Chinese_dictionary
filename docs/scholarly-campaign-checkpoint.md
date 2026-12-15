@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 691 bounded series
+It covers 1,305 historical series identifiers, with 693 bounded series
 reviews complete. Of the 1,305 identifiers, 1,259 are in the canonical
 document plan and 46 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3640,7 +3640,12 @@ the aspirated comparison, both 轚 cuts and the two departing
 and surname. Keep the shared ritual-medium gloss for 覡: the
 received rhyme-book and the Shuowen reverse the gender assignments.
 
-**Next review batches.** Continue at 08-04. Clearing the frozen
+**戹 and 益 reviewed.** Distinguish calamity and the yoke from
+the checked and departing 阸 heads. Both exact 縊 cuts concern
+hanging; keep them apart from checked grasping, narrowness,
+and the inherited distress comparison.
+
+**Next review batches.** Continue at 08-06. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
