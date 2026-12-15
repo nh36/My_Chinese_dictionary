@@ -1826,3 +1826,12 @@ are 5,938 exact, 196 partial, 15 different, and 328 without
 parsed same-series readings. 十 and 什 match; 汁 expands.
 One local surface differs in readings and two in display only.
 Prior dispositions leave 246 unadjudicated no-reading flags.
+
+### 37-06 答: separate the answer and bean heads and their derivatives
+
+The book has 8,790 parsed occurrences across 1,053 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,940 exact, 197 partial, 15 different, and 325 without
+parsed same-series readings. 答 and 荅 match; 嗒 expands.
+Two local surfaces differ in readings and two in display only.
+Prior dispositions leave 243 unadjudicated no-reading flags.

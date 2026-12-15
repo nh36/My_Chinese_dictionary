@@ -1517,6 +1517,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{cimH} ‘sew or prick', needle)
         self.assertNotIn('\n拾\n', body)
 
+    def test_da_retains_separate_answer_and_bean_heads_and_tasting_readings(self):
+        body = self.entry('37-06')
+        answer, bean = body.split(r'\item {\Large{荅}}', 1)
+        self.assertIn(r'\textit{təp} ‘answer or respond', answer)
+        self.assertIn('\n撘\n', answer)
+        self.assertIn(r'\textit{təp} ‘small beans', bean)
+        self.assertIn('\n搭\n', bean)
+        taste = bean.split('\n嗒\n', 1)[1].split('\n搭\n', 1)[0]
+        self.assertIn(r'\textit{təp} ‘lick or taste', taste)
+        self.assertIn(r'\textit{thap} ‘forgetful', taste)
+        self.assertIn(r'\textit{thəp} ‘as if', taste)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

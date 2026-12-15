@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 154 bounded series
-reviews complete. Of the 1,305 identifiers, 1,056 are in the canonical
-document plan and 249 remain outside it.
-Of the inactive identifiers, 195 have a historical generated record and
+It covers 1,305 historical series identifiers, with 155 bounded series
+reviews complete. Of the 1,305 identifiers, 1,057 are in the canonical
+document plan and 248 remain outside it.
+Of the inactive identifiers, 194 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 328 same-series no-reading flags, 288 are in unclosed
+Of 325 same-series no-reading flags, 285 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 247 unclosed-series no-reading flags outside these
+That leaves 244 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 246 flags are in inactive
+the sell word 賣 `meaH`. The other 243 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2261,6 +2261,15 @@ county-name spelling beside 䦹 and 𨙩. Preserve level 針
 reassigning its phonetic. 拾 remains with 合, and 卙 and
 𠦫 are not interchangeable. 十 and 什 match; 汁 expands.
 The history of the numeral and needle words remains open.
+
+**37-06 答 — bounded review complete.** Sixteen graphs and
+twenty graph–reading pairs. Separate exact 答 ‘respond’ and
+荅 ‘small beans’ at 都合 and distinguish exact 畣, later 畗,
+and Dunhuang 𣌭. Keep the 答 and 荅 branches, including 撘
+versus 搭, two exact cuts of 褡, and exact versus cited 鞳.
+The licking and forgetfulness cuts of 嗒 are separate;
+the Jiyun supplies a third attestation. 答 and 荅 match;
+嗒 expands. The original function of 合 remains open.
 
 ## Deferred expansion beyond the reviewed series
 
