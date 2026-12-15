@@ -2352,3 +2352,14 @@ exact, 231 partial, 25 different, and 155 no-reading keys.
 The additional witnessed readings of 涉, 苶 and 扱 account for
 the three new partial keys. 50 flags across 41 series remain
 unadjudicated.
+
+### Chapter 36: five bounded reviews
+
+The book has 9,365 parsed occurrences across 1,210 series.
+The original comparison is unchanged. Frozen curation has 6,071
+exact, 232 partial, 25 different, and 149 no-reading keys.
+The frozen key 豓 matches as a variant of the restored printed
+head 豔; 銛 is partial because the frozen key covers only one
+of its three Guangyun cuts. The historical 夏/廈/厦 placements
+are already adjudicated. 44 flags across 36 series remain
+unadjudicated.

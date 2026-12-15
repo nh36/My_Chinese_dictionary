@@ -137,6 +137,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(tiles, r'\n搨\n[^\n]+\n\\textit\{tap\} ‘strike[^\n]+\n\\textit\{thop\} ‘take a rubbing')
         self.assertRegex(tiles, r'\n蹋\n[^\n]+\n\\textit\{dap\} ‘tread or trample')
 
+    def test_chapter_36_preserves_printed_beauty_head_and_distinct_metal_cuts(self):
+        beauty = self.entry('36-13').split(r'\par ', 1)[0]
+        self.assertIn(r'\huge{豔}', beauty)
+        self.assertRegex(beauty, r'\n豓\n[^\n]+\n\\textit\{yiemH\} ‘beautiful, a spelling of 豔')
+        metal = self.entry('36-16').split(r'\par ', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)\}', metal.split('\n甜\n', 1)[0]),
+                         ['siem', 'themX', 'kwat'])
+        self.assertRegex(metal, r'\\item \{\\Large\{懖\}\}[^\n]*\n[^\n]+\n[^\n]+\n𦗾\n')
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
