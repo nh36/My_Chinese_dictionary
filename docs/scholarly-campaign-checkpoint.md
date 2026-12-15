@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 565 bounded series
+It covers 1,305 historical series identifiers, with 569 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3312,9 +3312,17 @@ the exact surname cut of 佴, the two exact 咡 heads
 and the inherited rising comparison. Keep both 眲
 heads without claiming the onset of 恥 is settled.
 
-**Next review batches.** Continue with 04-41–04-44
-(而, 災, 再 and 采/彩), then 04-45 onward. Clearing
-the frozen no-reading queue is not campaign completion.
+**而, 災, 再 and 采/彩 reviewed.** Distinguish both
+鮞 readings. Level 陾 refers to the preceding exact
+𨼏 place head; the rising multitude belongs to 陾.
+Link the two fire spellings to 烖 without deciding the
+proposed phonetic at 04-50. 再 has one received cut.
+Keep gathering and colour apart from departing
+appanage 埰 and vegetable 菜.
+
+**Next review batches.** Continue with 04-45 才 and
+the independent 04-46 纔 table. Clearing the frozen
+no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

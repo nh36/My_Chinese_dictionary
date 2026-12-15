@@ -824,6 +824,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ñiX};', mouth)
         self.assertIn(r'\textit{nəyH} ‘a surname’', ear)
 
+    def test_er_distinguishes_the_place_name_from_the_rising_multitude(self):
+        er = self.entry('04-41')
+        for reading, gloss in (
+            ('ñi', 'fish roe'),
+            ('ñiuwk', 'fish roe; also a fish name'),
+            ('ñi', 'a place name, as for preceding 𨼏'),
+            ('nuwX', 'a multitude, in 眾陾'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', er)
+        self.assertIn(r'烖 (\gsclink{04-45})', self.entry('04-42'))
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
