@@ -466,6 +466,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{thak} ‘support something with the hand', stone)
         self.assertIn(r'\textit{ciek} ‘pick up or gather, also written 摭’', stone)
 
+    def test_tuo_separates_the_ritual_and_buddhist_readings(self):
+        section = self.entry('02-22')
+        for form, gloss in (
+            ('ṭae', 'in the Buddhist transcription 達利咤'),
+            ('ṭhae', 'disappointed, in 侘傺'),
+            ('tuH', 'set down the wine cup as an offering'),
+            ('ṭaeH', 'make an offering by setting down the wine cup'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}’', section)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

@@ -2825,3 +2825,11 @@ Those two frozen keys become partial; no archived reading is
 dropped. The frozen counts are 6,085 exact, 257 partial,
 29 different and 106 literal no-reading keys, all adjudicated.
 The original comparison is unchanged.
+
+### Chapter 2: 庶, 炙, 尺, 辵 and 乇
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+Exact readings make 咤, 侘 and 㓃 partial matches without
+dropping the archived readings. The frozen counts are 6,082
+exact, 260 partial, 29 different and 106 literal no-reading keys,
+all adjudicated. The original comparison is unchanged.

@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 433 bounded series
+It covers 1,305 historical series identifiers, with 438 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3111,8 +3111,14 @@ cross-references and no merger of the received series. Distinguish
 measuring from standards and from crossing water. Restore exact
 拓 at 之石 beside the inherited 他各 reading.
 
-**Next review batches.** Continue with 02-18–02-22
-(庶, 炙, 尺, 辵 and 乇), then through the other
+**庶, 炙, 尺, 辵 and 乇 reviewed.** Distinguish the two
+cuts of 庶 and link the received gathering and treading spellings.
+Keep the two cooking cuts of 炙, the exact 尺 measure, and
+the exact walk-and-stop gloss of 辵 distinct. Separate the later
+乇 evidence from the exact 咤, 侘 and 㓃 cuts.
+
+**Next review batches.** Continue with 02-23–02-27
+(㡿, 赤, 睪, 射 and 亦), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
