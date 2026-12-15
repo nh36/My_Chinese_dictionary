@@ -1988,6 +1988,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         mai = self.entry('27-13').split(r'\par ', 1)[0]
         self.assertNotRegex(mai, r'\n[玟玫]')
 
+    def test_chapter_33_preserves_distinct_witnesses_and_the_bin_branch(self):
+        yin = self.entry('33-10').split(r'\par ', 1)[0]
+        self.assertRegex(yin, r'\n𡁋\n[^\n]+\n\\textit\{qwənX\} ‘a small mouth')
+        self.assertRegex(yin, r'\n䭡\n[^\n]+\n\\textit\{qwənH\} ‘visit[^\n]+\n'
+                              r'\\textit\{qənH\} ‘full')
+        self.assertRegex(self.entry('33-11'), r'\n錪\n[^\n]+\n\\textit\{tenX\}[^\n]+\n\\textit\{thenX\}')
+        self.assertRegex(self.entry('33-18'), r'\n酳\n[^\n]+\n\\textit\{yinH\} ‘rinse the mouth with wine')
+        fen = self.entry('33-34').split(r'\par ', 1)[0]
+        self.assertRegex(fen, r'\\item \{\\Large\{彬\}\}[\s\S]+?\n霦\n[^\n]+\n\\textit\{pin\} ‘the shine of jade')
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

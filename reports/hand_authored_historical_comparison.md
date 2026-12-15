@@ -2228,3 +2228,11 @@ entry retains `min` and adds exact 莫杯 `mwəy`. The book still has
 8,997 parsed occurrences across 1,100 series. Frozen curation has
 5,988 exact, 208 partial, 20 different, and 261 no-reading keys.
 The unadjudicated no-reading queue is unchanged.
+
+### Chapter 33: 隱/㥯, 典, 胤 and 焚/彬
+
+The book has 9,033 parsed occurrences across 1,104 series.
+The original comparison is unchanged. Frozen curation has 5,996
+exact, 208 partial, 20 different, and 253 no-reading keys. Eight
+formerly unmatched keys now match; 151 flags across 140 series
+remain unadjudicated.
