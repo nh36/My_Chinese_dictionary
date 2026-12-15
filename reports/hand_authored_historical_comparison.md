@@ -2385,3 +2385,13 @@ The six formerly unmatched keys now match. The exact 帀 and
 迊 heads are distinct from later 匝, and exact 集 and 雜 keep
 their separate graph branches. 29 flags across 26 series remain
 unadjudicated; none is in chapter 37.
+
+### Chapter 38: six further bounded reviews
+
+The book has 9,458 parsed occurrences across 1,226 series.
+The original comparison is unchanged. Frozen curation has 6,087
+exact, 237 partial, 26 different, and 127 no-reading keys.
+Seven formerly unmatched keys now have a reading in the same
+series: five match, 碞 expands to two cuts, and the frozen level
+儑 is replaced by three attested cuts. 22 flags across 20 series
+remain unadjudicated.

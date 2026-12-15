@@ -165,6 +165,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(gather, r'\n磼\n[^\n]+\n\\textit\{dzəp\}')
         self.assertRegex(mix, r'\n䕹\n[^\n]+\n\\textit\{dzəp\} [^\n]+\n\\textit\{dzep\}')
 
+    def test_chapter_38_distinguishes_the_xun_measure_from_heating(self):
+        body = self.entry('38-17').split(r'\par ', 1)[0]
+        self.assertRegex(body, r"\n\\textit\{zim\} [^\n]+fathom measure[^\n]+\n𢒫")
+        self.assertRegex(body, r"\n燖\n[^\n]+\n\\textit\{ziem\} [^\n]+heat meat")
+        self.assertRegex(body, r"\n撏\n[^\n]+\n\\textit\{zim\} [^\n]+\n\\textit\{dzəm\} [^\n]+\n\\textit\{jiem\}")
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
