@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 356 bounded series
+It covers 1,305 historical series identifiers, with 357 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2887,8 +2887,14 @@ not an additional vehicle sense. 家 retains the distinct
 marriage and sowing derivatives and adds 幏 at both cloth
 cuts. The early graphic role of 豭 in 家 remains open.
 
+**叚 reviewed.** Keep the separate exact cuts of 假
+and the 集韻 lotus-leaf reading of 葭. Exact 蝦 and 鰕
+have different glosses; exact 𢱈 does not replace 椵.
+Early uses of 叚 for words later written 嘏 and 瑕 do
+not collapse their separate received entries.
+
 **Next review batches.** Continue in Schuessler order
-with 01-12 叚, 01-13 斝, 01-14 下 and 01-15 夏, then the
+with 01-13 斝, 01-14 下 and 01-15 夏, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

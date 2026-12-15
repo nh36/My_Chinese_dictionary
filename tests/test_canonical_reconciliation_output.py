@@ -208,11 +208,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         shell = rest.split('\n硨\n', 1)[1]
         self.assertIn(r'\textit{chiae} ‘in 硨磲, a shell substance’', shell)
 
-    def test_jia_keeps_both_cloth_readings_under_zhang(self):
+    def test_jia_keeps_both_readings_of_the_cloth_graph(self):
         body = self.entry('01-11').split(r'\par ', 1)[0]
         cloth = body.split('\n幏\n', 1)[1]
         self.assertIn(r'\textit{kae} ‘a textile of the southern commandery', cloth)
         self.assertIn(r'\textit{kaeH} ‘a textile used as 賨 cloth’', cloth)
+
+    def test_jia_distinguishes_the_borrowing_and_reed_expansions(self):
+        body = self.entry('01-12').split(r'\par ', 1)[0]
+        loan = body.split('\n假', 1)[1].split('\n嘏', 1)[0]
+        self.assertIn(r'\textit{kaeX} ‘temporarily; borrow', loan)
+        self.assertIn(r'\textit{kaeH} ‘borrow or grant', loan)
+        reed = body.split('\n葭', 1)[1].split('\n豭', 1)[0]
+        self.assertIn(r'\textit{kae} ‘a reed', reed)
+        self.assertIn(r'\textit{ḫae} ‘a lotus leaf', reed)
 
     def test_zhu_distinguishes_departing_head_from_voiced_derivatives(self):
         body = self.entry('01-09').split(r'\par ', 1)[0]

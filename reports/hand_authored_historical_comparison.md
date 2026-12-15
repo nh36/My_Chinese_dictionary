@@ -2468,3 +2468,14 @@ The original comparison now has 707 identical displays,
 Five inherited occurrences gain glosses with unchanged
 readings. 硨 and 幏 are separately attested additions.
 Frozen curation is unchanged.
+
+### 01-12 叚
+
+The book has 9,578 parsed occurrences across 1,246 series.
+The original comparison now has 696 identical displays,
+149 display-only differences and 67 reading-set differences.
+The two new reading-set flags are deliberate expansions:
+假 adds exact departing `kaeH`, and 葭 adds separately sourced
+集韻 `ḫae` for a lotus leaf. The other nine inherited
+occurrences gain glosses with unchanged readings. Frozen
+curation is unchanged.
