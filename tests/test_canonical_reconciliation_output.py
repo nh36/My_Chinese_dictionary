@@ -558,6 +558,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         ):
             self.assertIn(rf'\textit{{{form}}} ‘{gloss}', walking)
 
+    def test_ji_keeps_three_checked_cuts_and_xiang_marks_cited_spelling(self):
+        grain = self.entry('03-16')
+        for form, gloss in (
+            ('pik', 'a grain, in 皀粒'),
+            ('kip', 'the fragrance of grain'),
+            ('pip', 'the fragrance of grain'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}’', grain)
+        offering = self.entry('03-17')
+        self.assertIn(r'\textit{hiaṅX} ‘present or receive a sacrificial offering, a spelling cited under 亨’', offering)
+        self.assertIn(r'\textit{phaeṅ} ‘cook or boil, also written 烹’', offering)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

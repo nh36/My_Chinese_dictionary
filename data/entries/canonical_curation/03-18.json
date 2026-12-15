@@ -741,5 +741,99 @@
     "text": "The uvular value qaṅ is retained for the graphic element; Pang's uvular and uvular-lateral analyses and the etymological relationship of 餉 and 饟 do not require treating a lexical reconstruction as the value of the entire series. Schuessler compares material in other series \\parencite[78]{schuessler-2009}.",
     "status": "published",
     "provenance": "Canonical dictionary commentary approved in e275aef; transferred from renderer."
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "03-18-向-hiaṅH",
+      "status": "approved",
+      "target": {
+        "character": "向",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5223"
+        }
+      },
+      "reading": "hiaṅH",
+      "english": "face or turn toward; also a north-facing window",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2900",
+        "url": "https://ytenx.org/kyonh/sieux/2900/"
+      },
+      "fanqie": "許亮切"
+    },
+    {
+      "id": "03-18-向-śiaṅH",
+      "status": "approved",
+      "target": {
+        "character": "向",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5223"
+        }
+      },
+      "reading": "śiaṅH",
+      "english": "a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2897",
+        "url": "https://ytenx.org/kyonh/sieux/2897/"
+      },
+      "fanqie": "式亮切"
+    },
+    {
+      "id": "03-18-餉-śiaṅH",
+      "status": "approved",
+      "target": {
+        "character": "餉",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5224"
+        }
+      },
+      "reading": "śiaṅH",
+      "english": "bring food as a gift or provide a meal",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2897",
+        "url": "https://ytenx.org/kyonh/sieux/2897/"
+      },
+      "fanqie": "式亮切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "03-18-向-śiaṅH-add",
+      "status": "approved",
+      "target": {
+        "character": "向",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5223"
+        }
+      },
+      "add_display_forms": [
+        "śiaṅH"
+      ],
+      "provenance": "Exact Guangyun 式亮 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received window and facing senses take 許亮, while the surname head is at 式亮. That second cut also contains the provision word 餉, but the two glosses remain separate. Karlgren compares early graphs to a house with a window.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "03-18, p. 78"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 715"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2897, 2900"
+      }
+    ]
   }
 }

@@ -529,5 +529,135 @@
     "base_root": "qaṅ",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "03-17-享-haeṅ",
+      "status": "approved",
+      "target": {
+        "character": "享",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5225"
+        }
+      },
+      "reading": "haeṅ",
+      "english": "pass through or prosper, an inherited comparison with 亨",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 716"
+      }
+    },
+    {
+      "id": "03-17-享-hiaṅX",
+      "status": "approved",
+      "target": {
+        "character": "享",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5225"
+        }
+      },
+      "reading": "hiaṅX",
+      "english": "present or receive a sacrificial offering, a spelling cited under 亨",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1811, cited under 亨",
+        "url": "https://ytenx.org/kyonh/sieux/1811/"
+      },
+      "fanqie": "許兩切"
+    },
+    {
+      "id": "03-17-亨-haeṅ",
+      "status": "approved",
+      "target": {
+        "character": "亨",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5226"
+        }
+      },
+      "reading": "haeṅ",
+      "english": "pass through or succeed",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 869",
+        "url": "https://ytenx.org/kyonh/sieux/869/"
+      },
+      "fanqie": "許庚切"
+    },
+    {
+      "id": "03-17-亨-phaeṅ",
+      "status": "approved",
+      "target": {
+        "character": "亨",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5226"
+        }
+      },
+      "reading": "phaeṅ",
+      "english": "cook or boil, also written 烹",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 874",
+        "url": "https://ytenx.org/kyonh/sieux/874/"
+      },
+      "fanqie": "撫庚切"
+    },
+    {
+      "id": "03-17-亨-hiaṅX",
+      "status": "approved",
+      "target": {
+        "character": "亨",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5226"
+        }
+      },
+      "reading": "hiaṅX",
+      "english": "make an offering, also written 享",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1811",
+        "url": "https://ytenx.org/kyonh/sieux/1811/"
+      },
+      "fanqie": "許兩切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "03-17-享-hiaṅX-add",
+      "status": "approved",
+      "target": {
+        "character": "享",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5225"
+        }
+      },
+      "add_display_forms": [
+        "hiaṅX"
+      ],
+      "provenance": "廣韻 許兩 witness, not an exact Guangyun head."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 亨 has cuts for passage, cooking and offering; the last explicitly cites 享. The graphs were less rigidly distinguished in earlier writing. Keep the older reading comparison under 享 without calling it an independently headed 廣韻 spelling at 許庚. Karlgren's architectural interpretation is tentative about a temple.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "03-17, p. 78"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 716"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 869, 874, 1811"
+      }
+    ]
   }
 }

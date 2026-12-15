@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 471 bounded series
+It covers 1,305 historical series identifiers, with 476 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3160,8 +3160,14 @@ branches under 庚 and the exact rising 𡻚 beside the
 inherited level comparison. Distinguish all four 行
 cuts, the two 桁 senses and exact 荇's reference to 莕.
 
-**Next review batches.** Continue with 03-16–03-20
-(皀, 享, 向, 香 and 央), then through the other
+**皀, 享, 向, 香 and 央 reviewed.** Distinguish the three
+checked 皀 cuts and the four 曏 cuts. Separate cited 享
+from the three exact 亨 heads. Keep the surname 向, the
+independent 香 fragrance head and the multiple cuts of
+the water and basin words under 央.
+
+**Next review batches.** Continue with 03-21–03-25
+(影, 光, 黃, 皇 and 冏), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
