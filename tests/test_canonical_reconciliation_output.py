@@ -1665,6 +1665,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{khwanX} ‘a kind of fish', fish)
         self.assertIn(r'\textit{khwanH} ‘the sound of a fish striking a net', fish)
 
+    def test_huan_nests_the_hip_and_body_spellings_under_kuan(self):
+        body = self.entry('25-07').split(r'\par ', 1)[0]
+        animal, branch = body.split(r'\item {\Large{寬}}', 1)
+        wide, rest = branch.split('\n髖\n', 1)
+        bone, flesh = rest.split('\n臗\n', 1)
+        self.assertIn(r'\textit{ḫwan} ‘a mountain goat', animal)
+        self.assertNotIn('\n雈\n', animal)
+        self.assertIn(r'\textit{khwan} ‘be generous', wide)
+        self.assertIn(r'\textit{khwan} ‘the hinge of the thighs', bone)
+        self.assertIn(r'\textit{khwən} ‘the body or buttocks, also written 臗', bone)
+        self.assertIn(r'\textit{khwən} ‘the body or buttocks', flesh)
+        self.assertIn(r'\textit{khwan} ‘the hinge of the thighs', flesh)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

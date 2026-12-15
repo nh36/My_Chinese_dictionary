@@ -1945,3 +1945,12 @@ are 5,958 exact, 203 partial, 17 different, and 299 without
 parsed same-series readings. 款 and 窾 both match. All five
 local differences are display-only.
 Prior dispositions leave 217 unadjudicated no-reading flags.
+
+### 25-07 萈/寬: distinguish the animal, hip, and body readings
+
+The book has 8,878 parsed occurrences across 1,066 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,960 exact, 203 partial, 17 different, and 297 without
+parsed same-series readings. 萈 and 寬 both match. All four
+local differences are display-only.
+Prior dispositions leave 215 unadjudicated no-reading flags.
