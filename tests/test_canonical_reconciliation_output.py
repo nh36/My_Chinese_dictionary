@@ -894,6 +894,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{piyH} ‘a horse's reins’", reins)
         self.assertIn(r'\gsclink{05-36}', reins)
 
+    def test_bu_keeps_checked_negation_and_the_distinct_scooping_and_millet_cuts(self):
+        bu = self.entry('04-61')
+        self.assertIn(r'\textit{piut} ‘not, as 弗’', bu)
+        pou = bu.split('\n掊', 1)[1].split('\n踣', 1)[0]
+        for reading in ('puwX', 'baew', 'biuw', 'buw'):
+            self.assertIn(rf'\textit{{{reading}}} ‘', pou)
+        millet = bu.split('\n秠', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)}', millet), ['phiy', 'phiuw', 'phiyX', 'phiuwX'])
+        self.assertIn(r'\textit{bu} ‘in the Buddhist transcription 菩提’', bu)
+        self.assertIn(r'\textit{bək} ‘a plant, with a reference to the bu reading’', bu)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

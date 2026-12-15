@@ -3093,6 +3093,16 @@ parsed occurrences across 1,250 series. The exact received
 reading is 兵媚. Frozen and original comparison counts are
 unchanged from the 絲–奰 review.
 
+### Chapter 4: 不
+
+Restoring 邳, 陪, 菩 and 胚 brings the book to 9,671 parsed
+occurrences across 1,250 series. The added reading evidence
+makes 不, 培, 掊, 紑, 抔, 秠, 咅, 剖, 棓, 瓿 and 部 partial
+without removing the archived comparisons. The frozen counts
+are 5,926 exact, 414 partial, 31 different and 106 literal
+no-reading keys, all adjudicated. The original comparison
+is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

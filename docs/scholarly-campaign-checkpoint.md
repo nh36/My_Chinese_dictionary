@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 585 bounded series
+It covers 1,305 historical series identifiers, with 586 bounded series
 reviews complete. Of the 1,305 identifiers, 1,253 are in the canonical
 document plan and 52 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3364,7 +3364,16 @@ table. Exact 兵媚 gives the horse's reins. The early
 figure and the printed cloth comparison do not
 resolve their proposed historical relationship.
 
-**Next review batches.** Continue with 04-61 onward. Clearing the frozen
+**不 reviewed.** Add exact 分勿 alongside the
+level and rising negation; 甫救 is cited but has
+no separate head in the received collation. Distinguish
+both rising 否 cuts, the four exact cuts each of 掊 and 秠,
+and received 咅 from the 集韻 comparison of 㕻.
+Restore 邳, 陪, 菩 and 胚 while identifying the
+received embryo spelling as 肧. The older bird
+explanation does not settle the negation's origin.
+
+**Next review batches.** Continue with 04-62 onward. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
