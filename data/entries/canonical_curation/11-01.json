@@ -1,0 +1,70 @@
+{
+  "id": "11-01",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "11-01",
+    "rhyme_section": 11,
+    "series_number": 1,
+    "k_tokens": [
+      "1203"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 181
+  },
+  "proposed_additions": [
+    {
+      "character": "哭",
+      "render_latex": "哭\n{\\large{khok}},\n\\textit{khuwk};",
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "shengfu_character_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "khuwk"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khuwk",
+          "english": "cry aloud in grief",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3187, 空谷切",
+              "url": "https://ytenx.org/kyonh/sieux/3187/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact checked head concerns the sound of grief. The printed Lushai comparison concerns shrieking; it is neither another Chinese reading nor grounds for narrowing the received gloss.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "11-01, p. 156"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1203"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3187"
+      }
+    ]
+  },
+  "resolved_series_root": {
+    "character": "哭",
+    "root": "khok",
+    "base_root": "khok",
+    "display_root": "khok",
+    "status": "provisional",
+    "source": "Schuessler's printed form; provisional"
+  }
+}

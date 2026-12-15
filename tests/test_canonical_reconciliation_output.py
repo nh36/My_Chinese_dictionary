@@ -1329,6 +1329,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{mawX} ‘cover over with another layer’', covering)
         self.assertIn('Leave the historical root open.', covering)
 
+    def test_chapter_eleven_distinguishes_the_horn_from_the_title(self):
+        horn = self.entry('11-02')
+        self.assertIn(r'\textit{luwk} ‘in 角里先生, one of the Four Hoary Elders’', horn)
+        shell = self.entry('11-03').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{khaewk} ‘a hard outer shell or armour; also strike downwards’', shell)
+        self.assertNotIn('\n㺉', shell)
+        self.assertNotIn('\n𡉉', shell)
+
+    def test_chapter_eleven_preserves_the_exact_horse_and_stretch_cuts(self):
+        group = self.entry('11-21')
+        for reading in ('suwX', 'siəwṅX'):
+            self.assertIn(r'\textit{' + reading + '} ‘of a horse, run while shaking the bit’', group)
+        self.assertIn(r'\textit{ṭhik} ‘stretch or spread open’', group)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

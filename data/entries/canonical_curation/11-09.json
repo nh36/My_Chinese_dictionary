@@ -353,7 +353,7 @@
         "semantic_component": "頁"
       },
       "transliteration_latex": "{\\large{ṅok₂\\textsuperscript{·fac}}},",
-      "render_latex": "頊\t%xu4 / xù\n{\\large{ṅok₂\\textsuperscript{·fac}}},\n\\textit{hiəwk};\t%1216d",
+      "render_latex": "頊\t%xu4 / xù\n{\\large{ṅok₂\\textsuperscript{·fac}}},\n\\textit{hiəwk};\t%1216d\n\\textit{ṅiəwk};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -619,5 +619,99 @@
     "base_root": "ṅok",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "11-09-玉-ṅiəwk",
+      "status": "approved",
+      "target": {
+        "character": "玉",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8919"
+        }
+      },
+      "reading": "ṅiəwk",
+      "english": "jade",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3245",
+        "url": "https://ytenx.org/kyonh/sieux/3245/"
+      },
+      "fanqie": "魚欲切"
+    },
+    {
+      "id": "11-09-頊-hiəwk",
+      "status": "approved",
+      "target": {
+        "character": "頊",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8920"
+        }
+      },
+      "reading": "hiəwk",
+      "english": "in 顓頊, the name of Gao Yang; also solemn and respectful",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3246",
+        "url": "https://ytenx.org/kyonh/sieux/3246/"
+      },
+      "fanqie": "許玉切"
+    },
+    {
+      "id": "11-09-頊-ṅiəwk",
+      "status": "approved",
+      "target": {
+        "character": "頊",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8920"
+        }
+      },
+      "reading": "ṅiəwk",
+      "english": "a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3245",
+        "url": "https://ytenx.org/kyonh/sieux/3245/"
+      },
+      "fanqie": "魚欲切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "11-09-頊-ṅiəwk-add",
+      "status": "approved",
+      "target": {
+        "character": "頊",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8920"
+        }
+      },
+      "add_display_forms": [
+        "ṅiəwk"
+      ],
+      "provenance": "Exact Guangyun 魚欲 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received 玉 gloss and graphic account distinguish jade from 王. The two exact 頊 entries distinguish the 許玉 name and manner gloss from the 魚欲 surname. The printed external comparison does not make the two cuts synonymous.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "11-09, p. 157"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1216"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3245, 3246"
+      }
+    ]
   }
 }

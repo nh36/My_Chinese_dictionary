@@ -3731,6 +3731,17 @@ Restoring the independent printed position brings the book to
 9,746 parsed occurrences across 1,262 parsed series. The
 hand-authored and frozen proposal comparisons are unchanged.
 
+### Chapter 11: 哭 through 沐
+
+Restoring four independent printed tables brings the book to
+9,772 parsed occurrences across 1,266 parsed series. The
+hand-authored comparison is unchanged. The frozen proposal
+comparison is 5,736 exact, 599 partial, 36 different and 106
+adjudicated literal no-reading keys. All 19 changed keys move
+from exact to partial and retain their full archived reading sets:
+渥, 頊, 蠋, 襡, 噣, 濁, 鐲, 瘃, 谷, 耨, 嗾, 駷, 欶, 遫, 嗽, 漱,
+菐, 樸 and 轐. No key moves into the different or no-reading classes.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

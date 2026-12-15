@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 783 bounded series
-reviews complete. Of the 1,305 identifiers, 1,263 are in the canonical
-document plan and 42 remain outside it.
+It covers 1,305 historical series identifiers, with 807 bounded series
+reviews complete. Of the 1,305 identifiers, 1,269 are in the canonical
+document plan and 36 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-40 have none. The three originally flagged as cross-reference-only have
+34 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3853,8 +3853,16 @@ printed table. The rising and departing readings share the
 covering gloss. Later interchange with 冃 does not transfer
 all of that graph's readings. The historical root remains open.
 
-**Next review batches.** Continue with chapter 11, starting at
-11-01. Clearing the frozen
+**Chapter 11 complete.** Restore the independent 哭, 角, 㱿 and 曲
+tables. Separate the name-only 角 cut from the horn word. The
+clerical 𡉉 is cited under 𠕓 in 苦角; 㺉 is cited under 豰 in
+呼木. Neither is another exact head. Keep the two exact rising
+駷 cuts distinct from the inherited departing comparison and
+recognize exact checked 遫 at 恥力. The historical relationship
+between the checked onsets remains open.
+
+**Next review batches.** Continue with chapter 12, starting at
+12-01 and excluding the already completed 12-08. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
