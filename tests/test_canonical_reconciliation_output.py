@@ -759,6 +759,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n㹞\n', body)
         self.assertIn(r"\textit{ṅienH} ‘go to meet or welcome’", body)
 
+    def test_yan_separates_condolences_from_the_later_smile_reading(self):
+        body = self.entry('24-19').split(r'\par ', 1)[0]
+        condolence = body.split('\n喭\n', 1)[1].split('\n楌\n', 1)[0]
+        self.assertIn(r'\textit{ṅanH} ‘offer condolences', condolence)
+        self.assertIn(r'\textit{ṅienH} ‘offer condolences', condolence)
+        self.assertIn(r'\textit{ṅeanX} ‘give a slight smile’', condolence)
+        face = body.split(r'\item {\Large{顏}}', 1)[1]
+        self.assertIn('\n𩕝\n', face)
+        self.assertIn('\n𩠪\n', face)
+        self.assertNotIn('\n甗\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

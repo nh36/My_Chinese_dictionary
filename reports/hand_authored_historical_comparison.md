@@ -1083,3 +1083,13 @@ parsed same-series readings. 言 and 唁 match exactly;
 誾 and 狺 expand. Two historical surfaces differ only in
 display and six expand. The placement and head-graph
 dispositions leave 499 unadjudicated flags.
+
+### 24-19 彥: keep the exact face spellings and the separate smile reading
+
+The book has 8,072 parsed occurrences across 978 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,763 exact, 124 partial, 13 different, and 577 without
+parsed same-series readings. 彥, 諺 and 顏 match exactly;
+喭 expands. Three historical surfaces differ only in display
+and one expands. The placement and head-graph dispositions
+leave 495 unadjudicated flags.
