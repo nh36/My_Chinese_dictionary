@@ -1200,5 +1200,158 @@
     "base_root": "k\\textoverset{b}{a}ṅ",
     "ordinal": 5,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "03-07-竟-kiaeṅH",
+      "status": "approved",
+      "target": {
+        "character": "竟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5570"
+        }
+      },
+      "reading": "kiaeṅH",
+      "english": "come to an end or be exhausted; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2947",
+        "url": "https://ytenx.org/kyonh/sieux/2947/"
+      },
+      "fanqie": "居慶切"
+    },
+    {
+      "id": "03-07-竟-kiaeṅX",
+      "status": "approved",
+      "target": {
+        "character": "竟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5570"
+        }
+      },
+      "reading": "kiaeṅX",
+      "english": "boundary or limit, a later cut and classical comparison",
+      "source": {
+        "work": "集韻",
+        "location": "梗, p. 422"
+      },
+      "fanqie": "舉影切"
+    },
+    {
+      "id": "03-07-境-kiaeṅX",
+      "status": "approved",
+      "target": {
+        "character": "境",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5572"
+        }
+      },
+      "reading": "kiaeṅX",
+      "english": "a boundary or limit",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1857",
+        "url": "https://ytenx.org/kyonh/sieux/1857/"
+      },
+      "fanqie": "居影切"
+    },
+    {
+      "id": "03-07-鏡-kiaeṅH",
+      "status": "approved",
+      "target": {
+        "character": "鏡",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5573"
+        }
+      },
+      "reading": "kiaeṅH",
+      "english": "a mirror",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2947",
+        "url": "https://ytenx.org/kyonh/sieux/2947/"
+      },
+      "fanqie": "居慶切"
+    },
+    {
+      "id": "03-07-滰-giaṅX",
+      "status": "approved",
+      "target": {
+        "character": "滰",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5574"
+        }
+      },
+      "reading": "giaṅX",
+      "english": "the appearance of drained rice",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1805",
+        "url": "https://ytenx.org/kyonh/sieux/1805/"
+      },
+      "fanqie": "其兩切"
+    },
+    {
+      "id": "03-07-滰-giaeṅH",
+      "status": "approved",
+      "target": {
+        "character": "滰",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5574"
+        }
+      },
+      "reading": "giaeṅH",
+      "english": "drain soaked rice, a later rhyme-book reading",
+      "source": {
+        "work": "集韻",
+        "location": "映, p. 604"
+      },
+      "fanqie": "渠映切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "03-07-滰-giaeṅH-add",
+      "status": "approved",
+      "target": {
+        "character": "滰",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5574"
+        }
+      },
+      "add_display_forms": [
+        "giaeṅH"
+      ],
+      "provenance": "集韻 渠映 witness, not an exact Guangyun head."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep exact departing 竟 distinct from rising 境. The inherited rising boundary use of 竟 has a Jiyun witness and classical support, not a separate Guangyun head. The received rice graph 滰 has its own Yang-rhyme cut; Jiyun additionally puts it in Ying. Do not infer the rice word's reading simply from the visible 竟.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "03-07, p. 76"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 752"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1805, 1857, 2947"
+      },
+      {
+        "work": "集韻",
+        "citation": "梗 p. 422; 映 p. 604"
+      }
+    ]
   }
 }

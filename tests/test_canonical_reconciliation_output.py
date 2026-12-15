@@ -541,6 +541,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{giaṅX} ‘strong, especially of a bow’', boundary)
         self.assertIn(r'\textit{kiaṅH} ‘the stiffness of a corpse', boundary)
 
+    def test_jing_distinguishes_the_rice_and_strength_witnesses(self):
+        ending = self.entry('03-07')
+        self.assertIn(r'\textit{giaṅX} ‘the appearance of drained rice’', ending)
+        self.assertIn(r'\textit{giaeṅH} ‘drain soaked rice', ending)
+        capital = self.entry('03-10')
+        self.assertIn(r'\textit{liaṅH} ‘search, an early textual comparison’', capital)
+        self.assertIn(r'\textit{giaeṅH} ‘strong’', capital)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
