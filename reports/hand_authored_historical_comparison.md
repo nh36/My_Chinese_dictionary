@@ -2295,3 +2295,11 @@ The original comparison is unchanged. Frozen curation has 6,037
 exact, 224 partial, 22 different, and 194 no-reading keys.
 Ten formerly unmatched keys now have same-series readings;
 91 flags across 80 series remain unadjudicated.
+
+### Chapters 30 and 31: six bounded reviews
+
+The book has 9,229 parsed occurrences across 1,171 series.
+The original comparison is unchanged. Frozen curation has 6,043
+exact, 224 partial, 22 different, and 188 no-reading keys.
+Six formerly unmatched keys now have same-series readings;
+85 flags across 74 series remain unadjudicated.

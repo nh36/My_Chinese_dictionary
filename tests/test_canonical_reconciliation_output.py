@@ -83,6 +83,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(duck, r'\n鴄\n[^\n]+\n\\textit\{phyit\} ‘a bird; a duck in the Yupian')
         self.assertNotIn('\n鵯\n', duck)
 
+    def test_chapters_30_and_31_separate_exact_compounds_and_textual_variants(self):
+        jia = self.entry('30-05').split(r'\par ', 1)[0]
+        self.assertRegex(jia, r'\n嘎\n[^\n]+\n\\textit\{keat\} ‘the sound of a bird')
+        self.assertRegex(jia, r'\n𢧖\n[^\n]+\n\\textit\{ṭaet\} ‘good or fine’')
+        yi = self.entry('30-07').split(r'\par ', 1)[0]
+        self.assertRegex(yi, r'\n𦨇\n[^\n]+\n\\textit\{ṅiɨt\} ‘a boat underway’')
+        kuai = self.entry('31-03')
+        self.assertIn('Guangyun citation gives 由, while the received Liji writes 塊', kuai)
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
