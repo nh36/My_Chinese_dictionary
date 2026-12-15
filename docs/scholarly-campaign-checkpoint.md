@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 521 bounded series
+It covers 1,305 historical series identifiers, with 525 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3226,7 +3226,16 @@ gloss open. The net and absence vocabulary and the
 multiple 荒, 芒, 望 and 汒 heads require separate
 glosses. The received 忙 refers to 恾, not to hurry.
 
-**Next review batches.** Continue through 03-66–03-69, then the other
+**𦣠/朢, 网, 明 and 皿 reviewed.** Distinguish the
+two lunar 朢 cuts from the early looking and speech
+comparisons. Keep the net separate from the spirit name.
+Separate 盟 covenant from the place name 盟津 and keep
+皿, 孟 and 猛 distinct. All 69 chapter-three identifiers
+are now reviewed, including the placement-only 03-51
+and the restored independent 03-53 table.
+
+**Next review batches.** Continue with 04-01–04-03
+(改, 亥 and 戒), then the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

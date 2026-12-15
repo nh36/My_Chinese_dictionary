@@ -476,5 +476,118 @@
     "base_root": "maṅ",
     "ordinal": 5,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "03-66-𦣠-miaṅH",
+      "status": "approved",
+      "target": {
+        "character": "𦣠",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5533"
+        }
+      },
+      "reading": "miaṅH",
+      "english": "face or look toward, as interpreted in early inscriptions",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 743"
+      }
+    },
+    {
+      "id": "03-66-朢-miaṅH",
+      "status": "approved",
+      "target": {
+        "character": "朢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5534"
+        }
+      },
+      "reading": "miaṅH",
+      "english": "the full moon, paired with the quarter moon in 弦朢",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2914",
+        "url": "https://ytenx.org/kyonh/sieux/2914/"
+      },
+      "fanqie": "巫放切"
+    },
+    {
+      "id": "03-66-朢-miaṅ",
+      "status": "approved",
+      "target": {
+        "character": "朢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5534"
+        }
+      },
+      "reading": "miaṅ",
+      "english": "the lunar phase, in 弦朢",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 822",
+        "url": "https://ytenx.org/kyonh/sieux/822/"
+      },
+      "fanqie": "武方切"
+    },
+    {
+      "id": "03-66-𧭅-miaṅH",
+      "status": "approved",
+      "target": {
+        "character": "𧭅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5535"
+        }
+      },
+      "reading": "miaṅH",
+      "english": "blame or criticize, in the Shuowen",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 743"
+      }
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "03-66-朢-miaṅ-add",
+      "status": "approved",
+      "target": {
+        "character": "朢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5534"
+        }
+      },
+      "add_display_forms": [
+        "miaṅ"
+      ],
+      "provenance": "Exact Guangyun 武方 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two received 朢 heads both give lunar evidence. The standing figure and eye graph supports Karlgren's earlier looking-toward comparison without giving 𦣠 a second exact head. The speech graph has a criticism gloss. Compare the looking and sacrifice uses of 望 (\\gsclink{03-65}) without making all three graphs interchangeable.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "03-66, p. 90"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 743"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 822, 2914"
+      },
+      {
+        "work": "說文解字",
+        "citation": "月部 朢；言部 𧭅"
+      }
+    ]
   }
 }

@@ -669,6 +669,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for reading in ('maṅ', 'miaṅH'):
             self.assertIn(rf'\textit{{{reading}}} ‘a valley name in Jingzhao’', loss)
 
+    def test_wang_and_meng_keep_lunar_and_covenant_heads_separate(self):
+        moon = self.entry('03-66')
+        for reading, gloss in (
+            ('miaṅH', 'the full moon, paired with the quarter moon in 弦朢'),
+            ('miaṅ', 'the lunar phase, in 弦朢'),
+            ('miaṅH', 'blame or criticize, in the Shuowen'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', moon)
+        bright = self.entry('03-68')
+        self.assertIn(r'\textit{miaeṅ} ‘make a sworn covenant’', bright)
+        self.assertIn(r'\textit{maeṅH} ‘the place name 盟津’', bright)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

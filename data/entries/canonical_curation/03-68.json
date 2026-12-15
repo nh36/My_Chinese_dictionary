@@ -898,5 +898,122 @@
     "base_root": "maṅ",
     "ordinal": 6,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "03-68-明-miaeṅ",
+      "status": "approved",
+      "target": {
+        "character": "明",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5600"
+        }
+      },
+      "reading": "miaeṅ",
+      "english": "bright or clear; also illuminate and a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 877",
+        "url": "https://ytenx.org/kyonh/sieux/877/"
+      },
+      "fanqie": "武兵切"
+    },
+    {
+      "id": "03-68-盟-miaeṅ",
+      "status": "approved",
+      "target": {
+        "character": "盟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5601"
+        }
+      },
+      "reading": "miaeṅ",
+      "english": "make a sworn covenant",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 877",
+        "url": "https://ytenx.org/kyonh/sieux/877/"
+      },
+      "fanqie": "武兵切"
+    },
+    {
+      "id": "03-68-盟-maeṅH",
+      "status": "approved",
+      "target": {
+        "character": "盟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5601"
+        }
+      },
+      "reading": "maeṅH",
+      "english": "the place name 盟津",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2953",
+        "url": "https://ytenx.org/kyonh/sieux/2953/"
+      },
+      "fanqie": "莫更切"
+    },
+    {
+      "id": "03-68-萌-meaṅ",
+      "status": "approved",
+      "target": {
+        "character": "萌",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5602"
+        }
+      },
+      "reading": "meaṅ",
+      "english": "sprout or bud",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 891",
+        "url": "https://ytenx.org/kyonh/sieux/891/"
+      },
+      "fanqie": "莫耕切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "03-68-盟-maeṅH-add",
+      "status": "approved",
+      "target": {
+        "character": "盟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5601"
+        }
+      },
+      "add_display_forms": [
+        "maeṅH"
+      ],
+      "provenance": "Exact Guangyun 莫更 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received 武兵 group distinguishes brightness from covenant. Keep the 莫更 place-name head of 盟 distinct, as Karlgren does when considering the modern pronunciation. 萌 is separately headed in the level 耕 rhyme. Karlgren recognizes competing component shapes for early 明; they do not require merging the glosses.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "03-68, p. 90"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 760"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 877, 891, 2953"
+      },
+      {
+        "work": "周禮",
+        "citation": "秋官・司盟"
+      }
+    ]
   }
 }
