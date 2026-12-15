@@ -2087,3 +2087,13 @@ are 5,983 exact, 205 partial, 17 different, and 272 without
 parsed same-series readings. Both offense spellings match.
 The four local differences are display-only.
 Prior dispositions leave 189 unadjudicated no-reading flags.
+
+### 29-44 弜/弼: separate the strong bow from the assistance word
+
+The book has 8,941 parsed occurrences across 1,080 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,984 exact, 205 partial, 18 different, and 270 without
+parsed same-series readings. 弼 matches; the archived 弜
+`pit` differs from exact `gie` and `giaṅX`. Three local
+surfaces differ in reading and two differ only in display.
+Prior dispositions leave 187 unadjudicated no-reading flags.

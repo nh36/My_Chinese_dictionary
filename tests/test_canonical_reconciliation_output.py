@@ -1836,6 +1836,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{dzwiyX} ‘of mountains, towering or craggy, in 𡻭㠑’', mountain)
         self.assertIn('not necessarily the motive', commentary)
 
+    def test_bi_separates_the_strong_bow_from_assistance(self):
+        body, commentary = self.entry('29-44').split(r'\par ', 1)
+        bow, assistance = body.split('\n弼\n', 1)
+        self.assertIn(r'\textit{gie} ‘strong’', bow)
+        self.assertIn(r'\textit{giaṅX} ‘a strong bow’', bow)
+        self.assertNotIn(r'\textit{pit}', bow)
+        self.assertEqual(assistance.count(r'\textit{bit}'), 5)
+        self.assertNotIn('\n𢘍\n', assistance)
+        self.assertIn('Exact 𢘍 also means assist at 房密', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
