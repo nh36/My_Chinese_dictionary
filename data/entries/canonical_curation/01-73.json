@@ -1,0 +1,127 @@
+{
+  "id": "01-73",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-73",
+    "rhyme_section": 1,
+    "series_number": 73,
+    "k_tokens": [
+      "40"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 88
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-73-馬-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-73:1",
+      "character": "馬",
+      "before": "\\textit{maeX};\t%maeX\t0040a",
+      "after": "\\textit{maeX} ‘a horse; also a surname’;\t%maeX\t0040a",
+      "readings": [
+        {
+          "reading": "maeX",
+          "fanqie": "莫下切",
+          "english_gloss": "a horse; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1764",
+            "url": "https://ytenx.org/kyonh/sieux/1764/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-73-禡-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-73:1",
+      "character": "禡",
+      "before": "\\textit{maeH};\t%maeH\t0040f",
+      "after": "\\textit{maeH} ‘a sacrifice at a military halt’;\t%maeH\t0040f",
+      "readings": [
+        {
+          "reading": "maeH",
+          "fanqie": "莫駕切",
+          "english_gloss": "a sacrifice at a military halt",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2859",
+            "url": "https://ytenx.org/kyonh/sieux/2859/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-73-罵-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-73:1",
+      "character": "罵",
+      "before": "\\textit{maeH},\t%maeH\t0040h",
+      "after": "\\textit{maeH} ‘use hostile or abusive words’,\t%maeH\t0040h",
+      "readings": [
+        {
+          "reading": "maeH",
+          "fanqie": "莫駕切",
+          "english_gloss": "use hostile or abusive words",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2859",
+            "url": "https://ytenx.org/kyonh/sieux/2859/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-73-罵-rising-reading",
+      "status": "approved",
+      "source_block_id": "main.tex:01-73:1",
+      "character": "罵",
+      "before": "\\textit{maeX}.\t%maeX\t0040h",
+      "after": "\\textit{maeX} ‘curse or revile’.\t%maeX\t0040h",
+      "readings": [
+        {
+          "reading": "maeX",
+          "fanqie": "莫下切",
+          "english_gloss": "curse or revile",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1764",
+            "url": "https://ytenx.org/kyonh/sieux/1764/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 莫下 heads 馬, the horse word and a surname. The transmitted comparison with 武 explains the title 司馬, not the early shape of the graph. Karlgren and the received Shuowen treat the early form as a depiction of the animal. Exact 莫駕 gives 禡, the sacrifice at a military halt, and 罵 for hostile words. The same cursing word also appears at exact rising 莫下. Retain both inherited 罵 readings without extending the sacrifice sense to them or equating the two words on account of their tone.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-73, p. 63"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 40"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1764, 2859"
+      },
+      {
+        "work": "說文解字",
+        "citation": "馬部 馬；示部 禡"
+      },
+      {
+        "work": "釋名",
+        "citation": "釋官職 大司馬"
+      }
+    ]
+  }
+}

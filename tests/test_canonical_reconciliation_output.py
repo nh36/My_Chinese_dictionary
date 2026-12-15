@@ -406,6 +406,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{miu} ‘absence, in 虛无', variant)
         self.assertIn(r'\textit{mu} ‘in the Buddhist formula 南无’', variant)
 
+    def test_shaman_and_horse_distinguish_the_attested_glosses(self):
+        section = self.entry('01-72')
+        self.assertIn(r'\textit{miu} ‘a ritual medium', section)
+        self.assertIn(r'\textit{miu} ‘accuse falsely or slander’', section)
+        self.assertNotIn(r'xx\textoverset', section)
+        horse = self.entry('01-73')
+        sacrifice, cursing = horse.split('\n罵', 1)
+        self.assertIn(r'\textit{maeH} ‘a sacrifice at a military halt’', sacrifice)
+        self.assertIn(r'\textit{maeH} ‘use hostile or abusive words’', cursing)
+        self.assertIn(r'\textit{maeX} ‘curse or revile’', cursing)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

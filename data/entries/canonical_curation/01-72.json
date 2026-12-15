@@ -1,0 +1,87 @@
+{
+  "id": "01-72",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-72",
+    "rhyme_section": 1,
+    "series_number": 72,
+    "k_tokens": [
+      "105"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 87
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-72-巫-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-72:1",
+      "character": "巫",
+      "before": "\\paragraph{\\textoversetlarge{01-72}{\\huge{巫}}}\t{\\large{xx\\textoverset{x}{x}}},\n\t%wu1\n\\textit{miu};\t%mju\t0105a",
+      "after": "\\paragraph{\\textoversetlarge{01-72}{\\huge{巫}}}\n\t%wu1\n\\textit{miu} ‘a ritual medium; also a mountain name and a surname’;\t%mju\t0105a",
+      "readings": [
+        {
+          "reading": "miu",
+          "fanqie": "武夫切",
+          "english_gloss": "a ritual medium; also a mountain name and a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 252",
+            "url": "https://ytenx.org/kyonh/sieux/252/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-72-誣-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-72:1",
+      "character": "誣",
+      "before": "\\textit{miu}.\t%mju\t0105b",
+      "after": "\\textit{miu} ‘accuse falsely or slander’.\t%mju\t0105b",
+      "readings": [
+        {
+          "reading": "miu",
+          "fanqie": "武夫切",
+          "english_gloss": "accuse falsely or slander",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 252",
+            "url": "https://ytenx.org/kyonh/sieux/252/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 武夫 witnesses distinguish 巫, a ritual medium, from 誣, a false accusation. The Guangyun cites the Zhouli office of 司巫 and the performance during drought. That performance does not make 巫 another spelling of 舞 (\\gsclink{01-69}). Schuessler reads the early graph as hands raising an object. The Shuowen connects the form with dancing sleeves; the precise identity of the early object is not established by the received definition. Retain the independent K. 105 heading without displaying a provisional root.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-72, p. 62"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 105"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 252"
+      },
+      {
+        "work": "周禮",
+        "citation": "春官宗伯 司巫"
+      },
+      {
+        "work": "說文解字",
+        "citation": "巫部 巫；言部 誣"
+      }
+    ]
+  }
+}

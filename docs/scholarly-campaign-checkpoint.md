@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 414 bounded series
+It covers 1,305 historical series identifiers, with 416 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3077,8 +3077,13 @@ The independent 无 heading has 武夫 and the Buddhist 莫胡.
 For 武, distinguish the received 止戈 explanation from the
 early graphic analysis. The inherited Boltz lead remains unverified.
 
-**Next review batches.** Continue with 01-72 巫 and 01-73 馬, then the
-other unclosed active and inactive identifiers. Clearing
+**巫 and 馬 reviewed.** Distinguish the ritual medium and false
+accusation without imposing an early root. Separate the horse and
+military sacrifice; retain both exact cursing readings of 罵.
+All chapter-one series have now had their bounded review.
+
+**Next review batches.** Begin chapter two with 02-01 各, then
+continue through the other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

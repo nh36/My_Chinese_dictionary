@@ -2284,8 +2284,8 @@
     {
       "gsc_id": "01-72",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-72}\n\\paragraph{\\textoversetlarge{01-72}{\\huge{巫}}}\t{\\large{xx\\textoverset{x}{x}}},\n\t%wu1\n\\textit{miu};\t%mju\t0105a\n誣\t%wu1\n\\textit{miu}.\t%mju\t0105b",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-72}\n\\paragraph{\\textoversetlarge{01-72}{\\huge{巫}}}\n\t%wu1\n\\textit{miu} ‘a ritual medium; also a mountain name and a surname’;\t%mju\t0105a\n誣\t%wu1\n\\textit{miu} ‘accuse falsely or slander’.\t%mju\t0105b\n\n% Proposed additions from imported sources for 01-72\n\\par The two exact 武夫 witnesses distinguish 巫, a ritual medium, from 誣, a false accusation. The Guangyun cites the Zhouli office of 司巫 and the performance during drought. That performance does not make 巫 another spelling of 舞 (\\gsclink{01-69}). Schuessler reads the early graph as hands raising an object. The Shuowen connects the form with dancing sleeves; the precise identity of the early object is not established by the received definition. Retain the independent K. 105 heading without displaying a provisional root.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-72:1",
@@ -2299,15 +2299,19 @@
               "巫"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-72-巫-attested-readings",
+            "01-72-誣-attested-readings"
+          ]
         }
       ]
     },
     {
       "gsc_id": "01-73",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-73}\n\\paragraph{\\textoversetlarge{01-73}{\\huge{馬}}}\n{\\large{mr\\textoverset{a}{a}}},\n%馬\t%ma3\n\\textit{maeX};\t%maeX\t0040a\n禡\t%ma4\n{\\large{{\\textsuperscript{spirit·}}mr\\textoverset{a}{a}}},\n\\textit{maeH};\t%maeH\t0040f\n罵\t%ma4\n{\\large{{\\textsuperscript{nass·}}mr\\textoverset{a}{a}}},\n\\textit{maeH},\t%maeH\t0040h\n%罵\t%ma4\n\\textit{maeX}.\t%maeX\t0040h",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-73}\n\\paragraph{\\textoversetlarge{01-73}{\\huge{馬}}}\n{\\large{mr\\textoverset{a}{a}}},\n%馬\t%ma3\n\\textit{maeX} ‘a horse; also a surname’;\t%maeX\t0040a\n禡\t%ma4\n{\\large{{\\textsuperscript{spirit·}}mr\\textoverset{a}{a}}},\n\\textit{maeH} ‘a sacrifice at a military halt’;\t%maeH\t0040f\n罵\t%ma4\n{\\large{{\\textsuperscript{nass·}}mr\\textoverset{a}{a}}},\n\\textit{maeH} ‘use hostile or abusive words’,\t%maeH\t0040h\n%罵\t%ma4\n\\textit{maeX} ‘curse or revile’.\t%maeX\t0040h\n\n% Proposed additions from imported sources for 01-73\n\\par Exact 莫下 heads 馬, the horse word and a surname. The transmitted comparison with 武 explains the title 司馬, not the early shape of the graph. Karlgren and the received Shuowen treat the early form as a depiction of the animal. Exact 莫駕 gives 禡, the sacrifice at a military halt, and 罵 for hostile words. The same cursing word also appears at exact rising 莫下. Retain both inherited 罵 readings without extending the sacrifice sense to them or equating the two words on account of their tone.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-73:1",
@@ -2321,7 +2325,13 @@
               "馬"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-73-馬-attested-readings",
+            "01-73-禡-attested-readings",
+            "01-73-罵-attested-readings",
+            "01-73-罵-rising-reading"
+          ]
         }
       ]
     },

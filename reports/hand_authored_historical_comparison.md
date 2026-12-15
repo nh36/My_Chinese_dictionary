@@ -2771,3 +2771,12 @@ The original comparison now has 354 identical displays,
 The new reading-set flags are 憮, 膴 and 无. Glossing 武
 and its printed witnesses does not change their reading sets.
 Frozen counts and no-reading dispositions are unchanged.
+
+### Chapter 1: 巫 and 馬
+
+The book has 9,651 parsed occurrences across 1,246 series.
+The original comparison now has 349 identical displays,
+430 display-only differences and 133 reading-set differences.
+All five changes are display-only, including the separate glosses
+for the two inherited 罵 readings. Frozen counts and no-reading
+dispositions are unchanged.
