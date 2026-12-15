@@ -1486,6 +1486,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn(r'\textit{tem}', mind)
         self.assertIn(r'\textit{ṇiaep} ‘fly or rise into the air', body)
 
+    def test_cha_preserves_the_two_tool_glosses_and_four_speech_cuts(self):
+        body = self.entry('35-17')
+        knife = body.split('\n鍤\n', 1)[1].split('\n㛼\n', 1)[0]
+        speech = body.split('\n喢\n', 1)[1].split('\n𣖄\n', 1)[0]
+        self.assertIn(r'\textit{tṣheap} ‘a spade', knife)
+        self.assertIn(r'\textit{ṭhiep} ‘a needle', knife)
+        self.assertEqual(speech.count(r'\textit{'), 4)
+        self.assertIn(r'\textit{ṭhiaep} ‘fly upward', body)
+        self.assertNotIn('\n疀\n', body)
+        self.assertNotIn('\n䎎\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

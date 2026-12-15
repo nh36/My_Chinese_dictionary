@@ -1798,3 +1798,12 @@ are 5,933 exact, 192 partial, 15 different, and 337 without
 parsed same-series readings. 輒 and 踂 match; 耴 expands.
 Two local surfaces differ in readings and one in display only.
 Prior dispositions leave 255 unadjudicated no-reading flags.
+
+### 35-17 臿: separate the spade, needle, and blood-oath cuts
+
+The book has 8,759 parsed occurrences across 1,050 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,935 exact, 193 partial, 15 different, and 334 without
+parsed same-series readings. 插 and 歃 match; 臿 expands.
+Two local surfaces differ in readings and four in display only.
+Prior dispositions leave 252 unadjudicated no-reading flags.
