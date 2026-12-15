@@ -1677,3 +1677,12 @@ parsed same-series readings. 七 matches exactly; 叱 and 切
 each add a reading. Four local surfaces differ in readings
 and three in display only. Prior dispositions leave 294
 unadjudicated no-reading flags.
+
+### 29-32 桼: distinguish the lacquer, river name and knee branches
+
+The book has 8,628 parsed occurrences across 1,037 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,909 exact, 182 partial, 13 different, and 373 without
+parsed same-series readings. 桼, 漆 and 膝 match exactly.
+Six local surfaces differ in display only. Prior dispositions
+leave 291 unadjudicated no-reading flags.

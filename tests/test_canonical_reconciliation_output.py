@@ -1352,6 +1352,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n砌\n', branch)
         self.assertNotIn('\n柒\n', body)
 
+    def test_qi_lacquer_distinguishes_the_river_head_and_two_ornament_readings(self):
+        body = self.entry('29-32')
+        river = body.split('\n漆\n', 1)[1].split('\n柒\n', 1)[0]
+        ornament = body.split('\n䰍\n', 1)[1].split('\n𠻟\n', 1)[0]
+        self.assertIn('a river in Qi and a surname', river)
+        self.assertIn(r'\textit{tshiyH} ‘coat an object with lacquer', ornament)
+        self.assertIn(r'\textit{hiuw} ‘red-and-black lacquer ornament', ornament)
+        self.assertNotIn('\n𦸝\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

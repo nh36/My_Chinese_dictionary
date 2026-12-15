@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 138 bounded series
-reviews complete. Of the 1,305 identifiers, 1,040 are in the canonical
-document plan and 265 remain outside it.
-Of the inactive identifiers, 211 have a historical generated record and
+It covers 1,305 historical series identifiers, with 139 bounded series
+reviews complete. Of the 1,305 identifiers, 1,041 are in the canonical
+document plan and 264 remain outside it.
+Of the inactive identifiers, 210 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 376 same-series no-reading flags, 336 are in unclosed
+Of 373 same-series no-reading flags, 333 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 295 unclosed-series no-reading flags outside these
+That leaves 292 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 294 flags are in inactive
+the sell word 賣 `meaH`. The other 291 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2118,6 +2118,15 @@ the entering cutting and departing abundance readings of 切
 and nest their derivatives accordingly. The numerical use of
 柒 does not move its lacquer spelling here. 七 matches the
 frozen set; 叱 and 切 each add a reading.
+
+**29-32 桼 — bounded review complete.** Thirteen graphs and
+fifteen graph–reading pairs. Separate the lacquer gloss of 桼
+from the river and surname of 漆 without denying that received
+texts use 漆 for lacquer. Keep both exact cuts of 䰍 and both
+later readings of 𠻟. Distinguish 厀-bearing 𣛺 from 膝-bearing
+𧀬 and exclude the 悉-bearing 𦸝. The further colloquial form
+described by `⿱芖雨` is not assigned an unverified Unicode
+scalar. The three frozen sets match exactly.
 
 ## Deferred expansion beyond the reviewed series
 
