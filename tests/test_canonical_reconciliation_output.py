@@ -997,6 +997,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n濥\n', branch)
         self.assertNotIn('\n𧍢\n', body)
 
+    def test_cun_distinguishes_the_comparative_grass_reading_from_the_exact_tree_head(self):
+        body = self.entry('33-22').split(r'\par ', 1)[0]
+        grass, remainder = body.split('\n荐\n', 1)[1].split('\n栫\n', 1)
+        tree = remainder.split('\n洊\n', 1)[0]
+        self.assertIn(r'\textit{dzwənH} ‘grass, the rounded reading transmitted', grass)
+        self.assertIn(r'\textit{dzenH} ‘enclose', tree)
+        self.assertIn(r'\textit{dzwənH} ‘a kind of tree', tree)
+        self.assertNotIn('\n薦\n', body)
+        self.assertNotIn('\n瀳\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

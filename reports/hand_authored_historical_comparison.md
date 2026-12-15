@@ -1335,3 +1335,14 @@ departing citation to the inherited rising reading. Two local
 historical surfaces flag the addition and seven differ only
 in display. The prior dispositions leave 405 unadjudicated
 no-reading flags.
+
+### 33-22 存: distinguish the enclosure, tree and repetition readings
+
+The book has 8,302 parsed occurrences across 1,003 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,832 exact, 149 partial, 13 different, and 483 without
+parsed same-series readings. 存, 荐 and 洊 match exactly; 栫
+is partial because the exact tree reading joins the enclosure
+reading. One local historical surface flags the addition and
+three differ only in display. The prior dispositions leave
+401 unadjudicated no-reading flags.
