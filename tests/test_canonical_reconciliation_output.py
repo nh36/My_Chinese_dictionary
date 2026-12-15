@@ -1414,6 +1414,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn(r'\textit{bin}', smile)
         self.assertNotIn('\n濱\n', body)
 
+    def test_gun_keeps_the_robes_and_the_two_jiyun_water_spellings(self):
+        body = self.entry('34-02')
+        robe, seedling = body.split('\n袞\n', 1)[1].split('\n蔉\n', 1)
+        plants, water = seedling.split('\n滾\n', 1)
+        traditional, other = water.split('\n滚\n', 1)
+        self.assertIn(r'\textit{kwənX} ‘the sovereign', robe)
+        self.assertIn('\n蓘\n', plants)
+        self.assertIn(r'\textit{kwənH} ‘of water', traditional)
+        self.assertIn(r'\textit{kwənX} ‘of a large body of water', other)
+        self.assertNotIn('\n輥\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

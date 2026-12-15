@@ -1734,3 +1734,12 @@ parsed same-series readings. 頻 and 蘋 match exactly; the
 comparative `bin` for 嚬 differs from the attested `byin`.
 Two local surfaces differ in readings and four in display only.
 Prior dispositions leave 276 unadjudicated no-reading flags.
+
+### 34-02 衮/袞: preserve the robe and seedling spellings
+
+The book has 8,689 parsed occurrences across 1,043 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,924 exact, 184 partial, 14 different, and 355 without
+parsed same-series readings. 衮, 袞 and 蔉 match exactly.
+Five local surfaces differ in display only. Prior dispositions
+leave 273 unadjudicated no-reading flags.
