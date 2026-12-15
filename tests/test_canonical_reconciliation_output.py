@@ -201,6 +201,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(body, r"\n\\textit\{kuH\} [^\n]+poisoning")
         self.assertRegex(body, r"\n\\textit\{yaeX\} [^\n]+interchangeably with 冶")
 
+    def test_che_has_two_exact_vehicle_readings_and_a_separate_shell_word(self):
+        body = self.entry('01-10').split(r'\par ', 1)[0]
+        head, rest = body.split('\n庫', 1)
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)\}', head), ['kiə', 'chiae'])
+        shell = rest.split('\n硨\n', 1)[1]
+        self.assertIn(r'\textit{chiae} ‘in 硨磲, a shell substance’', shell)
+
+    def test_jia_keeps_both_cloth_readings_under_zhang(self):
+        body = self.entry('01-11').split(r'\par ', 1)[0]
+        cloth = body.split('\n幏\n', 1)[1]
+        self.assertIn(r'\textit{kae} ‘a textile of the southern commandery', cloth)
+        self.assertIn(r'\textit{kaeH} ‘a textile used as 賨 cloth’', cloth)
+
     def test_zhu_distinguishes_departing_head_from_voiced_derivatives(self):
         body = self.entry('01-09').split(r'\par ', 1)[0]
         head, rest = body.split('\n醵', 1)

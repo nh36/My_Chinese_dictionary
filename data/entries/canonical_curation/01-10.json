@@ -1,0 +1,136 @@
+{
+  "id": "01-10",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-10",
+    "rhyme_section": 1,
+    "series_number": 10,
+    "k_tokens": [
+      "74"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 73
+  },
+  "proposed_additions": [
+    {
+      "character": "硨",
+      "transliteration_latex": "{\\large{\\textsuperscript{lap·}ka}},",
+      "render_latex": "硨\n{\\large{\\textsuperscript{lap·}ka}},\n\\textit{chiae};",
+      "mc_resolution": {
+        "display_forms": [
+          "chiae"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "chiae",
+          "fanqie": "尺遮切",
+          "english": "in 硨磲, a shell substance",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 767",
+              "url": "https://ytenx.org/kyonh/sieux/767/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-10-車-fish-rhyme",
+      "status": "approved",
+      "source_block_id": "main.tex:01-10:1",
+      "character": "車",
+      "before": "\\textit{kiə},\t%kjo\t0074a",
+      "after": "\\textit{kiə} ‘a vehicle, in 車輅’,\t%kjo\t0074a",
+      "readings": [
+        {
+          "reading": "kiə",
+          "fanqie": "九魚切",
+          "english_gloss": "a vehicle, in 車輅",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 229",
+            "url": "https://ytenx.org/kyonh/sieux/229/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-10-車-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-10:1",
+      "character": "車",
+      "before": "\\textit{chiae};\t%tsyhae\t0074a",
+      "after": "\\textit{chiae} ‘a vehicle or chariot; also a surname’;\t%tsyhae\t0074a",
+      "readings": [
+        {
+          "reading": "chiae",
+          "fanqie": "尺遮切",
+          "english_gloss": "a vehicle or chariot; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 767",
+            "url": "https://ytenx.org/kyonh/sieux/767/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-10-庫-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-10:1",
+      "character": "庫",
+      "before": "\\textit{khuH};\t%khuH\t0074e",
+      "after": "\\textit{khuH} ‘a storehouse; also a surname’;\t%khuH\t0074e",
+      "readings": [
+        {
+          "reading": "khuH",
+          "fanqie": "苦故切",
+          "english_gloss": "a storehouse; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2357",
+            "url": "https://ytenx.org/kyonh/sieux/2357/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 車 has two readings, at 九魚 with 居 and at 尺遮, cross-referenced as 昌遮 in the first entry. Both denote a vehicle; the latter also gives surname accounts. The cited fanqie spelling does not make a third reading. Early forms depict a chariot, but that graphic identification does not resolve the two initials. Schuessler compares Tocharian B kokale; Baxter and Sagart distinguish the reconstructed onsets of the two exact values. Keep 庫, the storehouse word, with the whole 車 graph, and distinguish the later garment graph 褲 from both exact 庫 and the exact 袴 and 絝 already retained with 夸 (\\gsclink{01-22}). Exact 硨 at 尺遮 is the first syllable of 硨磲, not another vehicle term.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-10, p. 48"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 74"
+      },
+      {
+        "work": "說文解字",
+        "citation": "車部 車; 广部 庫"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 229, 767, 2357"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0074a, e"
+      }
+    ]
+  }
+}

@@ -2459,3 +2459,12 @@ and 106 no-reading keys. The three new partial matches are 豦
 the 集韻 rising `giəX`), 鐻 (keep `kiəH` and add `giə` and
 `giəX` with distinct witnesses), and 蘧 (keep `giə` alongside
 exact `giu`). No no-reading disposition changes.
+
+### Chapter 1: 車 and 家
+
+The book has 9,559 parsed occurrences across 1,246 series.
+The original comparison now has 707 identical displays,
+140 display-only differences and 65 reading-set differences.
+Five inherited occurrences gain glosses with unchanged
+readings. 硨 and 幏 are separately attested additions.
+Frozen curation is unchanged.

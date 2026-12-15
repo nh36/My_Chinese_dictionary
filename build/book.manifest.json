@@ -217,8 +217,8 @@
     {
       "gsc_id": "01-10",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-10}\n\\paragraph{\\textoversetlarge{01-10}{\\huge{車}}}\n%車\t%ju1\n\\textit{kiə},\t%kjo\t0074a\n%車\t%che1\n\\textit{chiae};\t%tsyhae\t0074a\n庫\t%ku4\n\\textit{khuH};\t%khuH\t0074e",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-10}\n\\paragraph{\\textoversetlarge{01-10}{\\huge{車}}}\n%車\t%ju1\n\\textit{kiə} ‘a vehicle, in 車輅’,\t%kjo\t0074a\n%車\t%che1\n\\textit{chiae} ‘a vehicle or chariot; also a surname’;\t%tsyhae\t0074a\n庫\t%ku4\n\\textit{khuH} ‘a storehouse; also a surname’;\t%khuH\t0074e\n\n% Proposed additions from imported sources for 01-10\n硨\n{\\large{\\textsuperscript{lap·}ka}},\n\\textit{chiae} ‘in 硨磲, a shell substance’;\n\\par Exact 車 has two readings, at 九魚 with 居 and at 尺遮, cross-referenced as 昌遮 in the first entry. Both denote a vehicle; the latter also gives surname accounts. The cited fanqie spelling does not make a third reading. Early forms depict a chariot, but that graphic identification does not resolve the two initials. Schuessler compares Tocharian B kokale; Baxter and Sagart distinguish the reconstructed onsets of the two exact values. Keep 庫, the storehouse word, with the whole 車 graph, and distinguish the later garment graph 褲 from both exact 庫 and the exact 袴 and 絝 already retained with 夸 (\\gsclink{01-22}). Exact 硨 at 尺遮 is the first syllable of 硨磲, not another vehicle term.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-10:1",
@@ -232,15 +232,20 @@
               "車"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-10-車-fish-rhyme",
+            "01-10-車-attested-readings",
+            "01-10-庫-attested-readings"
+          ]
         }
       ]
     },
     {
       "gsc_id": "01-11",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-11}\n\\paragraph{\\textoversetlarge{01-11}{\\huge{家}}}\t%jia1\n{\\large{kr\\textoverset{a}{a}}},\n\\textit{kae};\t%kae\t0032a\n嫁\t%jia4\n{\\large{{\\textsuperscript{fem·}}kr\\textoverset{a}{a}}},\n\\textit{kaeH};\t%kaeH\t0032e\n稼\t%jia4\n{\\large{{\\textsuperscript{gran·}}kr\\textoverset{a}{a}}},\n\\textit{kaeH}.\t%kaeH\t0032f",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-11}\n\\paragraph{\\textoversetlarge{01-11}{\\huge{家}}}\t%jia1\n{\\large{kr\\textoverset{a}{a}}},\n\\textit{kae} ‘dwell; a home or household; also a surname’;\t%kae\t0032a\n嫁\t%jia4\n{\\large{{\\textsuperscript{fem·}}kr\\textoverset{a}{a}}},\n\\textit{kaeH} ‘marry, of a woman going to her husband's family’;\t%kaeH\t0032e\n稼\t%jia4\n{\\large{{\\textsuperscript{gran·}}kr\\textoverset{a}{a}}},\n\\textit{kaeH} ‘sow grain, as opposed to bringing in the harvest’.\t%kaeH\t0032f\n\n% Proposed additions from imported sources for 01-11\n幏\n{\\large{\\textsuperscript{vest·}kr\\textoverset{a}{a}}},\n\\textit{kae} ‘a textile of the southern commandery, used as 賨 cloth’;\n\\textit{kaeH} ‘a textile used as 賨 cloth’;\n\\par Exact 家 means dwell or a household, and is also a surname. The Shuowen interprets the received shape as a roof and abbreviated 豭 as phonetic. Early writings with the pig under a roof and uses for households or ancestral temples allow a semantic interpretation too. Keep the written relationship to 豭 (\\gsclink{01-12}) distinct from a claim that the house and boar words are the same. Exact 嫁 and 稼 both take 古訝, with distinct marriage and sowing glosses. Baxter and Sagart posit an additional initial element only for the marriage word. 幏 labels a cloth associated with the southern commandery in its level gloss, and has the cloth sense at the departing cut too. The graph does not settle the early derivation or the relationship of the compared crop words.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-11:1",
@@ -254,7 +259,12 @@
               "家"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-11-家-attested-readings",
+            "01-11-嫁-attested-readings",
+            "01-11-稼-attested-readings"
+          ]
         }
       ]
     },

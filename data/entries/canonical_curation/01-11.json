@@ -1,0 +1,151 @@
+{
+  "id": "01-11",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-11",
+    "rhyme_section": 1,
+    "series_number": 11,
+    "k_tokens": [
+      "32"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 73
+  },
+  "proposed_additions": [
+    {
+      "character": "幏",
+      "transliteration_latex": "{\\large{\\textsuperscript{vest·}kr\\textoverset{a}{a}}},",
+      "render_latex": "幏\n{\\large{\\textsuperscript{vest·}kr\\textoverset{a}{a}}},\n\\textit{kae};\n\\textit{kaeH};",
+      "mc_resolution": {
+        "display_forms": [
+          "kae",
+          "kaeH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kae",
+          "fanqie": "古牙切",
+          "english": "a textile of the southern commandery, used as 賨 cloth",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 778",
+              "url": "https://ytenx.org/kyonh/sieux/778/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kaeH",
+          "fanqie": "古訝切",
+          "english": "a textile used as 賨 cloth",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2860",
+              "url": "https://ytenx.org/kyonh/sieux/2860/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-11-家-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-11:1",
+      "character": "家",
+      "before": "\\textit{kae};\t%kae\t0032a",
+      "after": "\\textit{kae} ‘dwell; a home or household; also a surname’;\t%kae\t0032a",
+      "readings": [
+        {
+          "reading": "kae",
+          "fanqie": "古牙切",
+          "english_gloss": "dwell; a home or household; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 778",
+            "url": "https://ytenx.org/kyonh/sieux/778/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-11-嫁-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-11:1",
+      "character": "嫁",
+      "before": "\\textit{kaeH};\t%kaeH\t0032e",
+      "after": "\\textit{kaeH} ‘marry, of a woman going to her husband's family’;\t%kaeH\t0032e",
+      "readings": [
+        {
+          "reading": "kaeH",
+          "fanqie": "古訝切",
+          "english_gloss": "marry, of a woman going to her husband's family",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2860",
+            "url": "https://ytenx.org/kyonh/sieux/2860/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-11-稼-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-11:1",
+      "character": "稼",
+      "before": "\\textit{kaeH}.\t%kaeH\t0032f",
+      "after": "\\textit{kaeH} ‘sow grain, as opposed to bringing in the harvest’.\t%kaeH\t0032f",
+      "readings": [
+        {
+          "reading": "kaeH",
+          "fanqie": "古訝切",
+          "english_gloss": "sow grain, as opposed to bringing in the harvest",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2860",
+            "url": "https://ytenx.org/kyonh/sieux/2860/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 家 means dwell or a household, and is also a surname. The Shuowen interprets the received shape as a roof and abbreviated 豭 as phonetic. Early writings with the pig under a roof and uses for households or ancestral temples allow a semantic interpretation too. Keep the written relationship to 豭 (\\gsclink{01-12}) distinct from a claim that the house and boar words are the same. Exact 嫁 and 稼 both take 古訝, with distinct marriage and sowing glosses. Baxter and Sagart posit an additional initial element only for the marriage word. 幏 labels a cloth associated with the southern commandery in its level gloss, and has the cloth sense at the departing cut too. The graph does not settle the early derivation or the relationship of the compared crop words.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-11, p. 48"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 32"
+      },
+      {
+        "work": "說文解字",
+        "citation": "宀部 家；巾部 幏"
+      },
+      {
+        "work": "漢語多功能字庫",
+        "location": "家",
+        "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%AE%B6"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0032a, e, f"
+      }
+    ]
+  }
+}

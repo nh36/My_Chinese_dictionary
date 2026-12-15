@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 354 bounded series
+It covers 1,305 historical series identifiers, with 356 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2881,8 +2881,14 @@ word 魱 from the departing compounds of 互.
 distinct. The conflicting animal descriptions and the older
 consonant relationships remain open.
 
+**車 and 家 reviewed.** 車 keeps two cuts; the cross-reference
+spelling 昌遮 is not a third. 硨 is a separate shell word,
+not an additional vehicle sense. 家 retains the distinct
+marriage and sowing derivatives and adds 幏 at both cloth
+cuts. The early graphic role of 豭 in 家 remains open.
+
 **Next review batches.** Continue in Schuessler order
-with 01-10 車, 01-11 家 and 01-12 叚, then the
+with 01-12 叚, 01-13 斝, 01-14 下 and 01-15 夏, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
