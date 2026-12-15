@@ -863,6 +863,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(body, r'(?s)㾽\n.{0,100}\\textit\{ḍiweH\} ‘a spelling of the illness 膇')
         self.assertNotIn('\n椎\n', body)
 
+    def test_si_keeps_the_ancient_numeral_and_the_two_exact_breath_graph_readings(self):
+        body = self.entry('29-34').split(r'\par ', 1)[0]
+        self.assertRegex(body, r'(?s)𦉭\n.{0,100}\\textit\{siyH\} ‘four')
+        breath = body.split('\n呬\n', 1)[1]
+        self.assertIn(r'\textit{xiyH} ‘breathe or rest', breath)
+        self.assertIn(r'\textit{ṭhiyH} ‘know covertly', breath)
+        self.assertNotIn(r'\textit{ṭhiy}', breath)
+        self.assertNotIn('\n肆\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
