@@ -120,6 +120,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(spread, r'\n𢅯\n[^\n]+\n\\textit\{biunX\}[^;\n]+;\n\\textit\{biunH\}')
         self.assertRegex(spread, r'\n𢤬\n[^\n]+\n\\textit\{biunX\}')
 
+    def test_chapter_34_separates_fish_mound_and_palace_witnesses(self):
+        fish = self.entry('34-03').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{kwənX} ‘a fish;', fish)
+        self.assertNotIn(r'\textit{kwən}', fish)
+        self.assertRegex(fish, r'\n䧰\n[^\n]+\n\\textit\{hwənX\} ‘a large mound’')
+        palace = self.entry('34-08').split(r'\par ', 1)[0]
+        self.assertIn(r'\huge{壼}', palace)
+        self.assertRegex(palace, r'\n𡈋\n[^\n]+\n\\textit\{khwənX\}')
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)

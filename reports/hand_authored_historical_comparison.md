@@ -2333,3 +2333,13 @@ The two partial keys reflect the additional witnessed forms for
 薦 and 齔. 畚 and 本 use Mand2MC `pwonX` rather than the
 frozen `pwənX`, not a different fanqie. 糞 and 奮 match exactly.
 66 flags across 55 series remain unadjudicated.
+
+### Chapter 34: seven bounded reviews
+
+The book has 9,299 parsed occurrences across 1,198 series.
+The original comparison is unchanged. Frozen curation has 6,061
+exact, 228 partial, 25 different, and 163 no-reading keys.
+The exact rising cut replaces the frozen level reading of 鯀.
+The partial keys for 鰥 and 瘝 reflect the additional
+Guangyun and Jiyun witnesses, respectively.
+58 flags across 48 series remain unadjudicated.

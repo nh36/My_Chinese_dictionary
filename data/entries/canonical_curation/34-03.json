@@ -1,0 +1,107 @@
+{
+  "id": "34-03",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "34-03",
+    "rhyme_section": 34,
+    "series_number": 3,
+    "k_tokens": [
+      "419"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 359
+  },
+  "resolved_series_root": {
+    "character": "鯀",
+    "root": "kun",
+    "display_root": "kun",
+    "source": "Retained from the historical proposal for 34-03",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "鯀",
+      "transliteration_latex": "{\\large{kun₆}},",
+      "render_latex": "鯀\n{\\large{kun₆}},\n\\textit{kwənX};",
+      "mc_resolution": {
+        "display_forms": [
+          "kwənX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kwənX",
+          "english": "a fish; also used to write the name of Yu's father",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1539",
+              "url": "https://ytenx.org/kyonh/sieux/1539/"
+            }
+          ],
+          "fanqie": "古本切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "䧰",
+      "transliteration_latex": "{\\large{kun}},",
+      "render_latex": "䧰\n{\\large{kun}},\n\\textit{hwənX};",
+      "mc_resolution": {
+        "display_forms": [
+          "hwənX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hwənX",
+          "english": "a large mound",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1530",
+              "url": "https://ytenx.org/kyonh/sieux/1530/"
+            }
+          ],
+          "fanqie": "胡本切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact fish gloss of 鯀 quotes the Shuowen and cites 鮌. In the same small rhyme the entry headed 𩩌 gives the name of Yu's father, also written 𩨬, and cites the Shangshu writing 鯀. The personal-name evidence is not a second exact cut. The level transcription in Mand2MC for 鯀 conflicts with both the rising Guangyun cut and Schuessler's rising form. Keep 鮌 with its received 玄 phonetic at \\gsclink{32-05}. The independently cut mound graph 䧰 has whole 鯀, which the Shuowen explicitly calls its phonetic. Its voiced initial does not support merging the groups.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "34-03 (K. 419), p. 334"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 419"
+      },
+      {
+        "work": "說文解字",
+        "citation": "魚部 鯀"
+      },
+      {
+        "work": "廣韻",
+        "citation": "古本切, 𩩌 and 鯀"
+      },
+      {
+        "work": "教育部異體字字典",
+        "location": "䧰",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=107911&la=0"
+      }
+    ]
+  }
+}
