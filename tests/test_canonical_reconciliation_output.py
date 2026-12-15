@@ -1203,6 +1203,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kheṅH} ‘a stone chime, the large-seal spelling', chime)
         self.assertIn(r'\textit{kheaṅ} ‘an opponent or match’', chime)
 
+    def test_chapter_nine_separates_the_bow_implement_and_mat_cuts(self):
+        frame = self.entry('09-03').split('\n檠', 1)[1]
+        self.assertIn(r'\textit{giaeṅ} ‘a device for straightening a bow’', frame)
+        self.assertIn(r'\textit{kiaeṅX} ‘a device for straightening a bow’', frame)
+        self.assertIn(r'\textit{giaeṅH} ‘in 檠子, the name of a kind of mat’', frame)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

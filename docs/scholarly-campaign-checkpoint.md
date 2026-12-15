@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 714 bounded series
+It covers 1,305 historical series identifiers, with 717 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3709,7 +3709,15 @@ alongside exact voiceless 口莖. The level opponent gloss of
 磬. Keep this apart from emptying, clearing the throat,
 fragrance and sound.
 
-**Next review batches.** Continue at 09-03. Clearing the frozen
+**敬, 耕 and 幸 reviewed.** Keep the bow-straightening
+readings of 檠 apart from the departing mat gloss. The
+received 㓝 group cites 刑; distinguish both 硎 glosses and
+the wine and offering vessels. In 幸, fortune has the 胡耿
+cut, while disposition and water have 胡頂. The transmitted
+explanation of escaping disaster does not settle the earliest
+graphic history.
+
+**Next review batches.** Continue at 09-06. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
