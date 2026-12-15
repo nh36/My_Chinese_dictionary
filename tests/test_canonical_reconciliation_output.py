@@ -277,6 +277,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         storage = body.split('\n貯', 1)[1]
         self.assertIn(r'\textit{ṭiəX} ‘accumulate or store’', storage)
 
+    def test_tree_and_pestle_keep_separately_sourced_readings(self):
+        tree, commentary = self.entry('01-40').split(r'\par ', 1)
+        self.assertIn(r'\textit{ṭhiə} ‘ailanthus or tree of heaven’', tree)
+        self.assertIn('㯉 at 丑居', commentary)
+        self.assertIn('樗 at 抽居', commentary)
+        pestle = self.entry('01-41')
+        self.assertIn(r'\textit{chiəX} ‘a pestle, in 杵臼’', pestle)
+        self.assertIn(r'\gsclink{01-30}', pestle)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

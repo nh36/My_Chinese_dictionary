@@ -2633,3 +2633,12 @@ The six new reading-set differences are 褚, 屠, 箸, 堵,
 the exact gloss for 𣃈 refers to 鐯, not 著. The two 宁
 forms retain their inherited readings. Frozen counts and
 no-reading dispositions are unchanged.
+
+### Chapter 1: 樗 and 杵
+
+Both generated headings retain their previous reading sets:
+`ṭhiə` for the ailanthus and `chiəX` for the pestle.
+The separate 樗 citations clarify spelling and meaning
+without treating the birch or an alternative cut as part
+of the same displayed reading. Original and frozen
+comparison counts and no-reading dispositions are unchanged.
