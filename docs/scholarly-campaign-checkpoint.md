@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 501 bounded series
+It covers 1,305 historical series identifiers, with 506 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3195,8 +3195,14 @@ received animal and image heads, the three 饟 and 攘
 cuts, and the two insect names under 蜋. Separate the
 two 兩 and 量 cuts from the grain and spirit comparisons.
 
-**Next review batches.** Continue with 03-46–03-50
-(梁, 葬, 倉, 爿 and 廧), then through the other
+**梁, 葬, 倉, 爿 and 廧 reviewed.** Distinguish the
+beam and grain, the burial and storage words, the three
+搶 and 戕 cuts, and the spear and star words under 槍.
+The separate 廧 position refers to the same received
+wall head in 爿; the early meaning of 爿 remains open.
+
+**Next review batches.** Adjudicate the printed 03-51
+reference to 03-49 and continue through 03-52–03-69, then the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

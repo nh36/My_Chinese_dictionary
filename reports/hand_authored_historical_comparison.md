@@ -2901,6 +2901,14 @@ removing archived readings. The frozen counts are 6,012 exact,
 330 partial, 29 different and 106 literal no-reading keys, all
 adjudicated. The original comparison is unchanged.
 
+### Chapter 3: 梁, 葬, 倉, 爿 and 廧
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+Exact additions under 蒼, 槍, 愴, 戕, 嬙 and 蔣 make six frozen
+keys partial without dropping the archived forms. The frozen counts
+are 6,006 exact, 336 partial, 29 different and 106 literal no-reading
+keys, all adjudicated. The original comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

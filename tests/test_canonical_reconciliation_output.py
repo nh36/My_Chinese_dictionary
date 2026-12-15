@@ -622,6 +622,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{laṅ} ‘a mantis, in 螳蜋’', good)
         self.assertIn(r'\textit{liaṅ} ‘a dung beetle, in 蜣蜋’', good)
 
+    def test_cang_and_qiang_distinguish_exact_readings_and_wall_placement(self):
+        granary = self.entry('03-48')
+        for reading, gloss in (('tshiaṅ', 'a spear or lance'),
+                               ('tṣhaeṅ', 'an ominous star, in 欃槍')):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', granary)
+        bed = self.entry('03-49')
+        for reading, gloss in (('dziaṅ', 'kill or injure'),
+                               ('tsaṅ', 'in the name 戕牁, also written 牂牁'),
+                               ('ka', 'a spelling of 牁, according to Lu Yun')):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', bed)
+        wall = r'\textit{dziaṅ} ‘a wall, also written 牆’'
+        self.assertIn(wall, bed)
+        self.assertIn(wall, self.entry('03-50'))
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
