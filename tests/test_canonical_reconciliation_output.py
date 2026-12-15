@@ -1314,6 +1314,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṣiuw} ‘urinate’', water)
         self.assertIn(r'\textit{ṣiuwX} ‘mix flour with liquid, in 溲麪’', water)
 
+    def test_chapter_ten_separates_railing_support_from_the_two_raft_cuts(self):
+        giving = self.entry('10-39')
+        support = giving.split('\n柎', 1)[1].split('\n跗', 1)[0]
+        raft = giving.split('\n泭', 1)[1].split('\n坿', 1)[0]
+        self.assertIn(r'\textit{piu} ‘the foot of a railing or support’', support)
+        self.assertIn(r'\textit{phiu} ‘a small wooden raft’', raft)
+        self.assertIn(r'\textit{biu} ‘bubbles or foam on the water; also a raft’', raft)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

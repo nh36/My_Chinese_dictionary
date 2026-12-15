@@ -3718,6 +3718,13 @@ Additional exact readings move fifteen archived keys from exact
 to partial: 5,758 exact, 577 partial and 36 different, with
 106 adjudicated literal no-reading keys.
 
+### Chapter 10: 裒, 付 and 鳧
+
+The parsed counts and hand-authored comparison are unchanged.
+Three frozen keys move from exact to partial, giving 5,755 exact,
+580 partial and 36 different, with 106 adjudicated literal
+no-reading keys.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
