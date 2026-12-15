@@ -2891,3 +2891,11 @@ Additions under 滰, 倞 and 涼 make three frozen keys partial
 without dropping the archived forms. The frozen counts are
 6,053 exact, 289 partial, 29 different and 106 literal no-reading
 keys, all adjudicated. The original comparison is unchanged.
+
+### Chapter 3: 更, 庚, 羹, 行 and 杏
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+Exact rising 𡻚 makes one frozen key partial while preserving
+its archived level reading. The frozen counts are 6,052 exact,
+290 partial, 29 different and 106 literal no-reading keys, all
+adjudicated. The original comparison is unchanged.

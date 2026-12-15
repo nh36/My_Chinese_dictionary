@@ -549,6 +549,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{liaṅH} ‘search, an early textual comparison’', capital)
         self.assertIn(r'\textit{giaeṅH} ‘strong’', capital)
 
+    def test_xing_distinguishes_all_four_cuts_and_both_hang_glosses(self):
+        walking = self.entry('03-14')
+        for form, gloss in (
+            ('ḫaeṅ', 'walk, go or depart'), ('ḫaeṅH', 'conduct or activity'),
+            ('ḫaṅ', 'a rank or row'), ('ḫaṅH', 'order or sequence'),
+            ('ḫaeṅ', 'a roof beam'), ('ḫaṅ', 'a fetter or restraint'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}', walking)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
