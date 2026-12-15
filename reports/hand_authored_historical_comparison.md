@@ -2611,3 +2611,14 @@ The three changes to reading sets are 耶 (`yiae` to exact
 added level `ṅu` reading of 麌. Both inherited 01-34 blocks
 remain, with 舉 identified as a separate K. 75 witness.
 Frozen counts and no-reading dispositions are unchanged.
+
+### Chapter 1: 土 and 圖
+
+The book has 9,637 parsed occurrences across 1,246 series.
+The original comparison now has 531 identical displays,
+287 display-only differences and 94 reading-set differences.
+The extra parsed occurrence is 社: the original commented
+head made its `jiaeX` attach to 杜. The newly flagged 杜
+reading-set difference reflects the corrected attribution,
+not an omission. Frozen counts and no-reading dispositions
+are unchanged.

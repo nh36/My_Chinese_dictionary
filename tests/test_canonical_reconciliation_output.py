@@ -252,6 +252,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṅiuX} ‘a stag', deer)
         self.assertIn(r'\textit{ṅu} ‘a female deer’', deer)
 
+    def test_tu_places_the_inherited_altar_reading_under_the_correct_graph(self):
+        soil = self.entry('01-36')
+        wood, altar = soil.split('\n杜', 1)[1].split('\n社', 1)
+        self.assertIn(r'\textit{duX} ‘a pear-like tree', wood)
+        self.assertNotIn(r'\textit{jiaeX}', wood)
+        self.assertIn(r'\textit{jiaeX} ‘the altar or god of the soil, in 社稷’', altar)
+        spit = soil.split('\n吐', 1)[1].split('\n徒', 1)[0]
+        self.assertIn(r'\textit{thuH} ‘vomit’', spit)
+        self.assertIn(r'\textit{thuX} ‘spit or expel from the mouth’', spit)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

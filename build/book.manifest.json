@@ -1241,8 +1241,8 @@
     {
       "gsc_id": "01-36",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-36}\n\\paragraph{\\textoversetlarge{01-36}{\\huge{土}}}\n%土\t%tu3\n{\\large{ta}},\n\\textit{duX},\t%duX\t0062a\n%土\t%tu3\n\\textit{thuX};\t%thuX\t0062a\n吐\t%tu4\n{\\large{\\textsuperscript{or·}ta}},\n\\textit{thuH},\n%thuH\t0062d\n%吐\t%tu3\n\\textit{thuX};\n%thuX\t0062d\n徒\t%tu2\n{\\large{\\textsuperscript{amb·}ta}},\n\\textit{du};\t%du\t0062e\n杜\t%du4\n{\\large{\\textsuperscript{arb·}ta}},\n\\textit{duX},\t%duX\t0062g\n%社\t%she4\n\\textit{jiaeX};\t%dzyaeX\t0062j",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-36}\n\\paragraph{\\textoversetlarge{01-36}{\\huge{土}}}\n%土\t%tu3\n{\\large{ta}},\n\\textit{duX} ‘land; an owner of land’,\t%duX\t0062a\n%土\t%tu3\n\\textit{thuX} ‘earth or soil’;\t%thuX\t0062a\n吐\t%tu4\n{\\large{\\textsuperscript{or·}ta}},\n\\textit{thuH} ‘vomit’,\n%thuH\t0062d\n%吐\t%tu3\n\\textit{thuX} ‘spit or expel from the mouth’;\n%thuX\t0062d\n徒\t%tu2\n{\\large{\\textsuperscript{amb·}ta}},\n\\textit{du} ‘go on foot; also a follower, servant or group’;\t%du\t0062e\n杜\t%du4\n{\\large{\\textsuperscript{arb·}ta}},\n\\textit{duX} ‘a pear-like tree; block up; also a surname’,\t%duX\t0062g\n社\t%she4\n\\textit{jiaeX} ‘the altar or god of the soil, in 社稷’;\t%dzyaeX\t0062j\n\n% Proposed additions from imported sources for 01-36\n\\par The two 土 cuts are not interchangeable editorially. Exact 他魯 is the ordinary earth word. The Guangyun gives another exact head at 徒古 with a land gloss and refers back to the reading of 吐. Schuessler and Karlgren also distinguish the voiced reading of the mulberry-root loan in the Shi. That is textual evidence, not the gloss of the Song entry. Distinguish rising 吐 ‘spit’ and departing 吐 ‘vomit’ from both earth readings. Exact 徒 includes going on foot and followers, while 杜 takes the pear-like tree and blocking senses. The inherited 社 marker follows 杜, but the GSR 62j annotation and the exact 常者 head show that the following reading belongs to 社. Display it separately. Karlgren compares the early earth and altar forms; Baxter–Sagart propose related but distinct reconstructions. This does not assign the rising 麻 reading to 杜 or settle the historical identity of every earth and sanctuary graph.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-36:1",
@@ -1256,15 +1256,24 @@
               "土"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-36-土-attested-readings-duX",
+            "01-36-土-attested-readings-thuX",
+            "01-36-吐-attested-readings-thuH",
+            "01-36-吐-attested-readings-thuX",
+            "01-36-徒-attested-readings-du",
+            "01-36-杜-attested-readings-duX",
+            "01-36-社-attested-readings-jiaeX"
+          ]
         }
       ]
     },
     {
       "gsc_id": "01-37",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-37}\n\\paragraph{\\textoversetlarge{01-37}{\\huge{圖}}}\n%圖\t%tu2\n\\textit{du};\t%du\t0064a",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-37}\n\\paragraph{\\textoversetlarge{01-37}{\\huge{圖}}}\n%圖\t%tu2\n\\textit{du} ‘a map or drawing; plan, devise or consider’;\t%du\t0064a\n\n% Proposed additions from imported sources for 01-37\n\\par The Guangyun heads 圖 at 同都 and cites planning or devising; the received Shuowen also connects drawing with working out a difficult affair. Karlgren distinguishes the map or drawing from planning, and warns about confusion with 鄙 in the received Documents. The same small rhyme lists a spelling 啚 while noting its usual 鄙 reading. Keep its independent 方美 head distinct from the map word. The comparison with K. 801 in Schuessler does not change the reading of 圖 (\\gsclink{02-16}). The early graphic analysis remains separate from the secure Song reading.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-37:1",
@@ -1278,7 +1287,10 @@
               "圖"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-37-圖-attested-readings"
+          ]
         }
       ]
     },
