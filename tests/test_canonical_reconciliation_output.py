@@ -695,6 +695,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{heayX} ‘beat or strike, in 駴擊’', warning)
         self.assertIn(r'\textit{kək} ‘in the Buddhist garment term 衣裓’', warning)
 
+    def test_gui_keeps_vessel_comparison_apart_from_received_cuts(self):
+        basket = self.entry('04-04')
+        self.assertIn(r'\textit{gi} ‘bean stalks’', basket)
+        self.assertIn(r'\textit{ki} ‘a vegetable resembling bracken’', basket)
+        vessel = self.entry('04-08')
+        for reading, gloss in (
+            ('kwiyX', 'a ritual vessel, on the early comparison with 簋'),
+            ('khyiw', 'in the expression 𣪘屈'),
+            ('kiuwH', 'strike forcefully'),
+            ('kiuwH', 'be satiated'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', vessel)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

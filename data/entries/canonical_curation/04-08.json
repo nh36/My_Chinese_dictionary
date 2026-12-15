@@ -764,5 +764,148 @@
     "base_root": "kuu",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "04-08-𣪘-kwiyX",
+      "status": "approved",
+      "target": {
+        "character": "𣪘",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7267"
+        }
+      },
+      "reading": "kwiyX",
+      "english": "a ritual vessel, on the early comparison with 簋",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 987"
+      }
+    },
+    {
+      "id": "04-08-𣪘-khyiw",
+      "status": "approved",
+      "target": {
+        "character": "𣪘",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7267"
+        }
+      },
+      "reading": "khyiw",
+      "english": "in the expression 𣪘屈",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 996",
+        "url": "https://ytenx.org/kyonh/sieux/996/"
+      },
+      "fanqie": "去秋切"
+    },
+    {
+      "id": "04-08-𣪘-kiuwH",
+      "status": "approved",
+      "target": {
+        "character": "𣪘",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7267"
+        }
+      },
+      "reading": "kiuwH",
+      "english": "strike forcefully",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3034",
+        "url": "https://ytenx.org/kyonh/sieux/3034/"
+      },
+      "fanqie": "居祐切"
+    },
+    {
+      "id": "04-08-匓-kiuwH",
+      "status": "approved",
+      "target": {
+        "character": "匓",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7268"
+        }
+      },
+      "reading": "kiuwH",
+      "english": "be satiated",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3034",
+        "url": "https://ytenx.org/kyonh/sieux/3034/"
+      },
+      "fanqie": "居祐切"
+    },
+    {
+      "id": "04-08-廄-kiuwH",
+      "status": "approved",
+      "target": {
+        "character": "廄",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7269"
+        }
+      },
+      "reading": "kiuwH",
+      "english": "a stable, under the received spelling 廏",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 987"
+      }
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "04-08-𣪘-khyiw-add",
+      "status": "approved",
+      "target": {
+        "character": "𣪘",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7267"
+        }
+      },
+      "add_display_forms": [
+        "khyiw"
+      ],
+      "provenance": "Exact Guangyun 去秋 witness."
+    },
+    {
+      "id": "04-08-𣪘-kiuwH-add",
+      "status": "approved",
+      "target": {
+        "character": "𣪘",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7267"
+        }
+      },
+      "add_display_forms": [
+        "kiuwH"
+      ],
+      "provenance": "Exact Guangyun 居祐 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep the early vessel reading as a comparison with 簋 (\\gsclink{04-07}), not an exact 廣韻 head. The received 𣪘 has distinct 去秋 and 居祐 entries. Satiation and the stable are separate senses under 匓 and 廏 despite their departing reading. Maintain the printed and canonical graphic group without deriving the later words from the early vessel sense.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "04-08, p. 94"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 987"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 996, 3034, including the 廏 spelling"
+      }
+    ]
   }
 }
