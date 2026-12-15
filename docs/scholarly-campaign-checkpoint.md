@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 683 bounded series
-reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
-document plan and 49 remain outside it.
+It covers 1,305 historical series identifiers, with 684 bounded series
+reviews complete. Of the 1,305 identifiers, 1,257 are in the canonical
+document plan and 48 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-47 have none. The three originally flagged as cross-reference-only have
+46 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3611,7 +3611,11 @@ tree under 椑. Retain 鞞 as a drum spelling alongside its sheath
 and place-name cuts, and distinguish the two clam cuts from
 the mantis spelling reference under 蠯.
 
-**Next review batches.** Continue at 07-30. Clearing the frozen
+**屄 reviewed.** Restore the independent printed table and retain
+the later vernacular anatomical gloss. The Middle Chinese
+comparison is not an exact 廣韻 head, and the root remains open.
+
+**Next review batches.** Continue at 07-31. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

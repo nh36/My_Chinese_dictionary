@@ -3456,6 +3456,13 @@ counts are 5,836 exact, 499 partial, 36 different and 106
 adjudicated literal no-reading keys. The parsed and original
 totals are unchanged.
 
+### Chapter 7: 屄
+
+Restoring the independent printed table brings the book to
+9,734 parsed occurrences across 1,256 series. The comparison
+reading is not an exact 廣韻 head. The original and frozen
+comparisons are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

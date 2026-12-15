@@ -1121,6 +1121,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_bi_keeps_the_later_gloss_with_the_printed_comparison(self):
+        bi = self.entry('07-30')
+        self.assertIn(r'\textit{pyie} ‘vulva; a vernacular word’', bi)
+        self.assertIn('not an exact Guangyun head', bi)
+
     def test_bei_distinguishes_the_coffin_cuts_from_the_wine_vessel(self):
         bei = self.entry('07-29')
         vessels = bei.split('\n椑', 1)[1].split('\n捭', 1)[0]
