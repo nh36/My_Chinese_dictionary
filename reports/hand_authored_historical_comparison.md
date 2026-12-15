@@ -1412,3 +1412,14 @@ and 黭 retain their inherited readings and add the exact
 rhyme-book values. Eight local historical surfaces flag the
 reading changes. The prior dispositions leave 377
 unadjudicated no-reading flags.
+
+### 38-02 圅: distinguish the two received branches and exact 涵 cuts
+
+The book has 8,383 parsed occurrences across 1,010 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,850 exact, 159 partial, 13 different, and 455 without
+parsed same-series readings. 圅, 函 and 菡 match exactly;
+涵 retains its level reading and adds the rising cut. Four
+local surfaces flag reading changes and two differ only in
+display. The prior dispositions leave 373 unadjudicated
+no-reading flags.

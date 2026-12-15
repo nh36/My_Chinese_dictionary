@@ -1073,6 +1073,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{qamX} ‘dark', dark)
         self.assertNotIn('\n掩\n', body)
 
+    def test_han_keeps_the_exact_place_name_on_han_and_the_rising_boat_reading(self):
+        body = self.entry('38-02').split(r'\par ', 1)[0]
+        square, curved = body.split(r'\item {\Large{函}}', 1)
+        head = square.split('\n𩔞\n', 1)[0]
+        river = curved.split('\n涵\n', 1)[1].split('\n菡\n', 1)[0]
+        self.assertIn(r'\textit{heam} ‘contain, the inherited comparative reading', head)
+        self.assertIn(r'\textit{heam} ‘in 函谷 Pass', curved)
+        self.assertNotIn('函谷 Pass', head)
+        self.assertIn(r'\textit{həmX} ‘of water entering a boat', river)
+        self.assertIn('\n𩄙\n', square)
+        self.assertIn('\n䨡\n', curved)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
