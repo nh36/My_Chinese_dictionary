@@ -972,7 +972,7 @@
         "semantic_component": "鬲"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{olla·}s\\textoverset{a}{o}ṅ₅}},",
-      "render_latex": "鬷\t%zong1\n{\\large{\\textsuperscript{olla·}s\\textoverset{a}{o}ṅ₅}},\n\\textit{tsuwṅ};\t%1177f",
+      "render_latex": "鬷\t%zong1\n{\\large{\\textsuperscript{olla·}s\\textoverset{a}{o}ṅ₅}},\n\\textit{tsuwṅ};\t%1177f\n\\textit{tsuwṅX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1600,5 +1600,160 @@
     "base_root": "s\\textoverset{a}{o}ṅ",
     "ordinal": 5,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "12-20-㚇-tsuwṅ",
+      "status": "approved",
+      "target": {
+        "character": "㚇",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8641"
+        }
+      },
+      "reading": "tsuwṅ",
+      "english": "fly with the feet drawn in",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 30",
+        "url": "https://ytenx.org/kyonh/sieux/30/"
+      },
+      "fanqie": "子紅切"
+    },
+    {
+      "id": "12-20-㚇-tsuwṅH",
+      "status": "approved",
+      "target": {
+        "character": "㚇",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8641"
+        }
+      },
+      "reading": "tsuwṅH",
+      "english": "draw in the feet and fly",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2098",
+        "url": "https://ytenx.org/kyonh/sieux/2098/"
+      },
+      "fanqie": "作弄切"
+    },
+    {
+      "id": "12-20-椶-tsuwṅ",
+      "status": "approved",
+      "target": {
+        "character": "椶",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8644"
+        }
+      },
+      "reading": "tsuwṅ",
+      "english": "a palm, in 椶櫚",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 30",
+        "url": "https://ytenx.org/kyonh/sieux/30/"
+      },
+      "fanqie": "子紅切"
+    },
+    {
+      "id": "12-20-稯-tsuwṅ",
+      "status": "approved",
+      "target": {
+        "character": "稯",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8645"
+        }
+      },
+      "reading": "tsuwṅ",
+      "english": "a bundle of grain stalks",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 30",
+        "url": "https://ytenx.org/kyonh/sieux/30/"
+      },
+      "fanqie": "子紅切"
+    },
+    {
+      "id": "12-20-鬷-tsuwṅ",
+      "status": "approved",
+      "target": {
+        "character": "鬷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8646"
+        }
+      },
+      "reading": "tsuwṅ",
+      "english": "a kind of cauldron; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 30",
+        "url": "https://ytenx.org/kyonh/sieux/30/"
+      },
+      "fanqie": "子紅切"
+    },
+    {
+      "id": "12-20-鬷-tsuwṅX",
+      "status": "approved",
+      "target": {
+        "character": "鬷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8646"
+        }
+      },
+      "reading": "tsuwṅX",
+      "english": "the plant named 軌鬷, also called 素華",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1162",
+        "url": "https://ytenx.org/kyonh/sieux/1162/"
+      },
+      "fanqie": "作孔切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "12-20-鬷-tsuwṅX-add",
+      "status": "approved",
+      "target": {
+        "character": "鬷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8646"
+        }
+      },
+      "add_display_forms": [
+        "tsuwṅX"
+      ],
+      "provenance": "Exact Guangyun 作孔 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 㚇 cuts describe the same flight posture. The palm and bundle are separate exact heads. Do not transfer the level cauldron gloss to the exact rising plant reading of 鬷.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "12-20, p. 168"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1177"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 30, 1162, 2098"
+      },
+      {
+        "work": "爾雅",
+        "citation": "軌鬷, cited in the received gloss"
+      }
+    ]
   }
 }

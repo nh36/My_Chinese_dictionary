@@ -400,7 +400,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}q\\textoverset{b}{o}ṅ₃}},",
-      "render_latex": "溶\t%rong2\n{\\large{\\textsuperscript{aq·}q\\textoverset{b}{o}ṅ₃}},\n\\textit{yiəwṅ};\t%1187b",
+      "render_latex": "溶\t%rong2\n{\\large{\\textsuperscript{aq·}q\\textoverset{b}{o}ṅ₃}},\n\\textit{yiəwṅ};\t%1187b\n\\textit{yiəwṅX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "水",
         "phonetic_component": "容",
@@ -777,5 +777,118 @@
     "base_root": "q\\textoverset{b}{o}ṅ",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "12-11-容-yiəwṅ",
+      "status": "approved",
+      "target": {
+        "character": "容",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8721"
+        }
+      },
+      "reading": "yiəwṅ",
+      "english": "hold or receive; also bearing or appearance",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 50",
+        "url": "https://ytenx.org/kyonh/sieux/50/"
+      },
+      "fanqie": "餘封切"
+    },
+    {
+      "id": "12-11-溶-yiəwṅ",
+      "status": "approved",
+      "target": {
+        "character": "溶",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8722"
+        }
+      },
+      "reading": "yiəwṅ",
+      "english": "the appearance of water",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 50",
+        "url": "https://ytenx.org/kyonh/sieux/50/"
+      },
+      "fanqie": "餘封切"
+    },
+    {
+      "id": "12-11-溶-yiəwṅX",
+      "status": "approved",
+      "target": {
+        "character": "溶",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8722"
+        }
+      },
+      "reading": "yiəwṅX",
+      "english": "the appearance of water",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1180",
+        "url": "https://ytenx.org/kyonh/sieux/1180/"
+      },
+      "fanqie": "余隴切"
+    },
+    {
+      "id": "12-11-蓉-yiəwṅ",
+      "status": "approved",
+      "target": {
+        "character": "蓉",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8723"
+        }
+      },
+      "reading": "yiəwṅ",
+      "english": "in 芙蓉, the lotus",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 50",
+        "url": "https://ytenx.org/kyonh/sieux/50/"
+      },
+      "fanqie": "餘封切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "12-11-溶-yiəwṅX-add",
+      "status": "approved",
+      "target": {
+        "character": "溶",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8722"
+        }
+      },
+      "add_display_forms": [
+        "yiəwṅX"
+      ],
+      "provenance": "Exact Guangyun 余隴 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Both exact 溶 cuts describe water. Do not assign an invented difference of sense to account for the tone contrast. Keep the lotus compound separate from the capacity and aspect senses of 容.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "12-11, p. 166"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1187"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 50, 1180"
+      }
+    ]
   }
 }

@@ -3742,6 +3742,16 @@ from exact to partial and retain their full archived reading sets:
 渥, 頊, 蠋, 襡, 噣, 濁, 鐲, 瘃, 谷, 耨, 嗾, 駷, 欶, 遫, 嗽, 漱,
 菐, 樸 and 轐. No key moves into the different or no-reading classes.
 
+### Chapter 12: 工 through 蒙
+
+Restoring 邕, 冬 and 氄 brings the book to 9,788 parsed
+occurrences across 1,269 parsed series. The hand-authored comparison
+is unchanged. The frozen comparison is 5,699 exact, 636 partial,
+36 different and 106 adjudicated literal no-reading keys. All 37
+changed keys retain their complete archived reading sets. Additions
+include the chimney cut of received 囪, shown under inherited 囱,
+and distinctions under the 封 and 逢 branches.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

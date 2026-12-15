@@ -1343,6 +1343,31 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(r'\textit{' + reading + '} ‘of a horse, run while shaking the bit’', group)
         self.assertIn(r'\textit{ṭhik} ‘stretch or spread open’', group)
 
+    def test_chapter_twelve_separates_the_received_fight_and_window_spellings(self):
+        fighting = self.entry('12-03')
+        inherited, received = fighting.split('\n閧', 1)
+        exact = received.split('\n烘', 1)[0]
+        self.assertIn('\n鬨', inherited)
+        self.assertNotIn('‘armed fighting’', inherited)
+        self.assertIn(r'\textit{ḫaewṅH} ‘fight or contend’', exact)
+        self.assertIn(r'\textit{ḫuwṅH} ‘armed fighting’', exact)
+        window = self.entry('12-19')
+        self.assertIn(r'\textit{tṣhaewṅ} ‘an opening in a roof, written 囪 in the received head’', window)
+        self.assertIn(r'\textit{tshuwṅ} ‘a chimney flue, written 囪 in the received head’', window)
+
+    def test_chapter_twelve_keeps_separate_down_and_cover_readings(self):
+        grass = self.entry('12-16')
+        self.assertIn(r'\textit{ñiəwṅ} ‘the appearance of grass growing’', grass)
+        self.assertNotIn('‘fine down', grass)
+        self.assertIn(
+            r'\textit{ñiəwṅX} ‘fine down on a bird, as for preceding 𣭲’',
+            self.entry('12-17'),
+        )
+        cover = self.entry('12-27')
+        cloth = cover.split('\n幪', 1)[1].split('\n矇', 1)[0]
+        self.assertIn(r'\textit{muwṅ} ‘cover or shelter; also a clothing cover’', cloth)
+        self.assertNotIn(r"\textit{muwṅX} ‘cover", cloth)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
