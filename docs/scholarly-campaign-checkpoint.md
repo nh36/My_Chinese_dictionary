@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 630 bounded series
+It covers 1,305 historical series identifiers, with 634 bounded series
 reviews complete. Of the 1,305 identifiers, 1,254 are in the canonical
 document plan and 51 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3464,7 +3464,14 @@ separate its checked and departing glosses, four 媢
 cuts and three 瑁 cuts. Preserve 墨 and the cord word
 纆 under 黑; 牧 has one exact received cut.
 
-**Next review batches.** Continue at 06-01. Clearing the frozen
+**Chapter 6 opened.** Separate 亙 throughout and 恆
+enduring from the moon comparison, and 緪 rope with
+絙 from 緪 stretching with 絚. Preserve the 肎/肯
+reference and the distinction between caution and
+strength in 兢. The bow and vault comparisons keep
+their separate received cuts.
+
+**Next review batches.** Continue at 06-05. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

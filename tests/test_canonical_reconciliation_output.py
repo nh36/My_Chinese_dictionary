@@ -1012,6 +1012,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for form in ('mwəyH', 'məwk'):
             self.assertIn(rf'\textit{{{form}}} ‘the hawksbill turtle', jade)
 
+    def test_geng_keeps_rope_and_stretching_variants_distinct(self):
+        rope = self.entry('06-01').split('\n緪', 1)[1]
+        self.assertIn(r'\textit{kəṅ} ‘a thick rope’', rope)
+        self.assertIn(r'\textit{kəṅH} ‘stretch taut; also written 絚’', rope)
+        self.assertIn('level rhyme-book head writes the alternate as 絙', rope)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

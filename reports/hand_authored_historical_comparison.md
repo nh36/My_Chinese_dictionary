@@ -3229,6 +3229,14 @@ curated comparisons. The original and parsed totals
 are unchanged. The combined 冒 placement and 13-74
 cross-reference remain intact.
 
+### Chapter 6: 亙, 肎, 兢 and 弓
+
+The exact level 緪 rope reading turns `06-01.json[3]`
+from exact to partial, preserving the departing stretching
+reading. The frozen curated totals are **5,907 exact,
+432 partial, 32 different and 106 literal no-reading**.
+The original and parsed totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
