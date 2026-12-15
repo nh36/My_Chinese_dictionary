@@ -1705,3 +1705,13 @@ parsed same-series readings. 毅 and 藙 match exactly;
 豙 adds the 魚記 reading. Two local surfaces differ in
 readings and three in display only. Prior dispositions
 leave 285 unadjudicated no-reading flags.
+
+### 31-14 對: separate the carriage cuts and competing resentment graphs
+
+The book has 8,661 parsed occurrences across 1,040 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,916 exact, 184 partial, 13 different, and 364 without
+parsed same-series readings. 對 and 轛 match exactly;
+懟 adds the later 徒對 witness. One local surface differs
+in readings and two in display only. Prior dispositions
+leave 282 unadjudicated no-reading flags.

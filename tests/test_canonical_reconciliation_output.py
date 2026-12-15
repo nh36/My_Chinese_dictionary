@@ -1384,6 +1384,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn(r'\textit{ṅiH}', resolve)
         self.assertIn('怪-rhyme entry', body)
 
+    def test_dui_distinguishes_carriage_members_and_the_zengyun_reading(self):
+        body = self.entry('31-14')
+        carriage = body.split('\n轛\n', 1)[1].split('\n𣝉\n', 1)[0]
+        resentment = body.split('\n譵\n', 1)[1].split('\n㠚\n', 1)[0]
+        self.assertIn(r'\textit{ṭwiyH} ‘a transverse bar', carriage)
+        self.assertIn(r'\textit{twəyH} ‘an upright member', carriage)
+        self.assertIn(r'\textit{ḍwiyH} ‘resent, a spelling of 懟', resentment)
+        self.assertIn(r'\textit{dwəyH} ‘resent, a later reading', resentment)
+        self.assertIn('the Zengyun lists it at 徒對', body)
+        self.assertNotIn('\n譈\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
