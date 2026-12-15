@@ -1927,3 +1927,12 @@ are 5,954 exact, 203 partial, 17 different, and 303 without
 parsed same-series readings. 煩 and 𨆌 both match. All six local
 differences are display-only.
 Prior dispositions leave 221 unadjudicated no-reading flags.
+
+### 24-53 班: distinguish the jade-token and mottling spellings
+
+The book has 8,865 parsed occurrences across 1,064 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,956 exact, 203 partial, 17 different, and 301 without
+parsed same-series readings. 班 and 斑 both match. All five
+local differences are display-only.
+Prior dispositions leave 219 unadjudicated no-reading flags.

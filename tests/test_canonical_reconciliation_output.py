@@ -1641,6 +1641,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{biən} ‘a plant resembling 蘋', plant)
         self.assertIn(r'\textit{biən} ‘rub or knead', hand)
 
+    def test_ban_distinguishes_the_jade_token_and_mottling_spellings(self):
+        body, commentary = self.entry('24-53').split(r'\par ', 1)
+        head, rest = body.split('\n𤦦\n', 1)
+        colloquial, rest = rest.split('\n斑\n', 1)
+        mottled, alternate = rest.split('\n辬\n', 1)
+        self.assertIn(r'\textit{paen} ‘partition or distribute jade tokens', head)
+        self.assertIn('the colloquial spelling of 班', colloquial)
+        self.assertIn(r'\textit{paen} ‘mottled', mottled)
+        self.assertIn(r'\textit{paen} ‘mottled', alternate)
+        self.assertNotIn('\n斒\n', body)
+        self.assertIn('rather than as an independent head', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
