@@ -799,6 +799,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{siweX} ‘in 越嶲', commandery)
         self.assertNotIn('\n鋑\n', body)
 
+    def test_qi_distinguishes_the_silk_and_body_junction_readings(self):
+        body = self.entry('26-04').split(r'\par ', 1)[0]
+        silk = body.split('\n綮\n', 1)[1].split('\n晵\n', 1)[0]
+        self.assertIn(r'\textit{kheyX} ‘the silk cover', silk)
+        self.assertIn(r'\textit{kheṅX} ‘a juncture in the body', silk)
+        self.assertIn(r'\textit{kheṅH} ‘where flesh and sinew join', silk)
+        self.assertIn(r'\textit{khienH} ‘of rain, stop', body)
+        self.assertNotIn('\n肈\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

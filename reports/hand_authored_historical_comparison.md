@@ -1123,3 +1123,13 @@ parsed same-series readings. 雋, 鐫 and 儁 match exactly;
 臇 expands. Nine historical surfaces differ only in display
 and three expand. The placement and head-graph dispositions
 leave 483 unadjudicated flags.
+
+### 26-04 启/啟: distinguish the received shapes and the joint readings
+
+The book has 8,111 parsed occurrences across 982 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,772 exact, 131 partial, 13 different, and 561 without
+parsed same-series readings. 启 and 啟 match exactly;
+綮 and 晵 expand. Three historical surfaces differ only in
+display and four expand. The placement and head-graph
+dispositions leave 479 unadjudicated flags.
