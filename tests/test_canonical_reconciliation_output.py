@@ -1062,6 +1062,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{yiṅH} ‘a small fish’', fish)
         self.assertIn(r'\textit{maeṅX} ‘a kind of frog’', fish)
 
+    def test_xi_distinguishes_received_xi_readings_from_the_classical_comparison(self):
+        speech = self.entry('07-01').split('\n謑', 1)[1].split('\n豀', 1)[0]
+        self.assertIn(r'\textit{heyX} ‘disgrace or shame’', speech)
+        self.assertIn(r'\textit{hey} ‘perverse, in Karlgren', speech)
+        self.assertIn(r'\textit{heayH} ‘angry speech’', speech)
+        self.assertIn(r'\textit{haeH} ‘angry speech’', speech)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

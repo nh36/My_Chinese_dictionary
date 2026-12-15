@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 654 bounded series
+It covers 1,305 historical series identifiers, with 655 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3518,8 +3518,12 @@ and keep the departing marsh name distinct. The four
 pregnancy spelling is 𣎜. The canonical 黽/蠅
 association remains provisional.
 
-**Next review batches.** Continue with the 07-01
-系/奚 restoration, then 07-02 onward. Clearing the frozen
+**系/奚 restored.** Distinguish the departing onsets of
+系 and 係 and preserve 奚 as a separate branch. Keep both
+徯 cuts and the three received 謑 cuts apart from the
+classical comparison.
+
+**Next review batches.** Continue at 07-02. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

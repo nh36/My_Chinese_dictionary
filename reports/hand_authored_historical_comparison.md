@@ -3309,6 +3309,13 @@ frozen curated totals are **5,886 exact, 450 partial,
 35 different and 106 literal no-reading**. The original
 comparison is unchanged.
 
+### Chapter 7: 系 and 奚
+
+Restoring inactive 07-01 brings the book to **9,724 parsed
+occurrences across 1,254 series**. The frozen curation
+comparison has no proposal keys for this slot, and neither
+its totals nor the original comparison change.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
