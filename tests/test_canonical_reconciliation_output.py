@@ -1080,6 +1080,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{cie} ‘a syllable in names', clan)
         self.assertIn(r'\textit{tsieṅ} ‘in the county name', clan)
 
+    def test_jie_distinguishes_all_four_received_cuts(self):
+        release = self.entry('07-07').split('\n懈', 1)[0]
+        self.assertIn(r'\textit{ḫeaX} ‘understand', release)
+        self.assertIn(r'\textit{keaX} ‘unloose', release)
+        self.assertIn(r'\textit{keaH} ‘remove or release', release)
+        self.assertIn(r'\textit{ḫeaH} ‘bend or wind', release)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

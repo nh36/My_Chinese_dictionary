@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 660 bounded series
+It covers 1,305 historical series identifiers, with 661 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3534,7 +3534,12 @@ three 氏 readings distinct. In the received collation
 疷 follows 胝; 疧 gives illness. 舐 belongs to the
 spelling group headed by 舓.
 
-**Next review batches.** Continue at 07-07. Clearing the frozen
+**解 reviewed.** Distinguish the two rising and two
+departing cuts, and separate slackness, laundering
+and an unexpected meeting under their respective
+heads. The lettered supplement remains outside scope.
+
+**Next review batches.** Continue at 07-08. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
