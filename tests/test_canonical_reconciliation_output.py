@@ -1121,6 +1121,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_chapter_eight_distinguishes_the_vessel_and_vehicle_cuts(self):
+        locality = self.entry('08-02').split('\n搹', 1)[0]
+        self.assertIn(r'\textit{keak} ‘a county, ford or surname;', locality)
+        self.assertIn(r'\textit{lek} ‘a three-legged cooking vessel’', locality)
+        vehicles = self.entry('08-01').split('\n轚', 1)[1].split('\n繫', 1)[0]
+        self.assertIn(r'\textit{keyH} ‘boats and vehicles proceeding in order’', vehicles)
+        self.assertIn(r'\textit{kek} ‘boats and vehicles’', vehicles)
+
     def test_mie_keeps_the_surname_distinct_from_the_later_glance(self):
         surname, commentary = self.entry('07-34').split(r'\par ', 1)
         self.assertIn(r'\textit{myaeX} ‘a surname described as non-Chinese’', surname)

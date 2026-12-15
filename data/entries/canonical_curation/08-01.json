@@ -1123,5 +1123,158 @@
     "base_root": "kek",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "08-01-毄-khek",
+      "status": "approved",
+      "target": {
+        "character": "毄",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6320"
+        }
+      },
+      "reading": "khek",
+      "english": "strike or come into contact, in the Shuowen analysis",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 854"
+      }
+    },
+    {
+      "id": "08-01-擊-kek",
+      "status": "approved",
+      "target": {
+        "character": "擊",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6321"
+        }
+      },
+      "reading": "kek",
+      "english": "strike or beat",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3673",
+        "url": "https://ytenx.org/kyonh/sieux/3673/"
+      },
+      "fanqie": "古歷切"
+    },
+    {
+      "id": "08-01-轚-keyH",
+      "status": "approved",
+      "target": {
+        "character": "轚",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6322"
+        }
+      },
+      "reading": "keyH",
+      "english": "boats and vehicles proceeding in order",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2369",
+        "url": "https://ytenx.org/kyonh/sieux/2369/"
+      },
+      "fanqie": "古詣切"
+    },
+    {
+      "id": "08-01-轚-kek",
+      "status": "approved",
+      "target": {
+        "character": "轚",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6322"
+        }
+      },
+      "reading": "kek",
+      "english": "boats and vehicles",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3673",
+        "url": "https://ytenx.org/kyonh/sieux/3673/"
+      },
+      "fanqie": "古歷切"
+    },
+    {
+      "id": "08-01-繫-keyH",
+      "status": "approved",
+      "target": {
+        "character": "繫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6323"
+        }
+      },
+      "reading": "keyH",
+      "english": "bind or fasten",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2369",
+        "url": "https://ytenx.org/kyonh/sieux/2369/"
+      },
+      "fanqie": "古詣切"
+    },
+    {
+      "id": "08-01-繫-heyH",
+      "status": "approved",
+      "target": {
+        "character": "繫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6323"
+        }
+      },
+      "reading": "heyH",
+      "english": "in the title of the Appended Statements to the Changes",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2370",
+        "url": "https://ytenx.org/kyonh/sieux/2370/"
+      },
+      "fanqie": "胡計切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "08-01-轚-kek-add",
+      "status": "approved",
+      "target": {
+        "character": "轚",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6322"
+        }
+      },
+      "add_display_forms": [
+        "kek"
+      ],
+      "provenance": "Exact Guangyun 古歷 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The aspirated 毄 is the printed and Shuowen comparison, not an independent exact Guangyun head. Exact 擊 is the checked striking word. Keep both 轚 cuts and distinguish the two exact departing 繫 heads. The 古詣 entry also cites 口奚; this is a reading reference, not a third headed 繫 in the received text. Compare \\gsclink{07-01} and \\gsclink{07-02} without merging the printed tables.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "08-01, p. 129"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 854"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2369–2370, 3673"
+      },
+      {
+        "work": "說文解字",
+        "citation": "毄"
+      }
+    ]
   }
 }

@@ -3490,6 +3490,14 @@ parsed occurrences across 1,258 series. The later
 sideways-glance sense is not a second received gloss.
 The original and frozen comparisons are unchanged.
 
+### Chapter 8: 毄, 鬲 and 覡
+
+The checked 轚 cut makes `08-01.json[2]` partial without
+displacing the archived departing form. Frozen totals are
+5,835 exact, 500 partial, 36 different and 106 adjudicated
+literal no-reading keys. The parsed and original counts
+are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
