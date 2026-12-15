@@ -3300,6 +3300,15 @@ The frozen curated totals are **5,889 exact, 447 partial,
 35 different and 106 literal no-reading**. The original
 comparison is unchanged.
 
+### Chapter 6: 夢 and 蠅
+
+Added exact forms make `06-23.json[0]`, `[2]` and
+`06-24.json[2]` partial. Restored 鱦 brings the book to
+**9,711 parsed occurrences across 1,253 series**. The
+frozen curated totals are **5,886 exact, 450 partial,
+35 different and 106 literal no-reading**. The original
+comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

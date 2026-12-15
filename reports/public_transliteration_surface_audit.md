@@ -8,18 +8,18 @@
 
 ## After commit `060d8c43`
 
-- Generated at (UTC): `2026-12-15T16:55:57.922415+00:00`
-- Source commit at audit time: `d94ec74e6`
+- Generated at (UTC): `2026-12-15T16:57:38.639388+00:00`
+- Source commit at audit time: `7e5c24f5e`
 - Canonical book TeX: `build/book.tex`
-- Canonical book TeX line count: `41054`
-- Canonical book TeX SHA-256: `026d3d42e1633b906acdc0346562dd8ebc40489e09b8361678496e5aab986c58`
+- Canonical book TeX line count: `41067`
+- Canonical book TeX SHA-256: `602dc73a1fcdb11df949b254e2858e73733884b58a962f02eeaeea2b31066ea6`
 
 | Context category | Count | Raw `ŋ` count | Subscript count |
 | --- | ---: | ---: | ---: |
 | headword root | 1212 | 0 | 640 |
 | subentry-headword root | 387 | 0 | 312 |
-| ordinary member transliteration | 8190 | 0 | 366 |
-| MC display | 12774 | 0 | 0 |
+| ordinary member transliteration | 8191 | 0 | 366 |
+| MC display | 12783 | 0 | 0 |
 | source quotation / note | 28 | 0 | 7 |
 | diagnostic/source field | 12856 | 0 | 6 |
 
@@ -73,19 +73,19 @@
 | Entry | Line | Surface |
 | --- | ---: | --- |
 | `06-21` | 10200 | `{\large{  *pyṅ\textsuperscript{·aq}}},` |
-| `10-37` | 13664 | `{\large{  *su}},` |
-| `10-37` | 13667 | `{\large{\textsuperscript{aq·}  *su}},` |
-| `10-37` | 13671 | `{\large{  *su}},` |
-| `10-37` | 13675 | `{\large{\textsuperscript{man·}  *su}},` |
-| `10-37` | 13679 | `{\large{\textsuperscript{lax·}  *su}},` |
-| `10-37` | 13682 | `{\large{\textsuperscript{aq·}  *su}},` |
-| `10-37` | 13685 | `{\large{\textsuperscript{can·}  *su}},` |
-| `10-37` | 13688 | `{\large{\textsuperscript{infirm·}  *su}},` |
-| `10-37` | 13691 | `{\large{\textsuperscript{vin·}  *su}},` |
-| `10-37` | 13694 | `{\large{\textsuperscript{fem·}  *su}},` |
-| `10-37` | 13697 | `{\large{\textsuperscript{dic·}  *su}},` |
-| `10-37` | 13700 | `{\large{\textsuperscript{hom·}  *su}},` |
-| `10-37` | 13703 | `{\large{\textsuperscript{ocul·}  *su}},` |
+| `10-37` | 13677 | `{\large{  *su}},` |
+| `10-37` | 13680 | `{\large{\textsuperscript{aq·}  *su}},` |
+| `10-37` | 13684 | `{\large{  *su}},` |
+| `10-37` | 13688 | `{\large{\textsuperscript{man·}  *su}},` |
+| `10-37` | 13692 | `{\large{\textsuperscript{lax·}  *su}},` |
+| `10-37` | 13695 | `{\large{\textsuperscript{aq·}  *su}},` |
+| `10-37` | 13698 | `{\large{\textsuperscript{can·}  *su}},` |
+| `10-37` | 13701 | `{\large{\textsuperscript{infirm·}  *su}},` |
+| `10-37` | 13704 | `{\large{\textsuperscript{vin·}  *su}},` |
+| `10-37` | 13707 | `{\large{\textsuperscript{fem·}  *su}},` |
+| `10-37` | 13710 | `{\large{\textsuperscript{dic·}  *su}},` |
+| `10-37` | 13713 | `{\large{\textsuperscript{hom·}  *su}},` |
+| `10-37` | 13716 | `{\large{\textsuperscript{ocul·}  *su}},` |
 
 ### Suspicious glottal-root public surfaces requiring editorial review
 
@@ -112,10 +112,10 @@
 | `05-10` | 9076 | `{\large{\textsuperscript{arb·}ʔyk}},` |
 | `05-10` | 9079 | `{\large{\textsuperscript{ser·}ʔyk}},` |
 | `05-10` | 9082 | `{\large{\textsuperscript{carn·}ʔyk}},` |
-| `09-10` | 11910 | `{\large{\textsuperscript{man·}ʔeṅ}},` |
-| `09-10` | 11913 | `{\large{\textsuperscript{infirm·}ʔeṅ}},` |
-| `09-10` | 11916 | `{\large{\textsuperscript{ser·}ʔeṅ}},` |
-| `09-10` | 11919 | `{\large{\textsuperscript{or·}ʔeṅ}},` |
+| `09-10` | 11923 | `{\large{\textsuperscript{man·}ʔeṅ}},` |
+| `09-10` | 11926 | `{\large{\textsuperscript{infirm·}ʔeṅ}},` |
+| `09-10` | 11929 | `{\large{\textsuperscript{ser·}ʔeṅ}},` |
+| `09-10` | 11932 | `{\large{\textsuperscript{or·}ʔeṅ}},` |
 | — | — | … 161 more rows omitted |
 
 ## Remaining issues

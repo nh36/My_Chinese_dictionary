@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 652 bounded series
+It covers 1,305 historical series identifiers, with 654 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3512,7 +3512,14 @@ from surplus, restore the Buddhist transcription
 棚. Exact 冰 follows 冫, while 馮 and 凭 retain
 their separately sourced reading sets.
 
-**Next review batches.** Continue at 06-23. Clearing the frozen
+**Chapter 6 complete.** Separate dreaming and dim sight
+and keep the departing marsh name distinct. The four
+鱦 cuts distinguish fish, spawn and frog; the exact
+pregnancy spelling is 𣎜. The canonical 黽/蠅
+association remains provisional.
+
+**Next review batches.** Continue with the 07-01
+系/奚 restoration, then 07-02 onward. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

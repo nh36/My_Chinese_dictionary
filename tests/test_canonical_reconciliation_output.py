@@ -1056,6 +1056,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{bəṅ} ‘a target or butt for archery’', target)
         self.assertIn(r'\textit{phəṅ} ‘shake or vibrate’', target)
 
+    def test_sheng_fish_keeps_spawn_and_frog_separate(self):
+        fish = self.entry('06-24').split('\n鱦', 1)[1].split(r'\begin{itemize}', 1)[0]
+        self.assertIn(r'\textit{jiṅH} ‘fish roe or spawn’', fish)
+        self.assertIn(r'\textit{yiṅH} ‘a small fish’', fish)
+        self.assertIn(r'\textit{maeṅX} ‘a kind of frog’', fish)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
