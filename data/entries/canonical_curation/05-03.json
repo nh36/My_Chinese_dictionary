@@ -242,5 +242,84 @@
     "base_root": "kyk",
     "ordinal": 4,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "05-03-覈-ḫeak",
+      "status": "approved",
+      "target": {
+        "character": "覈",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9177"
+        }
+      },
+      "reading": "ḫeak",
+      "english": "be real or verify what is real",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3637",
+        "url": "https://ytenx.org/kyonh/sieux/3637/"
+      },
+      "fanqie": "下革切"
+    },
+    {
+      "id": "05-03-覈-ḫet",
+      "status": "approved",
+      "target": {
+        "character": "覈",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9177"
+        }
+      },
+      "reading": "ḫet",
+      "english": "in the expression 邀覈",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3478",
+        "url": "https://ytenx.org/kyonh/sieux/3478/"
+      },
+      "fanqie": "胡結切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "05-03-覈-ḫet-add",
+      "status": "approved",
+      "target": {
+        "character": "覈",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9177"
+        }
+      },
+      "add_display_forms": [
+        "ḫet"
+      ],
+      "provenance": "Exact Guangyun 胡結 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep the two received checked heads distinct. The kernel use is a classical comparison, not the gloss of the 胡結 head. Karlgren treats a shared word with 核 as probable and Schuessler cross-references it (\\gsclink{04-02}); that comparison does not erase the independent printed table.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "05-03, p. 107"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1260a"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3478, 3637"
+      },
+      {
+        "work": "周禮",
+        "citation": "天官・籩人"
+      }
+    ]
   }
 }

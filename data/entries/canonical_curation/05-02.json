@@ -591,5 +591,66 @@
     "base_root": "kyk",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "05-02-革-keak",
+      "status": "approved",
+      "target": {
+        "character": "革",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6868"
+        }
+      },
+      "reading": "keak",
+      "english": "hide or leather; change; also arms or armour and a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3638",
+        "url": "https://ytenx.org/kyonh/sieux/3638/"
+      },
+      "fanqie": "古核切"
+    },
+    {
+      "id": "05-02-愅-keak",
+      "status": "approved",
+      "target": {
+        "character": "愅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6869"
+        }
+      },
+      "reading": "keak",
+      "english": "change, in the Xunzi comparison",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 931"
+      }
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received leather and change senses share 古核. The checked palatal comparison for the critical turn of an illness is textual, not another exact Guangyun head. Karlgren considers a semantic extension of the leather/change word as well as the inherited reading comparison; Schuessler compares 殛 (\\gsclink{05-04}). His 翮 row is the wing comparison also printed at \\gsclink{08-02} (K. 855g): exact 下革 has a feather gloss, not leather.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "05-02, p. 107"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 931"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3637–3638"
+      },
+      {
+        "work": "禮記",
+        "citation": "檀弓上：夫子之病革矣"
+      }
+    ]
   }
 }

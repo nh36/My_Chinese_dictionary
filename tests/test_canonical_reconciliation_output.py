@@ -925,6 +925,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for reading, gloss in (('hwəyX', 'regret'), ('hwəyH', "change one's mind")):
             self.assertIn(rf'\textit{{{reading}}} ‘{gloss}', entry)
 
+    def test_he_retains_distinct_glosses_for_its_two_checked_cuts(self):
+        entry = self.entry('05-03')
+        self.assertIn(r'\textit{ḫeak} ‘be real or verify what is real’', entry)
+        self.assertIn(r'\textit{ḫet} ‘in the expression 邀覈’', entry)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

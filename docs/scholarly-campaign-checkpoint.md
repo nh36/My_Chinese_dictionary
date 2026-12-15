@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 591 bounded series
+It covers 1,305 historical series identifiers, with 596 bounded series
 reviews complete. Of the 1,305 identifiers, 1,253 are in the canonical
 document plan and 52 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3387,7 +3387,13 @@ relation. Distinguish exact departing 姆 from the printed
 rising comparison and cited 坶 from its exact host 㙁.
 Keep both cuts of 脢, 痗 and 悔 and the links to 某 and 畝.
 
-**Next review batches.** Continue at 05-01. Clearing the frozen
+**Chapter 5 through 棘.** Distinguish the exact 克 and 剋
+heads from textual 尅, and the illness and wing comparisons
+from 革. Keep both checked 覈 cuts and its independent
+table. Separate 亟 urgency, 殛 punishment and 極 ridge
+from the independent thorn table and its garment comparison.
+
+**Next review batches.** Continue at 05-06. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
