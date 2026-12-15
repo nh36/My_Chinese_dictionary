@@ -2078,3 +2078,12 @@ are 5,981 exact, 205 partial, 17 different, and 274 without
 parsed same-series readings. 耒 and 誄 both match. All six
 local differences are display-only.
 Prior dispositions leave 191 unadjudicated no-reading flags.
+
+### 28-20 罪/辠: separate spelling substitution from the two 㠑 cuts
+
+The book has 8,935 parsed occurrences across 1,079 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,983 exact, 205 partial, 17 different, and 272 without
+parsed same-series readings. Both offense spellings match.
+The four local differences are display-only.
+Prior dispositions leave 189 unadjudicated no-reading flags.

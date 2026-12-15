@@ -1826,6 +1826,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n耜\n', body)
         self.assertIn('own reading at 詳里', commentary)
 
+    def test_zui_keeps_two_offense_spellings_and_both_mountain_cuts(self):
+        body, commentary = self.entry('28-20').split(r'\par ', 1)
+        offense, mountain = body.split('\n㠑\n', 1)
+        self.assertIn('\n辠\n', offense)
+        self.assertEqual(offense.count(r"\textit{dzwəyX} ‘an offense"), 2)
+        self.assertNotIn(r'\textit{dzwiyX}', offense)
+        self.assertIn(r'\textit{dzwəyX} ‘of mountains, towering or craggy, in 𡼊㠑’', mountain)
+        self.assertIn(r'\textit{dzwiyX} ‘of mountains, towering or craggy, in 𡻭㠑’', mountain)
+        self.assertIn('not necessarily the motive', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
