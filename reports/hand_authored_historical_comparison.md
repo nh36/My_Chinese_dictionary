@@ -2008,3 +2008,12 @@ are 5,970 exact, 205 partial, 17 different, and 285 without
 parsed same-series readings. 厶 expands and 私 matches.
 Two local surfaces differ in readings and two in display only.
 Prior dispositions leave 203 unadjudicated no-reading flags.
+
+### 26-37 匕/朼: recover the spoon series separately from 比
+
+The book has 8,908 parsed occurrences across 1,073 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,972 exact, 205 partial, 17 different, and 283 without
+parsed same-series readings. 匕 and 朼 both match. All four
+local differences are display-only.
+Prior dispositions leave 201 unadjudicated no-reading flags.

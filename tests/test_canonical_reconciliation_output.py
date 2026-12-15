@@ -1754,6 +1754,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𦮺\n', branch)
         self.assertNotIn('\n鋖\n', body)
 
+    def test_spoon_series_does_not_absorb_the_ritual_spelling_under_bi(self):
+        body = self.entry('26-37').split(r'\par ', 1)[0]
+        spoon, ladle = body.split('\n朼\n', 1)
+        self.assertIn(r'\textit{pyiyX} ‘a spoon or ladle', spoon)
+        self.assertIn(r'\textit{pyiyX} ‘a wooden ladle for lifting sacrificial meat', ladle)
+        self.assertNotIn('\n枇\n', body)
+        self.assertNotIn('\n匙\n', body)
+        bi = self.entry('26-38').split('\n枇\t', 1)[1].split('\n妣\t', 1)[0]
+        self.assertIn(r'\textit{pyiyX}', bi)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
