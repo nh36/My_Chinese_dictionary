@@ -1667,3 +1667,13 @@ parsed same-series readings. 疾 and 蒺 match exactly;
 嫉 adds the departing reading. Two local surfaces differ
 in readings and four in display only. Prior dispositions
 leave 297 unadjudicated no-reading flags.
+
+### 29-31 七: keep the cut-specific 切 branch and the two readings of 叱
+
+The book has 8,615 parsed occurrences across 1,036 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,906 exact, 182 partial, 13 different, and 376 without
+parsed same-series readings. 七 matches exactly; 叱 and 切
+each add a reading. Four local surfaces differ in readings
+and three in display only. Prior dispositions leave 294
+unadjudicated no-reading flags.

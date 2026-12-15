@@ -1340,6 +1340,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('centipede-like creature', creature)
         self.assertNotIn('\n揤\n', body)
 
+    def test_qi_keeps_the_two_cuts_of_qie_in_the_qie_branch(self):
+        body = self.entry('29-31')
+        shout = body.split('\n叱\n', 1)[1].split(r'\begin{itemize}', 1)[0]
+        branch = body.split(r'\item {\Large{切}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn(r'\textit{chit} ‘shout at or rebuke', shout)
+        self.assertIn(r'\textit{tshit} ‘a sharp cry', shout)
+        self.assertIn(r'\textit{tshet} ‘cut, carve', branch)
+        self.assertIn(r'\textit{tsheyH} ‘numerous or all', branch)
+        self.assertIn('\n沏\n', branch)
+        self.assertIn('\n砌\n', branch)
+        self.assertNotIn('\n柒\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
