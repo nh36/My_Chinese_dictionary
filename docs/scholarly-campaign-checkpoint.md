@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 367 bounded series
+It covers 1,305 historical series identifiers, with 369 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2940,8 +2940,14 @@ exact cuts of 跨 and both cuts of 洿 are distinguished.
 The later 荂 reading remains separate from its two exact
 cuts, and 刳 follows level 苦胡.
 
+**于 and 羽 reviewed.** Exact 汙 and 汚 are distinguished
+from inherited 污 and 圩, and the plant, rain-rite and
+exclamation readings receive separate glosses. 羽 and 栩
+each retain two readings; 䨒 is the sound of water, not
+the wing or musical-tone word.
+
 **Next review batches.** Continue in Schuessler order
-with 01-23 于, 01-24 羽, 01-25 禹 and 01-26 雨, then the
+with 01-25 禹 and 01-26 雨, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

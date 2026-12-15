@@ -2547,3 +2547,14 @@ The four new reading-set flags in 01-22 are 跨 (added
 `khwae` and `khwaeX`), 荂 (added `phiu`), 刳 (level `khu`
 replaces departing `khuH`) and 洿 (added `ḫuX`). The frozen
 counts and no-reading dispositions are unchanged.
+
+### Chapter 1: 于 and 羽
+
+The book has 9,623 parsed occurrences across 1,246 series.
+The original comparison now has 596 identical displays,
+232 display-only differences and 84 reading-set differences.
+The seven new flags reflect the 汙 water-name and staining
+cuts, the level growth reading of 芋, the rising curvature
+reading of 迂, the place-name reading of 雩, the departing
+exclamation 吁, and the second cuts of 羽 and 栩. The
+frozen counts and no-reading dispositions are unchanged.

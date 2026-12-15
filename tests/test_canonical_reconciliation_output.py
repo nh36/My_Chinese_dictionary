@@ -214,6 +214,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kae} ‘a textile of the southern commandery', cloth)
         self.assertIn(r'\textit{kaeH} ‘a textile used as 賨 cloth’', cloth)
 
+    def test_yu_distinguishes_exact_water_graphs_and_feather_readings(self):
+        particle = self.entry('01-23').split(r'\par ', 1)[0]
+        water = particle.split('\n汙', 1)[1].split('\n污', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)\}', water),
+                         ['・wae', 'ḫiu', '・uH'])
+        self.assertRegex(particle, r'汚\n[^\n]+\n\\textit\{・u\} ‘stagnant water')
+        feather = self.entry('01-24').split('\n栩', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)\}', feather), ['ḫiuX', 'ḫiuH'])
+
     def test_kua_distinguishes_four_crossing_cuts_and_level_hollowing(self):
         body = self.entry('01-22').split('\n跨', 1)[1]
         cross, rest = body.split('\n荂', 1)
