@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 360 bounded series
+It covers 1,305 historical series identifiers, with 362 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2905,8 +2905,15 @@ its spelling 厦, and collate the 於犗 and 所嫁
 readings of Schuessler's comparison 嗄 explicitly.
 The previously adjudicated 36-02 placements stay closed.
 
+**襾 and 乎 reviewed.** Distinguish the exact 襾
+covering cuts from the separate 集韻 departure and
+the merchant, surname and price values of 賈. Keep
+the particle 乎 distinct from the sigh, cry and roar
+readings of 虖, with its written derivatives grouped
+separately from direct 乎 derivatives.
+
 **Next review batches.** Continue in Schuessler order
-with 01-16 襾, 01-17 乎, 01-18 虍 and 01-19 巨, then the
+with 01-18 虍, 01-19 巨, 01-20 䀠 and 01-21 瓜, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

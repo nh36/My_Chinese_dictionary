@@ -2496,3 +2496,14 @@ The original comparison now has 690 identical displays,
 Three inherited graph occurrences gain glosses with unchanged
 readings. Exact 嗄 is added at 於犗 and 所嫁. The frozen
 counts and prior dispositions of 夏, 廈 and 厦 are unchanged.
+
+### Chapter 1: 襾 and 乎
+
+The book has 9,585 parsed occurrences across 1,246 series.
+The original comparison now has 682 identical displays,
+160 display-only differences and 70 reading-set differences.
+Five inherited graph occurrences gain glosses with unchanged
+readings. The three deliberate reading-set expansions are 襾
+(exact `qaeH` and 集韻 `haeH`), 賈 (exact surname `kaeX`),
+and 虖 (exact `hu` and `hiu`, distinct from `ḫu`).
+Frozen curation is unchanged.

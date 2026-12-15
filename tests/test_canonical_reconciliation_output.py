@@ -214,6 +214,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kae} ‘a textile of the southern commandery', cloth)
         self.assertIn(r'\textit{kaeH} ‘a textile used as 賨 cloth’', cloth)
 
+    def test_hu_separates_the_roar_from_the_call_and_water_derivatives(self):
+        body = self.entry('01-17').split(r'\par ', 1)[0]
+        lips = body.split(r'\item {\Large{虖}}', 1)[1].split('\n嘑', 1)[0]
+        self.assertIn(r'\textit{ḫu} ‘sigh or exclaim’', lips)
+        self.assertIn(r'\textit{hiu} ‘the roar of a tiger’', lips)
+        additions = body.rsplit(r'\item {\Large{虖}}', 1)[1]
+        self.assertIn(r'\textit{huH} ‘cry or shout, also written 呼’', additions)
+        self.assertIn(r'\textit{hu} ‘the Hutuo River', additions)
+
     def test_xia_keeps_the_season_distinct_from_the_hall_and_voice_words(self):
         body = self.entry('01-15').split(r'\par ', 1)[0]
         head, rest = body.split('\n廈', 1)
