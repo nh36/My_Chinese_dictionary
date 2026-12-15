@@ -1935,6 +1935,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn(r'\textit{śin}', delighted)
         self.assertIn('where 呻 uses 申', commentary)
 
+    def test_yin_keeps_thunder_distinct_from_the_abundance_and_color_cuts(self):
+        body, commentary = self.entry('33-09').split(r'\par ', 1)
+        yin, rest = body.split('\n慇\n', 1)
+        self.assertIn(r'\textit{qiɨn} ‘numerous', yin)
+        self.assertIn(r'\textit{qean} ‘dark red’', yin)
+        self.assertIn(r'\textit{qiɨnX} ‘resound, as thunder’', yin)
+        self.assertIn(r'\textit{qiɨnX} ‘the sound of thunder’', rest.split('\n磤\n', 1)[1])
+        self.assertIn('Do not give 殷 itself a third exact head', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

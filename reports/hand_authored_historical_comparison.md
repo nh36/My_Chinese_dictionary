@@ -2175,3 +2175,13 @@ are 5,998 exact, 205 partial, 20 different, and 254 without
 parsed same-series readings. Both frozen proposals match.
 The two local differences are display-only.
 Prior dispositions leave 171 unadjudicated no-reading flags.
+
+### 33-09 殷: distinguish the two exact cuts from transmitted thunder
+
+The book has 8,985 parsed occurrences across 1,089 series.
+The original comparison is unchanged. The frozen curation keys
+are 6,000 exact, 205 partial, 20 different, and 252 without
+parsed same-series readings. Both frozen proposals match.
+The surface audit flags the changed order of 殷's three
+readings, not a missing reading; the 慇 difference is display-only.
+Prior dispositions leave 169 unadjudicated no-reading flags.
