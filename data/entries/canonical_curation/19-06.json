@@ -266,6 +266,99 @@
         "phonetic_hint": "為"
       },
       "resolved_node_root": null
+    },
+    {
+      "character": "爲",
+      "render_latex": "爲\n\\textit{ḫiwe};\n\\textit{ḫiweH};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "ḫiwe",
+          "ḫiweH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫiwe",
+          "english": "do or make; also a monkey or a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 89, 薳支切",
+              "url": "https://ytenx.org/kyonh/sieux/89/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫiweH",
+          "english": "help or support",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2157, 于僞切",
+              "url": "https://ytenx.org/kyonh/sieux/2157/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "䧦",
+      "render_latex": "䧦\n\\textit{ḫiwe};\n\\textit{hiwe};\n\\textit{ḫiweX};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "ḫiwe",
+          "hiwe",
+          "ḫiweX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫiwe",
+          "english": "a slope in Zheng",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 89, 薳支切",
+              "url": "https://ytenx.org/kyonh/sieux/89/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "hiwe",
+          "english": "a place in Zheng",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 91, 許爲切",
+              "url": "https://ytenx.org/kyonh/sieux/91/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫiweX",
+          "english": "a place name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1216, 韋委切",
+              "url": "https://ytenx.org/kyonh/sieux/1216/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -667,5 +760,135 @@
     "Use this file as the staging area for editorial decisions before any merge into main.tex."
   ],
   "series_root_candidates": [],
-  "resolved_series_root": null
+  "resolved_series_root": null,
+  "inherited_reading_decisions": [
+    {
+      "id": "19-06-為-ḫiwe",
+      "status": "approved",
+      "source_block_id": "main.tex:19-06:1",
+      "character": "為",
+      "before": "\\textit{ḫiwe},\t%hjwe\t0027a",
+      "after": "\\textit{ḫiwe} ‘do or make, as for preceding 爲’,\t%hjwe\t0027a",
+      "readings": [
+        {
+          "reading": "ḫiwe",
+          "fanqie": "薳支切",
+          "english_gloss": "do or make, as for preceding 爲",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 89, 薳支切",
+            "url": "https://ytenx.org/kyonh/sieux/89/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-06-䦱-ḫiweX",
+      "status": "approved",
+      "source_block_id": "main.tex:19-06:1",
+      "character": "䦱",
+      "before": "\\textit{ḫiweX};\t%hjweX\t0027f",
+      "after": "\\textit{ḫiweX} ‘open a door; also a surname’;\t%hjweX\t0027f\n\\textit{khwea} ‘open a door at an angle’;",
+      "readings": [
+        {
+          "reading": "ḫiweX",
+          "fanqie": "韋委切",
+          "english_gloss": "open a door; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1216, 韋委切",
+            "url": "https://ytenx.org/kyonh/sieux/1216/"
+          }
+        },
+        {
+          "reading": "khwea",
+          "fanqie": "苦緺切",
+          "english_gloss": "open a door at an angle",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 328, 苦緺切",
+            "url": "https://ytenx.org/kyonh/sieux/328/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-06-嬀-kiwe",
+      "status": "approved",
+      "source_block_id": "main.tex:19-06:1",
+      "character": "嬀",
+      "before": "\\textit{kiwe};\t%kjwe\t0027g",
+      "after": "\\textit{kiwe} ‘the name of a river and a prefecture; also a surname’;\t%kjwe\t0027g",
+      "readings": [
+        {
+          "reading": "kiwe",
+          "fanqie": "居爲切",
+          "english_gloss": "the name of a river and a prefecture; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 90, 居爲切",
+            "url": "https://ytenx.org/kyonh/sieux/90/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-06-撝-hiwe",
+      "status": "approved",
+      "source_block_id": "main.tex:19-06:1",
+      "character": "撝",
+      "before": "\\textit{hiwe};\t%xjwe\t0027l",
+      "after": "\\textit{hiwe} ‘split; also gesture, in 撝謙’;\t%xjwe\t0027l",
+      "readings": [
+        {
+          "reading": "hiwe",
+          "fanqie": "許爲切",
+          "english_gloss": "split; also gesture, in 撝謙",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 91, 許爲切",
+            "url": "https://ytenx.org/kyonh/sieux/91/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-06-譌-ṅwa",
+      "status": "approved",
+      "source_block_id": "main.tex:19-06:1",
+      "character": "譌",
+      "before": "\\textit{ṅwa}.\t%ngwa\t0027m",
+      "after": "\\textit{ṅwa} ‘err, change or move, as for preceding 訛’.\t%ngwa\t0027m",
+      "readings": [
+        {
+          "reading": "ṅwa",
+          "fanqie": "五禾切",
+          "english_gloss": "err, change or move, as for preceding 訛",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 747, 五禾切",
+            "url": "https://ytenx.org/kyonh/sieux/747/"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The level group heads 爲 and explicitly calls 為 the popular spelling. It is 爲 that is headed again in the departing group; preserve the inherited departing notation with 為 without treating it as another exact graph in that group. Schuessler prints the place graph 䧦, not the similarly written inherited door graph 䦱. Both are attested independently. Keep the inherited 媯 beside exact 嬀; the river gloss follows the exact graph. The definition of 譌 follows 訛 through the received 並上同 chain (\\gsclink{19-08}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "19-06, p. 220"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 27"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 89, 90, 91, 328, 747, 1216, 2157"
+      }
+    ]
+  }
 }

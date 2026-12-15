@@ -150,7 +150,8 @@
         "status": "investigate-bs-not-in-mand2mc",
         "authoritative_source": "bs_gsr",
         "display_forms": [
-          "lwa"
+          "lwa",
+          "kwea"
         ],
         "mand2mc_nwh_forms": [],
         "mand2mc_bs_forms": [],
@@ -248,7 +249,7 @@
         "semantic_component": "肉"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{carn·}kuay}},",
-      "render_latex": "腡\t%luó\n{\\large{\\textsuperscript{carn·}kuay}},\n\\textit{lwa};\t%18",
+      "render_latex": "腡\t%luó\n{\\large{\\textsuperscript{carn·}kuay}},\n\\textit{lwa};\t%18\n\\textit{kwea};",
       "wiktionary_semantic_validation": {
         "semantic_component": "肉",
         "phonetic_component": "咼",
@@ -279,7 +280,33 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "咼"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lwa",
+          "english": "the markings on the fingers",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 749, 落戈切",
+              "url": "https://ytenx.org/kyonh/sieux/749/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kwea",
+          "english": "the markings on the hand",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 326, 古蛙切",
+              "url": "https://ytenx.org/kyonh/sieux/326/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "冎",
@@ -679,7 +706,102 @@
       "render_latex": "冎\t%guǎ\n{\\large{kuay}},\n\\textit{kwaeX};\t%0018a",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kwaeX",
+          "english": "strip the flesh from a person's bones",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1785, 古瓦切",
+              "url": "https://ytenx.org/kyonh/sieux/1785/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "喎",
+      "render_latex": "喎\n\\textit{khwea};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "khwea"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khwea",
+          "english": "a crooked mouth, as for preceding 咼",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 328, 苦緺切",
+              "url": "https://ytenx.org/kyonh/sieux/328/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "剮",
+      "render_latex": "剮\n\\textit{kwaeX};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "kwaeX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kwaeX",
+          "english": "a popular spelling of 冎",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1785, 古瓦切",
+              "url": "https://ytenx.org/kyonh/sieux/1785/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "鍋",
+      "render_latex": "鍋\n\\textit{kwa};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "kwa"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kwa",
+          "english": "a vessel for heating",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 739, 古禾切",
+              "url": "https://ytenx.org/kyonh/sieux/739/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1656,5 +1778,225 @@
     "Use this file as the staging area for editorial decisions before any merge into main.tex."
   ],
   "series_root_candidates": [],
-  "resolved_series_root": null
+  "resolved_series_root": null,
+  "inherited_reading_decisions": [
+    {
+      "id": "19-04-咼-kwaeX",
+      "status": "approved",
+      "source_block_id": "main.tex:19-04:1",
+      "character": "咼",
+      "before": "\\textit{kwaeX};\t%kwaeX\t0018a",
+      "after": "\\textit{kwaeX};\t%kwaeX\t0018a\n\\textit{khwea} ‘have a crooked mouth’;",
+      "readings": [
+        {
+          "reading": "khwea",
+          "fanqie": "苦緺切",
+          "english_gloss": "have a crooked mouth",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 328, 苦緺切",
+            "url": "https://ytenx.org/kyonh/sieux/328/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-04-騧-kwae",
+      "status": "approved",
+      "source_block_id": "main.tex:19-04:1",
+      "character": "騧",
+      "before": "\\textit{kwae},\t%kwae\t0018b",
+      "after": "\\textit{kwae} ‘a yellow horse with a black muzzle’,\t%kwae\t0018b",
+      "readings": [
+        {
+          "reading": "kwae",
+          "fanqie": "古華切",
+          "english_gloss": "a yellow horse with a black muzzle",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 774, 古華切",
+            "url": "https://ytenx.org/kyonh/sieux/774/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-04-騧-kwea",
+      "status": "approved",
+      "source_block_id": "main.tex:19-04:1",
+      "character": "騧",
+      "before": "\\textit{kwea};\t%kwea\t0018b",
+      "after": "\\textit{kwea} ‘a pale yellow horse’;\t%kwea\t0018b",
+      "readings": [
+        {
+          "reading": "kwea",
+          "fanqie": "古蛙切",
+          "english_gloss": "a pale yellow horse",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 326, 古蛙切",
+            "url": "https://ytenx.org/kyonh/sieux/326/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-04-蝸-kwae",
+      "status": "approved",
+      "source_block_id": "main.tex:19-04:1",
+      "character": "蝸",
+      "before": "\\textit{kwae},\t%kwae\t0018c",
+      "after": "\\textit{kwae} ‘a small snail’,\t%kwae\t0018c\n\\textit{kwea} ‘a small snail’;",
+      "readings": [
+        {
+          "reading": "kwae",
+          "fanqie": "古華切",
+          "english_gloss": "a small snail",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 774, 古華切",
+            "url": "https://ytenx.org/kyonh/sieux/774/"
+          }
+        },
+        {
+          "reading": "kwea",
+          "fanqie": "古蛙切",
+          "english_gloss": "a small snail",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 326, 古蛙切",
+            "url": "https://ytenx.org/kyonh/sieux/326/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-04-媧-kwae",
+      "status": "approved",
+      "source_block_id": "main.tex:19-04:1",
+      "character": "媧",
+      "before": "\\textit{kwae};\t%kwae\t0018d",
+      "after": "\\textit{kwae} ‘an ancient queen’;\t%kwae\t0018d\n\\textit{kwea} ‘Nüwa, sister of Fuxi’;",
+      "readings": [
+        {
+          "reading": "kwae",
+          "fanqie": "古華切",
+          "english_gloss": "an ancient queen",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 774, 古華切",
+            "url": "https://ytenx.org/kyonh/sieux/774/"
+          }
+        },
+        {
+          "reading": "kwea",
+          "fanqie": "古蛙切",
+          "english_gloss": "Nüwa, sister of Fuxi",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 326, 古蛙切",
+            "url": "https://ytenx.org/kyonh/sieux/326/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-04-禍-hwaX",
+      "status": "approved",
+      "source_block_id": "main.tex:19-04:1",
+      "character": "禍",
+      "before": "\\textit{hwaX};\t%hwaX\t0018f",
+      "after": "\\textit{hwaX} ‘harm or calamity’;\t%hwaX\t0018f",
+      "readings": [
+        {
+          "reading": "hwaX",
+          "fanqie": "胡果切",
+          "english_gloss": "harm or calamity",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1758, 胡果切",
+            "url": "https://ytenx.org/kyonh/sieux/1758/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-04-過-kwa",
+      "status": "approved",
+      "source_block_id": "main.tex:19-04:1",
+      "character": "過",
+      "before": "\\textit{kwa},\t%kwa\t0018e",
+      "after": "\\textit{kwa} ‘pass through; also a transit document’,\t%kwa\t0018e",
+      "readings": [
+        {
+          "reading": "kwa",
+          "fanqie": "古禾切",
+          "english_gloss": "pass through; also a transit document",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 739, 古禾切",
+            "url": "https://ytenx.org/kyonh/sieux/739/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-04-過-kwaH",
+      "status": "approved",
+      "source_block_id": "main.tex:19-04:1",
+      "character": "過",
+      "before": "\\textit{kwaH};\t%kwaH\t0018e",
+      "after": "\\textit{kwaH} ‘err, exceed or blame’;\t%kwaH\t0018e",
+      "readings": [
+        {
+          "reading": "kwaH",
+          "fanqie": "古臥切",
+          "english_gloss": "err, exceed or blame",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2837, 古臥切",
+            "url": "https://ytenx.org/kyonh/sieux/2837/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-04-薖-khwa",
+      "status": "approved",
+      "source_block_id": "main.tex:19-04:1",
+      "character": "薖",
+      "before": "\\textit{khwa}.\t%khwa\t0018h",
+      "after": "\\textit{khwa} ‘a plant; also broad or generous in appearance’.\t%khwa\t0018h",
+      "readings": [
+        {
+          "reading": "khwa",
+          "fanqie": "苦禾切",
+          "english_gloss": "a plant; also broad or generous in appearance",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 754, 苦禾切",
+            "url": "https://ytenx.org/kyonh/sieux/754/"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Distinguish the rising bone-stripping spellings 冎 and 剮 from level crooked-mouth 咼 and 喎. The inherited rising 咼 and level 蝸 with l- remain comparisons, not exact attestations in their received cuts. Schuessler relates the bone form to the oracle-bone scapula graph as a proposal. The two exact 過 cuts separate transit from fault; the warming vessel 鍋 belongs to the level cut. The hand and finger definitions under 腡 belong to different readings.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "19-04, p. 220"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 18"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 326, 328, 739, 749, 754, 774, 1758, 1785, 2837"
+      }
+    ]
+  }
 }

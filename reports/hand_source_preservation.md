@@ -3,8 +3,8 @@
 Exact comparison with canonical TeX after sanitizing each source block and applying any approved reading decisions.
 
 - Source blocks: 126
-- Exact sanitized blocks rendered: 14
-- Blocks rendered with approved reading decisions: 112
+- Exact sanitized blocks rendered: 0
+- Blocks rendered with approved reading decisions: 126
 - Requiring content comparison: 0
 
 | Source block | Head | Disposition |
@@ -23,20 +23,20 @@ Exact comparison with canonical TeX after sanitizing each source block and apply
 | `main.tex:18-16:1` | 皮 | raw_block_rendered_with_reading_decisions |
 | `main.tex:18-18:1` | 麻 | raw_block_rendered_with_reading_decisions |
 | `main.tex:19-01:1` | 戈 | raw_block_rendered_with_reading_decisions |
-| `main.tex:19-04:1` | 咼 | raw_block_rendered |
-| `main.tex:19-05:1` | 虧 | raw_block_rendered |
-| `main.tex:19-06:1` | 為 | raw_block_rendered |
-| `main.tex:19-07:1` | 禾 | raw_block_rendered |
-| `main.tex:19-08:1` | 化 | raw_block_rendered |
-| `main.tex:19-11:1` | 臥 | raw_block_rendered |
-| `main.tex:19-12:1` | 危 | raw_block_rendered |
-| `main.tex:19-13:1` | 瓦 | raw_block_rendered |
-| `main.tex:19-14:1` | 朵 | raw_block_rendered |
-| `main.tex:19-15:1` | 吹 | raw_block_rendered |
-| `main.tex:19-16:1` | 隓 | raw_block_rendered |
-| `main.tex:19-17:1` | 垂 | raw_block_rendered |
-| `main.tex:19-18:1` | 𦝠 | raw_block_rendered |
-| `main.tex:19-21:1` | 坐 | raw_block_rendered |
+| `main.tex:19-04:1` | 咼 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-05:1` | 虧 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-06:1` | 為 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-07:1` | 禾 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-08:1` | 化 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-11:1` | 臥 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-12:1` | 危 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-13:1` | 瓦 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-14:1` | 朵 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-15:1` | 吹 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-16:1` | 隓 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-17:1` | 垂 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-18:1` | 𦝠 | raw_block_rendered_with_reading_decisions |
+| `main.tex:19-21:1` | 坐 | raw_block_rendered_with_reading_decisions |
 | `main.tex:19-22:1` | 𧴪 | raw_block_rendered_with_reading_decisions |
 | `main.tex:01-01:1` | 古 | raw_block_rendered_with_reading_decisions |
 | `main.tex:01-02:1` | 鼓 | raw_block_rendered_with_reading_decisions |

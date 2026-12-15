@@ -342,7 +342,33 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṣwiy",
+          "english": "diminish or become slight",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 165, 所追切",
+              "url": "https://ytenx.org/kyonh/sieux/165/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tṣhiwe",
+          "english": "reduce or make smaller",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 136, 楚危切",
+              "url": "https://ytenx.org/kyonh/sieux/136/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "蓑",
@@ -356,7 +382,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "swa"
+          "swa",
+          "swəy"
         ],
         "mand2mc_nwh_forms": [
           "swa"
@@ -476,7 +503,7 @@
         "semantic_component": "艸"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{herb˸}suy}},",
-      "render_latex": "蓑\t%suo1 / suō\n{\\large{\\textsuperscript{herb˸}suy}},\n\\textit{swa};\t%0355b",
+      "render_latex": "蓑\t%suo1 / suō\n{\\large{\\textsuperscript{herb˸}suy}},\n\\textit{swa};\t%0355b\n\\textit{swəy};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -487,7 +514,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "衰"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "swa",
+          "english": "grass suitable for making a rain cape",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 742, 蘇禾切",
+              "url": "https://ytenx.org/kyonh/sieux/742/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "swəy",
+          "english": "drooping, in 蓑蓑",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 374, 素回切",
+              "url": "https://ytenx.org/kyonh/sieux/374/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "簑",
@@ -687,7 +740,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "衰"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṣwiy",
+          "english": "a rafter",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 165, 所追切",
+              "url": "https://ytenx.org/kyonh/sieux/165/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "縗",
@@ -808,7 +875,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "衰"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tshwəy",
+          "english": "a piece of mourning cloth, also written 衰",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 372, 倉回切",
+              "url": "https://ytenx.org/kyonh/sieux/372/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1337,5 +1418,23 @@
     "base_root": "suy",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The actual exact heads distinguish the rain-cape material, reduction and the rafter. The inherited 衰 spellings used for the rain cape and mourning cloth are retained; the exact 廣韻 head for the latter is 縗 and cites 衰. Level 蓑 also has a rounded reading for a drooping appearance, not a second reading with the rain-cape definition. The inherited 簑 is not independently headed in these cuts.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "19-23, p. 224"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 355"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 136, 165, 372, 374, 742"
+      }
+    ]
   }
 }

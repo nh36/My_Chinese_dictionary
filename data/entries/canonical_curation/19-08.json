@@ -1,0 +1,144 @@
+{
+  "id": "19-08",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "19-08",
+    "rhyme_section": 19,
+    "series_number": 8,
+    "k_tokens": [
+      "19"
+    ],
+    "source_page_number": 246,
+    "is_cross_reference_only": false
+  },
+  "proposed_additions": [
+    {
+      "character": "花",
+      "render_latex": "花\n\\textit{hwae};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "hwae"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hwae",
+          "english": "a common spelling of 華 ‘flower’",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 775, 呼瓜切",
+              "url": "https://ytenx.org/kyonh/sieux/775/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "inherited_reading_decisions": [
+    {
+      "id": "19-08-化-hwaeH",
+      "status": "approved",
+      "source_block_id": "main.tex:19-08:1",
+      "character": "化",
+      "before": "\\textit{hwaeH};\t%xwaeH\t0019a",
+      "after": "\\textit{hwaeH} ‘change or transform; also a surname’;\t%xwaeH\t0019a",
+      "readings": [
+        {
+          "reading": "hwaeH",
+          "fanqie": "呼霸切",
+          "english_gloss": "change or transform; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2882, 呼霸切",
+            "url": "https://ytenx.org/kyonh/sieux/2882/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-08-貨-hwaH",
+      "status": "approved",
+      "source_block_id": "main.tex:19-08:1",
+      "character": "貨",
+      "before": "\\textit{hwaH};\t%xwaH\t0019c",
+      "after": "\\textit{hwaH} ‘goods or wealth’;\t%xwaH\t0019c",
+      "readings": [
+        {
+          "reading": "hwaH",
+          "fanqie": "呼臥切",
+          "english_gloss": "goods or wealth",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2850, 呼臥切",
+            "url": "https://ytenx.org/kyonh/sieux/2850/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-08-吪-ṅwa",
+      "status": "approved",
+      "source_block_id": "main.tex:19-08:1",
+      "character": "吪",
+      "before": "\\textit{ṅwa};\t%ngwa\t0019d",
+      "after": "\\textit{ṅwa} ‘err, change or move, as for preceding 訛’;\t%ngwa\t0019d",
+      "readings": [
+        {
+          "reading": "ṅwa",
+          "fanqie": "五禾切",
+          "english_gloss": "err, change or move, as for preceding 訛",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 747, 五禾切",
+            "url": "https://ytenx.org/kyonh/sieux/747/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-08-訛-ṅwa",
+      "status": "approved",
+      "source_block_id": "main.tex:19-08:1",
+      "character": "訛",
+      "before": "\\textit{ṅwa}.\t%ngwa\t0019e",
+      "after": "\\textit{ṅwa} ‘err, change or move’.\t%ngwa\t0019e",
+      "readings": [
+        {
+          "reading": "ṅwa",
+          "fanqie": "五禾切",
+          "english_gloss": "err, change or move",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 747, 五禾切",
+            "url": "https://ytenx.org/kyonh/sieux/747/"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received exact 花 is explicitly a popular spelling in the level cut, not a reading of the departing head 化. Compare 華 (\\gsclink{01-27}). The separately headed 貨 denotes wealth, while 吪 follows 訛 in the level cut. The shared graphic material does not settle the older rhyme or initial across all heads.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "19-08, p. 221"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 19"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 747, 775, 2850, 2882"
+      }
+    ]
+  }
+}

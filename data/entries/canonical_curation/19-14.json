@@ -1,0 +1,104 @@
+{
+  "id": "19-14",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "19-14",
+    "rhyme_section": 19,
+    "series_number": 14,
+    "k_tokens": [
+      "10"
+    ],
+    "source_page_number": 247,
+    "is_cross_reference_only": false
+  },
+  "proposed_additions": [
+    {
+      "character": "剁",
+      "render_latex": "剁\n\\textit{twaH};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "twaH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "twaH",
+          "english": "chop or cut up",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2854, 都唾切",
+              "url": "https://ytenx.org/kyonh/sieux/2854/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "inherited_reading_decisions": [
+    {
+      "id": "19-14-朵-twaX",
+      "status": "approved",
+      "source_block_id": "main.tex:19-14:1",
+      "character": "朵",
+      "before": "\\textit{twaX};\t%twaX\t0010a",
+      "after": "\\textit{twaX} ‘hang down from a tree’;\t%twaX\t0010a",
+      "readings": [
+        {
+          "reading": "twaX",
+          "fanqie": "丁果切",
+          "english_gloss": "hang down from a tree",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1746, 丁果切",
+            "url": "https://ytenx.org/kyonh/sieux/1746/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-14-朶-twaX",
+      "status": "approved",
+      "source_block_id": "main.tex:19-14:1",
+      "character": "朶",
+      "before": "\\textit{twaX}.\t%twaX\t0010b",
+      "after": "\\textit{twaX} ‘hang down from a tree, as for preceding 朵’.\t%twaX\t0010b",
+      "readings": [
+        {
+          "reading": "twaX",
+          "fanqie": "丁果切",
+          "english_gloss": "hang down from a tree, as for preceding 朵",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1746, 丁果切",
+            "url": "https://ytenx.org/kyonh/sieux/1746/"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact rising graphs share the hanging-from-a-tree definition. The exact departing 剁 is a chopping word, not another reading of either hanging graph. Compare the printed treatment of 埵 under 垂 (\\gsclink{19-17}); it does not take the hanging gloss.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "19-14, p. 222"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 10"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1746, 2854"
+      }
+    ]
+  }
+}

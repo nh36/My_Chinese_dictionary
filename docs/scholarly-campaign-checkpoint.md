@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 1,020 bounded series
-reviews complete and 285 remaining. Of the 1,305 identifiers, 1,283 are
-in the canonical document plan and 22 remain outside it.
+It covers 1,305 historical series identifiers, with 1,041 bounded series
+reviews complete and 264 remaining. Of the 1,305 identifiers, 1,284 are
+in the canonical document plan and 21 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-20 have none. The three originally flagged as cross-reference-only have
+19 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3912,10 +3912,22 @@ spirit-beast and brightness cuts of 离, and the departing 齊-rhyme
 attachment reading of 離 from its departing separation reading.
 Exact 麼 stays beside inherited 麽.
 
-**Next review batches.** Finish chapter 19's bounded collation,
-including the rare-glyph table at 19-18 and the independent 惢 table
-at 19-20. Then proceed through the remaining numbered positions.
-Clearing the frozen no-reading queue is not campaign completion.
+**Chapter 19 complete.** Twenty-one newly reviewed positions,
+excluding previously complete 19-01 and 19-22 and lettered 19-18A.
+Keep the inherited K. 11 overlap at 19-09 and 19-16 while distinguishing
+demolition, shredding, and falling as received. The early relationship
+between their initial types remains unsettled. Retain the picture
+heading at 19-18 without making it an exact rhyme-book head. Restore
+the independent 惢 table at 19-20, distinguishing corrected 姊規
+from 才捶 and 蘇果, and keep the exact 蘂, 蕊 and 繠 distributions.
+Add the two 夎 cuts inside the inherited branch without replacing 蓌.
+
+**Next review batches.** Collate chapter 20 against the printed
+pp. 226–229 inventory and the received cuts. Resolve the routing
+and evidence relationship of 帠 (20-06) to 埶/藝 (20-13), and
+distinguish the two printed iron forms at 20-09 from the broader
+inherited grouping. Clearing the frozen no-reading queue is not
+campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

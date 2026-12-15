@@ -3831,6 +3831,22 @@ Four frozen keys become partial; all retain their full archived
 readings. The frozen counts are 5,511 exact, 800 partial, 36
 different, and 130 adjudicated literal no-reading keys.
 
+### Chapter 19: 果 through 衰
+
+The book has 9,838 parsed occurrences across 1,281 parsed series.
+All hand-authored blocks still render with their approved decisions.
+The original-hand comparison is 62 matching, 614 display-only,
+and 236 reading-set differences. All 13 newly different reading
+sets retain their inherited forms. The new forms are 咼 `khwea`,
+蝸 and 媧 `kwea`, 䦱 `khwea`, 盉 `ḫwaH`, 科 `khwaH`,
+垝 `kiweH`, 瓦 `ṅwaeH`, 墮 `thwaX`, 箠 `ṭiwe`, 蠃 `lwa`,
+脞 `tshwa`, and 夎 `tswaH` and `tswəyH`. The 夎 readings are
+attached at the original branch head, not in a second entry.
+
+Fourteen frozen keys become partial; all retain their full archived
+readings. The frozen counts are 5,497 exact, 814 partial, 36
+different, and 130 adjudicated literal no-reading keys.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

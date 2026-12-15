@@ -301,7 +301,101 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "坐"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzwaH",
+          "english": "a seat or couch",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2847, 徂臥切",
+              "url": "https://ytenx.org/kyonh/sieux/2847/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "莝",
+      "render_latex": "莝\n\\textit{tshwaH};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "tshwaH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tshwaH",
+          "english": "cut grass",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2843, 麤臥切",
+              "url": "https://ytenx.org/kyonh/sieux/2843/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "銼",
+      "render_latex": "銼\n\\textit{dzwa};\n\\textit{tshwaH};\n\\textit{dzuwk};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "dzwa",
+          "tshwaH",
+          "dzuwk"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzwa",
+          "english": "a small cauldron",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 746, 昨禾切",
+              "url": "https://ytenx.org/kyonh/sieux/746/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tshwaH",
+          "english": "a cauldron, in the speech of Shu",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2843, 麤臥切",
+              "url": "https://ytenx.org/kyonh/sieux/2843/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "dzuwk",
+          "english": "a kind of cauldron",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3193, 昨木切",
+              "url": "https://ytenx.org/kyonh/sieux/3193/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -865,5 +959,205 @@
     "Use this file as the staging area for editorial decisions before any merge into main.tex."
   ],
   "series_root_candidates": [],
-  "resolved_series_root": null
+  "resolved_series_root": null,
+  "inherited_reading_decisions": [
+    {
+      "id": "19-21-坐-dzwaX",
+      "status": "approved",
+      "source_block_id": "main.tex:19-21:1",
+      "character": "坐",
+      "before": "\\textit{dzwaX};\t%dzwaX\t0012a",
+      "after": "\\textit{dzwaX} ‘sit, with the joints bent’;\t%dzwaX\t0012a",
+      "readings": [
+        {
+          "reading": "dzwaX",
+          "fanqie": "徂果切",
+          "english_gloss": "sit, with the joints bent",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1751, 徂果切",
+            "url": "https://ytenx.org/kyonh/sieux/1751/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-21-坐-dzwaH",
+      "status": "approved",
+      "source_block_id": "main.tex:19-21:1",
+      "character": "坐",
+      "before": "\\textit{dzwaH},\t%dzwaH\t0012a",
+      "after": "\\textit{dzwaH} ‘incur guilt or be found guilty’,\t%dzwaH\t0012a",
+      "readings": [
+        {
+          "reading": "dzwaH",
+          "fanqie": "徂臥切",
+          "english_gloss": "incur guilt or be found guilty",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2847, 徂臥切",
+            "url": "https://ytenx.org/kyonh/sieux/2847/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-21-痤-dzwa",
+      "status": "approved",
+      "source_block_id": "main.tex:19-21:1",
+      "character": "痤",
+      "before": "\\textit{dzwa};\t%dzwa\t0012b",
+      "after": "\\textit{dzwa} ‘a boil or swelling’;\t%dzwa\t0012b",
+      "readings": [
+        {
+          "reading": "dzwa",
+          "fanqie": "昨禾切",
+          "english_gloss": "a boil or swelling",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 746, 昨禾切",
+            "url": "https://ytenx.org/kyonh/sieux/746/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-21-挫-tswaH",
+      "status": "approved",
+      "source_block_id": "main.tex:19-21:1",
+      "character": "挫",
+      "before": "\\textit{tswaH};\t%tswaH\t0012c",
+      "after": "\\textit{tswaH} ‘break or bring down’;\t%tswaH\t0012c",
+      "readings": [
+        {
+          "reading": "tswaH",
+          "fanqie": "則臥切",
+          "english_gloss": "break or bring down",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2839, 則臥切",
+            "url": "https://ytenx.org/kyonh/sieux/2839/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-21-剉-tshwaH",
+      "status": "approved",
+      "source_block_id": "main.tex:19-21:1",
+      "character": "剉",
+      "before": "\\textit{tshwaH};\t%tshwaH\t0012e",
+      "after": "\\textit{tshwaH} ‘break apart’;\t%tshwaH\t0012e",
+      "readings": [
+        {
+          "reading": "tshwaH",
+          "fanqie": "麤臥切",
+          "english_gloss": "break apart",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2843, 麤臥切",
+            "url": "https://ytenx.org/kyonh/sieux/2843/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-21-脞-tshwaX",
+      "status": "approved",
+      "source_block_id": "main.tex:19-21:1",
+      "character": "脞",
+      "before": "\\textit{tshwaX};\t%tshwaX\t0012f",
+      "after": "\\textit{tshwaX} ‘petty or fragmentary’;\t%tshwaX\t0012f\n\\textit{tshwa} ‘brittle’;",
+      "readings": [
+        {
+          "reading": "tshwaX",
+          "fanqie": "倉果切",
+          "english_gloss": "petty or fragmentary",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1762, 倉果切",
+            "url": "https://ytenx.org/kyonh/sieux/1762/"
+          }
+        },
+        {
+          "reading": "tshwa",
+          "fanqie": "醋伽切",
+          "english_gloss": "brittle",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 762, 醋伽切",
+            "url": "https://ytenx.org/kyonh/sieux/762/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-21-髽-tṣwae",
+      "status": "approved",
+      "source_block_id": "main.tex:19-21:1",
+      "character": "髽",
+      "before": "\\textit{tṣwae}.\t%tsrwae\t0012g",
+      "after": "\\textit{tṣwae} ‘a woman's mourning hairstyle’.\t%tsrwae\t0012g",
+      "readings": [
+        {
+          "reading": "tṣwae",
+          "fanqie": "莊華切",
+          "english_gloss": "a woman's mourning hairstyle",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 791, 莊華切",
+            "url": "https://ytenx.org/kyonh/sieux/791/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-21-夎-",
+      "status": "approved",
+      "source_block_id": "main.tex:19-21:1",
+      "character": "夎",
+      "before": "    \\item {\\Large{夎}} {\\large{tsoy{\\textsuperscript{:fem}}}}\n    = {\\large{tsoy₂}},",
+      "after": "    \\item {\\Large{夎}} {\\large{tsoy{\\textsuperscript{:fem}}}}\n    = {\\large{tsoy₂}},\n\\textit{tswaH} ‘bow improperly; also feign’;\n\\textit{tswəyH} ‘depart from proper form in bowing’;",
+      "readings": [
+        {
+          "reading": "tswaH",
+          "fanqie": "則臥切",
+          "english_gloss": "bow improperly; also feign",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2839, 則臥切",
+            "url": "https://ytenx.org/kyonh/sieux/2839/"
+          }
+        },
+        {
+          "reading": "tswəyH",
+          "fanqie": "子對切",
+          "english_gloss": "depart from proper form in bowing",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2516, 子對切",
+            "url": "https://ytenx.org/kyonh/sieux/2516/"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Distinguish sitting, guilt, and the independently headed seat graph 座. The two exact 夎 cuts concern bowing; the received source cites 蓌 under the first, without independently heading either inherited 蓌 reading. 夎 is already a comparison in the inherited block. Cutting grass and breaking are different exact heads in the same cut; the metal graph has vessel definitions, not a third cutting gloss. The two 脞 cuts distinguish pettiness and brittleness.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "19-21, p. 223"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 12"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 746, 762, 791, 1751, 1762, 2516, 2839, 2843, 2847, 3193"
+      }
+    ]
+  }
 }

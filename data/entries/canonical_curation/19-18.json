@@ -512,5 +512,79 @@
     "Use this file as the staging area for editorial decisions before any merge into main.tex."
   ],
   "series_root_candidates": [],
-  "resolved_series_root": null
+  "resolved_series_root": null,
+  "inherited_reading_decisions": [
+    {
+      "id": "19-18-蠃-lwaX",
+      "status": "approved",
+      "source_block_id": "main.tex:19-18:1",
+      "character": "蠃",
+      "before": "\\textit{lwaX};\t%lwaX\t%0014b",
+      "after": "\\textit{lwaX} ‘a small-waisted wasp, in 蜾蠃’;\t%lwaX\t%0014b\n\\textit{lwa} ‘a shellfish, as for preceding 螺’;",
+      "readings": [
+        {
+          "reading": "lwaX",
+          "fanqie": "郎果切",
+          "english_gloss": "a small-waisted wasp, in 蜾蠃",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1753, 郎果切",
+            "url": "https://ytenx.org/kyonh/sieux/1753/"
+          }
+        },
+        {
+          "reading": "lwa",
+          "fanqie": "落戈切",
+          "english_gloss": "a shellfish, as for preceding 螺",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 749, 落戈切",
+            "url": "https://ytenx.org/kyonh/sieux/749/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19-18-羸-liwe",
+      "status": "approved",
+      "source_block_id": "main.tex:19-18:1",
+      "character": "羸",
+      "before": "\\textit{liwe};\t%ljwe\t%0014c",
+      "after": "\\textit{liwe} ‘thin or emaciated’;\t%ljwe\t%0014c",
+      "readings": [
+        {
+          "reading": "liwe",
+          "fanqie": "力爲切",
+          "english_gloss": "thin or emaciated",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 97, 力爲切",
+            "url": "https://ytenx.org/kyonh/sieux/97/"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Retain the inherited picture of 𦝠 and its reading as an editorial head. It is neither an exact received Guangyun head nor the printed title of this table. The printed 蜾蠃 compound is also compared under 果 (\\gsclink{19-02}). The same spelling 蠃 is an exact rising wasp head and a separate level shellfish head. 羸 has its own cut for thinness. Schuessler's lettered 19-18A compares the fruit graph 蓏 and is not a second reading of the numbered head or a second numbered position.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "19-18, p. 223"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 14"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 97, 749, 1753"
+      },
+      {
+        "work": "Schuessler 2009",
+        "citation": "19-18A, p. 223"
+      }
+    ]
+  }
 }

@@ -438,7 +438,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "thwaX",
+          "english": "at ease or at rest",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1749, 他果切",
+              "url": "https://ytenx.org/kyonh/sieux/1749/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "餒",
@@ -642,7 +656,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "妥"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "nwəyX",
+          "english": "go hungry, as for preceding 餧",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1438, 奴罪切",
+              "url": "https://ytenx.org/kyonh/sieux/1438/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "緌",
@@ -823,7 +851,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "妥"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ñiwiy",
+          "english": "a hanging part of a cap string",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 164, 儒隹切",
+              "url": "https://ytenx.org/kyonh/sieux/164/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "諉",
@@ -917,7 +959,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "妥"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṇiweH",
+          "english": "burden or entrust, in 諈諉",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2192, 女恚切",
+              "url": "https://ytenx.org/kyonh/sieux/2192/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "綏",
@@ -1180,7 +1236,48 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "妥"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "swiy",
+          "english": "at ease; also a strap in a carriage",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 168, 息遺切",
+              "url": "https://ytenx.org/kyonh/sieux/168/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "荽",
+      "render_latex": "荽\n\\textit{swiy};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "swiy"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "swiy",
+          "english": "coriander, in 胡荽",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 168, 息遺切",
+              "url": "https://ytenx.org/kyonh/sieux/168/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1823,5 +1920,23 @@
     "base_root": "noy",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 綏 cut combines repose and the carriage strap. The printed sacrifice and leveling comparisons do not individually attest exact cuts of 綏 in the received Guangyun. Exact 荽 is the plant name, following the preceding spelling in its group; do not transfer the strap gloss to it. Compare the feeding and hunger cuts of 餧 (\\gsclink{19-10}) and the exact 諈 head (\\gsclink{19-17}). The proposed early onset of 妥 remains interpretive.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "19-19, p. 223"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 354"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 164, 168, 1438, 1749, 2192"
+      }
+    ]
   }
 }

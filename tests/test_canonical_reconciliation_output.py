@@ -1446,6 +1446,31 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{tṣheaH} ‘an implement for leveling a field', implement)
         self.assertNotIn('\n杈\n', self.entry('18-13'))
 
+    def test_chapter_nineteen_keeps_exact_pistil_and_doubt_heads_distinct(self):
+        doubt, hanging, clustered, flower = re.split(r'\n[繠蕊蘂]\n', self.entry('19-20'), maxsplit=3)
+        self.assertIn(r'\textit{tsiwe} ‘good;', doubt)
+        self.assertIn(r'\textit{dziweX} ‘doubt or be uncertain’', doubt)
+        self.assertIn(r'\textit{swaX} ‘doubt in one', doubt)
+        self.assertIn(r'\textit{ñiwiyX}', hanging)
+        self.assertIn(r'\textit{ñiwiyX}', clustered)
+        self.assertIn(r'\textit{ñiweX} ‘the inner portion of a flower', flower)
+        self.assertNotIn(r'\textit{ñiwiyX}', flower)
+
+    def test_chapter_nineteen_keeps_the_rare_head_and_received_wasp_cuts(self):
+        entry = self.entry('19-18')
+        self.assertIn(r'\includegraphics[width=9mm]{U+26760.png}', entry)
+        wasp = entry.split('\n蠃', 1)[1].split('\n羸', 1)[0]
+        self.assertIn(r'\textit{lwaX} ‘a small-waisted wasp', wasp)
+        self.assertIn(r'\textit{lwa} ‘a shellfish', wasp)
+
+    def test_chapter_nineteen_keeps_the_exact_bowing_graph_inside_its_branch(self):
+        entry = self.entry('19-21')
+        bow, legacy = entry.split(r'\item {\Large{夎}}', 1)[1].split('\n蓌', 1)
+        self.assertIn(r'\textit{tswaH} ‘bow improperly', bow)
+        self.assertIn(r'\textit{tswəyH} ‘depart from proper form in bowing', bow)
+        self.assertIn(r'\textit{tṣaeH}', legacy)
+        self.assertNotIn('\n夎\n', entry)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
