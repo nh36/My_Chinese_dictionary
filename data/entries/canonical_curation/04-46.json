@@ -1,0 +1,87 @@
+{
+  "id": "04-46",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "04-46",
+    "rhyme_section": 4,
+    "series_number": 46,
+    "k_tokens": [],
+    "is_cross_reference_only": false,
+    "source_page_number": 127
+  },
+  "resolved_series_root": {
+    "character": "纔",
+    "root": "dzy",
+    "display_root": "dzy",
+    "source": "Schuessler's OCM reconstruction of the printed head; provisional",
+    "status": "provisional",
+    "base_root": "dzy"
+  },
+  "proposed_additions": [
+    {
+      "character": "纔",
+      "transliteration_latex": "{\\large{dzy}},",
+      "render_latex": "纔\n{\\large{dzy}},\n\\textit{dzəy};\n\\textit{dzəyH};",
+      "mc_resolution": {
+        "display_forms": [
+          "dzəy",
+          "dzəyH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzəy",
+          "english": "only or barely, with a reference to the departing cut",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 388",
+              "url": "https://ytenx.org/kyonh/sieux/388/"
+            }
+          ],
+          "fanqie": "昨哉切"
+        },
+        {
+          "status": "approved",
+          "reading": "dzəyH",
+          "english": "only or barely",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2542",
+              "url": "https://ytenx.org/kyonh/sieux/2542/"
+            }
+          ],
+          "fanqie": "昨代切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "1133"
+        },
+        {
+          "source_row_number": "1321"
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Schuessler gives the level head its own printed position without a Karlgren number. The exact received level and departing heads share the restriction gloss. The graph's 毚 component links it to the blue-silk spelling at \\gsclink{36-23}; the exact 所銜 head there is not another rhyme-book gloss for the two cuts here. The graphic similarity leaves open how the lexical readings came to share a spelling.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "04-46, p. 102"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 388, 1147, 2542"
+      }
+    ]
+  }
+}

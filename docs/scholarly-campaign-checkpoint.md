@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 570 bounded series
-reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
-document plan and 54 remain outside it.
+It covers 1,305 historical series identifiers, with 571 bounded series
+reviews complete. Of the 1,305 identifiers, 1,252 are in the canonical
+document plan and 53 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-52 have none. The three originally flagged as cross-reference-only have
+51 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3326,8 +3326,13 @@ three 載 heads. The rising year head refers to the
 voiceless departing cut, not the voiced transport
 cut. 䊷 follows 緇 and 烖 links to 04-42.
 
-**Next review batches.** Continue with the independent
-04-46 纔 table, then 04-47 onward. Clearing the frozen
+**纔 reviewed.** Restore the independent printed
+04-46 table. Keep exact 昨哉 and 昨代 for “only or
+barely” separate from the blue-silk 所銜 head at
+36-23. The historical reason for their shared graph
+remains open.
+
+**Next review batches.** Continue with 04-47 onward. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

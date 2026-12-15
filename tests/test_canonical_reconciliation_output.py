@@ -847,6 +847,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', cai)
         self.assertIn(r'\textit{tṣi} ‘black silk, as for preceding 緇’', cai)
 
+    def test_cai_restriction_table_is_distinct_from_blue_silk(self):
+        cai = self.entry('04-46')
+        self.assertIn(r'\textit{dzəy} ‘only or barely, with a reference to the departing cut’', cai)
+        self.assertIn(r'\textit{dzəyH} ‘only or barely’', cai)
+        self.assertIn(r'\gsclink{36-23}', cai)
+        self.assertNotIn(r'\textit{ṣaem}', cai)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

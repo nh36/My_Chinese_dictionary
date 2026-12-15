@@ -3053,6 +3053,13 @@ archived readings. The frozen counts are 5,945 exact, 396 partial,
 30 different and 106 literal no-reading keys, all adjudicated.
 The original comparison is unchanged.
 
+### Chapter 4: 纔
+
+Restoring the independent 04-46 table brings the book to 9,663
+parsed occurrences across 1,248 series. Both restriction cuts
+are distinct from the blue-silk head at 36-23. Frozen and
+original comparison counts are unchanged from the 才 review.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
