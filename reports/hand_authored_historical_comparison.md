@@ -1182,3 +1182,13 @@ are 5,787 exact, 136 partial, 13 different, and 541 without
 parsed same-series readings. 褱, 懷, 壞 and 瓌 match exactly.
 Nine historical surfaces differ only in display and three expand.
 The placement and head-graph dispositions leave 459 unadjudicated flags.
+
+### 28-12 𠂤: distinguish pursuit, carving and the cap name
+
+The book has 8,181 parsed occurrences across 988 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,790 exact, 137 partial, 13 different, and 537 without
+parsed same-series readings. 𠂤, 縋 and 膇 match exactly;
+追 retains its pursuit reading and adds the carving reading.
+Five historical surfaces differ only in display and three expand.
+The placement and head-graph dispositions leave 455 unadjudicated flags.

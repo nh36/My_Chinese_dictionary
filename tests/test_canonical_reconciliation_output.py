@@ -853,6 +853,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{qweay} ‘salt, a spelling of 䴜', salt)
         self.assertNotIn('\n䴜\n', body)
 
+    def test_dui_distinguishes_the_traced_graphs_and_their_readings(self):
+        body = self.entry('28-12').split(r'\par ', 1)[0]
+        pursuit = body.split(r'\item {\Large{追}}', 1)[1].split('\n䨨\n', 1)[0]
+        self.assertIn(r'\textit{ṭwiy} ‘pursue or follow', pursuit)
+        self.assertIn(r'\textit{twəy} ‘carve or work jade', pursuit)
+        hammer = body.split('\n鎚\n', 1)[1].split('\n磓\n', 1)[0]
+        self.assertIn(r'\textit{ḍwiyH} ‘partially refined copper', hammer)
+        self.assertRegex(body, r'(?s)㾽\n.{0,100}\\textit\{ḍiweH\} ‘a spelling of the illness 膇')
+        self.assertNotIn('\n椎\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
