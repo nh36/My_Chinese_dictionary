@@ -483,5 +483,118 @@
     "base_root": "maṅ",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "03-64-莽-maṅX",
+      "status": "approved",
+      "target": {
+        "character": "莽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5190"
+        }
+      },
+      "reading": "maṅX",
+      "english": "dense or wild grass; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1840",
+        "url": "https://ytenx.org/kyonh/sieux/1840/"
+      },
+      "fanqie": "模朗切"
+    },
+    {
+      "id": "03-64-莽-muX",
+      "status": "approved",
+      "target": {
+        "character": "莽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5190"
+        }
+      },
+      "reading": "muX",
+      "english": "old or withered grass",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1374",
+        "url": "https://ytenx.org/kyonh/sieux/1374/"
+      },
+      "fanqie": "莫補切"
+    },
+    {
+      "id": "03-64-莽-muwX",
+      "status": "approved",
+      "target": {
+        "character": "莽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5190"
+        }
+      },
+      "reading": "muwX",
+      "english": "dense or wild grass, in 草莽",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1956",
+        "url": "https://ytenx.org/kyonh/sieux/1956/"
+      },
+      "fanqie": "莫厚切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "03-64-莽-muX-add",
+      "status": "approved",
+      "target": {
+        "character": "莽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5190"
+        }
+      },
+      "add_display_forms": [
+        "muX"
+      ],
+      "provenance": "Exact Guangyun 莫補 witness."
+    },
+    {
+      "id": "03-64-莽-muwX-add",
+      "status": "approved",
+      "target": {
+        "character": "莽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5190"
+        }
+      },
+      "add_display_forms": [
+        "muwX"
+      ],
+      "provenance": "Exact Guangyun 莫厚 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep all three exact heads. The 莫補 entry specifies old grass, whereas 莫厚 gives 草莽 like the 唐-rhyme entry. The 模朗 entry also quotes the Shuowen hunting gloss; Karlgren's thick-growth examples do not resolve its relation to the received alternative cuts.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "03-64, p. 89"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 709"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1374, 1840, 1956"
+      },
+      {
+        "work": "說文解字",
+        "citation": "茻部 莽"
+      }
+    ]
   }
 }

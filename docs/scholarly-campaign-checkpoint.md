@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 517 bounded series
+It covers 1,305 historical series identifiers, with 521 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3219,7 +3219,14 @@ does not settle the sacrificial comparison. Separate
 the drum 彭 from 𥛱, the cited cooking spelling 烹
 from other 亨 cuts, and the sign 丙 from voiced 病.
 
-**Next review batches.** Continue through 03-62–03-69, then the other
+**秉, 兵, 莽 and 亡 reviewed.** Distinguish holding
+from the 柄 implement and arms from troops. Keep all
+three 莽 cuts and leave their relation to the hunting
+gloss open. The net and absence vocabulary and the
+multiple 荒, 芒, 望 and 汒 heads require separate
+glosses. The received 忙 refers to 恾, not to hurry.
+
+**Next review batches.** Continue through 03-66–03-69, then the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

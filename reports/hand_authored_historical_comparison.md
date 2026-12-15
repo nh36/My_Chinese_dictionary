@@ -2926,6 +2926,14 @@ The frozen counts are 5,993 exact, 349 partial, 29 different
 and 106 literal no-reading keys, all adjudicated. The original
 comparison is unchanged.
 
+### Chapter 3: 秉, 兵, 莽 and 亡
+
+The book still has 9,658 parsed occurrences across 1,247 series.
+Exact additions make 莽, 荒, 望 and 汒 partial without removing
+archived readings. The frozen counts are 5,989 exact, 353 partial,
+29 different and 106 literal no-reading keys, all adjudicated.
+The original comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

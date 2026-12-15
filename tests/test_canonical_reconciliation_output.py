@@ -658,6 +658,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{phaeṅ} ‘cook or boil, a spelling cited under 亨’', cooking)
         self.assertIn(r'\gsclink{03-17}', cooking)
 
+    def test_mang_preserves_three_grass_cuts_and_received_fear_gloss(self):
+        grass = self.entry('03-64')
+        for reading, gloss in (('maṅX', 'dense or wild grass; also a surname'),
+                               ('muX', 'old or withered grass'),
+                               ('muwX', 'dense or wild grass, in 草莽')):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', grass)
+        loss = self.entry('03-65')
+        self.assertIn(r'\textit{maṅ} ‘frightened, referred back to 恾’', loss)
+        for reading in ('maṅ', 'miaṅH'):
+            self.assertIn(rf'\textit{{{reading}}} ‘a valley name in Jingzhao’', loss)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
