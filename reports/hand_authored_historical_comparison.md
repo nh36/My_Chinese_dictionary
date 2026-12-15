@@ -3536,6 +3536,13 @@ Exact additions make four frozen keys partial: `08-14.json[8]`
 506 partial, 36 different and 106 adjudicated literal no-reading
 keys. The parsed and original counts are unchanged.
 
+### Chapter 8: 脊 and 析
+
+The printed trampling comparison is not an exact 脊 head, and
+the exact complexion gloss remains under 皙 rather than 晳.
+The book still has 9,741 parsed occurrences across 1,259 series;
+the original and frozen comparisons are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

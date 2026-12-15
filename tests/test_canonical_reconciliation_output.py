@@ -1150,6 +1150,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kep} ‘chopsticks’', stalks)
         self.assertIn(r'\textit{keap} ‘chopsticks; also implements', stalks)
 
+    def test_axe_series_keeps_complexion_gloss_on_the_exact_spelling(self):
+        _, comparison = self.entry('08-18').split('\n晳', 1)
+        comparison, complexion = comparison.split('\n皙', 1)
+        complexion, rinsing = complexion.split('\n淅', 1)
+        self.assertIn(r'\textit{sek};', comparison)
+        self.assertIn(r'\textit{sek} ‘fair in complexion’', complexion)
+        self.assertIn(r'\textit{sek} ‘wash or rinse rice’', rinsing)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

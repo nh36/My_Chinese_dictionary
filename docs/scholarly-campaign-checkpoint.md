@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 704 bounded series
+It covers 1,305 historical series identifiers, with 706 bounded series
 reviews complete. Of the 1,305 identifiers, 1,260 are in the canonical
 document plan and 45 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3670,7 +3670,13 @@ glosses for received 冊 tablets and the three 柵 cuts. The
 divinatory reading of 筴 shares a cut with 策 and 冊, not with
 its two labial-final implement readings.
 
-**Next review batches.** Continue at 08-17. Clearing the frozen
+**脊 and 析 reviewed.** Keep exact spine and short stepping
+apart from the printed voiced trampling use; preserve separate
+received glosses for 瘠 and 膌. The shared cut of 析, 皙 and
+淅 does not merge splitting, complexion and washing rice.
+The retained 晳 is not a second exact complexion head.
+
+**Next review batches.** Continue at 08-19. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
