@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 541 bounded series
+It covers 1,305 historical series identifiers, with 547 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3260,8 +3260,14 @@ the mound from the earthworm, earth filling from the
 deer description, and the 幽 spoon cut from the
 classical 觩 comparison. The 古文 匶 refers to 柩.
 
-**Next review batches.** Continue with 04-17–04-22
-(又, 尤, 郵, 灰, 喜 and 醫), then the other
+**又, 尤, 郵, 灰, 喜 and 醫 reviewed.** Distinguish
+both right-side cuts and both park cuts, the lodging
+and office, and the fault and wart words. Keep the
+two 脄 and 嬉 heads. The treatment and office in 醫
+are distinct from the classical potion comparison.
+
+**Next review batches.** Continue with 04-23–04-25
+(疑, 牛 and 臺), then the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
@@ -3278,6 +3284,11 @@ built on 閵 and the vehicle graph built on whole 藺.
 The source does not establish an earlier equivalence with 粦.
 
 ## Deferred expansion beyond the reviewed series
+
+- **Chapter 4 lettered supplements:** Assess the printed 4-4A,
+  4-19A and 4-22A tables separately from the 1,305 numbered
+  positions. Do not assume that the extra graphs share the
+  nearest numbered series' exact readings.
 
 - **24-35 難:** Check the dry reading of 灘 and exact 𤅩
   under the full bird graph 𪄿 when revisiting this branch.

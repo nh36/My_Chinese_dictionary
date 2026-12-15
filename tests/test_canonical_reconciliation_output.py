@@ -732,6 +732,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         mortar = self.entry('04-16')
         self.assertIn(r'\textit{giuwH} ‘a coffin, an old spelling of preceding 柩’', mortar)
 
+    def test_you_and_xi_keep_the_two_park_and_beauty_heads(self):
+        hand = self.entry('04-17')
+        self.assertIn(r'\textit{ḫiuwH} ‘an enclosed garden or park’', hand)
+        self.assertIn(r'\textit{ḫiuwk} ‘a park or preserve, with a reference to the departing cut’', hand)
+        joy = self.entry('04-21')
+        self.assertIn(r'\textit{xi} ‘be beautiful; also play or roam’', joy)
+        self.assertIn(r'\textit{xiH} ‘pleasing or of beautiful appearance’', joy)
+        self.assertIn(r'\textit{chiH} ‘a great sacrifice or sacrificial millet’', joy)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
