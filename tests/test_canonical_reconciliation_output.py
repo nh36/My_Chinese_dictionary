@@ -2026,6 +2026,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn(r'\textit{qimX}', causative)
         self.assertRegex(self.entry('38-03'), r'\n飲[^\n]*\n[^\n]+\n\\textit\{qimX\}')
 
+    def test_tu_distinguishes_the_dog_spellings_and_preserves_direct_compounds(self):
+        body = self.entry('31-12').split(r'\par ', 1)[0]
+        self.assertRegex(body, r'\n宊\n[^\n]+\n\\textit\{thwət\}')
+        self.assertIn(r'\textit{dwət} ‘burst out or strike against', body)
+        self.assertRegex(body, r'\n𦔅\n[^\n]+\n\\textit\{dwət\} ‘plough')
+        self.assertRegex(body, r'\n𦩤\n[^\n]+\n\\textit\{dwət\} ‘a fishing boat')
+
+    def test_tian_keeps_the_vegetable_and_field_witnesses_separate(self):
+        body = self.entry('36-17').split(r'\par ', 1)[0]
+        self.assertRegex(body, r'\n菾\n[^\n]+\n\\textit\{dem\} ‘a kind of vegetable’')
+        self.assertRegex(body, r'\n𤲖\n[^\n]+\n\\textit\{thenX\} ‘deer tracks')
+        self.assertNotIn('\n舔\n', body)
+        self.assertNotIn(r'\huge{忝}', self.entry('32-15'))
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

@@ -2246,3 +2246,11 @@ exact, 210 partial, 20 different, and 250 no-reading keys.
 髟 keys at 13-71 and 36-24 are partial by design: the cuts
 are allocated by reading. The 16-36 flag is a source cross-reference,
 not an omission. 147 flags across 136 series remain unadjudicated.
+
+### Chapters 31–32 and 忝: eight bounded reviews
+
+The book has 9,073 parsed occurrences across 1,116 series.
+The original comparison is unchanged. Frozen curation has 6,003
+exact, 212 partial, 20 different, and 242 no-reading keys.
+Eight formerly unmatched keys now have same-series readings;
+139 flags across 128 series remain unadjudicated.
