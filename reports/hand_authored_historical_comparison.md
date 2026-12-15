@@ -3142,6 +3142,13 @@ cut moves `05-12.json[2]` from exact to partial, giving
 no-reading** curated comparisons. The original and parsed
 totals are unchanged.
 
+### Chapter 5: 戠, 陟 and 敕
+
+The departing marking cut of 識 changes `05-13.json[6]`
+from exact to partial, giving **5,919 exact, 421 partial,
+31 different and 106 literal no-reading** curated comparisons.
+The original and parsed totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

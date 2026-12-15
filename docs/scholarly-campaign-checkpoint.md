@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 603 bounded series
+It covers 1,305 historical series identifiers, with 606 bounded series
 reviews complete. Of the 1,305 identifiers, 1,253 are in the canonical
 document plan and 52 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3406,7 +3406,14 @@ In 得, distinguish the exact head from 㝵 cited under 䙷.
 Keep the departing 直 comparison distinct from 值 and
 both cuts of 埴 and 植; the 犆 ox is not the classical hem.
 
-**Next review batches.** Continue at 05-13. Clearing the frozen
+**Chapter 5 through 敕.** Separate 織 weaving from
+figured fabric, 識 knowledge from marking, and both
+exact banner cuts from the checked comparison. The
+騭 stallion and settling head has a different cut
+from 陟. Keep the admonishing head, inherited 勅 and
+cited 勑 distinct.
+
+**Next review batches.** Continue at 05-16. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

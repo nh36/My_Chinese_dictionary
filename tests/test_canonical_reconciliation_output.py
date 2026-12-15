@@ -946,6 +946,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for reading in ('jik', 'chiH'):
             self.assertIn(rf'\textit{{{reading}}} ‘sticky clay’', clay)
 
+    def test_zhi_distinguishes_weaving_and_knowledge_from_the_departing_words(self):
+        entry = self.entry('05-13')
+        for form, gloss in (
+            ('cik', 'weave'), ('ciH', 'figured fabric'),
+            ('śik', 'know or recognize'), ('ciH', 'a distinguishing mark'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}', entry)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
