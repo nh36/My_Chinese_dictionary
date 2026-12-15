@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 1,016 are in the
-canonical document plan and 289 remain outside it.
-Of the inactive identifiers, 235 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 1,017 are in the
+canonical document plan and 288 remain outside it.
+Of the inactive identifiers, 234 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 448 same-series no-reading flags, 408 are in unclosed
+Of 445 same-series no-reading flags, 405 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 367 unclosed-series no-reading flags outside these
+That leaves 364 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 366 flags are in inactive
+the sell word 賣 `meaH`. The other 363 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1897,6 +1897,17 @@ below. 鯿 and 𦄒 contain 扁 or 匾, not 便; the wheel word
 綆 has 更. 便 and 鞭 match the frozen sets exactly, while
 楩 adds the rising cut. The voicing relationship of the
 convenience and whip words remains open.
+
+**23-32 丏 — bounded review complete.** Nine graphs and 11
+graph–reading pairs retain 彌殄 and independent 彌兗 for
+丏, both cuts of 眄, and 沔 at 彌兗. The 古太 annotation
+does not attest departing 丏. Keep 麪 apart from 麵 and
+exact 𧉄 apart from cited 𧉅. The 乏-bearing 𪀐 in the
+annotated bird compound stays with 乏 rather than being
+silently replaced by 丏-bearing 𩾳. The broader comparison
+does not override actual graphic membership. 眄 and 沔
+match the frozen sets; 丏 adds one reading. The early
+identification of 丏 remains open.
 
 ## Deferred expansion beyond the reviewed series
 

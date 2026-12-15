@@ -1445,3 +1445,14 @@ retains its inherited readings and adds rising 符善. Two
 local surfaces flag the addition and four differ only in
 display. The prior dispositions leave 366 unadjudicated
 no-reading flags.
+
+### 23-32 丏: distinguish two rising readings from an annotated departing cut
+
+The book has 8,415 parsed occurrences across 1,013 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,856 exact, 163 partial, 13 different, and 445 without
+parsed same-series readings. 眄 and 沔 match exactly; 丏
+adds the independent 彌兗 reading without taking the 古太
+annotation as a reading of the same word. Four local surfaces
+flag reading differences and two change only in display. The
+prior dispositions leave 363 unadjudicated no-reading flags.

@@ -1106,6 +1106,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{pyien} ‘a bamboo litter', litter)
         self.assertNotIn('\n鯿\n', body)
 
+    def test_mian_keeps_both_rising_cuts_without_the_annotated_departing_cut(self):
+        body = self.entry('23-32').split(r'\par ', 1)[0]
+        head, derivatives = body.split('\n眄\n', 1)
+        eye = derivatives.split('\n沔\n', 1)[0]
+        self.assertIn(r'\textit{menX} ‘be hidden from sight’', head)
+        self.assertIn(r'\textit{myienX} ‘be hidden from sight’', head)
+        self.assertNotIn(r'\textit{menH}', head)
+        self.assertIn(r'\textit{menH} ‘look askance’', eye)
+        self.assertIn('\n麪\n', derivatives)
+        self.assertNotIn('\n麵\n', derivatives)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
