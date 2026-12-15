@@ -1607,6 +1607,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𠩗\n', saliva)
         self.assertNotIn('\n𠻤\n', body)
 
+    def test_ran_separates_the_burning_spelling_from_the_particle(self):
+        body = self.entry('24-36')
+        base, branch = body.split(r'\item {\Large{然}}', 1)
+        ran, rest = branch.split('\n燃\n', 1)
+        burning = rest.split('\n𤡮\n', 1)[0]
+        self.assertIn(r'\textit{ñien} ‘dog meat', base)
+        self.assertIn('particle', ran)
+        self.assertIn(r'\textit{ñien} ‘burn, the expanded spelling of 然', burning)
+        self.assertNotIn('particle', burning)
+        voice = body.split('\n嘫\n', 1)[1].split('\n橪\n', 1)[0]
+        self.assertIn(r'\textit{ṇaen} ‘a voiced response', voice)
+        self.assertIn(r'\textit{ñien} ‘a spoken response', voice)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

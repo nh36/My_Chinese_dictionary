@@ -1900,3 +1900,12 @@ are 5,949 exact, 202 partial, 17 different, and 309 without
 parsed same-series readings. 羡 partially matches and 羨 differs
 in readings. All seven local surfaces differ in readings.
 Prior dispositions leave 227 unadjudicated no-reading flags.
+
+### 24-36 肰/然: distinguish the burning spelling from the particle
+
+The book has 8,851 parsed occurrences across 1,061 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,951 exact, 202 partial, 17 different, and 307 without
+parsed same-series readings. 然 and 燃 both match. Both local
+differences are display-only.
+Prior dispositions leave 225 unadjudicated no-reading flags.
