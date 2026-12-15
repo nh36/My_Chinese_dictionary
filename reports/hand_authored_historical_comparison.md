@@ -1154,3 +1154,12 @@ parsed same-series readings. 西 and 哂 match exactly;
 栖 and 洒 expand. Two historical surfaces differ only in
 display and two expand. The placement and head-graph
 dispositions leave 471 unadjudicated flags.
+
+### 27-14 眉: keep the exact eyebrow and bamboo spellings
+
+The book has 8,141 parsed occurrences across 985 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,780 exact, 135 partial, 13 different, and 549 without
+parsed same-series readings. 眉, 媚, 楣 and 湄 match exactly.
+All four historical surfaces differ only in display. The placement
+and head-graph dispositions leave 467 unadjudicated flags.

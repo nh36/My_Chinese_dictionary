@@ -826,6 +826,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𠧪\n', body)
         self.assertIn('\n𠧧\n', body)
 
+    def test_mei_keeps_both_county_readings_and_both_exact_bamboo_spellings(self):
+        body = self.entry('27-14').split(r'\par ', 1)[0]
+        county = body.split('\n郿\n', 1)[1].split('\n嵋\n', 1)[0]
+        self.assertIn(r'\textit{miy} ‘a county', county)
+        self.assertIn(r'\textit{miyH} ‘a county', county)
+        self.assertIn('\n篃\n', body)
+        charm = body.split(r'\item {\Large{媚}}', 1)[1]
+        self.assertIn('\n䉋\n', charm)
+        self.assertNotIn('\n𤃱\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
