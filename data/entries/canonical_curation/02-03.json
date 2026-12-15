@@ -415,5 +415,68 @@
     "base_root": "kak",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_decisions": [],
+  "canonical_reading_glosses": [
+    {
+      "id": "02-03-𢧢-kiaek",
+      "status": "approved",
+      "target": {
+        "character": "𢧢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5765"
+        }
+      },
+      "reading": "kiaek",
+      "english": "a branched polearm, the Shuowen spelling cited under 戟",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3601",
+        "url": "https://ytenx.org/kyonh/sieux/3601/"
+      },
+      "fanqie": "几劇切"
+    },
+    {
+      "id": "02-03-戟-kiaek",
+      "status": "approved",
+      "target": {
+        "character": "戟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5766"
+        }
+      },
+      "reading": "kiaek",
+      "english": "a branched polearm",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3601",
+        "url": "https://ytenx.org/kyonh/sieux/3601/"
+      },
+      "fanqie": "几劇切"
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 几劇 heads 戟 and cites 𢧢 as the Shuowen form, not as another independently headed Guangyun reading. The branched shape explains the received definition and the Shiming comparison with 格; the latter does not establish identical phonetic membership. Keep Schuessler's K. 785 distinct from 丮 (\\gsclink{02-04}) even though the two share the cut.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "02-03, p. 66"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 785"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3601"
+      },
+      {
+        "work": "說文解字",
+        "citation": "戈部 𢧢"
+      }
+    ]
   }
 }

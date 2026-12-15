@@ -964,5 +964,139 @@
     "base_root": "k\\textoverset{b}{a}k",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_decisions": [
+    {
+      "id": "02-05-虩-restore-ṣaek",
+      "status": "approved",
+      "target": {
+        "character": "虩",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5771"
+        }
+      },
+      "add_display_forms": [
+        "ṣaek"
+      ],
+      "provenance": "Exact Guangyun 山責 witness."
+    }
+  ],
+  "canonical_reading_glosses": [
+    {
+      "id": "02-05-𡭴-khiaek",
+      "status": "approved",
+      "target": {
+        "character": "𡭴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5768"
+        }
+      },
+      "reading": "khiaek",
+      "english": "small in appearance, in the western usage",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3607",
+        "url": "https://ytenx.org/kyonh/sieux/3607/"
+      },
+      "fanqie": "綺戟切"
+    },
+    {
+      "id": "02-05-𡭽-khiaek",
+      "status": "approved",
+      "target": {
+        "character": "𡭽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5769"
+        }
+      },
+      "reading": "khiaek",
+      "english": "light visible through a crack, a spelling comparison",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 787"
+      }
+    },
+    {
+      "id": "02-05-隙-khiaek",
+      "status": "approved",
+      "target": {
+        "character": "隙",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5770"
+        }
+      },
+      "reading": "khiaek",
+      "english": "a hole in a wall, gap or interval; also a grievance",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3607",
+        "url": "https://ytenx.org/kyonh/sieux/3607/"
+      },
+      "fanqie": "綺戟切"
+    },
+    {
+      "id": "02-05-虩-xiaek",
+      "status": "approved",
+      "target": {
+        "character": "虩",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5771"
+        }
+      },
+      "reading": "xiaek",
+      "english": "fear or be frightened",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3612",
+        "url": "https://ytenx.org/kyonh/sieux/3612/"
+      },
+      "fanqie": "許郤切"
+    },
+    {
+      "id": "02-05-虩-ṣaek",
+      "status": "approved",
+      "target": {
+        "character": "虩",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5771"
+        }
+      },
+      "reading": "ṣaek",
+      "english": "the alarm of a tiger",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3641",
+        "url": "https://ytenx.org/kyonh/sieux/3641/"
+      },
+      "fanqie": "山責切"
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 綺戟 entry of 𡭴 gives the western ‘small’ gloss, while the received Shuowen explains light showing through a crack. Keep the variant 𡭽 as graphic evidence, not an independent exact head. Exact 隙 includes a hole, interval and grievance. 虩 has fear at 許郤, and the independently headed 山責 occurrence describes a tiger's alarm. Schuessler cross-references the former to 02-11 (\\gsclink{02-11}); the graphic comparison does not conflate the two cuts.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "02-05, p. 66"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 787"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3607, 3612, 3641"
+      },
+      {
+        "work": "說文解字",
+        "citation": "小部 𡭴"
+      }
+    ]
   }
 }

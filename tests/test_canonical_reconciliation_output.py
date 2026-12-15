@@ -427,6 +427,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         ):
             self.assertIn(rf'\textit{{{form}}} ‘{gloss}’', section)
 
+    def test_checked_series_distinguish_joint_weapon_tiger_and_hide(self):
+        valley = self.entry('02-02')
+        self.assertIn(r'\textit{khiak} ‘retreat or withdraw’', valley)
+        self.assertIn(r'\textit{kiak} ‘a joint or section’', valley)
+        self.assertIn(r'\textit{kiaek} ‘a branched polearm’', self.entry('02-03'))
+        self.assertIn(r'\textit{kiaek} ‘grasp or hold’', self.entry('02-04'))
+        self.assertIn(r'\textit{ṣaek} ‘the alarm of a tiger’', self.entry('02-05'))
+        self.assertIn(r'\textit{khwak} ‘hide stripped of its hair’', self.entry('02-06'))
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
