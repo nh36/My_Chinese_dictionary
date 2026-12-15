@@ -1200,6 +1200,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for graph in ('𧎥', '𦶋', '𥰢'):
             self.assertIn(f'\n{graph}\n', derivatives)
 
+    def test_can_separates_piercing_eating_and_rounded_mourning_food(self):
+        body = self.entry('24-40').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{dzan} ‘pierce or bore through’', body.split('\n餐\n', 1)[0])
+        self.assertIn(r'\textit{tshan} ‘eat or swallow', body.split('\n餐\n', 1)[1])
+        mourning = body.split('\n殩\n', 1)[1].split(r'\item', 1)[0]
+        self.assertIn(r'\textit{tshwanH} ‘in 殩孝', mourning)
+        self.assertNotIn('\n湌\n', body)
+        self.assertNotIn('\n飡\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

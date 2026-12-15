@@ -1535,3 +1535,12 @@ parsed same-series readings. 傓 matches; 扇 and 煽 add
 readings. Six local surfaces differ in readings and three
 in display only. Prior dispositions leave 339 unadjudicated
 no-reading flags.
+
+### 24-40 𣦼: distinguish the piercing, eating, grain and mourning-food words
+
+The book has 8,491 parsed occurrences across 1,022 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,875 exact, 171 partial, 13 different, and 418 without
+parsed same-series readings. 𣦼, 粲 and 餐 match exactly.
+Six local surfaces differ only in display. Prior dispositions
+leave 336 unadjudicated no-reading flags.
