@@ -993,6 +993,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{bwəyH} ‘turn away or abandon', back)
         self.assertIn(r'\textit{pwəyH} ‘the back of the body’', back)
 
+    def test_fu_keeps_splitting_and_assistant_cuts_distinct(self):
+        deputy = self.entry('05-33').split('\n副', 1)[1].split('\n𠠦', 1)[0]
+        self.assertIn(r'\textit{phik} ‘split or cleave’', deputy)
+        self.assertIn(r'\textit{phiuwk} ‘split, with a reference to the departing cut’', deputy)
+        self.assertIn(r'\textit{phiuwH} ‘a second or assistant', deputy)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

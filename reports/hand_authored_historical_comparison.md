@@ -3201,6 +3201,15 @@ occurrences across 1,251 series**. Both departing cuts
 of 背 are retained. The original-hand and frozen curated
 totals are unchanged.
 
+### Chapter 5: 畐
+
+Restoring 愊 and 蝠 brings the book to **9,703 parsed
+occurrences across 1,251 series**. Additional exact cuts
+for 畐, 輻 and 副 make `05-33.json[0]`, `[3]` and `[11]`
+partial. The frozen curated totals are **5,910 exact,
+429 partial, 32 different and 106 literal no-reading**.
+The original-hand comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
