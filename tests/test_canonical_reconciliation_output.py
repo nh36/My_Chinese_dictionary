@@ -836,6 +836,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n䉋\n', charm)
         self.assertNotIn('\n𤃱\n', body)
 
+    def test_wei_keeps_the_rising_and_departing_porridge_spellings_distinct(self):
+        body = self.entry('27-17').split(r'\par ', 1)[0]
+        self.assertRegex(body, r'(?s)䅏.{0,100}\\textit\{miɨyX\} ‘thick porridge')
+        self.assertRegex(body, r'(?s)䊊.{0,100}\\textit\{miɨyH\} ‘thick porridge')
+        self.assertRegex(body, r'(?s)𥹹\n.{0,100}\\textit\{miɨyH\} ‘thick porridge')
+        self.assertRegex(body, r'(?s)𤈦\n.{0,100}\\textit\{hiwɨyX\} ‘fire')
+        self.assertNotIn('\n𤁵\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

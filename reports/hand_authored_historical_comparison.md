@@ -1163,3 +1163,13 @@ are 5,780 exact, 135 partial, 13 different, and 549 without
 parsed same-series readings. 眉, 媚, 楣 and 湄 match exactly.
 All four historical surfaces differ only in display. The placement
 and head-graph dispositions leave 467 unadjudicated flags.
+
+### 27-17 尾: distinguish co-rhyming food and fire words
+
+The book has 8,151 parsed occurrences across 986 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,783 exact, 136 partial, 13 different, and 545 without
+parsed same-series readings. 尾, 浘 and 𤈦 match exactly;
+娓 retains its inherited rising reading and adds three readings.
+Six historical surfaces differ only in display and two expand.
+The placement and head-graph dispositions leave 463 unadjudicated flags.
