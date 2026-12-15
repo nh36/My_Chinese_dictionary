@@ -1220,6 +1220,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𨙙\n', body)
         self.assertNotIn('\n仙\n', body)
 
+    def test_san_preserves_both_bamboo_cuts_and_distinguishes_sleet_from_dwelling(self):
+        body = self.entry('24-44').split(r'\par ', 1)[0]
+        bamboo = body.split('\n䉈\n', 1)[1].split('\n𢄻\n', 1)[0]
+        sleet = body.split('\n霰\n', 1)[1].split('\n饊\n', 1)[0]
+        dwelling = body.split('\n𢊰\n', 1)[1]
+        self.assertIn(r'\textit{sanX} ‘the peach-branch bamboo', bamboo)
+        self.assertIn(r'\textit{sat} ‘the peach-branch bamboo', bamboo)
+        self.assertIn(r'\textit{senH} ‘sleet', sleet)
+        self.assertIn(r'\textit{senH} ‘a dwelling’', dwelling)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

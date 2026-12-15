@@ -1553,3 +1553,12 @@ are 5,878 exact, 171 partial, 13 different, and 415 without
 parsed same-series readings. 𠨧, 僊 and 遷 match exactly.
 Six local surfaces differ only in display. Prior dispositions
 leave 333 unadjudicated no-reading flags.
+
+### 24-44 散: separate bamboo, tears, sleet and dwelling
+
+The book has 8,515 parsed occurrences across 1,024 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,881 exact, 171 partial, 13 different, and 412 without
+parsed same-series readings. 散, 潸 and 霰 match exactly.
+Four local surfaces differ in readings and six in display
+only. Prior dispositions leave 330 unadjudicated no-reading flags.
