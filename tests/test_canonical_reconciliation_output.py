@@ -286,6 +286,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{chiəX} ‘a pestle, in 杵臼’', pestle)
         self.assertIn(r'\gsclink{01-30}', pestle)
 
+    def test_yu_separates_water_names_and_mud_and_corrects_xu_notation(self):
+        body = self.entry('01-42')
+        river, mud = body.split(r'\item {\Large{涂}}', 1)[1].split('\n塗', 1)
+        self.assertIn(r'\textit{ḍiə} ‘a river in Tangyi’', river)
+        self.assertIn(r'\textit{ḍae} ‘plaster or smear’', mud.split(r'\item {\Large{除}}', 1)[0])
+        slow = body.split('\n徐', 1)[1].split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{ziə} ‘walk slowly or unhurriedly', slow)
+        self.assertNotIn(r'\textit{zjo}', slow)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

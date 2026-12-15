@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 386 bounded series
+It covers 1,305 historical series identifiers, with 387 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2997,8 +2997,15 @@ birch comparison at 胡化. Exact 杵 takes 昌與;
 the received 午 analysis and Schuessler's objection
 remain distinct.
 
+**余 reviewed.** Distinguish the field and clearing
+uses of 畬, the 䣄 place names, and the plant and
+reed-head readings of 荼. Keep river 涂 apart from
+mud and plaster 塗. Exact 似魚 徐 uses Mand2MC
+`ziə`; the frozen `zjo` is Baxter notation.
+
 **Next review batches.** Continue in Schuessler order
-with 01-42 余, then the
+with the still-unclosed 01-44 and 01-46 兔
+witnesses and 01-45 舁/與/舉, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

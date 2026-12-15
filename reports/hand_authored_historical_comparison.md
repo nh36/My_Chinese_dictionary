@@ -2642,3 +2642,15 @@ The separate 樗 citations clarify spelling and meaning
 without treating the birch or an alternative cut as part
 of the same displayed reading. Original and frozen
 comparison counts and no-reading dispositions are unchanged.
+
+### Chapter 1: 余
+
+The book has 9,637 parsed occurrences across 1,246 series.
+The original comparison now has 478 identical displays,
+327 display-only differences and 107 reading-set differences.
+The seven new flags concern 余, 畬, 䣄, 荼, 梌, 涂 and 塗.
+The frozen 徐 key differs because `zjo` was normalized to
+Mand2MC NWH `ziə` for exact 似魚, not because a reading
+was dropped. The frozen counts are 6,098 exact, 245 partial,
+28 different and 106 literal no-reading keys; none of the
+no-reading keys is unadjudicated.
