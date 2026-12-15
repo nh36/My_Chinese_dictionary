@@ -1797,6 +1797,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'蝛', main)
         self.assertIn(r'蛜 (\gsclink{26-13})', commentary)
 
+    def test_tui_distinguishes_falling_wind_earth_and_horse_glosses(self):
+        body, commentary = self.entry('28-13').split(r'\par ', 1)
+        falling, wind = body.split('\n穨\n', 1)
+        wind, earth = wind.split('\n墤\n', 1)
+        earth = earth.split('\n㿉\n', 1)[0]
+        horse = body.split('\n尵\n', 1)[1].split('\n蹪\n', 1)[0]
+        self.assertIn(r'\textit{dwəy} ‘fall down', falling)
+        self.assertIn(r'\textit{dwəy} ‘a violent wind', wind)
+        self.assertIn(r'\textit{dwəy} ‘fall down', earth)
+        self.assertIn(r'\textit{khweayH} ‘a clod of earth', earth)
+        for reading in ('dwəy', 'ḍweay'):
+            self.assertIn(rf'\textit{{{reading}}} ‘of a horse', horse)
+        self.assertNotIn('\n頹\n', body)
+        self.assertIn('頹 ‘bald’', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

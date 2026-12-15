@@ -2060,3 +2060,12 @@ are 5,977 exact, 205 partial, 17 different, and 278 without
 parsed same-series readings. 威 and 崴 both match. All four
 local differences are display-only.
 Prior dispositions leave 195 unadjudicated no-reading flags.
+
+### 28-13 隤/穨: retain the distinct glosses and the two polyphonic graphs
+
+The book has 8,927 parsed occurrences across 1,077 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,979 exact, 205 partial, 17 different, and 276 without
+parsed same-series readings. 隤 and 穨 both match. All five
+local differences are display-only.
+Prior dispositions leave 193 unadjudicated no-reading flags.
