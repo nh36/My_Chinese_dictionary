@@ -3,8 +3,8 @@
 Exact comparison with canonical TeX after sanitizing each source block and applying any approved reading decisions.
 
 - Source blocks: 126
-- Exact sanitized blocks rendered: 106
-- Blocks rendered with approved reading decisions: 20
+- Exact sanitized blocks rendered: 104
+- Blocks rendered with approved reading decisions: 22
 - Requiring content comparison: 0
 
 | Source block | Head | Disposition |
@@ -48,8 +48,8 @@ Exact comparison with canonical TeX after sanitizing each source block and apply
 | `main.tex:01-10:1` | 車 | raw_block_rendered_with_reading_decisions |
 | `main.tex:01-11:1` | 家 | raw_block_rendered_with_reading_decisions |
 | `main.tex:01-12:1` | 叚 | raw_block_rendered_with_reading_decisions |
-| `main.tex:01-13:1` | 斝 | raw_block_rendered |
-| `main.tex:01-14:1` | 下 | raw_block_rendered |
+| `main.tex:01-13:1` | 斝 | raw_block_rendered_with_reading_decisions |
+| `main.tex:01-14:1` | 下 | raw_block_rendered_with_reading_decisions |
 | `main.tex:01-15:1` | 夏 | raw_block_rendered |
 | `main.tex:01-16:1` | 襾 | raw_block_rendered |
 | `main.tex:01-17:1` | 乎 | raw_block_rendered |

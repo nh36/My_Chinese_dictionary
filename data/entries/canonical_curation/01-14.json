@@ -1,0 +1,123 @@
+{
+  "id": "01-14",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-14",
+    "rhyme_section": 1,
+    "series_number": 14,
+    "k_tokens": [
+      "35"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 73
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-14-下-departing",
+      "status": "approved",
+      "source_block_id": "main.tex:01-14:1",
+      "character": "下",
+      "before": "\\textit{ḫaeH},\t%haeH\t0035a",
+      "after": "\\textit{ḫaeH} ‘go down or descend’,\t%haeH\t0035a",
+      "readings": [
+        {
+          "reading": "ḫaeH",
+          "fanqie": "胡駕切",
+          "english_gloss": "go down or descend",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2870",
+            "url": "https://ytenx.org/kyonh/sieux/2870/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-14-下-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-14:1",
+      "character": "下",
+      "before": "\\textit{ḫaeX};\t%haeX\t0035a",
+      "after": "\\textit{ḫaeX} ‘the bottom or below; low in rank; also descend’;\t%haeX\t0035a",
+      "readings": [
+        {
+          "reading": "ḫaeX",
+          "fanqie": "胡雅切",
+          "english_gloss": "the bottom or below; low in rank; also descend",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1772",
+            "url": "https://ytenx.org/kyonh/sieux/1772/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-14-芐-rush",
+      "status": "approved",
+      "source_block_id": "main.tex:01-14:1",
+      "character": "芐",
+      "before": "\\textit{ḫaeH},\t%haeH\t0035d",
+      "after": "\\textit{ḫaeH} ‘a rush or sedge, glossed 蒲苹’,\t%haeH\t0035d",
+      "readings": [
+        {
+          "reading": "ḫaeH",
+          "fanqie": "胡駕切",
+          "english_gloss": "a rush or sedge, glossed 蒲苹",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2870",
+            "url": "https://ytenx.org/kyonh/sieux/2870/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-14-芐-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-14:1",
+      "character": "芐",
+      "before": "\\textit{ḫuX}.\t%huX\t0035d",
+      "after": "\\textit{ḫuX} ‘Rehmannia, glossed 地黃’.\t%huX\t0035d",
+      "readings": [
+        {
+          "reading": "ḫuX",
+          "fanqie": "侯古切",
+          "english_gloss": "Rehmannia, glossed 地黃",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1389",
+            "url": "https://ytenx.org/kyonh/sieux/1389/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The rising 胡雅 head includes the bottom, low status and descent. The departing 胡駕 gloss is going down; the transmitted meanings overlap even though the cuts differ. Baxter and Sagart distinguish the locative and descent reconstructions. The Guangyun heads 丅 as an old spelling next to 下. Exact 芐 has a distinct plant under each cut: 胡駕 gives 蒲苹, while 侯古 gives Rehmannia. The written 下 in both does not establish that the plants are identical or that one sense derives from the other. Exact 夏 stays under \\gsclink{01-15} despite sharing both cuts with 下.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-14, p. 48"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 35"
+      },
+      {
+        "work": "說文解字",
+        "citation": "丄部 下"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0035a, d"
+      }
+    ]
+  }
+}

@@ -214,6 +214,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kae} ‘a textile of the southern commandery', cloth)
         self.assertIn(r'\textit{kaeH} ‘a textile used as 賨 cloth’', cloth)
 
+    def test_xia_distinguishes_the_plant_senses_at_the_two_qian_cuts(self):
+        body = self.entry('01-14').split(r'\par ', 1)[0]
+        head, plant = body.split('\n芐', 1)
+        self.assertIn(r'\textit{ḫaeX} ‘the bottom or below', head)
+        self.assertIn(r'\textit{ḫaeH} ‘a rush or sedge, glossed 蒲苹’', plant)
+        self.assertIn(r'\textit{ḫuX} ‘Rehmannia, glossed 地黃’', plant)
+
     def test_jia_distinguishes_the_borrowing_and_reed_expansions(self):
         body = self.entry('01-12').split(r'\par ', 1)[0]
         loan = body.split('\n假', 1)[1].split('\n嘏', 1)[0]
