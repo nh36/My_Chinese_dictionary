@@ -1073,3 +1073,13 @@ parsed same-series readings. 面, 湎 and 緬 match exactly;
 偭 expands. Six historical surfaces differ only in display
 and two expand. The placement and head-graph dispositions
 leave 503 unadjudicated flags.
+
+### 24-16 言: separate 言 and 斤 spellings in the two small rhymes
+
+The book has 8,059 parsed occurrences across 977 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,760 exact, 123 partial, 13 different, and 581 without
+parsed same-series readings. 言 and 唁 match exactly;
+誾 and 狺 expand. Two historical surfaces differ only in
+display and six expand. The placement and head-graph
+dispositions leave 499 unadjudicated flags.

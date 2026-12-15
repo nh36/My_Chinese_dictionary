@@ -751,6 +751,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn(r'\textit{myienH}', flour)
         self.assertNotIn('\n麪\n', body)
 
+    def test_yan_keeps_the_two_dog_readings_and_excludes_jin_spellings(self):
+        body = self.entry('24-16').split(r'\par ', 1)[0]
+        dogs = body.split('\n狺\n', 1)[1].split('\n圁\n', 1)[0]
+        self.assertIn(r"\textit{ṅin} ‘the sound of a dog’", dogs)
+        self.assertIn(r"\textit{ṅiɨn} ‘of dogs, bark at one another or quarrel’", dogs)
+        self.assertNotIn('\n㹞\n', body)
+        self.assertIn(r"\textit{ṅienH} ‘go to meet or welcome’", body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
