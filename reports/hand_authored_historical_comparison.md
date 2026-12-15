@@ -3260,6 +3260,16 @@ The later head 䧹 does not replace exact 廣韻 鷹,
 and both 應 cuts are retained. The original-hand and
 frozen curated counts are unchanged.
 
+### Chapter 6: 豋, 氶, 徵 and 爯
+
+Added cuts for 鐙, 澄, 氶, 丞 and 烝 make
+`06-09.json[2]`, `[6]`, and `06-10.json[0]`, `[3]`, `[4]`
+partial. The Hill `ciṅX` for 撜 replaces equivalent
+`tsyingX` and makes `06-09.json[8]` literally different,
+not missing. The frozen curated totals are **5,900 exact,
+438 partial, 33 different and 106 literal no-reading**.
+The original and parsed totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

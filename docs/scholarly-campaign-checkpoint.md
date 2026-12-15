@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 638 bounded series
+It covers 1,305 historical series identifiers, with 642 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3486,7 +3486,14 @@ spelling and distinguish it from exact 廣韻 鷹.
 Keep the level and departing 應 apart, with 膺
 as the separate breast word.
 
-**Next review batches.** Continue at 06-09. Clearing the frozen
+**豋 through 爯 reviewed.** Distinguish vessel, ascent,
+stirrup and lamp. The rising group for 撜 and the
+personal name 氶 supplies a tone category, not an
+ordinary fanqie. Keep exact 徵 summons and musical
+note apart, and distinguish the two exact 稱 cuts
+without restricting measurement to the level cut.
+
+**Next review batches.** Continue at 06-13. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
