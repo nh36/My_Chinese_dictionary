@@ -1242,3 +1242,12 @@ All eight local historical surfaces differ only in display.
 The addition also renumbers the 32-22 申 root, changing
 display but not readings. The placement and head-graph
 dispositions leave 435 unadjudicated flags.
+
+### 32-19 田: distinguish the field, hunt, domain and vehicle
+
+The book has 8,230 parsed occurrences across 994 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,812 exact, 139 partial, 13 different, and 513 without
+parsed same-series readings. 田, 佃, 畋 and 甸 match exactly.
+All eight historical surfaces differ only in display. The placement
+and head-graph dispositions leave 431 unadjudicated flags.

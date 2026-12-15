@@ -911,6 +911,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn(r'\textit{ḍin}', array)
         self.assertNotIn('\n塵\n', body)
 
+    def test_tian_keeps_the_hunt_and_domain_distinct_from_the_vehicle_reading(self):
+        body = self.entry('32-19').split(r'\par ', 1)[0]
+        hunt = body.split('\n畋\n', 1)[1].split('\n甸\n', 1)[0]
+        self.assertIn(r'\textit{den} ‘hunt or take game', hunt)
+        self.assertIn(r'\textit{denH} ‘level or even', hunt)
+        domain = body.split('\n甸\n', 1)[1]
+        self.assertIn(r'\textit{denH} ‘outlying land', domain)
+        self.assertIn(r'\textit{jiṅH} ‘a chariot, read as 乘', domain)
+        self.assertNotIn('\n乘\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
