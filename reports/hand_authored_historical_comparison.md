@@ -1323,3 +1323,15 @@ is partial because the departing body reading joins the retained
 level one. One local historical surface flags the addition and
 six differ only in display. The prior dispositions leave
 409 unadjudicated no-reading flags.
+
+### 33-19 寅: distinguish exact heads, cited cuts and graphic branches
+
+The book has 8,294 parsed occurrences across 1,002 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,829 exact, 148 partial, 13 different, and 487 without
+parsed same-series readings. 寅, 夤 and 演 match exactly; 螾
+is partial because the edition adds the level head and the
+departing citation to the inherited rising reading. Two local
+historical surfaces flag the addition and seven differ only
+in display. The prior dispositions leave 405 unadjudicated
+no-reading flags.

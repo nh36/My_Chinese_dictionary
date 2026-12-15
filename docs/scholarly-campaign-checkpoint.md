@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 1,005 are in the
-canonical document plan and 300 remain outside it.
-Of the inactive identifiers, 246 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 1,006 are in the
+canonical document plan and 299 remain outside it.
+Of the inactive identifiers, 245 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 491 same-series no-reading flags, 451 are in unclosed
+Of 487 same-series no-reading flags, 447 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 410 unclosed-series no-reading flags outside these
+That leaves 406 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 409 flags are in inactive
+the sell word 賣 `meaH`. The other 405 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1781,7 +1781,22 @@ graphs. The architectural sense remains historically open.
 Three frozen keys match exactly; 𡱂 retains its old reading
 and adds the departing body reading.
 
+**33-19 寅 — bounded review complete.** The thirteen graphs
+and twenty-two graph–reading pairs preserve the two readings
+of 寅, the exact old spellings 𡩟 and 𡓵, and the separate
+濥 branch under 夤. 螾 has a level cicada reading, a rising
+earthworm reading, and a departing cut cited under the
+rising head. 瞚 is placed graphically here as well as being
+noted as the lexical counterpart to 瞬 at 32-24. The early
+relationship of the branch name and the reverence use
+remains open. Three frozen keys match exactly; 螾 is partial
+because the reviewed reading set extends the inherited one.
+
 ## Deferred expansion beyond the reviewed series
+
+- **33-19 later alternate spellings:** Compare the remaining
+  Jiyun forms 㝙, 𡩪 and 𢁐 and the 螾𧍢 compound in the
+  separately placed 衍 series.
 
 - **33-12 later variants:** Review exact 𡱒 as an independent
   variant in its textual witnesses, and compare the later

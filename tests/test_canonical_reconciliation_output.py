@@ -987,6 +987,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{tenH} ‘bring up the rear', palace)
         self.assertIn('\n臀\n', palace)
 
+    def test_yin_earthen_branch_keeps_the_cicada_and_water_readings_with_their_exact_graphs(self):
+        body = self.entry('33-19').split(r'\par ', 1)[0]
+        worm = body.split('\n螾\n', 1)[1].split('\n演\n', 1)[0]
+        self.assertIn(r'\textit{yin} ‘a cold-season cicada', worm)
+        self.assertIn(r'\textit{yinX} ‘an earthworm', worm)
+        self.assertIn(r'\textit{yinH} ‘an additional cut cited', worm)
+        branch = body.split(r'\item {\Large{夤}}', 1)[1]
+        self.assertIn('\n濥\n', branch)
+        self.assertNotIn('\n𧍢\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
