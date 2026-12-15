@@ -1065,6 +1065,27 @@
         "phonetic_hint": "事"
       },
       "resolved_node_root": null
+    },
+    {
+      "character": "駛",
+      "transliteration_latex": "{\\large{\\textsuperscript{equ·}ry}},",
+      "render_latex": "駛\n{\\large{\\textsuperscript{equ·}ry}},\n\\textit{ṣiX};",
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "12165"
+        },
+        {
+          "source_row_number": "12169"
+        }
+      ],
+      "mc_resolution": {
+        "display_forms": [
+          "ṣiX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      }
     }
   ],
   "all_candidates": [
@@ -1665,6 +1686,61 @@
   },
   "canonical_reading_glosses": [
     {
+      "id": "04-52-史-ṣiX",
+      "status": "approved",
+      "target": {
+        "character": "史",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7174"
+        }
+      },
+      "reading": "ṣiX",
+      "english": "a recorder or scribe; also records and a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1293",
+        "url": "https://ytenx.org/kyonh/sieux/1293/"
+      },
+      "fanqie": "疎士切"
+    },
+    {
+      "id": "04-52-吏-liH",
+      "status": "approved",
+      "target": {
+        "character": "吏",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7175"
+        }
+      },
+      "reading": "liH",
+      "english": "an official who governs people",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2258",
+        "url": "https://ytenx.org/kyonh/sieux/2258/"
+      },
+      "fanqie": "力置切"
+    },
+    {
+      "id": "04-52-𣬔-ṣiH",
+      "status": "approved",
+      "target": {
+        "character": "𣬔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7176"
+        }
+      },
+      "reading": "ṣiH",
+      "english": "a kind of animal, in Karlgren's comparison",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 975, 971"
+      }
+    },
+    {
       "id": "04-52-使-ṣiX",
       "status": "approved",
       "target": {
@@ -1676,14 +1752,12 @@
       },
       "reading": "ṣiX",
       "english": "employ; command",
-      "source_gloss_chinese": "役也令也",
-      "fanqie": "踈士切",
       "source": {
         "work": "廣韻",
-        "witness": "韻典網 transcription",
-        "url": "https://ytenx.org/zim?dzih=%E4%BD%BF&dzyen=1&jtdt=1&jtgt=1&jtkb=1"
+        "location": "小韻 1293",
+        "url": "https://ytenx.org/kyonh/sieux/1293/"
       },
-      "editorial_note": "A reading-specific sense; the range of meanings is not exhausted by this gloss."
+      "fanqie": "疎士切"
     },
     {
       "id": "04-52-使-ṣiH",
@@ -1696,15 +1770,158 @@
         }
       },
       "reading": "ṣiH",
-      "english": "envoy",
-      "source_gloss_chinese": "將命者曰使",
-      "fanqie": "疏吏切",
+      "english": "envoy, in the classical comparison; the received head refers to the rising cut",
       "source": {
-        "work": "釋經音辨",
-        "witness": "森賀 transcription",
-        "url": "https://www.hmt.u-toyama.ac.jp/uploads/moriga53.pdf#page=25"
+        "work": "廣韻",
+        "location": "小韻 2262",
+        "url": "https://ytenx.org/kyonh/sieux/2262/"
       },
-      "editorial_note": "A reading-specific sense; the range of meanings is not exhausted by this gloss."
+      "fanqie": "疎吏切"
+    },
+    {
+      "id": "04-52-駛-ṣiX",
+      "status": "approved",
+      "target": {
+        "character": "駛",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "12165"
+        }
+      },
+      "reading": "ṣiX",
+      "english": "swift, with a reference to the departing cut",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1293",
+        "url": "https://ytenx.org/kyonh/sieux/1293/"
+      },
+      "fanqie": "疎士切"
+    },
+    {
+      "id": "04-52-駛-ṣiH",
+      "status": "approved",
+      "target": {
+        "character": "駛",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "12165"
+        }
+      },
+      "reading": "ṣiH",
+      "english": "swift",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2262",
+        "url": "https://ytenx.org/kyonh/sieux/2262/"
+      },
+      "fanqie": "疎吏切"
+    },
+    {
+      "id": "04-52-事-dẓiH",
+      "status": "approved",
+      "target": {
+        "character": "事",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7156"
+        }
+      },
+      "reading": "dẓiH",
+      "english": "serve or employ; also establish",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2267",
+        "url": "https://ytenx.org/kyonh/sieux/2267/"
+      },
+      "fanqie": "鉏吏切"
+    },
+    {
+      "id": "04-52-事-tṣiH",
+      "status": "approved",
+      "target": {
+        "character": "事",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7156"
+        }
+      },
+      "reading": "tṣiH",
+      "english": "thrust or insert a blade, also written 剚",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2257",
+        "url": "https://ytenx.org/kyonh/sieux/2257/"
+      },
+      "fanqie": "側吏切"
+    },
+    {
+      "id": "04-52-剚-tṣiH",
+      "status": "approved",
+      "target": {
+        "character": "剚",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7157"
+        }
+      },
+      "reading": "tṣiH",
+      "english": "thrust or insert a blade, as for preceding 事",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2257",
+        "url": "https://ytenx.org/kyonh/sieux/2257/"
+      },
+      "fanqie": "側吏切"
     }
-  ]
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "04-52-駛-ṣiH-add",
+      "status": "approved",
+      "target": {
+        "character": "駛",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "12165"
+        }
+      },
+      "add_display_forms": [
+        "ṣiH"
+      ],
+      "provenance": "Exact Guangyun 疎吏 witness."
+    },
+    {
+      "id": "04-52-事-tṣiH-add",
+      "status": "approved",
+      "target": {
+        "character": "事",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7156"
+        }
+      },
+      "add_display_forms": [
+        "tṣiH"
+      ],
+      "provenance": "Exact Guangyun 側吏 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Karlgren finds shared early forms for the recorder, official and service words; the exact received cuts still distinguish those words. Schuessler separates 使 command from envoy; the departing head is a cross-reference rather than an independent envoy definition. Restore printed 駛 with both swift cuts, not the animal gloss of 𣬔. Keep the voiced service head of 事 distinct from its exact 剚 comparison.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "04-52, p. 103"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 975, 971"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1293, 2257–2258, 2262, 2267"
+      }
+    ]
+  }
 }

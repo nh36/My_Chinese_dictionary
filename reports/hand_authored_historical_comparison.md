@@ -3070,6 +3070,14 @@ The frozen counts are 5,941 exact, 399 partial, 31 different and
 106 literal no-reading keys, all adjudicated. The original
 comparison is unchanged.
 
+### Chapter 4: 士, 史, 司 and 思
+
+Restoring 駛 brings the book to 9,665 parsed occurrences across
+1,248 series. Exact additions make 事, 諰 and 偲 partial.
+The frozen counts are 5,938 exact, 402 partial, 31 different and
+106 literal no-reading keys, all adjudicated. The original
+comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

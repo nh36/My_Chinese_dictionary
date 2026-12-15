@@ -867,6 +867,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', zi)
         self.assertNotIn(r'\textit{tsri}', zi)
 
+    def test_shi_and_si_group_preserves_reading_specific_references(self):
+        shi = self.entry('04-52')
+        for reading, gloss in (
+            ('ṣiX', 'swift, with a reference to the departing cut'),
+            ('ṣiH', 'swift'),
+            ('dẓiH', 'serve or employ; also establish'),
+            ('tṣiH', 'thrust or insert a blade, also written 剚'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', shi)
+        self.assertIn(r'\textit{ziH} ‘feed, as for preceding 飤’', self.entry('04-53'))
+        si = self.entry('04-54')
+        self.assertIn(r'\textit{ṣeay} ‘make a slip in speaking’', si)
+        self.assertIn(r'\textit{tshəy} ‘have many abilities or talents’', si)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

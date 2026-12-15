@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 575 bounded series
+It covers 1,305 historical series identifiers, with 579 bounded series
 reviews complete. Of the 1,305 identifiers, 1,252 are in the canonical
 document plan and 53 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3343,7 +3343,15 @@ standing-dead-tree cuts, retain both cuts of 輜,
 and normalize 緇 to Hill `tṣi`. The proposed
 graphic relationship between 甾 and 災 remains open.
 
-**Next review batches.** Continue with 04-51 onward. Clearing the frozen
+**士, 史, 司 and 思 reviewed.** Distinguish holding
+office from serving. Restore 駛 with both swift
+cuts, and separate the service and insertion cuts
+of 事. Keep both 伺 cuts; the feeding head 飼
+refers to preceding 飤. Keep the two 諰 and 偲 cuts
+and separate the beard and jaw comparisons from
+the exact thinking heads.
+
+**Next review batches.** Continue with 04-55 onward. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

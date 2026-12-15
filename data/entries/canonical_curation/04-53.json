@@ -1400,7 +1400,22 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "司"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ziH",
+          "english": "feed, as for preceding 飤",
+          "fanqie": "祥吏切",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2253",
+              "url": "https://ytenx.org/kyonh/sieux/2253/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2027,5 +2042,159 @@
     "base_root": "ly",
     "ordinal": 8,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "04-53-司-si",
+      "status": "approved",
+      "target": {
+        "character": "司",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7158"
+        }
+      },
+      "reading": "si",
+      "english": "superintend or be in charge; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 190",
+        "url": "https://ytenx.org/kyonh/sieux/190/"
+      },
+      "fanqie": "息兹切"
+    },
+    {
+      "id": "04-53-伺-si",
+      "status": "approved",
+      "target": {
+        "character": "伺",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7159"
+        }
+      },
+      "reading": "si",
+      "english": "watch or wait, with a reference to the departing cut",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 190",
+        "url": "https://ytenx.org/kyonh/sieux/190/"
+      },
+      "fanqie": "息兹切"
+    },
+    {
+      "id": "04-53-伺-siH",
+      "status": "approved",
+      "target": {
+        "character": "伺",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7159"
+        }
+      },
+      "reading": "siH",
+      "english": "watch or wait; also observe",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2255",
+        "url": "https://ytenx.org/kyonh/sieux/2255/"
+      },
+      "fanqie": "相吏切"
+    },
+    {
+      "id": "04-53-笥-siH",
+      "status": "approved",
+      "target": {
+        "character": "笥",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7161"
+        }
+      },
+      "reading": "siH",
+      "english": "a square bamboo basket or case",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2255",
+        "url": "https://ytenx.org/kyonh/sieux/2255/"
+      },
+      "fanqie": "相吏切"
+    },
+    {
+      "id": "04-53-祠-zi",
+      "status": "approved",
+      "target": {
+        "character": "祠",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7162"
+        }
+      },
+      "reading": "zi",
+      "english": "a sacrifice",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 197",
+        "url": "https://ytenx.org/kyonh/sieux/197/"
+      },
+      "fanqie": "似兹切"
+    },
+    {
+      "id": "04-53-詞-zi",
+      "status": "approved",
+      "target": {
+        "character": "詞",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7163"
+        }
+      },
+      "reading": "zi",
+      "english": "request, explain or tell; also words",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 197",
+        "url": "https://ytenx.org/kyonh/sieux/197/"
+      },
+      "fanqie": "似兹切"
+    },
+    {
+      "id": "04-53-嗣-ziH",
+      "status": "approved",
+      "target": {
+        "character": "嗣",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7164"
+        }
+      },
+      "reading": "ziH",
+      "english": "continue or succeed; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2253",
+        "url": "https://ytenx.org/kyonh/sieux/2253/"
+      },
+      "fanqie": "祥吏切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 伺 cuts are close in meaning but are separately headed. Distinguish the basket, sacrificial, verbal and successor heads. Schuessler compares 詞 with 辭 (\\gsclink{04-33}), but the received entries keep their glosses apart. The feeding gloss of 飼 follows 飤, printed separately in \\gsclink{05-19}, not 嗣.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "04-53, p. 103"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 972"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 190, 197, 2253, 2255"
+      }
+    ]
   }
 }
