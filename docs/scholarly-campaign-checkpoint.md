@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 736 bounded series
+It covers 1,305 historical series identifiers, with 739 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3760,7 +3760,15 @@ reference under 阱 distinct, as well as both mountain cuts of
 崢. The received bow spelling is 觪; graphic resemblance is
 not enough to merge the printed root with 辛.
 
-**Next review batches.** Continue at 09-25. Clearing the frozen
+**晴, 平 and 甹 reviewed.** Preserve the 生, 青 and 星
+branches; the printed second star reading does not supply a
+second exact star head. Distinguish the three 請 cuts and the
+departing 靚 cut from exact rising 靜. Keep the level and
+governing readings of 平 separate, and distinguish the received
+苹 identifications from floating 萍. The exact 娉 and 聘
+cuts are aspirated; the historical role of 甹 in 騁 remains open.
+
+**Next review batches.** Continue at 09-28. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

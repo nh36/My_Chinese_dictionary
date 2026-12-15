@@ -1245,6 +1245,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{tomX} ‘a surname’', surname)
         self.assertIn(r'\textit{dzieṅH} ‘a pitfall or trap’', pit)
 
+    def test_chapter_nine_distinguishes_three_exact_request_cuts(self):
+        request = self.entry('09-25').split('\n請', 1)[1].split('\n情', 1)[0]
+        self.assertIn(r'\textit{dzieṅ} ‘accept or receive’', request)
+        self.assertIn(r'\textit{tshieṅX} ‘request, ask or seek an audience’', request)
+        self.assertIn(r'\textit{dzieṅH} ‘invite;', request)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
