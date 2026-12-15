@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 648 bounded series
+It covers 1,305 historical series identifiers, with 652 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3506,7 +3506,13 @@ Keep the turtle and ability heads of 能 separate.
 Leave the meaning of the rising foreign word open,
 as the received entry does not explain it.
 
-**Next review batches.** Continue at 06-19. Clearing the frozen
+**曾, 朋, 冫 and 凭 reviewed.** Distinguish adding
+from surplus, restore the Buddhist transcription
+僧 and separate the three cuts each of 倗, 堋 and
+棚. Exact 冰 follows 冫, while 馮 and 凭 retain
+their separately sourced reading sets.
+
+**Next review batches.** Continue at 06-23. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

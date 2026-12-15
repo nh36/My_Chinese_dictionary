@@ -3288,6 +3288,18 @@ across 1,253 series**. The two added 能 cuts make
 **5,895 exact, 442 partial, 34 different and 106 literal
 no-reading**. The original comparison is unchanged.
 
+### Chapter 6: 曾, 朋, 冫 and 凭
+
+Added cuts for 增, 橧, 倗, 堋 and 馮 make
+`06-19.json[1]`, `[3]`, `06-20.json[1]`, `[4]` and
+`06-21.json[2]` partial. Three received 棚 cuts replace
+the archived `bong` comparison in `06-20.json[9]`,
+making it literally different. Restoring 僧 brings the
+book to **9,710 parsed occurrences across 1,253 series**.
+The frozen curated totals are **5,889 exact, 447 partial,
+35 different and 106 literal no-reading**. The original
+comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

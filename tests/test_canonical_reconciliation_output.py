@@ -1050,6 +1050,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{nəṅX} ‘a word attributed to a non-Chinese language', capacity)
         self.assertIn(r'\textit{nəyH} ‘skill or ability', capacity)
 
+    def test_beng_distinguishes_the_grave_target_and_movement_readings(self):
+        target = self.entry('06-20').split('\n堋', 1)[1].split('\n掤', 1)[0]
+        self.assertIn(r'\textit{pəṅH} ‘lower a coffin or close the grave', target)
+        self.assertIn(r'\textit{bəṅ} ‘a target or butt for archery’', target)
+        self.assertIn(r'\textit{phəṅ} ‘shake or vibrate’', target)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
