@@ -1690,6 +1690,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn(r'\textit{qwaen}', variant)
         self.assertIn('exact head for it is 彎', commentary)
 
+    def test_luan_keeps_order_and_disorder_on_their_attested_spellings(self):
+        body = self.entry('25-33').split(r'\par ', 1)[0]
+        head, rest = body.split('\n𤔐\n', 1)
+        older, rest = rest.split('\n亂\n', 1)
+        luan, rest = rest.split('\n乱\n', 1)
+        colloquial, troubled = rest.split('\n𢿢\n', 1)
+        self.assertIn(r'\textit{lwanH} ‘put in order or regulate', head)
+        self.assertIn('the old spelling of 𤔔', older)
+        self.assertIn(r'\textit{lwanH} ‘put in order; disorder', luan)
+        self.assertIn('a colloquial spelling cited under 亂', colloquial)
+        self.assertIn(r'\textit{lwanH} ‘be troubled or harassed', troubled)
+        self.assertNotIn('\n灓\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

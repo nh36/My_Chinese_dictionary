@@ -1963,3 +1963,12 @@ are 5,962 exact, 203 partial, 17 different, and 295 without
 parsed same-series readings. 丱 and 關 both match. Three local
 surfaces differ in readings and two in display only.
 Prior dispositions leave 213 unadjudicated no-reading flags.
+
+### 25-33 𤔔/亂: preserve the two senses of the ordering word
+
+The book has 8,887 parsed occurrences across 1,068 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,964 exact, 203 partial, 17 different, and 293 without
+parsed same-series readings. 𤔔 and 亂 both match. All six
+local differences are display-only.
+Prior dispositions leave 211 unadjudicated no-reading flags.
