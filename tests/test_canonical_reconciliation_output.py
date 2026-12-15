@@ -417,6 +417,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{maeH} ‘use hostile or abusive words’', cursing)
         self.assertIn(r'\textit{maeX} ‘curse or revile’', cursing)
 
+    def test_ge_restores_exact_cuts_without_losing_classical_comparisons(self):
+        section = self.entry('02-01')
+        for form, gloss in (
+            ('kak', 'a branch of a tree'), ('lak', 'in 䙔袼'),
+            ('hak', 'a badger-like animal, also written 貉'),
+            ('haek', 'a wooden crossbar attached to a carriage pole'),
+            ('luH', 'a ceremonial carriage'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}’', section)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

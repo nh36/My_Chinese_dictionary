@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 416 bounded series
+It covers 1,305 historical series identifiers, with 417 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3082,8 +3082,16 @@ accusation without imposing an early root. Separate the horse and
 military sacrifice; retain both exact cursing readings of 罵.
 All chapter-one series have now had their bounded review.
 
-**Next review batches.** Begin chapter two with 02-01 各, then
-continue through the other unclosed active and inactive identifiers. Clearing
+**各 reviewed.** Gloss the 37 displayed graphs and restore exact
+reading witnesses for 格, 袼 and 狢. Distinguish classical senses
+from the received rhyme-book cuts, and preserve the 客, 洛, 路
+and 輅 subdivisions. The early graphic relation remains open.
+
+**Next review batches.** Continue with 02-02–02-06 (𧮫, 𢧢,
+丮, 𡭴 and 郭), then 02-07 䀠/瞿. Review both printed groups
+K. 96 and K. 778, without treating the inherited level 懼 as
+the exact departing reading. Then continue through the other
+unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

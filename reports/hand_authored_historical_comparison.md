@@ -2780,3 +2780,13 @@ The original comparison now has 349 identical displays,
 All five changes are display-only, including the separate glosses
 for the two inherited 罵 readings. Frozen counts and no-reading
 dispositions are unchanged.
+
+### Chapter 2: 各
+
+The book still has 9,651 parsed occurrences across 1,246 series.
+All 37 displayed graphs have reading-specific glosses. The
+exact cuts of 格 at 古落, 袼 at 盧各 and 狢 at 下各 make
+those three frozen keys partial rather than exact; none drops
+an archived reading. Frozen counts are 6,093 exact, 249 partial,
+29 different and 106 literal no-reading keys, all adjudicated.
+The original comparison is unchanged.
