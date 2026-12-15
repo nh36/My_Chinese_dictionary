@@ -1742,6 +1742,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{qyiy} ‘the Yi River in Henan', river)
         self.assertNotIn('prefecture', river)
 
+    def test_private_nests_the_cogon_under_si_and_keeps_mou_distinct(self):
+        body = self.entry('26-34').split(r'\par ', 1)[0]
+        direct, branch = body.split(r'\begin{itemize}', 1)
+        head, stone = direct.split('\n㺨\n', 1)
+        self.assertIn(r'\textit{siy} ‘act in one', head)
+        self.assertIn(r'\textit{muwX} ‘a spelling of 某', head)
+        self.assertIn(r'\textit{siy} ‘a stone resembling jade', stone)
+        self.assertNotIn('muwX', stone + branch)
+        self.assertIn(r'\item {\Large{私}}', branch)
+        self.assertIn('\n𦮺\n', branch)
+        self.assertNotIn('\n鋖\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

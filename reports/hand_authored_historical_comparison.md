@@ -1999,3 +1999,12 @@ are 5,969 exact, 204 partial, 17 different, and 287 without
 parsed same-series readings. 伊 and 咿 both match. All three
 local differences are display-only.
 Prior dispositions leave 205 unadjudicated no-reading flags.
+
+### 26-34 厶/私: identify the 某 spelling and nest the cogon graph
+
+The book has 8,906 parsed occurrences across 1,072 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,970 exact, 205 partial, 17 different, and 285 without
+parsed same-series readings. 厶 expands and 私 matches.
+Two local surfaces differ in readings and two in display only.
+Prior dispositions leave 203 unadjudicated no-reading flags.
