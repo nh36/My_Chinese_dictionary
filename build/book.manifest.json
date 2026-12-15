@@ -4831,8 +4831,8 @@
     {
       "gsc_id": "10-18",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{10-18}\n\\paragraph{\\textoversetlarge{10-18}{\\huge{朱}}}\t{\\large{xx\\textoverset{x}{x}}},\n%zhu1\n\\textit{ciu};\t%tsyu\t0128a\n侏\t%zhu1\n\\textit{ciu};\t%tsyu\t0128d\n珠\t%zhu1\n\\textit{ciu};\t%tsyu\t0128e\n株\t%zhu1\n\\textit{ṭiu};\t%trju\t0128f\n蛛\t%zhu1\n\\textit{ṭiu};\t%trju\t0128g\n鼄\t%zhu1\n\\textit{ṭiu};\t%trju\t0128h\n誅\t%zhu1\n\\textit{ṭiu};\t%trju\t0128k\n跦\t%zhu1\n\\textit{ṭiu};\t%trju\t0128l\n邾\t%zhu1\n\\textit{ṭiu};\t%trju\t0128m\n姝\t%shu1\n\\textit{chiu};\t%tsyhu\t0128p\n袾\t%chu1\n\\textit{chiu},\t%tsyhu\t0128r\n%袾\t%zhu1\n\\textit{ciu};\t%tsyu\t0128r\n殊\t%shu1\n\\textit{jiu};\t%dzyu\t0128s\n銖\t%zhu1\n\\textit{jiu};\t%dzyu\t0128t\n咮\t%zhou4\n\\textit{ṭiuwH},\t%trjuwH\t0128u\n%咮\t%zhou4\n\\textit{tuwH}.\t%tuwH\t0128u",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{10-18}\n\\paragraph{\\textoversetlarge{10-18}{\\huge{朱}}}\t{\\large{xx\\textoverset{x}{x}}},\n%zhu1\n\\textit{ciu} ‘red; also a surname’;\t%tsyu\t0128a\n侏\t%zhu1\n\\textit{ciu} ‘a short person, in 侏儒’;\t%tsyu\t0128d\n珠\t%zhu1\n\\textit{ciu} ‘a pearl or jewel’;\t%tsyu\t0128e\n株\t%zhu1\n\\textit{ṭiu} ‘the root or stock of a tree’;\t%trju\t0128f\n蛛\t%zhu1\n\\textit{ṭiu} ‘a spider, as for preceding 鼄’;\t%trju\t0128g\n鼄\t%zhu1\n\\textit{ṭiu} ‘a web-making spider, also written 蜘蛛’;\t%trju\t0128h\n誅\t%zhu1\n\\textit{ṭiu} ‘call to account or punish’;\t%trju\t0128k\n跦\t%zhu1\n\\textit{ṭiu} ‘a manner of walking’;\t%trju\t0128l\n邾\t%zhu1\n\\textit{ṭiu} ‘the name of a state’;\t%trju\t0128m\n姝\t%shu1\n\\textit{chiu} ‘beautiful’;\t%tsyhu\t0128p\n袾\t%chu1\n\\textit{chiu} ‘a red garment’,\t%tsyhu\t0128r\n%袾\t%zhu1\n\\textit{ciu};\t%tsyu\t0128r\n\\textit{ṭiu} ‘a red garment’;\n殊\t%shu1\n\\textit{jiu} ‘different; also die’;\t%dzyu\t0128s\n銖\t%zhu1\n\\textit{jiu} ‘a unit of weight, one twenty-fourth of a 兩’;\t%dzyu\t0128t\n咮\t%zhou4\n\\textit{ṭiuwH} ‘a bird's beak’,\t%trjuwH\t0128u\n%咮\t%zhou4\n\\textit{tuwH} ‘a bird's beak, a spelling cited under 噣’;\t%tuwH\t0128u\n\\textit{ṭiuw} ‘a curved beak’;\n\\textit{ṭiuH} ‘the sound of a bird’;\n\\textit{ciu} ‘talkative, in 讋咮’.\n\n% Proposed additions from imported sources for 10-18\n\\par The received red head cites the Shuowen's red-hearted tree. The received root gloss is under 株, not a second exact 朱 cut. 袾 has two exact red-garment cuts; keep them apart from the beauty word 姝. The beak and bird-sound uses of 咮 have different cuts, and the exact level 章俱 entry instead concerns being talkative. Do not attach all four meanings to its inherited departing pair.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:10-18:1",
@@ -4846,15 +4846,33 @@
               "朱"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "10-18-朱-ciu",
+            "10-18-侏-ciu",
+            "10-18-珠-ciu",
+            "10-18-株-ṭiu",
+            "10-18-蛛-ṭiu",
+            "10-18-鼄-ṭiu",
+            "10-18-誅-ṭiu",
+            "10-18-跦-ṭiu",
+            "10-18-邾-ṭiu",
+            "10-18-姝-chiu",
+            "10-18-袾-chiu",
+            "10-18-袾-ciu",
+            "10-18-殊-jiu",
+            "10-18-銖-jiu",
+            "10-18-咮-ṭiuwH",
+            "10-18-咮-tuwH"
+          ]
         }
       ]
     },
     {
       "gsc_id": "10-19",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{10-19}\n\\paragraph{\\textoversetlarge{10-19}{\\huge{主}}}\t{\\large{xx\\textoverset{x}{x}}},\n%zhu3\nciuX;\t%tsyuX\t0129a\n罜\t%zhu3\nciuH;\t%tsyuH\t0129b\n注\t%zhu4\nṭiuH,\t%trjuH\t0129c\n%注\t%zhu4\nciuH;\t%tsyuH\t0129c\n註\t%zhu4\nṭiuH,\t%trjuH\t0129d\n%註\t%zhu4\nciuH;\t%tsyuH\t0129d\n拄\t%zhu3\nṭiuX\ttrjuX\t0129e\n鉒\t%zhu4\nṭiuH\ttrjuH\t0129f\n住\t%zhu4\nḍiuH\tdrjuH\t0129g\n柱\t%zhu4\nḍiuX\tdrjuX\t0129h\n黈\t%tou3\nthuwX\tthuwX\t0129i",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{10-19}\n\\paragraph{\\textoversetlarge{10-19}{\\huge{主}}}\t{\\large{xx\\textoverset{x}{x}}},\n%zhu3\n\\textit{ciuX} ‘take charge of; a ruler or master; also a surname’;\t%tsyuX\t0129a\n罜\t%zhu3\n\\textit{ciuH} ‘a small net’;\t%tsyuH\t0129b\n\\textit{duwk} ‘a fishing net, in 罜䍡’;\n注\t%zhu4\nṭiuH,\t%trjuH\t0129c\n%注\t%zhu4\n\\textit{ciuH} ‘pour or irrigate; also make a note’;\t%tsyuH\t0129c\n註\t%zhu4\n\\textit{ṭiuH} ‘explain or comment on’,\t%trjuH\t0129d\n%註\t%zhu4\n\\textit{ciuH} ‘in 註射, cited from the Picang’;\t%tsyuH\t0129d\n拄\t%zhu3\n\\textit{ṭiuX} ‘point from the side’\t%trjuX\t0129e\n鉒\t%zhu4\n\\textit{ṭiuH} ‘put in place; also things sent for the dead’\t%trjuH\t0129f\n住\t%zhu4\n\\textit{ḍiuH} ‘stop or stay; also a surname’;\t%drjuH\t0129g\n\\textit{ṭiuH} ‘stop one's hand’\n柱\t%zhu4\n\\textit{ḍiuX} ‘a pillar; also a surname’;\t%drjuX\t0129h\n\\textit{ṭiuX} ‘a plant called 柱夫, also 搖車’\n黈\t%tou3\n\\textit{thuwX} ‘the wadding at the front of a ceremonial cap’\t%thuwX\t0129i\n\n% Proposed additions from imported sources for 10-19\n\\par The received 主 gives charge or rulership and cites the Shuowen lamp explanation. The exact deer gloss is 麈, not 罜; the two 罜 cuts concern nets. The exact 注 gives pouring and notes, while its inherited retroflex reading belongs to the printed comparison. The two exact 註 cuts do not share one gloss. Keep the upright pillar apart from the plant name under the voiceless cut, and distinguish the two exact stopping uses of 住.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:10-19:1",
@@ -4868,7 +4886,19 @@
               "主"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "10-19-主-ciuX",
+            "10-19-罜-ciuH",
+            "10-19-注-ciuH",
+            "10-19-註-ṭiuH",
+            "10-19-註-ciuH",
+            "10-19-拄-ṭiuX",
+            "10-19-鉒-ṭiuH",
+            "10-19-住-ḍiuH",
+            "10-19-柱-ḍiuX",
+            "10-19-黈-thuwX"
+          ]
         }
       ]
     },
@@ -4876,19 +4906,19 @@
       "gsc_id": "10-20",
       "kind": "integrated_entry",
       "render_mode": "generated_missing_series",
-      "rendered_latex": "\\gsctarget{10-20}\n\\paragraph{\\textoversetlarge{10-20}{\\huge{馵}}}\n{\\large{tok}},\n\\textit{ciuH};\t%1232a"
+      "rendered_latex": "\\gsctarget{10-20}\n\\paragraph{\\textoversetlarge{10-20}{\\huge{馵}}}\n{\\large{tok}},\n\\textit{ciuH} ‘a horse with a white left hind foot’;\t%1232a\n\\par The received horse marking is on the left hind foot. The printed comparison with 之戍 words under 主 is not a reason to move the independent horse table or to infer a single derivation from the shared received cut."
     },
     {
       "gsc_id": "10-21",
       "kind": "integrated_entry",
       "render_mode": "generated_missing_series",
-      "rendered_latex": "\\gsctarget{10-21}\n\\paragraph{\\textoversetlarge{10-21}{\\huge{殳}}}\n{\\large{to₃}},\n\\textit{jiu};\t%0130a\n投\t%tou2 / tóu\n{\\large{\\textsuperscript{man·}to}},\n\\textit{duw};\t%0130c"
+      "rendered_latex": "\\gsctarget{10-21}\n\\paragraph{\\textoversetlarge{10-21}{\\huge{殳}}}\n{\\large{to₃}},\n\\textit{jiu} ‘a long blunt weapon; also a surname’;\t%0130a\n投\t%tou2 / tóu\n{\\large{\\textsuperscript{man·}to}},\n\\textit{duw} ‘throw or cast away; also entrust, join or a surname’;\t%0130c\n\\par The long weapon has a shaft but no blade in the received definition. The distinct throwing word also denotes entrusting or joining. The received 祋 entries concern the county name 祋祤; the departing entry compares 殳 without supplying another exact 殳 reading. The external throwing comparisons belong to 投."
     },
     {
       "gsc_id": "10-22",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{10-22}\n\\paragraph{\\textoversetlarge{10-22}{\\huge{壴}}}\t{\\large{xx\\textoverset{x}{x}}},\n%zhu3\nṭiuH;\t%trjuH\t0127a\n尌\t%shu4\njiuH;\t%dzyuH\t0127h\n樹\t%shu4\njiuH;\t%dzyuH\t0127j\n%樹\t%shu4\njiuX;\t%dzyuX\t0127j\n廚\t%chu2\nḍiu;\t%drju\t0127m\n躕\t%chu2\nḍiu.\t%drju\t0127n",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{10-22}\n\\paragraph{\\textoversetlarge{10-22}{\\huge{壴}}}\t{\\large{xx\\textoverset{x}{x}}},\n%zhu3\n\\textit{ṭiuH} ‘set out musical instruments’;\t%trjuH\t0127a\n尌\t%shu4\n\\textit{jiuH} ‘stand or set up’;\t%dzyuH\t0127h\n樹\t%shu4\n\\textit{jiuH} ‘trees in general; also stand or a surname’;\t%dzyuH\t0127j\n%樹\t%shu4\n\\textit{jiuX} ‘prop up or set up’;\t%dzyuX\t0127j\n廚\t%chu2\n\\textit{ḍiu} ‘a kitchen’;\t%drju\t0127m\n躕\t%chu2\n\\textit{ḍiu} ‘hesitate to advance, in 踟躕’.\t%drju\t0127n\n\n% Proposed additions from imported sources for 10-22\n\\par The exact 壴 gives the setting out of musical instruments. The standing gloss of 尌 and the two 樹 cuts are distinct: the rising entry denotes support or setting up, while the departing entry also names trees. The external planting comparison does not establish the early direction of derivation. Kitchen and hesitant walking have distinct heads.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:10-22:1",
@@ -4902,7 +4932,15 @@
               "壴"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "10-22-壴-ṭiuH",
+            "10-22-尌-jiuH",
+            "10-22-樹-jiuH",
+            "10-22-樹-jiuX",
+            "10-22-廚-ḍiu",
+            "10-22-躕-ḍiu"
+          ]
         }
       ]
     },

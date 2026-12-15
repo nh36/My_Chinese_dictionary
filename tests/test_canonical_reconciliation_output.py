@@ -1281,6 +1281,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ciuX} ‘a ladle for dipping water’', ladle)
         self.assertIn(r'\textit{tuwX} ‘a square wooden block at the top of a column’', ladle)
 
+    def test_chapter_ten_distinguishes_the_two_net_cuts(self):
+        nets = self.entry('10-19').split('\n罜', 1)[1].split('\n注', 1)[0]
+        self.assertIn(r'\textit{ciuH} ‘a small net’', nets)
+        self.assertIn(r'\textit{duwk} ‘a fishing net, in 罜䍡’', nets)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

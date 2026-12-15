@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 760 bounded series
+It covers 1,305 historical series identifiers, with 765 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3804,7 +3804,14 @@ asterism shares a cut with the fighting word, not its gloss.
 Separate checked hewing from departing contention, and the
 bean head from the printed vessel comparison.
 
-**Next review batches.** Continue at 10-18. Clearing the frozen
+**朱, 主, 馵, 殳 and 壴 reviewed.** Keep the exact
+root gloss under 株, and distinguish the beak, bird-sound
+and talkative cuts. The two 罜 cuts concern nets, not a deer.
+The horse is marked on the left hind foot. Distinguish the
+shaft from throwing, and setting out musical instruments
+from standing and supporting under 尌 and 樹.
+
+**Next review batches.** Continue at 10-23. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
