@@ -3219,6 +3219,16 @@ without treating the carriage-box comparison as another
 exact received head. The original, parsed and frozen
 curated totals are unchanged.
 
+### Chapter 5: 冒, 黑 and 牧
+
+The added 媢 and 瑁 cuts make `05-37.json[1]` and
+`05-37.json[2]` partial without removing the archived
+readings. Chapter 5 closes with **5,908 exact, 431
+partial, 32 different and 106 literal no-reading** frozen
+curated comparisons. The original and parsed totals
+are unchanged. The combined 冒 placement and 13-74
+cross-reference remain intact.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

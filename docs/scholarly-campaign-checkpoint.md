@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 627 bounded series
+It covers 1,305 historical series identifiers, with 630 bounded series
 reviews complete. Of the 1,305 identifiers, 1,254 are in the canonical
 document plan and 51 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3458,7 +3458,13 @@ is placed under 子結 and expressly cites 房六 as its
 original reading; the placement alone does not settle
 whether a separate 子結 pronunciation was in use.
 
-**Next review batches.** Continue at 05-37. Clearing the frozen
+**Chapter 5 complete.** Finish with 冒, 黑 and 牧.
+Keep the combined 冒 placement and 13-74 cross-reference;
+separate its checked and departing glosses, four 媢
+cuts and three 瑁 cuts. Preserve 墨 and the cord word
+纆 under 黑; 牧 has one exact received cut.
+
+**Next review batches.** Continue at 06-01. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

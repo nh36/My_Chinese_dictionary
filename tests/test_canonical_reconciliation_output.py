@@ -1006,6 +1006,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{biuwk} ‘a container for a bow or crossbow’', quiver)
         self.assertIn('子結 with 治 and an explicit 房六 reference', quiver)
 
+    def test_mao_distinguishes_insignia_from_both_turtle_readings(self):
+        jade = self.entry('05-37').split('\n瑁', 1)[1].split('\n帽', 1)[0]
+        self.assertIn(r'\textit{mawH} ‘a jade tablet held by the sovereign’', jade)
+        for form in ('mwəyH', 'məwk'):
+            self.assertIn(rf'\textit{{{form}}} ‘the hawksbill turtle', jade)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
