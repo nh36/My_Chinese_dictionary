@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 382 bounded series
+It covers 1,305 historical series identifiers, with 384 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2985,8 +2985,14 @@ its exact 常者 reading does not attach to 杜.
 Distinguish 同都 圖 and the same-cut 啚
 comparison from the usual 鄙 reading of 啚.
 
+**者 and 宁 reviewed.** Separate the cuts of 著,
+箸, 堵, 褚, 屠 and 諸. Retain both inherited
+images: 𦑥 refers to 翥, and 𣃈 at 張略 refers to
+the immediately preceding 鐯 tool. Keep both 宁 cuts
+apart from the storage word 貯.
+
 **Next review batches.** Continue in Schuessler order
-with 01-38 者 and 01-39 宁, then the
+with 01-40 樗 and 01-41 杵, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

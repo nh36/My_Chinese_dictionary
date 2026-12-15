@@ -2622,3 +2622,14 @@ head made its `jiaeX` attach to 杜. The newly flagged 杜
 reading-set difference reflects the corrected attribution,
 not an omission. Frozen counts and no-reading dispositions
 are unchanged.
+
+### Chapter 1: 者 and 宁
+
+The book has 9,637 parsed occurrences across 1,246 series.
+The original comparison now has 494 identical displays,
+318 display-only differences and 100 reading-set differences.
+The six new reading-set differences are 褚, 屠, 箸, 堵,
+著 and 諸. The two images remain in the original positions;
+the exact gloss for 𣃈 refers to 鐯, not 著. The two 宁
+forms retain their inherited readings. Frozen counts and
+no-reading dispositions are unchanged.

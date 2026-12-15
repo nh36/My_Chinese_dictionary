@@ -262,6 +262,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{thuH} ‘vomit’', spit)
         self.assertIn(r'\textit{thuX} ‘spit or expel from the mouth’', spit)
 
+    def test_zhe_keeps_the_two_rare_graph_witnesses_and_the_tool_gloss(self):
+        body = self.entry('01-38').split(r'\par ', 1)[0]
+        feather = body.split('U+26465.png', 1)[1].split('\n陼', 1)[0]
+        self.assertIn(r'\textit{cəH} ‘rise in flight or soar, a variant of 翥’', feather)
+        tool = body.split('U+230C8.png', 1)[1].split(r'\item {\Large{諸}}', 1)[0]
+        self.assertIn(r'\textit{ṭiak} ‘a mattock, also written 鐯’', tool)
+        self.assertNotIn('put on clothing', tool)
+
+    def test_ning_preserves_both_space_readings_apart_from_storage(self):
+        body = self.entry('01-39').split(r'\par ', 1)[0]
+        space = body.split('\n佇', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)\}', space), ['ḍiə', 'ḍiəX'])
+        storage = body.split('\n貯', 1)[1]
+        self.assertIn(r'\textit{ṭiəX} ‘accumulate or store’', storage)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
