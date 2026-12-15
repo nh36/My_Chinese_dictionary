@@ -954,6 +954,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         ):
             self.assertIn(rf'\textit{{{form}}} ‘{gloss}', entry)
 
+    def test_yi_arrow_keeps_the_bag_spelling_and_its_host(self):
+        bag = self.entry('05-16').split('\n袋', 1)[1].split(r'\begin{itemize}', 1)[0]
+        self.assertIn(r'\textit{dəyH} ‘a bag, as for preceding 帒’', bag)
+        self.assertNotIn(r'\textit{dojH}', bag)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

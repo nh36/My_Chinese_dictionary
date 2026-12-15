@@ -3149,6 +3149,15 @@ from exact to partial, giving **5,919 exact, 421 partial,
 31 different and 106 literal no-reading** curated comparisons.
 The original and parsed totals are unchanged.
 
+### Chapter 5: 弋
+
+The equivalent inherited spelling `dojH` is rendered
+as Hill `dəyH` for 袋. The literal comparator moves
+`05-16.json[16]` from exact to different, not to a missing
+reading. The totals are **5,918 exact, 421 partial, 32
+different and 106 literal no-reading** curated comparisons.
+The original and parsed totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
