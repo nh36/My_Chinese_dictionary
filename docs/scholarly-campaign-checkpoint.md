@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 122 bounded series
-reviews complete. Of the 1,305 identifiers, 1,024 are in the canonical
-document plan and 281 remain outside it.
-Of the inactive identifiers, 227 have a historical generated record and
+It covers 1,305 historical series identifiers, with 123 bounded series
+reviews complete. Of the 1,305 identifiers, 1,025 are in the canonical
+document plan and 280 remain outside it.
+Of the inactive identifiers, 226 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 424 same-series no-reading flags, 384 are in unclosed
+Of 421 same-series no-reading flags, 381 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 343 unclosed-series no-reading flags outside these
+That leaves 340 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 342 flags are in inactive
+the sell word 賣 `meaH`. The other 339 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1972,13 +1972,21 @@ the lower graphic pieces. 廛 and 躔 match their frozen sets;
 纏 adds the departing reading.
 
 **24-29 衍 — bounded review complete.** Seven graphs and
-12 graph–reading pairs separate both exact 衍 cuts from the
+11 graph–reading pairs separate both exact 衍 cuts from the
 narrower rhyme of 𢯼. The insect spellings 𧍢 and 𧊔 differ in
 the placement of 虫; the mistake word 愆 contains 衍, unlike 諐.
 Retain inherited 餰 `khien` separately from Jiyun 諸延, and
 give exact 𩜾 諸延 as well as Jiyun 居言. 饘 and 飦
 have different graphic bases. 衍 and 愆 match the frozen
 sets; 餰 adds a reading. The early onset relationship remains open.
+
+**24-38 扇 — bounded review complete.** Six graphs and eight
+graph–reading pairs distinguish the fanning verb from the door
+leaf or fan, retain both fire readings of 煽, and keep the fly,
+herb and bamboo graphs under departing 扇. The received list
+has six graphs despite its head's count of four. 傓 matches
+the frozen set; 扇 and 煽 each add a reading. The early
+function of 羽 remains open.
 
 ## Deferred expansion beyond the reviewed series
 

@@ -1525,3 +1525,13 @@ parsed same-series readings. 衍 and 愆 match exactly; 餰 adds
 its Jiyun cut. Seven local surfaces differ in readings and
 three in display only. Prior dispositions leave 342
 unadjudicated no-reading flags.
+
+### 24-38 扇: separate door leaf and fanning and keep the departing derivatives
+
+The book has 8,479 parsed occurrences across 1,021 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,872 exact, 171 partial, 13 different, and 421 without
+parsed same-series readings. 傓 matches; 扇 and 煽 add
+readings. Six local surfaces differ in readings and three
+in display only. Prior dispositions leave 339 unadjudicated
+no-reading flags.

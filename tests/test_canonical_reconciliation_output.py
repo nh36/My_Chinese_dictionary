@@ -1189,6 +1189,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kjon} ‘gruel’', rotated)
         self.assertNotIn(r'\textit{khien}', rotated)
 
+    def test_shan_preserves_both_cuts_and_the_rare_departing_graphs(self):
+        body = self.entry('24-38').split(r'\par ', 1)[0]
+        head, derivatives = body.split('\n傓\n', 1)
+        fire = derivatives.split('\n煽\n', 1)[1].split('\n𧎥\n', 1)[0]
+        self.assertIn(r'\textit{śien} ‘fan to cool’', head)
+        self.assertIn(r'\textit{śienH} ‘a door leaf or a fan', head)
+        self.assertIn(r'\textit{śien} ‘of a fire', fire)
+        self.assertIn(r'\textit{śienH} ‘look fiercely ablaze’', fire)
+        for graph in ('𧎥', '𦶋', '𥰢'):
+            self.assertIn(f'\n{graph}\n', derivatives)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
