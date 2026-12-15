@@ -1572,3 +1572,13 @@ parsed same-series readings. 棥 and 攀 match exactly; 樊 adds
 its textual harness reading. Three local surfaces differ in
 readings and four in display only. Prior dispositions leave
 327 unadjudicated no-reading flags.
+
+### 24-52 緐/繁: distinguish the silk ornament and three readings of 繁
+
+The book has 8,530 parsed occurrences across 1,026 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,884 exact, 174 partial, 13 different, and 406 without
+parsed same-series readings. 蘩 matches exactly; 緐 and 繁
+add readings. Four local surfaces differ in readings and
+three in display only. Prior dispositions leave 324 unadjudicated
+no-reading flags.

@@ -1239,6 +1239,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('薄官 head for the analogous harness word is 繁, not 樊', body)
         self.assertNotIn('\n䋣\n', body)
 
+    def test_fan_keeps_three_distinct_guangyun_readings_and_the_older_ornament(self):
+        body = self.entry('24-52').split(r'\par ', 1)[0]
+        ornament, abundance = body.split(r'\item {\Large{繁}}', 1)
+        abundance = abundance.split('\n蘩\n', 1)[0]
+        self.assertIn(r'\textit{biənH} ‘the inherited departing transcription', ornament)
+        self.assertIn('\n𦅳\n', ornament)
+        self.assertIn(r'\textit{biən} ‘dense, numerous or abundant’', abundance)
+        self.assertIn(r'\textit{ban} ‘a horse ornament or harness strap', abundance)
+        self.assertIn(r'\textit{ba} ‘a surname’', abundance)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
