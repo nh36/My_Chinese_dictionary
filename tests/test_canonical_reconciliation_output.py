@@ -1386,6 +1386,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{muwk} ‘a kind of duck’', duck)
         self.assertIn(r'\textit{miuH} ‘a kind of bird’', duck)
 
+    def test_chapter_fourteen_keeps_the_place_reading_and_glossless_checked_cut(self):
+        place = self.entry('14-01').split('\n浩\n', 1)[1].split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{kəp} ‘in 浩亹, a place name’', place)
+        cover = self.entry('14-23').split('\n覆', 1)[1].split(r'\par ', 1)[0]
+        self.assertIn('\n' + r'\textit{phik};' + '\n', cover)
+
+    def test_chapter_fifteen_distinguishes_surrender_and_the_two_wheat_cuts(self):
+        surrender = self.entry('15-02').split('\n洚', 1)[0]
+        self.assertIn(r'\textit{haewṅ} ‘submit or surrender’', surrender)
+        self.assertIn(r'\textit{kaewṅH} ‘go down, fall or return’', surrender)
+        wheat = self.entry('15-14').split('\n麷', 1)[1].split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{phiuwṅ} ‘boiled wheat’', wheat)
+        self.assertIn(r'\textit{phiuwṅH} ‘parched wheat’', wheat)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

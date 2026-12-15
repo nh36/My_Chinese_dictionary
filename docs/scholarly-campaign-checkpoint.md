@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 910 bounded series
-reviews complete and 395 remaining. Of the 1,305 identifiers, 1,276 are
-in the canonical document plan and 29 remain outside it.
+It covers 1,305 historical series identifiers, with 950 bounded series
+reviews complete and 355 remaining. Of the 1,305 identifiers, 1,277 are
+in the canonical document plan and 28 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-27 have none. The three originally flagged as cross-reference-only have
+26 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3878,11 +3878,20 @@ the exact 尤 of 牟 from the printed comparisons, and the calendrical
 stem 戊 from flourishing 茂. The early phonetic relationship of the
 several rhymes under 矛 remains open. Do not recount 13-14.
 
-**Next review batches.** Chapters 14–16 are rendered in order on the
-chapter 13 ancestry. Review their full proofs before publication.
-Chapter 17 has a draft covering all outstanding numbered positions;
-the chapter 18 evidence inventory is in progress. Clearing the
-frozen no-reading queue is not campaign completion.
+**Chapters 14–15 complete.** Restore the independent 告 table.
+Distinguish reporting to a superior from general announcing and the
+checked place-name reading of 浩 from vast water. The exact checked
+覆 at 匹北 has no gloss. Keep surrender apart from descent, the
+received 潀 cuts explicit beside canonical 潨, and the two 盅
+cuts separate from 沖. Distinguish farming and speech, and boiled
+from parched 麷. Leave the unresolved early graphic and phonological
+relations attached to their own series.
+
+**Next review batches.** Chapters 16 and 17 are rendered and audited
+in order; review their full proofs before publication. Chapter 18
+retains the original comparative 羅 grouping even though Schuessler
+prints 羈 at 18-03, and the restored 叉/杈 table is in draft.
+Clearing the frozen no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

@@ -116,7 +116,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{quk}},",
-      "render_latex": "粥\t%zhou1 / zhōu\n{\\large{quk}},\n\\textit{ciuwk};\t%1024a",
+      "render_latex": "粥\t%zhou1 / zhōu\n{\\large{quk}},\n\\textit{ciuwk};\t%1024a\n\\textit{yuwk};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -510,5 +510,99 @@
     "base_root": "quk",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "14-10-粥-ciuwk",
+      "status": "approved",
+      "target": {
+        "character": "粥",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7490"
+        }
+      },
+      "reading": "ciuwk",
+      "english": "gruel",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3213",
+        "url": "https://ytenx.org/kyonh/sieux/3213/"
+      },
+      "fanqie": "之六切"
+    },
+    {
+      "id": "14-10-粥-yuwk",
+      "status": "approved",
+      "target": {
+        "character": "粥",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7490"
+        }
+      },
+      "reading": "yuwk",
+      "english": "sell, as for preceding 鬻",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3209",
+        "url": "https://ytenx.org/kyonh/sieux/3209/"
+      },
+      "fanqie": "余六切"
+    },
+    {
+      "id": "14-10-鬻-yuwk",
+      "status": "approved",
+      "target": {
+        "character": "鬻",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7491"
+        }
+      },
+      "reading": "yuwk",
+      "english": "sell; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3209",
+        "url": "https://ytenx.org/kyonh/sieux/3209/"
+      },
+      "fanqie": "余六切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "14-10-粥-yuwk-add",
+      "status": "approved",
+      "target": {
+        "character": "粥",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7490"
+        }
+      },
+      "add_display_forms": [
+        "yuwk"
+      ],
+      "provenance": "Exact Guangyun 余六 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep the checked gruel head distinct from the checked sale word. At 余六 the received text both allows 粥 under 鬻 and heads it separately as 上同. The printed gruel spelling 鬻 and nurture comparison belong to different evidence layers; compare 育 (\\gsclink{14-11}) and 毓 (\\gsclink{14-12}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "14-10, p. 187"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1024"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3209, 3213"
+      }
+    ]
   }
 }

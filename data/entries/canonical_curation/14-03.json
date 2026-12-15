@@ -2074,25 +2074,23 @@
   },
   "canonical_reading_glosses": [
     {
-      "id": "14-03-覺-kaewH",
+      "id": "14-03-學-haewk",
       "status": "approved",
       "target": {
-        "character": "覺",
+        "character": "學",
         "source_anchor": {
           "source_field": "mand2mc_rows",
-          "source_row_number": "7565"
+          "source_row_number": "7563"
         }
       },
-      "reading": "kaewH",
-      "english": "awake from sleep",
-      "source_gloss_chinese": "睡覺又音角",
-      "fanqie": "古孝切",
+      "reading": "haewk",
+      "english": "learn or come to understand; also a surname",
       "source": {
         "work": "廣韻",
-        "witness": "澤存堂本, 韻典網 transcription",
-        "url": "https://ytenx.org/kyonh/dzih/18342/"
+        "location": "小韻 3282",
+        "url": "https://ytenx.org/kyonh/sieux/3282/"
       },
-      "editorial_note": "A selected reading-specific sense; the entering-tone gloss also includes awakening, so the two glosses do not imply a categorical semantic opposition."
+      "fanqie": "胡覺切"
     },
     {
       "id": "14-03-覺-kaewk",
@@ -2105,15 +2103,131 @@
         }
       },
       "reading": "kaewk",
-      "english": "understand; awaken",
-      "source_gloss_chinese": "曉也大也明也寤也知也古岳切又古孝切十八",
-      "fanqie": "古岳切",
+      "english": "perceive, understand or awaken",
       "source": {
         "work": "廣韻",
-        "witness": "澤存堂本, 韻典網 transcription",
-        "url": "https://ytenx.org/kyonh/dzih/20697/"
+        "location": "小韻 3266",
+        "url": "https://ytenx.org/kyonh/sieux/3266/"
       },
-      "editorial_note": "A selected reading-specific sense; the entering-tone gloss also includes awakening, so the two glosses do not imply a categorical semantic opposition."
+      "fanqie": "古岳切"
+    },
+    {
+      "id": "14-03-覺-kaewH",
+      "status": "approved",
+      "target": {
+        "character": "覺",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7565"
+        }
+      },
+      "reading": "kaewH",
+      "english": "in 睡覺, sleep",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2791",
+        "url": "https://ytenx.org/kyonh/sieux/2791/"
+      },
+      "fanqie": "古孝切"
+    },
+    {
+      "id": "14-03-嚳-khəwk",
+      "status": "approved",
+      "target": {
+        "character": "嚳",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7567"
+        }
+      },
+      "reading": "khəwk",
+      "english": "the emperor Ku; the Shuowen also gives an urgent announcement",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3232",
+        "url": "https://ytenx.org/kyonh/sieux/3232/"
+      },
+      "fanqie": "苦沃切"
+    },
+    {
+      "id": "14-03-鷽-qaewk",
+      "status": "approved",
+      "target": {
+        "character": "鷽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7568"
+        }
+      },
+      "reading": "qaewk",
+      "english": "a mountain magpie",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3278",
+        "url": "https://ytenx.org/kyonh/sieux/3278/"
+      },
+      "fanqie": "於角切"
+    },
+    {
+      "id": "14-03-鷽-ḫaewk",
+      "status": "approved",
+      "target": {
+        "character": "鷽",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7568"
+        }
+      },
+      "reading": "ḫaewk",
+      "english": "a red-billed, long-tailed mountain magpie",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3282",
+        "url": "https://ytenx.org/kyonh/sieux/3282/"
+      },
+      "fanqie": "胡覺切"
+    },
+    {
+      "id": "14-03-攪-kaewX",
+      "status": "approved",
+      "target": {
+        "character": "攪",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7570"
+        }
+      },
+      "reading": "kaewX",
+      "english": "stir or throw into disorder",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1704",
+        "url": "https://ytenx.org/kyonh/sieux/1704/"
+      },
+      "fanqie": "古巧切"
     }
-  ]
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received teaching head is written 斅 under 胡教; preserve the printed 斆 form without treating the two as distinct cuts. Distinguish learning, awareness and the sleep expression from stirring. Keep the two bird heads and the emperor name separate.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "14-03, p. 185–186"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1038"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1704, 2790–2791, 3232, 3266, 3278, 3282"
+      },
+      {
+        "work": "尚書",
+        "citation": "說命下"
+      }
+    ]
+  }
 }

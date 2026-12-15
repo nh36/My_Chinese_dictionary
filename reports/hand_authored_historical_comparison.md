@@ -3772,6 +3772,17 @@ and the inherited nested comparison list remain in place. The
 original comparison is now 183 matching, 524 display-only
 differences and 205 reading-set differences.
 
+### Chapters 14–15: 告 through 賵
+
+Restoring 告 brings the book to 9,813 parsed occurrences across
+1,274 parsed series. The hand-authored comparison is unchanged.
+Fourteen chapter 14 keys and six chapter 15 keys become partial
+and retain all archived forms. The frozen counts are 5,629 exact,
+706 partial, 36 different and 106 adjudicated literal no-reading
+keys. Keep the exact checked 浩 place-name reading apart from the
+general water gloss and record the exact glossless 覆 cut without
+borrowing a definition from the other heads.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

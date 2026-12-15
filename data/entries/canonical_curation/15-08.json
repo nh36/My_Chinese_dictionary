@@ -485,7 +485,7 @@
         "semantic_component": "舟"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{nav·}ruṅ₂}},",
-      "render_latex": "䑣\t%róng\n{\\large{\\textsuperscript{nav·}ruṅ₂}},\n\\textit{yuwng};\t%1008",
+      "render_latex": "䑣\t%róng\n{\\large{\\textsuperscript{nav·}ruṅ₂}},\n\\textit{yuwng};\t%1008\n\\textit{ṭhim};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -803,5 +803,99 @@
     "base_root": "ruṅ",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "15-08-肜-yuwṅ",
+      "status": "approved",
+      "target": {
+        "character": "肜",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7406"
+        }
+      },
+      "reading": "yuwṅ",
+      "english": "the name of a sacrifice",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 11",
+        "url": "https://ytenx.org/kyonh/sieux/11/"
+      },
+      "fanqie": "以戎切"
+    },
+    {
+      "id": "15-08-彤-duṅ",
+      "status": "approved",
+      "target": {
+        "character": "彤",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7408"
+        }
+      },
+      "reading": "duṅ",
+      "english": "red or coloured with cinnabar; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 36",
+        "url": "https://ytenx.org/kyonh/sieux/36/"
+      },
+      "fanqie": "徒冬切"
+    },
+    {
+      "id": "15-08-䑣-ṭhim",
+      "status": "approved",
+      "target": {
+        "character": "䑣",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "11609"
+        }
+      },
+      "reading": "ṭhim",
+      "english": "of a boat, travel",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1048",
+        "url": "https://ytenx.org/kyonh/sieux/1048/"
+      },
+      "fanqie": "丑林切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "15-08-䑣-ṭhim-add",
+      "status": "approved",
+      "target": {
+        "character": "䑣",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "11609"
+        }
+      },
+      "add_display_forms": [
+        "ṭhim"
+      ],
+      "provenance": "Exact Guangyun 丑林 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The same cut as 融 gives a separate sacrifice word under 肜; the separately headed 䑣 concerns boat travel. The red paint word has the voiced 冬 cut. The printed 彡 comparison does not supply another 以戎 head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "15-08, p. 191"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1008"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 11, 36, 1048"
+      }
+    ]
   }
 }

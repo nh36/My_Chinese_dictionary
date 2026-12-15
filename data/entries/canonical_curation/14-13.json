@@ -414,7 +414,7 @@
         "semantic_component": "竹"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{bamb˸}lik}},",
-      "render_latex": "篴\t%di2\n{\\large{\\textsuperscript{bamb˸}lik}},\n\\textit{dek};\t%1022d",
+      "render_latex": "篴\t%di2\n{\\large{\\textsuperscript{bamb˸}lik}},\n\\textit{dek};\t%1022d\n\\textit{ḍiuwk};",
       "wiktionary_semantic_validation": {
         "semantic_component": "竹",
         "phonetic_component": "逐",
@@ -571,7 +571,7 @@
         "semantic_component": "艸"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{herb˸}lik}},",
-      "render_latex": "蓫\t%zhu2\n{\\large{\\textsuperscript{herb˸}lik}},\n\\textit{ḍiuwk};\t%1022e\n\\textit{ṭhiuwk};",
+      "render_latex": "蓫\t%zhu2\n{\\large{\\textsuperscript{herb˸}lik}},\n\\textit{ḍiuwk};\t%1022e\n\\textit{ṭhiuwk};\n\\textit{hiuwk};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -876,5 +876,171 @@
     "base_root": "lik",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "14-13-逐-ḍiuwk",
+      "status": "approved",
+      "target": {
+        "character": "逐",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7466"
+        }
+      },
+      "reading": "ḍiuwk",
+      "english": "pursue, drive or follow",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3204",
+        "url": "https://ytenx.org/kyonh/sieux/3204/"
+      },
+      "fanqie": "直六切"
+    },
+    {
+      "id": "14-13-篴-ḍiuwk",
+      "status": "approved",
+      "target": {
+        "character": "篴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7467"
+        }
+      },
+      "reading": "ḍiuwk",
+      "english": "a kind of bamboo",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3204",
+        "url": "https://ytenx.org/kyonh/sieux/3204/"
+      },
+      "fanqie": "直六切"
+    },
+    {
+      "id": "14-13-篴-dek",
+      "status": "approved",
+      "target": {
+        "character": "篴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7467"
+        }
+      },
+      "reading": "dek",
+      "english": "a flute, as for preceding 笛",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3679",
+        "url": "https://ytenx.org/kyonh/sieux/3679/"
+      },
+      "fanqie": "徒歷切"
+    },
+    {
+      "id": "14-13-蓫-ḍiuwk",
+      "status": "approved",
+      "target": {
+        "character": "蓫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7468"
+        }
+      },
+      "reading": "ḍiuwk",
+      "english": "horsetail",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3204",
+        "url": "https://ytenx.org/kyonh/sieux/3204/"
+      },
+      "fanqie": "直六切"
+    },
+    {
+      "id": "14-13-蓫-ṭhiuwk",
+      "status": "approved",
+      "target": {
+        "character": "蓫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7468"
+        }
+      },
+      "reading": "ṭhiuwk",
+      "english": "a plant, as for preceding 荲",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3226",
+        "url": "https://ytenx.org/kyonh/sieux/3226/"
+      },
+      "fanqie": "丑六切"
+    },
+    {
+      "id": "14-13-蓫-hiuwk",
+      "status": "approved",
+      "target": {
+        "character": "蓫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7468"
+        }
+      },
+      "reading": "hiuwk",
+      "english": "a plant, as for preceding 荲",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3215",
+        "url": "https://ytenx.org/kyonh/sieux/3215/"
+      },
+      "fanqie": "許竹切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "14-13-篴-ḍiuwk-add",
+      "status": "approved",
+      "target": {
+        "character": "篴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7467"
+        }
+      },
+      "add_display_forms": [
+        "ḍiuwk"
+      ],
+      "provenance": "Exact Guangyun 直六 witness."
+    },
+    {
+      "id": "14-13-蓫-hiuwk-add",
+      "status": "approved",
+      "target": {
+        "character": "蓫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7468"
+        }
+      },
+      "add_display_forms": [
+        "hiuwk"
+      ],
+      "provenance": "Exact Guangyun 許竹 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The bamboo and flute glosses are independently headed under 篴; the latter refers to 笛 (\\gsclink{13-30}). The two plant-variant cuts of 蓫 refer to 荲, whereas the voiced cut gives horsetail. The received variation does not decide among Schuessler's proposed historical initials.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "14-13, p. 187"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1022"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3204, 3215, 3226, 3679"
+      }
+    ]
   }
 }

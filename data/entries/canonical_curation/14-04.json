@@ -626,7 +626,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}ʔuk}},",
-      "render_latex": "澳\t%ao4 / ào\n{\\large{\\textsuperscript{aq·}ʔuk}},\n\\textit{qawH};\t%1045b",
+      "render_latex": "澳\t%ao4 / ào\n{\\large{\\textsuperscript{aq·}ʔuk}},\n\\textit{qawH};\t%1045b\n\\textit{qiuwk};",
       "wiktionary_semantic_validation": {
         "semantic_component": "水",
         "phonetic_component": "奧",
@@ -862,7 +862,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{ʔuk}},",
-      "render_latex": "燠\t%yu4\n{\\large{ʔuk}},\n\\textit{qiuwk};\t%1045d",
+      "render_latex": "燠\t%yu4\n{\\large{ʔuk}},\n\\textit{qiuwk};\t%1045d\n\\textit{qawH};\n\\textit{qawX};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -1612,5 +1612,247 @@
     "base_root": "ʔuk",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "14-04-奧-qawH",
+      "status": "approved",
+      "target": {
+        "character": "奧",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7611"
+        }
+      },
+      "reading": "qawH",
+      "english": "deep or interior; also the southwest corner of a room",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2819",
+        "url": "https://ytenx.org/kyonh/sieux/2819/"
+      },
+      "fanqie": "烏到切"
+    },
+    {
+      "id": "14-04-澳-qawH",
+      "status": "approved",
+      "target": {
+        "character": "澳",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7613"
+        }
+      },
+      "reading": "qawH",
+      "english": "deep; also a river name",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2819",
+        "url": "https://ytenx.org/kyonh/sieux/2819/"
+      },
+      "fanqie": "烏到切"
+    },
+    {
+      "id": "14-04-澳-qiuwk",
+      "status": "approved",
+      "target": {
+        "character": "澳",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7613"
+        }
+      },
+      "reading": "qiuwk",
+      "english": "a bend or recess in the water",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3222",
+        "url": "https://ytenx.org/kyonh/sieux/3222/"
+      },
+      "fanqie": "於六切"
+    },
+    {
+      "id": "14-04-隩-qawH",
+      "status": "approved",
+      "target": {
+        "character": "隩",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7614"
+        }
+      },
+      "reading": "qawH",
+      "english": "a recess on a riverbank",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2819",
+        "url": "https://ytenx.org/kyonh/sieux/2819/"
+      },
+      "fanqie": "烏到切"
+    },
+    {
+      "id": "14-04-隩-qiuwk",
+      "status": "approved",
+      "target": {
+        "character": "隩",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7614"
+        }
+      },
+      "reading": "qiuwk",
+      "english": "a bend or recess in the water, as for preceding 澳",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3222",
+        "url": "https://ytenx.org/kyonh/sieux/3222/"
+      },
+      "fanqie": "於六切"
+    },
+    {
+      "id": "14-04-燠-qiuwk",
+      "status": "approved",
+      "target": {
+        "character": "燠",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7616"
+        }
+      },
+      "reading": "qiuwk",
+      "english": "hot",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3222",
+        "url": "https://ytenx.org/kyonh/sieux/3222/"
+      },
+      "fanqie": "於六切"
+    },
+    {
+      "id": "14-04-燠-qawH",
+      "status": "approved",
+      "target": {
+        "character": "燠",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7616"
+        }
+      },
+      "reading": "qawH",
+      "english": "in 燠釜, add water to a cauldron",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2819",
+        "url": "https://ytenx.org/kyonh/sieux/2819/"
+      },
+      "fanqie": "烏到切"
+    },
+    {
+      "id": "14-04-燠-qawX",
+      "status": "approved",
+      "target": {
+        "character": "燠",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7616"
+        }
+      },
+      "reading": "qawX",
+      "english": "very hot",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1728",
+        "url": "https://ytenx.org/kyonh/sieux/1728/"
+      },
+      "fanqie": "烏晧切"
+    },
+    {
+      "id": "14-04-薁-qiuwk",
+      "status": "approved",
+      "target": {
+        "character": "薁",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7617"
+        }
+      },
+      "reading": "qiuwk",
+      "english": "a plant, in 蘡薁",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3222",
+        "url": "https://ytenx.org/kyonh/sieux/3222/"
+      },
+      "fanqie": "於六切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "14-04-澳-qiuwk-add",
+      "status": "approved",
+      "target": {
+        "character": "澳",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7613"
+        }
+      },
+      "add_display_forms": [
+        "qiuwk"
+      ],
+      "provenance": "Exact Guangyun 於六 witness."
+    },
+    {
+      "id": "14-04-燠-qawH-add",
+      "status": "approved",
+      "target": {
+        "character": "燠",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7616"
+        }
+      },
+      "add_display_forms": [
+        "qawH"
+      ],
+      "provenance": "Exact Guangyun 烏到 witness."
+    },
+    {
+      "id": "14-04-燠-qawX-add",
+      "status": "approved",
+      "target": {
+        "character": "燠",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7616"
+        }
+      },
+      "add_display_forms": [
+        "qawX"
+      ],
+      "provenance": "Exact Guangyun 烏晧 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The room interior is separate from the two received water graphs. The printed checked 奧 comparison does not add an exact 奧 head. The three heat-graph cuts distinguish heat and the cauldron expression; 薁 keeps its plant gloss.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "14-04, p. 186"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1045"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1728, 2819, 3222"
+      },
+      {
+        "work": "爾雅",
+        "citation": "釋宮"
+      }
+    ]
   }
 }

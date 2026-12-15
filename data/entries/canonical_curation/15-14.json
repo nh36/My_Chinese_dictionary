@@ -432,7 +432,7 @@
         "semantic_component": "麥"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{麥·}p\\textoverset{b}{o}ṅ}},",
-      "render_latex": "麷\t%feng1\n{\\large{\\textsuperscript{麥·}p\\textoverset{b}{o}ṅ}},\n\\textit{phiuwṅ};\t%1014e",
+      "render_latex": "麷\t%feng1\n{\\large{\\textsuperscript{麥·}p\\textoverset{b}{o}ṅ}},\n\\textit{phiuwṅ};\t%1014e\n\\textit{phiuwṅH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "麥",
         "phonetic_component": "豐",
@@ -769,5 +769,99 @@
     "base_root": "p\\textoverset{b}{o}ṅ",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "15-14-豐-phiuwṅ",
+      "status": "approved",
+      "target": {
+        "character": "豐",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7424"
+        }
+      },
+      "reading": "phiuwṅ",
+      "english": "great, abundant or flourishing; also a ritual wine vessel or surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 18",
+        "url": "https://ytenx.org/kyonh/sieux/18/"
+      },
+      "fanqie": "敷空切"
+    },
+    {
+      "id": "15-14-麷-phiuwṅ",
+      "status": "approved",
+      "target": {
+        "character": "麷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7425"
+        }
+      },
+      "reading": "phiuwṅ",
+      "english": "boiled wheat",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 18",
+        "url": "https://ytenx.org/kyonh/sieux/18/"
+      },
+      "fanqie": "敷空切"
+    },
+    {
+      "id": "15-14-麷-phiuwṅH",
+      "status": "approved",
+      "target": {
+        "character": "麷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7425"
+        }
+      },
+      "reading": "phiuwṅH",
+      "english": "parched wheat",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2110",
+        "url": "https://ytenx.org/kyonh/sieux/2110/"
+      },
+      "fanqie": "撫鳳切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "15-14-麷-phiuwṅH-add",
+      "status": "approved",
+      "target": {
+        "character": "麷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7425"
+        }
+      },
+      "add_display_forms": [
+        "phiuwṅH"
+      ],
+      "provenance": "Exact Guangyun 撫鳳 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Abundance and the ritual vessel are received under 豐. The two 麷 entries instead distinguish boiled and parched wheat. The printed comparison with GSR 1197 is a proposed phonetic relation (\\gsclink{12-25}), not an identification of the heads.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "15-14, p. 192"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1014"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 18, 2110"
+      }
+    ]
   }
 }

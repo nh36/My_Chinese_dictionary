@@ -281,7 +281,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{luṅ₂}},",
-      "render_latex": "蟲\t%chong2 / chóng\n{\\large{luṅ₂}},\n\\textit{ḍiuwṅ};\t%1009a",
+      "render_latex": "蟲\t%chong2 / chóng\n{\\large{luṅ₂}},\n\\textit{ḍiuwṅ};\t%1009a\n\\textit{ḍiuwṅH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1473,5 +1473,141 @@
     "base_root": "luṅ",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "15-07-蟲-ḍiuwṅ",
+      "status": "approved",
+      "target": {
+        "character": "蟲",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7409"
+        }
+      },
+      "reading": "ḍiuwṅ",
+      "english": "an insect or other footed creature; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 4",
+        "url": "https://ytenx.org/kyonh/sieux/4/"
+      },
+      "fanqie": "直弓切"
+    },
+    {
+      "id": "15-07-蟲-ḍiuwṅH",
+      "status": "approved",
+      "target": {
+        "character": "蟲",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7409"
+        }
+      },
+      "reading": "ḍiuwṅH",
+      "english": "of insects, eat or damage things",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2103",
+        "url": "https://ytenx.org/kyonh/sieux/2103/"
+      },
+      "fanqie": "直眾切"
+    },
+    {
+      "id": "15-07-融-yuwṅ",
+      "status": "approved",
+      "target": {
+        "character": "融",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7411"
+        }
+      },
+      "reading": "yuwṅ",
+      "english": "harmonious or bright; also rising vapour or a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 11",
+        "url": "https://ytenx.org/kyonh/sieux/11/"
+      },
+      "fanqie": "以戎切"
+    },
+    {
+      "id": "15-07-赨-dəwṅ",
+      "status": "approved",
+      "target": {
+        "character": "赨",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7412"
+        }
+      },
+      "reading": "dəwṅ",
+      "english": "a red insect",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 36",
+        "url": "https://ytenx.org/kyonh/sieux/36/"
+      },
+      "fanqie": "徒冬切"
+    },
+    {
+      "id": "15-07-𢥞-dəwṅ",
+      "status": "approved",
+      "target": {
+        "character": "𢥞",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7413"
+        }
+      },
+      "reading": "dəwṅ",
+      "english": "be worried",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 36",
+        "url": "https://ytenx.org/kyonh/sieux/36/"
+      },
+      "fanqie": "徒冬切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "15-07-蟲-ḍiuwṅH-add",
+      "status": "approved",
+      "target": {
+        "character": "蟲",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7409"
+        }
+      },
+      "add_display_forms": [
+        "ḍiuwṅH"
+      ],
+      "provenance": "Exact Guangyun 直眾 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 蟲 cuts distinguish the creature and its eating. The simpler written 虫 is a comparison here; the received 許偉 head concerns scaled or shelled creatures. The red insect differs from the worry word that shares its cut. The heat comparison does not exhaust the received 融 meanings.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "15-07, p. 191"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1009"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 4, 11, 36, 1319, 2103"
+      },
+      {
+        "work": "爾雅",
+        "citation": "釋蟲"
+      }
+    ]
   }
 }
