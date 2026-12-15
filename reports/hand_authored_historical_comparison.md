@@ -2363,3 +2363,15 @@ head 豔; 銛 is partial because the frozen key covers only one
 of its three Guangyun cuts. The historical 夏/廈/厦 placements
 are already adjudicated. 44 flags across 36 series remain
 unadjudicated.
+
+### Chapter 37: seven bounded reviews including 立 and 位
+
+The book has 9,410 parsed occurrences across 1,216 series.
+The original comparison is unchanged. Frozen curation has 6,076
+exact, 236 partial, 25 different, and 140 no-reading keys.
+The frozen 沓 and 誻 forms match the normalized Mand2MC values.
+燁 and 爗 retain the attested cuts without treating all frozen
+transcriptions as distinct heads. The exact river reading of 濕
+differs from the frozen flap and dry comparisons. 涖 adds the
+independently headed drying-up cut. 35 flags across 30 series
+remain unadjudicated.

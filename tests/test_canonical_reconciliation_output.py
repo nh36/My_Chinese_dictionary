@@ -146,6 +146,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                          ['siem', 'themX', 'kwat'])
         self.assertRegex(metal, r'\\item \{\\Large\{懖\}\}[^\n]*\n[^\n]+\n[^\n]+\n𦗾\n')
 
+    def test_chapter_37_separates_wet_river_and_attendance_witnesses(self):
+        wet = self.entry('37-13').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{śip} ‘wet or moisten', wet)
+        self.assertIn(r'\textit{thəp} ‘a river in Pingyuan', wet)
+        self.assertNotIn(r'\textit{thəp}', self.entry('37-14').split(r'\par ', 1)[0])
+        stand = self.entry('37-15').split(r'\par ', 1)[0]
+        position = stand.split(r'\item {\Large{位}}', 1)[1]
+        self.assertIn(r'\textit{hwiyH} ‘position or rank', position)
+        water = position.split(r'\item {\Large{涖}}', 1)[1]
+        self.assertIn(r'\textit{leyH} ‘run dry or be exhausted’', water)
+        self.assertLess(water.index('\n蒞\t'), water.index(r'\end{itemize}'))
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
