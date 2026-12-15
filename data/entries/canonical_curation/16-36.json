@@ -42,187 +42,7 @@
   "candidate_source_tokens": [
     "1154"
   ],
-  "proposed_additions": [
-    {
-      "character": "髟",
-      "in_tex": false,
-      "mand2mc_count": 3,
-      "bs_gsr_count": 1,
-      "shengfu_character_count": 3,
-      "shengfu_component_count": 2,
-      "mand_bs_mc_disagreement": false,
-      "mc_resolution": {
-        "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
-        "display_forms": [
-          "pyiew",
-          "pyiw",
-          "ṣaem"
-        ],
-        "mand2mc_nwh_forms": [
-          "pyiew",
-          "pyiw",
-          "ṣaem"
-        ],
-        "mand2mc_bs_forms": [
-          "pjiew",
-          "pjiw",
-          "sraem"
-        ],
-        "bs_gsr_forms": [
-          "sraem"
-        ],
-        "bs_not_in_mand2mc": [],
-        "mand2mc_not_in_bs_gsr": [
-          "pjiew",
-          "pjiw"
-        ],
-        "needs_investigation": false
-      },
-      "mand2mc_rows": [
-        {
-          "source_row_number": "8447",
-          "character": "髟",
-          "pinyin": "biao1",
-          "mc_nwh": "pyiew",
-          "mc_bs": "pjiew",
-          "gsr": "1154a"
-        },
-        {
-          "source_row_number": "8448",
-          "character": "髟",
-          "pinyin": "biao1",
-          "mc_nwh": "pyiw",
-          "mc_bs": "pjiw",
-          "gsr": "1154a"
-        },
-        {
-          "source_row_number": "8449",
-          "character": "髟",
-          "pinyin": "shan1",
-          "mc_nwh": "ṣaem",
-          "mc_bs": "sraem",
-          "gsr": "1154a"
-        }
-      ],
-      "bs_gsr_rows": [
-        {
-          "source_page_number": "176",
-          "character": "髟",
-          "pinyin": "shān",
-          "mc_bs": "sraem",
-          "mc_analyzed": "(sr- + -aem A)",
-          "oc_bs": "*sˤram {*s[ˤ]ram}",
-          "gloss": "long hair",
-          "gsr": "1154a",
-          "unicode_utf16": "U+9ADF"
-        }
-      ],
-      "shengfu_character_rows": [
-        {
-          "source_row_number": "865",
-          "character": "髟",
-          "phonetic_component": "髟",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "甫遥",
-          "source": "广韵",
-          "oc_initial": "p",
-          "oc_rhyme": "ew",
-          "oc_syllable": "pew"
-        },
-        {
-          "source_row_number": "866",
-          "character": "髟",
-          "phonetic_component": "髟",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "甫烋",
-          "source": "广韵",
-          "oc_initial": "pʳ",
-          "oc_rhyme": "iw",
-          "oc_syllable": "pʳiw"
-        },
-        {
-          "source_row_number": "11613",
-          "character": "髟",
-          "phonetic_component": "三",
-          "component_level": "2",
-          "secondary_component": "彡2",
-          "fanqie": "所銜",
-          "source": "广韵",
-          "oc_initial": "sʳ",
-          "oc_rhyme": "o̠m",
-          "oc_syllable": "sʳo̠m"
-        }
-      ],
-      "shengfu_component_rows": [
-        {
-          "source_row_number": "865",
-          "character": "髟",
-          "phonetic_component": "髟",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "甫遥",
-          "source": "广韵",
-          "oc_initial": "p",
-          "oc_rhyme": "ew",
-          "oc_syllable": "pew"
-        },
-        {
-          "source_row_number": "866",
-          "character": "髟",
-          "phonetic_component": "髟",
-          "component_level": "1",
-          "secondary_component": null,
-          "fanqie": "甫烋",
-          "source": "广韵",
-          "oc_initial": "pʳ",
-          "oc_rhyme": "iw",
-          "oc_syllable": "pʳiw"
-        }
-      ],
-      "wiktionary_validation": {
-        "available": true,
-        "han_compound": null,
-        "han_compounds": []
-      },
-      "tex_occurrence_candidates": [],
-      "semantic_candidates_from_ids": [
-        {
-          "source": "ids_component_literal_fallback",
-          "character": "髟",
-          "ids": "⿰镸彡",
-          "phonetic_component": "髟",
-          "semantic_component": "镸",
-          "position": "prefix-dot",
-          "abbreviation": "镸",
-          "inventory_matches": []
-        }
-      ],
-      "semantic_assignment": {
-        "token": null,
-        "abbreviation": "镸",
-        "position": "prefix-dot",
-        "inventory_matches": [],
-        "source": "ids_component_literal_fallback",
-        "semantic_component": "镸"
-      },
-      "transliteration_latex": "{\\large{\\textsuperscript{镸·}sam₂}},",
-      "render_latex": "髟\t%biao1 / shan1 / shān\n{\\large{\\textsuperscript{镸·}sam₂}},\n\\textit{pyiew};\t%1154a\n\\textit{pyiw};\n\\textit{ṣaem};",
-      "wiktionary_semantic_validation": null,
-      "hierarchy_assignment": {
-        "status": "assigned-to-top-level",
-        "parent_character": "髟",
-        "parent_display_line": null,
-        "parent_rhs_snippet": null,
-        "parent_kind": "top_level",
-        "source": "shengfu_phonetic_component",
-        "phonetic_hint": "髟"
-      },
-      "resolved_node_root": null
-    }
-  ],
+  "proposed_additions": [],
   "all_candidates": [
     {
       "character": "髟",
@@ -383,18 +203,17 @@
     }
   ],
   "resolved_series_root": {
-    "root": "sam",
-    "source": "head_graph_oc_bs",
     "character": "髟",
-    "oc_bs": "*sˤram {*s[ˤ]ram}",
-    "confidence": "provisional-oc",
-    "support_count": 1,
-    "supporting_sources": [
-      "head_graph_oc_bs"
-    ],
-    "display_root": "sam₂",
-    "base_root": "sam",
-    "ordinal": 2,
-    "numbering_source": "document_order_occurrence"
+    "source": "Schuessler's explicit cross-reference, not a separate root"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Schuessler gives only a reference to 髟 at \\gsclink{13-71}. For its retroflex reading see \\gsclink{36-24}.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "16-36, p. 203"
+      }
+    ]
   }
 }

@@ -2,9 +2,9 @@
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
 It covers 1,305 historical series identifiers, with 208 bounded series
-reviews complete. Of the 1,305 identifiers, 1,108 are in the canonical
-document plan and 197 remain outside it.
-Of the inactive identifiers, 143 have a historical generated record and
+reviews complete. Of the 1,305 identifiers, 1,112 are in the canonical
+document plan and 193 remain outside it.
+Of the inactive identifiers, 139 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 253 same-series no-reading flags, 193 are in unclosed
+Of 250 same-series no-reading flags, 190 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -779,12 +779,14 @@ in the closed 25-35 review.
 All eight 25-13 奐 flags match the present 23-12 placement.
 This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
+The 16-36 髟 flag is an intentional source cross-reference:
+the two biao cuts print at 13-71 and the retroflex cut at 36-24.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 152 unclosed-series no-reading flags outside these
+That leaves 148 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 151 flags are in inactive
+the sell word 賣 `meaH`. The other 147 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1746,10 +1748,10 @@ not 晉. The function of the upper element in early 晉 remains
 open. Three frozen keys match exactly; 戩 retains its old
 reading and adds the exact Guangyun one.
 
-**32-35 卂 — bounded review complete.** The nine graphs and
-fifteen graph–reading pairs distinguish the flight and angling
-heads, both cuts of 迅, the three cuts each of 汛 and 阠, and
-蝨 with doubled 虫. 奞 has 隹 and 𢏤 has 夋; neither belongs
+**32-35 卂 — bounded review complete.** The eight graphs and
+fourteen graph–reading pairs distinguish the flight and angling
+heads, both cuts of 迅 and the three cuts each of 汛 and 阠.
+蝨 with doubled 虫 is linked at 29-35. 奞 has 隹 and 𢏤 has 夋; neither belongs
 here merely by sharing a cut with 迅. The angling word's
 relationship to the flight word remains open. 訊 and 䒖 match
 their frozen keys exactly; 卂 and 迅 retain their old readings
@@ -2128,12 +2130,13 @@ later readings of 𠻟. Distinguish 厀-bearing 𣛺 from 膝-bearing
 described by `⿱芖雨` is not assigned an unverified Unicode
 scalar. The three frozen sets match exactly.
 
-**29-39 畀 — bounded review complete.** Eleven graphs and
-fifteen graph–reading pairs. Separate exact 𢌿 and normalized
+**29-39 畀 — bounded review complete.** Ten graphs and
+fourteen graph–reading pairs. Separate exact 𢌿 and normalized
 畀; keep 痹 distinct from 痺. The second cut of 箅 is cited,
 and the 匹詣 witness writes 渒 with 淠 supplied as a variant.
 Keep both readings of 濞 under whole 鼻, separate from the
-compounds with 自. The graphic origin of 畀 and its older
+compounds with 自. The nose-cutting word 劓 is linked at
+30-08. The graphic origin of 畀 and its older
 phonological relationship to 鼻 remain open. The three
 frozen sets match.
 
@@ -2629,8 +2632,27 @@ head in the collated Guangyun. 繼 and 荔 already print at
 07-02 and 07-23. 隸 goes with whole 隶 at 30-11 and 沴
 with whole 㐱 at 33-15; these two placements do not close
 their destination series. The ten new literal 26-05 flags
-are resolved. Exact elsewhere matches for 蝨, 劓 and 髟
-remain pending rather than being duplicated.
+are resolved.
+
+**Remaining cross-series placements resolved.** Print 蝨 at
+29-35 at 所櫛, with the cited 𧈲 and a link from 卂, and
+劓 at 30-08 at 魚器, distinguishing 㓷 at 牛例 and linking
+from 鼻. Put the departing 於禁 飲 at 38-08; the rising
+於錦 reading and 㱃 remain under 38-03. Restore the printed
+彡 group at 36-24, including retroflex 髟, 衫, 杉 and 䀐.
+Retain the two biao cuts at 13-71 and the source reference
+at 16-36 without a duplicated reading body. These corrections
+do not certify full reviews of the newly activated series.
+
+**Next review batches.** Finish the revised 31–32/36 proof before
+publishing those closures; it adds exact wood, plough and boat
+compounds under 突 and distinguishes the vegetable and field
+graphs with 忝. Then review the prepared chapter 25–28 packets
+on the current book. Keep 26-30 自 open while evaluating the
+traditional nose analysis against the competing assignment to
+眔 for some received 自 forms. For 位, preserve the printed
+K. 520 placement at 37-15 but review the exact readings of
+莅 and 涖 there rather than duplicating them at 31-07.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

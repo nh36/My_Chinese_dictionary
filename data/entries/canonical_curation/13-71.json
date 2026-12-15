@@ -58,8 +58,7 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "pyiew",
-          "pyiw",
-          "ṣaem"
+          "pyiw"
         ],
         "mand2mc_nwh_forms": [
           "pyiew",
@@ -211,7 +210,7 @@
         "semantic_component": "镸"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{镸·}sam}},",
-      "render_latex": "髟\t%biao1 / shan1 / shān\n{\\large{\\textsuperscript{镸·}sam}},\n\\textit{pyiew};\t%1154a\n\\textit{pyiw};\n\\textit{ṣaem};",
+      "render_latex": "髟\t%biao1 / shan1 / shān\n{\\large{\\textsuperscript{镸·}sam}},\n\\textit{pyiew};\t%1154a\n\\textit{pyiw};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -222,7 +221,35 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "髟"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "pyiew",
+          "english": "long hair",
+          "fanqie": "甫遙切",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 671",
+              "url": "https://ytenx.org/kyonh/sieux/671/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "pyiw",
+          "english": "hair hanging down",
+          "fanqie": "甫烋切",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1036",
+              "url": "https://ytenx.org/kyonh/sieux/1036/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "彪",
@@ -803,5 +830,15 @@
     "base_root": "sam",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact biao cuts remain here. The exact retroflex reading of 髟 is grouped with 彡 at \\gsclink{36-24}; the reference at \\gsclink{16-36} adds no independent graph or cut.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "13-71, 16-36, 36-24"
+      }
+    ]
   }
 }

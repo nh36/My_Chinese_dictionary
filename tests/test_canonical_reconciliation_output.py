@@ -1998,6 +1998,34 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         fen = self.entry('33-34').split(r'\par ', 1)[0]
         self.assertRegex(fen, r'\\item \{\\Large\{彬\}\}[\s\S]+?\n霦\n[^\n]+\n\\textit\{pin\} ‘the shine of jade')
 
+    def test_hair_readings_are_split_between_biao_and_shan(self):
+        primary = self.entry('13-71').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{pyiew} ‘long hair’', primary)
+        self.assertIn(r'\textit{pyiw} ‘hair hanging down’', primary)
+        self.assertNotIn(r'\textit{ṣaem}', primary)
+        shan = self.entry('36-24').split(r'\par ', 1)[0]
+        self.assertIn(r'\huge{彡}', shan)
+        self.assertRegex(shan, r'\n髟\n[^\n]+\n\\textit\{ṣaem\} ‘a roof wing')
+        self.assertNotRegex(shan, r'\\textit\{pyi(?:ew|w)\}')
+        reference = self.entry('16-36')
+        self.assertIn(r'\gsclink{13-71}', reference)
+        self.assertIn(r'\gsclink{36-24}', reference)
+        self.assertNotIn(r'\textit{', reference)
+
+    def test_louse_nose_cutting_and_drinking_readings_keep_their_own_headings(self):
+        for series, head, reading, donor in [
+            ('29-35', '蝨', 'ṣit', '32-35'),
+            ('30-08', '劓', 'ṅiyH', '29-39'),
+        ]:
+            self.assertIn(f'\\huge{{{head}}}', self.entry(series))
+            self.assertIn(f'\\textit{{{reading}}}', self.entry(series))
+            self.assertNotIn(f'\n{head}\n', self.entry(donor))
+            self.assertIn(f'\\gsclink{{{series}}}', self.entry(donor))
+        causative = self.entry('38-08').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{qimH} ‘give to drink;', causative)
+        self.assertNotIn(r'\textit{qimX}', causative)
+        self.assertRegex(self.entry('38-03'), r'\n飲[^\n]*\n[^\n]+\n\\textit\{qimX\}')
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

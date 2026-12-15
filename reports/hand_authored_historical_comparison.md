@@ -2236,3 +2236,13 @@ The original comparison is unchanged. Frozen curation has 5,996
 exact, 208 partial, 20 different, and 253 no-reading keys. Eight
 formerly unmatched keys now match; 151 flags across 140 series
 remain unadjudicated.
+
+### Place 蝨, 劓, 髟 and 飲 by printed heading and reading
+
+The book has 9,041 parsed occurrences across 1,108 series.
+The original comparison is unchanged. Frozen curation has 5,997
+exact, 210 partial, 20 different, and 250 no-reading keys.
+蝨, 劓 and 飲 now match at their printed identifiers. The two
+髟 keys at 13-71 and 36-24 are partial by design: the cuts
+are allocated by reading. The 16-36 flag is a source cross-reference,
+not an omission. 147 flags across 136 series remain unadjudicated.
