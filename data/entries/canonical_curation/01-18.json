@@ -1,7 +1,6 @@
 {
-  "generated_at": "2026-06-30T07:39:39.910665+00:00",
   "id": "01-18",
-  "status": "machine-curated-pilot",
+  "status": "editorially-curated",
   "packet_kind": "existing_addendum",
   "schuessler": {
     "gsc_id": "01-18",
@@ -12,194 +11,640 @@
       "78",
       "85"
     ],
-    "has_explicit_k_range": false,
-    "source_remainder_raw": "Mand.            MC           LHan        OCM",
     "is_cross_reference_only": false,
-    "source_page_number": 74,
-    "source_line_number": 19,
-    "source_line_raw": "1-18   = K. 57, 78,85    Mand.            MC           LHan        OCM"
+    "source_page_number": 74
   },
-  "coverage": {
-    "gsc_id": "01-18",
-    "rhyme_section": "1",
-    "series_number": "18",
-    "schuessler_k_tokens": "57; 78; 85",
-    "schuessler_source_page": "74",
-    "schuessler_cross_reference_only": "no",
-    "in_tex": "yes",
-    "tex_character_count": "1",
-    "tex_characters_sample": "處",
-    "mand2mc_row_count": "14",
-    "mand2mc_character_count": "10",
-    "mand2mc_characters_sample": "虍; 虎; 琥; 虛; 墟; 歔; 噓; 虡; 𥲤; 處",
-    "bs_gsr_row_count": "7",
-    "bs_gsr_character_count": "5",
-    "bs_gsr_characters_sample": "虍; 虎; 虛; 墟; 處",
-    "combined_source_character_count": "10",
-    "combined_source_characters_sample": "虍; 虎; 琥; 虛; 墟; 歔; 噓; 虡; 𥲤; 處"
-  },
-  "tex_entry": {
-    "id": "01-18",
-    "section": "The dictionary itself",
-    "subsection": "-a",
-    "start_line": 1902,
-    "end_line": 1911,
-    "line_count": 10,
-    "head": {
-      "type": "character",
-      "raw": "\\huge{處}",
-      "heading_extra_raw": "",
-      "characters": [
-        "處"
-      ],
-      "image_refs": []
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-18-虍-hu",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:1",
+      "character": "虍",
+      "before": "\\textit{hu};\t%xu\t0057a",
+      "after": "\\textit{hu} ‘the markings of a tiger’;\t%xu\t0057a",
+      "readings": [
+        {
+          "reading": "hu",
+          "fanqie": "荒烏切",
+          "english_gloss": "the markings of a tiger",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 284",
+            "url": "https://ytenx.org/kyonh/sieux/284/"
+          }
+        }
+      ]
     },
-    "context_environments": [
-      {
-        "name": "multicols",
-        "arg": "2"
-      }
-    ],
-    "raw_block": "\\paragraph{\\textoversetlarge{01-18}{\\huge{處}}}\t\n%處\t%chu4\t\n\\textit{chiəH},\t%tsyhoH\t0085a\n%處\t%chu3\t\n\\textit{chiəX};\t%tsyhoX\t0085a\n\n\n\n\n\\begin{spacing}{0.7} ",
-    "raw_body": "%處\t%chu4\t\n\\textit{chiəH},\t%tsyhoH\t0085a\n%處\t%chu3\t\n\\textit{chiəX};\t%tsyhoX\t0085a\n\n\n\n\n\\begin{spacing}{0.7} ",
-    "paragraph_line_raw": "\\paragraph{\\textoversetlarge{01-18}{\\huge{處}}}\t",
-    "chinese_characters": [
-      "處"
-    ],
-    "commented_pinyin": [
-      "chu4",
-      "chu3"
-    ],
-    "mc_forms": [
-      "chiəH",
-      "chiəX"
-    ],
-    "gsr_markers": [
-      "0085a"
-    ],
-    "image_refs": [],
-    "itemize": {
-      "block_count": 0,
-      "max_depth": 0,
-      "events": []
+    {
+      "id": "01-18-虎-huX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:1",
+      "character": "虎",
+      "before": "\\textit{huX};\t%xuX\t0057b",
+      "after": "\\textit{huX} ‘a tiger; also a surname’;\t%xuX\t0057b",
+      "readings": [
+        {
+          "reading": "huX",
+          "fanqie": "呼古切",
+          "english_gloss": "a tiger; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1385",
+            "url": "https://ytenx.org/kyonh/sieux/1385/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-琥-huX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:1",
+      "character": "琥",
+      "before": "\\textit{huX};\t%xuX\t0057f",
+      "after": "\\textit{huX} ‘a tiger-shaped or tiger-patterned ceremonial jade or tally’;\t%xuX\t0057f",
+      "readings": [
+        {
+          "reading": "huX",
+          "fanqie": "呼古切",
+          "english_gloss": "a tiger-shaped or tiger-patterned ceremonial jade or tally",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1385",
+            "url": "https://ytenx.org/kyonh/sieux/1385/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-𧆨-lu",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "𧆨",
+      "before": "\\textit{lu};\t%lu\t0069a",
+      "after": "\\textit{lu} ‘a food vessel, a spelling of 𧇄’;\t%lu\t0069a",
+      "readings": [
+        {
+          "reading": "lu",
+          "fanqie": "落胡切",
+          "english_gloss": "a food vessel, a spelling of 𧇄",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 287",
+            "url": "https://ytenx.org/kyonh/sieux/287/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-虜-luX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "虜",
+      "before": "\\textit{luX};\t%luX\t0069e",
+      "after": "\\textit{luX} ‘capture or plunder; a captive’;\t%luX\t0069e",
+      "readings": [
+        {
+          "reading": "luX",
+          "fanqie": "郎古切",
+          "english_gloss": "capture or plunder; a captive",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1377",
+            "url": "https://ytenx.org/kyonh/sieux/1377/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-膚-piu",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "膚",
+      "before": "\\textit{piu};\t%pju\t0069g",
+      "after": "\\textit{piu} ‘skin; also fine or beautiful’;\t%pju\t0069g",
+      "readings": [
+        {
+          "reading": "piu",
+          "fanqie": "甫無切",
+          "english_gloss": "skin; also fine or beautiful",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 271",
+            "url": "https://ytenx.org/kyonh/sieux/271/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-慮-liəH",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "慮",
+      "before": "\\textit{liəH};\t%ljoH\t0069f",
+      "after": "\\textit{liəH} ‘think or consider; also a surname’;\t%ljoH\t0069f",
+      "readings": [
+        {
+          "reading": "liəH",
+          "fanqie": "良倨切",
+          "english_gloss": "think or consider; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2292",
+            "url": "https://ytenx.org/kyonh/sieux/2292/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-藘-liə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "藘",
+      "before": "\\textit{liə};\t%ljo\t0069u",
+      "after": "\\textit{liə} ‘madder, in 蕠藘’;\t%ljo\t0069u",
+      "readings": [
+        {
+          "reading": "liə",
+          "fanqie": "力居切",
+          "english_gloss": "madder, in 蕠藘",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 241",
+            "url": "https://ytenx.org/kyonh/sieux/241/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-鑢-liəH",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "鑢",
+      "before": "\\textit{liəH};\t%ljoH\t0069v",
+      "after": "\\textit{liəH} ‘a file or rasp’;\t%ljoH\t0069v",
+      "readings": [
+        {
+          "reading": "liəH",
+          "fanqie": "良倨切",
+          "english_gloss": "a file or rasp",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2292",
+            "url": "https://ytenx.org/kyonh/sieux/2292/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-攄-ṭhiə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "攄",
+      "before": "\\textit{ṭhiə};\t%trhjo\t0069x",
+      "after": "\\textit{ṭhiə} ‘spread out or extend’;\t%trhjo\t0069x",
+      "readings": [
+        {
+          "reading": "ṭhiə",
+          "fanqie": "丑居切",
+          "english_gloss": "spread out or extend",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 235",
+            "url": "https://ytenx.org/kyonh/sieux/235/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-盧-lu",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "盧",
+      "before": "\\textit{lu};\t%lu\t0069d",
+      "after": "\\textit{lu} ‘a food vessel; also a surname’;\t%lu\t0069d",
+      "readings": [
+        {
+          "reading": "lu",
+          "fanqie": "落胡切",
+          "english_gloss": "a food vessel; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 287",
+            "url": "https://ytenx.org/kyonh/sieux/287/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-壚-lu",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "壚",
+      "before": "\\textit{lu};\t%lu\t0069j",
+      "after": "\\textit{lu} ‘black, loose soil’;\t%lu\t0069j",
+      "readings": [
+        {
+          "reading": "lu",
+          "fanqie": "落胡切",
+          "english_gloss": "black, loose soil",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 287",
+            "url": "https://ytenx.org/kyonh/sieux/287/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-櫨-lu",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "櫨",
+      "before": "\\textit{lu};\t%lu\t0069k",
+      "after": "\\textit{lu} ‘a tree name; also a timber supporting a column’;\t%lu\t0069k",
+      "readings": [
+        {
+          "reading": "lu",
+          "fanqie": "落胡切",
+          "english_gloss": "a tree name; also a timber supporting a column",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 287",
+            "url": "https://ytenx.org/kyonh/sieux/287/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-爐-lu",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "爐",
+      "before": "\\textit{lu};\t%lu\t0069l",
+      "after": "\\textit{lu} ‘a hearth or brazier’;\t%lu\t0069l",
+      "readings": [
+        {
+          "reading": "lu",
+          "fanqie": "落胡切",
+          "english_gloss": "a hearth or brazier",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 287",
+            "url": "https://ytenx.org/kyonh/sieux/287/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-鑪-lu",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "鑪",
+      "before": "\\textit{lu};\t%lu\t0069m",
+      "after": "\\textit{lu} ‘a wine basin; also a furnace’;\t%lu\t0069m",
+      "readings": [
+        {
+          "reading": "lu",
+          "fanqie": "落胡切",
+          "english_gloss": "a wine basin; also a furnace",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 287",
+            "url": "https://ytenx.org/kyonh/sieux/287/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-籚-lu",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "籚",
+      "before": "\\textit{lu};\t%lu\t0069n",
+      "after": "\\textit{lu} ‘a kind of bamboo from Kuaiji’;\t%lu\t0069n",
+      "readings": [
+        {
+          "reading": "lu",
+          "fanqie": "落胡切",
+          "english_gloss": "a kind of bamboo from Kuaiji",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 287",
+            "url": "https://ytenx.org/kyonh/sieux/287/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-纑-lu",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "纑",
+      "before": "\\textit{lu};\t%lu\t0069o",
+      "after": "\\textit{lu} ‘thread for cloth’;\t%lu\t0069o",
+      "readings": [
+        {
+          "reading": "lu",
+          "fanqie": "落胡切",
+          "english_gloss": "thread for cloth",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 287",
+            "url": "https://ytenx.org/kyonh/sieux/287/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-顱-lu",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "顱",
+      "before": "\\textit{lu};\t%lu\t0069p",
+      "after": "\\textit{lu} ‘the skull’;\t%lu\t0069p",
+      "readings": [
+        {
+          "reading": "lu",
+          "fanqie": "落胡切",
+          "english_gloss": "the skull",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 287",
+            "url": "https://ytenx.org/kyonh/sieux/287/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-廬-liə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "廬",
+      "before": "\\textit{liə};\t%ljo\t0069q",
+      "after": "\\textit{liə} ‘lodge or put someone up; a shelter’;\t%ljo\t0069q",
+      "readings": [
+        {
+          "reading": "liə",
+          "fanqie": "力居切",
+          "english_gloss": "lodge or put someone up; a shelter",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 241",
+            "url": "https://ytenx.org/kyonh/sieux/241/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-臚-liə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "臚",
+      "before": "\\textit{liə};\t%ljo\t0069r",
+      "after": "\\textit{liə} ‘the skin at the front of the belly; also in 鴻臚’;\t%ljo\t0069r",
+      "readings": [
+        {
+          "reading": "liə",
+          "fanqie": "力居切",
+          "english_gloss": "the skin at the front of the belly; also in 鴻臚",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 241",
+            "url": "https://ytenx.org/kyonh/sieux/241/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-儢-liəX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:2",
+      "character": "儢",
+      "before": "\\textit{liəX}.\t%ljoX\t0069t",
+      "after": "\\textit{liəX} ‘sluggish or unwilling, in 儢拒’.\t%ljoX\t0069t",
+      "readings": [
+        {
+          "reading": "liəX",
+          "fanqie": "力舉切",
+          "english_gloss": "sluggish or unwilling, in 儢拒",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1325",
+            "url": "https://ytenx.org/kyonh/sieux/1325/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-虛-khiə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:3",
+      "character": "虛",
+      "before": "\\textit{khiə},\t%khjo\t0078a",
+      "after": "\\textit{khiə} ‘a large mound’,\t%khjo\t0078a",
+      "readings": [
+        {
+          "reading": "khiə",
+          "fanqie": "去魚切",
+          "english_gloss": "a large mound",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 246",
+            "url": "https://ytenx.org/kyonh/sieux/246/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-虛-hiə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:3",
+      "character": "虛",
+      "before": "\\textit{hiə};\t%xjo\t0078a",
+      "after": "\\textit{hiə} ‘empty; also a surname’;\t%xjo\t0078a",
+      "readings": [
+        {
+          "reading": "hiə",
+          "fanqie": "朽居切",
+          "english_gloss": "empty; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 237",
+            "url": "https://ytenx.org/kyonh/sieux/237/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-墟-khiə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:3",
+      "character": "墟",
+      "before": "\\textit{khiə};\t%khjo\t0078b",
+      "after": "\\textit{khiə} ‘a large mound, also written 虛’;\t%khjo\t0078b",
+      "readings": [
+        {
+          "reading": "khiə",
+          "fanqie": "去魚切",
+          "english_gloss": "a large mound, also written 虛",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 246",
+            "url": "https://ytenx.org/kyonh/sieux/246/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-歔-hiə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:3",
+      "character": "歔",
+      "before": "\\textit{hiə},\t%xjo\t0078c",
+      "after": "\\textit{hiə} ‘sigh or sob, in 歔欷; also exhale’,\t%xjo\t0078c",
+      "readings": [
+        {
+          "reading": "hiə",
+          "fanqie": "朽居切",
+          "english_gloss": "sigh or sob, in 歔欷; also exhale",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 237",
+            "url": "https://ytenx.org/kyonh/sieux/237/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-噓-hiə",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:3",
+      "character": "噓",
+      "before": "\\textit{hiə},\t%xjo\t0078d",
+      "after": "\\textit{hiə} ‘blow or breathe out’,\t%xjo\t0078d",
+      "readings": [
+        {
+          "reading": "hiə",
+          "fanqie": "朽居切",
+          "english_gloss": "blow or breathe out",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 237",
+            "url": "https://ytenx.org/kyonh/sieux/237/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-噓-hiəH",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:3",
+      "character": "噓",
+      "before": "\\textit{hiəH};\t%xjoH\t0078d",
+      "after": "\\textit{hiəH} ‘blow or breathe out, in 吹噓’;\t%xjoH\t0078d",
+      "readings": [
+        {
+          "reading": "hiəH",
+          "fanqie": "許御切",
+          "english_gloss": "blow or breathe out, in 吹噓",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2310",
+            "url": "https://ytenx.org/kyonh/sieux/2310/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-虡-giəX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:3",
+      "character": "虡",
+      "before": "\\textit{giəX};\t%gjoX\t0078e",
+      "after": "\\textit{giəX} ‘an upright of a bell or drum stand’;\t%gjoX\t0078e",
+      "readings": [
+        {
+          "reading": "giəX",
+          "fanqie": "其呂切",
+          "english_gloss": "an upright of a bell or drum stand",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1337",
+            "url": "https://ytenx.org/kyonh/sieux/1337/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-處-chiəH",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:4",
+      "character": "處",
+      "before": "\\textit{chiəH},\t%tsyhoH\t0085a",
+      "after": "\\textit{chiəH} ‘a place or location’,\t%tsyhoH\t0085a",
+      "readings": [
+        {
+          "reading": "chiəH",
+          "fanqie": "昌據切",
+          "english_gloss": "a place or location",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2313",
+            "url": "https://ytenx.org/kyonh/sieux/2313/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-18-處-chiəX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-18:4",
+      "character": "處",
+      "before": "\\textit{chiəX};\t%tsyhoX\t0085a",
+      "after": "\\textit{chiəX} ‘stay, dwell or settle; also a surname’;\t%tsyhoX\t0085a",
+      "readings": [
+        {
+          "reading": "chiəX",
+          "fanqie": "昌與切",
+          "english_gloss": "stay, dwell or settle; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1331",
+            "url": "https://ytenx.org/kyonh/sieux/1331/"
+          }
+        }
+      ]
     }
-  },
+  ],
   "entry_hierarchy": {
-    "top_level_head": "處",
     "nodes": []
   },
-  "candidate_source_strategy": "tex_gsr_prefixes",
-  "candidate_source_tokens": [
-    "85"
-  ],
-  "proposed_additions": [],
-  "all_candidates": [
-    {
-      "character": "處",
-      "in_tex": true,
-      "mand2mc_count": 2,
-      "bs_gsr_count": 2,
-      "shengfu_character_count": 2,
-      "shengfu_component_count": 0,
-      "mand_bs_mc_disagreement": false,
-      "mc_resolution": {
-        "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
-        "display_forms": [
-          "chiəH",
-          "chiəX"
-        ],
-        "mand2mc_nwh_forms": [
-          "chiəH",
-          "chiəX"
-        ],
-        "mand2mc_bs_forms": [
-          "tsyhoH",
-          "tsyhoX"
-        ],
-        "bs_gsr_forms": [
-          "tsyhoH",
-          "tsyhoX"
-        ],
-        "bs_not_in_mand2mc": [],
-        "mand2mc_not_in_bs_gsr": [],
-        "needs_investigation": false
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The four inherited blocks keep the tiger marking graph 虍, the 𧆨 with its 慮 and 盧 branches, 虛, and 處 distinct. The exact 虍 gloss defines the marks of a tiger; 虎 names the animal, and 琥 is a jade object with tiger ornament. The image heading writes exact 𧆨, placed in the vessel cluster under 落胡. The Guangyun's 上同 follows 𧇄; 盧 is separately headed in the same group. Do not make the black earth 壚, burning bed 爐, and vessel 鑪 the same word. In 虛, 去魚 denotes a mound and 朽居 denotes emptiness, with distinct onsets; 墟 is exact in the mound cut. The inherited departing reading of 歔 is recorded in Mand2MC, but the exact Guangyun 許御 head is 噓. The Jiyun comparison 休居 supports level 歔, so leave its departing attribution explicitly unverified. The 虡 under 其呂 refers to 𧇽 and cites popular 簴. That supports its use for the vertical stand of a bell or drum; do not transfer the readings of all 鐻 senses from \\gsclink{01-09}. The second image preserves 𥲤 as a written bamboo form, not an independent exact Guangyun head. In 處 the rising verb ‘stay’ and the departing place noun have independently headed cuts. Early graphic and consonant relationships across the four blocks remain open.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-18, p. 49"
       },
-      "mand2mc_rows": [
-        {
-          "source_row_number": "685",
-          "character": "處",
-          "pinyin": "chu4",
-          "mc_nwh": "chiəH",
-          "mc_bs": "tsyhoH",
-          "gsr": "0085a"
-        },
-        {
-          "source_row_number": "686",
-          "character": "處",
-          "pinyin": "chu3",
-          "mc_nwh": "chiəX",
-          "mc_bs": "tsyhoX",
-          "gsr": "0085a"
-        }
-      ],
-      "bs_gsr_rows": [
-        {
-          "source_page_number": "19",
-          "character": "處",
-          "pinyin": "chù",
-          "mc_bs": "tsyhoH",
-          "mc_analyzed": "(tsyh- + -jo C)",
-          "oc_bs": "*t.qʰaʔ-s",
-          "gloss": "place (n.)",
-          "gsr": "0085a",
-          "unicode_utf16": "U+8655"
-        },
-        {
-          "source_page_number": "19",
-          "character": "處",
-          "pinyin": "chǔ",
-          "mc_bs": "tsyhoX",
-          "mc_analyzed": "(tsyh- + -jo B)",
-          "oc_bs": "*t.qʰaʔ",
-          "gloss": "be at",
-          "gsr": "0085a",
-          "unicode_utf16": "U+8655"
-        }
-      ],
-      "shengfu_character_rows": [
-        {
-          "source_row_number": "5569",
-          "character": "處",
-          "phonetic_component": "虍",
-          "component_level": "2",
-          "secondary_component": "處",
-          "fanqie": "昌與",
-          "source": "广韵",
-          "oc_initial": "kʰlʲ",
-          "oc_rhyme": "aʔ",
-          "oc_syllable": "kʰlʲaʔ"
-        },
-        {
-          "source_row_number": "5587",
-          "character": "處",
-          "phonetic_component": "虍",
-          "component_level": "2",
-          "secondary_component": "處",
-          "fanqie": "昌據",
-          "source": "广韵",
-          "oc_initial": "kʰlʲ",
-          "oc_rhyme": "as",
-          "oc_syllable": "kʰlʲas"
-        }
-      ],
-      "shengfu_component_rows": []
-    }
-  ],
-  "notes": [
-    "Machine-promoted from a series packet; not yet hand-checked.",
-    "Use this file as the staging area for editorial decisions before any merge into main.tex."
-  ],
-  "series_root_candidates": [],
-  "resolved_series_root": null
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 57, 78, 85"
+      },
+      {
+        "work": "說文解字",
+        "citation": "虍部 虍、虎、虛、處；欠部 歔"
+      },
+      {
+        "work": "教育部異體字字典",
+        "location": "B01933 歔",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=61165&la=0"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0057a, b; 0069a–x; 0078a, b; 0085a"
+      }
+    ]
+  }
 }

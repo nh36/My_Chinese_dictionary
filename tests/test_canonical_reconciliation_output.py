@@ -214,6 +214,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kae} ‘a textile of the southern commandery', cloth)
         self.assertIn(r'\textit{kaeH} ‘a textile used as 賨 cloth’', cloth)
 
+    def test_tiger_group_keeps_glosses_across_the_four_source_blocks(self):
+        body = self.entry('01-18').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{hu} ‘the markings of a tiger’', body)
+        self.assertIn(r'\includegraphics[width=8mm]{U+271A8.png}', body)
+        self.assertIn(r'\textit{lu} ‘a food vessel, a spelling of 𧇄’', body)
+        self.assertIn(r'\textit{khiə} ‘a large mound’', body)
+        self.assertIn(r'\includegraphics[width=4.5mm]{U+25CA4.png}', body)
+        self.assertIn(r'\textit{chiəH} ‘a place or location’', body)
+
     def test_hu_separates_the_roar_from_the_call_and_water_derivatives(self):
         body = self.entry('01-17').split(r'\par ', 1)[0]
         lips = body.split(r'\item {\Large{虖}}', 1)[1].split('\n嘑', 1)[0]

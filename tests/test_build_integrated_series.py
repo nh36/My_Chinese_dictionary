@@ -49,9 +49,15 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         book = (ROOT / "build/book.tex").read_text(encoding="utf-8")
         for ident in ("01-18", "01-22", "01-26", "01-34"):
             record = json.loads((ROOT / f"data/entries/integrated_series/{ident}.json").read_text(encoding="utf-8"))
+            packet = ROOT / f"data/entries/canonical_curation/{ident}.json"
+            decisions = json.loads(packet.read_text(encoding="utf-8")).get(
+                'inherited_reading_decisions', []) if packet.exists() else []
             self.assertTrue(any(c["kind"] == "multiple_current_source_blocks" for c in record["conflicts"]))
             for block in record["additional_hand_entries"]:
-                self.assertIn(build_book.sanitize_hand_entry(block["raw_block"]), book)
+                raw = build_book.sanitize_hand_entry(block["raw_block"])
+                approved = [d for d in decisions if d['status'] == 'approved'
+                            and d['source_block_id'] == block['source_block_id']]
+                self.assertIn(build_book.render_curated_series.revise_inherited_readings(raw, approved), book)
         self.assertIn(r"\includegraphics[width=8mm]{U+271A8.png}", book)
         self.assertIn("鴉\t%ya1\n{\\large{qr\\textoverset{a}{a}{\\textsuperscript{·av}}}},\n\\textit{・ae}", book)
 
@@ -63,7 +69,7 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             r['source_block_id']: len(r['inherited_reading_decision_ids'])
             for r in result['records'] if r['disposition'] == 'raw_block_rendered_with_reading_decisions'
         }
-        self.assertEqual(revised, {
+        previously_revised = {
             'main.tex:01-01:1': 16,
             'main.tex:01-43:1': 10,
             'main.tex:01-57:1': 34,
@@ -75,9 +81,10 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             'main.tex:18-15:1': 5,
             'main.tex:19-01:1': 3,
             'main.tex:19-22:1': 2,
-        })
+        }
+        self.assertEqual({k: revised[k] for k in previously_revised}, previously_revised)
         self.assertEqual(
-            sum(r['disposition'] == 'raw_block_rendered' for r in result['records']), 115
+            sum(r['disposition'] == 'raw_block_rendered' for r in result['records']), 126 - len(revised)
         )
 
     def test_inherited_reading_decisions_render_with_their_graphs(self) -> None:
@@ -99,6 +106,39 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
         for block in ('㐁\nreading', '㐀\nreading extra', '㐀\nreading\n㐀\nreading'):
             with self.subTest(block=block), self.assertRaisesRegex(ValueError, 'changed or ambiguous anchor'):
                 revise(block, [decision])
+
+    def test_additional_hand_block_gets_its_own_approved_reading(self) -> None:
+        ident = '01-18'
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            plan = directory / 'plan.json'
+            plan.write_text(json.dumps({'records': [ident], 'curated_records': [ident]}), encoding='utf-8')
+            packet_path = directory / f'{ident}.json'
+            packet = json.loads((ROOT / f'data/entries/canonical_curation/{ident}.json').read_text(encoding='utf-8'))
+            decision = {'id': 'test-tiger', 'status': 'approved', 'source_block_id': 'main.tex:01-18:1',
+                        'before': '\\textit{huX};\t%xuX\t0057b',
+                        'after': '\\textit{huX} ‘a tiger’;\t%xuX\t0057b'}
+            packet['inherited_reading_decisions'] = [decision]
+            packet_path.write_text(json.dumps(packet), encoding='utf-8')
+            output = directory / 'book.tex'
+            command = [sys.executable, str(ROOT / 'scripts/build_book.py'),
+                       '--document-plan', str(plan), '--curation-dir', str(directory),
+                       '--introduction-output', str(directory / 'introduction.tex'),
+                       '--output-tex', str(output), '--report-out', str(directory / 'report.md'),
+                       '--no-compile']
+            subprocess.run(command, cwd=ROOT, check=True, capture_output=True, text=True)
+            manifest = json.loads(output.with_suffix('.manifest.json').read_text(encoding='utf-8'))
+            entries = manifest['entries']
+            revised = [e for e in entries if decision['after'] in e['rendered_latex']]
+            self.assertEqual(len(revised), 1)
+            self.assertEqual(revised[0]['kind'], 'additional_hand_source_block')
+            self.assertEqual(revised[0]['source_blocks'][0]['inherited_reading_decision_ids'], [decision['id']])
+            self.assertTrue(any('\\textit{huX};\t%xuX\t0057f' in e['rendered_latex'] for e in entries))
+            decision['source_block_id'] = 'main.tex:01-18:5'
+            packet_path.write_text(json.dumps(packet), encoding='utf-8')
+            rejected = subprocess.run(command, cwd=ROOT, capture_output=True, text=True)
+            self.assertNotEqual(rejected.returncode, 0)
+            self.assertIn('changed source block', rejected.stderr)
 
     def test_source_preservation_audits_current_main_tex(self) -> None:
         import audit_source_preservation

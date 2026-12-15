@@ -2507,3 +2507,12 @@ readings. The three deliberate reading-set expansions are 襾
 (exact `qaeH` and 集韻 `haeH`), 賈 (exact surname `kaeX`),
 and 虖 (exact `hu` and `hiu`, distinct from `ḫu`).
 Frozen curation is unchanged.
+
+### 01-18 虍
+
+The book still has 9,585 parsed occurrences across 1,246
+series. The original comparison now has 655 identical
+displays, 187 display-only differences and 70 reading-set
+differences. The 27 newly differing inherited occurrences
+gain glosses with unchanged reading sets across all four
+source blocks. Frozen curation is unchanged.

@@ -224,9 +224,16 @@ def apply_approved_curation(records: list[dict[str, Any]], curation_dir: Path) -
         decisions = [d for d in entry.get('inherited_reading_decisions', []) if d.get('status') == 'approved']
         if decisions:
             source = (record.get('preferred_hand_entry') or {}).get('source_block_id')
-            if not source or any(d['source_block_id'] != source for d in decisions):
+            additional = {block['source_block_id'] for block in record.get('additional_hand_entries', [])}
+            if any(not d['source_block_id'] or
+                   (d['source_block_id'] not in additional and d['source_block_id'] != source)
+                   for d in decisions):
                 raise ValueError(f'Inherited reading decision has a changed source block: {path}')
-            effective['inherited_reading_decisions'] = decisions
+            effective['inherited_reading_decisions'] = [d for d in decisions if d['source_block_id'] == source]
+            record['additional_hand_reading_decisions'] = defaultdict(list)
+            for decision in decisions:
+                if decision['source_block_id'] in additional:
+                    record['additional_hand_reading_decisions'][decision['source_block_id']].append(decision)
         for decision in entry.get('canonical_scoped_decisions', []):
             if decision.get('status') != 'approved':
                 continue
@@ -533,13 +540,17 @@ def render_book_document(
                 raw_block = block.get("raw_block")
                 if not isinstance(raw_block, str) or not raw_block.strip():
                     raise ValueError(f"Missing raw source for {block.get('source_block_id')}")
-                body.append(render_curated_series.wrap_entry_guardrail(sanitize_hand_entry(raw_block)))
+                rendered_block = sanitize_hand_entry(raw_block)
+                decisions = record.get("additional_hand_reading_decisions", {}).get(block.get("source_block_id"), [])
+                if decisions:
+                    rendered_block = render_curated_series.revise_inherited_readings(rendered_block, decisions)
+                body.append(render_curated_series.wrap_entry_guardrail(rendered_block))
                 body.append("")
                 if rendered_manifest is not None:
                     rendered_manifest.append({"gsc_id": record["id"], "kind": "additional_hand_source_block",
                                               "source_block_id": block.get("source_block_id"),
                                               "head": block.get("head"), "source_line": block.get("start_line"),
-                                              "rendered_latex": sanitize_hand_entry(raw_block)})
+                                              "rendered_latex": rendered_block})
             body.append(render_curated_series.wrap_entry_guardrail(rendered_entry))
             if rendered_manifest is not None:
                 rendered_manifest.append({"gsc_id": record["id"], "kind": "integrated_entry",
@@ -770,6 +781,7 @@ def main() -> int:
         for decision in (record.get('curated_entry') or {}).get('inherited_reading_decisions', []):
             if decision.get('status') == 'approved':
                 inherited_decisions[decision['source_block_id']].append(decision)
+        inherited_decisions.update(record.get('additional_hand_reading_decisions', {}))
     unresolved_sources = attach_source_provenance(rendered_manifest, source_blocks, inherited_decisions)
     output_tex_path.with_suffix('.manifest.json').write_text(
         json.dumps({"description": "Entries emitted by the canonical renderer; LaTeX retains detailed content.",
