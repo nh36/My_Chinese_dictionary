@@ -1909,3 +1909,12 @@ are 5,951 exact, 202 partial, 17 different, and 307 without
 parsed same-series readings. 然 and 燃 both match. Both local
 differences are display-only.
 Prior dispositions leave 225 unadjudicated no-reading flags.
+
+### 24-37 㞋/赧: separate the soft-hide, blushing, and flute readings
+
+The book has 8,857 parsed occurrences across 1,062 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,952 exact, 203 partial, 17 different, and 305 without
+parsed same-series readings. 㞋 expands and 赧 matches.
+One local surface differs in readings and two in display only.
+Prior dispositions leave 223 unadjudicated no-reading flags.

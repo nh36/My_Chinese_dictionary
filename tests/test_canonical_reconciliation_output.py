@@ -1620,6 +1620,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṇaen} ‘a voiced response', voice)
         self.assertIn(r'\textit{ñien} ‘a spoken response', voice)
 
+    def test_nan_keeps_the_rounded_head_and_separates_the_flute_reading(self):
+        body = self.entry('24-37')
+        head = body.split('\n𡰫\n', 1)[0]
+        variant, blush = body.split('\n𧹞\n', 1)[1].split(r'\item {\Large{赧}}', 1)
+        self.assertIn(r'\textit{ṇienX} ‘soft or weak', head)
+        self.assertIn(r'\textit{ñiwenX} ‘weak', head)
+        self.assertIn(r"\textit{ṇienX} ‘of a flute's sound", variant)
+        self.assertNotIn(r'\textit{ṇienX}', blush.split(r'\end{itemize}', 1)[0])
+        self.assertIn(r'\textit{ṇaenX} ‘warm and damp', blush)
+        self.assertIn(r'\textit{naenH} ‘slightly red', blush)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
