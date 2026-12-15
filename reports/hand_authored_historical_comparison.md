@@ -2195,3 +2195,15 @@ flags at the wrong series identifiers. Both `yiu` and `yiuH`
 already print under 10-23 俞; neither is an omission from 印 or 藺.
 The corrected printed inventories close both dispositions and leave
 167 unadjudicated flags across 152 series.
+
+### K. 1257: separate the printed headings and place 騭 under 陟
+
+The book still has 8,992 parsed occurrences, now across 1,095
+series. The original comparison is unchanged. The frozen curation
+keys are 5,996 exact, 206 partial, 20 different, and 255 without
+parsed same-series readings. Four inactive-heading flags retire.
+Seven new literal flags at 29-33 record moves, not omissions:
+溢/鎰 to 29-20, 欥 to 29-22, 觱 to 29-43, 戌/怴 to 31-22,
+and 騭 to 05-14. The old 夷質 reading of 欥 remains; adding
+the exact 餘律 reading expands the frozen set to a partial match.
+There are 163 unadjudicated flags across 148 series.

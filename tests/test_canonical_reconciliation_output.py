@@ -1955,6 +1955,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('覦', seal + rush)
         self.assertIn('\n覦\t', self.entry('10-23'))
 
+    def test_k1257_preserves_readings_at_their_separate_headings(self):
+        xi = self.entry('29-33').split(r'\par ', 1)[0]
+        self.assertIn('\n蟋\n', xi)
+        for graph in '溢鎰欥騭觱戌怴':
+            self.assertNotIn(f'\n{graph}\n', xi)
+        yu, yue = self.entry('29-22'), self.entry('29-20')
+        self.assertIn(r'\textit{yit} ‘a particle', yu)
+        self.assertIn(r'\textit{yiwit} ‘a particle', yu)
+        self.assertIn(r'\textit{yit} ‘a unit of weight', yue)
+        self.assertIn(r'\textit{cit} ‘a male horse', self.entry('05-14'))
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
