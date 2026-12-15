@@ -1867,6 +1867,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kwaeyH} ‘a kind of bamboo', bamboo)
         self.assertIn('annotated with 邁', commentary)
 
+    def test_yu_keeps_the_herb_gloss_and_nests_full_yu_compounds(self):
+        body, commentary = self.entry('31-08').split(r'\par ', 1)
+        heads, subseries = body.split(r'\begin{itemize}', 1)
+        self.assertIn(r'\textit{qiut} ‘an aromatic herb’', heads)
+        self.assertIn('\n欝\n', heads)
+        self.assertNotIn('\n灪\n', heads)
+        self.assertIn(r'\item {\Large{鬱}}', subseries)
+        self.assertIn(r'\textit{qiut} ‘of water, vast or surging', subseries)
+        self.assertIn(r'\textit{qiut} ‘smoke or smoky vapour’', subseries)
+        self.assertIn('relative chronology', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
