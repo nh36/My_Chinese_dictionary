@@ -708,6 +708,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         ):
             self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', vessel)
 
+    def test_jiu_distinguishes_road_and_fungus_and_keeps_both_cheekbone_cuts(self):
+        nine = self.entry('04-12')
+        for reading, gloss in (
+            ('gwiy', 'the cheekbone or facial bones'),
+            ('giuw', 'the bone of the cheek'),
+            ('gwiy', 'a thoroughfare, also written 逵; also in 鍾馗'),
+            ('giuw', 'an edible fungus, in 中馗'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', nine)
+        face = self.entry('04-09')
+        self.assertIn(r'\textit{kwiyX} ‘a small head, with a reference to the level cut’', face)
+        self.assertIn(r'\textit{khwiyX} ‘an honest or attractive mien, in textual comparisons’', face)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

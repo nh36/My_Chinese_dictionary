@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 533 bounded series
+It covers 1,305 historical series identifiers, with 537 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3248,8 +3248,14 @@ the two 萁 heads, and the taboo and particle uses of
 The early 𣪘 vessel comparison is not one of the two
 exact received heads, or a gloss for 匓 or 廄.
 
-**Next review batches.** Continue with 04-09–04-12
-(頯, 逵, 怪 and 九), then the other
+**頯, 逵, 怪 and 九 reviewed.** Distinguish small head
+from mien and face washing, both cheekbone cuts, the
+thoroughfare and fungus readings of 馗, and the two
+exact 艽 heads. Keep the 又 comparison for 怪 tentative
+and refer 厹 to the adjacent 叴, not 仇.
+
+**Next review batches.** Continue with 04-13–04-16
+(久, 丘, 求 and 臼), then the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

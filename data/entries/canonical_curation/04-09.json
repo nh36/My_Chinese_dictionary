@@ -472,5 +472,116 @@
     "base_root": "kuy",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "04-09-頯-gwiy",
+      "status": "approved",
+      "target": {
+        "character": "頯",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7270"
+        }
+      },
+      "reading": "gwiy",
+      "english": "a small head",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 169",
+        "url": "https://ytenx.org/kyonh/sieux/169/"
+      },
+      "fanqie": "渠追切"
+    },
+    {
+      "id": "04-09-頯-kwiyX",
+      "status": "approved",
+      "target": {
+        "character": "頯",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7270"
+        }
+      },
+      "reading": "kwiyX",
+      "english": "a small head, with a reference to the level cut",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1259",
+        "url": "https://ytenx.org/kyonh/sieux/1259/"
+      },
+      "fanqie": "居洧切"
+    },
+    {
+      "id": "04-09-頯-khwiyX",
+      "status": "approved",
+      "target": {
+        "character": "頯",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7270"
+        }
+      },
+      "reading": "khwiyX",
+      "english": "an honest or attractive mien, in textual comparisons",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 988"
+      }
+    },
+    {
+      "id": "04-09-頮-hwəyH",
+      "status": "approved",
+      "target": {
+        "character": "頮",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7272"
+        }
+      },
+      "reading": "hwəyH",
+      "english": "wash the face, as for preceding 靧",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2513",
+        "url": "https://ytenx.org/kyonh/sieux/2513/"
+      },
+      "fanqie": "荒內切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "04-09-頯-kwiyX-add",
+      "status": "approved",
+      "target": {
+        "character": "頯",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7270"
+        }
+      },
+      "add_display_forms": [
+        "kwiyX"
+      ],
+      "provenance": "Exact Guangyun 居洧 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 頯 cuts share the small-head gloss. Keep the cheekbone and mien comparisons in Karlgren and Schuessler distinct from the received heads and from 頄 (\\gsclink{04-12}). The transmitted 頮 refers to washing the face under the preceding 靧; it is not another meaning of the small-head word.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "04-09, p. 94"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 988"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 169, 1259, 2513"
+      }
+    ]
   }
 }
