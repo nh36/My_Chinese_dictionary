@@ -1510,6 +1510,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('七役 is transmitted', section)
         self.assertIn('correction 火役', section)
 
+    def test_chapter_twenty_two_keeps_water_flow_and_the_river_name_separate(self):
+        flow, river = self.entry('22-04').split('\n汨', 1)
+        self.assertIn(r'\textit{ḫwit} ‘water flowing', flow)
+        self.assertIn(r'\textit{kwət} ‘immerse or sink', flow)
+        self.assertIn(r'\textit{mek} ‘a river name', river)
+        self.assertNotIn(r'\textit{kwət}', river)
+
+    def test_chapter_twenty_two_restores_both_spellings_of_the_weak_head(self):
+        primary, alternate = self.entry('22-15').split('\n𢚃\n', 1)
+        self.assertIn(r'\huge{劣}', primary)
+        self.assertIn(r'\textit{liwet} ‘weak, inferior', primary)
+        self.assertIn(r'\textit{liwet} ‘weak or inferior, as for preceding 劣’', alternate)
+        self.assertIn(r'\gsclink{22-14}', alternate)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

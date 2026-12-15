@@ -257,7 +257,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫiwət",
+          "english": "say; also used as a particle",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3358, 王伐切",
+              "url": "https://ytenx.org/kyonh/sieux/3358/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "𢪏",
@@ -338,7 +352,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "曰"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwət",
+          "english": "pull or move something so it turns",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3390, 戶骨切",
+              "url": "https://ytenx.org/kyonh/sieux/3390/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "汩",
@@ -583,7 +611,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "曰"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwit",
+          "english": "water flowing, as for preceding 𡿯",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3309, 于筆切",
+              "url": "https://ytenx.org/kyonh/sieux/3309/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kwət",
+          "english": "immerse or sink, in 汨沒",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3374, 古忽切",
+              "url": "https://ytenx.org/kyonh/sieux/3374/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "汨",
@@ -769,7 +823,21 @@
         }
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "mek",
+          "english": "a river name associated with Qu Yuan",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3685, 莫狄切",
+              "url": "https://ytenx.org/kyonh/sieux/3685/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1173,5 +1241,28 @@
     "base_root": "quat",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Distinguish the close 汩 and 汨 forms. The exact 于筆 head repeats the flowing-water definition; the river-name head at 莫狄 is written 汨. The 古忽 汨沒 spelling varies with 汩; retain the inherited 古忽 reading under 汩 without duplicating it under the river name. The Jiyun preserves the separate 胡骨 and 古忽 witnesses. Compare the printed water-flowing branch at \\gsclink{29-11}.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "22-04, p. 240"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 304"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3309, 3358, 3374, 3390, 3685"
+      },
+      {
+        "work": "集韻",
+        "citation": "入聲十一沒 胡骨切, p. 684; 古忽切, p. 685",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=61599&la=0"
+      }
+    ]
   }
 }

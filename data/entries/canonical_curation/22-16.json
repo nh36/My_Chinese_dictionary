@@ -312,7 +312,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "絕"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dziwet",
+          "english": "cut off or sever",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3503, 情雪切",
+              "url": "https://ytenx.org/kyonh/sieux/3503/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "蕝",
@@ -415,7 +429,33 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "絕"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsiweyH",
+          "english": "bundled grass used to mark ceremonial positions",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2418, 子芮切",
+              "url": "https://ytenx.org/kyonh/sieux/2418/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsiwet",
+          "english": "bundled grass used to mark ceremonial positions",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3504, 子悅切",
+              "url": "https://ytenx.org/kyonh/sieux/3504/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "脃",
@@ -495,7 +535,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "絕"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tshiweyH",
+          "english": "soft and easy to break",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2390, 此芮切",
+              "url": "https://ytenx.org/kyonh/sieux/2390/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "脆",
@@ -639,7 +693,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "絕"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tshiweyH",
+          "english": "soft and easy to break, popular spelling of 脃",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2390, 此芮切",
+              "url": "https://ytenx.org/kyonh/sieux/2390/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -980,5 +1048,23 @@
     "base_root": "tsot",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 蕝 cuts give the same ceremonial definition and cross-refer both ways. The definition of 脆 follows 脃 through 膬 (\\gsclink{22-17}); the additional checked 膬 cut does not apply to all three.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "22-16, p. 243"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 296"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2390, 2418, 3503, 3504"
+      }
+    ]
   }
 }

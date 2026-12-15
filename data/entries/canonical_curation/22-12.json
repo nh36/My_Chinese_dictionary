@@ -268,7 +268,48 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "叡"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiweyH",
+          "english": "sage or sagacious",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2391, 以芮切",
+              "url": "https://ytenx.org/kyonh/sieux/2391/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "睿",
+      "render_latex": "睿\n\\textit{yiweyH};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "yiweyH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiweyH",
+          "english": "sagacious, as for preceding 叡",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2391, 以芮切",
+              "url": "https://ytenx.org/kyonh/sieux/2391/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -465,5 +506,23 @@
     "base_root": "qot",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received pair heads both forms in the one departing cut. The alternative earlier codas do not establish two Middle Chinese readings.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "22-12, p. 242"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 344"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2391"
+      }
+    ]
   }
 }

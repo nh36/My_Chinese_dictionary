@@ -230,7 +230,33 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tshiweyH",
+          "english": "fine hair or down, as in the Shuowen; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2390, 此芮切",
+              "url": "https://ytenx.org/kyonh/sieux/2390/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tṣhiweyH",
+          "english": "fine hair or down",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2395, 楚稅切",
+              "url": "https://ytenx.org/kyonh/sieux/2395/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "竁",
@@ -246,7 +272,8 @@
         "display_forms": [
           "tshiweyH",
           "chiweyH",
-          "chiwenH"
+          "chiwenH",
+          "tṣhiweyH"
         ],
         "mand2mc_nwh_forms": [
           "tshiweyH",
@@ -352,7 +379,7 @@
         "semantic_component": "穴"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{cav˸}ts\\textoverset{b}{o}p}},",
-      "render_latex": "竁\t%cui4\n{\\large{\\textsuperscript{cav˸}ts\\textoverset{b}{o}p}},\n\\textit{tshiweyH};\t%0345b\n\\textit{chiweyH};\n\\textit{chiwenH};",
+      "render_latex": "竁\t%cui4\n{\\large{\\textsuperscript{cav˸}ts\\textoverset{b}{o}p}},\n\\textit{tshiweyH};\t%0345b\n\\textit{chiweyH};\n\\textit{chiwenH};\n\\textit{tṣhiweyH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -363,7 +390,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "毳"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tshiweyH",
+          "english": "dig a burial pit",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2390, 此芮切",
+              "url": "https://ytenx.org/kyonh/sieux/2390/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tṣhiweyH",
+          "english": "dig a burial pit",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2395, 楚稅切",
+              "url": "https://ytenx.org/kyonh/sieux/2395/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "chiwenH",
+          "english": "bore or dig",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2723, 尺絹切",
+              "url": "https://ytenx.org/kyonh/sieux/2723/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "膬",
@@ -377,7 +442,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "tshiwet"
+          "tshiwet",
+          "tshiweyH"
         ],
         "mand2mc_nwh_forms": [
           "tshiwet"
@@ -446,7 +512,7 @@
         "semantic_component": "月"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{luna·}ts\\textoverset{b}{o}p}},",
-      "render_latex": "膬\t%cui4\n{\\large{\\textsuperscript{luna·}ts\\textoverset{b}{o}p}},\n\\textit{tshiwet};\t%0345c",
+      "render_latex": "膬\t%cui4\n{\\large{\\textsuperscript{luna·}ts\\textoverset{b}{o}p}},\n\\textit{tshiwet};\t%0345c\n\\textit{tshiweyH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -457,7 +523,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "毳"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tshiweyH",
+          "english": "soft and easy to break, as for preceding 脃",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2390, 此芮切",
+              "url": "https://ytenx.org/kyonh/sieux/2390/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tshiwet",
+          "english": "soft and liable to break",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3528, 七絕切",
+              "url": "https://ytenx.org/kyonh/sieux/3528/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -801,5 +893,27 @@
     "base_root": "ts\\textoverset{b}{o}p",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The 此芮 text of the Guangyun has 細手, where comparison with the Shuowen and the 楚稅 definition supports 細毛. Do not invent a separate hands word. The same two cuts of 竁 concern a grave, while the separate 線-rhyme entry gives boring or digging. The inherited nonretroflex comparison is not an extra exact 楚稅 reading. The soft and brittle departing 膬 follows 脃 (\\gsclink{22-16}); it also has its own checked head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "22-17, p. 243"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 345"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2390, 2395, 2723, 3528"
+      },
+      {
+        "work": "說文解字",
+        "citation": "毳部 毳"
+      }
+    ]
   }
 }

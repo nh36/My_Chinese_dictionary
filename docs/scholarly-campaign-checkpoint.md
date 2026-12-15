@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 1,098 bounded series
-reviews complete and 207 remaining. Of the 1,305 identifiers, 1,285 are
-in the canonical document plan and 20 remain outside it.
+It covers 1,305 historical series identifiers, with 1,117 bounded series
+reviews complete and 188 remaining. Of the 1,305 identifiers, 1,286 are
+in the canonical document plan and 19 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-18 have none. The three originally flagged as cross-reference-only have
+17 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3943,9 +3943,21 @@ the transmitted 七役 and corrected 火役 are not interchangeable. The
 Jiyun 許月 is a separate witness. The earlier relationship among
 the eye readings remains open. Count only the numbered tables.
 
-**Next review batches.** Chapter 22 has 19 numbered positions
-(Schuessler pp. 239–243), including inactive 22-15. Reconcile
-its printed table before deciding whether it warrants restoration.
+**Chapter 22 complete.** Nineteen newly reviewed positions. Restore
+the independent 劣 table at 22-15, with exact 𢚃, while leaving the
+homophonous weight and boundary graphs at 22-14. Distinguish the
+于筆 water-flowing 汩 from the 莫狄 river-name 汨 and record the
+closely related received spellings and later 胡骨/古忽 witnesses.
+Keep the four exact 蹶 cuts, the four exact 濊 cuts, and the extra
+checked 刖 distinct from their comparisons. Separate 舌's printed
+voiceless comparison from the exact cuts already at 20-10. Preserve
+the textual uncertainty under 毳 and distinguish the three exact
+竁 cuts and the two cuts of brittle 膬.
+
+**Next review batches.** Chapter 23 has 25 open numbered positions
+(Schuessler pp. 244–250), excluding seven earlier completions.
+The inactive 23-30 prints the independent roof graph 宀; check the
+received cut without recounting the neighbouring 綿 and 面 tables.
 Clearing the frozen no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

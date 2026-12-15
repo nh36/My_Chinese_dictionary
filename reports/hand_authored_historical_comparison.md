@@ -3877,6 +3877,23 @@ survives there. At 21-38 the numeric placeholder becomes the printed
 competing 七役 and 火役 cuts are recorded without silently choosing
 between them. Lettered tables do not count as numbered positions.
 
+### Chapter 22: 氒 through 刷
+
+The book has 9,864 parsed occurrences across 1,284 parsed series.
+Chapter 22 has no original-hand occurrences, and the original-hand
+counts are unchanged. All 99 frozen chapter keys retain their
+archived readings. Eighteen become partial because their canonical
+sets expand: 栝, 佸, 厥, 蹶, 撅, 橜, 濊, 刖, 綴, 啜, 輟,
+蝃, 挩, 脫, 梲, 說, 竁 and 膬. The overall frozen counts are
+5,444 exact, 867 partial, 36 different, and 130 adjudicated literal
+no-reading keys.
+
+The restored 22-15 table is the exact 力輟 head 劣 and its equivalent
+𢚃, not a second primary placement of 鋝 or 埒. Keep 古忽 under the
+inherited 汩 form with the received 汨 spelling documented; reserve the
+separate 汨 entry for the 莫狄 river reading. Keep the two exact 軏
+cuts in the existing 31-10 entry, with a comparison under 月.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

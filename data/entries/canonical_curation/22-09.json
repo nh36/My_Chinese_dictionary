@@ -203,7 +203,48 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "奪"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dwat",
+          "english": "take away by force or deprive",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3415, 徒活切",
+              "url": "https://ytenx.org/kyonh/sieux/3415/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "𡙜",
+      "render_latex": "𡙜\n\\textit{dwat};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "dwat"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dwat",
+          "english": "take away, as for preceding 奪",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3415, 徒活切",
+              "url": "https://ytenx.org/kyonh/sieux/3415/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -331,5 +372,27 @@
     "base_root": "lot",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received checked head cites the opposition between giving and taking away. The printed departing comparison is not another exact head here. Exact 敓 explicitly cites 奪; compare its placement at \\gsclink{22-13}.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "22-09, p. 241"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 274"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3415"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3415, 敓"
+      }
+    ]
   }
 }

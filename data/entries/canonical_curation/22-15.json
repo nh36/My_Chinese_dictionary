@@ -1,0 +1,83 @@
+{
+  "id": "22-15",
+  "packet_kind": "missing_series",
+  "status": "editorially-curated",
+  "schuessler": {
+    "gsc_id": "22-15",
+    "rhyme_section": 22,
+    "series_number": 15,
+    "k_tokens": [],
+    "source_page_number": 268,
+    "is_cross_reference_only": false
+  },
+  "proposed_additions": [
+    {
+      "character": "劣",
+      "render_latex": "劣\n\\textit{liwet};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "liwet"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation; compare 埒 and 鋝 at the same cut"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "liwet",
+          "english": "weak, inferior, or small in quantity",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3515, 力輟切",
+              "url": "https://ytenx.org/kyonh/sieux/3515/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "𢚃",
+      "render_latex": "𢚃\n\\textit{liwet};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "liwet"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "liwet",
+          "english": "weak or inferior, as for preceding 劣",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3515, 力輟切",
+              "url": "https://ytenx.org/kyonh/sieux/3515/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The printed 劣 has its own table without a Karlgren number. It is the exact 力輟 head, followed by equivalent 𢚃. 埒 and 鋝 share the cut but belong to the preceding comparison (\\gsclink{22-14}). The common received reading is not itself evidence that the graphs constitute one phonetic. The proposed older onset remains uncertain.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "22-15, p. 243"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3515"
+      }
+    ]
+  }
+}

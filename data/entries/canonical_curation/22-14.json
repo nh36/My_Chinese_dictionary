@@ -399,7 +399,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lwit",
+          "english": "hold and take, as in stripping grain by hand",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3329, 呂卹切",
+              "url": "https://ytenx.org/kyonh/sieux/3329/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鋝",
@@ -530,7 +544,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "寽"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "liwet",
+          "english": "a unit of weight slightly greater than eleven zhu",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3515, 力輟切",
+              "url": "https://ytenx.org/kyonh/sieux/3515/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "埒",
@@ -720,7 +748,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "寽"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "liwet",
+          "english": "a low wall, bank, or boundary",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3515, 力輟切",
+              "url": "https://ytenx.org/kyonh/sieux/3515/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "捋",
@@ -853,7 +895,61 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "寽"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lwat",
+          "english": "stroke, strip, grasp or take with the hand",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3421, 郎括切",
+              "url": "https://ytenx.org/kyonh/sieux/3421/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "酹",
+      "render_latex": "酹\n\\textit{lwayH};\n\\textit{lwəyH};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "lwayH",
+          "lwəyH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lwayH",
+          "english": "pour a libation of wine on the ground",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2438, 郎外切",
+              "url": "https://ytenx.org/kyonh/sieux/2438/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "lwəyH",
+          "english": "pour wine as a libation",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2524, 盧對切",
+              "url": "https://ytenx.org/kyonh/sieux/2524/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1332,5 +1428,27 @@
     "base_root": "rut",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Separate the weight, the earthen bank and the action of stripping with the hand. 捋 cites 寽, but exact 寽 has a separate checked cut. Both departing cuts belong to exact 酹. Compare 劣 (\\gsclink{22-15}) in the same received cut as the weight and boundary, not as the same word.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "22-14, p. 243"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 299"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2438, 2524, 3329, 3421, 3515"
+      },
+      {
+        "work": "周禮",
+        "citation": "考工記 冶氏"
+      }
+    ]
   }
 }

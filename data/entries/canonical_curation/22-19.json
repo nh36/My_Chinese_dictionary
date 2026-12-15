@@ -284,7 +284,33 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "刷"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṣwaet",
+          "english": "rub or wipe clean",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3457, 數刮切",
+              "url": "https://ytenx.org/kyonh/sieux/3457/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṣiwet",
+          "english": "sweep or clean, as for preceding 㕞",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3520, 所劣切",
+              "url": "https://ytenx.org/kyonh/sieux/3520/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -460,5 +486,23 @@
     "base_root": "sot",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two checked heads under 數刮 and 所劣 describe related actions but remain distinct. The second inherits its definition from 㕞; the comparative broom and rubbing words do not determine the older onset.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "22-19, p. 243"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 298"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3457, 3520"
+      }
+    ]
   }
 }

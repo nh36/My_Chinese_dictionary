@@ -369,7 +369,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "雪"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "siwet",
+          "english": "snow; also wipe away or clear",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3505, 相絕切",
+              "url": "https://ytenx.org/kyonh/sieux/3505/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -616,5 +630,23 @@
     "base_root": "sot",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received glosses name snow and the act of clearing or wiping away under the same checked head. The older comparisons do not supply another received reading.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "22-18, p. 243"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 297"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3505"
+      }
+    ]
   }
 }

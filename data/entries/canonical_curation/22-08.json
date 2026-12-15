@@ -304,7 +304,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiwət",
+          "english": "the moon; a month as a measure of time",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3356, 魚厥切",
+              "url": "https://ytenx.org/kyonh/sieux/3356/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "抈",
@@ -423,7 +437,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "月"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiwət",
+          "english": "bend or break",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3356, 魚厥切",
+              "url": "https://ytenx.org/kyonh/sieux/3356/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "刖",
@@ -438,7 +466,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "ṅiwət",
-          "ṅwaet"
+          "ṅwaet",
+          "ṅwət"
         ],
         "mand2mc_nwh_forms": [
           "ṅiwət",
@@ -614,7 +643,7 @@
         "semantic_component": "刀"
       },
       "transliteration_latex": "{\\large{ṅat₃\\textsuperscript{·cult}}},",
-      "render_latex": "刖\t%yue4 / yuè\n{\\large{ṅat₃\\textsuperscript{·cult}}},\n\\textit{ṅiwət};\t%0306h\n\\textit{ṅwaet};",
+      "render_latex": "刖\t%yue4 / yuè\n{\\large{ṅat₃\\textsuperscript{·cult}}},\n\\textit{ṅiwət};\t%0306h\n\\textit{ṅwaet};\n\\textit{ṅwət};",
       "wiktionary_semantic_validation": {
         "semantic_component": "刀",
         "phonetic_component": "月",
@@ -645,7 +674,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "月"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiwət",
+          "english": "amputate the feet as punishment",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3356, 魚厥切",
+              "url": "https://ytenx.org/kyonh/sieux/3356/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṅwət",
+          "english": "cut or scrape off, in 刮刖",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3381, 五忽切",
+              "url": "https://ytenx.org/kyonh/sieux/3381/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṅwaet",
+          "english": "remove the feet; also of something precarious",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3458, 五刮切",
+              "url": "https://ytenx.org/kyonh/sieux/3458/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "跀",
@@ -1006,7 +1073,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "月"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅwayH",
+          "english": "outside or far away",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2439, 五會切",
+              "url": "https://ytenx.org/kyonh/sieux/2439/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1561,5 +1642,23 @@
     "base_root": "ṅat",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 刖 has three checked cuts, not just the two inherited forms. Exact 軏 (\\gsclink{31-10}) shares two, but denotes a cart fitting. Keep the two printed groups within the numbered table. Schuessler distinguishes the early stroke that indicates the outside from the later moon-shaped phonetic.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "22-08, p. 241"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 306, 322"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2439, 3356, 3381, 3458"
+      }
+    ]
   }
 }
