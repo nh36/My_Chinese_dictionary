@@ -1310,6 +1310,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṭiyH} ‘be obstructed, a spelling of 疐’', later)
         self.assertNotIn('\n啑\n', body)
 
+    def test_li_distinguishes_the_chestnut_graphs_from_other_phonetics(self):
+        body = self.entry('29-23')
+        fear = body.split('\n慄\n', 1)[1].split('\n溧\n', 1)[0]
+        chill = body.split('\n凓\n', 1)[1].split('\n篥\n', 1)[0]
+        self.assertIn(r'\textit{lit} ‘fear or tremble’', fear)
+        self.assertIn(r'\textit{lit} ‘chill wind', chill)
+        self.assertIn('\n𣡷\n', body)
+        self.assertNotIn('\n䬆\n', body)
+        self.assertNotIn('\n栵\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

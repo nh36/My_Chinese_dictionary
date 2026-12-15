@@ -1639,3 +1639,12 @@ parsed same-series readings. 疐 and 嚏 match exactly; 懥
 adds readings. Four local surfaces differ in readings and
 two in display only. Prior dispositions leave 306 unadjudicated
 no-reading flags.
+
+### 29-23 栗: reconcile the eighteen written members at 力質
+
+The book has 8,587 parsed occurrences across 1,033 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,900 exact, 179 partial, 13 different, and 385 without
+parsed same-series readings. 栗, 慄 and 瑮 match exactly.
+Six local surfaces differ in display only. Prior dispositions
+leave 303 unadjudicated no-reading flags.
