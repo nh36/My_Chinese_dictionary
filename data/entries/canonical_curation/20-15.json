@@ -257,7 +257,33 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "別"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "biet",
+          "english": "differ, part or separate; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3517, 皮列切",
+              "url": "https://ytenx.org/kyonh/sieux/3517/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "piet",
+          "english": "divide or distinguish",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3519, 方別切",
+              "url": "https://ytenx.org/kyonh/sieux/3519/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -445,5 +471,23 @@
     "base_root": "pet",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The voiced and voiceless cuts both independently head 別. Their definitions overlap, but the received voiced group includes difference and separation, while the voiceless entry explicitly gives dividing. Retain both rather than treating one as only a modern pronunciation.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "20-15, p. 228"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 292"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3517, 3519"
+      }
+    ]
   }
 }

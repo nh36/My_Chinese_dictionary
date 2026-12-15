@@ -55,7 +55,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ṅieyH"
+          "ṅieyH",
+          "ṅeyH"
         ],
         "mand2mc_nwh_forms": [
           "ṅieyH"
@@ -89,7 +90,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{ṅy₃}},",
-      "render_latex": "帠\t%yi4\n{\\large{ṅy₃}},\n\\textit{ṅieyH};\t%0331a",
+      "render_latex": "帠\t%yi4\n{\\large{ṅy₃}},\n\\textit{ṅieyH};\t%0331a\n\\textit{ṅeyH};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -100,7 +101,31 @@
         "semantic_component": null
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅieyH",
+          "english": "in 何帠, what rule or method",
+          "sources": [
+            {
+              "work": "經典釋文",
+              "location": "莊子・應帝王：徐音藝，又魚例反"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṅeyH",
+          "english": "a rule or method",
+          "sources": [
+            {
+              "work": "集韻",
+              "location": "去聲・霽韻, 研計切"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -179,5 +204,35 @@
     "base_root": "ṅy",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Schuessler makes 帠 an independent numbered head and compares 藝 (\\gsclink{20-13}). Lu Deming records Xu's reading like 藝 and the 魚例 cut; the Jiyun records 研計 and glosses a rule. Sima Biao glosses a rule, but the Zhuangzi witnesses also include 寱 and 為. Yu Yue takes 帠 as a textual error for 臬 standing for 寱. Keep the printed table and the separate attested readings; neither the graphic identity nor the reading in this passage is settled.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "20-06, p. 227"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 331"
+      },
+      {
+        "work": "莊子",
+        "citation": "應帝王"
+      },
+      {
+        "work": "經典釋文",
+        "citation": "莊子音義・應帝王"
+      },
+      {
+        "work": "集韻",
+        "citation": "去聲・霽韻, 研計切"
+      },
+      {
+        "work": "莊子集釋",
+        "citation": "應帝王, 俞樾說"
+      }
+    ]
   }
 }

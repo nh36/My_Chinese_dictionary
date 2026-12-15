@@ -291,7 +291,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hyiwet",
+          "english": "extinguish or destroy",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3524, 許劣切",
+              "url": "https://ytenx.org/kyonh/sieux/3524/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "滅",
@@ -499,7 +513,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "烕"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "myiet",
+          "english": "come to an end, exhaust or cut off",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3500, 亡列切",
+              "url": "https://ytenx.org/kyonh/sieux/3500/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "𡟬",
@@ -812,5 +840,23 @@
     "base_root": "met",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 烕 gloss points to 滅, which has its own cut. Preserve the printed comparison with 𡟬 without adding an exact received head under that spelling. The phonological explanation for the contrast between the initial and medial of the two headed forms remains interpretive.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "20-19, p. 229"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 294"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3500, 3524"
+      }
+    ]
   }
 }

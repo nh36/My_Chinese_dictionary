@@ -192,7 +192,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅet",
+          "english": "a door peg; a wooden peg fixed in the ground",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3481, 五結切",
+              "url": "https://ytenx.org/kyonh/sieux/3481/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "闑",
@@ -408,7 +422,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "臬"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅet",
+          "english": "a fixture in the middle of a gate",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3481, 五結切",
+              "url": "https://ytenx.org/kyonh/sieux/3481/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṅiet",
+          "english": "an obstruction in the middle of a gate",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3499, 魚列切",
+              "url": "https://ytenx.org/kyonh/sieux/3499/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "臲",
@@ -488,7 +528,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "臬"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅet",
+          "english": "unstable, in 臲卼",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3481, 五結切",
+              "url": "https://ytenx.org/kyonh/sieux/3481/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "㓷",
@@ -589,7 +643,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "臬"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅieyH",
+          "english": "cut off the nose",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2417, 牛例切",
+              "url": "https://ytenx.org/kyonh/sieux/2417/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -926,5 +994,31 @@
     "base_root": "ṅet",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 闑 cuts independently define the central gate fixture. Do not transfer the gate definition to instability under 臲 or to the departing nose-cutting head. The Shuowen describes 臬 as an archery target and offers graphic material that is interpreted differently by its annotators; the received peg gloss is not that analysis.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "20-07, p. 227"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 285"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2417, 3481, 3499"
+      },
+      {
+        "work": "說文解字",
+        "citation": "木部 臬"
+      },
+      {
+        "work": "爾雅",
+        "citation": "釋宮"
+      }
+    ]
   }
 }

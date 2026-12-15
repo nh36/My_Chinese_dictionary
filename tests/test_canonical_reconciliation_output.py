@@ -1471,6 +1471,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{tṣaeH}', legacy)
         self.assertNotIn('\n夎\n', entry)
 
+    def test_chapter_twenty_keeps_fanqie_and_textual_comparisons_distinct_for_yi(self):
+        frame = self.entry('20-06')
+        self.assertIn(r'\textit{ṅieyH} ‘in 何帠', frame)
+        self.assertIn(r'\textit{ṅeyH} ‘a rule or method’', frame)
+        self.assertIn('a textual error for 臬 standing for 寱', frame)
+        self.assertNotIn(r'\textit{ṅeyH}', self.entry('20-13'))
+
+    def test_chapter_twenty_distinguishes_the_ancestral_name_from_the_exact_qi_cuts(self):
+        contract = self.entry('20-01')
+        self.assertIn(r'\textit{khiɨt} ‘in the name 契丹’', contract)
+        self.assertNotIn(r'\textit{siet} ‘a kind of insect', contract)
+        steal, ancestor = self.entry('20-11').split('\n禼\n', 1)
+        self.assertIn(r'\textit{tshet} ‘steal; also shallow’', steal)
+        self.assertIn(r'\textit{siet} ‘a kind of insect; also the name of a Shang ancestor’', ancestor)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

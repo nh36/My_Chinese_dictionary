@@ -173,7 +173,48 @@
         "semantic_component": null
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tshet",
+          "english": "steal; also shallow",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3468, 千結切",
+              "url": "https://ytenx.org/kyonh/sieux/3468/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "禼",
+      "render_latex": "禼\n\\textit{siet};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "siet"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "siet",
+          "english": "a kind of insect; also the name of a Shang ancestor",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3491, 私列切",
+              "url": "https://ytenx.org/kyonh/sieux/3491/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -277,5 +318,23 @@
     "base_root": "tset",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 竊 head is for stealing. The printed ancestor and insect uses belong to 禼, not to a second 竊 cut. Under 禼 the Guangyun cites 偰 and 契 as spellings of the name; the exact cut of 偰 at 先結 has a different gloss (compare \\gsclink{20-01}). The proposed historical cluster for the stealing word is a phonological analysis.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "20-11, p. 228"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 309"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3468, 3491"
+      }
+    ]
   }
 }

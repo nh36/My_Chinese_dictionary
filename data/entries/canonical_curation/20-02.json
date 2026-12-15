@@ -523,7 +523,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "keayH",
+          "english": "large; help or protect; also armour and a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2475, 古拜切",
+              "url": "https://ytenx.org/kyonh/sieux/2475/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "价",
@@ -713,7 +727,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "介"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "keayH",
+          "english": "good; also in 佋价",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2475, 古拜切",
+              "url": "https://ytenx.org/kyonh/sieux/2475/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "界",
@@ -937,7 +965,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "介"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "keayH",
+          "english": "a boundary or limit",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2475, 古拜切",
+              "url": "https://ytenx.org/kyonh/sieux/2475/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "疥",
@@ -1070,7 +1112,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "介"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "keayH",
+          "english": "scabies or a skin affliction",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2475, 古拜切",
+              "url": "https://ytenx.org/kyonh/sieux/2475/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "齘",
@@ -1189,7 +1245,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "介"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫeayH",
+          "english": "clench or grind the teeth in anger, in 䫴齘",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2478, 胡介切",
+              "url": "https://ytenx.org/kyonh/sieux/2478/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "𢗊",
@@ -1320,7 +1390,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "介"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "heayH",
+          "english": "sudden or heedless, as in the cited Mencius",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2477, 許介切",
+              "url": "https://ytenx.org/kyonh/sieux/2477/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "芥",
@@ -1539,7 +1623,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "介"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "keayH",
+          "english": "mustard; also small grass",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2475, 古拜切",
+              "url": "https://ytenx.org/kyonh/sieux/2475/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "紒",
@@ -2554,5 +2652,31 @@
     "base_root": "kep",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received departing 介 head includes armour, but it does not attest the checked comparison. Jiyun does have a checked head at 訖黠; keep its authority distinct from the received Guangyun. Both mustard and grass are explicit under the same received 芥 cut, while the inherited first-division comparison remains separate. The attached teeth and heart graphs have different initials.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "20-02, p. 226"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 327"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2475, 2477, 2478"
+      },
+      {
+        "work": "集韻",
+        "citation": "入聲・黠韻, 訖黠切"
+      },
+      {
+        "work": "孟子",
+        "citation": "萬章上, cited under 𢗊"
+      }
+    ]
   }
 }

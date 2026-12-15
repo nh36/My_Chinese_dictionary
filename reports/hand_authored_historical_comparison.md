@@ -3847,6 +3847,16 @@ Fourteen frozen keys become partial; all retain their full archived
 readings. The frozen counts are 5,497 exact, 814 partial, 36
 different, and 130 adjudicated literal no-reading keys.
 
+### Chapter 20: 㓞 through 烕
+
+The book has 9,850 parsed occurrences across 1,281 parsed series.
+The original-hand comparison is unchanged. Ten frozen keys become
+partial, all retaining their full archived readings. The frozen
+counts are 5,487 exact, 824 partial, 36 different, and 130
+adjudicated literal no-reading keys. The checked printed comparison
+under 夬 and the cited 契 spelling of the ancestor's name do not
+constitute additional exact heads.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

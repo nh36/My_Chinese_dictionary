@@ -366,7 +366,21 @@
         }
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzet",
+          "english": "cut off; the Guangya also gives fill or hold",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3480, 昨結切",
+              "url": "https://ytenx.org/kyonh/sieux/3480/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -602,5 +616,27 @@
     "base_root": "set",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received head is 截. Preserve the separate printed shape 𢧵 and its inherited reading; the received 截 gloss does not establish an independent exact head for every shape of this word.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "20-12, p. 228"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 310"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3480"
+      },
+      {
+        "work": "廣雅",
+        "citation": "cited under 廣韻 截"
+      }
+    ]
   }
 }

@@ -113,7 +113,47 @@
         "semantic_component": null
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅet",
+          "english": "dangerous or unstable",
+          "sources": [
+            {
+              "work": "說文解字",
+              "location": "𨸏部 隉, 五結切"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "陧",
+      "render_latex": "陧\n\\textit{ṅet};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "ṅet"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅet",
+          "english": "unsettled, in 杌陧",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3481, 五結切",
+              "url": "https://ytenx.org/kyonh/sieux/3481/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -212,5 +252,31 @@
     "base_root": "ṅet",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The Shuowen directly heads 隉 and reports divergent explanations, including instability and a rule or standard. The received Guangyun instead heads 陧, referring back to 臲 and the phrase 杌陧 (compare \\gsclink{20-07}). Retain the original numbered position with the two sources distinguished; the received copy does not head exact 隉 in the 五結 group.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "20-05, p. 227"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1256a"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3481"
+      },
+      {
+        "work": "說文解字",
+        "citation": "𨸏部 隉"
+      },
+      {
+        "work": "尚書",
+        "citation": "秦誓"
+      }
+    ]
   }
 }

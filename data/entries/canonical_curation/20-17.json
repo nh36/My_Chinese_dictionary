@@ -198,7 +198,48 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "拜"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "peayH",
+          "english": "bow ceremonially, as for preceding 𢷎",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2481, 博怪切",
+              "url": "https://ytenx.org/kyonh/sieux/2481/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "𢷎",
+      "render_latex": "𢷎\n\\textit{peayH};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "peayH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "peayH",
+          "english": "make a ceremonial bow; the Zhouli distinguishes nine forms",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2481, 博怪切",
+              "url": "https://ytenx.org/kyonh/sieux/2481/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -327,5 +368,27 @@
     "base_root": "pot",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received cut heads 𢷎 with the ceremonial classification and gives 拜 as the following equivalent head. The neighbouring head 扒 is separately glossed. The shared reading of 拜 and 𢷎 does not require a second syllable.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "20-17, p. 229"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 328"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2481"
+      },
+      {
+        "work": "周禮",
+        "citation": "春官・大祝"
+      }
+    ]
   }
 }

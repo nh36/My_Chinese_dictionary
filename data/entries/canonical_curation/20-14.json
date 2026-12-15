@@ -208,7 +208,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "八"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "peat",
+          "english": "the number eight",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3430, 博拔切",
+              "url": "https://ytenx.org/kyonh/sieux/3430/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -385,5 +399,23 @@
     "base_root": "pet",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received checked head is the numeral. Schuessler's early reconstruction and comparative forms offer historical evidence, not further rhyme-book readings.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "20-14, p. 228"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 281"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3430"
+      }
+    ]
   }
 }

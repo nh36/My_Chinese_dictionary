@@ -55,7 +55,8 @@
         "status": "investigate-bs-not-in-mand2mc",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "źiet"
+          "źiet",
+          "ḫwaet"
         ],
         "mand2mc_nwh_forms": [
           "źiet"
@@ -132,7 +133,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{lat}},",
-      "render_latex": "舌\t%she2 / shé\n{\\large{lat}},\n\\textit{źiet};\t%0288a",
+      "render_latex": "舌\t%she2 / shé\n{\\large{lat}},\n\\textit{źiet};\t%0288a\n\\textit{ḫwaet};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -143,7 +144,33 @@
         "semantic_component": null
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "źiet",
+          "english": "the tongue in the mouth; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3497, 食列切",
+              "url": "https://ytenx.org/kyonh/sieux/3497/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫwaet",
+          "english": "stop up the mouth; the Shuowen writes 𠯑",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3454, 下刮切",
+              "url": "https://ytenx.org/kyonh/sieux/3454/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -261,5 +288,27 @@
     "base_root": "lat",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The printed tongue reading and the exact reading for obstructing the mouth share a received graphic form, not a definition. The latter cut cites the Shuowen's 𠯑 and relates it to several graphs written with the tongue-like component. The deeper relationship of the two phonetic shapes remains open.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "20-10, p. 227"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 288"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3454, 3497"
+      },
+      {
+        "work": "說文解字",
+        "citation": "𠯑部"
+      }
+    ]
   }
 }

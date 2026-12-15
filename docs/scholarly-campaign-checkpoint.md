@@ -1,8 +1,8 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 1,041 bounded series
-reviews complete and 264 remaining. Of the 1,305 identifiers, 1,284 are
+It covers 1,305 historical series identifiers, with 1,060 bounded series
+reviews complete and 245 remaining. Of the 1,305 identifiers, 1,284 are
 in the canonical document plan and 21 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
 19 have none. The three originally flagged as cross-reference-only have
@@ -3922,12 +3922,20 @@ the independent 惢 table at 19-20, distinguishing corrected 姊規
 from 才捶 and 蘇果, and keep the exact 蘂, 蕊 and 繠 distributions.
 Add the two 夎 cuts inside the inherited branch without replacing 蓌.
 
-**Next review batches.** Collate chapter 20 against the printed
-pp. 226–229 inventory and the received cuts. Resolve the routing
-and evidence relationship of 帠 (20-06) to 埶/藝 (20-13), and
-distinguish the two printed iron forms at 20-09 from the broader
-inherited grouping. Clearing the frozen no-reading queue is not
-campaign completion.
+**Chapter 20 complete.** Nineteen newly reviewed positions. Keep
+帠 as the independent printed head and distinguish the later 研計
+cut from the reading like 藝. Neither the identification of the
+Zhuangzi graph nor its intended reading is settled. Distinguish
+iron 鐵 and the two exact horse cuts of 驖 from the broader
+inherited 20-09 grouping. Separate the ancestral name under 禼
+from the exact 偰 and 契 readings. Keep the two checked 舌
+definitions and the competing Shuowen interpretations of 䀗 distinct.
+
+**Next review batches.** Chapter 21 has 38 numbered positions.
+The printed bowl at 21-32 is outside the current plan and needs
+reconciliation with its existing placement under 本. The empty
+21-38 table is independently headed 𥄎; collate both exact cuts.
+Clearing the frozen no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

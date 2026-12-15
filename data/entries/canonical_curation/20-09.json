@@ -311,7 +311,21 @@
         }
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "thet",
+          "english": "iron",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3477, 他結切",
+              "url": "https://ytenx.org/kyonh/sieux/3477/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "驖",
@@ -516,7 +530,33 @@
         }
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "thet",
+          "english": "a reddish-black horse",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3477, 他結切",
+              "url": "https://ytenx.org/kyonh/sieux/3477/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "det",
+          "english": "a reddish-black horse",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3476, 徒結切",
+              "url": "https://ytenx.org/kyonh/sieux/3476/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "㞕",
@@ -597,7 +637,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "set"
+          "set",
+          "swət"
         ],
         "mand2mc_nwh_forms": [
           "set"
@@ -644,7 +685,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{ṅet₄}},",
-      "render_latex": "屑\t%xie4\n{\\large{ṅet₄}},\n\\textit{set};\t%1256e",
+      "render_latex": "屑\t%xie4\n{\\large{ṅet₄}},\n\\textit{set};\t%1256e\n\\textit{swət};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -680,7 +721,33 @@
         "base_root": "ṅet",
         "ordinal": 5,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "set",
+          "english": "diligent or concerned; also clear",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3467, 先結切",
+              "url": "https://ytenx.org/kyonh/sieux/3467/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "swət",
+          "english": "the appearance of moving forward",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3386, 蘇骨切",
+              "url": "https://ytenx.org/kyonh/sieux/3386/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "觼",
@@ -752,7 +819,21 @@
         "semantic_component": null
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kwet",
+          "english": "a ring with a tongue, as for preceding 𧤾",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3473, 古穴切",
+              "url": "https://ytenx.org/kyonh/sieux/3473/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1126,5 +1207,23 @@
     "base_root": "ṅet",
     "ordinal": 4,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The printed K. 1256 table gives iron and the dark horse. Two exact cuts head 驖 with the same horse gloss, distinct from 鐵. The received 鐵 entry cites 䥫 as popular. Retain the broader inherited group, including the cross-linked 隉 and the ring and 屑 comparisons. The two received 屑 cuts are exact, and the Shuowen spelling 㞕 is cited rather than headed. Schuessler's choice of the earlier vowel for the iron group remains open.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "20-09, p. 227"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1256"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3386, 3467, 3473, 3476, 3477"
+      }
+    ]
   }
 }
