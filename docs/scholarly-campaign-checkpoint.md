@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 446 bounded series
+It covers 1,305 historical series identifiers, with 448 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3128,8 +3128,13 @@ and the exact mat and size glosses. Restore the additional
 若 and 婼 cuts. Keep exact 尼質 暱 beside the earlier
 rhyme-based comparison within the inherited 匿 subgroup.
 
-**Next review batches.** Continue with 02-31–02-32
-(乍 and 昔), then through the other
+**乍 and 昔 reviewed.** Distinguish the exact 咋 sound cuts,
+the three 笮 and 作 cuts and the two 迮 senses. Keep
+ritual toast and vinegar separate, retain the 耤 and 措
+subgroups, and restore the distinct exact 簎 cuts.
+
+**Next review batches.** Continue with 02-33–02-37
+(索, 朔, 舄, 亳 and 百), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

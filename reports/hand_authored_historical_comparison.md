@@ -2849,3 +2849,12 @@ Exact additions flag 若, 婼 and 暱 in the inherited reading-set
 comparison. Five further inherited glosses change display only.
 The original totals are 334 identical, 439 display-only and
 139 reading-set differences. The frozen counts are unchanged.
+
+### Chapter 2: 乍 and 昔
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+Exact additions make ten frozen keys partial: 作, 咋, 笮, 迮,
+厝, 斮, 矠, 簎, 醋 and 錯. No archived reading is dropped.
+The frozen counts are 6,069 exact, 273 partial, 29 different
+and 106 literal no-reading keys, all adjudicated. The original
+comparison is unchanged.

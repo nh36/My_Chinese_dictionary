@@ -500,6 +500,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṇik};', section)
         self.assertIn('rhyme of ode 224', section)
 
+    def test_zuo_and_cu_keep_the_departing_witnesses_distinct(self):
+        make = self.entry('02-31')
+        for form, gloss in (
+            ('tsak', 'do, make, rise or begin'),
+            ('tsaH', 'make or construct'),
+            ('tsuH', 'make or construct'),
+            ('dzak', "return the host's toast"),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}’', make)
+        older = self.entry('02-32')
+        self.assertIn(r'\textit{tshuH} ‘vinegar or a sour condiment’', older)
+        self.assertIn(r'\textit{dzak} ‘return the pledge cup, in early ritual usage’', older)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
