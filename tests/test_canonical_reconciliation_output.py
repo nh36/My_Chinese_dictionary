@@ -681,6 +681,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{miaeṅ} ‘make a sworn covenant’', bright)
         self.assertIn(r'\textit{maeṅH} ‘the place name 盟津’', bright)
 
+    def test_hai_keeps_laughter_cough_and_secondary_heads_distinct(self):
+        branch = self.entry('04-02')
+        for reading, gloss in (
+            ('həy', 'smile, of a young child'),
+            ('khəyH', 'cough, a textual reading distinguished from smiling'),
+            ('qaeyH', 'pass an eructation, as for preceding 䬵'),
+            ('heayX', 'in the personal name 無侅'),
+            ('kheayH', 'work with diligence and effort'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', branch)
+        warning = self.entry('04-03')
+        self.assertIn(r'\textit{heayX} ‘beat or strike, in 駴擊’', warning)
+        self.assertIn(r'\textit{kək} ‘in the Buddhist garment term 衣裓’', warning)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

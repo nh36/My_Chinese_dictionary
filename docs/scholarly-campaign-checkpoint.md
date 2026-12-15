@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 525 bounded series
+It covers 1,305 historical series identifiers, with 528 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3234,8 +3234,15 @@ Separate 盟 covenant from the place name 盟津 and keep
 are now reviewed, including the placement-only 03-51
 and the restored independent 03-53 table.
 
-**Next review batches.** Continue with 04-01–04-03
-(改, 亥 and 戒), then the other
+**改, 亥 and 戒 reviewed.** Keep Tai comparisons
+apart from the exact change word. Distinguish infant
+laughter and cough, the four exact 侅 heads, and the
+work and judicial cuts of 劾. Keep rising 駴 and the
+checked Buddhist clothing term 裓 apart from their
+textual comparisons.
+
+**Next review batches.** Continue with 04-04–04-08
+(其, 己, 龜, 簋 and 𣪘), then the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

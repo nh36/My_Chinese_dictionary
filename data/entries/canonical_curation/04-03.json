@@ -1463,5 +1463,171 @@
     "base_root": "kyk",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "04-03-戒-keayH",
+      "status": "approved",
+      "target": {
+        "character": "戒",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7274"
+        }
+      },
+      "reading": "keayH",
+      "english": "beware or guard against; also prepare or warn",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2475",
+        "url": "https://ytenx.org/kyonh/sieux/2475/"
+      },
+      "fanqie": "古拜切"
+    },
+    {
+      "id": "04-03-誡-keayH",
+      "status": "approved",
+      "target": {
+        "character": "誡",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7275"
+        }
+      },
+      "reading": "keayH",
+      "english": "warn in words",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2475",
+        "url": "https://ytenx.org/kyonh/sieux/2475/"
+      },
+      "fanqie": "古拜切"
+    },
+    {
+      "id": "04-03-械-heayH",
+      "status": "approved",
+      "target": {
+        "character": "械",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7276"
+        }
+      },
+      "reading": "heayH",
+      "english": "an implement; also shackles",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2478",
+        "url": "https://ytenx.org/kyonh/sieux/2478/"
+      },
+      "fanqie": "胡介切"
+    },
+    {
+      "id": "04-03-駴-heayX",
+      "status": "approved",
+      "target": {
+        "character": "駴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7277"
+        }
+      },
+      "reading": "heayX",
+      "english": "beat or strike, in 駴擊",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1424",
+        "url": "https://ytenx.org/kyonh/sieux/1424/"
+      },
+      "fanqie": "侯楷切"
+    },
+    {
+      "id": "04-03-駴-heayH",
+      "status": "approved",
+      "target": {
+        "character": "駴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7277"
+        }
+      },
+      "reading": "heayH",
+      "english": "frighten or beat a drum, a textual comparison",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 990"
+      }
+    },
+    {
+      "id": "04-03-裓-kək",
+      "status": "approved",
+      "target": {
+        "character": "裓",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7278"
+        }
+      },
+      "reading": "kək",
+      "english": "in the Buddhist garment term 衣裓",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3742",
+        "url": "https://ytenx.org/kyonh/sieux/3742/"
+      },
+      "fanqie": "古得切"
+    },
+    {
+      "id": "04-03-裓-kəy",
+      "status": "approved",
+      "target": {
+        "character": "裓",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7278"
+        }
+      },
+      "reading": "kəy",
+      "english": "a piece of music, in Karlgren's classical comparison",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 990"
+      }
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "04-03-駴-heayX-add",
+      "status": "approved",
+      "target": {
+        "character": "駴",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7277"
+        }
+      },
+      "add_display_forms": [
+        "heayX"
+      ],
+      "provenance": "Exact Guangyun 侯楷 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Karlgren reads the early 戒 graph as hands holding a dagger-axe. Distinguish the warning of 戒 from the explicit verbal warning of 誡 and the implement or shackles of 械. Keep the exact rising 駴 witness alongside the inherited textual comparison. The 古得 Buddhist clothing term is not the level reading of the name of a piece of music.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "04-03, p. 92"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 990"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1424, 2475, 2478, 3742"
+      }
+    ]
   }
 }
