@@ -214,6 +214,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kae} ‘a textile of the southern commandery', cloth)
         self.assertIn(r'\textit{kaeH} ‘a textile used as 賨 cloth’', cloth)
 
+    def test_wu_and_wu_separate_place_name_from_pronoun_and_call_from_bank(self):
+        five = self.entry('01-29')
+        pronoun = five.split(r'\item {\Large{吾}}', 1)[1].split('\n悟', 1)[0]
+        self.assertIn(r'\textit{ṅu} ‘I or my', pronoun)
+        self.assertIn(r'\textit{ṅae} ‘in 允吾', pronoun)
+        noon = self.entry('01-30').split(r'\par ', 1)[0]
+        assent, bank = noon.split(r'\item {\Large{許}}', 1)[1].split('\n滸', 1)
+        self.assertIn(r'\textit{huX} ‘the sound of exertion, in 許許’', assent)
+        self.assertIn(r'\textit{huX} ‘the bank of a body of water’', bank)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

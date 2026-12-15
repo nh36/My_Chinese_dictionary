@@ -2580,3 +2580,13 @@ The new reading-set flag is 菸: the inherited wilting
 malodorous herb. The departing 於 remains a comparison
 with exact 飫 rather than a new Guangyun head. Frozen
 counts and no-reading dispositions are unchanged.
+
+### Chapter 1: 五/吾 and 午/許
+
+The book has 9,636 parsed occurrences across 1,246 series.
+The original comparison now has 561 identical displays,
+261 display-only differences and 90 reading-set differences.
+The new cuts are 五加 `ṅae` for 吾 in 允吾 and 魚巨
+`ṅiəX` for the walking word 衙. The 仵 and 許 pairs
+retain their inherited forms with separately cited glosses.
+Frozen counts and no-reading dispositions are unchanged.

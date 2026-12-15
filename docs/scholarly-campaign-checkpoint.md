@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 373 bounded series
+It covers 1,305 historical series identifiers, with 375 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2957,8 +2957,15 @@ Exact 於 at 央居 and 哀都 remains separate from the
 satiation comparison; 菸 has distinct level and departing
 glosses.
 
+**五/吾 and 午/許 reviewed.** Distinguish the pronoun
+吾 from the 允吾 place name and the three cuts of 衙.
+The departing 仵 and the woodcutters' call 許許 have
+independent Jiyun evidence; the waterbank word 滸 is not
+a gloss of 許. Keep the 御 driving and meeting
+comparisons distinct.
+
 **Next review batches.** Continue in Schuessler order
-with 01-29 五/吾, 01-30 午/許 and 01-31 魚/穌, then the
+with 01-31 魚/穌, 01-32 圉 and 01-33 馭, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
