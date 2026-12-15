@@ -1038,6 +1038,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{jiṅ} ‘lift or hold', cheng)
         self.assertIn(r'\textit{ciṅX} ‘the name of a prince of Qiao in the Jin’', cheng)
 
+    def test_sheng_distinguishes_bearing_from_prevailing(self):
+        victory = self.entry('06-13').split('\n勝', 1)[1].split('\n滕', 1)[0]
+        self.assertIn(r'\textit{śiṅ} ‘be capable of bearing or lifting’', victory)
+        self.assertIn(r'\textit{śiṅH} ‘win, overcome or surpass', victory)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

@@ -736,5 +736,99 @@
     "base_root": "lyṅ",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "06-15-乘-jiṅ",
+      "status": "approved",
+      "target": {
+        "character": "乘",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6693"
+        }
+      },
+      "reading": "jiṅ",
+      "english": "mount or ride; also ascend, guard or a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 954",
+        "url": "https://ytenx.org/kyonh/sieux/954/"
+      },
+      "fanqie": "食陵切"
+    },
+    {
+      "id": "06-15-乘-jiṅH",
+      "status": "approved",
+      "target": {
+        "character": "乘",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6693"
+        }
+      },
+      "reading": "jiṅH",
+      "english": "a carriage or chariot",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3007",
+        "url": "https://ytenx.org/kyonh/sieux/3007/"
+      },
+      "fanqie": "實證切"
+    },
+    {
+      "id": "06-15-剩-jiṅH",
+      "status": "approved",
+      "target": {
+        "character": "剩",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "1535"
+        }
+      },
+      "reading": "jiṅH",
+      "english": "exceed or remain in surplus",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3007",
+        "url": "https://ytenx.org/kyonh/sieux/3007/"
+      },
+      "fanqie": "實證切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "06-15-剩-jiṅH-add",
+      "status": "approved",
+      "target": {
+        "character": "剩",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "1535"
+        }
+      },
+      "provenance": "Hill transcription of exact Guangyun 實證, matching the same received cut of 乘.",
+      "replace_display_forms": {
+        "zyingH": "jiṅH"
+      }
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two received 乘 cuts distinguish mounting and a vehicle. The received group reads 椉 as the alternate of the former. Distinguish exact 剩 from the closely related 賸 spelling at \\gsclink{06-13}; the received departing group gives both rather than just one interchangeable graph.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "06-15, p. 116"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 895"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 954, 3007"
+      }
+    ]
   }
 }

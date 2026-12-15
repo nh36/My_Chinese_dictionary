@@ -3270,6 +3270,16 @@ not missing. The frozen curated totals are **5,900 exact,
 438 partial, 33 different and 106 literal no-reading**.
 The original and parsed totals are unchanged.
 
+### Chapter 6: 灷, 孕, 乘 and 升
+
+Added cuts for 媵, 賸 and 螣 make `06-13.json[4]`,
+`[5]` and `[10]` partial. The Hill `jiṅH` for 剩
+replaces equivalent `zyingH`, making `06-15.json[1]`
+literally different rather than missing. The frozen
+curated totals are **5,896 exact, 441 partial, 34
+different and 106 literal no-reading**. The original and
+parsed totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
