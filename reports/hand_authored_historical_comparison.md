@@ -1619,3 +1619,13 @@ parsed same-series readings. 穴 and 泬 match exactly; 鴥
 adds the 胡決 bird-name reading. One local surface differs
 in readings and two in display only. Prior dispositions
 leave 312 unadjudicated no-reading flags.
+
+### 29-07 血: distinguish the relief graphs and preserve the separate rubbing reading
+
+The book has 8,563 parsed occurrences across 1,031 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,895 exact, 178 partial, 13 different, and 391 without
+parsed same-series readings. 血 and 恤 match exactly; 卹
+adds the rubbing reading. Two local surfaces differ in
+readings and four in display only. Prior dispositions leave
+309 unadjudicated no-reading flags.

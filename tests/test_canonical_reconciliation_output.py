@@ -1291,6 +1291,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n䆷\n', body)
         self.assertNotIn('\n䆝\n', body)
 
+    def test_xue_keeps_the_rubbing_reading_and_the_exact_piercing_graph(self):
+        body = self.entry('29-07')
+        sign = body.split('\n卹\n', 1)[1].split('\n䘏\n', 1)[0]
+        self.assertIn(r'\textit{swit} ‘worry or take pity', sign)
+        self.assertIn(r'\textit{swət} ‘scratch or rub', sign)
+        self.assertIn('\n䆝\n', body)
+        self.assertNotIn('\n䆷\n', body)
+        self.assertNotIn('\n洫\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
