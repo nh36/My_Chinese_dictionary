@@ -2040,6 +2040,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n舔\n', body)
         self.assertNotIn(r'\huge{忝}', self.entry('32-15'))
 
+    def test_yuan_cuan_and_cuan_keep_distinct_exact_compounds(self):
+        self.assertRegex(self.entry('25-18'), r'\n𩌑\n[^\n]+\n\\textit\{qiwənX\} ‘a measure for goods')
+        self.assertRegex(self.entry('25-36'), r'\n鑹\n[^\n]+\n\\textit\{tshwanH\} ‘a small lance or spear’')
+        self.assertRegex(self.entry('25-37'), r'\n𩎑\n[^\n]+\n\\textit\{tswan\} ‘leather lashings')
+
+    def test_sui_and_shuai_keep_their_own_sacrificial_compounds(self):
+        sui = self.entry('31-21').split(r'\par ', 1)[0]
+        self.assertRegex(sui, r'\n𧑎\n[^\n]+\n\\textit\{tshiweyH\} ‘an insect’')
+        self.assertRegex(sui, r'\n𥛁\n[^\n]+\n\\textit\{khiwenH\} ‘sacrifice')
+        self.assertRegex(self.entry('31-24'), r'\n𦝭\n[^\n]+\n\\textit\{lwiyH\} ‘a blood sacrifice’')
+        self.assertNotIn('\n𦝭\n', self.entry('31-23').split(r'\par ', 1)[0])
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
