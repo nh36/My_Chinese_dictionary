@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 725 bounded series
+It covers 1,305 historical series identifiers, with 729 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3738,7 +3738,14 @@ The red spelling group relates 赬, 頳 and 䞓. Exact 奠 in
 food-storage gloss from the ritual offering and the printed
 stagnant-water comparison.
 
-**Next review batches.** Continue at 09-14. Clearing the frozen
+**成, 盈, 嬴 and 𡈼 reviewed.** Distinguish the two 盛 cuts,
+and keep the pillar apart from the printed 桯 comparison.
+The Qin surname, sea and profit words share a cut but not a
+gloss. Preserve the branches under 廷, 呈 and 聖. The three
+蜓 cuts include the separate gecko word. Comparisons of the
+shared material do not settle every historical onset.
+
+**Next review batches.** Continue at 09-18. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
