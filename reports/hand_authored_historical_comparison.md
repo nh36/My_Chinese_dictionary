@@ -3402,6 +3402,21 @@ the received breathing heads, and the exact 豕 cut
 adds a gloss without changing the inherited reading.
 The original, frozen and parsed totals are unchanged.
 
+### Chapter 7: 爾
+
+Exact readings under 嬭, 濔, 薾 and 瀰 move
+`07-20.json[2]`, `[3]`, `[5]` and `[10]` from exact to
+partial by widening the reading sets without dropping
+the archived forms. The frozen counts are 5,856 exact,
+479 partial, 36 different and 106 adjudicated literal
+no-reading keys. The original and parsed totals are unchanged.
+
+The printed 𤣔 (K. 0359k) retains its inherited reading.
+In the received 息淺 group, the spelling cited under 獮 is
+𤣗, not 𤣔. The rhyme-book attests the autumn hunt and
+‘kill’ under 獮; it does not settle the relationship between
+the two rare spellings.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

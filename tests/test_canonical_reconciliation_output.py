@@ -1121,6 +1121,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_er_distinguishes_exact_glosses_from_comparisons(self):
+        er = self.entry('07-20')
+        self.assertIn(r'\textit{ñieX} ‘you;', er)
+        self.assertIn(r'\textit{ṇeaX} ‘breast or milk’', er)
+        water = er.split('\n瀰', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn(r'\textit{myie} ‘the appearance of a great expanse of water’', water)
+        self.assertIn(r'\textit{myieX} ‘swollen water, in the cited ode’', water)
+        self.assertIn(r'\textit{neyX} ‘flowing water’', water)
+        spellings = er.split('\n𤣔', 1)[1].split(r'\begin{itemize}', 1)[0]
+        self.assertNotIn('autumn hunt', spellings.split('\n獮', 1)[0])
+        self.assertIn('autumn hunt', spellings.split('\n獮', 1)[1])
+
     def test_zhi_restores_the_independent_xiezhi_head(self):
         animal = self.entry('07-17')
         self.assertIn(r'\huge{廌}', animal)

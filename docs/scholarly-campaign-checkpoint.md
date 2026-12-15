@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 673 bounded series
+It covers 1,305 historical series identifiers, with 674 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3576,7 +3576,13 @@ from the received breathing heads, and refer to 舓 for
 the exact licking gloss. Exact 豕 gives the pig gloss;
 the historical rhyme alternatives remain open.
 
-**Next review batches.** Continue at 07-20. Clearing the frozen
+**爾 reviewed.** 兒氏 gives the pronoun and 邇 ‘near’; the
+luxuriance comparison is not a second exact head. Keep both
+嬭 readings and all three 瀰 readings, and distinguish the
+seal from the autumn hunt. Retain printed 𤣔 without
+claiming identity with received 𤣗.
+
+**Next review batches.** Continue at 07-21. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
