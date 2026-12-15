@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 990 are in the
-canonical document plan and 315 remain outside it.
-Of the inactive identifiers, 261 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 991 are in the
+canonical document plan and 314 remain outside it.
+Of the inactive identifiers, 260 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 545 same-series no-reading flags, 505 are in unclosed
+Of 541 same-series no-reading flags, 501 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 464 unclosed-series no-reading flags outside these
+That leaves 460 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 463 flags are in inactive
+the sell word 賣 `meaH`. The other 459 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1640,7 +1640,23 @@ Three frozen keys match exactly; 娓 retains and expands its
 frozen reading. Six historical surfaces differ only in display
 and two expand.
 
+**28-06 褱 — bounded review complete.** The 13 graphs and 17
+graph–reading pairs keep 胡怪 ‘collapse’ and 古壞 ‘destroy’
+apart from the inherited rising 壞, and distinguish exact 𡎯
+from 𣀤. Both 櫰 readings have distinct botanical glosses.
+Keep exact 瓌 apart from 瑰 with 鬼; distinguish the 戶乖
+head 𪊉 from its 乙皆 citation under 䴜. The function of 眔
+in the early graph and the historical relation between the two
+departing 壞 readings remain open. All four frozen keys match
+exactly; nine historical surfaces differ only in display and
+three expand.
+
 ## Deferred expansion beyond the reviewed series
+
+- **28-06 later 褱 spellings:** Compare the later clothing
+  variants of 褱 and the salt names across the 𪊉 and 䴜
+  traditions without treating every variant as an additional
+  Guangyun head.
 
 - **27-17 later food readings:** The Yupian uses 䬿 for
   porridge; the Taiwan Ministry of Education variant dictionary

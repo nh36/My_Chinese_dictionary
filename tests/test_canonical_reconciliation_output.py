@@ -844,6 +844,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(body, r'(?s)𤈦\n.{0,100}\\textit\{hiwɨyX\} ‘fire')
         self.assertNotIn('\n𤁵\n', body)
 
+    def test_huai_keeps_the_old_graphs_with_their_exact_departing_readings(self):
+        body = self.entry('28-06').split(r'\par ', 1)[0]
+        self.assertRegex(body, r'(?s)𡎯\n.{0,100}\\textit\{hweayH\} ‘collapse')
+        self.assertRegex(body, r'(?s)𣀤\n.{0,100}\\textit\{kweayH\} ‘damage')
+        self.assertIn(r'\textit{hwəyX} ‘break, the inherited rising reading', body)
+        salt = body.split('\n𪊉\n', 1)[1]
+        self.assertIn(r'\textit{qweay} ‘salt, a spelling of 䴜', salt)
+        self.assertNotIn('\n䴜\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

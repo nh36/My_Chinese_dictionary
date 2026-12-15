@@ -1173,3 +1173,12 @@ parsed same-series readings. 尾, 浘 and 𤈦 match exactly;
 娓 retains its inherited rising reading and adds three readings.
 Six historical surfaces differ only in display and two expand.
 The placement and head-graph dispositions leave 463 unadjudicated flags.
+
+### 28-06 褱: keep the collapsing and destroying readings separate
+
+The book has 8,164 parsed occurrences across 987 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,787 exact, 136 partial, 13 different, and 541 without
+parsed same-series readings. 褱, 懷, 壞 and 瓌 match exactly.
+Nine historical surfaces differ only in display and three expand.
+The placement and head-graph dispositions leave 459 unadjudicated flags.
