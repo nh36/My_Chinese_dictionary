@@ -888,6 +888,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{biyX} ‘collapse, overturn or destroy’', pi)
         self.assertIn(r'\textit{biyH} ‘be angry or pressed, as for preceding 𡚤’', self.entry('04-59'))
 
+    def test_reins_has_its_own_printed_series(self):
+        reins = self.entry('04-60')
+        self.assertIn(r'\huge{轡}', reins)
+        self.assertIn(r"\textit{piyH} ‘a horse's reins’", reins)
+        self.assertIn(r'\gsclink{05-36}', reins)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

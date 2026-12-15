@@ -1,0 +1,87 @@
+{
+  "id": "04-60",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "04-60",
+    "rhyme_section": 4,
+    "series_number": 60,
+    "k_tokens": [
+      "1237y"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 129
+  },
+  "resolved_series_root": {
+    "character": "轡",
+    "root": "pry",
+    "base_root": "pry",
+    "display_root": "pry",
+    "status": "provisional",
+    "source": "Schuessler's OCM reconstruction of the printed head; provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "轡",
+      "transliteration_latex": "{\\large{pry}},",
+      "render_latex": "轡\n{\\large{pry}},\n\\textit{piyH};",
+      "mand2mc_rows": [
+        {
+          "source_row_number": "9049"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "10279"
+        }
+      ],
+      "mc_resolution": {
+        "display_forms": [
+          "piyH"
+        ],
+        "authoritative_source": "Mand2MC"
+      }
+    }
+  ],
+  "canonical_reading_glosses": [
+    {
+      "id": "04-60-轡-piyH",
+      "status": "approved",
+      "target": {
+        "character": "轡",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9049"
+        }
+      },
+      "reading": "piyH",
+      "english": "a horse's reins",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2204",
+        "url": "https://ytenx.org/kyonh/sieux/2204/"
+      },
+      "fanqie": "兵媚切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact received head gives the reins and cites an older Shuowen form 𦆕. Karlgren interprets the early figure as the animal flanked by reins. The visual comparison with cloth and binding material does not prove Schuessler's tentative relationship to \\gsclink{05-36}.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "04-60, p. 104"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1237y"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2204"
+      }
+    ]
+  }
+}

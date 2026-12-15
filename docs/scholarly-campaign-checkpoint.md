@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 584 bounded series
-reviews complete. Of the 1,305 identifiers, 1,252 are in the canonical
-document plan and 53 remain outside it.
+It covers 1,305 historical series identifiers, with 585 bounded series
+reviews complete. Of the 1,305 identifiers, 1,253 are in the canonical
+document plan and 52 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-51 have none. The three originally flagged as cross-reference-only have
+50 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3359,7 +3359,12 @@ Mand2MC reading distinguished from the exact
 level bridge head 圯. Exact 奰 refers to
 preceding 𡚤, not 備.
 
-**Next review batches.** Continue with 04-60 onward. Clearing the frozen
+**轡 reviewed.** Restore the independent K. 1237y
+table. Exact 兵媚 gives the horse's reins. The early
+figure and the printed cloth comparison do not
+resolve their proposed historical relationship.
+
+**Next review batches.** Continue with 04-61 onward. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

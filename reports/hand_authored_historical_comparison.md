@@ -3086,6 +3086,13 @@ removing the archived 方美 reading. The frozen counts are
 5,937 exact, 403 partial, 31 different and 106 literal no-reading
 keys, all adjudicated. The original comparison is unchanged.
 
+### Chapter 4: 轡
+
+Restoring the independent 04-60 table brings the book to 9,667
+parsed occurrences across 1,250 series. The exact received
+reading is 兵媚. Frozen and original comparison counts are
+unchanged from the 絲–奰 review.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
