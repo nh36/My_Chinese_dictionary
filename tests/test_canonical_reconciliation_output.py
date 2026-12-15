@@ -348,6 +348,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{liəX} ‘the spine, also written 呂’', rest)
         self.assertIn(r'\textit{lu} ‘a black bow’', rest)
 
+    def test_nyu_keeps_the_four_distinct_xu_cuts(self):
+        section = self.entry('01-56')
+        for form, gloss in (
+            ('siəH', 'worn silk floss'), ('ṭhiəH', 'season or blend food'),
+            ('ṇiəH', 'a surname'), ('ṇaeH', 'silk threads tangled together'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}’', section)
+        tooth = self.entry('01-34')
+        self.assertIn(r'{\large{\textsuperscript{aur·}}}', tooth)
+        self.assertNotIn('xxx', tooth)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

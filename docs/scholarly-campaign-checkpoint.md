@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 399 bounded series
+It covers 1,305 historical series identifiers, with 400 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3039,8 +3039,14 @@ word 呂. Keep its inherited position under 旅 without assigning
 that sense to the troop. The earlier colour use of 玈 is
 separate from the exact black-bow gloss.
 
+**女 reviewed.** Distinguish 女 as a noun from giving in
+marriage, all four exact 絮 heads and both cuts of 帑.
+Keep the inherited reservation about 拏. In completed 01-34,
+retain the ear label on 耶 without the provisional phonetic
+placeholder, leaving both inherited 牙 blocks intact.
+
 **Next review batches.** Continue in Schuessler order
-with 01-56 女, then the
+with 01-58 觕, 01-59 麤, 01-60 初 and 01-61 素, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

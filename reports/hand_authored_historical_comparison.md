@@ -2711,3 +2711,13 @@ The original comparison now has 446 identical displays,
 All ten changes are display-only, including the spine gloss for
 the inherited 膂 under 旅. Frozen counts and no-reading
 dispositions are unchanged.
+
+### Chapter 1: 女 and the inherited 耶 display
+
+The book has 9,638 parsed occurrences across 1,246 series.
+The original comparison now has 427 identical displays,
+368 display-only differences and 117 reading-set differences.
+The three new reading-set flags are 如, 絮 and 帑. The scoped
+耶 change removes a display placeholder in already-reviewed
+01-34; it does not change the reading or the series count.
+Frozen counts and no-reading dispositions are unchanged.
