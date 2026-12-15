@@ -1223,6 +1223,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{taeṅX} ‘strike or hit’', striking)
         self.assertIn(r'\textit{teṅX} ‘drunk, in 酩酊’', intoxication)
 
+    def test_chapter_nine_separates_ritual_offering_from_stored_food(self):
+        offering = self.entry('09-13')
+        self.assertIn(r'\textit{denH} ‘set out a ritual offering;', offering)
+        self.assertIn(r'\textit{teṅH} ‘store or set out food, following preceding 飣’', offering)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

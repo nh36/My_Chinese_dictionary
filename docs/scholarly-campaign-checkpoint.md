@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 723 bounded series
+It covers 1,305 historical series identifiers, with 725 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3731,7 +3731,14 @@ the parrot and jar. Under 丁, distinguish cyclical and chopping
 uses, restore both 打 cuts and the 酊 intoxication entry, and
 preserve the 亭 and 正 subgroups and both 定 readings.
 
-**Next review batches.** Continue at 09-12. Clearing the frozen
+**鼎 and 奠 reviewed.** Distinguish the tripod from uprightness
+in the inherited hierarchy and keep all three exact 偵 cuts.
+The red spelling group relates 赬, 頳 and 䞓. Exact 奠 in
+丁定 follows 飣, not the forehead entry 定; distinguish that
+food-storage gloss from the ritual offering and the printed
+stagnant-water comparison.
+
+**Next review batches.** Continue at 09-14. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

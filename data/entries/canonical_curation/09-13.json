@@ -993,5 +993,118 @@
     "base_root": "tiṅ",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "09-13-奠-denH",
+      "status": "approved",
+      "target": {
+        "character": "奠",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2673"
+        }
+      },
+      "reading": "denH",
+      "english": "set out a ritual offering; also arrange or settle",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2699",
+        "url": "https://ytenx.org/kyonh/sieux/2699/"
+      },
+      "fanqie": "堂練切"
+    },
+    {
+      "id": "09-13-奠-teṅH",
+      "status": "approved",
+      "target": {
+        "character": "奠",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2673"
+        }
+      },
+      "reading": "teṅH",
+      "english": "store or set out food, following preceding 飣",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2998",
+        "url": "https://ytenx.org/kyonh/sieux/2998/"
+      },
+      "fanqie": "丁定切"
+    },
+    {
+      "id": "09-13-鄭-ḍieṅH",
+      "status": "approved",
+      "target": {
+        "character": "鄭",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2676"
+        }
+      },
+      "reading": "ḍieṅH",
+      "english": "earnest, in 鄭重; also the place name Zheng and a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2979",
+        "url": "https://ytenx.org/kyonh/sieux/2979/"
+      },
+      "fanqie": "直正切"
+    },
+    {
+      "id": "09-13-躑-ḍiek",
+      "status": "approved",
+      "target": {
+        "character": "躑",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2677"
+        }
+      },
+      "reading": "ḍiek",
+      "english": "halt without advancing, in 躑躅",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3657",
+        "url": "https://ytenx.org/kyonh/sieux/3657/"
+      },
+      "fanqie": "直炙切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "09-13-奠-teṅH-add",
+      "status": "approved",
+      "target": {
+        "character": "奠",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2673"
+        }
+      },
+      "add_display_forms": [
+        "teṅH"
+      ],
+      "provenance": "Exact Guangyun 丁定 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 堂練 head gives the ritual offering and the transmitted settling gloss. Exact 丁定 follows 飣, not the earlier 定 forehead head in the same group. Keep the printed settling comparison with 定 (\\gsclink{09-11}) separate from a second exact falling head of the same form. The level stagnant-water comparison remains distinct from the headed offering word. Preserve 鄭 and its checked 躑 branch without merging the place name and the action of stopping.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "09-13, p. 138"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 363"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2699, 2979, 2998, 3657"
+      }
+    ]
   }
 }
