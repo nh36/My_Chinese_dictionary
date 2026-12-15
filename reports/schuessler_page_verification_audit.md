@@ -6,8 +6,8 @@ Direct print-source inspection for the active Baxter--Sagart / Schuessler pairs.
 
 | gsc_id | printed / pdf | source head graph | source K/GSR | source header raw | listed characters | cross-ref target | relation marker | notes | confidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04-26 | 97 / 122 | 齒 | K.961 | `4-26 =K. 961           Man d.       MC            LHan                OCM` | `止, 旹, 詩, 邿, 趾, 待, 沚, 特, 等, 芷, ...` | 04-29 | see; later-added phonetic | Page 97 points to 04-29; page 98 says the phonetic was added later. | high |
-| 04-29 | 98 / 123 | 止 | K.961-1 | `4-29 = K. 961-1 Mand.            MC            LHan                OCM` | `止, 旹, 詩, 邿, 趾, 待, 沚, 特, 等, 芷, ...` | 04-26 | later-added phonetic | Separate entry; no explicit reverse cross-reference. | high |
+| 04-26 | 97 / 122 | 止 | K.961 | `4-26 =K. 961           Man d.       MC            LHan                OCM` | `止, 趾, 沚, 芷, 祉, 齒, 寺, 詩, 邿, 時, ...` | 04-29 | see; later-added phonetic | The 齒 row on page 97 points to 04-29. | high |
+| 04-29 | 98 / 123 | 齒 | K.961-1 | `4-29 = K. 961-1 Mand.            MC            LHan                OCM` | `齒` | 04-26 | later-added phonetic | Independent 齒 table; the note says the 止 phonetic was added later, without an explicit reverse cross-reference. | high |
 
 ## 05-37 / 13-74
 

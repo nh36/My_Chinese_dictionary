@@ -342,10 +342,10 @@ sets. 哥 and 奇 also recur as headings for their derived branches.
 The 6,477 frozen proposal categories
 are unchanged. Repeated headings are occurrences, not new graphs.
 
-### 04-29 止 cross-reference disposition
+### 04-29 齒 cross-reference disposition
 
 All 25 frozen 04-29 graph–reading keys match exactly at the
-canonical 04-26 齒 destination. Of the 88 historical surfaces,
+canonical 04-26 止 destination. Of the 88 historical surfaces,
 85 have the same literal graph and reading set there. The two
 archived 特 surfaces with `dok` use the Baxter transcription of
 canonical `dək`; Mand2MC gives both side by side. The remaining
@@ -2990,6 +2990,17 @@ parsed occurrences across 1,247 series. Exact added cuts make
 The frozen counts are 5,970 exact, 372 partial, 29 different and
 106 literal no-reading keys, all adjudicated. The original
 comparison is unchanged.
+
+### Chapter 4: 止, 之, 市 and 齒
+
+The printed headings are 止 at 04-26 and 齒 at 04-29; the
+independent teeth table remains represented by a cross-reference in
+the canonical dictionary. The 25 archived placements at 04-26
+are unchanged. Exact added cuts make 畤 and 洔 partial without
+removing archived readings. The book still has 9,659 parsed
+occurrences across 1,247 series; the frozen counts are 5,968 exact,
+374 partial, 29 different and 106 literal no-reading keys, all
+adjudicated. The original comparison is unchanged.
 
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 

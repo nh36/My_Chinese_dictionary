@@ -756,6 +756,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         tai_woman = tai.split('\n嬯\n', 1)[1]
         self.assertIn(r'\textit{dəy} ‘dull or slow-witted’', tai_woman)
 
+    def test_zhi_and_chi_keep_the_exact_cuts_and_canonical_cross_reference(self):
+        stop = self.entry('04-26')
+        for reading, gloss in (
+            ('ciX', 'a site for sacrifice to the Five Emperors'),
+            ('jiX', 'a sacrificial site, referred to the 諸市 cut'),
+            ('ḍiX', 'store or lay up'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', stop)
+        self.assertIn(r'齒~\gsclink{04-29}', stop)
+        self.assertIn(r'see 止~\gsclink{04-26}', self.entry('04-29'))
+        self.assertIn(r'柹 and 柿 at \gsclink{26-28}', self.entry('04-28'))
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

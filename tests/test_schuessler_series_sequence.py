@@ -606,27 +606,15 @@ class SchuesslerSeriesSequenceTests(unittest.TestCase):
             msg=f"01-02 status '{status}' is not a positive-agreement status",
         )
 
-    def test_04_29_schuessler_head_is_止_not_齒(self) -> None:
-        """04-29 Schuessler source head is 止 (verified). Wikiversity first character
-        should not override this."""
+    def test_04_26_and_04_29_keep_their_printed_heads(self) -> None:
         csv_path = ROOT / "data/derived/wikiversity_gsc_crosscheck.csv"
         if not csv_path.exists():
             self.skipTest("Wikiversity crosscheck CSV not yet generated.")
         with csv_path.open(newline="", encoding="utf-8") as fh:
-            rows = list(csv.DictReader(fh))
-        row = next((r for r in rows if r.get("gsc_id") == "04-29"), None)
-        if row is None:
-            self.skipTest("04-29 not in crosscheck CSV.")
-        sch_head = row.get("schuessler_source_head", "")
-        if sch_head:  # only check if a source head is recorded
-            self.assertEqual(
-                sch_head, "止",
-                msg=f"04-29 schuessler_source_head should be '止', got '{sch_head}'",
-            )
-        self.assertNotEqual(
-            sch_head, "齒",
-            msg="04-29 schuessler_source_head must not be 齒 (that is 04-26's head)",
-        )
+            rows = {row["gsc_id"]: row for row in csv.DictReader(fh)}
+        self.assertEqual(rows["04-26"]["schuessler_source_head"], "止")
+        self.assertEqual(rows["04-29"]["schuessler_source_head"], "齒")
+        self.assertEqual(rows["04-26"]["wikiversity_cgsr_first_character"], "齒")
 
     def test_all_bs_active_pairs_have_crosscheck_rows(self) -> None:
         """All 13 active B&S GSC IDs must have rows in the Wikiversity crosscheck."""

@@ -36,8 +36,8 @@ Wikiversity first_character is the first CJK in the parsed section (not necessar
 
 | GSC ID | Sch. source head | Sch. K | Wiki CGSR first char | Wiki B&S first char | K agreement |
 | --- | --- | --- | --- | --- | --- |
-| `04-26` | 齒 | 961 | 齒 | 齒 | base-token-agrees |
-| `04-29` | 止 | 961 | 齒 | 齒 | base-token-agrees |
+| `04-26` | 止 | 961 | 齒 | 齒 | base-token-agrees |
+| `04-29` | 齒 | 961 | 齒 | 齒 | base-token-agrees |
 | `05-37` | — | 1062 | 冒 | 冒 | base-token-agrees |
 | `13-74` | — | 1062 | 冒 | 冒 | base-token-agrees |
 | `15-07` | — | 1009 | 蟲 | 蟲 | base-token-agrees |

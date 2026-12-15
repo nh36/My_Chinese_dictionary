@@ -67,8 +67,8 @@ ACTIVE_BS_PAIRS = [
 
 # Source-verified Schuessler head graphs — authoritative; Wikiversity cannot override.
 VERIFIED_SCHUESSLER_HEADS = {
-    "04-26": "齒",
-    "04-29": "止",
+    "04-26": "止",
+    "04-29": "齒",
     "27-20": "虫",
 }
 

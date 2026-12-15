@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 550 bounded series
+It covers 1,305 historical series identifiers, with 554 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -770,8 +770,8 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 of the nasal-final readings remains unresolved.
 
 Of 106 same-series no-reading flags, 43 are in unclosed
-series. All 25 flags under 04-29 止 have now
-been verified at the canonical 04-26 齒 cross-reference destination.
+series. All 25 flags under 04-29 齒 have now
+been verified at the canonical 04-26 止 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
 All four 13-74 冒 flags also match the 05-37 destination.
 The three 25-35 耎 flags at 10-31 需 are accounted for
@@ -3273,10 +3273,18 @@ sense from the external comparisons. Restore the
 printed 嬯 with the exact 徒哀 dullness gloss distinct
 from the 臺 terrace and the servant comparison.
 
-**Next review batches.** Continue with 04-26–04-29
-(止, 之, 市 and 齒), then the other unclosed active and
-inactive identifiers. Clearing the frozen no-reading
-queue is not campaign completion.
+**止, 之, 市 and 齒 reviewed.** Correct the reversed
+printed labels: p. 97 gives 04-26 止; p. 98 has an
+independent 04-29 齒 table. Retain the canonical 齒
+placement and cross-reference. Keep both 洔 and three
+畤 cuts, and the arrow sense under 志. Link the
+persimmon spellings to 26-28 rather than importing a
+second reading into market 市.
+
+**Next review batches.** Continue with 04-30 㠯/以 and
+04-31–04-34 已, 巳, 辭 and 頤, then the other unclosed
+identifiers. Clearing the frozen no-reading queue is
+not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27
