@@ -1835,3 +1835,12 @@ are 5,940 exact, 197 partial, 15 different, and 325 without
 parsed same-series readings. 答 and 荅 match; 嗒 expands.
 Two local surfaces differ in readings and two in display only.
 Prior dispositions leave 243 unadjudicated no-reading flags.
+
+### 37-10 眔: separate the exact drinking cut and the full 遝 branch
+
+The book has 8,800 parsed occurrences across 1,054 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,942 exact, 198 partial, 15 different, and 322 without
+parsed same-series readings. 眔 and 遝 match; 嚃 expands.
+Two local surfaces differ in readings and three in display only.
+Prior dispositions leave 240 unadjudicated no-reading flags.

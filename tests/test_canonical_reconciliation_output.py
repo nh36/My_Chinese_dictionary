@@ -1529,6 +1529,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{thap} ‘forgetful', taste)
         self.assertIn(r'\textit{thəp} ‘as if', taste)
 
+    def test_da_eye_graph_nests_the_whole_dap_compounds(self):
+        body = self.entry('37-10')
+        eye, reach = body.split(r'\item {\Large{遝}}', 1)
+        self.assertIn('\n𥄳\n', eye)
+        self.assertIn('\n𣯉\n', eye)
+        self.assertIn(r'\textit{thəp} ‘drink or gulp down', reach)
+        self.assertIn(r'\textit{theyH} ‘drink without chewing', reach)
+        self.assertIn(r'\textit{thwəyH} ‘drink without chewing', reach)
+        self.assertIn('\n𣝋\n', reach)
+        self.assertNotIn('\n沓\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
