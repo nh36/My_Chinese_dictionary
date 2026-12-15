@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 979 are in the
-canonical document plan and 326 remain outside it.
-Of the inactive identifiers, 272 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 980 are in the
+canonical document plan and 325 remain outside it.
+Of the inactive identifiers, 271 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 589 same-series no-reading flags, 549 are in unclosed
+Of 585 same-series no-reading flags, 545 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 508 unclosed-series no-reading flags outside these
+That leaves 504 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 507 flags are in inactive
+the sell word 賣 `meaH`. The other 503 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1512,7 +1512,25 @@ labials remain open. Three frozen keys are exact, and
 the inherited transcription. Three historical surfaces
 differ only in display and two expand.
 
+**23-31 面 — bounded review complete.** The 15 graphs and
+17 graph–reading pairs keep exact 𡇢 and 靣, and distinguish
+the departing 偭 ‘face toward’ from rising 偭 ‘turn away,
+oppose’. 湎 shares its drinking word with the 酉 spelling
+䤄; 緬 keeps the distinct ‘distant’ and ‘fine silk’ senses.
+Keep the level and rising 媔 glosses and the received 面
+phonetic of 麵 and 蝒; their alternates 麪 and 𧉄 belong
+with 丏 in a graphic inventory. 面 in 靧 or 靨 is semantic.
+The relationship of the rising derivatives to the departing
+head remains open. 面, 湎 and 緬 match the frozen keys
+exactly; 偭 expands. Six historical surfaces differ only
+in display and two expand.
+
 ## Deferred expansion beyond the reviewed series
+
+- **23-31 later spellings and semantic compounds:** Collate
+  𥾝 with 緬 and the later 喕 and 腼 records separately.
+  Keep the 靦 variant tradition and the larger inventory of
+  compounds with semantic 面 out of the phonetic inventory.
 
 - **23-26 vehicle and later spellings:** Collate 䡻 against
   䡑 in the carriage-part tradition; the Yupian and Shiming

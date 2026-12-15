@@ -741,6 +741,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𥸅\n', basket)
         self.assertNotIn('\n蝙\n', body)
 
+    def test_mian_distinguishes_the_opposing_senses_of_turning(self):
+        body = self.entry('23-31').split(r'\par ', 1)[0]
+        facing = body.split('\n偭\n', 1)[1].split('\n緬\n', 1)[0]
+        self.assertIn(r"\textit{myienX} ‘turn one's back on or go against’", facing)
+        self.assertIn(r"\textit{myienH} ‘face or turn toward’", facing)
+        flour = body.split('\n麵\n', 1)[1].split(r'\begin{itemize}', 1)[0]
+        self.assertIn(r"\textit{menH} ‘wheat flour", flour)
+        self.assertNotIn(r'\textit{myienH}', flour)
+        self.assertNotIn('\n麪\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

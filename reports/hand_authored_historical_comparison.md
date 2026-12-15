@@ -1063,3 +1063,13 @@ parsed same-series readings. 臱, 櫋 and 邊 match exactly;
 籩 expands. Three historical surfaces differ only in display
 and two expand. The placement and head-graph dispositions
 leave 507 unadjudicated flags.
+
+### 23-31 面: preserve the opposing senses and exact flour spelling
+
+The book has 8,048 parsed occurrences across 976 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,758 exact, 121 partial, 13 different, and 585 without
+parsed same-series readings. 面, 湎 and 緬 match exactly;
+偭 expands. Six historical surfaces differ only in display
+and two expand. The placement and head-graph dispositions
+leave 503 unadjudicated flags.
