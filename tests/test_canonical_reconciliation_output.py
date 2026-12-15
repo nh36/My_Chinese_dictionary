@@ -817,6 +817,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{śiyX}', excrement)
         self.assertNotIn(r'\textit{xjij}', excrement)
 
+    def test_xi_keeps_the_departing_sweeping_reading_apart_from_the_inherited_rising(self):
+        body = self.entry('26-31').split(r'\par ', 1)[0]
+        water = body.split('\n洒\n', 1)[1].split('\n哂\n', 1)[0]
+        self.assertIn(r'\textit{seyX} ‘wash or cleanse', water)
+        self.assertIn(r'\textit{ṣeayX} ‘sprinkle, the rising reading', water)
+        self.assertIn(r'\textit{ṣeaH} ‘sprinkle and sweep’', water)
+        self.assertIn('\n𠧪\n', body)
+        self.assertIn('\n𠧧\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

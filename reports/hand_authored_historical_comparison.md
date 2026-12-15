@@ -1144,3 +1144,13 @@ expands, and the excrement reading of 屎 remains at 26-19.
 Four historical surfaces differ only in display and four have
 a changed reading set. The placement and head-graph dispositions
 leave 475 unadjudicated flags.
+
+### 26-31 西: separate the early spellings and the departing 洒 reading
+
+The book has 8,127 parsed occurrences across 984 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,776 exact, 135 partial, 13 different, and 553 without
+parsed same-series readings. 西 and 哂 match exactly;
+栖 and 洒 expand. Two historical surfaces differ only in
+display and two expand. The placement and head-graph
+dispositions leave 471 unadjudicated flags.

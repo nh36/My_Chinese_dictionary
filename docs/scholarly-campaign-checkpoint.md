@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 987 are in the
-canonical document plan and 318 remain outside it.
-Of the inactive identifiers, 264 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 988 are in the
+canonical document plan and 317 remain outside it.
+Of the inactive identifiers, 263 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 557 same-series no-reading flags, 517 are in unclosed
+Of 553 same-series no-reading flags, 513 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 476 unclosed-series no-reading flags outside these
+That leaves 472 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 475 flags are in inactive
+the sell word 賣 `meaH`. The other 471 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1606,7 +1606,24 @@ and leave the precise sense of the departing 屍 gloss open.
 Four historical surfaces differ only in display and four
 have a changed reading set.
 
+**26-31 西 — bounded review complete.** The 11 graphs and
+16 graph–reading pairs distinguish the old spellings 卤,
+𠧪/𠧧, 卥 and 㢴 in their respective witnesses. Both readings
+of 栖 stand with the exact 西 spelling; 26-26 preserves its
+comparison with 棲. Keep both readings of 粞. The received
+先禮 washing and 所賣 sweeping readings of 洒 are not the
+inherited `senX` and `ṣeayX` comparison forms. Keep 茜 with
+西 apart from 蒨 and the reading-specific relations to 洗
+and 灑 explicit. The early readings and formation of 西 and
+its proposed phonetic role in 迺 remain open. 西 and 哂
+match exactly; 栖 and 洒 expand. Two historical surfaces
+differ only in display and two expand.
+
 ## Deferred expansion beyond the reviewed series
+
+- **26-31 later spellings and loan uses:** Review exact 晒
+  and 曬 sources and the 洒/洗/灑 variant network separately.
+  Do not project later spellings onto the early 西 graphs.
 
 - **26-20 later bird and excrement variants:** Collate 𨾈, 䲩
   and 𡱁 in their exact witnesses. Review the wider 𦳊 and 矢
