@@ -2721,3 +2721,12 @@ The three new reading-set flags are 如, 絮 and 帑. The scoped
 耶 change removes a display placeholder in already-reviewed
 01-34; it does not change the reading or the series count.
 Frozen counts and no-reading dispositions are unchanged.
+
+### Chapter 1: 觕, 麤, 初 and 素
+
+The book has 9,638 parsed occurrences across 1,246 series.
+The original comparison now has 423 identical displays,
+371 display-only differences and 118 reading-set differences.
+Only 觕 changes its reading set, with the exact rising horn
+and checked 觸 witnesses. Frozen counts and no-reading
+dispositions are unchanged.

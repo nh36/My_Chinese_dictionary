@@ -1,0 +1,91 @@
+{
+  "id": "01-58",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-58",
+    "rhyme_section": 1,
+    "series_number": 58,
+    "k_tokens": [
+      "65"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 84
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-58-觕-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-58:1",
+      "character": "觕",
+      "before": "\\textit{tshu};\t%tshu\t0065a",
+      "after": "\\textit{tshu} ‘coarse or rough; used of an incursion in the Gongyang’;\t%tshu\t0065a\n\\textit{dzuX} ‘of an ox horn, point straight down’;\n\\textit{chiəwk} ‘strike or knock against, an old spelling of 觸’;",
+      "readings": [
+        {
+          "reading": "tshu",
+          "fanqie": "倉胡切",
+          "english_gloss": "coarse or rough; used of an incursion in the Gongyang",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 293",
+            "url": "https://ytenx.org/kyonh/sieux/293/"
+          }
+        },
+        {
+          "reading": "dzuX",
+          "fanqie": "徂古切",
+          "english_gloss": "of an ox horn, point straight down",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1383",
+            "url": "https://ytenx.org/kyonh/sieux/1383/"
+          }
+        },
+        {
+          "reading": "chiəwk",
+          "fanqie": "尺玉切",
+          "english_gloss": "strike or knock against, an old spelling of 觸",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 3250",
+            "url": "https://ytenx.org/kyonh/sieux/3250/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The three exact Guangyun placements of 觕 are not one reading set for one word. At level 倉胡 the Gongyang citation contrasts the coarse incursion 侵 with the more exact attack 伐. The Jiyun groups this spelling with 粗 and 麤 for the coarse word (\\gsclink{01-57}, \\gsclink{01-59}). Rising 徂古 instead describes a downward-pointing ox horn. Checked 尺玉 makes 觕 an old spelling of 觸, ‘strike against’. The received Shuowen does not have an independent entry for 觕. Karlgren relates the seal form to an ox and a horn, while the printed series only gives the level coarse word. Keep the variant usages separate; graphic shape does not establish which early word was primary.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-58, p. 59"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 65"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 293, 1383, 3250"
+      },
+      {
+        "work": "春秋公羊傳",
+        "citation": "莊公十年"
+      },
+      {
+        "work": "集韻",
+        "citation": "模, 粗、觕、麤"
+      },
+      {
+        "work": "Mand2MC",
+        "citation": "觕 row 582; 觸 row 8962"
+      }
+    ]
+  }
+}

@@ -359,6 +359,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'{\large{\textsuperscript{aur·}}}', tooth)
         self.assertNotIn('xxx', tooth)
 
+    def test_cu_distinguishes_roughness_horn_and_checked_variant(self):
+        section = self.entry('01-58')
+        for form, gloss in (
+            ('tshu', 'coarse or rough'), ('dzuX', 'of an ox horn'),
+            ('chiəwk', 'strike or knock against'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}', section)
+        self.assertIn(r'\textit{tshu} ‘go far', self.entry('01-59'))
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
