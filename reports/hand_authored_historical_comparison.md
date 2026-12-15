@@ -2287,3 +2287,11 @@ exact, 221 partial, 21 different, and 204 no-reading keys.
 The four formerly unmatched frozen keys now have same-series
 readings. The restored printed 29-40 table has no frozen key;
 101 flags across 90 series remain unadjudicated.
+
+### Chapter 29: ten bounded reviews
+
+The book has 9,218 parsed occurrences across 1,165 series.
+The original comparison is unchanged. Frozen curation has 6,037
+exact, 224 partial, 22 different, and 194 no-reading keys.
+Ten formerly unmatched keys now have same-series readings;
+91 flags across 80 series remain unadjudicated.

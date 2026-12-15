@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 255 bounded series
-reviews complete. Of the 1,305 identifiers, 1,159 are in the canonical
-document plan and 146 remain outside it.
-Of the inactive identifiers, 93 have a historical generated record and
+It covers 1,305 historical series identifiers, with 265 bounded series
+reviews complete. Of the 1,305 identifiers, 1,169 are in the canonical
+document plan and 136 remain outside it.
+Of the inactive identifiers, 83 have a historical generated record and
 53 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 204 same-series no-reading flags, 144 are in unclosed
+Of 194 same-series no-reading flags, 134 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -783,10 +783,10 @@ The 16-36 髟 flag is an intentional source cross-reference:
 the two biao cuts print at 13-71 and the retroflex cut at 36-24.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 102 unclosed-series no-reading flags outside these
+That leaves 92 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 101 flags are in inactive
+the sell word 賣 `meaH`. The other 91 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2723,9 +2723,21 @@ with 眔 remains unresolved. 28-03 夔 keeps exact 犪 and 躨
 without absorbing the disputed wiping graph 𢆃. 28-19 夊
 keeps both slow-walking cuts distinct from 夂.
 
-**Next review batches.** Review the prepared chapter 29 and
-30–31 packets, collating printed members such as 鴄 and independently
-cut whole-graph compounds such as 𦨇. For 位, preserve the printed
+**Ten chapter 29 bounded reviews complete.** 鞂 is the straw
+spelling with 禾, distinct from the 皆 and 吉 variants and from
+the rubbing word 戛. 棄 retains 弃 as historical old writing.
+屆 retains the separate checked Jiyun arrival reading; the other
+cuts of 艐 do not transfer to 屆. 實, 逸, and 佾 keep distinct
+glosses and families. 臸 has both arrival cuts; exact 㬜 stays
+with 晉. 瑟 retains the wind, jade and silk compounds, and 閉
+retains exact tree 𣘥 with voiced Guangyun and also unvoiced
+Jiyun evidence. 匹 retains printed duck graph 鴄 without
+calling it an exact Guangyun head for 鵯.
+
+**Next review batches.** Review the prepared chapter 30–31
+packets, including independently cut whole-graph compounds
+such as 𦨇. Chapter 32 facsimile inspection identifies printed
+32-25 as 尹 under K. 1251l, not the archived 覦. For 位, preserve the printed
 K. 520 placement at 37-15 but review the exact readings of
 莅 and 涖 there rather than duplicating them at 31-07.
 

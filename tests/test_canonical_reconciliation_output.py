@@ -72,6 +72,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(ji, r'\n郋\n[^\n]+\n\\textit\{hey\} ‘a village name’')
         self.assertIn('\n𣽍\n', ji.split(r'\item {\Large{臮}}', 1)[1])
 
+    def test_chapter_29_distinguishes_later_and_exact_reading_witnesses(self):
+        arrive = self.entry('29-04').split('\n艐\n', 1)[0]
+        self.assertIn(r'\textit{keayH} ‘arrive; come to rest', arrive)
+        self.assertIn(r'\textit{keat} ‘arrive’', arrive)
+        tree = self.entry('29-37').split('\n𣘥\n', 1)[1].split(r'\par ', 1)[0]
+        for reading in ('beyH', 'peyH'):
+            self.assertIn(r'\textit{' + reading + '} ‘a kind of tree’', tree)
+        duck = self.entry('29-38').split(r'\par ', 1)[0]
+        self.assertRegex(duck, r'\n鴄\n[^\n]+\n\\textit\{phyit\} ‘a bird; a duck in the Yupian')
+        self.assertNotIn('\n鵯\n', duck)
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
