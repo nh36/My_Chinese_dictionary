@@ -1486,3 +1486,12 @@ parsed same-series readings. 鴈 and 雁 match exactly; 厂
 adds rising 呼旱. Three local surfaces flag a reading
 difference and eight differ only in display. The prior
 dispositions leave 354 unadjudicated no-reading flags.
+
+### 24-25 善: retain the exact doublets and voiceless derivative group
+
+The book has 8,447 parsed occurrences across 1,017 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,866 exact, 165 partial, 13 different, and 433 without
+parsed same-series readings. 善, 膳 and 繕 match exactly.
+Seven local surfaces differ only in display. The prior
+dispositions leave 351 unadjudicated no-reading flags.

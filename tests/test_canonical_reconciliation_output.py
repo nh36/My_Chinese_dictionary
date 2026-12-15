@@ -1149,6 +1149,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṅanH} ‘the color of fire’', fire)
         self.assertNotIn(r'\textit{ṅaenH}', fire)
 
+    def test_shan_keeps_the_prefecture_separate_from_departing_shanshan(self):
+        body = self.entry('24-25').split(r'\par ', 1)[0]
+        place = body.split('\n鄯\n', 1)[1].split('\n僐\n', 1)[0]
+        self.assertIn(r'\textit{jienX} ‘Shan Prefecture', place)
+        self.assertIn(r'\textit{jienH} ‘in Shanshan', place)
+        self.assertIn(r'\textit{cienX} ‘the opening of the ear’', body)
+        self.assertIn('\n譱\n', body)
+        self.assertNotIn('\n𢵈\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
