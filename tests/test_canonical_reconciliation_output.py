@@ -38,6 +38,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
                               ('26-25', 'niy'), ('26-29', 'niy₂')]:
             self.assertIn('\\large{' + value + '}', self.entry(series))
 
+    def test_chapter_26_distinguishes_direct_compounds_and_reading_witnesses(self):
+        hairpin = self.entry('26-01').split(r'\par ', 1)[0]
+        self.assertRegex(hairpin, r'\n䗗\n[^\n]+\n\\textit\{key\} ‘a firefly’')
+        self.assertNotIn('\n枅\n', hairpin)
+        divination = self.entry('26-02').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{kheyX} ‘consult divination’', divination.split('\n乩\n')[0])
+        self.assertIn(r'\textit{leyX} ‘tread, as in treading on frost’', self.entry('26-22'))
+        self.assertRegex(self.entry('26-36'), r'\n獅\n[^\n]+\n\\textit\{ṣiy\} ‘a dog bearing two pups')
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)

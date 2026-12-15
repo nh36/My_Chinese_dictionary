@@ -1,0 +1,118 @@
+{
+  "id": "26-02",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "26-02",
+    "rhyme_section": 26,
+    "series_number": 2,
+    "k_tokens": [
+      "587"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 301
+  },
+  "resolved_series_root": {
+    "character": "卟",
+    "root": "ki",
+    "display_root": "ki",
+    "source": "Retained from the historical proposal for 26-02",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "卟",
+      "transliteration_latex": "{\\large{ki}},",
+      "render_latex": "卟\n{\\large{ki}},\n\\textit{key};\n\\textit{kheyX};",
+      "mc_resolution": {
+        "display_forms": [
+          "key",
+          "kheyX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "key",
+          "english": "consult divination to decide a doubt",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 303",
+              "url": "https://ytenx.org/kyonh/sieux/303/"
+            }
+          ],
+          "fanqie": "古奚切"
+        },
+        {
+          "status": "approved",
+          "reading": "kheyX",
+          "english": "consult divination",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1402",
+              "url": "https://ytenx.org/kyonh/sieux/1402/"
+            }
+          ],
+          "fanqie": "康禮切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "乩",
+      "transliteration_latex": "{\\large{ki}},",
+      "render_latex": "乩\n{\\large{ki}},\n\\textit{key};",
+      "mc_resolution": {
+        "display_forms": [
+          "key"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "key",
+          "english": "consult divination, a spelling of 卟",
+          "sources": [
+            {
+              "work": "集韻",
+              "location": "平聲・齊, p. 96",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=388&la=1"
+            }
+          ],
+          "fanqie": "堅奚切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The Shuowen takes 口 and 卜 and compares 稽 for the sound. Duan Yucai questions the received citation of the Shu and treats 乩 as a colloquial spelling. The Jiyun gives a level parallel in 乩 and retains the rising cut as 遣禮. Exact 康禮 is the aspirated cut with 啓 (\\gsclink{26-04}), not an unaspirated rising counterpart to 古奚. It repeats the divination gloss, so the two cuts do not establish a semantic alternation. Do not conflate the divination graph with same-cut 稽 or with the later use of 乩 for spirit-writing.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "26-02 (K. 587), p. 276"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 587"
+      },
+      {
+        "work": "教育部異體字字典",
+        "location": "卟",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=80122&la=1"
+      },
+      {
+        "work": "教育部異體字字典",
+        "location": "乩",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=388&la=1"
+      }
+    ]
+  }
+}
