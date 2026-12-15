@@ -1671,9 +1671,10 @@
       "mand_bs_mc_disagreement": false,
       "mc_resolution": {
         "status": "mand2mc-authoritative",
-        "authoritative_source": "mand2mc",
+        "authoritative_source": "Mand2MC for min; editorial Guangyun collation for mwəy",
         "display_forms": [
-          "min"
+          "min",
+          "mwəy"
         ],
         "mand2mc_nwh_forms": [
           "min"
@@ -1767,7 +1768,7 @@
         "semantic_component": "玉"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{gem·}myn₂}},",
-      "render_latex": "玟\t%min2\n{\\large{\\textsuperscript{gem·}myn₂}},\n\\textit{min};\t%0475o",
+      "render_latex": "玟\t%min2\n{\\large{\\textsuperscript{gem·}myn₂}},\n\\textit{min};\t%0475o\n\\textit{mwəy};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1778,7 +1779,39 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "文"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "min",
+          "english": "a fine stone ranked below jade, a spelling of 珉",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 428, cited under 珉",
+              "url": "https://ytenx.org/kyonh/sieux/428/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "mwəy",
+          "english": "a kind of fine stone, in 玟瑰",
+          "fanqie": "莫杯切",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 368",
+              "url": "https://ytenx.org/kyonh/sieux/368/"
+            },
+            {
+              "work": "教育部異體字字典",
+              "location": "玟・玫",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=-27582&la=0"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "閔",
@@ -3530,5 +3563,26 @@
     "base_root": "myn",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The Guangyun writes the fine-stone word in 玟瑰 with 文, and the Shuowen analyzes 文 as phonetic. Retain the Mand2MC reading \\textit{min}: under 武巾, the Guangyun cites 玟 as a spelling of 珉, a fine stone ranked below jade, without printing it as the head. This is separate from exact 莫杯 玟. The later spelling 玫 writes 攵 and should not be assigned to 枚 solely on this account (\\gsclink{27-13}). The two transmitted readings do not establish that the words represented by 玟 had a common origin.",
+    "sources": [
+      {
+        "work": "廣韻",
+        "location": "小韻 428, cited under 珉",
+        "url": "https://ytenx.org/kyonh/sieux/428/"
+      },
+      {
+        "work": "廣韻",
+        "location": "小韻 368",
+        "url": "https://ytenx.org/kyonh/sieux/368/"
+      },
+      {
+        "work": "教育部異體字字典",
+        "location": "玟・玫",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=-27582&la=0"
+      }
+    ]
   }
 }

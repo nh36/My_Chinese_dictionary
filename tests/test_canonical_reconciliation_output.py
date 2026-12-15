@@ -1981,6 +1981,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n沴\n', self.entry('33-15'))
         self.assertIn('\n細\n', self.entry('32-34'))
 
+    def test_wen_keeps_the_cited_and_exact_stone_readings_of_wen(self):
+        body = self.entry('33-36').split(r'\par ', 1)[0]
+        self.assertRegex(body, r"\n玟[^\n]*\n[^\n]*\n\\textit\{min\} ‘a fine stone ranked below jade,"
+                               r"[^\n]*\n\\textit\{mwəy\} ‘a kind of fine stone, in 玟瑰’")
+        mai = self.entry('27-13').split(r'\par ', 1)[0]
+        self.assertNotRegex(mai, r'\n[玟玫]')
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

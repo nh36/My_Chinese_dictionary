@@ -2579,11 +2579,11 @@ transmitted as 殷 in the Shijing, but the exact 於謹 head is
 early graphic interpretation does not settle the relation of
 these words. Both frozen proposals match.
 
-**Pending placement within campaign scope.** Review the
-莫杯 stone word under 33-36 文, distinguishing exact 玟
-from later 玫. The inherited 玟 there currently displays
-only `min`. The exclusion from 枚 resolves the same-series
-assignment; it does not restore the stone reading to the book.
+**33-36 文 — 玟 placement resolved; series review remains open.**
+Exact 莫杯 玟 supplies `mwəy` in 玟瑰. Retain `min` with
+the gloss of 武巾 珉, which cites 玟 as a spelling but does
+not head it. Later 玫 is not a reason to duplicate the stone
+reading under 枚.
 
 **K. 1257 — five bounded reviews complete.** The book now
 follows the printed headings: 溢/鎰 29-20 (p. 300), 欥

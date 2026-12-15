@@ -2220,3 +2220,11 @@ The ten new literal flags at 26-05 are all adjudicated: 計 to
 荔 already at 07-02 and 07-23. The 盭 key expands because
 its exact checked cut was absent from the historical proposal.
 There are 159 unadjudicated flags across 144 series.
+
+### 33-36: distinguish the two readings of 玟
+
+The frozen 玟 key becomes partial rather than exact: the canonical
+entry retains `min` and adds exact 莫杯 `mwəy`. The book still has
+8,997 parsed occurrences across 1,100 series. Frozen curation has
+5,988 exact, 208 partial, 20 different, and 261 no-reading keys.
+The unadjudicated no-reading queue is unchanged.
