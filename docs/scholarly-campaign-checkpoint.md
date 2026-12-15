@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 976 are in the
-canonical document plan and 329 remain outside it.
-Of the inactive identifiers, 275 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 977 are in the
+canonical document plan and 328 remain outside it.
+Of the inactive identifiers, 274 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 603 same-series no-reading flags, 563 are in unclosed
+Of 598 same-series no-reading flags, 558 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 522 unclosed-series no-reading flags outside these
+That leaves 517 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 521 flags are in inactive
+the sell word 賣 `meaH`. The other 516 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1472,7 +1472,26 @@ the surname and the insect 𧍙. The early identification of
 氾 expands; five historical surfaces differ only in display
 and one expands.
 
+**37-05 邑 — bounded review complete.** The 14 graphs and
+25 graph–reading pairs distinguish early enclosure-and-person
+forms from phonetic uses of received 巴. Keep the two
+readings of 挹 and 唈 and all three readings of 浥 and 裛.
+Exact 𦶂 contains 挹, while 䓃 directly contains 邑.
+Keep the Jiyun's two additional readings of 䭂 and both
+readings of 㛕. Surname and place-name spellings with
+semantic 邑 do not belong automatically. The proposed
+Old Chinese forms for 邑, 挹 and 浥 differ in vowel or
+medial; the rhyme-book spellings do not settle whether all
+three share a single early root. 邑 and 悒 match the
+frozen keys exactly; 挹, 浥 and 唈 expand. Four historical
+surfaces differ only in display and six expand.
+
 ## Deferred expansion beyond the reviewed series
+
+- **37-05 later orthography:** Compare exact 𨜀 as a
+  spelling of the odor word already represented by 䭂 and
+  𦤡. Collate the competing descriptions of 鄓 separately
+  from that word and from the 郹 place-name tradition.
 
 - **35-02 later transmitted variants:** Assess separate display of
   筪, which contains 匣 rather than direct 甲, and the

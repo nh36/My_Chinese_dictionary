@@ -703,6 +703,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𧍙\n', water)
         self.assertIn('𥁔 contains 乏', commentary)
 
+    def test_yi_preserves_the_odor_readings_and_the_ladling_branch(self):
+        body = self.entry('37-05').split(r'\par ', 1)[0]
+        odor = body.split('\n䭂\n', 1)[1].split('\n䱒\n', 1)[0]
+        self.assertIn(r"\textit{qip} ‘of food, become musty", odor)
+        self.assertIn(r"\textit{qit} ‘smell bad’", odor)
+        self.assertIn(r"\textit{qiaep} ‘smell bad", odor)
+        ladle = body.split(r'\item {\Large{挹}}', 1)[1]
+        self.assertIn(r"\textit{qyip} ‘draw or ladle out liquid’", ladle)
+        self.assertIn(r"\textit{qip} ‘draw or ladle out liquid’", ladle)
+        self.assertIn('\n𦶂\n', ladle)
+        self.assertNotIn('\n䓃\n', ladle)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
