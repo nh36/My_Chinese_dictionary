@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 476 bounded series
+It covers 1,305 historical series identifiers, with 481 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3166,8 +3166,14 @@ from the three exact 亨 heads. Keep the surname 向, the
 independent 香 fragrance head and the multiple cuts of
 the water and basin words under 央.
 
-**Next review batches.** Continue with 03-21–03-25
-(影, 光, 黃, 皇 and 冏), then through the other
+**影, 光, 黃, 皇 and 冏 reviewed.** Distinguish 影
+from 景, both 洸 cuts and the contrasting 侊 glosses.
+Separate 潢 pond from paper treatment, retain three
+exact 橫 heads and three 蝗 cuts, and distinguish the
+name 冏 from exact brightness 囧.
+
+**Next review batches.** Continue with 03-26–03-30
+(王, 永, 兄, 卬 and 宕), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

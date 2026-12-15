@@ -2907,3 +2907,12 @@ Added forms make 皀, 嚮, 享, 向, 佒, 泱 and 盎 partial
 matches without dropping archived forms. The frozen counts are
 6,045 exact, 297 partial, 29 different and 106 literal no-reading
 keys, all adjudicated. The original comparison is unchanged.
+
+### Chapter 3: 影, 光, 黃, 皇 and 冏
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+Exact additions make 光, 洸, 恍, 潢, 橫, 獷, 擴 and 蝗
+partial matches without removing archived readings. The frozen
+counts are 6,037 exact, 305 partial, 29 different and 106
+literal no-reading keys, all adjudicated. The original comparison
+is unchanged.

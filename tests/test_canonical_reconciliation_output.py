@@ -570,6 +570,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{hiaṅX} ‘present or receive a sacrificial offering, a spelling cited under 亨’', offering)
         self.assertIn(r'\textit{phaeṅ} ‘cook or boil, also written 烹’', offering)
 
+    def test_guang_and_huang_distinguish_exact_heads_from_comparisons(self):
+        light = self.entry('03-22')
+        for form in ('kwaṅ', 'qwaṅ'):
+            self.assertIn(rf'\textit{{{form}}} ‘a river name’', light)
+        self.assertIn(r'\textit{kwaṅ} ‘martial’', light)
+        yellow = self.entry('03-23')
+        self.assertIn(r'\textit{ḫwaṅH} ‘treat book paper by dyeing’', yellow)
+        self.assertIn(r'\textit{khwak} ‘extend or enlarge, in classical usage’', yellow)
+        self.assertIn(r'\textit{ḫwaṅH} ‘strike or pound, also written 攩’', yellow)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
