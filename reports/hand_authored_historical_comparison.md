@@ -1600,3 +1600,12 @@ are 5,888 exact, 176 partial, 13 different, and 400 without
 parsed same-series readings. 視 matches exactly; 示 and 祁
 add readings. Five local surfaces differ in readings. Prior
 dispositions leave 318 unadjudicated no-reading flags.
+
+### 27-03 冀: distinguish the place name, the textual verb, and the rice derivative
+
+The book has 8,549 parsed occurrences across 1,029 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,891 exact, 176 partial, 13 different, and 397 without
+parsed same-series readings. 冀, 兾 and 驥 match exactly.
+Six local surfaces differ in display only. Prior dispositions
+leave 315 unadjudicated no-reading flags.

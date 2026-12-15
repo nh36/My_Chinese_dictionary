@@ -1270,6 +1270,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n眡\n', body)
         self.assertNotIn('\n眂\n', body)
 
+    def test_ji_keeps_the_rice_derivative_and_excludes_the_qi_graphs(self):
+        body = self.entry('27-03')
+        head = body.split('\n兾\n', 1)[0]
+        rice = body.split('\n䆊\n', 1)[1]
+        self.assertIn(r'\textit{kiyH} ‘Ji, an ancient region or place name', head)
+        self.assertIn(r'\textit{dzwiyH} ‘sticky rice plants’', rice)
+        self.assertNotIn('\n穊\n', body)
+        self.assertNotIn('\n覬\n', body)
+        self.assertNotIn('\n𩥉\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

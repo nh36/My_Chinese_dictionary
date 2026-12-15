@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 130 bounded series
-reviews complete. Of the 1,305 identifiers, 1,032 are in the canonical
-document plan and 273 remain outside it.
-Of the inactive identifiers, 219 have a historical generated record and
+It covers 1,305 historical series identifiers, with 131 bounded series
+reviews complete. Of the 1,305 identifiers, 1,033 are in the canonical
+document plan and 272 remain outside it.
+Of the inactive identifiers, 218 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 400 same-series no-reading flags, 360 are in unclosed
+Of 397 same-series no-reading flags, 357 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 319 unclosed-series no-reading flags outside these
+That leaves 316 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 318 flags are in inactive
+the sell word 賣 `meaH`. The other 315 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2048,6 +2048,14 @@ transcription but have distinct glosses and citations. 氐- and
 the old 𥘅 and both readings of 祁. 視 matches the frozen set;
 示 and 祁 add readings. The origin of the departing initials
 remains open.
+
+**27-03 冀 — bounded review complete.** Exact 冀, 兾, 驥 and
+懻 have 几利; exact 䆊 with 冀 is a rice word at 秦醉,
+not 穊 with 既. 覬 and the horse graph 𩥉 remain with 豈.
+Distinguish the place name attested in the Ling gui from
+‘hope’ in transmitted texts, not a second exact rhyme-book
+gloss. All three frozen sets match. Competing analyses of the
+early shape and the rhyme relationship to 異 remain open.
 
 ## Deferred expansion beyond the reviewed series
 
