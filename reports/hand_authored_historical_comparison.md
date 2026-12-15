@@ -2752,3 +2752,13 @@ The new flag is 耙: the inherited departing line belongs
 to 杷 and no longer parses under the level rake graph.
 The distinct 傍卦 cut is added under 杷. Frozen counts and
 no-reading dispositions are unchanged.
+
+### Chapter 1: 父, 布 and 甫
+
+The book has 9,651 parsed occurrences across 1,246 series.
+The original comparison now has 371 identical displays,
+411 display-only differences and 130 reading-set differences.
+The 12 new occurrences form the separate K. 771 comparison;
+their presence does not change the original graph keys. The
+three changed inherited reading sets are 簠, 餔 and 鋪.
+Frozen counts and no-reading dispositions are unchanged.

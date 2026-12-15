@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 410 bounded series
+It covers 1,305 historical series identifiers, with 411 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3063,8 +3063,15 @@ Keep the inherited rising 鈇 and aspirated 扶 distinct
 from exact cuts. Restore the departing line to 杷, with
 白駕 and 傍卦 separately displayed; retain level 耙.
 
-**Next review batches.** Continue with 01-67 父/甫,
-including the checked K. 771 branch, then 01-69–01-73 and the
+**父/布/甫 reviewed.** Cover both printed groups, K. 102
+and K. 771. Preserve the inherited images and nested branches.
+Distinguish the aspirated exact 簠 cut from the inherited
+unaspirated comparison. Display 12 attested graphs in a
+separate 尃 group without imposing an open-syllable root.
+Record the bronze strap and non-exact textual comparisons;
+the early phonetic analysis remains open.
+
+**Next review batches.** Continue with 01-69–01-73, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

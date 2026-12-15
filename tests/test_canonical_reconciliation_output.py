@@ -385,6 +385,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for form in ('baeH', 'beaH'):
             self.assertIn(rf'\textit{{{form}}} ‘an implement for working fields’', departing)
 
+    def test_fu_keeps_the_checked_comparisons_separate_from_the_open_branch(self):
+        inherited, checked = self.entry('01-67').split('(K. 771 comparisons)', 1)
+        self.assertIn(r'\textit{phiuH} ‘a ritual grain vessel', inherited)
+        self.assertNotIn(r'\textit{pak} ‘strike with the hand’', inherited)
+        self.assertIn(r'\textit{pak} ‘strike with the hand’', checked)
+        self.assertIn(r'\textit{phak} ‘strike’', checked)
+        self.assertIn(r'\textit{buX} ‘a register; also in 鹵簿’', checked)
+        self.assertIn(r'\textit{bak} ‘silkworm-rearing equipment’', checked)
+        self.assertIn(r'\textit{biak} ‘tie or bind’', checked)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
