@@ -3158,6 +3158,15 @@ reading. The totals are **5,918 exact, 421 partial, 32
 different and 106 literal no-reading** curated comparisons.
 The original and parsed totals are unchanged.
 
+### Chapter 5: 異, 翊, 食 and 奭
+
+The second water cut of 瀷 and the 羊吏 reading of 食
+in 酈食其 add exact witnesses without removing either
+archived set. `05-17.json[4]` and `05-19.json[0]` move
+from exact to partial. The totals are **5,916 exact, 423
+partial, 32 different and 106 literal no-reading** curated
+comparisons. The original and parsed totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

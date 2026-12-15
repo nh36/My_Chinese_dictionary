@@ -1526,5 +1526,156 @@
     "base_root": "lyk",
     "ordinal": 5,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "05-19-食-jik",
+      "status": "approved",
+      "target": {
+        "character": "食",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6812"
+        }
+      },
+      "reading": "jik",
+      "english": "eat or drink; also a board game and a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3699",
+        "url": "https://ytenx.org/kyonh/sieux/3699/"
+      },
+      "fanqie": "乘力切"
+    },
+    {
+      "id": "05-19-食-yiH",
+      "status": "approved",
+      "target": {
+        "character": "食",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6812"
+        }
+      },
+      "reading": "yiH",
+      "english": "in the personal name 酈食其",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2264",
+        "url": "https://ytenx.org/kyonh/sieux/2264/"
+      },
+      "fanqie": "羊吏切"
+    },
+    {
+      "id": "05-19-蝕-jik",
+      "status": "approved",
+      "target": {
+        "character": "蝕",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6814"
+        }
+      },
+      "reading": "jik",
+      "english": "an eclipse of the sun or moon; also a sore",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3699",
+        "url": "https://ytenx.org/kyonh/sieux/3699/"
+      },
+      "fanqie": "乘力切"
+    },
+    {
+      "id": "05-19-飤-ziH",
+      "status": "approved",
+      "target": {
+        "character": "飤",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6815"
+        }
+      },
+      "reading": "ziH",
+      "english": "feed or give food",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2253",
+        "url": "https://ytenx.org/kyonh/sieux/2253/"
+      },
+      "fanqie": "祥吏切"
+    },
+    {
+      "id": "05-19-飭-ṭhik",
+      "status": "approved",
+      "target": {
+        "character": "飭",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6816"
+        }
+      },
+      "reading": "ṭhik",
+      "english": "make firm, put in order or prepare",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3697",
+        "url": "https://ytenx.org/kyonh/sieux/3697/"
+      },
+      "fanqie": "恥力切"
+    },
+    {
+      "id": "05-19-飾-śik",
+      "status": "approved",
+      "target": {
+        "character": "飾",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6817"
+        }
+      },
+      "reading": "śik",
+      "english": "adorn or decorate",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3702",
+        "url": "https://ytenx.org/kyonh/sieux/3702/"
+      },
+      "fanqie": "賞職切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "05-19-食-yiH-add",
+      "status": "approved",
+      "target": {
+        "character": "食",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6812"
+        }
+      },
+      "add_display_forms": [
+        "yiH"
+      ],
+      "provenance": "Exact Guangyun 羊吏 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Karlgren reads a covered food vessel in early 食. Distinguish the eating head, the exact 羊吏 proper-name head, and the inherited departing feeding comparison. The exact feeding head 飤 precedes 飼 (\\gsclink{04-53}) under 祥吏. The transmitted eclipse spelling is not a basis to transfer every 蝕 gloss to 食. Keep putting in order and adorning apart, and compare Schuessler's graphic cross-reference on 飭 to 力 (\\gsclink{05-21}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "05-19, p. 110"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 921"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2253, 2264, 3697, 3699, 3702"
+      }
+    ]
   }
 }

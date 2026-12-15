@@ -959,6 +959,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{dəyH} ‘a bag, as for preceding 帒’', bag)
         self.assertNotIn(r'\textit{dojH}', bag)
 
+    def test_yi_water_and_shi_name_keep_distinct_readings(self):
+        water = self.entry('05-17').split('\n瀷', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn(r'\textit{yik} ‘a gathering of water’', water)
+        self.assertIn(r'\textit{chik} ‘accumulated standing water’', water)
+        food = self.entry('05-19').split('\n蝕', 1)[0]
+        self.assertIn(r'\textit{jik} ‘eat or drink', food)
+        self.assertIn(r'\textit{yiH} ‘in the personal name 酈食其’', food)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

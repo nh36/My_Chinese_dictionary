@@ -655,10 +655,8 @@
   ],
   "canonical_reading_decisions": [
     {
-      "id": "hill-2023-05-20-siek",
+      "id": "05-20-奭-śiek-add",
       "status": "approved",
-      "scope": "displayed Middle Chinese readings only",
-      "provenance": "Baxter syek; Guangyun 施隻切 and Shuowen 詩亦切, as transmitted in the Kangxi dictionary; Hill 2023 Table 1 and §3.2.1.",
       "target": {
         "character": "奭",
         "source_anchor": {
@@ -668,12 +666,75 @@
       },
       "add_display_forms": [
         "śiek"
-      ]
+      ],
+      "provenance": "Exact Guangyun 施隻 witness."
     }
   ],
   "published_series_note": {
     "text": "The uvular analysis of 奭 and 襫 is compared with 赤 and 赫 by Baxter and Sagart \\parencite[103, ex.~282]{baxter-sagart-2014}. The series value qak is a working abstraction, not a reconstruction of every word written with it.",
     "status": "published",
     "provenance": "Canonical dictionary commentary approved in e275aef; transferred from renderer."
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "05-20-奭-śiek",
+      "status": "approved",
+      "target": {
+        "character": "奭",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6764"
+        }
+      },
+      "reading": "śiek",
+      "english": "flourishing; startled in appearance; also the personal name of the Duke of Shao",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3653",
+        "url": "https://ytenx.org/kyonh/sieux/3653/"
+      },
+      "fanqie": "施隻切"
+    },
+    {
+      "id": "05-20-襫-śiek",
+      "status": "approved",
+      "target": {
+        "character": "襫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6765"
+        }
+      },
+      "reading": "śiek",
+      "english": "a rain garment, in 襏襫",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3653",
+        "url": "https://ytenx.org/kyonh/sieux/3653/"
+      },
+      "fanqie": "施隻切"
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Karlgren's red gloss is textual. The received 奭 head is 施隻, also the cut of the rain garment. Do not give the inherited checked 奭 comparison the same status as that received head; Shengfu separately indexes the Jiyun 黑各 comparison. Neither makes the 息-rhyme comparison an additional exact Guangyun cut. The proposed uvular relationship is retained as an analysis, not a certainty.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "05-20, p. 110"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 913"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3653"
+      },
+      {
+        "work": "集韻",
+        "citation": "鐸韻，黑各 (Shengfu index)"
+      }
+    ]
   }
 }

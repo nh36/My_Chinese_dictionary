@@ -1717,5 +1717,175 @@
     "base_root": "qyk",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "05-17-異-yiH",
+      "status": "approved",
+      "target": {
+        "character": "異",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7044"
+        }
+      },
+      "reading": "yiH",
+      "english": "different or strange; the Shuowen explains separating",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2264",
+        "url": "https://ytenx.org/kyonh/sieux/2264/"
+      },
+      "fanqie": "羊吏切"
+    },
+    {
+      "id": "05-17-廙-yiH",
+      "status": "approved",
+      "target": {
+        "character": "廙",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7046"
+        }
+      },
+      "reading": "yiH",
+      "english": "respectful or reverent",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2264",
+        "url": "https://ytenx.org/kyonh/sieux/2264/"
+      },
+      "fanqie": "羊吏切"
+    },
+    {
+      "id": "05-17-廙-yik",
+      "status": "approved",
+      "target": {
+        "character": "廙",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7046"
+        }
+      },
+      "reading": "yik",
+      "english": "respectful, with a reference to 異",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3712",
+        "url": "https://ytenx.org/kyonh/sieux/3712/"
+      },
+      "fanqie": "與職切"
+    },
+    {
+      "id": "05-17-趩-ṭhik",
+      "status": "approved",
+      "target": {
+        "character": "趩",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7048"
+        }
+      },
+      "reading": "ṭhik",
+      "english": "the sound of walking",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3697",
+        "url": "https://ytenx.org/kyonh/sieux/3697/"
+      },
+      "fanqie": "恥力切"
+    },
+    {
+      "id": "05-17-翼-yik",
+      "status": "approved",
+      "target": {
+        "character": "翼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7045"
+        }
+      },
+      "reading": "yik",
+      "english": "a wing; also aid, reverence and a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3712",
+        "url": "https://ytenx.org/kyonh/sieux/3712/"
+      },
+      "fanqie": "與職切"
+    },
+    {
+      "id": "05-17-瀷-yik",
+      "status": "approved",
+      "target": {
+        "character": "瀷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7049"
+        }
+      },
+      "reading": "yik",
+      "english": "a gathering of water",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3712",
+        "url": "https://ytenx.org/kyonh/sieux/3712/"
+      },
+      "fanqie": "與職切"
+    },
+    {
+      "id": "05-17-瀷-chik",
+      "status": "approved",
+      "target": {
+        "character": "瀷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7049"
+        }
+      },
+      "reading": "chik",
+      "english": "accumulated standing water",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3724",
+        "url": "https://ytenx.org/kyonh/sieux/3724/"
+      },
+      "fanqie": "昌力切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "05-17-瀷-chik-add",
+      "status": "approved",
+      "target": {
+        "character": "瀷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7049"
+        }
+      },
+      "add_display_forms": [
+        "chik"
+      ],
+      "provenance": "Exact Guangyun 昌力 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two respectful 廙 heads need not have two distinct glosses. Karlgren separately records the tent gloss and reads raised hands and a distinctive head in early 異. The exact two water cuts of 瀷 belong with 翼 here. Compare 04-31 异 (\\gsclink{04-31}) and the separate 翊/翌 table (\\gsclink{05-18}); matching readings do not make the two written branches identical. The printed 禩 comparison refers back to 祀 (\\gsclink{04-32}) in the 詳里 group, not to a new sense of 異.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "05-17, p. 110"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 954"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1292, 2264, 3697, 3712, 3724"
+      }
+    ]
   }
 }

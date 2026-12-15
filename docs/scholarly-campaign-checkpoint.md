@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 607 bounded series
+It covers 1,305 historical series identifiers, with 611 bounded series
 reviews complete. Of the 1,305 identifiers, 1,253 are in the canonical
 document plan and 52 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3418,7 +3418,13 @@ glosses from the palace title. Both 貣 cuts stay apart
 from 忒 error and 貸 loan. Preserve inherited 弒 beside
 the exact 弑 discussion, and gloss 袋 from preceding 帒.
 
-**Next review batches.** Continue at 05-17. Clearing the frozen
+**異, 翊, 食 and 奭 reviewed.** Keep both 瀷 water
+cuts with 翼, apart from the separate helping and day
+words. In 食 distinguish the eating, proper-name and
+feeding readings. The exact 施隻 of 奭 and 襫 does not
+supersede the separately identified checked comparisons.
+
+**Next review batches.** Continue at 05-21. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
