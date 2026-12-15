@@ -1045,5 +1045,100 @@
     "base_root": "q\\textoverset{b}{a}k",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "02-24-赤-tshiek",
+      "status": "approved",
+      "target": {
+        "character": "赤",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5817"
+        }
+      },
+      "reading": "tshiek",
+      "english": "red, in Mand2MC's alternate transcription",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 793"
+      }
+    },
+    {
+      "id": "02-24-赤-chiek",
+      "status": "approved",
+      "target": {
+        "character": "赤",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5817"
+        }
+      },
+      "reading": "chiek",
+      "english": "red, the colour associated with the south; also in surnames",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3654",
+        "url": "https://ytenx.org/kyonh/sieux/3654/"
+      },
+      "fanqie": "昌石切"
+    },
+    {
+      "id": "02-24-赦-śiaeH",
+      "status": "approved",
+      "target": {
+        "character": "赦",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5819"
+        }
+      },
+      "reading": "śiaeH",
+      "english": "pardon or grant a reprieve",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2877",
+        "url": "https://ytenx.org/kyonh/sieux/2877/"
+      },
+      "fanqie": "始夜切"
+    },
+    {
+      "id": "02-24-螫-śiek",
+      "status": "approved",
+      "target": {
+        "character": "螫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5820"
+        }
+      },
+      "reading": "śiek",
+      "english": "sting or inject venom",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3653",
+        "url": "https://ytenx.org/kyonh/sieux/3653/"
+      },
+      "fanqie": "施隻切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two inherited spellings of the red word correspond to a single received 昌石 head. The early form has a person and fire in Karlgren's account. His comparison with the expulsion word is a textual loan, not a second exact colour reading. Keep the departing pardon word distinct from the checked word for stinging.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "02-24, p. 70"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 793"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2877, 3653–3654"
+      }
+    ]
   }
 }

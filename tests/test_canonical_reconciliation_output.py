@@ -476,6 +476,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         ):
             self.assertIn(rf'\textit{{{form}}} ‘{gloss}’', section)
 
+    def test_she_distinguishes_archery_title_and_pitch(self):
+        section = self.entry('02-26')
+        for form, gloss in (
+            ('jiek', 'shoot with bow and arrow'),
+            ('źiaeH', 'shoot with a bow, including the rites and techniques of archery'),
+            ('yaeH', 'in 僕射, an official title'),
+            ('yiek', 'in 無射, the pitch associated with the ninth month'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}', section)
+        self.assertIn(r'\textit{ṇiep} ‘watch or spy on’', self.entry('02-25'))
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

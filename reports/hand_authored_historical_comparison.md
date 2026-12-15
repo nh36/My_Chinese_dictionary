@@ -2833,3 +2833,11 @@ Exact readings make 咤, 侘 and 㓃 partial matches without
 dropping the archived readings. The frozen counts are 6,082
 exact, 260 partial, 29 different and 106 literal no-reading keys,
 all adjudicated. The original comparison is unchanged.
+
+### Chapter 2: 㡿, 赤, 睪, 射 and 亦
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+Exact additions make 斥, 睪 and 射 partial matches without
+dropping the archived readings. The frozen counts are 6,079
+exact, 263 partial, 29 different and 106 literal no-reading keys,
+all adjudicated. The original comparison is unchanged.
