@@ -1127,6 +1127,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kjon} ‘gruel', derivatives)
         self.assertNotIn('\n𩱤\n', derivatives)
 
+    def test_han_keeps_the_three_fire_graph_cuts_without_importing_the_nan_branch(self):
+        body = self.entry('24-10').split(r'\par ', 1)[0]
+        fire = body.split('\n熯\n', 1)[1].split('\n漢\n', 1)[0]
+        self.assertIn(r'\textit{hanX} ‘dry in the sun', fire)
+        self.assertIn(r'\textit{hanH} ‘dry by fire’', fire)
+        self.assertIn(r'\textit{ñienX} ‘look parched', fire)
+        self.assertIn('\n㵄\n', body)
+        self.assertNotIn('\n灘\n', body)
+        self.assertNotIn('\n𤅩\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

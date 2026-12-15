@@ -1466,3 +1466,13 @@ parsed same-series readings. All three local frozen sets
 match: 侃, 諐, and 𩱡. Two local surfaces flag reading
 differences and four differ only in display. The prior
 dispositions leave 360 unadjudicated no-reading flags.
+
+### 24-10 暵/漢: distinguish drying, reverence, and the river word
+
+The book has 8,426 parsed occurrences across 1,015 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,861 exact, 164 partial, 13 different, and 439 without
+parsed same-series readings. 暵 and 漢 match exactly; 熯
+adds 人善. Two local surfaces flag a reading difference
+and one changes only in display. The prior dispositions leave
+357 unadjudicated no-reading flags.
