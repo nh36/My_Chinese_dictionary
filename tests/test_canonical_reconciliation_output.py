@@ -1540,6 +1540,24 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\gsclink{23-29}', commentary)
         self.assertIn(r'\gsclink{23-31}', commentary)
 
+    def test_chapter_twenty_four_restores_the_two_standalone_tables(self):
+        look = self.entry('24-04')
+        self.assertIn(r'\huge{看}', look)
+        self.assertIn(r'\textit{khan} ‘look or see’', look)
+        self.assertIn(r'\textit{khanH} ‘look, with a cross-reference', look)
+        child, note = self.entry('24-06').split(r'\par ', 1)
+        self.assertIn(r'\huge{囝}', child)
+        self.assertIn(r'\textit{kienX} ‘child or son in Min (Jiyun)’', child)
+        self.assertNotIn('月', child)
+        self.assertIn(r'月 (\gsclink{22-08})', note)
+
+    def test_chapter_twenty_four_keeps_the_checked_judicial_variant(self):
+        section = self.entry('24-17')
+        witness = section.split('\n𤅊\n', 1)[1].split(r'\begin', 1)[0]
+        self.assertIn(r'\textit{ṅiet} ‘adjudicate a lawsuit, as for preceding 讞’', witness)
+        self.assertNotIn(r'\textit{ṅienX}', witness)
+        self.assertIn(r'\textit{sa} ‘in 獻罇', section)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

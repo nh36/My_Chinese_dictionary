@@ -3911,6 +3911,22 @@ follows 𥀹; it does not remove a reading. The 形甸 witness supports
 the inherited voiced departing display for 晛 without making it an
 exact Guangyun head there.
 
+### Chapter 24: 干 through 免
+
+The book has 9,876 parsed occurrences across 1,287 parsed series.
+Chapter 24 has no original-hand occurrences, and the original-hand
+counts are unchanged. All 341 frozen chapter keys retain their prior
+canonical readings; 59 sets expand. The overall frozen counts are
+5,353 exact, 958 partial, 36 different, and 130 adjudicated literal
+no-reading keys.
+
+The independently restored 看 contains two exact cuts; 囝 contains
+the later Min child word only, with the separate moon spelling noted
+as comparison. Neither is an additional reading in an adjoining
+numbered table. Keep the inherited 癉 and 曼 comparisons without
+silently converting them to exact heads, and retain the independent
+phonological and lexical evidence for the anomalous 人兮 臡.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

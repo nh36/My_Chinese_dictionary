@@ -382,7 +382,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "寒"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "han",
+          "english": "cold, as opposed to heat; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 507, 胡安切",
+              "url": "https://ytenx.org/kyonh/sieux/507/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "搴",
@@ -462,7 +476,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "寒"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kienX",
+          "english": "pluck or seize",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1628a, 九輦切",
+              "url": "https://ytenx.org/kyonh/sieux/1628a/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "謇",
@@ -542,7 +570,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "寒"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kienX",
+          "english": "stammer or stop speaking",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1628a, 九輦切",
+              "url": "https://ytenx.org/kyonh/sieux/1628a/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "蹇",
@@ -752,7 +794,33 @@
         "base_root": "k\\textoverset{b}{a}n",
         "ordinal": 1,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kiənX",
+          "english": "lame or beset by difficulty; also a fief name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1518, 居偃切",
+              "url": "https://ytenx.org/kyonh/sieux/1518/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kienX",
+          "english": "lame or beset by difficulty; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1628a, 九輦切",
+              "url": "https://ytenx.org/kyonh/sieux/1628a/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "褰",
@@ -846,7 +914,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "寒"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khien",
+          "english": "lift up one's clothing",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 637, 去乾切",
+              "url": "https://ytenx.org/kyonh/sieux/637/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "騫",
@@ -860,7 +942,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "kiənX"
+          "kiənX",
+          "khien"
         ],
         "mand2mc_nwh_forms": [
           "kiənX"
@@ -907,7 +990,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{kan₃}},",
-      "render_latex": "騫\t%jian3\n{\\large{kan₃}},\n\\textit{kiənX};\t%0143h",
+      "render_latex": "騫\t%jian3\n{\\large{kan₃}},\n\\textit{kiənX};\t%0143h\n\\textit{khien};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -926,7 +1009,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "寒"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khien",
+          "english": "diminish or be deficient; also a horse's belly strap",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 637, 去乾切",
+              "url": "https://ytenx.org/kyonh/sieux/637/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "攓",
@@ -1672,5 +1769,23 @@
     "base_root": "kan",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact rising cuts of 蹇 share lameness and difficulty. Keep the exact level cut of 騫 separate from the inherited rising comparison and from its homophone 褰. The shared graphic material does not identify the cold word with the lameness or clothing words.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "24-05, p. 252"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 143"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1518, 1628a, 507, 637"
+      }
+    ]
   }
 }

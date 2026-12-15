@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 1,142 bounded series
-reviews complete and 163 remaining. Of the 1,305 identifiers, 1,287 are
-in the canonical document plan and 18 remain outside it.
+It covers 1,305 historical series identifiers, with 1,163 bounded series
+reviews complete and 142 remaining. Of the 1,305 identifiers, 1,289 are
+in the canonical document plan and 16 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-16 have none. The three originally flagged as cross-reference-only have
+14 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3964,12 +3964,20 @@ Distinguish both exact rising 諞 cuts from the inherited departing
 comparison. Retain the unresolved questions about the graphic branches of
 瞏 and 奐 and the comparative medial analysis of 肙.
 
-**Next review batches.** Chapter 24 has 21 open numbered positions
-(Schuessler pp. 251–263). The independently printed 看 and 囝 at
-24-04 and 24-06 are inactive; keep the regional child word distinct
-from the later homographic moon spelling. Continue through the remaining
-open numbered positions without promoting the deferred expansion queue
-into the current inventory.
+**Chapter 24 complete.** Twenty-one newly reviewed positions. Restore the
+independently printed 看 and 囝. The two exact 看 tones are not variants
+of 侃. The child word 囝 is a later attestation and is distinct from
+the homographic moon spelling. Keep the two judicial readings of 讞
+and exact 𤅊, both 獻 uses, and the five 帴 cuts distinct. Separate
+the two exact uses under 鑽, the three under 酇, and the place-name
+cut from the administrative terms. The 人兮 reading of 臡 has an
+unusual received rhyme classification that remains unresolved.
+
+**Next review batches.** Chapter 25 has 16 open numbered positions.
+The inactive 25-04 is the independently printed 冠. Schuessler's
+25-13 is a separate printed table within Karlgren 167; review its
+evidence jointly with the already completed 23-12 without recounting
+23-12 or duplicating the eight lexical entries already there.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

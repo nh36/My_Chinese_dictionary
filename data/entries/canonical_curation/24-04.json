@@ -1,0 +1,75 @@
+{
+  "id": "24-04",
+  "packet_kind": "missing_series",
+  "status": "editorially-curated",
+  "schuessler": {
+    "gsc_id": "24-04",
+    "rhyme_section": 24,
+    "series_number": 4,
+    "k_tokens": [
+      "142"
+    ],
+    "source_page_number": 277,
+    "is_cross_reference_only": false
+  },
+  "proposed_additions": [
+    {
+      "character": "看",
+      "render_latex": "看\n\\textit{khan};\n\\textit{khanH};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "khan",
+          "khanH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khan",
+          "english": "look or see",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 519, 苦寒切",
+              "url": "https://ytenx.org/kyonh/sieux/519/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "khanH",
+          "english": "look, with a cross-reference to the level reading",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2641, 苦旰切",
+              "url": "https://ytenx.org/kyonh/sieux/2641/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The independent printed table has the departing reading. The Guangyun heads both tones and gives the meaning explicitly at 苦寒; the departing head refers to it. Sharing the 苦旰 cut with 侃 (\\gsclink{24-03}) does not make the words or graphs identical.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "24-04, p. 252"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 142"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 519, 2641"
+      }
+    ]
+  }
+}

@@ -915,7 +915,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzan",
+          "english": "injure; reduplicated, of small bundles of silk",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 516, 昨干切",
+              "url": "https://ytenx.org/kyonh/sieux/516/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "殘",
@@ -1670,7 +1684,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "tṣienX"
+          "tṣienX",
+          "tṣeanX",
+          "cienX"
         ],
         "mand2mc_nwh_forms": [
           "tṣienX"
@@ -1764,7 +1780,7 @@
         "semantic_component": "酉"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{vin·}tsan}},",
-      "render_latex": "醆\t%zhan3\n{\\large{\\textsuperscript{vin·}tsan}},\n\\textit{tṣienX};\t%0155h",
+      "render_latex": "醆\t%zhan3\n{\\large{\\textsuperscript{vin·}tsan}},\n\\textit{tṣienX};\t%0155h\n\\textit{tṣeanX};\n\\textit{cienX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1775,7 +1791,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "戔"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tṣeanX",
+          "english": "slightly clarified unfiltered wine",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1599, 阻限切",
+              "url": "https://ytenx.org/kyonh/sieux/1599/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "cienX",
+          "english": "a drinking cup",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1623, 旨善切",
+              "url": "https://ytenx.org/kyonh/sieux/1623/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "剗",
@@ -2095,7 +2137,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "戔"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzien",
+          "english": "money or coins",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 599, 昨仙切",
+              "url": "https://ytenx.org/kyonh/sieux/599/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsienX",
+          "english": "a digging tool, in 錢銚",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1630, 即淺切",
+              "url": "https://ytenx.org/kyonh/sieux/1630/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "淺",
@@ -2340,7 +2408,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "dzienX"
+          "dzienX",
+          "tsienX"
         ],
         "mand2mc_nwh_forms": [
           "dzienX"
@@ -2460,7 +2529,7 @@
         "semantic_component": "人"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{hom·}tsan}},",
-      "render_latex": "俴\t%jian4 / jiàn\n{\\large{\\textsuperscript{hom·}tsan}},\n\\textit{dzienX};\t%0155l",
+      "render_latex": "俴\t%jian4 / jiàn\n{\\large{\\textsuperscript{hom·}tsan}},\n\\textit{dzienX};\t%0155l\n\\textit{tsienX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -2471,7 +2540,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "戔"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzienX",
+          "english": "shallow",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1621, 慈演切",
+              "url": "https://ytenx.org/kyonh/sieux/1621/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsienX",
+          "english": "shallow",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1630, 即淺切",
+              "url": "https://ytenx.org/kyonh/sieux/1630/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "諓",
@@ -3276,7 +3371,12 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "dzienX",
-          "tsien"
+          "tsien",
+          "dzan",
+          "tsen",
+          "tsienX",
+          "sanH",
+          "ṣeat"
         ],
         "mand2mc_nwh_forms": [
           "dzienX",
@@ -3428,7 +3528,7 @@
         "semantic_component": "巾"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{lint·}tsan}},",
-      "render_latex": "帴\t%xian4? / jian1\n{\\large{\\textsuperscript{lint·}tsan}},\n\\textit{dzienX};\t%0155q\n\\textit{tsien};",
+      "render_latex": "帴\t%xian4? / jian1\n{\\large{\\textsuperscript{lint·}tsan}},\n\\textit{dzienX};\t%0155q\n\\textit{tsien};\n\\textit{dzan};\n\\textit{tsen};\n\\textit{tsienX};\n\\textit{sanH};\n\\textit{ṣeat};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -3439,7 +3539,69 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "戔"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzan",
+          "english": "a cloth for a ritual dance",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 516, 昨干切",
+              "url": "https://ytenx.org/kyonh/sieux/516/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsen",
+          "english": "a child's bedding",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 578, 則前切",
+              "url": "https://ytenx.org/kyonh/sieux/578/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsienX",
+          "english": "narrow",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1630, 即淺切",
+              "url": "https://ytenx.org/kyonh/sieux/1630/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "sanH",
+          "english": "two widths of fabric, or a skirt",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2646, 蘇旰切",
+              "url": "https://ytenx.org/kyonh/sieux/2646/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṣeat",
+          "english": "two widths of fabric",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3438, 所八切",
+              "url": "https://ytenx.org/kyonh/sieux/3438/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "綫",
@@ -3773,7 +3935,33 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "賤"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsen",
+          "english": "flow swiftly",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 578, 則前切",
+              "url": "https://ytenx.org/kyonh/sieux/578/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsienH",
+          "english": "splash water",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2727, 子賤切",
+              "url": "https://ytenx.org/kyonh/sieux/2727/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -5812,5 +6000,23 @@
     "base_root": "tsan",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 錢 cuts distinguish money and the farm tool. Exact 醆 distinguishes the drink and the cup; preserve the inherited comparative transcription without reading both definitions in that cut. The five 帴 cuts concern different kinds or qualities of cloth.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "24-41, p. 259"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 155"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1599, 1621, 1623, 1630, 2646, 2727, 3438, 516, 578, 599"
+      }
+    ]
   }
 }

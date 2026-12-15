@@ -680,7 +680,33 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "倝"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kan",
+          "english": "dry, a borrowed use contrasted with wet; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 517, 古寒切",
+              "url": "https://ytenx.org/kyonh/sieux/517/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "gien",
+          "english": "heaven, sovereign, or firm",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 636, 渠焉切",
+              "url": "https://ytenx.org/kyonh/sieux/636/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "幹",
@@ -1075,7 +1101,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "hanH"
+          "hanH",
+          "han"
         ],
         "mand2mc_nwh_forms": [
           "hanH"
@@ -1216,7 +1243,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{kan₂\\textsuperscript{·plum}}},",
-      "render_latex": "翰\t%han4 / hàn\n{\\large{kan₂\\textsuperscript{·plum}}},\n\\textit{hanH};\t%0140f",
+      "render_latex": "翰\t%han4 / hàn\n{\\large{kan₂\\textsuperscript{·plum}}},\n\\textit{hanH};\t%0140f\n\\textit{han};",
       "wiktionary_semantic_validation": {
         "semantic_component": "羽",
         "phonetic_component": "倝",
@@ -1276,7 +1303,33 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "倝"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "han",
+          "english": "five-coloured pheasant plumage",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 507, 胡安切",
+              "url": "https://ytenx.org/kyonh/sieux/507/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "hanH",
+          "english": "feathers, fly high, or writing; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2634, 侯旰切",
+              "url": "https://ytenx.org/kyonh/sieux/2634/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "𩏑",
@@ -2057,7 +2110,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "倝"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qwat",
+          "english": "turn or revolve",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3417, 烏括切",
+              "url": "https://ytenx.org/kyonh/sieux/3417/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "澣",
@@ -3220,5 +3287,23 @@
     "base_root": "kan",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The Guangyun explicitly distinguishes the borrowed dry spelling from the heaven word 乾, cross-referring between the cuts. Keep the two exact 翰 cuts. The received turning word 斡 is checked; the nonchecked forms are historical comparisons, not further exact 斡 heads.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "24-02, p. 252"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 140"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2634, 3417, 507, 517, 636"
+      }
+    ]
   }
 }

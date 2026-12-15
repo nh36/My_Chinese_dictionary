@@ -56,7 +56,10 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "tan",
-          "tanX"
+          "tanX",
+          "jien",
+          "jienX",
+          "jienH"
         ],
         "mand2mc_nwh_forms": [
           "tan",
@@ -872,7 +875,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{tar}},",
-      "render_latex": "單\t%dan1 / dan3 / chán / dān\n{\\large{tar}},\n\\textit{tan};\t%0147a\n\\textit{tanX};",
+      "render_latex": "單\t%dan1 / dan3 / chán / dān\n{\\large{tar}},\n\\textit{tan};\t%0147a\n\\textit{tanX};\n\\textit{jien};\n\\textit{jienX};\n\\textit{jienH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -1022,7 +1025,57 @@
             "reason": "palatal_initial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tan",
+          "english": "single, as opposed to double; also large or in surnames",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 509, 都寒切",
+              "url": "https://ytenx.org/kyonh/sieux/509/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "jien",
+          "english": "in 單于, a ruler's title",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 610, 市連切",
+              "url": "https://ytenx.org/kyonh/sieux/610/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "jienX",
+          "english": "in 單父, a county; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1629, 常演切",
+              "url": "https://ytenx.org/kyonh/sieux/1629/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "jienH",
+          "english": "in 單父, a county; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2717, 時戰切",
+              "url": "https://ytenx.org/kyonh/sieux/2717/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "墠",
@@ -1155,7 +1208,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "jienH"
+          "jienH",
+          "jien"
         ],
         "mand2mc_nwh_forms": [
           "jienH"
@@ -1319,7 +1373,7 @@
         "semantic_component": "示"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{spirit·}tar}},",
-      "render_latex": "禪\t%shan4 / shàn\n{\\large{\\textsuperscript{spirit·}tar}},\n\\textit{jienH};\t%0147b'",
+      "render_latex": "禪\t%shan4 / shàn\n{\\large{\\textsuperscript{spirit·}tar}},\n\\textit{jienH};\t%0147b'\n\\textit{jien};",
       "wiktionary_semantic_validation": {
         "semantic_component": "示",
         "phonetic_component": "單",
@@ -1357,7 +1411,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "單"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "jien",
+          "english": "quiet or meditation",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 610, 市連切",
+              "url": "https://ytenx.org/kyonh/sieux/610/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "jienH",
+          "english": "perform the 封禪 rites; relinquish the throne",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2717, 時戰切",
+              "url": "https://ytenx.org/kyonh/sieux/2717/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "觶",
@@ -2481,7 +2561,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "da",
-          "dan"
+          "dan",
+          "jienX"
         ],
         "mand2mc_nwh_forms": [
           "da",
@@ -2585,7 +2666,7 @@
         "semantic_component": "魚"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{pis·}tar}},",
-      "render_latex": "鱓\t%tuo2 / shan4\n{\\large{\\textsuperscript{pis·}tar}},\n\\textit{da};\t%0147h'\n\\textit{dan};",
+      "render_latex": "鱓\t%tuo2 / shan4\n{\\large{\\textsuperscript{pis·}tar}},\n\\textit{da};\t%0147h'\n\\textit{dan};\n\\textit{jienX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -2596,7 +2677,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "單"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "jienX",
+          "english": "a kind of fish",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1629, 常演切",
+              "url": "https://ytenx.org/kyonh/sieux/1629/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "襌",
@@ -4138,7 +4233,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "cienX",
-          "chienX"
+          "chienX",
+          "chien"
         ],
         "mand2mc_nwh_forms": [
           "cienX",
@@ -4266,7 +4362,7 @@
         "semantic_component": "火"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ign·}tar}},",
-      "render_latex": "燀\t%chan3\n{\\large{\\textsuperscript{ign·}tar}},\n\\textit{cienX};\t%0147t\n\\textit{chienX};",
+      "render_latex": "燀\t%chan3\n{\\large{\\textsuperscript{ign·}tar}},\n\\textit{cienX};\t%0147t\n\\textit{chienX};\n\\textit{chien};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -4277,7 +4373,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "單"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "chien",
+          "english": "flames rising",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 645, 尺延切",
+              "url": "https://ytenx.org/kyonh/sieux/645/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "cienX",
+          "english": "see the later rising cut",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1623, 旨善切",
+              "url": "https://ytenx.org/kyonh/sieux/1623/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "chienX",
+          "english": "cook over a fire or burn",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1626, 昌善切",
+              "url": "https://ytenx.org/kyonh/sieux/1626/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "幝",
@@ -4410,7 +4544,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "chienX"
+          "chienX",
+          "dan"
         ],
         "mand2mc_nwh_forms": [
           "chienX"
@@ -4504,7 +4639,7 @@
         "semantic_component": "糹"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ser·}tar}},",
-      "render_latex": "繟\t%chan3\n{\\large{\\textsuperscript{ser·}tar}},\n\\textit{chienX};\t%0147v",
+      "render_latex": "繟\t%chan3\n{\\large{\\textsuperscript{ser·}tar}},\n\\textit{chienX};\t%0147v\n\\textit{dan};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -4515,7 +4650,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "單"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dan",
+          "english": "loose or unhurried",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 515, 徒干切",
+              "url": "https://ytenx.org/kyonh/sieux/515/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "chienX",
+          "english": "loose or easy",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1626, 昌善切",
+              "url": "https://ytenx.org/kyonh/sieux/1626/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "闡",
@@ -7783,5 +7944,23 @@
     "base_root": "tar",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The four exact 單 cuts separate singularity, the title and two place-name witnesses. The inherited voiceless rising comparison is not another headed 單 cut. The exact fish 鱓 has its own rising cut; shared spellings or comparative forms do not make it the reptile 鼉.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "24-21, p. 255"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 147"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1623, 1626, 1629, 2717, 509, 515, 610, 645"
+      }
+    ]
   }
 }

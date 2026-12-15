@@ -495,7 +495,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qan",
+          "english": "at ease, quiet, stable or peaceful; also a place name and surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 510, 烏寒切",
+              "url": "https://ytenx.org/kyonh/sieux/510/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "按",
@@ -1202,7 +1216,33 @@
         "base_root": "ʔ\\textoverset{a}{a}n",
         "ordinal": 2,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qanH",
+          "english": "late",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2636, 烏旰切",
+              "url": "https://ytenx.org/kyonh/sieux/2636/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qaenH",
+          "english": "gentle, clear or late; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2670, 烏澗切",
+              "url": "https://ytenx.org/kyonh/sieux/2670/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鴳",
@@ -1408,7 +1448,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "安"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qaenH",
+          "english": "the small bird called 鳸鴳",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2670, 烏澗切",
+              "url": "https://ytenx.org/kyonh/sieux/2670/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "頞",
@@ -1733,7 +1787,21 @@
         "source": "shengfu_secondary_component",
         "phonetic_hint": "晏"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qaenH",
+          "english": "the same small bird as preceding 鴳",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2670, 烏澗切",
+              "url": "https://ytenx.org/kyonh/sieux/2670/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鞌",
@@ -1747,7 +1815,8 @@
         "status": "investigate-bs-not-in-mand2mc",
         "authoritative_source": "bs_gsr",
         "display_forms": [
-          "'an"
+          "'an",
+          "qan"
         ],
         "mand2mc_nwh_forms": [],
         "mand2mc_bs_forms": [],
@@ -1806,7 +1875,7 @@
         "semantic_component": "革"
       },
       "transliteration_latex": "{\\large{ʔ\\textoverset{a}{a}n\\textsuperscript{˸cori}}},",
-      "render_latex": "鞌\t%ān\n{\\large{ʔ\\textoverset{a}{a}n\\textsuperscript{˸cori}}},\n\\textit{'an};\t%146",
+      "render_latex": "鞌\t%ān\n{\\large{ʔ\\textoverset{a}{a}n\\textsuperscript{˸cori}}},\n\\textit{'an};\t%146\n\\textit{qan};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1817,7 +1886,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "安"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qan",
+          "english": "a saddle and saddlecloth",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 510, 烏寒切",
+              "url": "https://ytenx.org/kyonh/sieux/510/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鞍",
@@ -2896,5 +2979,23 @@
     "base_root": "ʔ\\textoverset{a}{a}n",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "鞌 is the exact saddle head in 烏寒; 鞍 is its graphic counterpart, not a separate tone. The exact 晏 entries overlap in lateness, but the 烏澗 entry adds clear weather and the surname. It is not to be confused with 宴 or the exact entries for the bird.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "24-11, p. 253"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 146"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2636, 2670, 510"
+      }
+    ]
   }
 }

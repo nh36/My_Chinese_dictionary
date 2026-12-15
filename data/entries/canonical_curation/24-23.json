@@ -1101,7 +1101,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "danH"
+          "danH",
+          "jien"
         ],
         "mand2mc_nwh_forms": [
           "danH"
@@ -1219,7 +1220,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}tan}},",
-      "render_latex": "澶\t%dan4\n{\\large{\\textsuperscript{aq·}tan}},\n\\textit{danH};\t%0148f",
+      "render_latex": "澶\t%dan4\n{\\large{\\textsuperscript{aq·}tan}},\n\\textit{danH};\t%0148f\n\\textit{jien};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1230,7 +1231,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "亶"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "jien",
+          "english": "in 澶淵, a place south of Dunqiu",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 610, 市連切",
+              "url": "https://ytenx.org/kyonh/sieux/610/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "danH",
+          "english": "in 澶漫, spread out or unrestrained",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2638, 徒案切",
+              "url": "https://ytenx.org/kyonh/sieux/2638/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "襢",
@@ -1512,7 +1539,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "ṭienX",
-          "cienX"
+          "cienX",
+          "ciew"
         ],
         "mand2mc_nwh_forms": [
           "ṭienX",
@@ -1626,7 +1654,7 @@
         "semantic_component": "皮"
       },
       "transliteration_latex": "{\\large{tan\\textsuperscript{·pell}}},",
-      "render_latex": "皽\t%zhan3\n{\\large{tan\\textsuperscript{·pell}}},\n\\textit{ṭienX};\t%0148h\n\\textit{cienX};",
+      "render_latex": "皽\t%zhan3\n{\\large{tan\\textsuperscript{·pell}}},\n\\textit{ṭienX};\t%0148h\n\\textit{cienX};\n\\textit{ciew};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1637,7 +1665,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "亶"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ciew",
+          "english": "a membrane on the skin",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 670, 止遙切",
+              "url": "https://ytenx.org/kyonh/sieux/670/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṭienX",
+          "english": "loose skin",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1622, 知演切",
+              "url": "https://ytenx.org/kyonh/sieux/1622/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "cienX",
+          "english": "loose skin",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1623, 旨善切",
+              "url": "https://ytenx.org/kyonh/sieux/1623/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "邅",
@@ -1652,7 +1718,9 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "ḍienX",
-          "ṭienX"
+          "ṭienX",
+          "ṭien",
+          "ḍienH"
         ],
         "mand2mc_nwh_forms": [
           "ḍienX",
@@ -1768,7 +1836,7 @@
         "semantic_component": "辶"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{amb·}tan}},",
-      "render_latex": "邅\t%zhan1\n{\\large{\\textsuperscript{amb·}tan}},\n\\textit{ḍienX};\t%0148i\n\\textit{ṭienX};",
+      "render_latex": "邅\t%zhan1\n{\\large{\\textsuperscript{amb·}tan}},\n\\textit{ḍienX};\t%0148i\n\\textit{ṭienX};\n\\textit{ṭien};\n\\textit{ḍienH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1779,7 +1847,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "亶"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṭien",
+          "english": "in 迍邅, difficulty moving; also shift",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 606, 張連切",
+              "url": "https://ytenx.org/kyonh/sieux/606/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḍienX",
+          "english": "shift one's course",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1662, 除善切",
+              "url": "https://ytenx.org/kyonh/sieux/1662/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḍienH",
+          "english": "pursue or drive out",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2752, 持碾切",
+              "url": "https://ytenx.org/kyonh/sieux/2752/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鱣",
@@ -3334,7 +3440,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "śien"
+          "śien",
+          "cienH"
         ],
         "mand2mc_nwh_forms": [
           "śien"
@@ -3474,7 +3581,7 @@
         "semantic_component": "頁"
       },
       "transliteration_latex": "{\\large{tan\\textsuperscript{·fac}}},",
-      "render_latex": "顫\t%shan1\n{\\large{tan\\textsuperscript{·fac}}},\n\\textit{śien};\t%0148s",
+      "render_latex": "顫\t%shan1\n{\\large{tan\\textsuperscript{·fac}}},\n\\textit{śien};\t%0148s\n\\textit{cienH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "頁",
         "phonetic_component": "亶",
@@ -3512,7 +3619,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "亶"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "cienH",
+          "english": "tremble in the limbs from cold",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2716, 之膳切",
+              "url": "https://ytenx.org/kyonh/sieux/2716/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "羴",
@@ -3526,7 +3647,8 @@
         "status": "investigate-bs-not-in-mand2mc",
         "authoritative_source": "bs_gsr",
         "display_forms": [
-          "syen"
+          "syen",
+          "hean"
         ],
         "mand2mc_nwh_forms": [],
         "mand2mc_bs_forms": [],
@@ -3621,10 +3743,24 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{tan}},",
-      "render_latex": "羴\t%shān\n{\\large{tan}},\n\\textit{syen};\t%0148q",
+      "render_latex": "羴\t%shān\n{\\large{tan}},\n\\textit{syen};\t%0148q\n\\textit{hean};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hean",
+          "english": "the smell of sheep, with a second pronunciation cited",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 560, 許閒切",
+              "url": "https://ytenx.org/kyonh/sieux/560/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -5168,5 +5304,23 @@
     "base_root": "tan",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep the exact movement cuts of 邅 and skin cuts of 皽 separate. The received head of 顫 is the departing trembling word; its inherited sheep-smell comparison does not displace it. 羴 is headed in the second division and cites a pronunciation comparable to 羶.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "24-23, p. 256"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 148"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1622, 1623, 1662, 2638, 2716, 2752, 560, 606, 610, 670"
+      }
+    ]
   }
 }

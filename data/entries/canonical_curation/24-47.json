@@ -505,7 +505,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "panH",
+          "english": "divide something down the middle",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2662, 博慢〈漫〉切",
+              "url": "https://ytenx.org/kyonh/sieux/2662/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "靽",
@@ -1054,7 +1068,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "phan"
+          "phan",
+          "banX"
         ],
         "mand2mc_nwh_forms": [
           "phan"
@@ -1160,7 +1175,7 @@
         "semantic_component": "手"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{man·}pan}},",
-      "render_latex": "拌\t%pan1\n{\\large{\\textsuperscript{man·}pan}},\n\\textit{phan};\t%0181e",
+      "render_latex": "拌\t%pan1\n{\\large{\\textsuperscript{man·}pan}},\n\\textit{phan};\t%0181e\n\\textit{banX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1171,7 +1186,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "半"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "phan",
+          "english": "throw away, also popularly written 𢬵",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 537, 普官切",
+              "url": "https://ytenx.org/kyonh/sieux/537/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "banX",
+          "english": "throw away",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1571, 蒲旱切",
+              "url": "https://ytenx.org/kyonh/sieux/1571/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "泮",
@@ -1290,7 +1331,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "半"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "phanH",
+          "english": "in 泮宮, also written 頖 in the Liji",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2663, 普半切",
+              "url": "https://ytenx.org/kyonh/sieux/2663/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "牉",
@@ -1406,7 +1461,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "半"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "phanH",
+          "english": "joining spouses, also written 判",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2663, 普半切",
+              "url": "https://ytenx.org/kyonh/sieux/2663/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "胖",
@@ -3493,5 +3562,23 @@
     "base_root": "pan",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact root concerns division. The Guangyun nevertheless cites 判 for 牉 in the joining of spouses. This spelling interchange does not give the palace name 泮宮 the marriage gloss. Both exact 拌 cuts mean discard.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "24-47, p. 261"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 181"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1571, 2662, 2663, 537"
+      }
+    ]
   }
 }
