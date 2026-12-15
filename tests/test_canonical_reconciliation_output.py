@@ -1121,6 +1121,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_mi_keeps_the_received_sheep_and_surname_glosses(self):
+        mi = self.entry('07-32')
+        self.assertIn(r'\textit{myieX} ‘bleat, of a sheep; also a Chu surname, written 羋', mi)
+        self.assertNotIn('bear', mi.split(r'\par ', 1)[0])
+
     def test_mi_distinguishes_the_bow_water_and_fawn_glosses(self):
         bow, water = self.entry('07-31').split('\n渳', 1)
         water, fawn = water.split('\n麛', 1)

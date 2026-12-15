@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 685 bounded series
-reviews complete. Of the 1,305 identifiers, 1,257 are in the canonical
-document plan and 48 remain outside it.
+It covers 1,305 historical series identifiers, with 686 bounded series
+reviews complete. Of the 1,305 identifiers, 1,258 are in the canonical
+document plan and 47 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-46 have none. The three originally flagged as cross-reference-only have
+45 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3620,7 +3620,11 @@ water appearance under 渳 and the level fawn reading of 麛.
 Retain the provisional lateral final without treating it as
 a settled historical derivation.
 
-**Next review batches.** Continue at 07-32. Clearing the frozen
+**芈 reviewed.** Restore the printed independent series. The
+received 羋 entry records a sheep's bleat and the Chu surname;
+the bear word is a comparison, not another gloss for that cut.
+
+**Next review batches.** Continue at 07-33. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

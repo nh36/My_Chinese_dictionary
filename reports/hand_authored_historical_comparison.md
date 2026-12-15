@@ -3469,6 +3469,14 @@ The received bow, water, and fawn glosses attach to the
 existing readings. The parsed, original, and frozen counts
 are unchanged.
 
+### Chapter 7: 芈
+
+Restoring the independent printed table brings the book to
+9,735 parsed occurrences across 1,257 series. The exact
+glosses are attached to the received spelling 羋, without
+promoting the bear comparison. The original and frozen
+comparisons are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
