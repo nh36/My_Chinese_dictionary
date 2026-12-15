@@ -1812,6 +1812,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n頹\n', body)
         self.assertIn('頹 ‘bald’', commentary)
 
+    def test_lei_separates_the_tool_eulogy_and_county_readings(self):
+        body, commentary = self.entry('28-17').split(r'\par ', 1)
+        tool, eulogy = body.split('\n誄\n', 1)
+        eulogy, rest = eulogy.split('\n䒹\n', 1)
+        county = rest.split('\n䣂\n', 1)[1].split('\n銇\n', 1)[0]
+        self.assertIn(r'\textit{lwiyX} ‘an implement for tilling', tool)
+        self.assertIn(r'\textit{lwəyH} ‘a curved wooden tilling implement', tool)
+        self.assertIn(r'\textit{lwiyX} ‘a eulogy', eulogy)
+        self.assertNotIn(r'\textit{lwəyH}', eulogy)
+        for reading in ('lwəyX', 'lwəyH'):
+            self.assertIn(rf'\textit{{{reading}}} ‘Leiyang county', county)
+        self.assertNotIn('\n耜\n', body)
+        self.assertIn('own reading at 詳里', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

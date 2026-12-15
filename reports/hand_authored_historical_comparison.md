@@ -2069,3 +2069,12 @@ are 5,979 exact, 205 partial, 17 different, and 276 without
 parsed same-series readings. 隤 and 穨 both match. All five
 local differences are display-only.
 Prior dispositions leave 193 unadjudicated no-reading flags.
+
+### 28-17 耒/誄: keep both tool readings and both county cuts
+
+The book has 8,932 parsed occurrences across 1,078 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,981 exact, 205 partial, 17 different, and 274 without
+parsed same-series readings. 耒 and 誄 both match. All six
+local differences are display-only.
+Prior dispositions leave 191 unadjudicated no-reading flags.
