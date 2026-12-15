@@ -1222,3 +1222,12 @@ parsed same-series readings. 質, 鑕 and 躓 match exactly.
 readings. Four historical surfaces differ only in display and
 four expand. The placement and head-graph dispositions leave
 443 unadjudicated flags.
+
+### 31-23 率: retain four readings and distinguish exact 帥 variants
+
+The book has 8,219 parsed occurrences across 992 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,804 exact, 139 partial, 13 different, and 521 without
+parsed same-series readings. 率, 䢦, 蟀 and 膟 match exactly.
+Seven historical surfaces differ only in display and two expand.
+The placement and head-graph dispositions leave 439 unadjudicated flags.

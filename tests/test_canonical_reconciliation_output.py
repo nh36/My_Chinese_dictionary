@@ -890,6 +890,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(rf'\textit{{{reading}}} ‘be spiteful or angry', anger)
         self.assertNotIn('\n懥\n', body)
 
+    def test_shuai_keeps_the_four_head_readings_and_excludes_the_shuai_variants(self):
+        body = self.entry('31-23').split(r'\par ', 1)[0]
+        head = body.split('\n䢦\n', 1)[0]
+        self.assertIn(r'\textit{ṣwit} ‘follow, lead', head)
+        self.assertIn(r'\textit{ṣwiyH} ‘a net for birds', head)
+        self.assertIn(r'\textit{lwit} ‘a norm or standard', head)
+        self.assertIn(r'\textit{lwiyH} ‘a norm or standard', head)
+        self.assertIn('\n𦆽\n', body)
+        self.assertNotIn('\n𧍓\n', body)
+        self.assertNotIn('\n𦝭\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
