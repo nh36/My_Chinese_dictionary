@@ -2404,3 +2404,13 @@ exact, 237 partial, 26 different, and 118 no-reading keys.
 Nine previously unmatched keys now match. The book keeps both
 臨 cuts and both tones of 三. 13 flags across 13 series remain
 unadjudicated; none is in chapter 38.
+
+### Chapters 23–24: six residual frozen-flag reviews
+
+The book has 9,506 parsed occurrences across 1,239 series.
+The original comparison is unchanged. Frozen curation has 6,100
+exact, 239 partial, 26 different, and 112 no-reading keys.
+Six previously unmatched keys now have a match, four exact and
+two expanded. Distinguish the printed readings of 片, the exact
+㫃 cuts, and the independent 蕆 and 搌 heads. Seven flags
+across seven series remain unadjudicated.

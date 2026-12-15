@@ -180,6 +180,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(branch, r'\n𠐼\n[^\n]+\n\\textit\{limH\} [^\n]+incline')
         self.assertFalse(rest.strip())
 
+    def test_pian_keeps_both_witnesses_without_relocating_the_bridle_graph(self):
+        body, commentary = self.entry('23-24').split(r'\par ', 1)
+        self.assertRegex(body, r"\n\\textit\{phenH\} [^\n]+\n\\textit\{phanH\} [^\n]+half of a pair")
+        self.assertNotIn('\n㸤\n', body)
+        self.assertIn(r'㸤 at \gsclink{23-28}', commentary)
+        self.assertRegex(self.entry('23-28'), r'\n㸤\n[^\n]+\n\\textit\{phenH\} [^\n]+bridle strap')
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)

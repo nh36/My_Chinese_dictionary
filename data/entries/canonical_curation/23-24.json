@@ -1,0 +1,149 @@
+{
+  "id": "23-24",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "23-24",
+    "rhyme_section": 23,
+    "series_number": 24,
+    "k_tokens": [
+      "218"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 274
+  },
+  "resolved_series_root": {
+    "character": "片",
+    "root": "pen",
+    "display_root": "pen",
+    "source": "Retained from the historical proposal for 23-24",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "片",
+      "transliteration_latex": "{\\large{pen}},",
+      "render_latex": "片\n{\\large{pen}},\n\\textit{phenH};\n\\textit{phanH};",
+      "mc_resolution": {
+        "display_forms": [
+          "phenH",
+          "phanH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "phenH",
+          "english": "halve or split wood; a piece or half",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2710",
+              "url": "https://ytenx.org/kyonh/sieux/2710/"
+            }
+          ],
+          "fanqie": "普麵切"
+        },
+        {
+          "status": "approved",
+          "reading": "phanH",
+          "english": "a half of a pair, a spelling of 牉",
+          "sources": [
+            {
+              "work": "集韻",
+              "location": "換, p. 556",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=26819&la=0"
+            }
+          ],
+          "fanqie": "普半切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "䏒",
+      "transliteration_latex": "{\\large{\\textsuperscript{carn·}pen}},",
+      "render_latex": "䏒\n{\\large{\\textsuperscript{carn·}pen}},\n\\textit{phenH};",
+      "mc_resolution": {
+        "display_forms": [
+          "phenH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "phenH",
+          "english": "half a body",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2710",
+              "url": "https://ytenx.org/kyonh/sieux/2710/"
+            }
+          ],
+          "fanqie": "普麵切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "沜",
+      "transliteration_latex": "{\\large{\\textsuperscript{aq·}pen}},",
+      "render_latex": "沜\n{\\large{\\textsuperscript{aq·}pen}},\n\\textit{phanH};",
+      "mc_resolution": {
+        "display_forms": [
+          "phanH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "phanH",
+          "english": "the bank of a body of water",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2663",
+              "url": "https://ytenx.org/kyonh/sieux/2663/"
+            }
+          ],
+          "fanqie": "普半切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Schuessler prints 片 twice with different rhymes. The Shuowen analyzes it as half of 木. Exact 普麵 means split wood or halve, and separately heads 䏒 for half a body. The second printed reading is supported for 片 by the Jiyun and the 片合 spelling in the Zhuangzi. The Guangyun instead heads 牉 under \\gsclink{24-47}; its explicit marriage gloss does not establish a second exact Guangyun 片. Exact 沜 at 普半 denotes a bank. Keep the bridle graph 㸤 at \\gsclink{23-28}, where it is already glossed at its exact cut. Other graphs with the board radical, such as 牒 with 枼, need not be moved here.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-24 (K. 218), p. 249"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 218"
+      },
+      {
+        "work": "教育部異體字字典",
+        "location": "片",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=26819&la=0"
+      },
+      {
+        "work": "莊子",
+        "citation": "則陽, 片合"
+      },
+      {
+        "work": "說文解字",
+        "citation": "片部 片"
+      }
+    ]
+  }
+}
