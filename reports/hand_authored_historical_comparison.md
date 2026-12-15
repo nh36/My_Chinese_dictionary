@@ -3783,6 +3783,22 @@ keys. Keep the exact checked 浩 place-name reading apart from the
 general water gloss and record the exact glossless 覆 cut without
 borrowing a definition from the other heads.
 
+### Chapter 16: 高 through 淼
+
+Restoring 敫/皦, 釗 and 了 brings the book to 9,804 parsed
+occurrences across 1,277 parsed series; the hand-authored comparison
+is unchanged. The frozen counts are 5,534 exact, 777 partial, 36
+different and 130 literal no-reading keys. All 71 keys that became
+partial retain their complete archived readings.
+
+The 24 additional literal flags are historical misassignments,
+not omissions. Twenty-two are in the conflated K. 1244 proposals
+at 16-02, 16-28 and 16-29. The forms of the 羔 group remain at
+16-02; 腦 and 𠜶 are at 16-28, and 呶 and 怓 at 16-29. 豹 also
+has its own printed place at 17-16. The other two keys are
+少 and 箾 under 小 (16-33); both retain their full archived sets
+at 16-22. The literal count retains these flags as audit history.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

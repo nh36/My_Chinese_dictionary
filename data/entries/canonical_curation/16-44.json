@@ -734,7 +734,7 @@
         "semantic_component": "金"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{met·}mew}},",
-      "render_latex": "鈔\t%miao3\n{\\large{\\textsuperscript{met·}mew}},\n\\textit{myiewX};\t%1158d",
+      "render_latex": "鈔\t%miao3\n{\\large{\\textsuperscript{met·}mew}},\n\\textit{myiewX};\t%1158d\n\\textit{tṣhaew};\n\\textit{tṣhaewH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "金",
         "phonetic_component": "少",
@@ -1350,5 +1350,175 @@
     "base_root": "mew",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "16-44-眇-myiewX",
+      "status": "approved",
+      "target": {
+        "character": "眇",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8473"
+        }
+      },
+      "reading": "myiewX",
+      "english": "have one eye smaller than the other, in the Shuowen analysis",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1686",
+        "url": "https://ytenx.org/kyonh/sieux/1686/"
+      },
+      "fanqie": "亡沼切"
+    },
+    {
+      "id": "16-44-妙-myiewH",
+      "status": "approved",
+      "target": {
+        "character": "妙",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8474"
+        }
+      },
+      "reading": "myiewH",
+      "english": "be fine or beautiful",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2777",
+        "url": "https://ytenx.org/kyonh/sieux/2777/"
+      },
+      "fanqie": "彌笑切"
+    },
+    {
+      "id": "16-44-杪-myiewX",
+      "status": "approved",
+      "target": {
+        "character": "杪",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8475"
+        }
+      },
+      "reading": "myiewX",
+      "english": "the tip of a branch",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1686",
+        "url": "https://ytenx.org/kyonh/sieux/1686/"
+      },
+      "fanqie": "亡沼切"
+    },
+    {
+      "id": "16-44-渺-myiewX",
+      "status": "approved",
+      "target": {
+        "character": "渺",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8477"
+        }
+      },
+      "reading": "myiewX",
+      "english": "the appearance of water, in 渺㵿",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1686",
+        "url": "https://ytenx.org/kyonh/sieux/1686/"
+      },
+      "fanqie": "亡沼切"
+    },
+    {
+      "id": "16-44-鈔-tṣhaew",
+      "status": "approved",
+      "target": {
+        "character": "鈔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8476"
+        }
+      },
+      "reading": "tṣhaew",
+      "english": "take or seize, as for preceding 抄",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 700",
+        "url": "https://ytenx.org/kyonh/sieux/700/"
+      },
+      "fanqie": "楚交切"
+    },
+    {
+      "id": "16-44-鈔-tṣhaewH",
+      "status": "approved",
+      "target": {
+        "character": "鈔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8476"
+        }
+      },
+      "reading": "tṣhaewH",
+      "english": "seize or plunder, as for preceding 抄",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2804",
+        "url": "https://ytenx.org/kyonh/sieux/2804/"
+      },
+      "fanqie": "初教切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "16-44-鈔-tṣhaew-add",
+      "status": "approved",
+      "target": {
+        "character": "鈔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8476"
+        }
+      },
+      "add_display_forms": [
+        "tṣhaew"
+      ],
+      "provenance": "Exact Guangyun 楚交 witness."
+    },
+    {
+      "id": "16-44-鈔-tṣhaewH-add",
+      "status": "approved",
+      "target": {
+        "character": "鈔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8476"
+        }
+      },
+      "add_display_forms": [
+        "tṣhaewH"
+      ],
+      "provenance": "Exact Guangyun 初教 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The eye, branch and water heads have their own glosses under the shared cut. The two exact 鈔 heads point to 抄, not to a received 亡沼 head. Preserve the reported 亡沼 comparison. The Shuowen analysis of 眇 does not establish 小 as its regular phonetic (\\gsclink{16-33}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "16-44, p. 205"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1158"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 700, 1686, 2777, 2804"
+      },
+      {
+        "work": "說文解字",
+        "citation": "目部 眇"
+      }
+    ]
   }
 }

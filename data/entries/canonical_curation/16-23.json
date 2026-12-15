@@ -519,6 +519,23 @@
         "phonetic_hint": "勞"
       },
       "resolved_node_root": null
+    },
+    {
+      "character": "癆",
+      "render_latex": "癆\n\\textit{lawH};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "8186"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "lawH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      }
     }
   ],
   "all_candidates": [
@@ -866,5 +883,102 @@
     "base_root": "raw",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "16-23-勞-law",
+      "status": "approved",
+      "target": {
+        "character": "勞",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8249"
+        }
+      },
+      "reading": "law",
+      "english": "toil, be weary or be ill; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 708",
+        "url": "https://ytenx.org/kyonh/sieux/708/"
+      },
+      "fanqie": "魯刀切"
+    },
+    {
+      "id": "16-23-勞-lawH",
+      "status": "approved",
+      "target": {
+        "character": "勞",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8249"
+        }
+      },
+      "reading": "lawH",
+      "english": "comfort or recompense by way of recognition",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2814",
+        "url": "https://ytenx.org/kyonh/sieux/2814/"
+      },
+      "fanqie": "郎到切"
+    },
+    {
+      "id": "16-23-癆-lawH",
+      "status": "approved",
+      "target": {
+        "character": "癆",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "8186"
+        }
+      },
+      "reading": "lawH",
+      "english": "in 癆痢; the entry quotes a name for poisoning in Joseon",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2814",
+        "url": "https://ytenx.org/kyonh/sieux/2814/"
+      },
+      "fanqie": "郎到切"
+    },
+    {
+      "id": "16-23-膋-lew",
+      "status": "approved",
+      "target": {
+        "character": "膋",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8251"
+        }
+      },
+      "reading": "lew",
+      "english": "fat around the intestines",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 653",
+        "url": "https://ytenx.org/kyonh/sieux/653/"
+      },
+      "fanqie": "落蕭切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 勞 cuts distinguish toil from 慰勞. 癆 has its own received gloss and must not be equated with toil or assigned a modern diagnosis. 膋 and 膫 share the received fat gloss under 落蕭; they are not identical to all the words printed with 膫 (\\gsclink{16-24}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "16-23, p. 200"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1135"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 653, 708, 2814"
+      }
+    ]
   }
 }

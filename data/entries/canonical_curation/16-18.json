@@ -176,6 +176,23 @@
       },
       "hierarchy_assignment": null,
       "resolved_node_root": null
+    },
+    {
+      "character": "肈",
+      "render_latex": "肈\n\\textit{ḍiewX};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "17445"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "ḍiewX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      }
     }
   ],
   "all_candidates": [
@@ -254,5 +271,45 @@
     "base_root": "law",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "16-18-肈-ḍiewX",
+      "status": "approved",
+      "target": {
+        "character": "肈",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "17445"
+        }
+      },
+      "reading": "ḍiewX",
+      "english": "begin; also be correct, quick or senior",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1677",
+        "url": "https://ytenx.org/kyonh/sieux/1677/"
+      },
+      "fanqie": "治小切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact received head writes 肈. Keep the printed and Mand2MC 肇 spelling rather than silently replacing it. The received cut is shared with 兆 but does not establish its relationship to the older graphic form or settle the historical onset.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "16-18, p. 199"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1146"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1677"
+      }
+    ]
   }
 }

@@ -277,6 +277,27 @@
       },
       "hierarchy_assignment": null,
       "resolved_node_root": null
+    },
+    {
+      "character": "炒",
+      "render_latex": "炒\n\\textit{tṣhaewX};",
+      "mand2mc_rows": [
+        {
+          "source_row_number": "9247"
+        }
+      ],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "14319"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "tṣhaewX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      }
     }
   ],
   "all_candidates": [
@@ -514,5 +535,125 @@
     "base_root": "sew",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "16-22-少-śiewX",
+      "status": "approved",
+      "target": {
+        "character": "少",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8395"
+        }
+      },
+      "reading": "śiewX",
+      "english": "few or not many",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1681",
+        "url": "https://ytenx.org/kyonh/sieux/1681/"
+      },
+      "fanqie": "書沼切"
+    },
+    {
+      "id": "16-22-少-śiewH",
+      "status": "approved",
+      "target": {
+        "character": "少",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8395"
+        }
+      },
+      "reading": "śiewH",
+      "english": "young; also an office title or part of a compound surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2785",
+        "url": "https://ytenx.org/kyonh/sieux/2785/"
+      },
+      "fanqie": "失照切"
+    },
+    {
+      "id": "16-22-炒-tṣhaewX",
+      "status": "approved",
+      "target": {
+        "character": "炒",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9247"
+        }
+      },
+      "reading": "tṣhaewX",
+      "english": "heat food in a pan, as under preceding 煼",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1710",
+        "url": "https://ytenx.org/kyonh/sieux/1710/"
+      },
+      "fanqie": "初爪切"
+    },
+    {
+      "id": "16-22-箾-sew",
+      "status": "approved",
+      "target": {
+        "character": "箾",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8397"
+        }
+      },
+      "reading": "sew",
+      "english": "in a dance; the Shuowen explains striking someone with a pole",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 648",
+        "url": "https://ytenx.org/kyonh/sieux/648/"
+      },
+      "fanqie": "蘇彫切"
+    },
+    {
+      "id": "16-22-箾-ṣaewk",
+      "status": "approved",
+      "target": {
+        "character": "箾",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8397"
+        }
+      },
+      "reading": "ṣaewk",
+      "english": "strike with a pole; also a prop held by a dancer",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3270",
+        "url": "https://ytenx.org/kyonh/sieux/3270/"
+      },
+      "fanqie": "所角切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Few and young have distinct cuts, and the printed 炒 is independently entered through the 煼 spelling chain. Keep the two pole or dance readings of 箾 separate. Schuessler treats 小 as semantic in 少; the comparison with 箾 does not by itself establish a regular phonetic series.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "16-22, p. 200"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1149e"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 648, 1681, 1710, 2785, 3270"
+      },
+      {
+        "work": "說文解字",
+        "citation": "少部"
+      }
+    ]
   }
 }

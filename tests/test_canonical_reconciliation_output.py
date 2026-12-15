@@ -1400,6 +1400,26 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{phiuwṅ} ‘boiled wheat’', wheat)
         self.assertIn(r'\textit{phiuwṅH} ‘parched wheat’', wheat)
 
+    def test_chapter_sixteen_separates_the_three_karlgren_1244_tables(self):
+        lamb = self.entry('16-02').split(r'\par ', 1)[0]
+        brain = self.entry('16-28').split(r'\par ', 1)[0]
+        noise = self.entry('16-29').split(r'\par ', 1)[0]
+        self.assertIn(r'\huge{羔}', lamb)
+        self.assertNotIn('\n腦', lamb)
+        self.assertIn(r'\huge{惱}', brain)
+        self.assertIn(r'\textit{nawH} ‘in the obscure gloss 優皮’', brain)
+        self.assertNotIn('羔', brain)
+        self.assertIn(r'\huge{呶}', noise)
+        self.assertIn(r'\textit{ṇaew} ‘be troubled in mind’', noise)
+        self.assertNotIn('腦', noise)
+
+    def test_chapter_sixteen_keeps_the_two_pole_cuts_with_shao(self):
+        shao = self.entry('16-22')
+        pole = shao.split('\n箾', 1)[1]
+        self.assertIn(r'\textit{sew} ‘in a dance;', pole)
+        self.assertIn(r'\textit{ṣaewk} ‘strike with a pole;', pole)
+        self.assertNotIn('\n箾', self.entry('16-33'))
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

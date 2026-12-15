@@ -353,7 +353,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{tsaw}},",
-      "render_latex": "巢\t%chao2 / cháo\n{\\large{tsaw}},\n\\textit{dẓaew};\t%1169a",
+      "render_latex": "巢\t%chao2 / cháo\n{\\large{tsaw}},\n\\textit{dẓaew};\t%1169a\n\\textit{dẓaewH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -836,7 +836,7 @@
         "semantic_component": "糹"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ser·}tsaw}},",
-      "render_latex": "繅\t%sao1\n{\\large{\\textsuperscript{ser·}tsaw}},\n\\textit{saw};\t%1169d",
+      "render_latex": "繅\t%sao1\n{\\large{\\textsuperscript{ser·}tsaw}},\n\\textit{saw};\t%1169d\n\\textit{tsawX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1270,7 +1270,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "巢"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsjewX",
+          "english": "cut off or put an end to",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1694, 子小切",
+              "url": "https://ytenx.org/kyonh/sieux/1694/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1975,5 +1989,190 @@
     "base_root": "tsaw",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "16-32-巢-dẓaew",
+      "status": "approved",
+      "target": {
+        "character": "巢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8570"
+        }
+      },
+      "reading": "dẓaew",
+      "english": "a bird's nest in a tree; also a large mouth organ, a place name and a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 689",
+        "url": "https://ytenx.org/kyonh/sieux/689/"
+      },
+      "fanqie": "鉏交切"
+    },
+    {
+      "id": "16-32-巢-dẓaewH",
+      "status": "approved",
+      "target": {
+        "character": "巢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8570"
+        }
+      },
+      "reading": "dẓaewH",
+      "english": "a raised walk or gallery",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2807",
+        "url": "https://ytenx.org/kyonh/sieux/2807/"
+      },
+      "fanqie": "七稍切"
+    },
+    {
+      "id": "16-32-勦-dẓaew",
+      "status": "approved",
+      "target": {
+        "character": "勦",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8573"
+        }
+      },
+      "reading": "dẓaew",
+      "english": "be nimble or swift",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 689",
+        "url": "https://ytenx.org/kyonh/sieux/689/"
+      },
+      "fanqie": "鉏交切"
+    },
+    {
+      "id": "16-32-勦-tsiewX",
+      "status": "approved",
+      "target": {
+        "character": "勦",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8573"
+        }
+      },
+      "reading": "tsiewX",
+      "english": "labour or weary",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1694",
+        "url": "https://ytenx.org/kyonh/sieux/1694/"
+      },
+      "fanqie": "子小切"
+    },
+    {
+      "id": "16-32-繅-saw",
+      "status": "approved",
+      "target": {
+        "character": "繅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8575"
+        }
+      },
+      "reading": "saw",
+      "english": "reel silk from cocoons",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 713",
+        "url": "https://ytenx.org/kyonh/sieux/713/"
+      },
+      "fanqie": "蘇遭切"
+    },
+    {
+      "id": "16-32-繅-tsawX",
+      "status": "approved",
+      "target": {
+        "character": "繅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8575"
+        }
+      },
+      "reading": "tsawX",
+      "english": "variegated design in five colours",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1722",
+        "url": "https://ytenx.org/kyonh/sieux/1722/"
+      },
+      "fanqie": "子晧切"
+    },
+    {
+      "id": "16-32-薻-tsawX",
+      "status": "approved",
+      "target": {
+        "character": "薻",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8576"
+        }
+      },
+      "reading": "tsawX",
+      "english": "a water plant",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1722",
+        "url": "https://ytenx.org/kyonh/sieux/1722/"
+      },
+      "fanqie": "子晧切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "16-32-巢-dẓaewH-add",
+      "status": "approved",
+      "target": {
+        "character": "巢",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8570"
+        }
+      },
+      "add_display_forms": [
+        "dẓaewH"
+      ],
+      "provenance": "Exact Guangyun 七稍 witness."
+    },
+    {
+      "id": "16-32-繅-tsawX-add",
+      "status": "approved",
+      "target": {
+        "character": "繅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8575"
+        }
+      },
+      "add_display_forms": [
+        "tsawX"
+      ],
+      "provenance": "Exact Guangyun 子晧 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received nest and the elevated gallery are separate heads; the gallery fanqie 七稍 is transmitted with a problematic upper speller and belongs to the voiced cut. The two exact 勦 cuts do not have the extirpation gloss of 剿. Printed 𠞰 does not supply another exact head. Exact 鎖 records 鏁 as a popular spelling. Keep the two exact silk and design readings apart.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "16-32, p. 202"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1169"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 689, 713, 1694, 1722, 1747, 2807"
+      }
+    ]
   }
 }

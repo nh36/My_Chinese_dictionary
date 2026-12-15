@@ -114,7 +114,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{qew₂}},",
-      "render_latex": "窅\t%yao3\n{\\large{qew₂}},\n\\textit{qewX};\t%1245a",
+      "render_latex": "窅\t%yao3\n{\\large{qew₂}},\n\\textit{qewX};\t%1245a\n\\textit{qaew};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -875,5 +875,156 @@
     "base_root": "qew",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "16-26-窅-qaew",
+      "status": "approved",
+      "target": {
+        "character": "窅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9105"
+        }
+      },
+      "reading": "qaew",
+      "english": "the appearance of deep-set eyes",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 702",
+        "url": "https://ytenx.org/kyonh/sieux/702/"
+      },
+      "fanqie": "於交切"
+    },
+    {
+      "id": "16-26-窅-qewX",
+      "status": "approved",
+      "target": {
+        "character": "窅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9105"
+        }
+      },
+      "reading": "qewX",
+      "english": "the appearance of deep-set eyes",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1670",
+        "url": "https://ytenx.org/kyonh/sieux/1670/"
+      },
+      "fanqie": "烏晈切"
+    },
+    {
+      "id": "16-26-杳-qewX",
+      "status": "approved",
+      "target": {
+        "character": "杳",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9106"
+        }
+      },
+      "reading": "qewX",
+      "english": "dark, deep or extensive",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1670",
+        "url": "https://ytenx.org/kyonh/sieux/1670/"
+      },
+      "fanqie": "烏晈切"
+    },
+    {
+      "id": "16-26-料-lew",
+      "status": "approved",
+      "target": {
+        "character": "料",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9107"
+        }
+      },
+      "reading": "lew",
+      "english": "put in order or measure",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 653",
+        "url": "https://ytenx.org/kyonh/sieux/653/"
+      },
+      "fanqie": "落蕭切"
+    },
+    {
+      "id": "16-26-料-lewH",
+      "status": "approved",
+      "target": {
+        "character": "料",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9107"
+        }
+      },
+      "reading": "lewH",
+      "english": "estimate or measure",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2764",
+        "url": "https://ytenx.org/kyonh/sieux/2764/"
+      },
+      "fanqie": "力弔切"
+    },
+    {
+      "id": "16-26-敹-lew",
+      "status": "approved",
+      "target": {
+        "character": "敹",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9109"
+        }
+      },
+      "reading": "lew",
+      "english": "select or sort",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 653",
+        "url": "https://ytenx.org/kyonh/sieux/653/"
+      },
+      "fanqie": "落蕭切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "16-26-窅-qaew-add",
+      "status": "approved",
+      "target": {
+        "character": "窅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9105"
+        }
+      },
+      "add_display_forms": [
+        "qaew"
+      ],
+      "provenance": "Exact Guangyun 於交 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 窅 cuts share the deep-set-eye gloss, distinct from darkness or depth in 杳. The printed 料 and 敹 comparisons have exact readings: both cuts of 料 can concern measuring, while the received 敹 gloss concerns selection. Preserve the printed alternatives for the older reading without equating the meanings or deciding the historical relationship.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "16-26, p. 201"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1245"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 653, 702, 1670, 2764"
+      }
+    ]
   }
 }

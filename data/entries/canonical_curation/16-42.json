@@ -207,7 +207,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{mek₃}},",
-      "render_latex": "皃\t%mao4\n{\\large{mek₃}},\n\\textit{maewH};\t%1171a",
+      "render_latex": "皃\t%mao4\n{\\large{mek₃}},\n\\textit{maewH};\t%1171a\n\\textit{maewk};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -628,7 +628,7 @@
         "semantic_component": "艸"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{herb˸}mek₄}},",
-      "render_latex": "藐\t%mo4\n{\\large{\\textsuperscript{herb˸}mek₄}},\n\\textit{maewk};\t%1171c",
+      "render_latex": "藐\t%mo4\n{\\large{\\textsuperscript{herb˸}mek₄}},\n\\textit{maewk};\t%1171c\n\\textit{myiewX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "艸",
         "phonetic_component": "貌",
@@ -1226,5 +1226,171 @@
     "base_root": "mek",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "16-42-皃-maewH",
+      "status": "approved",
+      "target": {
+        "character": "皃",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8585"
+        }
+      },
+      "reading": "maewH",
+      "english": "appearance or bearing",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2796",
+        "url": "https://ytenx.org/kyonh/sieux/2796/"
+      },
+      "fanqie": "莫教切"
+    },
+    {
+      "id": "16-42-貌-maewH",
+      "status": "approved",
+      "target": {
+        "character": "貌",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8586"
+        }
+      },
+      "reading": "maewH",
+      "english": "appearance or bearing, the Zhou-script form of preceding 皃",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2796",
+        "url": "https://ytenx.org/kyonh/sieux/2796/"
+      },
+      "fanqie": "莫教切"
+    },
+    {
+      "id": "16-42-皃-maewk",
+      "status": "approved",
+      "target": {
+        "character": "皃",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8585"
+        }
+      },
+      "reading": "maewk",
+      "english": "imitate the appearance of a person",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3273",
+        "url": "https://ytenx.org/kyonh/sieux/3273/"
+      },
+      "fanqie": "莫角切"
+    },
+    {
+      "id": "16-42-藐-myiewX",
+      "status": "approved",
+      "target": {
+        "character": "藐",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8587"
+        }
+      },
+      "reading": "myiewX",
+      "english": "be distant",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1686",
+        "url": "https://ytenx.org/kyonh/sieux/1686/"
+      },
+      "fanqie": "亡沼切"
+    },
+    {
+      "id": "16-42-藐-maewk",
+      "status": "approved",
+      "target": {
+        "character": "藐",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8587"
+        }
+      },
+      "reading": "maewk",
+      "english": "a purple dye plant",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3273",
+        "url": "https://ytenx.org/kyonh/sieux/3273/"
+      },
+      "fanqie": "莫角切"
+    },
+    {
+      "id": "16-42-邈-maewk",
+      "status": "approved",
+      "target": {
+        "character": "邈",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8588"
+        }
+      },
+      "reading": "maewk",
+      "english": "be distant",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3273",
+        "url": "https://ytenx.org/kyonh/sieux/3273/"
+      },
+      "fanqie": "莫角切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "16-42-皃-maewk-add",
+      "status": "approved",
+      "target": {
+        "character": "皃",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8585"
+        }
+      },
+      "add_display_forms": [
+        "maewk"
+      ],
+      "provenance": "Exact Guangyun 莫角 witness."
+    },
+    {
+      "id": "16-42-藐-myiewX-add",
+      "status": "approved",
+      "target": {
+        "character": "藐",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8587"
+        }
+      },
+      "add_display_forms": [
+        "myiewX"
+      ],
+      "provenance": "Exact Guangyun 亡沼 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received departing head 皃 lists 貌 as its Zhou-script spelling; the separate checked head writes 皃. The dye plant and distance are distinct exact cuts of 藐 even though 邈 has the distance sense in the checked group.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "16-42, p. 205"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1171"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1686, 2796, 3273"
+      }
+    ]
   }
 }
