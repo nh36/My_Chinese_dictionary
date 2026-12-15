@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 353 bounded series
+It covers 1,305 historical series identifiers, with 354 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2875,8 +2875,14 @@ employment and bird uses of 雇 and the three 扈 compounds.
 Distinguish exact 冱 from inherited 沍 and the level fish
 word 魱 from the departing compounds of 互.
 
+**豦 reviewed.** Correct the inherited departing head to
+居御 `kiəH` and retain 強魚 `giə` and the separately sourced
+集韻 臼許 `giəX`. Keep 醵, 鐻 and both nested branches
+distinct. The conflicting animal descriptions and the older
+consonant relationships remain open.
+
 **Next review batches.** Continue in Schuessler order
-with 01-09 豦, 01-10 車, 01-11 家 and 01-12 叚, then the
+with 01-10 車, 01-11 家 and 01-12 叚, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

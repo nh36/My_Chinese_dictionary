@@ -201,6 +201,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(body, r"\n\\textit\{kuH\} [^\n]+poisoning")
         self.assertRegex(body, r"\n\\textit\{yaeX\} [^\n]+interchangeably with 冶")
 
+    def test_zhu_distinguishes_departing_head_from_voiced_derivatives(self):
+        body = self.entry('01-09').split(r'\par ', 1)[0]
+        head, rest = body.split('\n醵', 1)
+        self.assertIn(r'\textit{kiəH} ‘an animal like a dog or macaque', head)
+        self.assertIn(r'\textit{giəX} ‘a large boar’', head)
+        self.assertNotIn(r'\textit{giəH}', head)
+        self.assertIn(r'\textit{giəH} ‘collect money for drinking’', rest.split('\n據', 1)[0])
+        branch = rest.split(r'\item {\Large{遽}}', 1)[1].split(r'\item {\Large{劇}}', 1)[0]
+        self.assertIn(r'\textit{giə} ‘a coarse mat, in 籧篨’', branch)
+        self.assertIn(r'\textit{kiəX} ‘a round bamboo basket', branch)
+
     def test_hu_keeps_the_bird_and_employment_readings_under_gu(self):
         body = self.entry('01-06').split(r'\par ', 1)[0]
         bird = body.split(r'\item {\Large{雇}}', 1)[1].split('\n顧', 1)[0]

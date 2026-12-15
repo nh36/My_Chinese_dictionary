@@ -2447,3 +2447,15 @@ display-only differences and 65 reading-set differences.
 Seven inherited occurrences gain glosses only. 雇 retains
 `kuH` for hiring and adds exact `ḫuX` for a seasonal bird.
 Frozen curation is unchanged.
+
+### 01-09 豦
+
+The book has 9,557 parsed occurrences across 1,246 series.
+The original comparison is unchanged at 712 identical displays,
+135 display-only differences and 65 reading-set differences.
+Frozen curation now has 6,102 exact, 243 partial, 26 different
+and 106 no-reading keys. The three new partial matches are 豦
+(replace voiced departing `giəH` with exact `kiəH` and add
+the 集韻 rising `giəX`), 鐻 (keep `kiəH` and add `giə` and
+`giəX` with distinct witnesses), and 蘧 (keep `giə` alongside
+exact `giu`). No no-reading disposition changes.
