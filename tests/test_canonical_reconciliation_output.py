@@ -1096,6 +1096,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𦸂\n', deep)
         self.assertIn('\n𢊖\n', deep)
 
+    def test_bian_keeps_the_rising_tree_reading_and_both_litter_cuts(self):
+        body = self.entry('23-25').split(r'\par ', 1)[0]
+        tree = body.split('\n楩\n', 1)[1].split('\n鞭\n', 1)[0]
+        litter = body.split('\n箯\n', 1)[1].split('\n鯾\n', 1)[0]
+        self.assertIn(r'\textit{byienX} ‘a kind of tree’', tree)
+        self.assertIn(r'\textit{bienH} ‘a kind of tree, the inherited departing reading', tree)
+        self.assertIn(r'\textit{byien} ‘a bamboo litter', litter)
+        self.assertIn(r'\textit{pyien} ‘a bamboo litter', litter)
+        self.assertNotIn('\n鯿\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

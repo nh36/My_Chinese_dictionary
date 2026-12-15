@@ -1434,3 +1434,14 @@ and 探 retain their inherited readings and add the exact
 retroflex and later departing readings, respectively. Two
 local surfaces flag additions and two differ only in display.
 The prior dispositions leave 369 unadjudicated no-reading flags.
+
+### 23-25 便: distinguish the exact rising tree reading from the comparative form
+
+The book has 8,406 parsed occurrences across 1,012 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,854 exact, 162 partial, 13 different, and 448 without
+parsed same-series readings. 便 and 鞭 match exactly; 楩
+retains its inherited readings and adds rising 符善. Two
+local surfaces flag the addition and four differ only in
+display. The prior dispositions leave 366 unadjudicated
+no-reading flags.
