@@ -781,6 +781,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         ):
             self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', use)
 
+    def test_yi_chin_preserves_both_consort_and_aromatic_plant_cuts(self):
+        chin = self.entry('04-34')
+        for reading, gloss in (
+            ('ki', 'the Zhou ruling surname'),
+            ('yi', "a title for a king's consort, with a reference to the other cut"),
+            ('ciX', 'an aromatic plant'),
+            ('chiəyX', 'an aromatic plant, at the other received cut'),
+            ('chiX', 'an aromatic plant, in the inherited reading comparison'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', chin)
+        ended = self.entry('04-31').split('\n异', 1)[1]
+        self.assertIn(r'\textit{yi} ‘cease or finish, glossed by 已’', ended)
+        self.assertIn(r'\textit{yiH} ‘an exclamation, in 异哉; also withdraw or raise’', ended)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

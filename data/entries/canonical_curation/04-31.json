@@ -552,5 +552,133 @@
     "base_root": "qy",
     "ordinal": 5,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "04-31-已-yiX",
+      "status": "approved",
+      "target": {
+        "character": "已",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7219"
+        }
+      },
+      "reading": "yiX",
+      "english": "cease or finish; also exceedingly",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1291",
+        "url": "https://ytenx.org/kyonh/sieux/1291/"
+      },
+      "fanqie": "羊己切"
+    },
+    {
+      "id": "04-31-已-yiH",
+      "status": "approved",
+      "target": {
+        "character": "已",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7219"
+        }
+      },
+      "reading": "yiH",
+      "english": "a particle for past events; also go away, abandon or accomplish",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2264",
+        "url": "https://ytenx.org/kyonh/sieux/2264/"
+      },
+      "fanqie": "羊吏切"
+    },
+    {
+      "id": "04-31-异-yi",
+      "status": "approved",
+      "target": {
+        "character": "异",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7220"
+        }
+      },
+      "reading": "yi",
+      "english": "cease or finish, glossed by 已",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 187",
+        "url": "https://ytenx.org/kyonh/sieux/187/"
+      },
+      "fanqie": "與之切"
+    },
+    {
+      "id": "04-31-异-yiH",
+      "status": "approved",
+      "target": {
+        "character": "异",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7220"
+        }
+      },
+      "reading": "yiH",
+      "english": "an exclamation, in 异哉; also withdraw or raise",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2264",
+        "url": "https://ytenx.org/kyonh/sieux/2264/"
+      },
+      "fanqie": "羊吏切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "04-31-已-yiH-add",
+      "status": "approved",
+      "target": {
+        "character": "已",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7219"
+        }
+      },
+      "add_display_forms": [
+        "yiH"
+      ],
+      "provenance": "Exact Guangyun 羊吏 witness."
+    },
+    {
+      "id": "04-31-异-yi-add",
+      "status": "approved",
+      "target": {
+        "character": "异",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7220"
+        }
+      },
+      "add_display_forms": [
+        "yi"
+      ],
+      "provenance": "Exact Guangyun 與之 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two 已 cuts distinguish cessation from the departing particle and other verbal glosses. Keep the level 已 comparison under 异 distinct from the departing exclamation. The printed comparison with 異 does not license transferring its whole gloss set to both cuts.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "04-31, p. 99"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 977"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 187, 1291, 2264"
+      }
+    ]
   }
 }

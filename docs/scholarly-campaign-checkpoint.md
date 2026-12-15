@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 555 bounded series
+It covers 1,305 historical series identifiers, with 559 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3287,8 +3287,16 @@ three 治 heads. Exact rising 𨽿 refers to 迨. The
 夷在 cut of 佁 has a different rhyme category from
 羊己, notwithstanding the shared foolishness gloss.
 
-**Next review batches.** Continue with 04-31–04-34
-已, 巳, 辭 and 頤, then the other unclosed
+**已, 巳, 辭 and 頤 reviewed.** Distinguish the two
+cuts each of 已 and 异. Keep the cyclical graph apart
+from ritual, river and threshold. The litigation gloss
+does not carry over to the inherited departing 辭.
+Retain both 姬 and 茝 cuts; the 昌紿 rhyme is 廢, not
+the inherited `chiX` comparison. The initials of 姬
+and 熙 remain an open problem for the chin series.
+
+**Next review batches.** Continue with 04-35–04-40
+(里, 𠭰, 李, 乃, 迺 and 耳), then the other unclosed
 identifiers. Clearing the frozen no-reading queue is
 not campaign completion.
 
