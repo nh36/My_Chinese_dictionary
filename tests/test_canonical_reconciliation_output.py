@@ -1249,6 +1249,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ban} ‘a horse ornament or harness strap', abundance)
         self.assertIn(r'\textit{ba} ‘a surname’', abundance)
 
+    def test_duan_does_not_transfer_the_departing_reading_to_the_heel_patch(self):
+        body = self.entry('25-23').split(r'\par ', 1)[0]
+        head, derivatives = body.split('\n鍛\n', 1)
+        patch = derivatives.split('\n緞\n', 1)[1]
+        self.assertIn(r'\textit{dwanH} ‘a division or section', head)
+        self.assertIn(r'\textit{twanH} ‘strike or hammer', head)
+        self.assertIn(r'\textit{thwanH} ‘the inherited aspirated transcription', head)
+        self.assertIn(r'\textit{dwanX} ‘a shoe heel patch', patch)
+        self.assertNotIn(r'\textit{dwanH}', patch)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

@@ -1582,3 +1582,12 @@ parsed same-series readings. 蘩 matches exactly; 緐 and 繁
 add readings. Four local surfaces differ in readings and
 three in display only. Prior dispositions leave 324 unadjudicated
 no-reading flags.
+
+### 25-23 段: separate the voiced division word, hammer word and heel patch
+
+The book has 8,539 parsed occurrences across 1,027 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,887 exact, 174 partial, 13 different, and 403 without
+parsed same-series readings. 段, 鍛 and 腶 match exactly.
+Three local surfaces differ in readings and six in display
+only. Prior dispositions leave 321 unadjudicated no-reading flags.
