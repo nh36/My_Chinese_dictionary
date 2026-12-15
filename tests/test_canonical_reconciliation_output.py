@@ -455,6 +455,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(rf'\textit{{{form}}} ‘{gloss}’', section)
         self.assertIn(r'\textit{xəwk} ‘a thick soup or broth’', self.entry('02-12'))
 
+    def test_ya_and_tuo_preserve_distinct_exact_cuts(self):
+        ya = self.entry('02-13')
+        for form, gloss in (
+            ('qaek', 'the sound of laughter'), ('qeak', 'the sound of laughter'),
+            ('qaeX', 'unable to speak'), ('qaeH', "a bird's cry, in 啞啞"),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}’', ya)
+        stone = self.entry('02-17')
+        self.assertIn(r'\textit{thak} ‘support something with the hand', stone)
+        self.assertIn(r'\textit{ciek} ‘pick up or gather, also written 摭’', stone)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

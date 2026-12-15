@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 428 bounded series
+It covers 1,305 historical series identifiers, with 433 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3105,8 +3105,14 @@ measuring and harvesting; restore the exact reading sets of
 the later 覤 evidence. Keep the 火酷 soup 臛 separate
 from the 虛郭 group.
 
-**Next review batches.** Continue with 02-13–02-17
-(亞, 屰, 噩, 度 and 石), then through the other
+**亞, 屰, 噩, 度 and 石 reviewed.** Distinguish four exact
+啞 cuts. Keep 咢 and calendrical 噩 separately indexed, with
+cross-references and no merger of the received series. Distinguish
+measuring from standards and from crossing water. Restore exact
+拓 at 之石 beside the inherited 他各 reading.
+
+**Next review batches.** Continue with 02-18–02-22
+(庶, 炙, 尺, 辵 and 乇), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

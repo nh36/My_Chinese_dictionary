@@ -2816,3 +2816,12 @@ Exact readings make four further frozen keys partial: 韄, 彠,
 濩 and 擭. The original comparison is unchanged. The frozen
 counts are 6,087 exact, 255 partial, 29 different and 106 literal
 no-reading keys, all adjudicated.
+
+### Chapter 2: 亞, 屰, 噩, 度 and 石
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+All four exact cuts of 啞 and both cuts of 拓 are now displayed.
+Those two frozen keys become partial; no archived reading is
+dropped. The frozen counts are 6,085 exact, 257 partial,
+29 different and 106 literal no-reading keys, all adjudicated.
+The original comparison is unchanged.
