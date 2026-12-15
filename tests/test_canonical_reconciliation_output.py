@@ -1368,6 +1368,24 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{muwṅ} ‘cover or shelter; also a clothing cover’', cloth)
         self.assertNotIn(r"\textit{muwṅX} ‘cover", cloth)
 
+    def test_chapter_thirteen_retains_zhou_overlay_and_comparison_list(self):
+        zhou = self.entry('13-26')
+        self.assertIn(r'\textit{ciuwX};', zhou)
+        robe = zhou.split('\n裯', 1)[1].split('\n凋', 1)[0]
+        self.assertIn(r'\textit{ḍiuw} ‘an unlined coverlet’', robe)
+        self.assertIn(r'\textit{ḍiu} ‘an unlined garment’', robe)
+        self.assertIn(r'\item 爤 lanH', zhou)
+        self.assertNotIn(r'\end{document}', zhou)
+
+    def test_chapter_thirteen_distinguishes_insect_and_waterfowl_cuts(self):
+        spear = self.entry('13-76')
+        insect = spear.split('\n蝥', 1)[1].split('\n鍪', 1)[0]
+        for reading in ('miuw', 'maew', 'miu', 'miuH'):
+            self.assertIn(r'\textit{' + reading + '} ‘', insect)
+        duck = spear.split('\n鶩', 1)[1].split(r'\begin{itemize}', 1)[0]
+        self.assertIn(r'\textit{muwk} ‘a kind of duck’', duck)
+        self.assertIn(r'\textit{miuH} ‘a kind of bird’', duck)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
@@ -3546,10 +3564,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(fen, r'\\item \{\\Large\{彬\}\}[\s\S]+?\n霦\n[^\n]+\n\\textit\{pin\} ‘the shine of jade')
 
     def test_hair_readings_are_split_between_biao_and_shan(self):
-        primary = self.entry('13-71').split(r'\par ', 1)[0]
-        self.assertIn(r'\textit{pyiew} ‘long hair’', primary)
+        primary, commentary = self.entry('13-71').split(r'\par ', 1)
+        self.assertIn(r'\textit{pyiew} ‘the appearance of long hair’', primary)
         self.assertIn(r'\textit{pyiw} ‘hair hanging down’', primary)
         self.assertNotIn(r'\textit{ṣaem}', primary)
+        self.assertIn(r'\gsclink{36-24}', commentary)
+        self.assertIn('the received head is 淲, which explicitly cites 滮', commentary)
         shan = self.entry('36-24').split(r'\par ', 1)[0]
         self.assertIn(r'\huge{彡}', shan)
         self.assertRegex(shan, r'\n髟\n[^\n]+\n\\textit\{ṣaem\} ‘a roof wing')

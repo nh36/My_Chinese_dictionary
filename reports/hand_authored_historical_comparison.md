@@ -3752,6 +3752,26 @@ changed keys retain their complete archived reading sets. Additions
 include the chimney cut of received 囪, shown under inherited 囱,
 and distinctions under the 封 and 逢 branches.
 
+### Chapter 13: 皐 through 戊
+
+Restoring 𠬢, 匋, 夒 and 犙 brings the book to 9,802 parsed
+occurrences across 1,273 parsed series. The frozen comparison is
+5,649 exact, 686 partial, 36 different and 106 adjudicated literal
+no-reading keys. Fifty formerly exact keys acquire additional
+readings; all retain their archived readings. 髟 stays partial
+at 13-71 by design: the retroflex cut remains under 彡 at 36-24.
+At 13-76 the changed keys are 楙, 蝥 and 鶩. The four 13-74
+keys remain at the joint 冒 treatment under 05-37.
+
+All 18 changed original-hand classifications are in the 周
+overlay at 13-26. Twelve acquire display changes without changing
+their reading sets. Six acquire readings alongside their inherited
+ones: 婤 (`ṭhiuw`), 惆 (`khiuw`), 綢 (`thaw`), 裯 (`ḍiu`,
+`taw`), 錭 (`daw`) and 調 (`dewH`, `ṭiuw`). The rising 周
+and the inherited nested comparison list remain in place. The
+original comparison is now 183 matching, 524 display-only
+differences and 205 reading-set differences.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

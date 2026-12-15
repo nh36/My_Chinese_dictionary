@@ -222,34 +222,7 @@
         "phonetic_hint": "髟"
       },
       "resolved_node_root": null,
-      "reading_glosses": [
-        {
-          "status": "approved",
-          "reading": "pyiew",
-          "english": "long hair",
-          "fanqie": "甫遙切",
-          "sources": [
-            {
-              "work": "廣韻",
-              "location": "小韻 671",
-              "url": "https://ytenx.org/kyonh/sieux/671/"
-            }
-          ]
-        },
-        {
-          "status": "approved",
-          "reading": "pyiw",
-          "english": "hair hanging down",
-          "fanqie": "甫烋切",
-          "sources": [
-            {
-              "work": "廣韻",
-              "location": "小韻 1036",
-              "url": "https://ytenx.org/kyonh/sieux/1036/"
-            }
-          ]
-        }
-      ]
+      "reading_glosses": []
     },
     {
       "character": "彪",
@@ -833,12 +806,80 @@
   },
   "published_series_commentary": {
     "status": "published",
-    "text": "The two exact biao cuts remain here. The exact retroflex reading of 髟 is grouped with 彡 at \\gsclink{36-24}; the reference at \\gsclink{16-36} adds no independent graph or cut.",
+    "text": "The two biao cuts describe long or hanging hair. Keep the exact retroflex eaves or long-hair cut under 彡 (\\gsclink{36-24}) rather than duplicating it here. The tiger-stripe graph shares the 幽 cut but not the hair gloss. In the water word the received head is 淲, which explicitly cites 滮. Schuessler's abbreviated phonetic analysis is a graphic proposal, not a separate headed attestation of 滮.",
     "sources": [
       {
         "work": "Schuessler 2009",
-        "citation": "13-71, 16-36, 36-24"
+        "citation": "13-71, p. 182–183"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1154, 1106"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 671, 1036, 1039, 1147"
       }
     ]
-  }
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "13-71-髟-pyiew",
+      "status": "approved",
+      "target": {
+        "character": "髟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8447"
+        }
+      },
+      "reading": "pyiew",
+      "english": "the appearance of long hair",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 671",
+        "url": "https://ytenx.org/kyonh/sieux/671/"
+      },
+      "fanqie": "甫遙切"
+    },
+    {
+      "id": "13-71-髟-pyiw",
+      "status": "approved",
+      "target": {
+        "character": "髟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "8447"
+        }
+      },
+      "reading": "pyiw",
+      "english": "hair hanging down",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1036",
+        "url": "https://ytenx.org/kyonh/sieux/1036/"
+      },
+      "fanqie": "甫烋切"
+    },
+    {
+      "id": "13-71-彪-pyiw",
+      "status": "approved",
+      "target": {
+        "character": "彪",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7963"
+        }
+      },
+      "reading": "pyiw",
+      "english": "a tiger's stripes",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1036",
+        "url": "https://ytenx.org/kyonh/sieux/1036/"
+      },
+      "fanqie": "甫烋切"
+    }
+  ],
+  "canonical_reading_decisions": []
 }

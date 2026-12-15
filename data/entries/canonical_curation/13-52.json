@@ -147,7 +147,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{kat}},",
-      "render_latex": "屮\t%cao3\n{\\large{kat}},\n\\textit{tshawX};\t%1052a",
+      "render_latex": "屮\t%cao3\n{\\large{kat}},\n\\textit{tshawX};\t%1052a\n\\textit{ṭhiet};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -433,5 +433,84 @@
     "base_root": "kat",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "13-52-屮-ṭhiet",
+      "status": "approved",
+      "target": {
+        "character": "屮",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7635"
+        }
+      },
+      "reading": "ṭhiet",
+      "english": "the appearance of grass just sprouting",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3532",
+        "url": "https://ytenx.org/kyonh/sieux/3532/"
+      },
+      "fanqie": "丑列切"
+    },
+    {
+      "id": "13-52-艸-tshawX",
+      "status": "approved",
+      "target": {
+        "character": "艸",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7636"
+        }
+      },
+      "reading": "tshawX",
+      "english": "grass, the seal spelling of preceding 草",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1721",
+        "url": "https://ytenx.org/kyonh/sieux/1721/"
+      },
+      "fanqie": "采老切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "13-52-屮-ṭhiet-add",
+      "status": "approved",
+      "target": {
+        "character": "屮",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7635"
+        }
+      },
+      "add_display_forms": [
+        "ṭhiet"
+      ],
+      "provenance": "Exact Guangyun 丑列 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received sprout head is checked; the rising grass gloss belongs to 艸, explicitly linked to 草 (\\gsclink{13-51}). The printed grass comparison does not add an exact rising 屮 head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "13-52, p. 180"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1052"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1721, 3532"
+      },
+      {
+        "work": "說文解字",
+        "citation": "屮部、艸部"
+      }
+    ]
   }
 }

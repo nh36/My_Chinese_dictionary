@@ -356,7 +356,7 @@
         "semantic_component": "木"
       },
       "transliteration_latex": "{\\large{pu₅\\textsuperscript{˸arb}}},",
-      "render_latex": "㯱\t%pao1\n{\\large{pu₅\\textsuperscript{˸arb}}},\n\\textit{biew};\t%1107d",
+      "render_latex": "㯱\t%pao1\n{\\large{pu₅\\textsuperscript{˸arb}}},\n\\textit{biew};\t%1107d\n\\textit{phaw};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -605,5 +605,84 @@
     "base_root": "pu",
     "ordinal": 5,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "13-69-缶-piuwX",
+      "status": "approved",
+      "target": {
+        "character": "缶",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7966"
+        }
+      },
+      "reading": "piuwX",
+      "english": "an earthenware vessel, also beaten to mark a rhythm",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1938",
+        "url": "https://ytenx.org/kyonh/sieux/1938/"
+      },
+      "fanqie": "方久切"
+    },
+    {
+      "id": "13-69-㯱-phaw",
+      "status": "approved",
+      "target": {
+        "character": "㯱",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7967"
+        }
+      },
+      "reading": "phaw",
+      "english": "the appearance of a distended bag",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 724",
+        "url": "https://ytenx.org/kyonh/sieux/724/"
+      },
+      "fanqie": "普袍切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "13-69-㯱-phaw-add",
+      "status": "approved",
+      "target": {
+        "character": "㯱",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7967"
+        }
+      },
+      "add_display_forms": [
+        "phaw"
+      ],
+      "provenance": "Exact Guangyun 普袍 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The earthen container is used for drink and as percussion in the received citations. The distended-bag head is aspirated in the 豪 rhyme; the printed voiced form remains a comparison, not that cut.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "13-69, p. 182"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1107"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 724, 1938"
+      },
+      {
+        "work": "史記",
+        "citation": "廉頗藺相如列傳"
+      }
+    ]
   }
 }

@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 833 bounded series
-reviews complete. Of the 1,305 identifiers, 1,272 are in the canonical
-document plan and 33 remain outside it.
+It covers 1,305 historical series identifiers, with 910 bounded series
+reviews complete and 395 remaining. Of the 1,305 identifiers, 1,276 are
+in the canonical document plan and 29 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-31 have none. The three originally flagged as cross-reference-only have
+27 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3868,9 +3868,21 @@ independent down gloss at 氄. Level 茸 and 幪 remain distinct from
 the rising comparisons. Keep the four 封, 夆, 逢 and 奉 subgroups
 under the received 丰 head.
 
-**Next review batches.** Continue with chapter 13, excluding the
-already completed 13-14 and 13-74. Clearing the frozen
-no-reading queue is not campaign completion.
+**Chapter 13 complete.** Restore 𠬢, 匋, 夒 and 犙. Preserve the
+inherited rising 周 and its nested comparison list beside the new
+reading-specific glosses. Keep the two biao cuts of 髟 here and its
+retroflex cut under 36-24; the received water head 淲 cites 滮.
+Close 13-74 at the joint 冒 treatment under 05-37, without a second
+lexical table. Distinguish the four 蝥 and two 鶩 cuts under 矛,
+the exact 尤 of 牟 from the printed comparisons, and the calendrical
+stem 戊 from flourishing 茂. The early phonetic relationship of the
+several rhymes under 矛 remains open. Do not recount 13-14.
+
+**Next review batches.** Chapters 14–16 are rendered in order on the
+chapter 13 ancestry. Review their full proofs before publication.
+Chapter 17 has a draft covering all outstanding numbered positions;
+the chapter 18 evidence inventory is in progress. Clearing the
+frozen no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

@@ -114,7 +114,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{qew}},",
-      "render_latex": "窅\t%yao3\n{\\large{qew}},\n\\textit{qewX};\t%1245a",
+      "render_latex": "窅\t%yao3\n{\\large{qew}},\n\\textit{qewX};\t%1245a\n\\textit{qaew};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -227,5 +227,84 @@
     "base_root": "qew",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "13-17-窅-qewX",
+      "status": "approved",
+      "target": {
+        "character": "窅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9105"
+        }
+      },
+      "reading": "qewX",
+      "english": "deep-set, of the eyes",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1670",
+        "url": "https://ytenx.org/kyonh/sieux/1670/"
+      },
+      "fanqie": "烏晈切"
+    },
+    {
+      "id": "13-17-窅-qaew",
+      "status": "approved",
+      "target": {
+        "character": "窅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9105"
+        }
+      },
+      "reading": "qaew",
+      "english": "deep-set, of the eyes",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 702",
+        "url": "https://ytenx.org/kyonh/sieux/702/"
+      },
+      "fanqie": "於交切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "13-17-窅-qaew-add",
+      "status": "approved",
+      "target": {
+        "character": "窅",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9105"
+        }
+      },
+      "add_display_forms": [
+        "qaew"
+      ],
+      "provenance": "Exact Guangyun 於交 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "There are two exact cuts for the deep-set-eye gloss. The level entry itself refers to the rising cut. Keep the comparison with 坳 (\\gsclink{13-16}) distinct from a graphic derivation; the printed checked comparison does not add an exact 窅 head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "13-17, p. 173"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1245a–b"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 702, 1670"
+      },
+      {
+        "work": "說文解字",
+        "citation": "穴部 窅"
+      }
+    ]
   }
 }

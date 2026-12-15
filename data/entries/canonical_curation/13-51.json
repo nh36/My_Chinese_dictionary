@@ -769,5 +769,64 @@
     "base_root": "tsu",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "13-51-早-tsawX",
+      "status": "approved",
+      "target": {
+        "character": "早",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7628"
+        }
+      },
+      "reading": "tsawX",
+      "english": "early or morning",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1722",
+        "url": "https://ytenx.org/kyonh/sieux/1722/"
+      },
+      "fanqie": "子晧切"
+    },
+    {
+      "id": "13-51-草-tshawX",
+      "status": "approved",
+      "target": {
+        "character": "草",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7629"
+        }
+      },
+      "reading": "tshawX",
+      "english": "grass and other herbaceous plants",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1721",
+        "url": "https://ytenx.org/kyonh/sieux/1721/"
+      },
+      "fanqie": "采老切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep the morning and grass words distinct. The received grass entry compares 艸 (\\gsclink{13-52}). The printed anxiety comparison does not supply a second exact 草 head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "13-51, p. 180"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1049"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1721–1722"
+      }
+    ]
   }
 }
