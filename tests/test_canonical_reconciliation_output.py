@@ -513,6 +513,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{tshuH} ‘vinegar or a sour condiment’', older)
         self.assertIn(r'\textit{dzak} ‘return the pledge cup, in early ritual usage’', older)
 
+    def test_suo_and_xi_keep_the_two_rhymes_separate(self):
+        rope = self.entry('02-33')
+        for form, gloss in (
+            ('sak', 'a rope'), ('ṣiaek', 'seek or ask for'),
+            ('ṣeak', 'seek, obtain or desire'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}', rope)
+        shoes = self.entry('02-35')
+        self.assertIn(r'\textit{siek} ‘a shoe or slipper', shoes)
+        self.assertIn(r'\textit{tshiak} ‘a surname; also an old spelling of 鵲’', shoes)
+        self.assertIn(r'\textit{siaeH} ‘discharge, in 吐瀉’', shoes)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

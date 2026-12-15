@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 448 bounded series
+It covers 1,305 historical series identifiers, with 453 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3133,8 +3133,14 @@ the three 笮 and 作 cuts and the two 迮 senses. Keep
 ritual toast and vinegar separate, retain the 耤 and 措
 subgroups, and restore the distinct exact 簎 cuts.
 
-**Next review batches.** Continue with 02-33–02-37
-(索, 朔, 舄, 亳 and 百), then through the other
+**索, 朔, 舄, 亳 and 百 reviewed.** Distinguish the two
+retroflex 索 cuts and restore exact checked 愬. Cross-link
+朔 and 屰 without resolving the lunar word's early history.
+Separate the two 舄 and 瀉 cuts and distinguish the early
+capital comparison from the received 亳 place-name gloss.
+
+**Next review batches.** Continue with 02-38–02-40
+(白, 霸 and 莫), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

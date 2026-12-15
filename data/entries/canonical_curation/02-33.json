@@ -589,5 +589,131 @@
     "base_root": "sak",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "02-33-索-sak",
+      "status": "approved",
+      "target": {
+        "character": "索",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5672"
+        }
+      },
+      "reading": "sak",
+      "english": "a rope; exhaust or disperse; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3583",
+        "url": "https://ytenx.org/kyonh/sieux/3583/"
+      },
+      "fanqie": "蘇各切"
+    },
+    {
+      "id": "02-33-索-ṣaek",
+      "status": "approved",
+      "target": {
+        "character": "索",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5672"
+        }
+      },
+      "reading": "ṣaek",
+      "english": "seek or select, in the inherited comparison",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 770"
+      }
+    },
+    {
+      "id": "02-33-索-ṣiaek",
+      "status": "approved",
+      "target": {
+        "character": "索",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5672"
+        }
+      },
+      "reading": "ṣiaek",
+      "english": "seek or ask for, also written 𡩡",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3602",
+        "url": "https://ytenx.org/kyonh/sieux/3602/"
+      },
+      "fanqie": "山戟切"
+    },
+    {
+      "id": "02-33-索-ṣeak",
+      "status": "approved",
+      "target": {
+        "character": "索",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5672"
+        }
+      },
+      "reading": "ṣeak",
+      "english": "seek, obtain or desire, also written 𡩡",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3641",
+        "url": "https://ytenx.org/kyonh/sieux/3641/"
+      },
+      "fanqie": "山責切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "02-33-索-ṣiaek-add",
+      "status": "approved",
+      "target": {
+        "character": "索",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5672"
+        }
+      },
+      "add_display_forms": [
+        "ṣiaek"
+      ],
+      "provenance": "Exact Guangyun 山戟 witness."
+    },
+    {
+      "id": "02-33-索-ṣeak-add",
+      "status": "approved",
+      "target": {
+        "character": "索",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5672"
+        }
+      },
+      "add_display_forms": [
+        "ṣeak"
+      ],
+      "provenance": "Exact Guangyun 山責 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact retroflex cuts both refer back to 𡩡, but the respective heads belong to different rhymes. Both are displayed beside the inherited Mand2MC form. The rope and exhaustion glosses attach to 蘇各. Karlgren separately records twisting a rope and searching in early texts, but not every textual sense can be assigned uniquely to one of these received heads.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "02-33, p. 72"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 770"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3583, 3602, 3641"
+      }
+    ]
   }
 }

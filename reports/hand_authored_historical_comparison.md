@@ -2858,3 +2858,11 @@ Exact additions make ten frozen keys partial: 作, 咋, 笮, 迮,
 The frozen counts are 6,069 exact, 273 partial, 29 different
 and 106 literal no-reading keys, all adjudicated. The original
 comparison is unchanged.
+
+### Chapter 2: 索, 朔, 舄, 亳 and 百
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+Exact additions make 索, 愬, 舄 and 瀉 partial matches without
+dropping the archived readings. The frozen counts are 6,065
+exact, 277 partial, 29 different and 106 literal no-reading keys,
+all adjudicated. The original comparison is unchanged.

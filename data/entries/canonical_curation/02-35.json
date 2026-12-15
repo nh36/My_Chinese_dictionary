@@ -1496,5 +1496,171 @@
     "base_root": "q\\textoverset{b}{a}k",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "02-35-舄-siek",
+      "status": "approved",
+      "target": {
+        "character": "舄",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5865"
+        }
+      },
+      "reading": "siek",
+      "english": "a shoe or slipper with a wooden sole",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3649",
+        "url": "https://ytenx.org/kyonh/sieux/3649/"
+      },
+      "fanqie": "思積切"
+    },
+    {
+      "id": "02-35-舄-tshiak",
+      "status": "approved",
+      "target": {
+        "character": "舄",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5865"
+        }
+      },
+      "reading": "tshiak",
+      "english": "a surname; also an old spelling of 鵲",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3556",
+        "url": "https://ytenx.org/kyonh/sieux/3556/"
+      },
+      "fanqie": "七雀切"
+    },
+    {
+      "id": "02-35-潟-siek",
+      "status": "approved",
+      "target": {
+        "character": "潟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5866"
+        }
+      },
+      "reading": "siek",
+      "english": "saline ground",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3649",
+        "url": "https://ytenx.org/kyonh/sieux/3649/"
+      },
+      "fanqie": "思積切"
+    },
+    {
+      "id": "02-35-寫-siaeX",
+      "status": "approved",
+      "target": {
+        "character": "寫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5867"
+        }
+      },
+      "reading": "siaeX",
+      "english": "remove or empty; also copy or transcribe",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1773",
+        "url": "https://ytenx.org/kyonh/sieux/1773/"
+      },
+      "fanqie": "悉姐切"
+    },
+    {
+      "id": "02-35-瀉-siaeX",
+      "status": "approved",
+      "target": {
+        "character": "瀉",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5868"
+        }
+      },
+      "reading": "siaeX",
+      "english": "drain off water",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1773",
+        "url": "https://ytenx.org/kyonh/sieux/1773/"
+      },
+      "fanqie": "悉姐切"
+    },
+    {
+      "id": "02-35-瀉-siaeH",
+      "status": "approved",
+      "target": {
+        "character": "瀉",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5868"
+        }
+      },
+      "reading": "siaeH",
+      "english": "discharge, in 吐瀉",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2874",
+        "url": "https://ytenx.org/kyonh/sieux/2874/"
+      },
+      "fanqie": "司夜切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "02-35-舄-tshiak-add",
+      "status": "approved",
+      "target": {
+        "character": "舄",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5865"
+        }
+      },
+      "add_display_forms": [
+        "tshiak"
+      ],
+      "provenance": "Exact Guangyun 七雀 witness."
+    },
+    {
+      "id": "02-35-瀉-siaeH-add",
+      "status": "approved",
+      "target": {
+        "character": "瀉",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5868"
+        }
+      },
+      "add_display_forms": [
+        "siaeH"
+      ],
+      "provenance": "Exact Guangyun 司夜 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 思積 separates footwear from saline ground. A second 舄 head occurs at 七雀 for a surname and cites the old magpie spelling; it does not make the shoe a bird word. The two 瀉 cuts distinguish draining water from the discharge expression, and the rising cut is shared with 寫.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "02-35, p. 73"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 799"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1773, 2874, 3556, 3649"
+      }
+    ]
   }
 }
