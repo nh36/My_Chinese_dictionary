@@ -1168,6 +1168,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṭienX} ‘tread or trample’', tread)
         self.assertIn(r'\textit{ḍien} ‘tread or follow a course', tread)
 
+    def test_chan_separates_winding_cuts_and_uses_the_chan_fish_graph(self):
+        body = self.entry('24-28').split(r'\par ', 1)[0]
+        winding = body.split('\n纏\n', 1)[1].split('\n瀍\n', 1)[0]
+        self.assertIn(r'\textit{ḍien} ‘wind or entwine', winding)
+        self.assertIn(r'\textit{ḍienH} ‘wind something around an object’', winding)
+        self.assertIn('\n𩼼\n', body)
+        self.assertNotIn('\n鱣\n', body)
+        self.assertNotIn('\n緾\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

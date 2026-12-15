@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 120 bounded series
-reviews complete. Of the 1,305 identifiers, 1,022 are in the canonical
-document plan and 283 remain outside it.
-Of the inactive identifiers, 229 have a historical generated record and
+It covers 1,305 historical series identifiers, with 121 bounded series
+reviews complete. Of the 1,305 identifiers, 1,023 are in the canonical
+document plan and 282 remain outside it.
+Of the inactive identifiers, 228 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 430 same-series no-reading flags, 390 are in unclosed
+Of 427 same-series no-reading flags, 387 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 349 unclosed-series no-reading flags outside these
+That leaves 346 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 348 flags are in inactive
+the sell word 賣 `meaH`. The other 345 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1961,6 +1961,15 @@ The nasal rising 蹍 is cited under 趁 in the Guangyun.
 𢵈, cited alongside 搌, contains 善 rather than 展. 展
 matches its frozen set; 輾 and 蹍 add readings. The origin
 of the nasal mill reading remains open.
+
+**24-28 廛 — bounded review complete.** Nine graphs and ten
+graph–reading pairs distinguish the market plot 鄽 from the market
+gate 𨷭 and preserve both exact 纏 cuts. Exact level 緾 is a
+lexical counterpart with 厘. The fish spelling 𩼼 contains 廛,
+unlike 鱣 with 亶; its voiceless cut remains unexplained. The
+Shuowen versions differ on the area of a dwelling plot and on
+the lower graphic pieces. 廛 and 躔 match their frozen sets;
+纏 adds the departing reading.
 
 ## Deferred expansion beyond the reviewed series
 
