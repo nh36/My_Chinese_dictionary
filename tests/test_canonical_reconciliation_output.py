@@ -1286,6 +1286,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ciuH} ‘a small net’', nets)
         self.assertIn(r'\textit{duwk} ‘a fishing net, in 罜䍡’', nets)
 
+    def test_chapter_ten_distinguishes_attested_snail_from_inherited_query(self):
+        snail = self.entry('10-23').split('\n蝓', 1)[1].split('\n輸', 1)[0]
+        self.assertIn(r'\textit{yiu} ‘a snail, in 𧓗蝓’', snail)
+        self.assertIn('źiu\tdzyu\tCHECK RMC EADING 0125r;', snail)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

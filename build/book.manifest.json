@@ -4947,8 +4947,8 @@
     {
       "gsc_id": "10-23",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{10-23}\n\\paragraph{\\textoversetlarge{10-23}{\\huge{俞}}}\t{\\large{xx\\textoverset{x}{x}}},\n%yu\nyiu;\t%yu\t0125a\n喻\t%yu4\nyiuH;\t%yuH\t0125c\n愈\t%yu4\nyiuX;\t%yuX\t0125d\n愉\t%yu2\nyiu;\t%yu\t0125f\n榆\t%yu2\nyiu;\t%yu\t0125g\n渝\t%yu2\nyiu;\t%yu\t0125h\n瑜\t%yu2\nyiu;\t%yu\t0125i\n瘉\t%yu4\nyiuX;\t%yuX\t0125j\n羭\t%yu2\nyiu;\t%yu\t0125k\n覦\t%yu2\nyiu,\t%yu\t0125l\n%覦\t%yu2\nyiuH;\t%yuH\t0125l\n諭\t%yu4\nyiuH;\t%yuH\t0125m\n踰\t%yu2\nyiu;\t%yu\t0125n\n逾\t%yu2\nyiu;\t%yu\t0125o\n揄\t%yu2\nduwX,\t%duwX\t0125p\n%揄\t%yu2\nyiu;\t%yu\t0125p\n窬\t%yu2\nduw,\t%duw\t0125q\n%窬\t%yu2\nyiu;\t%yu\t0125q\n蝓\t%yu2\nyiu,\t%yu\t0125r\n%蝓\t%yu2\nźiu\tdzyu\tCHECK RMC EADING 0125r;\n輸\t%shu1\nśiu;\t%syu\t0125s\n歈\t%yu2\nduw;\t%duw\t0125t\n偷\t%tou1\nthuw;\t%thuw\t0125u\n媮\t%tou1\nthuw.\t%thuw\t0125v",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{10-23}\n\\paragraph{\\textoversetlarge{10-23}{\\huge{俞}}}\t{\\large{xx\\textoverset{x}{x}}},\n%yu\n\\textit{yiu} ‘assent or answer; the Shuowen gives a hollowed-log boat’;\t%yu\t0125a\n\\textit{ṭhiuwH} ‘a surname’;\n喻\t%yu4\n\\textit{yiuH} ‘explain by comparison or admonish, as for preceding 諭’;\t%yuH\t0125c\n愈\t%yu4\n\\textit{yiuX} ‘get better or surpass’;\t%yuX\t0125d\n愉\t%yu2\n\\textit{yiu} ‘be pleased, at ease or happy’;\t%yu\t0125f\n榆\t%yu2\n\\textit{yiu} ‘an elm’;\t%yu\t0125g\n渝\t%yu2\n\\textit{yiu} ‘change; also a prefecture name’;\t%yu\t0125h\n瑜\t%yu2\n\\textit{yiu} ‘a kind of jade’;\t%yu\t0125i\n瘉\t%yu4\n\\textit{yiuX} ‘illness; the Shuowen gives recovery from illness’;\t%yuX\t0125j\n\\textit{yiu} ‘illness’;\n羭\t%yu2\n\\textit{yiu} ‘a black ram’;\t%yu\t0125k\n覦\t%yu2\n\\textit{yiu} ‘desire to obtain, in 覬覦’,\t%yu\t0125l\n%覦\t%yu2\n\\textit{yiuH} ‘desire to obtain, in 覬覦’;\t%yuH\t0125l\n諭\t%yu4\n\\textit{yiuH} ‘explain by comparison or admonish; also a surname’;\t%yuH\t0125m\n踰\t%yu2\n\\textit{yiu} ‘cross over, as for preceding 逾’;\t%yu\t0125n\n逾\t%yu2\n\\textit{yiu} ‘cross over or exceed’;\t%yu\t0125o\n揄\t%yu2\n\\textit{duwX} ‘draw or pull’,\t%duwX\t0125p\n\\textit{duw} ‘draw or pull’,\n%揄\t%yu2\n\\textit{yiu} ‘draw or move; also use deceptive speech’;\t%yu\t0125p\n窬\t%yu2\n\\textit{duw} ‘pierce or make a hole’,\t%duw\t0125q\n\\textit{duwH} ‘a hole or opening, in 圭窬’,\n%窬\t%yu2\n\\textit{yiu} ‘a small opening beside a door’;\t%yu\t0125q\n蝓\t%yu2\n\\textit{yiu} ‘a snail, in 𧓗蝓’,\t%yu\t0125r\n%蝓\t%yu2\nźiu\tdzyu\tCHECK RMC EADING 0125r;\n輸\t%shu1\n\\textit{śiu} ‘convey or deliver; also pour out’;\t%syu\t0125s\n\\textit{śiuH} ‘send or deliver’;\n歈\t%yu2\n\\textit{duw} ‘sing or a song’;\t%duw\t0125t\n\\textit{yiu} ‘a song of Ba’;\n偷\t%tou1\n\\textit{thuw} ‘steal; also be careless or merely expedient’;\t%thuw\t0125u\n媮\t%tou1\n\\textit{thuw} ‘shallow; also clever or crafty’;\t%thuw\t0125v\n\\textit{yiu} ‘soft or yielding’.\n\n% Proposed additions from imported sources for 10-23\n\\par The exact level 俞 gives assent and cites the Shuowen’s hollowed-log boat. Keep the later small-boat comparisons distinct. The departing 丑救 head gives a surname. Under the voiced 侯 cuts, distinguish drawing or lifting, piercing and singing. Exact 蝓 gives a snail at 羊朱; the note on the second inherited form is not another exact head. Keep transport apart from theft and distinguish the two exact 媮 cuts. The shape of the early boat graph does not settle the interpretation of its upper element.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:10-23:1",
@@ -4962,15 +4962,40 @@
               "俞"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "10-23-俞-yiu",
+            "10-23-喻-yiuH",
+            "10-23-愈-yiuX",
+            "10-23-愉-yiu",
+            "10-23-榆-yiu",
+            "10-23-渝-yiu",
+            "10-23-瑜-yiu",
+            "10-23-瘉-yiuX",
+            "10-23-羭-yiu",
+            "10-23-覦-yiu",
+            "10-23-覦-yiuH",
+            "10-23-諭-yiuH",
+            "10-23-踰-yiu",
+            "10-23-逾-yiu",
+            "10-23-揄-duwX",
+            "10-23-揄-yiu",
+            "10-23-窬-duw",
+            "10-23-窬-yiu",
+            "10-23-蝓-yiu",
+            "10-23-輸-śiu",
+            "10-23-歈-duw",
+            "10-23-偷-thuw",
+            "10-23-媮-thuw"
+          ]
         }
       ]
     },
     {
       "gsc_id": "10-24",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{10-24}\n\\paragraph{\\textoversetlarge{10-24}{\\huge{臾}}}\t{\\large{xx\\textoverset{x}{x}}},\n臾\t%yu2\nyiu;\t%yu\t0126a\n庾\t%yu3\nyiuX;\t%yuX\t0126b\n斞\t%yu3\nyiuX;\t%yuX\t0126c\n楰\t%yu2\nyiuX;\t%yuX\t0126d\n腴\t%yu2\nyiu;\t%yu\t0126e\n諛\t%yu2\nyiu;\t%yu\t0126f\n斔\t%yu3\nyiuX.\t%yuX\t0126g",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{10-24}\n\\paragraph{\\textoversetlarge{10-24}{\\huge{臾}}}\t{\\large{xx\\textoverset{x}{x}}},\n臾\t%yu2\n\\textit{yiu} ‘good; also a moment, in 須臾, or a surname’;\t%yu\t0126a\n\\textit{gwiyH} ‘a straw container, as for preceding 蕢’;\n庾\t%yu3\n\\textit{yiuX} ‘a granary; also a surname’;\t%yuX\t0126b\n斞\t%yu3\n\\textit{yiuX} ‘a measure’;\t%yuX\t0126c\n楰\t%yu2\n\\textit{yiuX} ‘a dark tree like a mountain catalpa, called 鼠梓’;\t%yuX\t0126d\n\\textit{yiu} ‘a tree name’;\n腴\t%yu2\n\\textit{yiu} ‘fat or plump’;\t%yu\t0126e\n諛\t%yu2\n\\textit{yiu} ‘flatter’;\t%yu\t0126f\n斔\t%yu3\nyiuX.\t%yuX\t0126g\n\n% Proposed additions from imported sources for 10-24\n\\par The exact level 臾 gives goodness and 須臾, not the printed drag gloss. The received departing spelling belongs to a different graph group. Keep the storage and measure words distinct, both 楰 tree cuts, and the separate fatness and flattery words. The graphic comparison with the drag word 婁 (\\gsclink{10-29}) leaves the original initial open.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:10-24:1",
@@ -4984,7 +5009,15 @@
               "臾"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "10-24-臾-yiu",
+            "10-24-庾-yiuX",
+            "10-24-斞-yiuX",
+            "10-24-楰-yiuX",
+            "10-24-腴-yiu",
+            "10-24-諛-yiu"
+          ]
         }
       ]
     },
@@ -4992,13 +5025,13 @@
       "gsc_id": "10-25",
       "kind": "integrated_entry",
       "render_mode": "generated_missing_series",
-      "rendered_latex": "\\gsctarget{10-25}\n\\paragraph{\\textoversetlarge{10-25}{\\huge{窳}}}\n{\\large{lo}},\n\\textit{yuX};\t%1243b"
+      "rendered_latex": "\\gsctarget{10-25}\n\\paragraph{\\textoversetlarge{10-25}{\\huge{窳}}}\n{\\large{lo}},\n\\textit{yuX} ‘hollow inside, of a vessel; also a defect or illness’;\t%1243b\n\\par The exact rising head gives a hollow vessel and a defect or illness. Keep the printed comparison with the forms under 俞 separate from the received meaning (\\gsclink{10-23}); a shared rhyme does not establish graphic derivation."
     },
     {
       "gsc_id": "10-26",
       "kind": "integrated_entry",
       "render_mode": "generated_missing_series",
-      "rendered_latex": "\\gsctarget{10-26}\n\\paragraph{\\textoversetlarge{10-26}{\\huge{戍}}}\n{\\large{no}},\n\\textit{śiuH};\t%1243c"
+      "rendered_latex": "\\gsctarget{10-26}\n\\paragraph{\\textoversetlarge{10-26}{\\huge{戍}}}\n{\\large{no}},\n\\textit{śiuH} ‘guard or hold a garrison; also lodge’;\t%1243c\n\\par The received entry gives guarding and lodging and explains the graph as a person carrying a weapon. The printed dialect comparison for a house does not establish another exact reading or settle the historical onset."
     },
     {
       "gsc_id": "10-27",

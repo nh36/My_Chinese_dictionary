@@ -3688,6 +3688,14 @@ The hand-authored comparison is now 246 matching displays,
 498 display-only differences and 168 reading-set differences.
 The parsed counts and frozen comparison are unchanged.
 
+### Chapter 10: 俞, 臾, 窳 and 戍
+
+The hand-authored comparison is now 220 matching displays,
+499 display-only differences and 193 reading-set differences.
+The parsed counts and frozen comparison are unchanged. The
+literal inherited 蝓 query remains visible; it is not an
+independent rhyme-book witness.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

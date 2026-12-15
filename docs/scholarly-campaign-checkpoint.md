@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 765 bounded series
+It covers 1,305 historical series identifiers, with 769 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3811,7 +3811,16 @@ The horse is marked on the left hind foot. Distinguish the
 shaft from throwing, and setting out musical instruments
 from standing and supporting under 尌 and 樹.
 
-**Next review batches.** Continue at 10-23. Clearing the frozen
+**俞, 臾, 窳 and 戍 reviewed.** Distinguish the exact
+assent and surname cuts from the canoe comparison. Only 羊朱
+independently heads 蝓 in the received rhyme book; Mand2MC
+gives both inherited forms against the same witness. Preserve
+the source's second form and editorial query without treating
+them as another exact cut. Keep the 臾 container comparison
+distinct from duration and goodness, and keep hollow vessels
+and guarding in their own series.
+
+**Next review batches.** Continue at 10-27. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
