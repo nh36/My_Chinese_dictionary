@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 481 bounded series
+It covers 1,305 historical series identifiers, with 486 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3172,8 +3172,14 @@ Separate 潢 pond from paper treatment, retain three
 exact 橫 heads and three 蝗 cuts, and distinguish the
 name 冏 from exact brightness 囧.
 
-**Next review batches.** Continue with 03-26–03-30
-(王, 永, 兄, 卬 and 宕), then through the other
+**王, 永, 兄, 卬 and 宕 reviewed.** Distinguish exact
+plant-growth 㞷 from the inherited motion comparison,
+the three 汪 cuts, and exact departing 况 and 仰 from
+their rising witnesses. Keep the early graphic readings
+of 永 and 宕 distinct from the received glosses.
+
+**Next review batches.** Continue with 03-31–03-35
+(章, 尚, 上, 昌 and 長), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

@@ -580,6 +580,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{khwak} ‘extend or enlarge, in classical usage’', yellow)
         self.assertIn(r'\textit{ḫwaṅH} ‘strike or pound, also written 攩’', yellow)
 
+    def test_wang_preserves_the_motion_comparison_and_three_water_cuts(self):
+        king = self.entry('03-26')
+        for form, gloss in (
+            ('hiwaṅX', 'go toward, a comparison with the early graph of 往'),
+            ('giwaṅ', 'plants growing wildly'),
+            ('qwaṅ', 'deep and broad water'),
+            ('qiwaṅX', 'the county name 汪陶'),
+            ('qwaṅH', 'the smell of water'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}', king)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
