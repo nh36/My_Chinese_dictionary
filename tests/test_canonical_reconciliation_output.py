@@ -47,6 +47,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{leyX} ‘tread, as in treading on frost’', self.entry('26-22'))
         self.assertRegex(self.entry('26-36'), r'\n獅\n[^\n]+\n\\textit\{ṣiy\} ‘a dog bearing two pups')
 
+    def test_chapters_27_and_28_keep_exact_compounds_at_separate_cuts(self):
+        kai = self.entry('27-01').split(r'\par ', 1)[0]
+        self.assertRegex(kai, r'\n𥳐\n[^\n]+\n\\textit\{khienX\} ‘a household register')
+        fat = self.entry('27-11').split(r'\par ', 1)[0]
+        self.assertRegex(fat, r'\n萉\n[^\n]+\n\\textit\{biɨyH\} ‘a hemp-like plant')
+        self.assertIn(r'\textit{piɨyX} ‘a kind of stink bug', fat.split('\n蜰\n')[1])
+        self.assertNotIn(r'\textit{biɨyH}', fat.split('\n蜰\n')[1])
+        diverge = self.entry('28-07')
+        self.assertRegex(diverge, r'\n㔞\n[^\n]+\n\\textit\{khweay\} ‘strong')
+        self.assertRegex(diverge, r'\n䓙\n[^\n]+\n\\textit\{khwea\} ‘mixed')
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)

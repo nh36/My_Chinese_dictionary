@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 238 bounded series
-reviews complete. Of the 1,305 identifiers, 1,142 are in the canonical
-document plan and 163 remain outside it.
-Of the inactive identifiers, 109 have a historical generated record and
+It covers 1,305 historical series identifiers, with 250 bounded series
+reviews complete. Of the 1,305 identifiers, 1,154 are in the canonical
+document plan and 151 remain outside it.
+Of the inactive identifiers, 97 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 220 same-series no-reading flags, 160 are in unclosed
+Of 208 same-series no-reading flags, 148 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -783,10 +783,10 @@ The 16-36 髟 flag is an intentional source cross-reference:
 the two biao cuts print at 13-71 and the retroflex cut at 36-24.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 118 unclosed-series no-reading flags outside these
+That leaves 106 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 117 flags are in inactive
+the sell word 賣 `meaH`. The other 105 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2696,10 +2696,26 @@ open. 死 retains the old graph without duplicating 屍. 師
 distinguishes the transmitted dog gloss of 獅 from the lion
 sense and does not absorb either independent 𠂤 or 帥.
 
-**Next review batches.** Proof and review the prepared chapter
-27–29 packets on the current book. Keep 26-30 自 open while evaluating the
-traditional nose analysis against the competing assignment to
-眔 for some received 自 forms. For 位, preserve the printed
+**Twelve chapter 27–28 bounded reviews complete.** 開 retains
+register graph 𥳐 at its own cut; the rising cut of 闓 does not
+become a reading of 開. 黹 remains distinct from the graphs in
+which it denotes needlework. 飛 keeps whole-graph compounds
+and aspirated snow spelling 䬠; 妃 retains two spouse readings
+without conflating 妀 or 配. 肥 keeps exact 萉 and 𡺮 as separate
+compounds; the departing snake graph 𧌘 contains 服, not 肥.
+火 distinguishes town graph 邩 from semantic-fire formations.
+亹 keeps both cuts with the spelling appropriate to each.
+美 retains 媄 and 渼 but not the phonetic of 媺. 乖 keeps
+㔞 and 䓙 at distinct aspirated cuts. 水 includes exact 㽷
+without absorbing the separate doubled graph 沝. 磊 keeps
+four whole-graph compounds apart from the 畾 family. 蕤/甤
+preserves the two exact rising cuts of the unprefixed 甤.
+
+**Next review batches.** Proof the corrected separation of
+26-30 自 and the printed 30-04 洎 series and review the prepared
+chapter 29 packets. Preserve the 眔 comparison as a competing
+analysis, not a renumbering or a duplicate lexical entry. For 位,
+preserve the printed
 K. 520 placement at 37-15 but review the exact readings of
 莅 and 涖 there rather than duplicating them at 31-07.
 
