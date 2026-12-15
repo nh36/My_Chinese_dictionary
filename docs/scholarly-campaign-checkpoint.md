@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 721 bounded series
+It covers 1,305 historical series identifiers, with 723 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3725,7 +3725,13 @@ pulling and garment cuts. Under 熒 retain separate glosses for
 the firefly, three faint-sound or compound cuts of 謍, and the
 榮 branch.
 
-**Next review batches.** Continue at 09-10. Clearing the frozen
+**嬰 and 丁 reviewed.** Keep the received infant citation distinct
+from entangling and cap strings, and the bird sound distinct from
+the parrot and jar. Under 丁, distinguish cyclical and chopping
+uses, restore both 打 cuts and the 酊 intoxication entry, and
+preserve the 亭 and 正 subgroups and both 定 readings.
+
+**Next review batches.** Continue at 09-12. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

@@ -3600,6 +3600,14 @@ the archived forms. The frozen counts are 5,811 exact, 524
 partial, 36 different and 106 adjudicated literal no-reading
 keys. The parsed and original counts are unchanged.
 
+### Chapter 9: 嬰 and 丁
+
+Restoring 打 and 酊 brings the book to 9,745 parsed occurrences
+across 1,261 series. Exact additions make `09-11.json[2]`, `[3]`
+and `[12]` partial: 5,808 exact, 527 partial, 36 different and
+106 adjudicated literal no-reading keys. The original comparison
+is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

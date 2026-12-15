@@ -1216,6 +1216,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{khweṅX} ‘a garment’', cloth)
         self.assertIn(r'\textit{kweṅ} ‘pull taut’', cloth)
 
+    def test_chapter_nine_restores_striking_and_intoxication_under_ding(self):
+        _, striking = self.entry('09-11').split('\n打', 1)
+        striking, intoxication = striking.split('\n酊', 1)
+        self.assertIn(r'\textit{teṅX} ‘strike or hit’', striking)
+        self.assertIn(r'\textit{taeṅX} ‘strike or hit’', striking)
+        self.assertIn(r'\textit{teṅX} ‘drunk, in 酩酊’', intoxication)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
