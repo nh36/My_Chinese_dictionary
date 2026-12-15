@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 423 bounded series
+It covers 1,305 historical series identifiers, with 428 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3099,8 +3099,14 @@ departing 懼, keeping the inherited level display as a
 comparison. Distinguish the checked 矍, 攫, 玃/貜 and 躩
 witnesses without giving them the open-syllable root.
 
-**Next review batches.** Continue with 02-08–02-12
-(蒦, 壑, 赫, 覤 and 霍), then continue through the other
+**蒦, 壑, 赫, 覤 and 霍 reviewed.** Distinguish catching,
+measuring and harvesting; restore the exact reading sets of
+韄, 彠, 濩 and 擭. Separate the two exact 嚇 senses and
+the later 覤 evidence. Keep the 火酷 soup 臛 separate
+from the 虛郭 group.
+
+**Next review batches.** Continue with 02-13–02-17
+(亞, 屰, 噩, 度 and 石), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

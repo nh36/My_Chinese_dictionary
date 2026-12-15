@@ -445,6 +445,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kiwak} ‘look suddenly or with alarm’', checked)
         self.assertIn(r'\textit{giwak} ‘a large ape’', checked)
 
+    def test_huo_distinguishes_catching_measuring_and_the_county(self):
+        section = self.entry('02-08')
+        for form, gloss in (
+            ('hweak', 'measure or gauge'), ('qwaek', 'measure, in 規蒦'),
+            ('qwaek', 'a county name, 濩澤'), ('hwak', 'rainwater flowing from the eaves'),
+            ('hwak', 'a device used in a shallow pitfall'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}’', section)
+        self.assertIn(r'\textit{xəwk} ‘a thick soup or broth’', self.entry('02-12'))
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

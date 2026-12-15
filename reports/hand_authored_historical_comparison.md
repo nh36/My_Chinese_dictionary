@@ -2808,3 +2808,11 @@ The original comparison now has 342 identical displays,
 434 display-only differences and 136 reading-set differences.
 The three new reading-set flags are 䀠, 瞿 and 懼. Frozen counts
 and no-reading dispositions are unchanged.
+
+### Chapter 2: 蒦, 壑, 赫, 覤 and 霍
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+Exact readings make four further frozen keys partial: 韄, 彠,
+濩 and 擭. The original comparison is unchanged. The frozen
+counts are 6,087 exact, 255 partial, 29 different and 106 literal
+no-reading keys, all adjudicated.
