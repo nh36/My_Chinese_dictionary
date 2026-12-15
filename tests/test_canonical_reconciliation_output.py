@@ -951,6 +951,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n璡\n', body)
         self.assertNotIn('\n䗯\n', body)
 
+    def test_xun_keeps_angling_apart_from_flight_and_preserves_the_three_sprinkling_cuts(self):
+        body = self.entry('32-35').split(r'\par ', 1)[0]
+        head = body.split('\n迅\n', 1)[0]
+        sprinkling = body.split('\n汛\n', 1)[1].split('\n扟\n', 1)[0]
+        self.assertIn(r'\textit{sinH} ‘fly so fast', head)
+        self.assertIn(r'\textit{ṭiweyH} ‘angle for fish', head)
+        for reading in ('sinH', 'ṣeayH', 'senH'):
+            self.assertIn(rf'\textit{{{reading}}}', sprinkling)
+        self.assertNotIn('\n奞\n', body)
+        self.assertNotIn('\n𢏤\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

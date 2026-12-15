@@ -1282,3 +1282,14 @@ parsed same-series readings. 晉, 搢 and 縉 match exactly;
 inherited reading. Two historical surfaces flag this addition
 and six differ only in display. The prior dispositions leave
 419 unadjudicated no-reading flags.
+
+### 32-35 卂: distinguish flight, angling, speed and sprinkling
+
+The book has 8,266 parsed occurrences across 998 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,822 exact, 145 partial, 13 different, and 497 without
+parsed same-series readings. 訊 and 䒖 match exactly; 卂 and 迅
+are partial because each adds an exact Guangyun reading.
+Two local historical surfaces flag the additions and two differ
+only in display. The prior dispositions leave 415 unadjudicated
+no-reading flags.
