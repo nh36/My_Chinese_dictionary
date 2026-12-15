@@ -1179,6 +1179,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{mek} ‘a cover, in the printed comparison’', cover)
         self.assertIn('does not supply an exact Guangyun head', cover)
 
+    def test_chapter_eight_restores_the_exact_silk_thread_graph(self):
+        thread = self.entry('08-23')
+        self.assertIn(r'\huge{糸}', thread)
+        self.assertIn(r'\textit{mek} ‘fine silk thread;', thread)
+        self.assertNotIn(r'\huge{絲}', thread)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

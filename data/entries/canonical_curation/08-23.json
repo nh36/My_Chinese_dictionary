@@ -1,0 +1,81 @@
+{
+  "id": "08-23",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "08-23",
+    "rhyme_section": 8,
+    "series_number": 23,
+    "k_tokens": [],
+    "is_cross_reference_only": false,
+    "source_page_number": 159
+  },
+  "resolved_series_root": {
+    "character": "糸",
+    "root": "mek",
+    "base_root": "mek",
+    "display_root": "mek",
+    "status": "provisional",
+    "source": "Schuessler's printed form; provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "糸",
+      "transliteration_latex": "{\\large{mek}},",
+      "render_latex": "糸\n{\\large{mek}},\n\\textit{mek};",
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "9568"
+        }
+      ],
+      "mc_resolution": {
+        "display_forms": [
+          "mek"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      }
+    }
+  ],
+  "canonical_reading_glosses": [
+    {
+      "id": "08-23-糸-mek",
+      "status": "approved",
+      "target": {
+        "character": "糸",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "9568"
+        }
+      },
+      "reading": "mek",
+      "english": "fine silk thread; also fine or connected",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3685",
+        "url": "https://ytenx.org/kyonh/sieux/3685/"
+      },
+      "fanqie": "莫狄切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Restore the independent thread table. The exact received graph is 糸; do not silently expand it to 絲 or make every graph using the component part of the same phonetic series.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "08-23, p. 134"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa no corresponding numbered item"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3685, 糸"
+      }
+    ]
+  }
+}

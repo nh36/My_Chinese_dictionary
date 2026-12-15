@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 710 bounded series
-reviews complete. Of the 1,305 identifiers, 1,261 are in the canonical
-document plan and 44 remain outside it.
+It covers 1,305 historical series identifiers, with 711 bounded series
+reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
+document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-42 have none. The three originally flagged as cross-reference-only have
+41 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3692,7 +3692,11 @@ not an exact Guangyun head. The received 幎 cites 幂, but
 this does not make all the cover spellings interchangeable.
 The proposed contribution of 蔑 to the sound remains open.
 
-**Next review batches.** Continue at 08-23. Clearing the frozen
+**糸 reviewed and restored.** The independent received `mek` head
+means fine silk thread. It is 糸, not 絲. The presence of this
+component in a graph is not by itself evidence of shared sound.
+
+**Next review batches.** Continue at 08-24. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
