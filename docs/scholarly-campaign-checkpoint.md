@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 351 bounded series
+It covers 1,305 historical series identifiers, with 353 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -798,6 +798,8 @@ duplicate 蘇果切 transcription of 瑣. These are itemized
 in the historical comparison report. The later scoped 蠱
 review adds one deliberate expansion: the original `kuX`
 is retained alongside two separately glossed 集韻 readings.
+The 戶 review adds one further deliberate expansion: 雇
+retains `kuH` ‘hire’ alongside exact `ḫuX` for the bird.
 
 **25-35 耎 — bounded review complete.** The 28 graphs
 include all 26 direct-screen expressions (42 exact Guangyun
@@ -2868,8 +2870,13 @@ distinct. Gloss both inherited 股 and 羖 readings. Preserve
 蠱’s exact 公戶 alongside two later cuts. Keep vessel 壺,
 fruit graph 㯛 and palace-passage 壼 distinct.
 
+**戶 and 互 reviewed.** Keep the independently cut
+employment and bird uses of 雇 and the three 扈 compounds.
+Distinguish exact 冱 from inherited 沍 and the level fish
+word 魱 from the departing compounds of 互.
+
 **Next review batches.** Continue in Schuessler order
-with 01-06 戶, 01-07 互 and 01-09 豦, then the
+with 01-09 豦, 01-10 車, 01-11 家 and 01-12 叚, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

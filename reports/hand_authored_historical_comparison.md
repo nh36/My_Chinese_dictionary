@@ -2438,3 +2438,12 @@ flag is 蠱: exact `kuX` is preserved, and separately sourced
 集韻 `kuH` and `yaeX` expand the entry. The 63 earlier
 flags retain their dispositions. Frozen curation is unchanged,
 including zero unadjudicated no-reading keys.
+
+### Chapter 1: 戶 and 互
+
+The book has 9,544 parsed occurrences across 1,246 series.
+The original comparison now has 712 identical displays, 135
+display-only differences and 65 reading-set differences.
+Seven inherited occurrences gain glosses only. 雇 retains
+`kuH` for hiring and adds exact `ḫuX` for a seasonal bird.
+Frozen curation is unchanged.

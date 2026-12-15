@@ -201,6 +201,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(body, r"\n\\textit\{kuH\} [^\n]+poisoning")
         self.assertRegex(body, r"\n\\textit\{yaeX\} [^\n]+interchangeably with 冶")
 
+    def test_hu_keeps_the_bird_and_employment_readings_under_gu(self):
+        body = self.entry('01-06').split(r'\par ', 1)[0]
+        bird = body.split(r'\item {\Large{雇}}', 1)[1].split('\n顧', 1)[0]
+        self.assertRegex(bird, r"\\textit\{kuH\} [^\n]+hire[^\n]+\n\\textit\{ḫuX\} [^\n]+seasonal bird")
+        branch = body.split(r'\item {\Large{扈}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertRegex(branch, r'\n滬\n[^\n]+\n\\textit\{ḫuX\} [^\n]+Xuanhu')
+        self.assertIn('\n簄\n', branch)
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
