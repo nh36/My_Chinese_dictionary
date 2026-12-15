@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 600 bounded series
+It covers 1,305 historical series identifiers, with 603 bounded series
 reviews complete. Of the 1,305 identifiers, 1,253 are in the canonical
 document plan and 52 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3400,7 +3400,13 @@ comparison from indefinite 或, and keep both cuts of
 reading beside the inherited comparison. Keep 衋 pain
 and 抑 pressing independent.
 
-**Next review batches.** Continue at 05-10. Clearing the frozen
+**Chapter 5 through 直.** Distinguish the two 噫 uses
+and both plum-drink 醷 cuts from its breath comparison.
+In 得, distinguish the exact head from 㝵 cited under 䙷.
+Keep the departing 直 comparison distinct from 值 and
+both cuts of 埴 and 植; the 犆 ox is not the classical hem.
+
+**Next review batches.** Continue at 05-13. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

@@ -3134,6 +3134,14 @@ totals are **5,921 exact, 419 partial, 31 different and
 of 侐 and 殈 were replaced without dropping distinct cuts.
 The original and parsed totals are unchanged.
 
+### Chapter 5: 意, 得 and 直
+
+Restoring the departing 埴 beside the inherited checked
+cut moves `05-12.json[2]` from exact to partial, giving
+**5,920 exact, 420 partial, 31 different and 106 literal
+no-reading** curated comparisons. The original and parsed
+totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

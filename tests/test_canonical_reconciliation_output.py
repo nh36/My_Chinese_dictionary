@@ -938,6 +938,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r"\textit{hwek} ‘a bird's egg that breaks’", entry)
         self.assertNotIn(r'\textit{xwek}', entry)
 
+    def test_yi_and_zhi_keep_both_drink_and_clay_cuts(self):
+        drink = self.entry('05-10').split('\n醷', 1)[1].split('\n億', 1)[0]
+        for reading in ('qik', 'qiX'):
+            self.assertIn(rf'\textit{{{reading}}} ‘plum juice, a drink’', drink)
+        clay = self.entry('05-12').split('\n埴', 1)[1].split('\n殖', 1)[0]
+        for reading in ('jik', 'chiH'):
+            self.assertIn(rf'\textit{{{reading}}} ‘sticky clay’', clay)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
