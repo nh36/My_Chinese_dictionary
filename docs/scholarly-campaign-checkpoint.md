@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 404 bounded series
+It covers 1,305 historical series identifiers, with 408 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3050,8 +3050,15 @@ readings: roughness, the downward horn and the old spelling of 觸.
 Keep 麤 independent, explain the knife and cloth in 初, and
 distinguish the silk gloss of 素 from the early loans.
 
+**疋/楚, 所, 普 and 步 reviewed.** Distinguish exact
+cuts without flattening the inherited hierarchy. Normalize
+梳 `srjo` to NWH `ṣiə`; the frozen key difference records
+the same cut in a different transcription. Keep the difficult
+齊 reading of 壻 and distinguish inherited 所 `hiəX` from its
+exact cut. 普 and 步 retain their inherited readings.
+
 **Next review batches.** Continue in Schuessler order
-with 01-62 疋/楚, 01-63 所, 01-64 普 and 01-65 步, then the
+with 01-66 夫, 01-67 父/甫 and 01-68 巴, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

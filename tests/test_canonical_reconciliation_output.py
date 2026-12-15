@@ -368,6 +368,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(rf'\textit{{{form}}} ‘{gloss}', section)
         self.assertIn(r'\textit{tshu} ‘go far', self.entry('01-59'))
 
+    def test_shu_normalizes_the_archived_comb_reading_without_duplicating_it(self):
+        section = self.entry('01-62')
+        self.assertIn(r'\textit{ṣiəX} ‘record or mark’', section)
+        comb = section.split('\n梳', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn(r'\textit{ṣiə} ‘a comb; arrange or comb hair’', comb)
+        self.assertNotIn(r'\textit{srjo}', comb)
+        place = self.entry('01-63')
+        self.assertIn(r'\textit{ṣiəX} ‘a place; the sound of cutting wood', place)
+        self.assertIn('not an independently cut Song reading', place)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

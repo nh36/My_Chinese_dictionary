@@ -2730,3 +2730,15 @@ The original comparison now has 423 identical displays,
 Only 觕 changes its reading set, with the exact rising horn
 and checked 觸 witnesses. Frozen counts and no-reading
 dispositions are unchanged.
+
+### Chapter 1: 疋/楚, 所, 普 and 步
+
+The book has 9,638 parsed occurrences across 1,246 series.
+The original comparison now has 410 identical displays,
+376 display-only differences and 126 reading-set differences.
+The eight new flags are 疋, 疎, 楚, 疏, 胥, 湑, 稰 and 糈.
+The frozen 梳 key differs because `srjo` is now NWH
+`ṣiə` for 所葅, supported by Mand2MC row 9237 and the
+existing Shengfu anchor at row 12377. Frozen counts are
+6,096 exact, 246 partial, 29 different and 106 literal
+no-reading keys, all adjudicated.
