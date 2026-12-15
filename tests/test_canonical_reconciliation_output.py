@@ -835,6 +835,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', er)
         self.assertIn(r'烖 (\gsclink{04-45})', self.entry('04-42'))
 
+    def test_cai_distinguishes_year_and_transport_and_both_planting_and_board_cuts(self):
+        cai = self.entry('04-45')
+        for reading, gloss in (
+            ('tsəyX', 'a year, with a reference to the departing reading'),
+            ('tsəyH', 'a year; also an event, a rule or riding'),
+            ('dzəyH', 'transport or carry'),
+            ('tsəy', 'plant or sow'),
+            ('dzəyH', 'a long board for building a wall'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', cai)
+        self.assertIn(r'\textit{tṣi} ‘black silk, as for preceding 緇’', cai)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

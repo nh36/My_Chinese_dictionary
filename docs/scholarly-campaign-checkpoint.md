@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 569 bounded series
+It covers 1,305 historical series identifiers, with 570 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3320,8 +3320,14 @@ proposed phonetic at 04-50. 再 has one received cut.
 Keep gathering and colour apart from departing
 appanage 埰 and vegetable 菜.
 
-**Next review batches.** Continue with 04-45 才 and
-the independent 04-46 纔 table. Clearing the frozen
+**才 reviewed.** Distinguish ability, timber and
+wealth, two cuts each of 在, 鼒, 栽 and 裁, and all
+three 載 heads. The rising year head refers to the
+voiceless departing cut, not the voiced transport
+cut. 䊷 follows 緇 and 烖 links to 04-42.
+
+**Next review batches.** Continue with the independent
+04-46 纔 table, then 04-47 onward. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
