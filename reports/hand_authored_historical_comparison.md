@@ -3463,6 +3463,12 @@ Restoring the independent printed table brings the book to
 reading is not an exact 廣韻 head. The original and frozen
 comparisons are unchanged.
 
+### Chapter 7: 弭
+
+The received bow, water, and fawn glosses attach to the
+existing readings. The parsed, original, and frozen counts
+are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

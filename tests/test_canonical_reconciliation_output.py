@@ -1121,6 +1121,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_mi_distinguishes_the_bow_water_and_fawn_glosses(self):
+        bow, water = self.entry('07-31').split('\n渳', 1)
+        water, fawn = water.split('\n麛', 1)
+        self.assertIn(r'\textit{myieX} ‘a bow tip; also stop or subside’', bow)
+        self.assertIn(r'\textit{myieX} ‘the appearance of water;', water)
+        self.assertIn(r'\textit{mey} ‘a young deer’', fawn)
+
     def test_bi_keeps_the_later_gloss_with_the_printed_comparison(self):
         bi = self.entry('07-30')
         self.assertIn(r'\textit{pyie} ‘vulva; a vernacular word’', bi)

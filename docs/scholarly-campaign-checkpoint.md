@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 684 bounded series
+It covers 1,305 historical series identifiers, with 685 bounded series
 reviews complete. Of the 1,305 identifiers, 1,257 are in the canonical
 document plan and 48 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3615,7 +3615,12 @@ the mantis spelling reference under 蠯.
 the later vernacular anatomical gloss. The Middle Chinese
 comparison is not an exact 廣韻 head, and the root remains open.
 
-**Next review batches.** Continue at 07-31. Clearing the frozen
+**弭 reviewed.** Distinguish bow tip and stopping from the
+water appearance under 渳 and the level fawn reading of 麛.
+Retain the provisional lateral final without treating it as
+a settled historical derivation.
+
+**Next review batches.** Continue at 07-32. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
