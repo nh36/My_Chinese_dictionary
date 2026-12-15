@@ -1043,6 +1043,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{śiṅ} ‘be capable of bearing or lifting’', victory)
         self.assertIn(r'\textit{śiṅH} ‘win, overcome or surpass', victory)
 
+    def test_neng_distinguishes_turtle_ability_and_unexplained_word(self):
+        capacity = self.entry('06-18').split('\n態', 1)[0]
+        self.assertIn(r'\textit{nəy} ‘a three-legged softshell turtle', capacity)
+        self.assertIn(r'\textit{nəṅ} ‘able or skilful', capacity)
+        self.assertIn(r'\textit{nəṅX} ‘a word attributed to a non-Chinese language', capacity)
+        self.assertIn(r'\textit{nəyH} ‘skill or ability', capacity)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

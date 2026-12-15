@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 646 bounded series
+It covers 1,305 historical series identifiers, with 648 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3500,7 +3500,13 @@ fish comparison, and 乘 mounting from the vehicle.
 The rising 抍 belongs with 拯, apart from the level
 measure, sunrise and ascent entries.
 
-**Next review batches.** Continue at 06-17. Clearing the frozen
+**夌 and 能 reviewed.** Distinguish ice, passage, plant
+and fish, and restore the received 㥄 comparison.
+Keep the turtle and ability heads of 能 separate.
+Leave the meaning of the rising foreign word open,
+as the received entry does not explain it.
+
+**Next review batches.** Continue at 06-19. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

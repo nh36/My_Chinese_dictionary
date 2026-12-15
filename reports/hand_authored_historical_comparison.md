@@ -3280,6 +3280,14 @@ curated totals are **5,896 exact, 441 partial, 34
 different and 106 literal no-reading**. The original and
 parsed totals are unchanged.
 
+### Chapter 6: 夌 and 能
+
+Restoring 㥄 brings the book to **9,709 parsed occurrences
+across 1,253 series**. The two added 能 cuts make
+`06-18.json[0]` partial; the frozen curated totals are
+**5,895 exact, 442 partial, 34 different and 106 literal
+no-reading**. The original comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
