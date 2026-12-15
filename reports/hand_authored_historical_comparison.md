@@ -2414,3 +2414,16 @@ Six previously unmatched keys now have a match, four exact and
 two expanded. Distinguish the printed readings of 片, the exact
 㫃 cuts, and the independent 蕆 and 搌 heads. Seven flags
 across seven series remain unadjudicated.
+
+### Chapters 24–28: final seven frozen no-reading dispositions
+
+The book has 9,529 parsed occurrences across 1,246 series.
+The original comparison is unchanged. Frozen curation has 6,105
+exact, 240 partial, 26 different, and 106 no-reading keys.
+Five of the last seven keys now match exactly and 卉 expands
+to two cuts. The literal 萑 key at 25-08 remains unmatched:
+the bird is canonically 雈, not the exact plant head 萑.
+Of the 106 literal no-reading keys, 63 are covered by closed
+reviews and 43 are resolved placements outside them. None remains
+unadjudicated. These counts do not measure closure of the wider
+series ledger.

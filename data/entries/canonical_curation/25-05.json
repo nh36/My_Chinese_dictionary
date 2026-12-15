@@ -1,0 +1,88 @@
+{
+  "id": "25-05",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "25-05",
+    "rhyme_section": 25,
+    "series_number": 5,
+    "k_tokens": [
+      "161"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 291
+  },
+  "resolved_series_root": {
+    "character": "盥",
+    "root": "kon",
+    "display_root": "kon",
+    "source": "Retained from the historical proposal for 25-05",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "盥",
+      "transliteration_latex": "{\\large{kon}},",
+      "render_latex": "盥\n{\\large{kon}},\n\\textit{kwanX};\n\\textit{kwanH};",
+      "mc_resolution": {
+        "display_forms": [
+          "kwanX",
+          "kwanH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kwanX",
+          "english": "wash",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1566",
+              "url": "https://ytenx.org/kyonh/sieux/1566/"
+            }
+          ],
+          "fanqie": "古滿切"
+        },
+        {
+          "status": "approved",
+          "reading": "kwanH",
+          "english": "wash the hands, using water poured into a basin",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2652",
+              "url": "https://ytenx.org/kyonh/sieux/2652/"
+            }
+          ],
+          "fanqie": "古玩切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 盥 stands at both 古滿 and 古玩; the former cross-references the departing reading with a different fanqie spelling. The latter cites the Shuowen and the Zuozhuan for handwashing, with hands and water over a vessel in the received graph. Other compounds under 管 or 貫 are co-rhyming, not derivatives of 盥. Schuessler compares other wash words without equating their graph series or resolving the earlier morphology.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "25-05 (K. 161), p. 266"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 161"
+      },
+      {
+        "work": "說文解字",
+        "citation": "皿部 盥"
+      },
+      {
+        "work": "左傳",
+        "citation": "僖公二十三年, 奉匜沃盥"
+      }
+    ]
+  }
+}

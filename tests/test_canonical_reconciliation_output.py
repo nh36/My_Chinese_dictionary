@@ -187,6 +187,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'㸤 at \gsclink{23-28}', commentary)
         self.assertRegex(self.entry('23-28'), r'\n㸤\n[^\n]+\n\\textit\{phenH\} [^\n]+bridle strap')
 
+    def test_printed_reed_shape_does_not_replace_the_exact_owl_head(self):
+        body, commentary = self.entry('25-08').split(r'\par ', 1)
+        self.assertIn(r'\huge{雈}', body)
+        self.assertRegex(body, r"\n\\textit\{ḫwan\} [^\n]+an owl")
+        self.assertNotIn('萑', body)
+        self.assertIn('職追 plant head 萑', commentary)
+        self.assertIn('separate reed head 𦻃', commentary)
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
