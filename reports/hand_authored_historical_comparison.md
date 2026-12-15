@@ -1936,3 +1936,12 @@ are 5,956 exact, 203 partial, 17 different, and 301 without
 parsed same-series readings. 班 and 斑 both match. All five
 local differences are display-only.
 Prior dispositions leave 219 unadjudicated no-reading flags.
+
+### 25-06 款: distinguish the hollow, metalworking, and fish readings
+
+The book has 8,871 parsed occurrences across 1,065 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,958 exact, 203 partial, 17 different, and 299 without
+parsed same-series readings. 款 and 窾 both match. All five
+local differences are display-only.
+Prior dispositions leave 217 unadjudicated no-reading flags.

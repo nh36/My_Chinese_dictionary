@@ -1653,6 +1653,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n斒\n', body)
         self.assertIn('rather than as an independent head', commentary)
 
+    def test_kuan_keeps_the_departing_metalworking_and_fish_glosses_separate(self):
+        body = self.entry('25-06').split(r'\par ', 1)[0]
+        _, rest = body.split('\n窾\n', 1)
+        hollow, rest = rest.split('\n䥗\n', 1)
+        metal, fish = rest.split('\n䲌\n', 1)
+        self.assertIn(r'\textit{khwanX} ‘empty or hollow', hollow)
+        self.assertNotIn(r'\textit{khwanH}', hollow)
+        self.assertIn(r'\textit{khwanX} ‘in the metalworking expression', metal)
+        self.assertIn(r'\textit{khwanH} ‘heat or roast iron', metal)
+        self.assertIn(r'\textit{khwanX} ‘a kind of fish', fish)
+        self.assertIn(r'\textit{khwanH} ‘the sound of a fish striking a net', fish)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
