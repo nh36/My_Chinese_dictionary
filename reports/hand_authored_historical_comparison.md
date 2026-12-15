@@ -3167,6 +3167,14 @@ from exact to partial. The totals are **5,916 exact, 423
 partial, 32 different and 106 literal no-reading** curated
 comparisons. The original and parsed totals are unchanged.
 
+### Chapter 5: 力 and 賊
+
+Restoring printed 朸 adds one parsed occurrence, with
+`lik` for the Pingyuan county and `lək` for the grain of
+wood and a county name. The total is **9,689 occurrences
+across 1,250 series**. No original-hand or frozen curated
+comparison changes.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

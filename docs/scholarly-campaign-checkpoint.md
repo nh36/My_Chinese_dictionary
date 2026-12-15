@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 611 bounded series
+It covers 1,305 historical series identifiers, with 613 bounded series
 reviews complete. Of the 1,305 identifiers, 1,253 are in the canonical
 document plan and 52 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3424,7 +3424,13 @@ words. In 食 distinguish the eating, proper-name and
 feeding readings. The exact 施隻 of 奭 and 襫 does not
 supersede the separately identified checked comparisons.
 
-**Next review batches.** Continue at 05-21. Clearing the frozen
+**力 and 賊 reviewed.** Distinguish both cuts of 仂
+and 朸. The taboo use of 轡 does not make it a reading
+of 勒. 賊 has one checked head for robbery and the
+transmitted explanation of injuring.
+
+**Next review batches.** Finish the separate 05-22 麥/來
+restoration, then continue at 05-24. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

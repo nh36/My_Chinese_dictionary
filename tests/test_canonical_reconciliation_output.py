@@ -967,6 +967,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{jik} ‘eat or drink', food)
         self.assertIn(r'\textit{yiH} ‘in the personal name 酈食其’', food)
 
+    def test_li_restores_both_readings_of_the_county_and_wood_graph(self):
+        wood = self.entry('05-21').split('\n朸', 1)[1].split(r'\begin{itemize}', 1)[0]
+        self.assertIn(r'\textit{lik} ‘the name of a county in Pingyuan’', wood)
+        self.assertIn(r'\textit{lək} ‘the grain of wood; also a county name’', wood)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
