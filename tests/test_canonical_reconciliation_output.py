@@ -1121,6 +1121,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_si_keeps_stripping_and_the_untroubled_readings_distinct(self):
+        si = self.entry('07-27')
+        clothing = si.split('\n褫', 1)[1].split('\n篪', 1)[0]
+        self.assertIn(r'\textit{ṭhiX} ‘remove or strip off clothing’', clothing)
+        self.assertIn(r'\textit{ṭhieX} ‘clothing or padding uneven to one side’', clothing)
+        untroubled = si.split('\n㥴', 1)[1].split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{yie} ‘untroubled, in 忯㥴’', untroubled)
+        self.assertIn(r'\textit{yieX} ‘untroubled’', untroubled)
+
     def test_ci_distinguishes_the_asterism_and_beak_cuts(self):
         ci = self.entry('07-25')
         beak = ci.split('\n觜', 1)[1].split('\n㧘', 1)[0]

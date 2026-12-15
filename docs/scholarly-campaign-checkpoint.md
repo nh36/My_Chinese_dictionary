@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 679 bounded series
+It covers 1,305 historical series identifiers, with 682 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3599,7 +3599,13 @@ asterism cut, not the rising beak cut; its transcription
 follows the fanqie correction. Leave the relation between
 printed 䳄 and received 鴜 open.
 
-**Next review batches.** Continue at 07-26. Clearing the frozen
+**斯, 虒 and 徙 reviewed.** Keep cleaving and demonstrative 斯
+apart from the completion comparison, whose exact cut is headed
+by 澌. Distinguish the four exact 褫 cuts, restore both exact
+㥴 readings, and keep the two footwear cuts of 屣 separate
+from the hair wrapper under 縰.
+
+**Next review batches.** Continue at 07-29. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

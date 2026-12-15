@@ -3437,6 +3437,16 @@ counts are 5,844 exact, 491 partial, 36 different and 106
 adjudicated literal no-reading keys. The parsed and original
 totals are unchanged.
 
+### Chapter 7: 斯, 虒 and 徙
+
+Restoring printed 㥴 brings the count to 9,733 parsed
+occurrences across 1,255 series. The added 敕里 cut of
+褫 and the departing cut of 屣 make `07-27.json[1]`
+and `07-28.json[3]` partial without dropping the archived
+forms. The frozen counts are 5,842 exact, 493 partial,
+36 different and 106 adjudicated literal no-reading keys.
+The original comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

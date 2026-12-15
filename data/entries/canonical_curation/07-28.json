@@ -1070,5 +1070,122 @@
     "base_root": "s\\textoverset{b}{a}y",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "07-28-徙-sieX",
+      "status": "approved",
+      "target": {
+        "character": "徙",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6458"
+        }
+      },
+      "reading": "sieX",
+      "english": "move or change place",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1221",
+        "url": "https://ytenx.org/kyonh/sieux/1221/"
+      },
+      "fanqie": "斯氏切"
+    },
+    {
+      "id": "07-28-屣-ṣieX",
+      "status": "approved",
+      "target": {
+        "character": "屣",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6461"
+        }
+      },
+      "reading": "ṣieX",
+      "english": "a shoe worn without treading down the heel",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1224",
+        "url": "https://ytenx.org/kyonh/sieux/1224/"
+      },
+      "fanqie": "所綺切"
+    },
+    {
+      "id": "07-28-屣-ṣieH",
+      "status": "approved",
+      "target": {
+        "character": "屣",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6461"
+        }
+      },
+      "reading": "ṣieH",
+      "english": "a shoe worn without treading down the heel; the Mencius compares a discarded shoe",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2179",
+        "url": "https://ytenx.org/kyonh/sieux/2179/"
+      },
+      "fanqie": "所寄切"
+    },
+    {
+      "id": "07-28-縰-ṣieX",
+      "status": "approved",
+      "target": {
+        "character": "縰",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6462"
+        }
+      },
+      "reading": "ṣieX",
+      "english": "a wrapper for the hair, as for preceding 纚",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1224",
+        "url": "https://ytenx.org/kyonh/sieux/1224/"
+      },
+      "fanqie": "所綺切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "07-28-屣-ṣieH-add",
+      "status": "approved",
+      "target": {
+        "character": "屣",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6461"
+        }
+      },
+      "add_display_forms": [
+        "ṣieH"
+      ],
+      "provenance": "Exact Guangyun 所寄 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact movement word is 徙, not every printed graph with the same value. Preserve the inherited spellings and the provisional root. The two received 屣 cuts concern a shoe; 縰 immediately follows 纚 and gives its hair wrapper, not the footwear gloss. Compare \\gsclink{07-21}.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "07-28, p. 127"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 871"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1221, 1224, 2179"
+      },
+      {
+        "work": "孟子",
+        "citation": "盡心上"
+      }
+    ]
   }
 }
