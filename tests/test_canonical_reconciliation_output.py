@@ -316,6 +316,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kiəX} ‘lift, raise or set in motion', rest.split('\n舉', 1)[1])
         self.assertIn('the level 擧 entry', commentary)
 
+    def test_xie_and_she_keep_reading_specific_glosses(self):
+        xie = self.entry('01-47')
+        self.assertIn(r'\textit{yae} ‘in 琅邪', xie)
+        self.assertIn(r'\textit{ziae} ‘improper or crooked', xie)
+        self.assertIn(r'\textit{ziə} ‘slow or unhurried’', xie)
+        she = self.entry('01-48')
+        self.assertIn(r'\textit{śiaeH} ‘a house or lodging', she)
+        self.assertIn(r'\textit{śiaeX} ‘stop or rest', she)
+        self.assertIn(r'\textit{śiaeX} ‘release or give up’', she)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

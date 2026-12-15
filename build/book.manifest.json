@@ -1554,13 +1554,13 @@
       "gsc_id": "01-47",
       "kind": "integrated_entry",
       "render_mode": "generated_missing_series",
-      "rendered_latex": "\\gsctarget{01-47}\n\\paragraph{\\textoversetlarge{01-47}{\\huge{邪}}}\n{\\large{qa₃}},\n\\textit{yae};\t%0047a\n\\textit{ziae};\n\\textit{ziə};\n耶\t%ye2\n{\\large{\\textsuperscript{aur·}qa}},\n\\textit{yae};\t%0047b\n衺\t%xie2\n{\\large{\\textsuperscript{vest˸}qa}},\n\\textit{ziae};\t%0047c"
+      "rendered_latex": "\\gsctarget{01-47}\n\\paragraph{\\textoversetlarge{01-47}{\\huge{邪}}}\n{\\large{qa₃}},\n\\textit{yae} ‘in 琅邪, a commandery; also a particle’;\t%0047a\n\\textit{ziae} ‘improper or crooked; also a demonically caused illness’;\n\\textit{ziə} ‘slow or unhurried’;\n耶\t%ye2\n{\\large{\\textsuperscript{aur·}qa}},\n\\textit{yae} ‘a question particle; a spelling of 邪’;\t%0047b\n衺\t%xie2\n{\\large{\\textsuperscript{vest˸}qa}},\n\\textit{ziae} ‘askew or improper’;\t%0047c\n\\par Schuessler's K. 47 treats the place name, the slow or unhurried comparison, and the crooked word separately. The exact 以遮 head covers the place name and particle; 耶 is listed in that same small rhyme as a spelling. Exact 似嗟 separately heads 衺 and has 邪 for the crooked word and an illness. The Fish-rhyme reading also has a separate Jiyun witness. The received Shuowen explains 邪 and 衺 through 牙; graphic membership (\\gsclink{01-34}) does not require one reconstruction for all three words. Karlgren distinguishes loans and the abbreviated phonetic. The choice among earlier root analyses remains open."
     },
     {
       "gsc_id": "01-48",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-48}\n\\paragraph{\\textoversetlarge{01-48}{\\huge{舍}}}\n%舍\t%she4\n\\textit{śiaeH};\t%syaeH\t0048a\n舍\t%she3\n\\textit{śiaeX};\t%syaeX\t0048a\n捨\t%she3\n\\textit{śiaeX};\t%syaeX\t0048c",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-48}\n\\paragraph{\\textoversetlarge{01-48}{\\huge{舍}}}\n%舍\t%she4\n\\textit{śiaeH} ‘a house or lodging; also a surname’;\t%syaeH\t0048a\n舍\t%she3\n\\textit{śiaeX} ‘stop or rest; also leave aside or let go’;\t%syaeX\t0048a\n捨\t%she3\n\\textit{śiaeX} ‘release or give up’;\t%syaeX\t0048c\n\n% Proposed additions from imported sources for 01-48\n\\par The two hand occurrences of 舍 distinguish the departing lodging word from the rising word of stopping or leaving something aside. The Guangyun gives a separate 書冶 head 捨 ‘release’; it lists 舍 next with stopping and the same release sense. The departing 始夜 head names a building, while earlier text also uses the graph for stopping for the night. Schuessler and Karlgren compare the rising giving and setting-aside senses. Baxter–Sagart give distinct rime and onset analyses for the departing and rising words, so a shared graph does not establish a single tone derivation. Keep the inherited written duplicate; do not move the separate pardon graph 赦 here merely because its exact departing reading is the same.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-48:1",
@@ -1574,7 +1574,12 @@
               "舍"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-48-舍-attested-readings-śiaeH",
+            "01-48-舍-attested-readings-śiaeX",
+            "01-48-捨-attested-readings-śiaeX"
+          ]
         }
       ]
     },

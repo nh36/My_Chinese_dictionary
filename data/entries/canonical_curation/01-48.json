@@ -1,0 +1,103 @@
+{
+  "id": "01-48",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-48",
+    "rhyme_section": 1,
+    "series_number": 48,
+    "k_tokens": [
+      "48"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 81
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-48-舍-attested-readings-śiaeH",
+      "status": "approved",
+      "source_block_id": "main.tex:01-48:1",
+      "character": "舍",
+      "before": "\\textit{śiaeH};\t%syaeH\t0048a",
+      "after": "\\textit{śiaeH} ‘a house or lodging; also a surname’;\t%syaeH\t0048a",
+      "readings": [
+        {
+          "reading": "śiaeH",
+          "fanqie": "始夜切",
+          "english_gloss": "a house or lodging; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2877",
+            "url": "https://ytenx.org/kyonh/sieux/2877/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-48-舍-attested-readings-śiaeX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-48:1",
+      "character": "舍",
+      "before": "\\textit{śiaeX};\t%syaeX\t0048a",
+      "after": "\\textit{śiaeX} ‘stop or rest; also leave aside or let go’;\t%syaeX\t0048a",
+      "readings": [
+        {
+          "reading": "śiaeX",
+          "fanqie": "書冶切",
+          "english_gloss": "stop or rest; also leave aside or let go",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1781",
+            "url": "https://ytenx.org/kyonh/sieux/1781/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-48-捨-attested-readings-śiaeX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-48:1",
+      "character": "捨",
+      "before": "\\textit{śiaeX};\t%syaeX\t0048c",
+      "after": "\\textit{śiaeX} ‘release or give up’;\t%syaeX\t0048c",
+      "readings": [
+        {
+          "reading": "śiaeX",
+          "fanqie": "書冶切",
+          "english_gloss": "release or give up",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1781",
+            "url": "https://ytenx.org/kyonh/sieux/1781/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two hand occurrences of 舍 distinguish the departing lodging word from the rising word of stopping or leaving something aside. The Guangyun gives a separate 書冶 head 捨 ‘release’; it lists 舍 next with stopping and the same release sense. The departing 始夜 head names a building, while earlier text also uses the graph for stopping for the night. Schuessler and Karlgren compare the rising giving and setting-aside senses. Baxter–Sagart give distinct rime and onset analyses for the departing and rising words, so a shared graph does not establish a single tone derivation. Keep the inherited written duplicate; do not move the separate pardon graph 赦 here merely because its exact departing reading is the same.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-48, p. 56"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 48"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1781, 2877"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0048a, 0048c, 0793d"
+      }
+    ]
+  }
+}

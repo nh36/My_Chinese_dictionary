@@ -2675,3 +2675,12 @@ The five new flags concern 舁, 歟, 輿, 鸒 and 藇. The extra
 occurrence is the printed K. 75 舉, independently attested
 at 居許 rather than the level cut of 擧. Frozen counts and
 no-reading dispositions are unchanged.
+
+### Chapter 1: 邪 and 舍
+
+The book has 9,638 parsed occurrences across 1,246 series.
+The original comparison now has 462 identical displays,
+337 display-only differences and 113 reading-set differences.
+The three changes are display-only: the inherited reading
+sets are unchanged, including the written duplicate 舍.
+Frozen counts and no-reading dispositions are unchanged.
