@@ -164,7 +164,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "giwieṅ"
+          "giwieṅ",
+          "hyiwen",
+          "qiwien"
         ],
         "mand2mc_nwh_forms": [
           "giwieṅ"
@@ -328,7 +330,7 @@
         "semantic_component": "女"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{fem·}quen}},",
-      "render_latex": "嬛\t%qiong2\n{\\large{\\textsuperscript{fem·}quen}},\n\\textit{giwieṅ};\t%0829b",
+      "render_latex": "嬛\t%qiong2\n{\\large{\\textsuperscript{fem·}quen}},\n\\textit{giwieṅ};\t%0829b\n\\textit{hyiwen};\n\\textit{qiwien};",
       "wiktionary_semantic_validation": {
         "semantic_component": "女",
         "phonetic_component": "睘",
@@ -366,7 +368,45 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "睘"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "giwieṅ",
+          "english": "beautiful",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 927, 渠營切",
+              "url": "https://ytenx.org/kyonh/sieux/927/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "hyiwen",
+          "english": "graceful or light, in 便嬛",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 620, 許緣切",
+              "url": "https://ytenx.org/kyonh/sieux/620/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qiwien",
+          "english": "light and agile in bearing",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 625, 於緣切",
+              "url": "https://ytenx.org/kyonh/sieux/625/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "睘",
@@ -1071,7 +1111,21 @@
         "base_root": "quen",
         "ordinal": 1,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "giwieṅ",
+          "english": "stare in alarm",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 927, 渠營切",
+              "url": "https://ytenx.org/kyonh/sieux/927/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1822,5 +1876,23 @@
     "base_root": "kueṅ",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep printed 瞏 and transmitted 睘 distinct, and the two historically separated Karlgren branches as comparisons rather than one reconstructed root. Exact 睘 gives the staring gloss, whereas the three exact 嬛 cuts describe beauty or agility. Compare the independent 奐 and 敻 table (\\gsclink{23-12}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-11, p. 246"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 829, 256h"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 620, 625, 927"
+      }
+    ]
   }
 }

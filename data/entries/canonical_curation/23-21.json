@@ -56,7 +56,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "sien",
-          "sienX"
+          "sienX",
+          "sienH"
         ],
         "mand2mc_nwh_forms": [
           "sien",
@@ -337,7 +338,7 @@
         "semantic_component": "魚"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{pis·}ser}},",
-      "render_latex": "鮮\t%xian1 / xian3 / xiān / xiǎn\n{\\large{\\textsuperscript{pis·}ser}},\n\\textit{sien};\t%0209a\n\\textit{sienX};",
+      "render_latex": "鮮\t%xian1 / xian3 / xiān / xiǎn\n{\\large{\\textsuperscript{pis·}ser}},\n\\textit{sien};\t%0209a\n\\textit{sienX};\n\\textit{sienH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "魚",
         "phonetic_component": "羴",
@@ -410,7 +411,45 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "sien",
+          "english": "fresh, clean, or good; also in names",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 598, 相然切",
+              "url": "https://ytenx.org/kyonh/sieux/598/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "sienX",
+          "english": "few or rare",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1619, 息淺切",
+              "url": "https://ytenx.org/kyonh/sieux/1619/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "sienH",
+          "english": "a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2715, 私箭切",
+              "url": "https://ytenx.org/kyonh/sieux/2715/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "癬",
@@ -616,7 +655,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "鮮"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "sienX",
+          "english": "ringworm or a scaly skin disease",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1619, 息淺切",
+              "url": "https://ytenx.org/kyonh/sieux/1619/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -932,6 +985,24 @@
         "normalized": "sien",
         "class": "b",
         "reason": "explicit_i_medial"
+      }
+    ]
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The fresh, scarce and surname entries have their own received cuts. Keep the comparisons with 鱻 (\\gsclink{23-22}) and 尟 (\\gsclink{23-23}) without transferring every meaning or reading to those graphs. The proposed historical vowel contrast remains a comparative question.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-21, p. 248"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 209"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1619, 2715, 598"
       }
     ]
   }

@@ -3894,6 +3894,23 @@ inherited 汩 form with the received 汨 spelling documented; reserve the
 separate 汨 entry for the 莫狄 river reading. Keep the two exact 軏
 cuts in the existing 31-10 entry, with a comparison under 月.
 
+### Chapter 23: 肩 through 宀
+
+The book has 9,868 parsed occurrences across 1,285 parsed series.
+Chapter 23 has no original-hand occurrences, and the original-hand
+counts are unchanged. All 139 frozen chapter keys retain their prior
+canonical readings. Thirty-two sets expand: 趼, 研, 繾, 閒, 僩,
+揀, 讕, 欄, 員, 嬛, 渙, 讂, 旋, 嫙, 肙, 蜎, 㾓, 狷, 鞙, 㘣,
+晛, 湔, 煎, 鬋, 鮮, 扁, 楄, 編, 惼, 偏, 猵 and 諞. The overall
+frozen counts are 5,412 exact, 899 partial, 36 different, and 130
+adjudicated literal no-reading keys.
+
+The independently restored 武延 宀 is not a displacement or a
+duplicate of the nearby 綿 and 面 tables. The corrected 古典 趼 gloss
+follows 𥀹; it does not remove a reading. The 形甸 witness supports
+the inherited voiced departing display for 晛 without making it an
+exact Guangyun head there.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

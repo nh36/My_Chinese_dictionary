@@ -361,7 +361,33 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qen",
+          "english": "the ancient state of Yan; also a prefecture or surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 582, 烏前切",
+              "url": "https://ytenx.org/kyonh/sieux/582/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qenH",
+          "english": "a swallow",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2707, 於甸切",
+              "url": "https://ytenx.org/kyonh/sieux/2707/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "嚥",
@@ -553,7 +579,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "燕"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qenH",
+          "english": "swallow or gulp down",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2707, 於甸切",
+              "url": "https://ytenx.org/kyonh/sieux/2707/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "㬫",
@@ -672,7 +712,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "燕"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qenH",
+          "english": "stars visible without clouds",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2707, 於甸切",
+              "url": "https://ytenx.org/kyonh/sieux/2707/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "讌",
@@ -791,7 +845,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "燕"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qenH",
+          "english": "give a feast or hold a gathering",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2707, 於甸切",
+              "url": "https://ytenx.org/kyonh/sieux/2707/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1263,5 +1331,27 @@
     "base_root": "ʔen",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact level head is the place name; the exact departing one defines the bird. The printed resting word is a comparison, not a second rhyme-book cut of the bird (\\gsclink{24-12}). Distinguish the separate exact departing swallow-verb, banquet and cloudless-sky graphs.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-15, p. 247"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 243"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2707, 582"
+      },
+      {
+        "work": "說文解字",
+        "citation": "燕部 燕; 日部 㬫"
+      }
+    ]
   }
 }

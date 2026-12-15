@@ -558,7 +558,33 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kenH",
+          "english": "see or look; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2702, 古電切",
+              "url": "https://ytenx.org/kyonh/sieux/2702/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫenH",
+          "english": "appear or become exposed",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2705, 胡甸切",
+              "url": "https://ytenx.org/kyonh/sieux/2705/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "現",
@@ -776,7 +802,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "見"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫenH",
+          "english": "appear; the popular spelling in this cut",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2705, 胡甸切",
+              "url": "https://ytenx.org/kyonh/sieux/2705/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "俔",
@@ -1007,7 +1047,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "見"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫenX",
+          "english": "compare or liken",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1608, 胡典切",
+              "url": "https://ytenx.org/kyonh/sieux/1608/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "khenH",
+          "english": "be empty or liken",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2704, 苦甸切",
+              "url": "https://ytenx.org/kyonh/sieux/2704/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "睍",
@@ -1126,7 +1192,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "見"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫenX",
+          "english": "small eyes",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1608, 胡典切",
+              "url": "https://ytenx.org/kyonh/sieux/1608/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "莧",
@@ -1256,7 +1336,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "見"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫeanH",
+          "english": "a kind of vegetable",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2686, 侯襇切",
+              "url": "https://ytenx.org/kyonh/sieux/2686/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "硯",
@@ -1378,7 +1472,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "見"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ngenH",
+          "english": "an inkstone used to grind ink",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2706, 吾甸切",
+              "url": "https://ytenx.org/kyonh/sieux/2706/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2198,5 +2306,23 @@
     "base_root": "ken",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact voiceless and voiced 見 distinguish seeing and becoming visible; the inherited wider-rhyme display is comparative. The popular 現 belongs to the voiced cut. Keep both exact 俔 cuts but do not derive the separate rising 晛 cut (\\gsclink{23-19}) from the meaning of 見.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-02, p. 244"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 241"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1608, 2686, 2702, 2704, 2705, 2706"
+      }
+    ]
   }
 }

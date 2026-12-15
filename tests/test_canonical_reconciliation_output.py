@@ -1524,6 +1524,22 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{liwet} ‘weak or inferior, as for preceding 劣’', alternate)
         self.assertIn(r'\gsclink{22-14}', alternate)
 
+    def test_chapter_twenty_three_keeps_the_three_sunlight_witnesses_distinct(self):
+        body = self.entry('23-19')
+        self.assertIn(r'\textit{ḫenX} ‘the appearance of the sun coming out’', body)
+        self.assertIn(r'\textit{nenH} ‘sunlight’', body)
+        self.assertIn(r'\textit{ḫenH} ‘sunlight (later Jiyun cut)’', body)
+        self.assertIn('Jiyun 形甸 cut', body)
+
+    def test_chapter_twenty_three_restores_the_independent_roof_head(self):
+        body, commentary = self.entry('23-30').split(r'\par ', 1)
+        self.assertIn(r'\huge{宀}', body)
+        self.assertIn(r'\textit{myien} ‘a deep or recessed house’', body)
+        self.assertNotIn('綿', body)
+        self.assertNotIn('面', body)
+        self.assertIn(r'\gsclink{23-29}', commentary)
+        self.assertIn(r'\gsclink{23-31}', commentary)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

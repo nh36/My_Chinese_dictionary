@@ -56,7 +56,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "ḫenH",
-          "nenH"
+          "nenH",
+          "ḫenX"
         ],
         "mand2mc_nwh_forms": [
           "ḫenH",
@@ -172,10 +173,48 @@
         "semantic_component": "日"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{sol·}ken}},",
-      "render_latex": "晛\t%xian4\n{\\large{\\textsuperscript{sol·}ken}},\n\\textit{ḫenH};\t%1250e\n\\textit{nenH};",
+      "render_latex": "晛\t%xian4\n{\\large{\\textsuperscript{sol·}ken}},\n\\textit{ḫenH};\t%1250e\n\\textit{nenH};\n\\textit{ḫenX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫenX",
+          "english": "the appearance of the sun coming out",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1608, 胡典切",
+              "url": "https://ytenx.org/kyonh/sieux/1608/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "nenH",
+          "english": "sunlight",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2703, 奴甸切",
+              "url": "https://ytenx.org/kyonh/sieux/2703/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫenH",
+          "english": "sunlight (later Jiyun cut)",
+          "sources": [
+            {
+              "work": "集韻",
+              "citation": "去聲三十二霰, 乃見切 and 形甸切, p. 568",
+              "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=59903"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -305,5 +344,32 @@
       "phonetic_component_series_root"
     ],
     "display_root": "ken"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The rising Guangyun head for the sun coming out cross-refers to the departing sunlight entry. The inherited voiced departing display has independent support in the Jiyun 形甸 cut, not another exact Guangyun head from 見 (\\gsclink{23-02}). The Mao commentary on 角弓 understands 晛 as the warmth of the sun; this does not establish a different word.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-19, p. 248"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1250e"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1608, 2703"
+      },
+      {
+        "work": "集韻",
+        "citation": "去聲三十二霰, 乃見切 and 形甸切, p. 568",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=59903"
+      },
+      {
+        "work": "詩經",
+        "citation": "小雅 角弓; 毛傳"
+      }
+    ]
   }
 }

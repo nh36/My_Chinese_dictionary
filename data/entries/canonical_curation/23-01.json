@@ -343,7 +343,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ken",
+          "english": "the shoulder below the neck; also bear a responsibility",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 580, 古賢切",
+              "url": "https://ytenx.org/kyonh/sieux/580/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "𧱚",
@@ -462,7 +476,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "肩"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ken",
+          "english": "a large or three-year-old pig, as for preceding 豜",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 580, 古賢切",
+              "url": "https://ytenx.org/kyonh/sieux/580/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "猏",
@@ -537,7 +565,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "肩"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ken",
+          "english": "a large or three-year-old pig, in the popular spelling",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 580, 古賢切",
+              "url": "https://ytenx.org/kyonh/sieux/580/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "顅",
@@ -667,7 +709,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "肩"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khaen",
+          "english": "have sparse hair on the head",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 558, 苦閑切",
+              "url": "https://ytenx.org/kyonh/sieux/558/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1053,5 +1109,23 @@
     "base_root": "ken",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The pig spellings share 古賢 with the shoulder but take their definition from 豜, not 肩. The two other inherited 肩 forms are comparative, as is the fourth-division 顅; the exact 頭髮 gloss belongs to 苦閑.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-01, p. 244"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 240"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 558, 580"
+      }
+    ]
   }
 }

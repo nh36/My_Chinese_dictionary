@@ -448,7 +448,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzen",
+          "english": "before or in front",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 576, 昨先切",
+              "url": "https://ytenx.org/kyonh/sieux/576/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "揃",
@@ -642,7 +656,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "前"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsienX",
+          "english": "cut or prune",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1630, 即淺切",
+              "url": "https://ytenx.org/kyonh/sieux/1630/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "湔",
@@ -656,7 +684,10 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "tsien"
+          "tsien",
+          "dzen",
+          "tsen",
+          "tsienH"
         ],
         "mand2mc_nwh_forms": [
           "tsien"
@@ -786,7 +817,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}tsen}},",
-      "render_latex": "湔\t%jian1\n{\\large{\\textsuperscript{aq·}tsen}},\n\\textit{tsien};\t%0245f",
+      "render_latex": "湔\t%jian1\n{\\large{\\textsuperscript{aq·}tsen}},\n\\textit{tsien};\t%0245f\n\\textit{dzen};\n\\textit{tsen};\n\\textit{tsienH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -797,7 +828,57 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "前"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzen",
+          "english": "a medicinal plant, in 湔葫",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 576, 昨先切",
+              "url": "https://ytenx.org/kyonh/sieux/576/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsen",
+          "english": "a river in Shu",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 578, 則前切",
+              "url": "https://ytenx.org/kyonh/sieux/578/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsien",
+          "english": "wash; also the name of a river in Shu",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 601, 子仙切",
+              "url": "https://ytenx.org/kyonh/sieux/601/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsienH",
+          "english": "the name of a river in Shu",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2727, 子賤切",
+              "url": "https://ytenx.org/kyonh/sieux/2727/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "煎",
@@ -811,7 +892,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "tsien"
+          "tsien",
+          "tsienH"
         ],
         "mand2mc_nwh_forms": [
           "tsien"
@@ -963,7 +1045,7 @@
         "semantic_component": "火"
       },
       "transliteration_latex": "{\\large{tsen\\textsuperscript{˸ign}}},",
-      "render_latex": "煎\t%jian1\n{\\large{tsen\\textsuperscript{˸ign}}},\n\\textit{tsien};\t%0245g",
+      "render_latex": "煎\t%jian1\n{\\large{tsen\\textsuperscript{˸ign}}},\n\\textit{tsien};\t%0245g\n\\textit{tsienH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "火",
         "phonetic_component": "前",
@@ -1001,7 +1083,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "前"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsien",
+          "english": "cook thoroughly or boil",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 601, 子仙切",
+              "url": "https://ytenx.org/kyonh/sieux/601/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsienH",
+          "english": "in 甲煎, a prepared aromatic",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2727, 子賤切",
+              "url": "https://ytenx.org/kyonh/sieux/2727/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "箭",
@@ -1207,7 +1315,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "前"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsienH",
+          "english": "bamboo suitable for making arrows",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2727, 子賤切",
+              "url": "https://ytenx.org/kyonh/sieux/2727/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "翦",
@@ -1340,7 +1462,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "前"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsienX",
+          "english": "cut, trim, or kill",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1630, 即淺切",
+              "url": "https://ytenx.org/kyonh/sieux/1630/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "剪",
@@ -1482,7 +1618,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "前"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsienX",
+          "english": "cut or trim, popular spelling of 翦",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1630, 即淺切",
+              "url": "https://ytenx.org/kyonh/sieux/1630/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鬋",
@@ -1497,7 +1647,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "tsien",
-          "tsienH"
+          "tsienH",
+          "tsienX"
         ],
         "mand2mc_nwh_forms": [
           "tsien",
@@ -1625,7 +1776,7 @@
         "semantic_component": "髟"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{crin˸}tsen}},",
-      "render_latex": "鬋\t%jian3\n{\\large{\\textsuperscript{crin˸}tsen}},\n\\textit{tsien};\t%0245k\n\\textit{tsienH};",
+      "render_latex": "鬋\t%jian3\n{\\large{\\textsuperscript{crin˸}tsen}},\n\\textit{tsien};\t%0245k\n\\textit{tsienH};\n\\textit{tsienX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1636,7 +1787,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "前"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsien",
+          "english": "a woman's drooping side hair",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 601, 子仙切",
+              "url": "https://ytenx.org/kyonh/sieux/601/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsienX",
+          "english": "hair hangs down",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1630, 即淺切",
+              "url": "https://ytenx.org/kyonh/sieux/1630/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsienH",
+          "english": "a woman's drooping side hair",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2727, 子賤切",
+              "url": "https://ytenx.org/kyonh/sieux/2727/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2464,5 +2653,23 @@
     "base_root": "tsen",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The four exact 湔 cuts distinguish wash, plant name, and hydronymic uses. The three 鬋 definitions resemble each other but each has an exact cut. The two exact 煎 cuts distinguish cooking from the name of an aromatic; the rhyme book separately identifies 歬 as an old form of 前.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-20, p. 248"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 245"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1630, 2727, 576, 578, 601"
+      }
+    ]
   }
 }

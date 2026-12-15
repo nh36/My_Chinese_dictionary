@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 1,117 bounded series
-reviews complete and 188 remaining. Of the 1,305 identifiers, 1,286 are
-in the canonical document plan and 19 remain outside it.
+It covers 1,305 historical series identifiers, with 1,142 bounded series
+reviews complete and 163 remaining. Of the 1,305 identifiers, 1,287 are
+in the canonical document plan and 18 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-17 have none. The three originally flagged as cross-reference-only have
+16 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3954,11 +3954,22 @@ voiceless comparison from the exact cuts already at 20-10. Preserve
 the textual uncertainty under 毳 and distinguish the three exact
 竁 cuts and the two cuts of brittle 膬.
 
-**Next review batches.** Chapter 23 has 25 open numbered positions
-(Schuessler pp. 244–250), excluding seven earlier completions.
-The inactive 23-30 prints the independent roof graph 宀; check the
-received cut without recounting the neighbouring 綿 and 面 tables.
-Clearing the frozen no-reading queue is not campaign completion.
+**Chapter 23 complete.** Twenty-five newly reviewed positions, excluding
+seven earlier completions. Restore the independent 宀 at 23-30 with the
+exact 武延 head, not a second placement of the 綿 or 面 groups. Follow
+𥀹 for the 古典 callus gloss of 趼; keep the two other cuts distinct.
+The rising 晛 cut refers to the departing sunlight entry, and 形甸 is
+a separate later witness, not a second exact Guangyun departing head.
+Distinguish both exact rising 諞 cuts from the inherited departing
+comparison. Retain the unresolved questions about the graphic branches of
+瞏 and 奐 and the comparative medial analysis of 肙.
+
+**Next review batches.** Chapter 24 has 21 open numbered positions
+(Schuessler pp. 251–263). The independently printed 看 and 囝 at
+24-04 and 24-06 are inactive; keep the regional child word distinct
+from the later homographic moon spelling. Continue through the remaining
+open numbered positions without promoting the deferred expansion queue
+into the current inventory.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

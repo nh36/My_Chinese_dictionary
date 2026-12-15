@@ -364,7 +364,33 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwen",
+          "english": "hang or suspend",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 595, 胡涓切",
+              "url": "https://ytenx.org/kyonh/sieux/595/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫwenH",
+          "english": "a county or district; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2697, 黃練切",
+              "url": "https://ytenx.org/kyonh/sieux/2697/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "懸",
@@ -532,7 +558,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "縣"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwen",
+          "english": "hang or suspend, popular spelling of 縣",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 595, 胡涓切",
+              "url": "https://ytenx.org/kyonh/sieux/595/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -852,5 +892,31 @@
     "base_root": "kuen",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The rhyme book explicitly distinguishes exact level 縣 for hanging from departing 縣 as a district. It identifies 懸 as the commonly used spelling of the first, not an additional departing head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-09, p. 246"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 248"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2697, 595"
+      },
+      {
+        "work": "說文解字",
+        "citation": "系部 縣"
+      },
+      {
+        "work": "釋名",
+        "citation": "釋州國"
+      }
+    ]
   }
 }

@@ -55,7 +55,10 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "penX"
+          "penX",
+          "phyien",
+          "benX",
+          "byienX"
         ],
         "mand2mc_nwh_forms": [
           "penX"
@@ -653,7 +656,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{pen}},",
-      "render_latex": "扁\t%bian3 / biǎn\n{\\large{pen}},\n\\textit{penX};\t%0246a",
+      "render_latex": "扁\t%bian3 / biǎn\n{\\large{pen}},\n\\textit{penX};\t%0246a\n\\textit{phyien};\n\\textit{benX};\n\\textit{byienX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -761,7 +764,57 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "penX",
+          "english": "write an inscription over doors",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1612, 方典切",
+              "url": "https://ytenx.org/kyonh/sieux/1612/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "phyien",
+          "english": "a small boat",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 614, 芳連切",
+              "url": "https://ytenx.org/kyonh/sieux/614/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "benX",
+          "english": "the surname of the physician Bian Que",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1615, 薄泫切",
+              "url": "https://ytenx.org/kyonh/sieux/1615/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "byienX",
+          "english": "a cross-reference to the 辮 and 篇 readings",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1656, 符善切",
+              "url": "https://ytenx.org/kyonh/sieux/1656/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "徧",
@@ -882,7 +935,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "扁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "penH",
+          "english": "go all around or encompass",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2756, 方見切",
+              "url": "https://ytenx.org/kyonh/sieux/2756/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "遍",
@@ -1024,7 +1091,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "扁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "penH",
+          "english": "go all around; a popular spelling of 徧",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2756, 方見切",
+              "url": "https://ytenx.org/kyonh/sieux/2756/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "楄",
@@ -1038,7 +1119,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ben"
+          "ben",
+          "byien"
         ],
         "mand2mc_nwh_forms": [
           "ben"
@@ -1144,7 +1226,7 @@
         "semantic_component": "木"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{arb·}pen}},",
-      "render_latex": "楄\t%pian2\n{\\large{\\textsuperscript{arb·}pen}},\n\\textit{ben};\t%0246d",
+      "render_latex": "楄\t%pian2\n{\\large{\\textsuperscript{arb·}pen}},\n\\textit{ben};\t%0246d\n\\textit{byien};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1155,7 +1237,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "扁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ben",
+          "english": "a tree; also a coffin support",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 590, 部田切",
+              "url": "https://ytenx.org/kyonh/sieux/590/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "byien",
+          "english": "a tree",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 615, 房連切",
+              "url": "https://ytenx.org/kyonh/sieux/615/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "編",
@@ -1171,7 +1279,8 @@
         "display_forms": [
           "benX",
           "pen",
-          "pyien"
+          "pyien",
+          "penX"
         ],
         "mand2mc_nwh_forms": [
           "benX",
@@ -1377,7 +1486,7 @@
         "semantic_component": "糸"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ser·}pen}},",
-      "render_latex": "編\t%bian4 / bian1 / biān\n{\\large{\\textsuperscript{ser·}pen}},\n\\textit{benX};\t%0246e\n\\textit{pen};\n\\textit{pyien};",
+      "render_latex": "編\t%bian4 / bian1 / biān\n{\\large{\\textsuperscript{ser·}pen}},\n\\textit{benX};\t%0246e\n\\textit{pen};\n\\textit{pyien};\n\\textit{penX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "糸",
         "phonetic_component": "扁",
@@ -1415,7 +1524,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "扁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "pen",
+          "english": "put in order or arrange",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 594, 布玄切",
+              "url": "https://ytenx.org/kyonh/sieux/594/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "pyien",
+          "english": "put in order or arrange",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 627, 卑連切",
+              "url": "https://ytenx.org/kyonh/sieux/627/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "penX",
+          "english": "weave; also sequence",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1612, 方典切",
+              "url": "https://ytenx.org/kyonh/sieux/1612/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "惼",
@@ -1429,7 +1576,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "pyienX"
+          "pyienX",
+          "penX"
         ],
         "mand2mc_nwh_forms": [
           "pyienX"
@@ -1523,7 +1671,7 @@
         "semantic_component": "心"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{cor·}pen}},",
-      "render_latex": "惼\t%bian3\n{\\large{\\textsuperscript{cor·}pen}},\n\\textit{pyienX};\t%0246f",
+      "render_latex": "惼\t%bian3\n{\\large{\\textsuperscript{cor·}pen}},\n\\textit{pyienX};\t%0246f\n\\textit{penX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1534,7 +1682,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "扁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "penX",
+          "english": "narrow-tempered",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1612, 方典切",
+              "url": "https://ytenx.org/kyonh/sieux/1612/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "褊",
@@ -1653,7 +1815,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "扁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "pyienX",
+          "english": "tight, of a garment",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1638, 方緬切",
+              "url": "https://ytenx.org/kyonh/sieux/1638/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "偏",
@@ -1667,7 +1843,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "phyien"
+          "phyien",
+          "phyienH"
         ],
         "mand2mc_nwh_forms": [
           "phyien"
@@ -1833,7 +2010,7 @@
         "semantic_component": "人"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{hom·}pen}},",
-      "render_latex": "偏\t%pian1 / piān\n{\\large{\\textsuperscript{hom·}pen}},\n\\textit{phyien};\t%0246h",
+      "render_latex": "偏\t%pian1 / piān\n{\\large{\\textsuperscript{hom·}pen}},\n\\textit{phyien};\t%0246h\n\\textit{phyienH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "人",
         "phonetic_component": "扁",
@@ -1871,7 +2048,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "扁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "phyien",
+          "english": "slanted, biased, or out of line",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 614, 芳連切",
+              "url": "https://ytenx.org/kyonh/sieux/614/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "phyienH",
+          "english": "as in the cross-reference to 篇",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2746, 匹戰切",
+              "url": "https://ytenx.org/kyonh/sieux/2746/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "猵",
@@ -1886,7 +2089,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "pen",
-          "phyienH"
+          "phyienH",
+          "byinX"
         ],
         "mand2mc_nwh_forms": [
           "pen",
@@ -1990,7 +2194,7 @@
         "semantic_component": "犭"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{can·}pen}},",
-      "render_latex": "猵\t%bian1\n{\\large{\\textsuperscript{can·}pen}},\n\\textit{pen};\t%0246i\n\\textit{phyienH};",
+      "render_latex": "猵\t%bian1\n{\\large{\\textsuperscript{can·}pen}},\n\\textit{pen};\t%0246i\n\\textit{phyienH};\n\\textit{byinX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -2001,7 +2205,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "扁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "pen",
+          "english": "a kind of otter",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 594, 布玄切",
+              "url": "https://ytenx.org/kyonh/sieux/594/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "byinX",
+          "english": "a kind of otter",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1476, 毗忍切",
+              "url": "https://ytenx.org/kyonh/sieux/1476/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "篇",
@@ -2205,7 +2435,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "扁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "phyien",
+          "english": "a chapter or section of writing",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 614, 芳連切",
+              "url": "https://ytenx.org/kyonh/sieux/614/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "翩",
@@ -2338,7 +2582,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "扁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "phyien",
+          "english": "fly or flutter",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 614, 芳連切",
+              "url": "https://ytenx.org/kyonh/sieux/614/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "萹",
@@ -2576,7 +2834,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "扁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "pen",
+          "english": "knotgrass",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 594, 布玄切",
+              "url": "https://ytenx.org/kyonh/sieux/594/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "penX",
+          "english": "knotgrass",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1612, 方典切",
+              "url": "https://ytenx.org/kyonh/sieux/1612/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "phyien",
+          "english": "edible knotgrass",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 614, 芳連切",
+              "url": "https://ytenx.org/kyonh/sieux/614/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "諞",
@@ -2591,7 +2887,9 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "byienH",
-          "byienX"
+          "byienX",
+          "byien",
+          "bienX"
         ],
         "mand2mc_nwh_forms": [
           "byienH",
@@ -2789,7 +3087,7 @@
         "semantic_component": "言"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{dic·}pen}},",
-      "render_latex": "諞\t%bian4 / biàn\n{\\large{\\textsuperscript{dic·}pen}},\n\\textit{byienH};\t%0246m\n\\textit{byienX};",
+      "render_latex": "諞\t%bian4 / biàn\n{\\large{\\textsuperscript{dic·}pen}},\n\\textit{byienH};\t%0246m\n\\textit{byienX};\n\\textit{byien};\n\\textit{bienX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "言",
         "phonetic_component": "扁",
@@ -2827,7 +3125,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "扁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "byien",
+          "english": "artful speech",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 615, 房連切",
+              "url": "https://ytenx.org/kyonh/sieux/615/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "bienX",
+          "english": "flattering or artful speech",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1636, 符蹇切",
+              "url": "https://ytenx.org/kyonh/sieux/1636/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "byienX",
+          "english": "artful speech",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1656, 符善切",
+              "url": "https://ytenx.org/kyonh/sieux/1656/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -4403,5 +4739,27 @@
     "base_root": "pen",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The four exact 扁 cuts distinguish a door inscription, a boat, a surname and a cross-reference. The three received 編 cuts do not make the inherited voiced rising transcription an independent exact head. Keep the two 楄 tree cuts, the three 萹 plant cuts, and the separate 巧言 attestations of 諞; the printed departing form is comparative.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-27, p. 249"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 246"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1476, 1612, 1615, 1636, 1638, 1656, 2746, 2756, 590, 594, 614, 615, 627"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1656, 諞"
+      }
+    ]
   }
 }

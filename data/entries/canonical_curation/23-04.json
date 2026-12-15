@@ -228,7 +228,33 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khienX",
+          "english": "send away or release",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1627, 去演切",
+              "url": "https://ytenx.org/kyonh/sieux/1627/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "khienH",
+          "english": "in 遣車, vehicles granted to a subject",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2719, 去戰切",
+              "url": "https://ytenx.org/kyonh/sieux/2719/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "繾",
@@ -242,7 +268,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "khienX"
+          "khienX",
+          "khienH"
         ],
         "mand2mc_nwh_forms": [
           "khienX"
@@ -336,7 +363,7 @@
         "semantic_component": "糹"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ser·}ken₃}},",
-      "render_latex": "繾\t%qian3\n{\\large{\\textsuperscript{ser·}ken₃}},\n\\textit{khienX};\t%0196e",
+      "render_latex": "繾\t%qian3\n{\\large{\\textsuperscript{ser·}ken₃}},\n\\textit{khienX};\t%0196e\n\\textit{khienH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -347,7 +374,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "遣"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khienX",
+          "english": "cling inseparably, in 繾綣",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1627, 去演切",
+              "url": "https://ytenx.org/kyonh/sieux/1627/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "khienH",
+          "english": "see the rising cut for 繾綣",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2719, 去戰切",
+              "url": "https://ytenx.org/kyonh/sieux/2719/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "譴",
@@ -537,7 +590,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "遣"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khienH",
+          "english": "question, rebuke, or reproach",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2719, 去戰切",
+              "url": "https://ytenx.org/kyonh/sieux/2719/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -821,5 +888,23 @@
     "base_root": "ken",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Both tones are exact for 遣 and 繾. The departing 遣 definition is specific to 遣車; the departing 繾 is a cross-reference. Neither gives the separate rebuking sense of exact 譴.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-04, p. 245"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 196"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1627, 2719"
+      }
+    ]
   }
 }

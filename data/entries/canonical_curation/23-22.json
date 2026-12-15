@@ -134,7 +134,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "鱻"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "sien",
+          "english": "fresh fish of good quality",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 598, 相然切",
+              "url": "https://ytenx.org/kyonh/sieux/598/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -232,5 +246,23 @@
       "head_graph_oc_shengfu"
     ],
     "display_root": "len"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The Shuowen gloss quoted by the rhyme book specifies fresh fish. The independent printed table compares level 鮮 (\\gsclink{23-21}); it does not give 鱻 the surname or scarce readings.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-22, p. 248"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 211"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 598"
+      }
+    ]
   }
 }

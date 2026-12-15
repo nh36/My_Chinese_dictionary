@@ -134,7 +134,61 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "尟"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "sienX",
+          "english": "scanty or rare",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1619, 息淺切",
+              "url": "https://ytenx.org/kyonh/sieux/1619/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "尠",
+      "render_latex": "尠\n\\textit{sienX};\n\\textit{siuH};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "sienX",
+          "siuH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "sienX",
+          "english": "few or rare; popular spelling in this cut",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1619, 息淺切",
+              "url": "https://ytenx.org/kyonh/sieux/1619/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "siuH",
+          "english": "be few or scarce",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2340, 思句切",
+              "url": "https://ytenx.org/kyonh/sieux/2340/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -232,5 +286,23 @@
       "head_graph_oc_shengfu"
     ],
     "display_root": "sen"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "At 息淺 the transmitted sequence heads both forms, calling 尠 a popular spelling. The separate 思句 head is exact only as 尠. Compare rising 鮮 (\\gsclink{23-21}) without importing its level or surname cuts.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "23-23, p. 248"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 210"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1619, 2340"
+      }
+    ]
   }
 }
