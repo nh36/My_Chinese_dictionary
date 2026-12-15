@@ -3125,6 +3125,15 @@ The checked 胡結 addition leaves the archived 覈 reading in place.
 exact, 415 partial, 31 different and 106 literal no-reading**
 curated comparisons. The original and parsed totals are unchanged.
 
+### Chapter 5: 或, 洫, 衋 and 抑
+
+The restored exact cuts move `05-06.json[5,7]` and
+`05-07.json[1,2]` from exact to partial. The frozen curated
+totals are **5,921 exact, 419 partial, 31 different and
+106 literal no-reading**. Equivalent display transcriptions
+of 侐 and 殈 were replaced without dropping distinct cuts.
+The original and parsed totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

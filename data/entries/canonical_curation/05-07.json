@@ -664,5 +664,133 @@
     "base_root": "mik",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "05-07-洫-hwik",
+      "status": "approved",
+      "target": {
+        "character": "洫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6863"
+        }
+      },
+      "reading": "hwik",
+      "english": "a ditch or water channel",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3716",
+        "url": "https://ytenx.org/kyonh/sieux/3716/"
+      },
+      "fanqie": "況逼切"
+    },
+    {
+      "id": "05-07-侐-hwik",
+      "status": "approved",
+      "target": {
+        "character": "侐",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6864"
+        }
+      },
+      "reading": "hwik",
+      "english": "quiet",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3716",
+        "url": "https://ytenx.org/kyonh/sieux/3716/"
+      },
+      "fanqie": "況逼切"
+    },
+    {
+      "id": "05-07-侐-hwiyH",
+      "status": "approved",
+      "target": {
+        "character": "侐",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6864"
+        }
+      },
+      "reading": "hwiyH",
+      "english": "quiet, in the Shi description of the ancestral temple",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2245",
+        "url": "https://ytenx.org/kyonh/sieux/2245/"
+      },
+      "fanqie": "火季切"
+    },
+    {
+      "id": "05-07-殈-hwek",
+      "status": "approved",
+      "target": {
+        "character": "殈",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6866"
+        }
+      },
+      "reading": "hwek",
+      "english": "a bird's egg that breaks",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3692",
+        "url": "https://ytenx.org/kyonh/sieux/3692/"
+      },
+      "fanqie": "呼狊切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "05-07-侐-hwik-add",
+      "status": "approved",
+      "target": {
+        "character": "侐",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6864"
+        }
+      },
+      "provenance": "Exact Guangyun 況逼 witness. Replace the equivalent inherited Baxter spelling xwik with Hill hwik.",
+      "replace_display_forms": {
+        "xwik": "hwik"
+      }
+    },
+    {
+      "id": "05-07-殈-hwek-add",
+      "status": "approved",
+      "target": {
+        "character": "殈",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6866"
+        }
+      },
+      "provenance": "Exact Guangyun 呼狊 witness. Replace the equivalent inherited Baxter spelling xwek with Hill hwek.",
+      "replace_display_forms": {
+        "xwek": "hwek"
+      }
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep the ditch table distinct from 淢 (\\gsclink{05-06}). Karlgren explains 洫 through a phonetic from 血 and a loan for the ditch word; Schuessler preserves the comparison without turning every derivative into a water word. Both exact 侐 cuts mean quiet. The exact 殈 reading is 呼狊; the other checked form is a comparison with the breaking graph at \\gsclink{08-07}.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "05-07, p. 108"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 930"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2245, 3692, 3716"
+      }
+    ]
   }
 }

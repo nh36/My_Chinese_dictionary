@@ -930,6 +930,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ḫeak} ‘be real or verify what is real’', entry)
         self.assertIn(r'\textit{ḫet} ‘in the expression 邀覈’', entry)
 
+    def test_xu_distinguishes_the_quiet_cuts_and_keeps_the_comparative_egg_reading(self):
+        entry = self.entry('05-07')
+        for form in ('hwiyH', 'hwik'):
+            self.assertIn(rf'\textit{{{form}}} ‘quiet', entry)
+        self.assertIn(r'\textit{hiwiek};', entry)
+        self.assertIn(r"\textit{hwek} ‘a bird's egg that breaks’", entry)
+        self.assertNotIn(r'\textit{xwek}', entry)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
