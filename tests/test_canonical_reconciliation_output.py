@@ -789,6 +789,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn(r'\textit{sien}', rising)
         self.assertIn('\n僊\n', body.split(r'\item {\Large{仙}}', 1)[1])
 
+    def test_juan_keeps_the_two_dish_readings_and_the_exact_commandery_spelling(self):
+        body = self.entry('25-39').split(r'\par ', 1)[0]
+        dish = body.split(r'\item {\Large{臇}}', 1)[1].split(r'\item {\Large{儁}}', 1)[0]
+        self.assertIn(r'\textit{tsie} ‘in 臇𦞦', dish)
+        self.assertIn(r'\textit{tsiwenX} ‘a meat dish with little broth’', dish)
+        self.assertIn('\n𤎱\n', dish)
+        commandery = body.split('\n嶲\n', 1)[1].split(r'\begin{itemize}', 1)[0]
+        self.assertIn(r'\textit{siweX} ‘in 越嶲', commandery)
+        self.assertNotIn('\n鋑\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
