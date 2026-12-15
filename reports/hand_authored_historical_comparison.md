@@ -2375,3 +2375,13 @@ transcriptions as distinct heads. The exact river reading of 濕
 differs from the frozen flap and dry comparisons. 涖 adds the
 independently headed drying-up cut. 35 flags across 30 series
 remain unadjudicated.
+
+### Chapter 37: four further bounded reviews
+
+The book has 9,434 parsed occurrences across 1,220 series.
+The original comparison is unchanged. Frozen curation has 6,082
+exact, 236 partial, 25 different, and 134 no-reading keys.
+The six formerly unmatched keys now match. The exact 帀 and
+迊 heads are distinct from later 匝, and exact 集 and 雜 keep
+their separate graph branches. 29 flags across 26 series remain
+unadjudicated; none is in chapter 37.

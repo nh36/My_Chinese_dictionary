@@ -158,6 +158,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{leyH} ‘run dry or be exhausted’', water)
         self.assertLess(water.index('\n蒞\t'), water.index(r'\end{itemize}'))
 
+    def test_chapter_37_keeps_gathering_and_mixing_graph_branches(self):
+        body = self.entry('37-20').split(r'\par ', 1)[0]
+        self.assertRegex(body, r'\n鏶\n[^\n]+\n\\textit\{dzip\} [^\n]+\n\\textit\{tshiep\}')
+        gather, mix = body.split(r'\item {\Large{雜}}', 1)
+        self.assertRegex(gather, r'\n磼\n[^\n]+\n\\textit\{dzəp\}')
+        self.assertRegex(mix, r'\n䕹\n[^\n]+\n\\textit\{dzəp\} [^\n]+\n\\textit\{dzep\}')
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
