@@ -1882,3 +1882,12 @@ are 5,947 exact, 201 partial, 16 different, and 313 without
 parsed same-series readings. 瀗 matches; 憲 expands.
 Two local surfaces differ in readings and one in display only.
 Prior dispositions leave 231 unadjudicated no-reading flags.
+
+### 24-20 丹: distinguish the cinnabar, banner, and sandalwood spellings
+
+The book has 8,831 parsed occurrences across 1,059 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,949 exact, 201 partial, 16 different, and 311 without
+parsed same-series readings. 丹 and 旃 both match. All six
+local differences are display-only.
+Prior dispositions leave 229 unadjudicated no-reading flags.

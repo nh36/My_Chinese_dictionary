@@ -1585,6 +1585,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(rf'\textit{{{reading}}} ‘show the motion', running)
         self.assertNotIn('\n獻\n', body)
 
+    def test_dan_places_only_the_whole_banner_derivative_under_zhan(self):
+        body = self.entry('24-20')
+        main, branch = body.split(r'\begin{itemize}', 1)
+        banner = branch.split(r'\end{itemize}', 1)[0]
+        self.assertIn('\n栴\n', main)
+        self.assertIn(r'\textit{cien} ‘forehead', main)
+        self.assertIn(r'\item {\Large{旃}}', banner)
+        self.assertIn('\n㮵\n', banner)
+        self.assertNotIn('\n旜\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
