@@ -2693,3 +2693,12 @@ The original comparison now has 459 identical displays,
 The new reading-set difference is the 集韻 departing cut of 癙.
 The animal and the millet retain their inherited readings.
 Frozen counts and no-reading dispositions are unchanged.
+
+### Chapter 1: 𧆨/盧, 魯 and 鹵
+
+The book has 9,638 parsed occurrences across 1,246 series.
+The original comparison now has 456 identical displays,
+342 display-only differences and 114 reading-set differences.
+魯, 櫓 and 鹵 retain their inherited reading sets; stable
+source anchors distinguish the 18 K. 69 presentations.
+Frozen counts and no-reading dispositions are unchanged.

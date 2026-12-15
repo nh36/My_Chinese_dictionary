@@ -333,6 +333,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(rf'\textit{{{form}}} ‘an illness', illness)
         self.assertIn(r'\textit{śiəX} ‘glutinous millet', self.entry('01-50'))
 
+    def test_lu_series_keep_the_vessel_lookout_and_procession_distinct(self):
+        vessel = self.entry('01-51')
+        self.assertEqual(vessel.count(r'\textit{lu} ‘a food vessel, a spelling of 𧇄’'), 2)
+        self.assertIn('the immediately preceding 𧇄', vessel)
+        self.assertIn(r'\textit{luX} ‘an uncovered defensive lookout; a large shield’',
+                      self.entry('01-52'))
+        self.assertIn(r'\textit{luX} ‘in 鹵簿, a ceremonial procession’', self.entry('01-53'))
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

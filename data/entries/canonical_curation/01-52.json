@@ -1,0 +1,91 @@
+{
+  "id": "01-52",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-52",
+    "rhyme_section": 1,
+    "series_number": 52,
+    "k_tokens": [
+      "70"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 82
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-52-魯-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-52:1",
+      "character": "魯",
+      "before": "\\textit{luX};\t%luX\t0070a",
+      "after": "\\textit{luX} ‘dull or slow; the state of Lu; also a surname’;\t%luX\t0070a",
+      "readings": [
+        {
+          "reading": "luX",
+          "fanqie": "郎古切",
+          "english_gloss": "dull or slow; the state of Lu; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1377",
+            "url": "https://ytenx.org/kyonh/sieux/1377/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-52-櫓-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-52:1",
+      "character": "櫓",
+      "before": "\\textit{luX};\t%luX\t0070e",
+      "after": "\\textit{luX} ‘an uncovered defensive lookout; a large shield’;\t%luX\t0070e",
+      "readings": [
+        {
+          "reading": "luX",
+          "fanqie": "郎古切",
+          "english_gloss": "an uncovered defensive lookout; a large shield",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1377",
+            "url": "https://ytenx.org/kyonh/sieux/1377/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 郎古 keeps the word ‘dull’ and Lu state name under 魯, and the defensive lookout and large shield under 櫓. The Shuowen takes 魯 as phonetic in the shield graph and cites a spelling with 鹵. The Jiyun likewise groups the shield spellings at 籠五. Karlgren does not assign the same meaning to every early 魯 graph. Baxter–Sagart distinguish the reconstruction of the state name from the ordinary word even though the transmitted reading is the same. Compare 鹵 (\\gsclink{01-53}) in the shield spelling, not as another name for Lu.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-52, p. 57"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 70"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1377"
+      },
+      {
+        "work": "說文解字",
+        "citation": "木部 櫓"
+      },
+      {
+        "work": "集韻",
+        "citation": "姥, 籠五"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0070a, 0070e"
+      }
+    ]
+  }
+}

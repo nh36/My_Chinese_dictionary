@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 394 bounded series
+It covers 1,305 historical series identifiers, with 397 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3028,8 +3028,14 @@ and the glutinous grain, without merging K. 92 and K. 93.
 癙 refers to illness or worry and has a separate departing
 集韻 reading. The early onset comparison remains open.
 
+**𧆨/盧, 魯 and 鹵 reviewed.** At 落胡, 𧆨 refers to the
+preceding food-vessel graph 𧇄. All 18 K. 69 presentations
+have reading-specific glosses. 魯 distinguishes dullness from
+the state name, and 櫓 the lookout from the shield. K. 71
+distinguishes exact 鹵簿 from the separate salt-ground evidence.
+
 **Next review batches.** Continue in Schuessler order
-with 01-51 𧆨/盧, 01-52 魯 and 01-53 鹵, then the
+with 01-54 呂 and 01-55 旅, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
