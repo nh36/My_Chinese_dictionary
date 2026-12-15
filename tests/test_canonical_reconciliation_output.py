@@ -214,6 +214,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kae} ‘a textile of the southern commandery', cloth)
         self.assertIn(r'\textit{kaeH} ‘a textile used as 賨 cloth’', cloth)
 
+    def test_ju_separates_the_tree_cut_and_two_image_readings(self):
+        body = self.entry('01-19').split(r'\par ', 1)[0]
+        tree = body.split('\n柜', 1)[1].split('\n蚷', 1)[0]
+        self.assertIn(r'\textit{kiəX} ‘a tree, in 柜柳’', tree)
+        self.assertNotIn(r'\textit{kiuX}', tree)
+        image = body.split(r'{U+29C24.png}', 1)[1].split(r'\item', 1)[0]
+        self.assertIn(r'\textit{giuX} ‘black millet for making sacrificial wine’', image)
+        self.assertIn(r'\textit{giəX} ‘black millet for brewing’', image)
+
     def test_tiger_group_keeps_glosses_across_the_four_source_blocks(self):
         body = self.entry('01-18').split(r'\par ', 1)[0]
         self.assertIn(r'\textit{hu} ‘the markings of a tiger’', body)

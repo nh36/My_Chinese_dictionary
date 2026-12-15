@@ -2516,3 +2516,13 @@ displays, 187 display-only differences and 70 reading-set
 differences. The 27 newly differing inherited occurrences
 gain glosses with unchanged reading sets across all four
 source blocks. Frozen curation is unchanged.
+
+### 01-19 巨
+
+The book has 9,595 parsed occurrences across 1,246 series.
+The original comparison now has 640 identical displays, 199
+display-only differences and 73 reading-set differences.
+The three changes are exact unrounded `kiəX` for 柜,
+independently sourced 集韻 `giu` and `giuX` for 蚷, and
+the addition of the 說文 cut `giəX` to the inherited
+rounded `giuX` for the 𩰤 image. Frozen curation is unchanged.

@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 363 bounded series
+It covers 1,305 historical series identifiers, with 364 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2916,12 +2916,19 @@ separately from direct 乎 derivatives.
 their original hierarchy and both glyph images. The
 reading decisions now attach to their exact source blocks,
 including the three additional blocks. Distinguish the
-vessel readings, both exact 虛 cuts, the rise and fall
-of 處, and the upright 虡. The inherited departing
+vessel readings, both exact 虛 cuts, the rising and
+departing uses of 處, and the upright 虡. The inherited departing
 reading of 歔 remains explicitly unverified.
 
+**巨 reviewed.** Keep the square distinct from the
+greatness word. Correct 柜 to 居許, distinguish the
+exact insect heads from the inherited 蚷, and keep the
+reading evidence attached to the 𩰤 image. Separate
+洰 water abundance from 渠 ‘canal’. The older relationship
+of the rounded and unrounded readings remains open.
+
 **Next review batches.** Continue in Schuessler order
-with 01-19 巨, 01-20 䀠, 01-21 瓜 and 01-22 寡/夸, then the
+with 01-20 䀠, 01-21 瓜, 01-22 寡/夸 and 01-23 于, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
