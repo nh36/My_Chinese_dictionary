@@ -1,0 +1,105 @@
+{
+  "id": "01-49",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-49",
+    "rhyme_section": 1,
+    "series_number": 49,
+    "k_tokens": [
+      "92"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 81
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-49-鼠-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-49:1",
+      "character": "鼠",
+      "before": "\\textit{śiəX};\t%syoX\t0092a",
+      "after": "\\textit{śiəX} ‘a rat or mouse’;\t%syoX\t0092a",
+      "readings": [
+        {
+          "reading": "śiəX",
+          "fanqie": "舒呂切",
+          "english_gloss": "a rat or mouse",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1330",
+            "url": "https://ytenx.org/kyonh/sieux/1330/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-49-癙-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-49:1",
+      "character": "癙",
+      "before": "\\textit{śiəX};\t%syoX\t0092b",
+      "after": "\\textit{śiəX} ‘an illness, especially suffering from worry’;\t%syoX\t0092b\n\\textit{śiəH} ‘an illness, especially suffering from worry’;",
+      "readings": [
+        {
+          "reading": "śiəX",
+          "fanqie": "舒呂切",
+          "english_gloss": "an illness, especially suffering from worry",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1330",
+            "url": "https://ytenx.org/kyonh/sieux/1330/"
+          }
+        },
+        {
+          "reading": "śiəH",
+          "fanqie": "商署切",
+          "english_gloss": "an illness, especially suffering from worry",
+          "source": {
+            "work": "集韻",
+            "location": "御, p. 492",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=64345&la=1"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The Guangyun lists 鼠 for the animal and 癙 for an illness at the same cut, 舒呂. The received Shuowen calls 鼠 pictographic and defines it as a general name for burrowing creatures; it does not list 癙. In the Odes compare 正月 癙憂 with 雨無正 鼠思. The Jiyun expressly recognizes 鼠 as a spelling of 癙 for suffering from worry and also records a departing cut of 癙. Do not assign those senses to the animal as such. Schuessler compares nasal-initial forms, whereas Baxter–Sagart reconstruct a voiceless lateral for both words. Keep the received 疒 and 鼠 analysis of 癙 separate from the unresolved earlier onset. The same small rhyme also contains the independent millet graph (\\gsclink{01-50}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-49, p. 56"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 92"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1330"
+      },
+      {
+        "work": "說文解字",
+        "citation": "鼠部 鼠"
+      },
+      {
+        "work": "詩經",
+        "citation": "小雅 正月、雨無正"
+      },
+      {
+        "work": "集韻",
+        "citation": "語, 賞呂, p. 330; 御, 商署, p. 492"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0092a, 0092b"
+      }
+    ]
+  }
+}

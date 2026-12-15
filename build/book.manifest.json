@@ -1586,8 +1586,8 @@
     {
       "gsc_id": "01-49",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-49}\n\\paragraph{\\textoversetlarge{01-49}{\\huge{鼠}}}\n%鼠\t%shu3\n\\textit{śiəX};\t%syoX\t0092a\n癙\t%shu3\n\\textit{śiəX};\t%syoX\t0092b",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-49}\n\\paragraph{\\textoversetlarge{01-49}{\\huge{鼠}}}\n%鼠\t%shu3\n\\textit{śiəX} ‘a rat or mouse’;\t%syoX\t0092a\n癙\t%shu3\n\\textit{śiəX} ‘an illness, especially suffering from worry’;\t%syoX\t0092b\n\\textit{śiəH} ‘an illness, especially suffering from worry’;\n\n% Proposed additions from imported sources for 01-49\n\\par The Guangyun lists 鼠 for the animal and 癙 for an illness at the same cut, 舒呂. The received Shuowen calls 鼠 pictographic and defines it as a general name for burrowing creatures; it does not list 癙. In the Odes compare 正月 癙憂 with 雨無正 鼠思. The Jiyun expressly recognizes 鼠 as a spelling of 癙 for suffering from worry and also records a departing cut of 癙. Do not assign those senses to the animal as such. Schuessler compares nasal-initial forms, whereas Baxter–Sagart reconstruct a voiceless lateral for both words. Keep the received 疒 and 鼠 analysis of 癙 separate from the unresolved earlier onset. The same small rhyme also contains the independent millet graph (\\gsclink{01-50}).",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-49:1",
@@ -1601,15 +1601,19 @@
               "鼠"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-49-鼠-attested-readings",
+            "01-49-癙-attested-readings"
+          ]
         }
       ]
     },
     {
       "gsc_id": "01-50",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-50}\n\\paragraph{\\textoversetlarge{01-50}{\\huge{黍}}}\n%黍\t%shu3\n\\textit{śiəX};\t%syoX\t0093a",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-50}\n\\paragraph{\\textoversetlarge{01-50}{\\huge{黍}}}\n%黍\t%shu3\n\\textit{śiəX} ‘glutinous millet, used in brewing wine’;\t%syoX\t0093a\n\n% Proposed additions from imported sources for 01-50\n\\par Exact 舒呂 defines 黍 as a glutinous grain suitable for making wine, drawing on the received Shuowen. The Jiyun lists the graph at rising 賞呂. Karlgren treats the early graph as a drawing and separates the ordinary millet word from a loan for a wine vessel. The received analysis through the 禾 and 水 elements is not evidence for a phonetic shared with 鼠. Schuessler gives the two graphs similar early forms; Baxter–Sagart distinguish their reconstructed onsets. Preserve the separate K. 93 and K. 92 series (\\gsclink{01-49}); the common Song cut does not determine their earlier onset history.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-50:1",
@@ -1623,7 +1627,10 @@
               "黍"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-50-黍-attested-readings"
+          ]
         }
       ]
     },

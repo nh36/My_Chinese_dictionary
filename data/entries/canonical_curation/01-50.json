@@ -1,0 +1,71 @@
+{
+  "id": "01-50",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-50",
+    "rhyme_section": 1,
+    "series_number": 50,
+    "k_tokens": [
+      "93"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 81
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-50-黍-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-50:1",
+      "character": "黍",
+      "before": "\\textit{śiəX};\t%syoX\t0093a",
+      "after": "\\textit{śiəX} ‘glutinous millet, used in brewing wine’;\t%syoX\t0093a",
+      "readings": [
+        {
+          "reading": "śiəX",
+          "fanqie": "舒呂切",
+          "english_gloss": "glutinous millet, used in brewing wine",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1330",
+            "url": "https://ytenx.org/kyonh/sieux/1330/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 舒呂 defines 黍 as a glutinous grain suitable for making wine, drawing on the received Shuowen. The Jiyun lists the graph at rising 賞呂. Karlgren treats the early graph as a drawing and separates the ordinary millet word from a loan for a wine vessel. The received analysis through the 禾 and 水 elements is not evidence for a phonetic shared with 鼠. Schuessler gives the two graphs similar early forms; Baxter–Sagart distinguish their reconstructed onsets. Preserve the separate K. 93 and K. 92 series (\\gsclink{01-49}); the common Song cut does not determine their earlier onset history.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-50, p. 56"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 93"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1330"
+      },
+      {
+        "work": "說文解字",
+        "citation": "黍部 黍"
+      },
+      {
+        "work": "集韻",
+        "citation": "語, 賞呂, p. 330"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0093a"
+      }
+    ]
+  }
+}

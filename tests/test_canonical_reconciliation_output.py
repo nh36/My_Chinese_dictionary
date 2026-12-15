@@ -326,6 +326,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{śiaeX} ‘stop or rest', she)
         self.assertIn(r'\textit{śiaeX} ‘release or give up’', she)
 
+    def test_shu_separates_the_animal_illness_and_millet(self):
+        animal, illness = self.entry('01-49').split('\n癙', 1)
+        self.assertIn(r'\textit{śiəX} ‘a rat or mouse’', animal)
+        for form in ('śiəX', 'śiəH'):
+            self.assertIn(rf'\textit{{{form}}} ‘an illness', illness)
+        self.assertIn(r'\textit{śiəX} ‘glutinous millet', self.entry('01-50'))
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 392 bounded series
+It covers 1,305 historical series identifiers, with 394 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3023,8 +3023,13 @@ the departing lodging and surname reading is distinct from rising
 stopping and setting aside; the separately headed 捨 has ‘release’.
 The early root and tone relationships remain open.
 
+**鼠 and 黍 reviewed.** Exact 舒呂 gives both the animal
+and the glutinous grain, without merging K. 92 and K. 93.
+癙 refers to illness or worry and has a separate departing
+集韻 reading. The early onset comparison remains open.
+
 **Next review batches.** Continue in Schuessler order
-with 01-49 鼠 and 01-50 黍, then the
+with 01-51 𧆨/盧, 01-52 魯 and 01-53 鹵, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
