@@ -1435,6 +1435,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ḫwən} ‘oppressive or stifling heat’', water)
         self.assertNotIn('\n混\n', body)
 
+    def test_tun_keeps_the_gait_and_withdrawal_readings_on_their_own_graphs(self):
+        body = self.entry('34-22')
+        head, rest = body.split('\n𢄉\n', 1)
+        withdrawal = rest.split('\n遯\n', 1)[1]
+        self.assertIn(r'\textit{dwən} ‘a young pig’', head)
+        self.assertIn(r'\textit{dwənX} ‘walk without lifting the feet', head)
+        self.assertIn(r'\textit{dwənH} ‘walk with dragging feet', head)
+        self.assertIn(r'\textit{dwənX} ‘withdraw or flee’', withdrawal)
+        self.assertIn(r'\textit{dwənH} ‘escape, hide, or depart’', withdrawal)
+        self.assertNotIn('\n遁\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

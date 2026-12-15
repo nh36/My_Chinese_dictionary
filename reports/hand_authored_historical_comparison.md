@@ -1752,3 +1752,12 @@ are 5,925 exact, 186 partial, 14 different, and 352 without
 parsed same-series readings. 慁 matches; 圂 and 溷 expand.
 Two local surfaces differ in readings and one in display only.
 Prior dispositions leave 270 unadjudicated no-reading flags.
+
+### 34-22 豚: separate piglet, gait and withdrawal readings
+
+The book has 8,697 parsed occurrences across 1,045 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,927 exact, 187 partial, 14 different, and 349 without
+parsed same-series readings. 𢄉 and 遯 match; 豚 expands.
+Four local surfaces differ in readings and two in display only.
+Prior dispositions leave 267 unadjudicated no-reading flags.
