@@ -3369,6 +3369,15 @@ Frozen curation totals are **5,868 exact, 467 partial,
 36 different and 106 literal no-reading**. The original
 comparison is unchanged.
 
+### Chapter 7: 知 and 是
+
+Added exact forms make `07-14.json[4]`, `[6]`, `[7]`,
+`[8]`, `[9]`, `[12]` and `[15]` partial. Restored 騠
+brings the book to **9,730 parsed occurrences across
+1,254 series**. Frozen curation totals are **5,861 exact,
+474 partial, 36 different and 106 literal no-reading**.
+The original comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

@@ -1104,6 +1104,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ciek} ‘go to’', suitable)
         self.assertIn(r'\textit{tek} ‘follow’', suitable)
 
+    def test_shi_separates_the_dike_boundary_and_obstruction_readings(self):
+        bank = self.entry('07-14').split('\n堤', 1)[1].split('\n媞', 1)[0]
+        self.assertIn(r'\textit{tey} ‘a dike, as for preceding 隄’', bank)
+        self.assertIn(r'\textit{jie} ‘delimit territory', bank)
+        self.assertIn(r'\textit{teyX} ‘be impeded or held back’', bank)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
