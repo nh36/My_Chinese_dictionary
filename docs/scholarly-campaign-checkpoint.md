@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 150 bounded series
-reviews complete. Of the 1,305 identifiers, 1,052 are in the canonical
-document plan and 253 remain outside it.
-Of the inactive identifiers, 199 have a historical generated record and
+It covers 1,305 historical series identifiers, with 151 bounded series
+reviews complete. Of the 1,305 identifiers, 1,053 are in the canonical
+document plan and 252 remain outside it.
+Of the inactive identifiers, 198 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 340 same-series no-reading flags, 300 are in unclosed
+Of 337 same-series no-reading flags, 297 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 259 unclosed-series no-reading flags outside these
+That leaves 256 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 258 flags are in inactive
+the sell word 賣 `meaH`. The other 255 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2223,6 +2223,16 @@ and 𤫀 are all exact at 似宣 (`ziwen`); preserve archival
 `zwin` as comparative evidence, not an additional exact cut.
 濬 matches and 䜭 expands. The earlier rhyme relationship
 between the water and jade branches remains open.
+
+**35-09 耴 — bounded review complete.** Twenty-three graphs
+and 31 graph–reading pairs. Distinguish exact 陟葉 and 魚乙
+from cited 女涉. Retain the comparative gait reading of 輒
+apart from its exact carriage cut; the 取 spellings are not
+proof of full 聶 membership. The collated 丁兼 㤴〈㡇〉
+is a collar witness, distinct from both exact checked 㤴
+glosses. Keep the 女法 group at `ṇiaep`. 輒 and 踂 match;
+耴 expands. The old carriage and gait onsets and the relation
+of the 魚乙 word to the ear graph remain open.
 
 ## Deferred expansion beyond the reviewed series
 

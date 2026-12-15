@@ -1789,3 +1789,12 @@ parsed same-series readings. 濬 matches; 䜭 expands; 璿 changes
 from comparative `zwin` to exact 似宣 `ziwen`. Five local
 surfaces differ in readings and two in display only. Prior
 dispositions leave 258 unadjudicated no-reading flags.
+
+### 35-09 耴: separate exact ear heads, the gait word and the collar collation
+
+The book has 8,736 parsed occurrences across 1,049 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,933 exact, 192 partial, 15 different, and 337 without
+parsed same-series readings. 輒 and 踂 match; 耴 expands.
+Two local surfaces differ in readings and one in display only.
+Prior dispositions leave 255 unadjudicated no-reading flags.

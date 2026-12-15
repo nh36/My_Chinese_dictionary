@@ -1476,6 +1476,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertEqual(jade.count(r'\textit{ziwen}'), 3)
         self.assertNotIn(r'\textit{zwin}', jade)
 
+    def test_zhe_keeps_the_collar_collation_apart_from_the_checked_mental_word(self):
+        body = self.entry('35-09')
+        collar = body.split('\n㡇\n', 1)[1].split('\n㭯\n', 1)[0]
+        mind = body.split('\n㤴\n', 1)[1].split('\n㳧\n', 1)[0]
+        self.assertIn(r'\textit{tem} ‘a collar', collar)
+        self.assertIn(r'\textit{chiep} ‘in 偛㤴', mind)
+        self.assertIn(r'\textit{ṭhiep} ‘rest or cease', mind)
+        self.assertNotIn(r'\textit{tem}', mind)
+        self.assertIn(r'\textit{ṇiaep} ‘fly or rise into the air', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
