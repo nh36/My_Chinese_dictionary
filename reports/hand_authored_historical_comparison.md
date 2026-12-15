@@ -1562,3 +1562,13 @@ are 5,881 exact, 171 partial, 13 different, and 412 without
 parsed same-series readings. 散, 潸 and 霰 match exactly.
 Four local surfaces differ in readings and six in display
 only. Prior dispositions leave 330 unadjudicated no-reading flags.
+
+### 24-50 棥/樊: distinguish the fence, harness and climbing words
+
+The book has 8,524 parsed occurrences across 1,025 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,883 exact, 172 partial, 13 different, and 409 without
+parsed same-series readings. 棥 and 攀 match exactly; 樊 adds
+its textual harness reading. Three local surfaces differ in
+readings and four in display only. Prior dispositions leave
+327 unadjudicated no-reading flags.

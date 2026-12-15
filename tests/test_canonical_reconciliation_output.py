@@ -1230,6 +1230,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{senH} ‘sleet', sleet)
         self.assertIn(r'\textit{senH} ‘a dwelling’', dwelling)
 
+    def test_fan_separates_the_textual_harness_reading_from_the_fence(self):
+        body = self.entry('24-50')
+        hedge = body.split(r'\item {\Large{樊}}', 1)[1].split('\n蠜\n', 1)[0]
+        self.assertIn(r'\textit{biən} ‘a cage or fence', hedge)
+        self.assertIn(r"\textit{ban} ‘a horse's girth or harness strap", hedge)
+        self.assertIn(r'\textit{biun} ‘ugly in appearance’', body)
+        self.assertIn('薄官 head for the analogous harness word is 繁, not 樊', body)
+        self.assertNotIn('\n䋣\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
