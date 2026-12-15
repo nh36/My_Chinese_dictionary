@@ -1455,6 +1455,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{tshienX} ‘cut apart, the separate later reading', knife)
         self.assertNotIn('\n䍎\n', body)
 
+    def test_sun_marks_the_quail_loan_and_keeps_both_jun_glosses(self):
+        body = self.entry('34-31')
+        bird, measure = body.split(r'\item {\Large{準}}', 1)
+        self.assertIn(r'\textit{swinX} ‘a hunting bird', bird)
+        self.assertIn(r'\textit{jiwin} ‘quail', bird)
+        self.assertIn('rather than an exact Guangyun cut of 隼', bird)
+        self.assertIn(r'\textit{ciwinX} ‘level or make even', measure)
+        self.assertIn(r'\textit{ciwet} ‘the nose or bridge of the nose', measure)
+        self.assertNotIn('\n埻\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

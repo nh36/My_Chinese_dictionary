@@ -1770,3 +1770,12 @@ are 5,929 exact, 188 partial, 14 different, and 346 without
 parsed same-series readings. 寸 and 忖 match; 刌 expands.
 Two local surfaces differ in readings and five in display only.
 Prior dispositions leave 264 unadjudicated no-reading flags.
+
+### 34-31 隼: distinguish the birds and both exact cuts of 準
+
+The book has 8,707 parsed occurrences across 1,047 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,930 exact, 190 partial, 14 different, and 343 without
+parsed same-series readings. 𣯍 matches; 隼 and 準 expand.
+Three local surfaces differ in readings and two in display only.
+Prior dispositions leave 261 unadjudicated no-reading flags.
