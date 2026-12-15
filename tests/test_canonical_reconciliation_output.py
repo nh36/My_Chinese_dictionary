@@ -901,6 +901,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n𧍓\n', body)
         self.assertNotIn('\n𦝭\n', body)
 
+    def test_chen_keeps_both_readings_of_chen_and_keeps_zhen_departing(self):
+        body = self.entry('32-18').split(r'\par ', 1)[0]
+        old = body.split('\n敶\n', 1)[1].split('\n陣\n', 1)[0]
+        self.assertIn(r'\textit{ḍin} ‘an old spelling of 陳', old)
+        self.assertIn(r'\textit{ḍinH} ‘draw up in ranks', old)
+        array = body.split('\n陣\n', 1)[1].split('\n𨸬\n', 1)[0]
+        self.assertIn(r'\textit{ḍinH} ‘a battle formation', array)
+        self.assertNotIn(r'\textit{ḍin}', array)
+        self.assertNotIn('\n塵\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

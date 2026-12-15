@@ -1231,3 +1231,14 @@ are 5,804 exact, 139 partial, 13 different, and 521 without
 parsed same-series readings. 率, 䢦, 蟀 and 膟 match exactly.
 Seven historical surfaces differ only in display and two expand.
 The placement and head-graph dispositions leave 439 unadjudicated flags.
+
+### 32-18 陳: keep the two exact arranging and array readings
+
+The book has 8,226 parsed occurrences across 993 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,808 exact, 139 partial, 13 different, and 517 without
+parsed same-series readings. 陳, 敶, 陣 and 螴 match exactly.
+All eight local historical surfaces differ only in display.
+The addition also renumbers the 32-22 申 root, changing
+display but not readings. The placement and head-graph
+dispositions leave 435 unadjudicated flags.
