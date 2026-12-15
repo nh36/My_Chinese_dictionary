@@ -1007,6 +1007,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n薦\n', body)
         self.assertNotIn('\n瀳\n', body)
 
+    def test_ben_distinguishes_the_departing_head_from_the_cattle_graph(self):
+        body = self.entry('33-28').split(r'\par ', 1)[0]
+        head = body.split('\n𢍃\n', 1)[0]
+        cattle = body.split('\n犇\n', 1)[1].split('\n逩\n', 1)[0]
+        self.assertIn(r'\textit{pwənH} ‘rush or make for a place', head)
+        self.assertIn(r'\textit{pwən} ‘cattle taking fright', cattle)
+        self.assertNotIn(r'\textit{pwənH}', cattle)
+        self.assertIn('\n𪔵\n', body)
+        self.assertNotIn('\n饙\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

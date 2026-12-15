@@ -1346,3 +1346,14 @@ is partial because the exact tree reading joins the enclosure
 reading. One local historical surface flags the addition and
 three differ only in display. The prior dispositions leave
 401 unadjudicated no-reading flags.
+
+### 33-28 奔: distinguish the two exact cuts and the rice and drum spellings
+
+The book has 8,310 parsed occurrences across 1,004 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,835 exact, 150 partial, 13 different, and 479 without
+parsed same-series readings. 犇, 餴 and 鼖 match exactly; 奔
+is partial because the departing cut joins the level cut. Two
+local historical surfaces flag the addition and six differ only
+in display. The prior dispositions leave 397 unadjudicated
+no-reading flags.
