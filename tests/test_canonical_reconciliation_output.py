@@ -525,6 +525,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{tshiak} ‘a surname; also an old spelling of 鵲’', shoes)
         self.assertIn(r'\textit{siaeH} ‘discharge, in 吐瀉’', shoes)
 
+    def test_bai_and_mo_distinguish_reading_specific_glosses(self):
+        white = self.entry('02-38')
+        self.assertIn(r'\textit{phaek} ‘the corporeal soul, in 魂魄’', white)
+        self.assertIn(r'\textit{thak} ‘destitute or without a livelihood', white)
+        negative = self.entry('02-40')
+        self.assertIn(r'\textit{mu} ‘in 膜拜, a form of ceremonial prostration’', negative)
+        self.assertIn(r'\textit{mak} ‘a bodily membrane’', negative)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

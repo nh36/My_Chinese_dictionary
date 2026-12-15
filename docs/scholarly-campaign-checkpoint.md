@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 453 bounded series
+It covers 1,305 historical series identifiers, with 456 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3139,8 +3139,14 @@ retroflex 索 cuts and restore exact checked 愬. Cross-link
 Separate the two 舄 and 瀉 cuts and distinguish the early
 capital comparison from the received 亳 place-name gloss.
 
-**Next review batches.** Continue with 02-38–02-40
-(白, 霸 and 莫), then through the other
+**Chapter two complete: 白, 霸 and 莫 reviewed.** All 40
+identifiers in chapter two have bounded reviews. Distinguish
+corporeal 魄 from destitution, and lunar 霸 from hegemony,
+without assigning a precise lunar phase to every early witness.
+Separate the two cuts each of 膜 and 嗼 within the 莫 series.
+
+**Next review batches.** Continue with 03-01–03-05
+(亢, 岡, 畺, 强/強 and 姜), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

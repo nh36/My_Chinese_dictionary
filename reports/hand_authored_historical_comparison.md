@@ -2866,3 +2866,11 @@ Exact additions make 索, 愬, 舄 and 瀉 partial matches without
 dropping the archived readings. The frozen counts are 6,065
 exact, 277 partial, 29 different and 106 literal no-reading keys,
 all adjudicated. The original comparison is unchanged.
+
+### Chapter 2 closeout: 白, 霸 and 莫
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+Exact additions make 魄, 嗼 and 膜 partial matches without
+dropping the archived readings. The frozen counts are 6,062
+exact, 280 partial, 29 different and 106 literal no-reading keys,
+all adjudicated. The original comparison is unchanged.
