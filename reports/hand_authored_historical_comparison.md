@@ -3647,6 +3647,14 @@ and `[3]`; and `09-27.json` key `[2]` partial. The frozen counts
 are 5,777 exact, 558 partial, 36 different and 106 adjudicated
 literal no-reading keys. The parsed and original counts are unchanged.
 
+### Chapter 9: 竝, 并, 冥, 名, 命 and 鳴
+
+Added exact readings make `09-29.json` keys `[1]` and `[14]`
+and `09-30.json` key `[2]` partial. The frozen counts at the
+chapter close are 5,774 exact, 561 partial, 36 different and 106
+adjudicated literal no-reading keys. The parsed and original
+counts are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

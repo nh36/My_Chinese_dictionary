@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 739 bounded series
+It covers 1,305 historical series identifiers, with 745 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3768,7 +3768,15 @@ governing readings of 平 separate, and distinguish the received
 苹 identifications from floating 萍. The exact 娉 and 聘
 cuts are aspirated; the historical role of 甹 in 騁 remains open.
 
-**Next review batches.** Continue at 09-28. Clearing the frozen
+**Chapter 9 complete through 鳴.** The 竝 and 並 spellings
+share the standing gloss; distinguish the combine word and the
+three exact 併 cuts. In the 冥 series, retain the eye, water
+and checked covering readings separately. Keep naming,
+commanding and crying out distinct under 名, 命 and 鳴.
+The early rhyme relationships do not need to be resolved to
+close these bounded reviews.
+
+**Next review batches.** Continue at 10-01. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

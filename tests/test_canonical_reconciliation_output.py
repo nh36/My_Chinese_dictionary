@@ -1251,6 +1251,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{tshieṅX} ‘request, ask or seek an audience’', request)
         self.assertIn(r'\textit{dzieṅH} ‘invite;', request)
 
+    def test_chapter_nine_keeps_eye_and_water_glosses_with_their_cuts(self):
+        eyes, water = self.entry('09-30').split('\n瞑', 1)[1].split('\n溟', 1)
+        self.assertIn(r'\textit{meṅ} ‘close the eyes’', eyes)
+        self.assertIn(r'\textit{menH} ‘dizzy, in 瞑眩’', eyes)
+        self.assertIn(r'\textit{meṅX} ‘a great expanse of water, as for preceding 瀴’', water)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
