@@ -3316,6 +3316,16 @@ occurrences across 1,254 series**. The frozen curation
 comparison has no proposal keys for this slot, and neither
 its totals nor the original comparison change.
 
+### Chapter 7: 繼 and 支
+
+Added exact forms make `07-03.json[6]` (跂) and
+`[9]` (伎) partial without dropping the inherited forms.
+The restored graphs bring the book to **9,728 parsed
+occurrences across 1,254 series**. The frozen curation
+comparison is **5,884 exact, 452 partial, 35 different
+and 106 literal no-reading**. The original comparison
+is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
