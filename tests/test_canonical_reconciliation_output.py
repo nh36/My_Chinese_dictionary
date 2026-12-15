@@ -1846,6 +1846,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n𢘍\n', assistance)
         self.assertIn('Exact 𢘍 also means assist at 房密', commentary)
 
+    def test_fei_distinguishes_the_body_and_lunar_graphs(self):
+        body, commentary = self.entry('30-17').split(r'\par ', 1)
+        body_word, moon = body.split('\n朏\n', 1)
+        self.assertIn(r'\textit{khwət} ‘the buttocks', body_word)
+        self.assertNotIn(r'\textit{phiɨyX}', body_word)
+        self.assertIn(r'\textit{phiɨyX} ‘the first light of the moon', moon)
+        self.assertIn(r"\textit{phəyX} ‘the moon's light", moon)
+        self.assertNotIn('\n𦜇\n', body)
+        self.assertIn('𦜇 cited as a popular form', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

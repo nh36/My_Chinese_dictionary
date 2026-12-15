@@ -2097,3 +2097,14 @@ parsed same-series readings. 弼 matches; the archived 弜
 `pit` differs from exact `gie` and `giaṅX`. Three local
 surfaces differ in reading and two differ only in display.
 Prior dispositions leave 187 unadjudicated no-reading flags.
+
+### 30-17 胐/朏: distinguish the body and lunar graphs
+
+The book has 8,943 parsed occurrences across 1,081 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,984 exact, 205 partial, 20 different, and 268 without
+parsed same-series readings. Exact 胐 is `khwət`, not the
+archived labial readings. Exact 朏 has `phiɨyX` and `phəyX`;
+its archived key preserves only a Baxter-style representation
+of the former. All three local surfaces differ in reading.
+Prior dispositions leave 185 unadjudicated no-reading flags.
