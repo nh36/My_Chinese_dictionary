@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 1,019 are in the
-canonical document plan and 286 remain outside it.
-Of the inactive identifiers, 232 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 1,020 are in the
+canonical document plan and 285 remain outside it.
+Of the inactive identifiers, 231 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 439 same-series no-reading flags, 399 are in unclosed
+Of 436 same-series no-reading flags, 396 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 358 unclosed-series no-reading flags outside these
+That leaves 355 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 357 flags are in inactive
+the sell word 賣 `meaH`. The other 354 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1928,6 +1928,16 @@ head and is not promoted to a reading. 暵 and 漢 match their
 frozen sets; 熯 adds 人善. The direction of borrowing and
 the historical contrast between the drying and river initials
 remain open.
+
+**24-15 厂/鴈/雁 — bounded review complete.** Six graphs
+and seven graph–reading pairs retain both exact cliff cuts
+and all three exact 五晏 goose spellings. Keep 贗 under 鴈
+and 㷳 under 雁; the latter's exact 五旰 is not the goose
+cut. 偐 remains under 彥, 岸 under 干, and 𠪚 under 敢.
+The broader comparison with 屵, 炭 and 彥 does not make
+them part of K. 145/186. 鴈 and 雁 match their frozen sets;
+厂 adds 呼旱. The historical relation between cliff,
+riverbank and goose words remains open.
 
 ## Deferred expansion beyond the reviewed series
 

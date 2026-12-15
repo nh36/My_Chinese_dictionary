@@ -1476,3 +1476,13 @@ parsed same-series readings. 暵 and 漢 match exactly; 熯
 adds 人善. Two local surfaces flag a reading difference
 and one changes only in display. The prior dispositions leave
 357 unadjudicated no-reading flags.
+
+### 24-15 厂/鴈/雁: separate the cliff cuts from the goose spellings
+
+The book has 8,432 parsed occurrences across 1,016 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,863 exact, 165 partial, 13 different, and 436 without
+parsed same-series readings. 鴈 and 雁 match exactly; 厂
+adds rising 呼旱. Three local surfaces flag a reading
+difference and eight differ only in display. The prior
+dispositions leave 354 unadjudicated no-reading flags.

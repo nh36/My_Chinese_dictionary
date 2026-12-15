@@ -1137,6 +1137,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n灘\n', body)
         self.assertNotIn('\n𤅩\n', body)
 
+    def test_yan_distinguishes_the_cliff_goose_and_fire_cuts(self):
+        body = self.entry('24-15').split(r'\par ', 1)[0]
+        head, derivatives = body.split('\n鳫\n', 1)
+        self.assertIn(r'\textit{hanX} ‘a rocky cliff', head)
+        self.assertIn(r'\textit{hanH} ‘a rocky cliff', head)
+        goose = derivatives.split('\n㷳\n', 1)[0]
+        fire = derivatives.split('\n㷳\n', 1)[1]
+        self.assertIn(r'\item {\Large{鴈}}', goose)
+        self.assertIn(r'\item {\Large{雁}}', goose)
+        self.assertIn(r'\textit{ṅanH} ‘the color of fire’', fire)
+        self.assertNotIn(r'\textit{ṅaenH}', fire)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
