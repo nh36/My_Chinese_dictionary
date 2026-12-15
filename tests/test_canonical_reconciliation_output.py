@@ -809,6 +809,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{li} ‘draw or pull’', pull)
         self.assertIn(r'\textit{ẓi} ‘saliva or froth; also flow downstream’', pull)
 
+    def test_nai_and_er_keep_separate_received_and_inherited_readings(self):
+        nai = self.entry('04-38')
+        for reading, gloss in (
+            ('nəyX', 'a large tripod cauldron'),
+            ('nəyH', 'a large tripod cauldron'),
+            ('ñiṅH', 'uncut grass'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', nai)
+        ear = self.entry('04-40')
+        mouth = ear.split('\n咡', 1)[1].split('\n餌', 1)[0]
+        self.assertIn(r'\textit{ñi} ‘the lips or corner of the mouth’', mouth)
+        self.assertIn(r'\textit{ñiH} ‘the lips or corner of the mouth, referred to by the level cut’', mouth)
+        self.assertIn(r'\textit{ñiX};', mouth)
+        self.assertIn(r'\textit{nəyH} ‘a surname’', ear)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
