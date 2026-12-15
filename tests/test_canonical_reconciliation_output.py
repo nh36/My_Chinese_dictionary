@@ -195,6 +195,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('職追 plant head 萑', commentary)
         self.assertIn('separate reed head 𦻃', commentary)
 
+    def test_gu_keeps_the_inherited_reading_and_two_distinct_later_cuts(self):
+        body = self.entry('01-04').split(r'\par ', 1)[0]
+        self.assertRegex(body, r"\n\\textit\{kuX\} [^\n]+hexagram name[^\n]+%kuX\t0052a")
+        self.assertRegex(body, r"\n\\textit\{kuH\} [^\n]+poisoning")
+        self.assertRegex(body, r"\n\\textit\{yaeX\} [^\n]+interchangeably with 冶")
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)

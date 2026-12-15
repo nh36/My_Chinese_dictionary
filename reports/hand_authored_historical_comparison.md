@@ -2427,3 +2427,14 @@ Of the 106 literal no-reading keys, 63 are covered by closed
 reviews and 43 are resolved placements outside them. None remains
 unadjudicated. These counts do not measure closure of the wider
 series ledger.
+
+### Chapter 1: four hand-authored series
+
+The book has 9,530 parsed occurrences across 1,246 series.
+The original comparison now has 720 identical displays, 128
+display-only differences and 64 reading-set differences. Six
+inherited occurrences gain glosses only. The new reading-set
+flag is 蠱: exact `kuX` is preserved, and separately sourced
+集韻 `kuH` and `yaeX` expand the entry. The 63 earlier
+flags retain their dispositions. Frozen curation is unchanged,
+including zero unadjudicated no-reading keys.

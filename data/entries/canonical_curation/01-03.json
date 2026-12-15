@@ -1,0 +1,82 @@
+{
+  "id": "01-03",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-03",
+    "rhyme_section": 1,
+    "series_number": 3,
+    "k_tokens": [
+      "51"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 72
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-03-股-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-03:1",
+      "character": "股",
+      "before": "\\textit{kuX};\t%kuX\t0051a",
+      "after": "\\textit{kuX} ‘the thigh’;\t%kuX\t0051a",
+      "readings": [
+        {
+          "reading": "kuX",
+          "fanqie": "公戶切",
+          "english_gloss": "the thigh",
+          "source_gloss": "髀股",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1380",
+            "url": "https://ytenx.org/kyonh/sieux/1380/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-03-羖-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-03:1",
+      "character": "羖",
+      "before": "\\textit{kuX};\t%kuX\t0051b",
+      "after": "\\textit{kuX} ‘a sheep; a ram in the cited Shuowen gloss’;\t%kuX\t0051b",
+      "readings": [
+        {
+          "reading": "kuX",
+          "fanqie": "公戶切",
+          "english_gloss": "a sheep; a ram in the cited Shuowen gloss",
+          "source_gloss": "羖䍽羊；說文曰夏羊牡曰羖",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1380",
+            "url": "https://ytenx.org/kyonh/sieux/1380/"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Both exact heads take 公戶. 股 denotes the thigh, not the separately headed bone graph 骨; 羖 denotes a sheep, cited from the Shuowen as a ram. Both graphs have 殳, treated as phonetic in the Shuowen. The flesh and sheep elements distinguish the meanings. The printed comparison between the two heads does not establish a single word: compared with Schuessler's matching older forms, Baxter and Sagart reconstruct a labiovelar in both and an additional minor syllable in the sheep word. The history of that difference remains open.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-03 (K. 51), p. 47"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 51"
+      },
+      {
+        "work": "說文解字",
+        "citation": "肉部 股; 羊部 羖"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0051a–b"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "01-05",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-05",
+    "rhyme_section": 1,
+    "series_number": 5,
+    "k_tokens": [
+      "56"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 72
+  },
+  "proposed_additions": [
+    {
+      "character": "㯛",
+      "transliteration_latex": "{\\large{\\textsuperscript{arb·}ɡa}},",
+      "render_latex": "㯛\n{\\large{\\textsuperscript{arb·}ɡa}},\n\\textit{ḫu};",
+      "mc_resolution": {
+        "display_forms": [
+          "ḫu"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫu",
+          "fanqie": "戶吳切",
+          "english": "a large jujube pointed at the top",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 280",
+              "url": "https://ytenx.org/kyonh/sieux/280/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-05-壺-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-05:1",
+      "character": "壺",
+      "before": "\\textit{ḫu};\t%hu\t0056a",
+      "after": "\\textit{ḫu} ‘a wine vessel or pitch-pot; also a surname’;\t%hu\t0056a",
+      "readings": [
+        {
+          "reading": "ḫu",
+          "fanqie": "戶吳切",
+          "english_gloss": "a wine vessel or pitch-pot; also a surname",
+          "source_gloss": "酒器也；禮記投壺；亦姓",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 280",
+            "url": "https://ytenx.org/kyonh/sieux/280/"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 壺 names a wine vessel. The Guangyun cites the Liji's dimensions for the pitch-pot and records a surname. Separately headed 㯛 shares 戶吳 but names a pointed jujube; the Guangyun refers to the Erya’s 壺 spelling for that fruit. Keep the fruit under the wood-bearing graph rather than replacing the vessel gloss. The received 壺 depicts the vessel and must not be identified with the distinct palace-passage graph 壼 (\\gsclink{34-08}). The same-cut gourd graph 瓠 is not written with 壺. The evidence does not settle the older labiality of the vessel word.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-05 (K. 56), p. 47"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 56"
+      },
+      {
+        "work": "禮記",
+        "citation": "投壺"
+      },
+      {
+        "work": "爾雅",
+        "citation": "釋木, 壺棗"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0056a"
+      }
+    ]
+  }
+}

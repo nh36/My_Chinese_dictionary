@@ -1,0 +1,92 @@
+{
+  "id": "01-04",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-04",
+    "rhyme_section": 1,
+    "series_number": 4,
+    "k_tokens": [
+      "52"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 72
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-04-蠱-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-04:1",
+      "character": "蠱",
+      "before": "\\textit{kuX};\t%kuX\t0052a",
+      "after": "\\textit{kuX} ‘doubt or bewilderment; noxious vermin or poisoning; a hexagram name’;\t%kuX\t0052a\n\\textit{kuH} ‘noxious vermin or poisoning, a later pronunciation’;\n\\textit{yaeX} ‘alluring, used interchangeably with 冶’;",
+      "readings": [
+        {
+          "reading": "kuX",
+          "fanqie": "公戶切",
+          "english_gloss": "doubt or bewilderment; noxious vermin or poisoning; a hexagram name",
+          "source_gloss": "疑也；又蠱毒也；又卦名蠱事也",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1380",
+            "url": "https://ytenx.org/kyonh/sieux/1380/"
+          }
+        },
+        {
+          "reading": "kuH",
+          "fanqie": "古慕切",
+          "english_gloss": "noxious vermin or poisoning, a later pronunciation",
+          "source_gloss": "義同",
+          "source": {
+            "work": "集韻",
+            "location": "暮, p. 501",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=-40199&la=0"
+          }
+        },
+        {
+          "reading": "yaeX",
+          "fanqie": "以者切",
+          "english_gloss": "alluring, used interchangeably with 冶",
+          "source_gloss": "音義並與冶同",
+          "source": {
+            "work": "集韻",
+            "location": "馬, p. 410",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=-40199&la=0"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 公戶 gives doubt, harmful 蠱 and the hexagram name; the Shuowen describes worms inside the body and cites the Zuozhuan for insects in a vessel. The graphic analysis does not settle the historical relationship of these senses. The Jiyun's 果五 has the inherited rising value. The later 古慕 keeps the harmful sense, while 以者 concerns the usage interchangeable with 冶. These are not two additional exact Guangyun cuts. Later abbreviated spellings can overlap those of 盅, but the exact ‘empty vessel’ heads stay under \\gsclink{15-06}.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-04 (K. 52), p. 47"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 52"
+      },
+      {
+        "work": "說文解字",
+        "citation": "蟲部 蠱"
+      },
+      {
+        "work": "左傳",
+        "citation": "昭公元年"
+      },
+      {
+        "work": "教育部異體字字典",
+        "location": "蠱",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=-40199&la=0"
+      },
+      {
+        "work": "康熙字典",
+        "citation": "蟲部 蠱"
+      }
+    ]
+  }
+}

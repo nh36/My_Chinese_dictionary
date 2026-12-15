@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 347 bounded series
+It covers 1,305 historical series identifiers, with 351 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -790,12 +790,14 @@ to closed reviews or resolved placements. None is unadjudicated.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
 changes a graph–reading key or parent path.
-Of the 63 original reading-set flags, 58 retain all inherited
+Of the baseline 63 original reading-set flags, 58 retain all inherited
 readings on a single canonical occurrence. The other five
 are the evidenced 呵 and 訶 corrections, the parsing
 reassociations from 地 to 他 and 饇 to 樞, and the
 duplicate 蘇果切 transcription of 瑣. These are itemized
-in the historical comparison report.
+in the historical comparison report. The later scoped 蠱
+review adds one deliberate expansion: the original `kuX`
+is retained alongside two separately glossed 集韻 readings.
 
 **25-35 耎 — bounded review complete.** The 28 graphs
 include all 26 direct-screen expressions (42 exact Guangyun
@@ -2860,10 +2862,15 @@ as well as office. The connected-top 萑 at K. 166 is
 the frozen spelling; display exact 胡官 雈 for the bird
 and distinguish the plant witnesses. The literal flag remains.
 
+**First hand-authored chapter 1 batch complete.** Keep
+the instrument 鼓, striking verb 鼔 and exact 瞽 gloss
+distinct. Gloss both inherited 股 and 羖 readings. Preserve
+蠱’s exact 公戶 alongside two later cuts. Keep vessel 壺,
+fruit graph 㯛 and palace-passage 壼 distinct.
+
 **Next review batches.** Continue in Schuessler order
-through unreviewed hand-authored series, starting with
-01-02 鼓, 01-03 股, 01-04 蠱 and 01-05 壺. Then review
-the other unclosed active and inactive identifiers. Clearing
+with 01-06 戶, 01-07 互 and 01-09 豦, then the
+other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
