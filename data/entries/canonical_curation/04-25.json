@@ -202,6 +202,24 @@
       },
       "hierarchy_assignment": null,
       "resolved_node_root": null
+    },
+    {
+      "character": "嬯",
+      "transliteration_latex": "{\\large{\\textsuperscript{fem·}ly}},",
+      "render_latex": "嬯\n{\\large{\\textsuperscript{fem·}ly}},\n\\textit{dəy};",
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "17806"
+        }
+      ],
+      "mc_resolution": {
+        "display_forms": [
+          "dəy"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      }
     }
   ],
   "all_candidates": [
@@ -303,5 +321,64 @@
     "base_root": "ly",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "04-25-臺-dəy",
+      "status": "approved",
+      "target": {
+        "character": "臺",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6928"
+        }
+      },
+      "reading": "dəy",
+      "english": "a raised platform or terrace; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 386",
+        "url": "https://ytenx.org/kyonh/sieux/386/"
+      },
+      "fanqie": "徒哀切"
+    },
+    {
+      "id": "04-25-嬯-dəy",
+      "status": "approved",
+      "target": {
+        "character": "嬯",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "17806"
+        }
+      },
+      "reading": "dəy",
+      "english": "dull or slow-witted",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 386",
+        "url": "https://ytenx.org/kyonh/sieux/386/"
+      },
+      "fanqie": "徒哀切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received heads separate the raised platform from 嬯 dullness. Karlgren distinguishes terrace, servant and rush uses of 臺 in early texts. Schuessler places the external servant comparison after 嬯, but that comparison does not establish the received gloss of either head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "04-25, p. 97"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 939"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 386"
+      }
+    ]
   }
 }

@@ -741,6 +741,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{xiH} ‘pleasing or of beautiful appearance’', joy)
         self.assertIn(r'\textit{chiH} ‘a great sacrifice or sacrificial millet’', joy)
 
+    def test_doubt_distinguishes_received_cuts_and_tai_restores_the_printed_graph(self):
+        doubt = self.entry('04-23')
+        for reading, gloss in (
+            ('ṅik', 'stop or hold still, a textual reading'),
+            ('ṅiX', 'usurp a position or rank'),
+            ('ṅiH', 'hesitate to go forward, in 佁儗'),
+            ('ṅəyH', 'simple or foolish, in 儓儗'),
+            ('həyH', 'foolish, in 儓儗, with a reference to 礙'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', doubt)
+        tai = self.entry('04-25')
+        self.assertIn(r'\textit{dəy} ‘a raised platform or terrace; also a surname’', tai)
+        tai_woman = tai.split('\n嬯\n', 1)[1]
+        self.assertIn(r'\textit{dəy} ‘dull or slow-witted’', tai_woman)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

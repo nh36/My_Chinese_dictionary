@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 547 bounded series
+It covers 1,305 historical series identifiers, with 550 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3266,10 +3266,17 @@ and office, and the fault and wart words. Keep the
 two 脄 and 嬉 heads. The treatment and office in 醫
 are distinct from the classical potion comparison.
 
-**Next review batches.** Continue with 04-23–04-25
-(疑, 牛 and 臺), then the other
-unclosed active and inactive identifiers. Clearing
-the frozen no-reading queue is not campaign completion.
+**疑, 牛 and 臺 reviewed.** Distinguish the four 儗
+heads, the two 嶷 cuts, textual checked 疑 and the
+departing 凝 reference. Separate 牛's received bovine
+sense from the external comparisons. Restore the
+printed 嬯 with the exact 徒哀 dullness gloss distinct
+from the 臺 terrace and the servant comparison.
+
+**Next review batches.** Continue with 04-26–04-29
+(止, 之, 市 and 齒), then the other unclosed active and
+inactive identifiers. Clearing the frozen no-reading
+queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27
