@@ -1465,6 +1465,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ciwet} ‘the nose or bridge of the nose', measure)
         self.assertNotIn('\n埻\n', body)
 
+    def test_jun_separates_the_water_graphs_and_uses_the_exact_jade_cut(self):
+        body = self.entry('34-32')
+        water, jade = body.split(r'\item {\Large{璿}}', 1)
+        self.assertIn('\n濬\n', water)
+        self.assertIn('\n𣽊\n', water)
+        self.assertNotIn('\n浚\n', water)
+        self.assertIn(r'\textit{giwen} ‘deepen a channel', water)
+        self.assertIn(r'\textit{yiweyH} ‘perspicacious', water)
+        self.assertEqual(jade.count(r'\textit{ziwen}'), 3)
+        self.assertNotIn(r'\textit{zwin}', jade)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

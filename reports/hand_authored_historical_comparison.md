@@ -1779,3 +1779,13 @@ are 5,930 exact, 190 partial, 14 different, and 343 without
 parsed same-series readings. 𣯍 matches; 隼 and 準 expand.
 Three local surfaces differ in readings and two in display only.
 Prior dispositions leave 261 unadjudicated no-reading flags.
+
+### 34-32 䜭: distinguish the water graphs and the three jade spellings
+
+The book has 8,713 parsed occurrences across 1,048 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,931 exact, 191 partial, 15 different, and 340 without
+parsed same-series readings. 濬 matches; 䜭 expands; 璿 changes
+from comparative `zwin` to exact 似宣 `ziwen`. Five local
+surfaces differ in readings and two in display only. Prior
+dispositions leave 258 unadjudicated no-reading flags.
