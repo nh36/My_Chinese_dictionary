@@ -1085,6 +1085,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𩄙\n', square)
         self.assertIn('\n䨡\n', curved)
 
+    def test_shen_keeps_the_annotated_flue_heads_and_the_two_deep_derivatives(self):
+        body = self.entry('38-26').split(r'\par ', 1)[0]
+        _, flues = body.split('\n𥥿\n', 1)
+        first, second = flues.split('\n𥥦\n', 1)
+        deep = body.split(r'\item {\Large{深}}', 1)[1]
+        self.assertIn(r'\textit{ṣim} ‘a stove flue', first)
+        self.assertIn(r'\textit{dəmX} ‘a stove flue', second)
+        self.assertNotIn(r'\textit{dəmX}', first)
+        self.assertIn('\n𦸂\n', deep)
+        self.assertIn('\n𢊖\n', deep)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

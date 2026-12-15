@@ -1423,3 +1423,14 @@ parsed same-series readings. 圅, 函 and 菡 match exactly;
 local surfaces flag reading changes and two differ only in
 display. The prior dispositions leave 373 unadjudicated
 no-reading flags.
+
+### 38-26 穼: distinguish the annotated flue forms and both 深 derivatives
+
+The book has 8,397 parsed occurrences across 1,011 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,852 exact, 161 partial, 13 different, and 451 without
+parsed same-series readings. 深 and 琛 match exactly; 穼
+and 探 retain their inherited readings and add the exact
+retroflex and later departing readings, respectively. Two
+local surfaces flag additions and two differ only in display.
+The prior dispositions leave 369 unadjudicated no-reading flags.
