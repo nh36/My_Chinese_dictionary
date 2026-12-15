@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 614 bounded series
+It covers 1,305 historical series identifiers, with 620 bounded series
 reviews complete. Of the 1,305 identifiers, 1,254 are in the canonical
 document plan and 51 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3434,7 +3434,14 @@ wheat word and the distinct level arrival word. Keep
 paired 萊, 徠 and 逨. The immediate received references
 are 勑 to 徠 and 猍 to 𧳟.
 
-**Next review batches.** Continue at 05-24. Clearing the frozen
+**則 through 息 reviewed.** Distinguish the aspirated
+惻 and 測 words and cross-reference both cuts of 畟.
+Retain the inherited 卽 comparison beside the exact
+variant of 即. The received citation for 𠨮 follows
+夨, which also has 練結. Keep 塞 frontier apart from
+the checked obstruction and 熄 fire apart from 息.
+
+**Next review batches.** Continue at 05-30. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

@@ -979,6 +979,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ləy} ‘a wild cat, as for preceding 𧳟’', arrival)
         self.assertIn(r'\textit{ləyH} ‘labour, as for preceding 徠’', arrival)
 
+    def test_ze_distinguishes_head_inclination_from_the_sun(self):
+        head, sun = self.entry('05-27').split('\n𣅔', 1)
+        self.assertIn(r'\textit{tṣik} ‘incline the head’', head)
+        self.assertIn(r'\textit{let} ‘incline leftward’', head)
+        self.assertIn(r'\textit{tṣik} ‘the sun inclining', sun)
+        self.assertIn('籀文 gloss of 𠨮 follows 夨, not the sun', sun)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

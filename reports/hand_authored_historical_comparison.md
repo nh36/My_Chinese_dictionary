@@ -3184,6 +3184,15 @@ remain distinct. The spelling references for 勑 and 猍
 follow 徠 and 𧳟 respectively. No original-hand or
 frozen curated comparison changes.
 
+### Chapter 5: 則, 畟, 即, 夨, 塞 and 息
+
+Additional exact cuts for 蝍, 堲 and 夨 make
+`05-26.json[1]`, `05-26.json[2]` and `05-27.json[0]`
+partial without removing the archived readings. The
+curated totals are **5,913 exact, 426 partial, 32 different
+and 106 literal no-reading**. The original and parsed totals
+are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
