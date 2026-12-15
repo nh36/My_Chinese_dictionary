@@ -8,18 +8,18 @@
 
 ## After commit `060d8c43`
 
-- Generated at (UTC): `2026-12-15T04:11:34.627011+00:00`
-- Source commit at audit time: `bb2fb6254`
+- Generated at (UTC): `2026-12-15T04:25:14.724764+00:00`
+- Source commit at audit time: `c53bbb89a`
 - Canonical book TeX: `build/book.tex`
-- Canonical book TeX line count: `37069`
-- Canonical book TeX SHA-256: `bcbea35b6a55bc989756e15b34a53d826ee51ee21b667ba3fe74ab548c9d44ab`
+- Canonical book TeX line count: `37105`
+- Canonical book TeX SHA-256: `3dac6010d5cbc4429eef04c4de32cb4829553a0a747a811fd8c053762199e99e`
 
 | Context category | Count | Raw `ŋ` count | Subscript count |
 | --- | ---: | ---: | ---: |
-| headword root | 1040 | 0 | 518 |
+| headword root | 1041 | 0 | 519 |
 | subentry-headword root | 390 | 0 | 313 |
-| ordinary member transliteration | 7639 | 0 | 344 |
-| MC display | 11544 | 0 | 0 |
+| ordinary member transliteration | 7648 | 0 | 344 |
+| MC display | 11555 | 0 | 0 |
 | source quotation / note | 28 | 0 | 7 |
 | diagnostic/source field | 12828 | 0 | 6 |
 
@@ -116,7 +116,7 @@
 | `09-10` | 10551 | `{\large{\textsuperscript{infirm·}ʔeṅ}},` |
 | `09-10` | 10554 | `{\large{\textsuperscript{ser·}ʔeṅ}},` |
 | `09-10` | 10557 | `{\large{\textsuperscript{or·}ʔeṅ}},` |
-| — | — | … 130 more rows omitted |
+| — | — | … 140 more rows omitted |
 
 ## Remaining issues
 

@@ -2144,3 +2144,16 @@ are 5,992 exact, 205 partial, 20 different, and 260 without
 parsed same-series readings. Both frozen proposals match.
 The four local differences are display-only.
 Prior dispositions leave 177 unadjudicated no-reading flags.
+
+### 32-12 淵/婣: keep the pool spellings and the separate affinity reading
+
+The book has 8,971 parsed occurrences across 1,086 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,994 exact, 205 partial, 20 different, and 258 without
+parsed same-series readings. Both frozen proposals match.
+The four local differences are display-only.
+The second exact cut of 鼘, 於巾, does not collapse into
+its 烏玄 reading or add the 因 graph 𪔗 to this series.
+The graphic inventory also gives 奫 at 於倫 and 裫 at 烏縣;
+neither takes the pool reading.
+Prior dispositions leave 175 unadjudicated no-reading flags.

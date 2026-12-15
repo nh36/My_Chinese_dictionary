@@ -1903,6 +1903,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kwenX} ‘fall or sink', water)
         self.assertIn('The latter two do not contain 犬', commentary)
 
+    def test_yuan_keeps_the_pool_spellings_and_separate_marriage_cut(self):
+        body, commentary = self.entry('32-12').split(r'\par ', 1)
+        pools, other_cuts = body.split('\n婣\n', 1)
+        affinity, extensions = other_cuts.split('\n奫\n', 1)
+        for graph in ('𠝃', '囦', '𣶒'):
+            self.assertIn(f'\n{graph}\n', pools)
+        drum = pools.split('\n鼘\n', 1)[1].split('\n𨓯\n', 1)[0]
+        self.assertIn(r'\textit{qwen} ‘the sound of a drum’', drum)
+        self.assertIn(r'\textit{qin} ‘the sound of a drum', drum)
+        self.assertIn(r'\textit{qyin} ‘marriage or affinity', affinity)
+        self.assertNotIn(r'\textit{qwen}', affinity)
+        self.assertIn(r'\textit{qwin} ‘spring water’', extensions)
+        self.assertIn(r'\textit{qwenH} ‘the curved part of a collar or sleeve’', extensions)
+        self.assertIn('Co-rhyming 㾓, 弲, 剈 and 蜎 contain 肙', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
