@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 977 are in the
-canonical document plan and 328 remain outside it.
-Of the inactive identifiers, 274 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 978 are in the
+canonical document plan and 327 remain outside it.
+Of the inactive identifiers, 273 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 598 same-series no-reading flags, 558 are in unclosed
+Of 593 same-series no-reading flags, 553 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 517 unclosed-series no-reading flags outside these
+That leaves 512 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 516 flags are in inactive
+the sell word 賣 `meaH`. The other 511 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1486,7 +1486,25 @@ three share a single early root. 邑 and 悒 match the
 frozen keys exactly; 挹, 浥 and 唈 expand. Four historical
 surfaces differ only in display and six expand.
 
+**38-19 稟/㐭 — bounded review complete.** The 13 graphs and
+18 graph–reading pairs distinguish the granary graph 㐭 and
+the allotment word 稟. Keep the two readings of 稟 and
+禀, with Han evidence for the 示-based spelling. 凜 keeps
+both 力稔 and 巨金; exact 𠘡 contains 廩. 顲 contains
+𤎭 and has two reading-specific glosses; keep both readings
+of 燣 as well. Co-rhyming 菻, 醂, 浨 and 漤 have
+different phonetics. The early vowel and the historical
+relationship of the lateral and labial readings remain open.
+Four frozen keys match exactly; 凜 expands. Eight historical
+surfaces differ only in display and two expand.
+
 ## Deferred expansion beyond the reviewed series
+
+- **38-19 later cold-word and clerical forms:** Compare 澟
+  and the 禽- and 禁-based alternants with their own Jiyun
+  and Leipian witnesses. Collate 廪, 懔, 燷 and 癝 as
+  orthographic variants rather than importing a common
+  reading set for all four.
 
 - **37-05 later orthography:** Compare exact 𨜀 as a
   spelling of the odor word already represented by 䭂 and

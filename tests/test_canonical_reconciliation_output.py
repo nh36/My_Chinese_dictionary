@@ -715,6 +715,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𦶂\n', ladle)
         self.assertNotIn('\n䓃\n', ladle)
 
+    def test_lin_distinguishes_the_ration_granary_and_cold_readings(self):
+        body = self.entry('38-19').split(r'\par ', 1)[0]
+        rations, remainder = body.split('\n懍\n', 1)
+        for spelling in rations.split('\n禀\n', 1):
+            self.assertIn(r'\textit{limX}', spelling)
+            self.assertIn(r'\textit{pimX}', spelling)
+        cold = remainder.split('\n凜\n', 1)[1].split('\n癛\n', 1)[0]
+        self.assertIn(r"\textit{limX} ‘cold", cold)
+        self.assertIn(r"\textit{gim} ‘the appearance of cold", cold)
+        granary = body.split(r'\item {\Large{㐭}}', 1)[1].split(r'\item {\Large{𤎭}}', 1)[0]
+        self.assertIn(r'\item {\Large{廩}}', granary)
+        self.assertIn('\n𠘡\n', granary)
+        self.assertNotIn(r'\textit{pimX}', granary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

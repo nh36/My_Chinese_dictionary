@@ -972,6 +972,7 @@
     "38-14",
     "38-16",
     "38-18",
+    "38-19",
     "38-24",
     "38-25",
     "38-27",
@@ -1947,6 +1948,7 @@
     "38-14",
     "38-16",
     "38-18",
+    "38-19",
     "38-24",
     "38-25",
     "38-27",
@@ -2922,11 +2924,12 @@
     "38-14": 179,
     "38-16": 180,
     "38-18": 180,
-    "38-24": 180,
+    "38-19": 180,
+    "38-24": 181,
     "38-25": 181,
     "38-27": 181,
-    "38-28": 181,
-    "38-29": 181
+    "38-28": 182,
+    "38-29": 182
   },
   "per_page_rows": [
     {
@@ -4755,24 +4758,34 @@
       "entry_ids_left_then_right": [
         "38-16",
         "38-18",
-        "38-24"
+        "38-19"
       ]
     },
     {
       "page_number": 181,
       "entry_ids_left_then_right": [
+        "38-24",
         "38-25",
-        "38-27",
+        "38-27"
+      ]
+    },
+    {
+      "page_number": 182,
+      "entry_ids_left_then_right": [
         "38-28",
         "38-29"
       ]
     },
     {
-      "page_number": 182,
+      "page_number": 183,
       "entry_ids_left_then_right": []
     },
     {
-      "page_number": 183,
+      "page_number": 184,
+      "entry_ids_left_then_right": []
+    },
+    {
+      "page_number": 185,
       "entry_ids_left_then_right": []
     }
   ],
@@ -4807,5 +4820,5 @@
   ],
   "pdf_only_ids_not_in_tex": [],
   "order_mismatch_samples": [],
-  "expected_visible_subsequence_length": 973
+  "expected_visible_subsequence_length": 974
 }

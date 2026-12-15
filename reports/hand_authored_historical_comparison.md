@@ -1043,3 +1043,13 @@ parsed same-series readings. 邑 and 悒 match exactly;
 挹, 浥 and 唈 expand. Four historical surfaces differ
 only in display and six expand. The placement and head-graph
 dispositions leave 516 unadjudicated flags.
+
+### 38-19 稟: keep the granary, rations and cold words distinct
+
+The book has 8,012 parsed occurrences across 974 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,752 exact, 119 partial, 13 different, and 593 without
+parsed same-series readings. 稟, 禀, 廩 and 懍 match
+exactly; 凜 expands. Eight historical surfaces differ only
+in display and two expand. The placement and head-graph
+dispositions leave 511 unadjudicated flags.
