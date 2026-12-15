@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 620 bounded series
+It covers 1,305 historical series identifiers, with 623 bounded series
 reviews complete. Of the 1,305 identifiers, 1,254 are in the canonical
 document plan and 51 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3441,7 +3441,12 @@ variant of 即. The received citation for 𠨮 follows
 夨, which also has 練結. Keep 塞 frontier apart from
 the checked obstruction and 熄 fire apart from 息.
 
-**Next review batches.** Continue at 05-30. Clearing the frozen
+**嗇, 色 and 北 reviewed.** Distinguish storage, reaping
+and colour under the shared checked cut without merging
+graphs or lexical origins. Separate both departing 背
+heads and restore 邶 from the preceding 鄁 entry.
+
+**Next review batches.** Continue at 05-33. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

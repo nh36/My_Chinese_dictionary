@@ -635,6 +635,24 @@
         "phonetic_hint": "背"
       },
       "resolved_node_root": null
+    },
+    {
+      "character": "邶",
+      "transliteration_latex": "{\\large{\\textsuperscript{urb˸}pyk}},",
+      "render_latex": "邶\n{\\large{\\textsuperscript{urb˸}pyk}},\n\\textit{bwəyH};",
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "439"
+        }
+      ],
+      "mc_resolution": {
+        "display_forms": [
+          "bwəyH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      }
     }
   ],
   "all_candidates": [
@@ -994,5 +1012,121 @@
     "base_root": "pyk",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "05-32-北-pək",
+      "status": "approved",
+      "target": {
+        "character": "北",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6751"
+        }
+      },
+      "reading": "pək",
+      "english": "north; also flee and a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3735",
+        "url": "https://ytenx.org/kyonh/sieux/3735/"
+      },
+      "fanqie": "博墨切"
+    },
+    {
+      "id": "05-32-背-pwəyH",
+      "status": "approved",
+      "target": {
+        "character": "背",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6752"
+        }
+      },
+      "reading": "pwəyH",
+      "english": "the back of the body",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2525",
+        "url": "https://ytenx.org/kyonh/sieux/2525/"
+      },
+      "fanqie": "補妹切"
+    },
+    {
+      "id": "05-32-背-bwəyH",
+      "status": "approved",
+      "target": {
+        "character": "背",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6752"
+        }
+      },
+      "reading": "bwəyH",
+      "english": "turn away or abandon; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2510",
+        "url": "https://ytenx.org/kyonh/sieux/2510/"
+      },
+      "fanqie": "蒲昧切"
+    },
+    {
+      "id": "05-32-偝-bwəyH",
+      "status": "approved",
+      "target": {
+        "character": "偝",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6754"
+        }
+      },
+      "reading": "bwəyH",
+      "english": "turn the back, in the classical comparison",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2510",
+        "url": "https://ytenx.org/kyonh/sieux/2510/"
+      },
+      "fanqie": "蒲昧切"
+    },
+    {
+      "id": "05-32-邶-bwəyH",
+      "status": "approved",
+      "target": {
+        "character": "邶",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "439"
+        }
+      },
+      "reading": "bwəyH",
+      "english": "the northern domain of the Shang capital, as for preceding 鄁",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2510",
+        "url": "https://ytenx.org/kyonh/sieux/2510/"
+      },
+      "fanqie": "蒲昧切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Karlgren interprets the early figure as back-to-back people. The posterior body part and turning away have separate departing cuts. Keep the exact 邶 spelling and its immediate received reference to 鄁. In the 偝 head the transmitted gloss is 向借; the classical comparison is not another pronunciation. Compare Schuessler's departing 倍 loan at \\gsclink{04-61} without giving this back gloss to the exact doubling head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "05-32, p. 112"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 909"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2510, 2525, 3735"
+      }
+    ]
   }
 }

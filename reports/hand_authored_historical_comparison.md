@@ -3193,6 +3193,14 @@ curated totals are **5,913 exact, 426 partial, 32 different
 and 106 literal no-reading**. The original and parsed totals
 are unchanged.
 
+### Chapter 5: 嗇, 色 and 北
+
+Restoring 邶 with the immediate reference to 鄁 adds
+one parsed occurrence, bringing the book to **9,701
+occurrences across 1,251 series**. Both departing cuts
+of 背 are retained. The original-hand and frozen curated
+totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
