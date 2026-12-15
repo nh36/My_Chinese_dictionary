@@ -1,0 +1,82 @@
+{
+  "id": "10-13",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "10-13",
+    "rhyme_section": 10,
+    "series_number": 13,
+    "k_tokens": [
+      "116"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 173
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "10-13-斗-tuwX",
+      "status": "approved",
+      "source_block_id": "main.tex:10-13:1",
+      "character": "斗",
+      "before": "\\textit{tuwX};\t%tuwX\t0116a",
+      "after": "\\textit{tuwX} ‘a handled measure of ten 升’;\t%tuwX\t0116a",
+      "readings": [
+        {
+          "reading": "tuwX",
+          "fanqie": "當口切",
+          "english_gloss": "a handled measure of ten 升",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1958",
+            "url": "https://ytenx.org/kyonh/sieux/1958/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "10-13-枓-ciuX",
+      "status": "approved",
+      "source_block_id": "main.tex:10-13:1",
+      "character": "枓",
+      "before": "\\textit{ciuX}.\t%tsyuX\t0116b",
+      "after": "\\textit{ciuX} ‘a ladle for dipping water’;\t%tsyuX\t0116b\n\\textit{tuwX} ‘a square wooden block at the top of a column’.",
+      "readings": [
+        {
+          "reading": "ciuX",
+          "fanqie": "之庾切",
+          "english_gloss": "a ladle for dipping water",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1362",
+            "url": "https://ytenx.org/kyonh/sieux/1362/"
+          }
+        },
+        {
+          "reading": "tuwX",
+          "fanqie": "當口切",
+          "english_gloss": "a square wooden block at the top of a column",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1958",
+            "url": "https://ytenx.org/kyonh/sieux/1958/"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact rising 斗 is a handled measure of ten 升. The received ladling implement is 枓 at 之庾; retain the inherited 斗 ladle comparison without treating it as another exact head. The second 枓 cut gives the square block on a column. Neither is a gloss for the fighting word 鬥 (\\gsclink{10-17}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "10-13, pp. 148"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 116"
+      }
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 755 bounded series
+It covers 1,305 historical series identifiers, with 760 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3798,7 +3798,13 @@ and the 枳椇 tree. Exact 兜鍪 gives head armour; the Buddhist
 transcription does not establish another cut. Preserve the
 inherited author note and do not recount 區 or 禺.
 
-**Next review batches.** Continue at 10-13. Clearing the frozen
+**斗, 𧱓, 斲, 豆 and 鬥 reviewed.** Keep the measure
+distinct from the ladle and column block. The Dragon’s Tail
+asterism shares a cut with the fighting word, not its gloss.
+Separate checked hewing from departing contention, and the
+bean head from the printed vessel comparison.
+
+**Next review batches.** Continue at 10-18. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

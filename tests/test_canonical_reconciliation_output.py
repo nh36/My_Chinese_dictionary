@@ -1275,6 +1275,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ḫuwH} ‘in 先後, wives of brothers, as in 娣姒’', later)
         self.assertIn(r'\textit{ḫuwX} ‘behind or later, as in 先後’', later)
 
+    def test_chapter_ten_keeps_measure_and_ladle_glosses_distinct(self):
+        measure, ladle = self.entry('10-13').split('\n枓', 1)
+        self.assertIn(r'\textit{tuwX} ‘a handled measure of ten 升’', measure)
+        self.assertIn(r'\textit{ciuX} ‘a ladle for dipping water’', ladle)
+        self.assertIn(r'\textit{tuwX} ‘a square wooden block at the top of a column’', ladle)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
