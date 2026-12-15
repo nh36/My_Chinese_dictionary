@@ -854,6 +854,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\gsclink{36-23}', cai)
         self.assertNotIn(r'\textit{ṣaem}', cai)
 
+    def test_zi_series_distinguish_black_demonstrative_and_tree_readings(self):
+        self.assertIn(r'\textit{ḫwen} ‘black, as explained in the Shuowen’', self.entry('04-49'))
+        self.assertIn(r'\textit{tsi} ‘this; the received head is written 兹’', self.entry('04-49'))
+        zi = self.entry('04-50')
+        for reading, gloss in (
+            ('tṣi', 'a standing dead tree'),
+            ('tṣiH', 'a standing dead tree, also written 檣'),
+            ('tṣhi', 'a screened carriage, with a reference to the other cut'),
+            ('tṣi', 'black silk'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', zi)
+        self.assertNotIn(r'\textit{tsri}', zi)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

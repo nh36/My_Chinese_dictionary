@@ -3060,6 +3060,16 @@ parsed occurrences across 1,248 series. Both restriction cuts
 are distinct from the blue-silk head at 36-23. Frozen and
 original comparison counts are unchanged from the 才 review.
 
+### Chapter 4: 子, 梓/宰, 玆/茲 and 甾
+
+Restoring 椔 brings the book to 9,664 parsed occurrences across
+1,248 series. Exact additions make 玆, 孳 and 輜 partial.
+Replacing Baxter `tsri` with Hill `tṣi` in 緇 produces a literal
+transcription difference, not a different historical reading.
+The frozen counts are 5,941 exact, 399 partial, 31 different and
+106 literal no-reading keys, all adjudicated. The original
+comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 571 bounded series
+It covers 1,305 historical series identifiers, with 575 bounded series
 reviews complete. Of the 1,305 identifiers, 1,252 are in the canonical
 document plan and 53 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3332,7 +3332,18 @@ barely” separate from the blue-silk 所銜 head at
 36-23. The historical reason for their shared graph
 remains open.
 
-**Next review batches.** Continue with 04-47 onward. Clearing the frozen
+**子, 梓/宰, 玆/茲 and 甾 reviewed.** Keep the bronze
+calendrical comparison separate from exact 子 and
+let both 仔 cuts stand. Retain the independent
+catalpa and steward words without deciding their
+early graphic relationship. Distinguish 胡涓 玆
+from the dental and demonstrative comparisons and
+retain both exact 孳 cuts. Restore 椔 with both
+standing-dead-tree cuts, retain both cuts of 輜,
+and normalize 緇 to Hill `tṣi`. The proposed
+graphic relationship between 甾 and 災 remains open.
+
+**Next review batches.** Continue with 04-51 onward. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
