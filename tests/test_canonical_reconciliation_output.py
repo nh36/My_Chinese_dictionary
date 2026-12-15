@@ -1017,6 +1017,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𪔵\n', body)
         self.assertNotIn('\n饙\n', body)
 
+    def test_chuan_does_not_transfer_canal_readings_between_furrow_graphs(self):
+        body = self.entry('34-06').split(r'\par ', 1)[0]
+        head, furrows = body.split('\n𤰕\n', 1)
+        double_stream, single_stream = furrows.split('\n甽\n', 1)
+        self.assertIn(r'\textit{khwən} ‘earth', head)
+        self.assertIn(r'\textit{chiwen} ‘a river', head)
+        self.assertIn(r'\textit{kwenX}', double_stream)
+        for reading in ('zwin', 'ciwinH'):
+            self.assertNotIn(rf'\textit{{{reading}}}', double_stream)
+            self.assertIn(rf'\textit{{{reading}}}', single_stream)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

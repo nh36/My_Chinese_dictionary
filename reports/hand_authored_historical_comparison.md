@@ -1357,3 +1357,14 @@ is partial because the departing cut joins the level cut. Two
 local historical surfaces flag the addition and six differ only
 in display. The prior dispositions leave 397 unadjudicated
 no-reading flags.
+
+### 34-06 巛: keep the earth and river words and furrow spellings distinct
+
+The book has 8,314 parsed occurrences across 1,005 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,837 exact, 152 partial, 13 different, and 475 without
+parsed same-series readings. 𤰕 and 訓 match exactly; 巛
+and 甽 retain their inherited readings and add the independently
+attested readings. Three local surfaces flag additions and
+four differ only in display. The prior dispositions leave 393
+unadjudicated no-reading flags.
