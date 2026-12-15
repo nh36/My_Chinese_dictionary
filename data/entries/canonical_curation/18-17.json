@@ -236,7 +236,7 @@
       ],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{pay₂}},",
-      "render_latex": "罷\t%ba4 / pi2 / bà / pí\n{\\large{pay₂}},\n\\textit{beaX};\t%0026a\n\\textit{bie};",
+      "render_latex": "罷\t%ba4 / pi2 / bà / pí\n{\\large{pay₂}},\n\\textit{beaX};\t%0026a\n\\textit{bie};\n\\textit{bieX};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -656,5 +656,122 @@
     "base_root": "pay",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "18-17-罷-beaX",
+      "status": "approved",
+      "target": {
+        "character": "罷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "263"
+        }
+      },
+      "reading": "beaX",
+      "english": "cease or rest",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1414",
+        "url": "https://ytenx.org/kyonh/sieux/1414/"
+      },
+      "fanqie": "薄蟹切"
+    },
+    {
+      "id": "18-17-罷-bie",
+      "status": "approved",
+      "target": {
+        "character": "罷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "263"
+        }
+      },
+      "reading": "bie",
+      "english": "be tired; also stop",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 109",
+        "url": "https://ytenx.org/kyonh/sieux/109/"
+      },
+      "fanqie": "符羈切"
+    },
+    {
+      "id": "18-17-罷-bieX",
+      "status": "approved",
+      "target": {
+        "character": "罷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "263"
+        }
+      },
+      "reading": "bieX",
+      "english": "dismiss someone who has committed an offense",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1204",
+        "url": "https://ytenx.org/kyonh/sieux/1204/"
+      },
+      "fanqie": "皮彼切"
+    },
+    {
+      "id": "18-17-羆-pie",
+      "status": "approved",
+      "target": {
+        "character": "羆",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "265"
+        }
+      },
+      "reading": "pie",
+      "english": "a bear with yellow-white markings, according to the Erya",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 100",
+        "url": "https://ytenx.org/kyonh/sieux/100/"
+      },
+      "fanqie": "彼爲切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "18-17-罷-bieX-add",
+      "status": "approved",
+      "target": {
+        "character": "罷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "263"
+        }
+      },
+      "add_display_forms": [
+        "bieX"
+      ],
+      "provenance": "Exact Guangyun 皮彼 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep the two stopping or tiring cuts and the distinct dismissal cut. The animal word does not take those verbal glosses. The inherited treatment at \\gsclink{18-03} preserves a wider historical comparison, not a basis for treating these received definitions as interchangeable.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "18-17, p. 217"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 26"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 100, 109, 1204, 1414"
+      },
+      {
+        "work": "爾雅",
+        "citation": "釋獸"
+      }
+    ]
   }
 }

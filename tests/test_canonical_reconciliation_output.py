@@ -1434,6 +1434,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{tsak} ‘as in 白石鑿鑿', chisel)
         self.assertTrue(rice.startswith('\n' + r'\textit{tsak} ‘finely hulled rice’'))
 
+    def test_chapter_eighteen_keeps_the_comparative_and_received_ji_forms(self):
+        section = self.entry('18-03')
+        self.assertIn(r'\textit{kje}', section)
+        self.assertIn(r"\textit{kie} ‘a horse's tether or bridle’", section)
+        self.assertIn(r'\textit{la} ‘a bird net;', self.entry('18-10'))
+
+    def test_chapter_eighteen_distinguishes_fork_and_field_implement(self):
+        hands, implement = self.entry('18-14').split('\n杈\n', 1)
+        self.assertIn(r'\textit{tṣhae} ‘cross or clasp the hands’', hands)
+        self.assertIn(r'\textit{tṣheaH} ‘an implement for leveling a field', implement)
+        self.assertNotIn('\n杈\n', self.entry('18-13'))
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

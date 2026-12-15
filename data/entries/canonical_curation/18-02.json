@@ -162,6 +162,72 @@
         "phonetic_hint": "个"
       },
       "resolved_node_root": null
+    },
+    {
+      "character": "個",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "4497"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "kaH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "render_latex": "個\n\\textit{kaH};",
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kaH",
+          "english": "one side or flank",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2825, 古賀切",
+              "url": "https://ytenx.org/kyonh/sieux/2825/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "箇",
+      "mand2mc_rows": [
+        {
+          "source_row_number": "473"
+        }
+      ],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "4496"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "kaH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "render_latex": "箇\n\\textit{kaH};",
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kaH",
+          "english": "a unit for counting individual objects",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2825, 古賀切",
+              "url": "https://ytenx.org/kyonh/sieux/2825/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -289,5 +355,49 @@
     "base_root": "kar",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "18-02-个-kaH",
+      "status": "approved",
+      "target": {
+        "character": "个",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2563"
+        }
+      },
+      "reading": "kaH",
+      "english": "a side chamber of the Mingtang, in 左个",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2825",
+        "url": "https://ytenx.org/kyonh/sieux/2825/"
+      },
+      "fanqie": "古賀切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 个 gloss concerns the Mingtang chamber. The same cut independently heads 個 for a side and 箇 for a unit or count. Keep the three spellings and their received definitions distinct; the inherited kanH is not another 2825 head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "18-02, p. 211"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 349"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2825"
+      },
+      {
+        "work": "禮記",
+        "citation": "月令"
+      }
+    ]
   }
 }

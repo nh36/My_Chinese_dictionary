@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 1,005 bounded series
-reviews complete and 300 remaining. Of the 1,305 identifiers, 1,282 are
-in the canonical document plan and 23 remain outside it.
+It covers 1,305 historical series identifiers, with 1,020 bounded series
+reviews complete and 285 remaining. Of the 1,305 identifiers, 1,283 are
+in the canonical document plan and 22 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-21 have none. The three originally flagged as cross-reference-only have
+20 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3903,11 +3903,19 @@ the spelling cited under 尿. Keep finely hulled 糳 beside printed
 𥽿 and apart from the three 鑿 cuts. The two received 瀑 cuts
 distinguish rain from falling water.
 
-**Next review batches.** Review the chapter 18 proof before
-publication. It retains the original comparative 羅 grouping
-alongside exact 羈 at 18-03 and restores 叉/杈. Chapter 19's
-evidence inventory is in progress. Clearing the frozen no-reading
-queue is not campaign completion.
+**Chapter 18 complete.** Fifteen newly reviewed positions, including
+the restored 叉/杈 table. Keep exact 羈 beside the inherited comparative
+grouping at 18-03 and the separate 羅/蘿 table at 18-10. Retain all
+original reading forms across the nine hand overlays. Distinguish
+level exclamatory 戲 from departing sport and military uses, the
+spirit-beast and brightness cuts of 离, and the departing 齊-rhyme
+attachment reading of 離 from its departing separation reading.
+Exact 麼 stays beside inherited 麽.
+
+**Next review batches.** Finish chapter 19's bounded collation,
+including the rare-glyph table at 19-18 and the independent 惢 table
+at 19-20. Then proceed through the remaining numbered positions.
+Clearing the frozen no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

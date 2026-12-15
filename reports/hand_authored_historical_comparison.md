@@ -3809,6 +3809,28 @@ different and 130 adjudicated literal no-reading keys. The received
 checked river and drowning heads of 溺 stay under 弱; its urine
 usage is cited under exact 尿.
 
+### Chapter 18: 个 through 毀
+
+The book has 9,822 parsed occurrences across 1,280 parsed series.
+All nine hand overlays preserve the inherited blocks with their
+approved gloss edits. The original-hand counts are 120 matching,
+569 display-only, and 223 reading-set differences. All 18 newly
+different reading sets retain every original form in the same
+position; the differences are additions:
+
+| Series | Graphs and added readings |
+| --- | --- |
+| 18-07 | 戲 `hie`, `hu` |
+| 18-08 | 痑 `than`; 奓 `ṭaeH`; 恀 `jieX`, `chieX`; 拸 `yie`; 哆 `ṭhae`, `chieX`, `taX`, `chiH`, `taH`, `ṭaeH`; 趍 `tshiu`; 陊 `daX` |
+| 18-11 | 离 `lie` |
+| 18-13 | 差 `tṣhea`, `tṣheay`, `tṣheaH`; 瑳 `tsha`; 磋 `tshaH`; 瘥 `tṣheaH` |
+| 18-16 | 陂 `pieH`; 披 `phieX` |
+| 18-18 | 麻 block `mwəy` (on 塺); 摩 `maH`; 磨 `maH` |
+
+Four frozen keys become partial; all retain their full archived
+readings. The frozen counts are 5,511 exact, 800 partial, 36
+different, and 130 adjudicated literal no-reading keys.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

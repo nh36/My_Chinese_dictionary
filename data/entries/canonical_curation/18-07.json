@@ -1,0 +1,100 @@
+{
+  "id": "18-07",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "18-07",
+    "rhyme_section": 18,
+    "series_number": 7,
+    "k_tokens": [
+      "22"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 238
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "18-07-䖒-hie",
+      "status": "approved",
+      "source_block_id": "main.tex:18-07:1",
+      "character": "䖒",
+      "before": "\\textit{hie};\t%xje\t0022a",
+      "after": "\\textit{hie} ‘an old earthenware vessel’;\t%xje\t0022a",
+      "readings": [
+        {
+          "reading": "hie",
+          "fanqie": "許羈切",
+          "english_gloss": "an old earthenware vessel",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 106, 許羈切",
+            "url": "https://ytenx.org/kyonh/sieux/106/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-07-戲-hieH",
+      "status": "approved",
+      "source_block_id": "main.tex:18-07:1",
+      "character": "戲",
+      "before": "\\textit{hieH}. \t%xjeH\t0022b",
+      "after": "\\textit{hieH} ‘play, tease or make sport; also one division of an army’. \t%xjeH\t0022b\n\\textit{hie} ‘an exclamation, in 於戲; also a surname’;\n\\textit{hu} ‘an old spelling of 呼, to call’;",
+      "readings": [
+        {
+          "reading": "hieH",
+          "fanqie": "香義切",
+          "english_gloss": "play, tease or make sport; also one division of an army",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2175, 香義切",
+            "url": "https://ytenx.org/kyonh/sieux/2175/"
+          }
+        },
+        {
+          "reading": "hie",
+          "fanqie": "許羈切",
+          "english_gloss": "an exclamation, in 於戲; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 106, 許羈切",
+            "url": "https://ytenx.org/kyonh/sieux/106/"
+          }
+        },
+        {
+          "reading": "hu",
+          "fanqie": "荒烏切",
+          "english_gloss": "an old spelling of 呼, to call",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 284, 荒烏切",
+            "url": "https://ytenx.org/kyonh/sieux/284/"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The vessel is not the sport word. Exact level 戲 gives the exclamation and a surname; the other level cut treats 戲 as an old spelling of 呼. Neither supplants the departing sport and military glosses. The received groupings do not by themselves settle the relation of 䖒 with 虍.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "18-07, p. 213"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 22"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 106, 284, 2175"
+      },
+      {
+        "work": "說文解字",
+        "citation": "戈部 戲"
+      }
+    ]
+  }
+}

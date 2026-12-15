@@ -162,7 +162,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{na₃\\textsuperscript{·urb}}},",
-      "render_latex": "那\t%nuo2\n{\\large{na₃\\textsuperscript{·urb}}},\n\\textit{na};\t%0350a",
+      "render_latex": "那\t%nuo2\n{\\large{na₃\\textsuperscript{·urb}}},\n\\textit{na};\t%0350a\n\\textit{naX};\n\\textit{naH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "邑",
         "phonetic_component": "冄",
@@ -372,5 +372,118 @@
         }
       }
     }
-  ]
+  ],
+  "canonical_reading_glosses": [
+    {
+      "id": "18-12-那-na",
+      "status": "approved",
+      "target": {
+        "character": "那",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2565"
+        }
+      },
+      "reading": "na",
+      "english": "what or how; also abundant in an Ode, a place name and a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 734",
+        "url": "https://ytenx.org/kyonh/sieux/734/"
+      },
+      "fanqie": "諾何切"
+    },
+    {
+      "id": "18-12-那-naX",
+      "status": "approved",
+      "target": {
+        "character": "那",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2565"
+        }
+      },
+      "reading": "naX",
+      "english": "in the vernacular expression 那事",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1739",
+        "url": "https://ytenx.org/kyonh/sieux/1739/"
+      },
+      "fanqie": "奴可切"
+    },
+    {
+      "id": "18-12-那-naH",
+      "status": "approved",
+      "target": {
+        "character": "那",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2565"
+        }
+      },
+      "reading": "naH",
+      "english": "a particle",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2833",
+        "url": "https://ytenx.org/kyonh/sieux/2833/"
+      },
+      "fanqie": "奴箇切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "18-12-那-naX-add",
+      "status": "approved",
+      "target": {
+        "character": "那",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2565"
+        }
+      },
+      "add_display_forms": [
+        "naX"
+      ],
+      "provenance": "Exact Guangyun 奴可 witness."
+    },
+    {
+      "id": "18-12-那-naH-add",
+      "status": "approved",
+      "target": {
+        "character": "那",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2565"
+        }
+      },
+      "add_display_forms": [
+        "naH"
+      ],
+      "provenance": "Exact Guangyun 奴箇 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The level glosses include an interrogative and an abundance use in the Odes, and the rising head identifies a vernacular expression. The departing head supplies a particle gloss with a note pointing back to level 那. Do not transfer the place-name gloss to all three cuts.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "18-12, p. 215"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 350"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 734, 1739, 2833"
+      },
+      {
+        "work": "詩經",
+        "citation": "小雅・桑扈"
+      }
+    ]
+  }
 }

@@ -3,25 +3,25 @@
 Exact comparison with canonical TeX after sanitizing each source block and applying any approved reading decisions.
 
 - Source blocks: 126
-- Exact sanitized blocks rendered: 23
-- Blocks rendered with approved reading decisions: 103
+- Exact sanitized blocks rendered: 14
+- Blocks rendered with approved reading decisions: 112
 - Requiring content comparison: 0
 
 | Source block | Head | Disposition |
 | --- | --- | --- |
 | `main.tex:18-01:1` | 可 | raw_block_rendered_with_reading_decisions |
-| `main.tex:18-03:1` | 羅 | raw_block_rendered |
+| `main.tex:18-03:1` | 羅 | raw_block_rendered_with_reading_decisions |
 | `main.tex:18-04:1` | 加 | raw_block_rendered_with_reading_decisions |
-| `main.tex:18-05:1` | 我 | raw_block_rendered |
-| `main.tex:18-06:1` | 宜 | raw_block_rendered |
-| `main.tex:18-07:1` | 䖒 | raw_block_rendered |
-| `main.tex:18-08:1` | 多 | raw_block_rendered |
+| `main.tex:18-05:1` | 我 | raw_block_rendered_with_reading_decisions |
+| `main.tex:18-06:1` | 宜 | raw_block_rendered_with_reading_decisions |
+| `main.tex:18-07:1` | 䖒 | raw_block_rendered_with_reading_decisions |
+| `main.tex:18-08:1` | 多 | raw_block_rendered_with_reading_decisions |
 | `main.tex:18-09:1` | 它 | raw_block_rendered_with_reading_decisions |
-| `main.tex:18-11:1` | 离 | raw_block_rendered |
-| `main.tex:18-13:1` | 左 | raw_block_rendered |
+| `main.tex:18-11:1` | 离 | raw_block_rendered_with_reading_decisions |
+| `main.tex:18-13:1` | 左 | raw_block_rendered_with_reading_decisions |
 | `main.tex:18-15:1` | 沙 | raw_block_rendered_with_reading_decisions |
-| `main.tex:18-16:1` | 皮 | raw_block_rendered |
-| `main.tex:18-18:1` | 麻 | raw_block_rendered |
+| `main.tex:18-16:1` | 皮 | raw_block_rendered_with_reading_decisions |
+| `main.tex:18-18:1` | 麻 | raw_block_rendered_with_reading_decisions |
 | `main.tex:19-01:1` | 戈 | raw_block_rendered_with_reading_decisions |
 | `main.tex:19-04:1` | 咼 | raw_block_rendered |
 | `main.tex:19-05:1` | 虧 | raw_block_rendered |

@@ -713,7 +713,7 @@
           ]
         }
       ],
-      "render_latex": "枷\t%jia1\n{\\large{\\textsuperscript{arb·}kr\\textoverset{a}{a}y}},\n\\textit{kae};\t%0015c\n\\textit{kaeH};",
+      "render_latex": "枷\t%jia1\n{\\large{\\textsuperscript{arb·}kr\\textoverset{a}{a}y}},\n\\textit{kae};\t%0015c\n\\textit{kaeH};\n\\textit{gia};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1770,6 +1770,37 @@
         "phonetic_hint": "加"
       },
       "resolved_node_root": null
+    },
+    {
+      "character": "麼",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "9215"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "maX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "render_latex": "麼\n\\textit{maX};",
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "maX",
+          "english": "small or tiny, in 幺麼",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1750, 亡果切",
+              "url": "https://ytenx.org/kyonh/sieux/1750/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -3484,5 +3515,366 @@
     "oc_bs": "*kˤraj",
     "confidence": "provisional-oc",
     "supporting_characters": 3
-  }
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "18-18-加-kae",
+      "status": "approved",
+      "target": {
+        "character": "加",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "188"
+        }
+      },
+      "reading": "kae",
+      "english": "add or increase; also surmount",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 778",
+        "url": "https://ytenx.org/kyonh/sieux/778/"
+      },
+      "fanqie": "古牙切"
+    },
+    {
+      "id": "18-18-枷-kae",
+      "status": "approved",
+      "target": {
+        "character": "枷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "189"
+        }
+      },
+      "reading": "kae",
+      "english": "a cangue or shackle; also a threshing flail",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 778",
+        "url": "https://ytenx.org/kyonh/sieux/778/"
+      },
+      "fanqie": "古牙切"
+    },
+    {
+      "id": "18-18-枷-gia",
+      "status": "approved",
+      "target": {
+        "character": "枷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "189"
+        }
+      },
+      "reading": "gia",
+      "english": "an instrument of punishment",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 759",
+        "url": "https://ytenx.org/kyonh/sieux/759/"
+      },
+      "fanqie": "求迦切"
+    },
+    {
+      "id": "18-18-珈-kae",
+      "status": "approved",
+      "target": {
+        "character": "珈",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "191"
+        }
+      },
+      "reading": "kae",
+      "english": "a woman's head ornament",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 778",
+        "url": "https://ytenx.org/kyonh/sieux/778/"
+      },
+      "fanqie": "古牙切"
+    },
+    {
+      "id": "18-18-駕-kaeH",
+      "status": "approved",
+      "target": {
+        "character": "駕",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "192"
+        }
+      },
+      "reading": "kaeH",
+      "english": "drive or ride; harness a horse",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2860",
+        "url": "https://ytenx.org/kyonh/sieux/2860/"
+      },
+      "fanqie": "古訝切"
+    },
+    {
+      "id": "18-18-嘉-kae",
+      "status": "approved",
+      "target": {
+        "character": "嘉",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "193"
+        }
+      },
+      "reading": "kae",
+      "english": "good, fine or beautiful; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 778",
+        "url": "https://ytenx.org/kyonh/sieux/778/"
+      },
+      "fanqie": "古牙切"
+    },
+    {
+      "id": "18-18-哿-kaX",
+      "status": "approved",
+      "target": {
+        "character": "哿",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "194"
+        }
+      },
+      "reading": "kaX",
+      "english": "good or commendable",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1731",
+        "url": "https://ytenx.org/kyonh/sieux/1731/"
+      },
+      "fanqie": "古我切"
+    },
+    {
+      "id": "18-18-賀-ḫaH",
+      "status": "approved",
+      "target": {
+        "character": "賀",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "195"
+        }
+      },
+      "reading": "ḫaH",
+      "english": "congratulate or celebrate; also carry or bear, and a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2826",
+        "url": "https://ytenx.org/kyonh/sieux/2826/"
+      },
+      "fanqie": "胡箇切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "18-18-枷-gia-add",
+      "status": "approved",
+      "target": {
+        "character": "枷",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "189"
+        }
+      },
+      "add_display_forms": [
+        "gia"
+      ],
+      "provenance": "Exact Guangyun 求迦 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep the inherited 麻 table apart from the appended comparison headed by 加, which has its own printed place (\\gsclink{18-04}). The two exact 枷 cuts overlap in the punishment sense; the flail gloss is at 古牙, not the inherited departing form. The 麻 group distinguishes fibre, dust, abrasion, porridge and the flag. Exact 麼 supplies the smallness gloss alongside the inherited 麽 spelling. Exact 麾 follows 𪎮.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "18-18, p. 217–218"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 17"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 91, 93, 368, 745, 759, 766, 778, 1202, 1731, 1750, 2826, 2844, 2860"
+      }
+    ]
+  },
+  "inherited_reading_decisions": [
+    {
+      "id": "18-18-麻-mae",
+      "status": "approved",
+      "source_block_id": "main.tex:18-18:1",
+      "character": "麻",
+      "before": "\\textit{mae},\t%mae\t0017a",
+      "after": "\\textit{mae} ‘hemp; also a surname’,\t%mae\t0017a",
+      "readings": [
+        {
+          "reading": "mae",
+          "fanqie": "莫霞切",
+          "english_gloss": "hemp; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 766, 莫霞切",
+            "url": "https://ytenx.org/kyonh/sieux/766/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-18-塺-maH",
+      "status": "approved",
+      "source_block_id": "main.tex:18-18:1",
+      "character": "塺",
+      "before": "\\textit{maH};\t%maH\t0017c",
+      "after": "\\textit{maH} ‘dust’;\t%maH\t0017c\n\\textit{mwəy} ‘dust’;",
+      "readings": [
+        {
+          "reading": "maH",
+          "fanqie": "摸臥切",
+          "english_gloss": "dust",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2844, 摸臥切",
+            "url": "https://ytenx.org/kyonh/sieux/2844/"
+          }
+        },
+        {
+          "reading": "mwəy",
+          "fanqie": "莫杯切",
+          "english_gloss": "dust",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 368, 莫杯切",
+            "url": "https://ytenx.org/kyonh/sieux/368/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-18-摩-ma",
+      "status": "approved",
+      "source_block_id": "main.tex:18-18:1",
+      "character": "摩",
+      "before": "\\textit{ma};\t%ma\t0017e",
+      "after": "\\textit{ma} ‘rub, abrade or press’;\t%ma\t0017e\n\\textit{maH} ‘rub or massage, in 按摩’;",
+      "readings": [
+        {
+          "reading": "ma",
+          "fanqie": "莫婆切",
+          "english_gloss": "rub, abrade or press",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 745, 莫婆切",
+            "url": "https://ytenx.org/kyonh/sieux/745/"
+          }
+        },
+        {
+          "reading": "maH",
+          "fanqie": "摸臥切",
+          "english_gloss": "rub or massage, in 按摩",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2844, 摸臥切",
+            "url": "https://ytenx.org/kyonh/sieux/2844/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-18-磨-ma",
+      "status": "approved",
+      "source_block_id": "main.tex:18-18:1",
+      "character": "磨",
+      "before": "\\textit{ma};\t%ma\t0017f",
+      "after": "\\textit{ma} ‘grind or sharpen’;\t%ma\t0017f\n\\textit{maH} ‘a millstone’;",
+      "readings": [
+        {
+          "reading": "ma",
+          "fanqie": "莫婆切",
+          "english_gloss": "grind or sharpen",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 745, 莫婆切",
+            "url": "https://ytenx.org/kyonh/sieux/745/"
+          }
+        },
+        {
+          "reading": "maH",
+          "fanqie": "摸臥切",
+          "english_gloss": "a millstone",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2844, 摸臥切",
+            "url": "https://ytenx.org/kyonh/sieux/2844/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-18-糜-mie",
+      "status": "approved",
+      "source_block_id": "main.tex:18-18:1",
+      "character": "糜",
+      "before": "\\textit{mie};\t%mje\t0017g",
+      "after": "\\textit{mie} ‘porridge or gruel’;\t%mje\t0017g",
+      "readings": [
+        {
+          "reading": "mie",
+          "fanqie": "靡爲切",
+          "english_gloss": "porridge or gruel",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 93, 靡爲切",
+            "url": "https://ytenx.org/kyonh/sieux/93/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-18-麾-hiwe",
+      "status": "approved",
+      "source_block_id": "main.tex:18-18:1",
+      "character": "麾",
+      "before": "\\textit{hiwe};\t%xjwe\t0017i",
+      "after": "\\textit{hiwe} ‘a signal flag, as for preceding 𪎮’;\t%xjwe\t0017i",
+      "readings": [
+        {
+          "reading": "hiwe",
+          "fanqie": "許爲切",
+          "english_gloss": "a signal flag, as for preceding 𪎮",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 91, 許爲切",
+            "url": "https://ytenx.org/kyonh/sieux/91/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-18-靡-mieX",
+      "status": "approved",
+      "source_block_id": "main.tex:18-18:1",
+      "character": "靡",
+      "before": "\\textit{mieX};\t%mjeX\t0017h",
+      "after": "\\textit{mieX} ‘not have; also fall or bend over, and beauty in 靡曼’;\t%mjeX\t0017h",
+      "readings": [
+        {
+          "reading": "mieX",
+          "fanqie": "文彼切",
+          "english_gloss": "not have; also fall or bend over, and beauty in 靡曼",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1202, 文彼切",
+            "url": "https://ytenx.org/kyonh/sieux/1202/"
+          }
+        }
+      ]
+    }
+  ]
 }

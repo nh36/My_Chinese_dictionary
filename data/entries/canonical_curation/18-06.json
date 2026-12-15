@@ -1,0 +1,80 @@
+{
+  "id": "18-06",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "18-06",
+    "rhyme_section": 18,
+    "series_number": 6,
+    "k_tokens": [
+      "21"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 238
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "18-06-宜-ṅie",
+      "status": "approved",
+      "source_block_id": "main.tex:18-06:1",
+      "character": "宜",
+      "before": "\\textit{ṅie};\t%ngje\t0021a",
+      "after": "\\textit{ṅie} ‘suitable; also a surname; Shuowen writes 𡧗’;\t%ngje\t0021a",
+      "readings": [
+        {
+          "reading": "ṅie",
+          "fanqie": "魚羈切",
+          "english_gloss": "suitable; also a surname; Shuowen writes 𡧗",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 108, 魚羈切",
+            "url": "https://ytenx.org/kyonh/sieux/108/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18-06-誼-ṅieH",
+      "status": "approved",
+      "source_block_id": "main.tex:18-06:1",
+      "character": "誼",
+      "before": "\\textit{ṅieH}.\t%ngjeH\t0021h",
+      "after": "\\textit{ṅieH} ‘what is right or appropriate; also good’.\t%ngjeH\t0021h",
+      "readings": [
+        {
+          "reading": "ṅieH",
+          "fanqie": "宜寄切",
+          "english_gloss": "what is right or appropriate; also good",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2168, 宜寄切",
+            "url": "https://ytenx.org/kyonh/sieux/2168/"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The suitability word and the moral gloss have separate exact cuts. The received 宜 head cites the Shuowen spelling, not an independent 魚羈 entry for 𡧗. Schuessler's comparison with 儀 (\\gsclink{18-05}) does not transfer its bearing or ceremonial glosses to 宜.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "18-06, p. 213"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 21"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 108, 2168"
+      },
+      {
+        "work": "說文解字",
+        "citation": "宀部 𡧗"
+      }
+    ]
+  }
+}

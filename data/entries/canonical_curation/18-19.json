@@ -325,7 +325,7 @@
         "semantic_component": "殳"
       },
       "transliteration_latex": "{\\large{may₂\\textsuperscript{·hast}}},",
-      "render_latex": "毀\t%hui3 / huǐ\n{\\large{may₂\\textsuperscript{·hast}}},\n\\textit{hiweX};\t%0356a",
+      "render_latex": "毀\t%hui3 / huǐ\n{\\large{may₂\\textsuperscript{·hast}}},\n\\textit{hiweX};\t%0356a\n\\textit{hiweH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "殳",
         "phonetic_component": "𬛸",
@@ -781,5 +781,99 @@
     "base_root": "may",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "18-19-毀-hiweX",
+      "status": "approved",
+      "target": {
+        "character": "毀",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2599"
+        }
+      },
+      "reading": "hiweX",
+      "english": "break, damage or diminish",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1205",
+        "url": "https://ytenx.org/kyonh/sieux/1205/"
+      },
+      "fanqie": "許委切"
+    },
+    {
+      "id": "18-19-毀-hiweH",
+      "status": "approved",
+      "target": {
+        "character": "毀",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2599"
+        }
+      },
+      "reading": "hiweH",
+      "english": "lose the first teeth, in 毀齒",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2183",
+        "url": "https://ytenx.org/kyonh/sieux/2183/"
+      },
+      "fanqie": "況僞切"
+    },
+    {
+      "id": "18-19-燬-hiweX",
+      "status": "approved",
+      "target": {
+        "character": "燬",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2600"
+        }
+      },
+      "reading": "hiweX",
+      "english": "a blazing fire",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1205",
+        "url": "https://ytenx.org/kyonh/sieux/1205/"
+      },
+      "fanqie": "許委切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "18-19-毀-hiweH-add",
+      "status": "approved",
+      "target": {
+        "character": "毀",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "2599"
+        }
+      },
+      "add_display_forms": [
+        "hiweH"
+      ],
+      "provenance": "Exact Guangyun 況僞 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact rising breakage head and the fire head share a cut, not a gloss. The received departing reading of 毀 is specifically for shedding the first teeth and is not an extension of the fire word.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "18-19, p. 218"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 356"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1205, 2183"
+      }
+    ]
   }
 }
