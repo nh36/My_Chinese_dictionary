@@ -1121,6 +1121,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_mie_keeps_the_surname_distinct_from_the_later_glance(self):
+        surname, commentary = self.entry('07-34').split(r'\par ', 1)
+        self.assertIn(r'\textit{myaeX} ‘a surname described as non-Chinese’', surname)
+        self.assertNotIn('squinting', surname)
+        self.assertIn('not squinting', commentary)
+
     def test_mai_keeps_buying_and_selling_at_distinct_cuts(self):
         buy, sell = self.entry('07-33').split('\n賣\n', 1)
         self.assertIn(r'\textit{meaX} ‘buy or purchase’', buy)

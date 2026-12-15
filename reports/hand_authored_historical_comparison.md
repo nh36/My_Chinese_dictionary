@@ -3483,6 +3483,13 @@ Restoring the departing selling member brings the book to
 9,736 parsed occurrences across 1,257 series. The original
 and frozen comparisons are unchanged.
 
+### Chapter 7: 乜
+
+Restoring the surname table closes chapter 7 at 9,737
+parsed occurrences across 1,258 series. The later
+sideways-glance sense is not a second received gloss.
+The original and frozen comparisons are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

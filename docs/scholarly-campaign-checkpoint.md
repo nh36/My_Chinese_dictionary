@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 687 bounded series
-reviews complete. Of the 1,305 identifiers, 1,258 are in the canonical
-document plan and 47 remain outside it.
+It covers 1,305 historical series identifiers, with 688 bounded series
+reviews complete. Of the 1,305 identifiers, 1,259 are in the canonical
+document plan and 46 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-45 have none. The three originally flagged as cross-reference-only have
+44 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3629,7 +3629,12 @@ Rising 莫蟹 and departing 莫懈 describe complementary
 directions of exchange. The Shuowen uses 𧷓 for selling;
 the checked spelling comparison is not the departing word.
 
-**Next review batches.** Continue at 07-34. Clearing the frozen
+**乜 reviewed; chapter 7 complete.** Restore the independent
+table. The exact 彌也 gloss is a surname, not squinting.
+The later evidence explains the sideways-glance comparison;
+it does not establish an Old Chinese root.
+
+**Next review batches.** Continue at 08-01. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
