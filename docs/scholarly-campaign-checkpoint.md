@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 364 bounded series
+It covers 1,305 historical series identifiers, with 366 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2927,8 +2927,15 @@ reading evidence attached to the 𩰤 image. Separate
 洰 water abundance from 渠 ‘canal’. The older relationship
 of the rounded and unrounded readings remains open.
 
+**䀠 and 瓜 reviewed.** In the open-rhyme group, the exact
+departure of 懼 is distinguished from the inherited level
+reading preserved as evidence in the separate 02-07 block.
+The K. 778 review remains separate. 瓜 keeps the inherited
+readings, distinguishes both exact 窊 cuts, and leaves 瓠
+with its written phonetic 夸.
+
 **Next review batches.** Continue in Schuessler order
-with 01-20 䀠, 01-21 瓜, 01-22 寡/夸 and 01-23 于, then the
+with 01-22 寡/夸, 01-23 于, 01-24 羽, 01-25 禹 and 01-26 雨, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

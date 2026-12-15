@@ -214,6 +214,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kae} ‘a textile of the southern commandery', cloth)
         self.assertIn(r'\textit{kaeH} ‘a textile used as 賨 cloth’', cloth)
 
+    def test_qu_keeps_both_glance_cuts_and_a_departing_fear_reading(self):
+        body = self.entry('01-20').split(r'\par ', 1)[0]
+        head, branch = body.split(r'\item {\Large{瞿}}', 1)
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)\}', head), ['kiuH', 'kiu'])
+        fear = branch.split('\n懼', 1)[1].split('\n癯', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)\}', fear), ['giuH'])
+
     def test_ju_separates_the_tree_cut_and_two_image_readings(self):
         body = self.entry('01-19').split(r'\par ', 1)[0]
         tree = body.split('\n柜', 1)[1].split('\n蚷', 1)[0]

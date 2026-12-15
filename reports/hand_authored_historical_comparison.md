@@ -2526,3 +2526,14 @@ The three changes are exact unrounded `kiəX` for 柜,
 independently sourced 集韻 `giu` and `giuX` for 蚷, and
 the addition of the 說文 cut `giəX` to the inherited
 rounded `giuX` for the 𩰤 image. Frozen curation is unchanged.
+
+### Chapter 1: 䀠 and 瓜
+
+The book has 9,606 parsed occurrences across 1,246 series.
+The original comparison now has 631 identical displays,
+208 display-only differences and 73 reading-set differences.
+Nine inherited 瓜 occurrences gain glosses with unchanged
+readings. Frozen curation has 6,099 exact, 245 partial,
+27 different and 106 no-reading keys. 䀠 gains `kiu`,
+瞿 gains `kiuH`, and 懼 changes from inherited `giu`
+to exact `giuH` in 01-20. No no-reading disposition changes.
