@@ -1561,6 +1561,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         for graph in ('棉', '矏', '蝒', '𧉄'):
             self.assertNotIn(f'\n{graph}\n', body)
 
+    def test_yan_separates_exact_head_and_river_readings(self):
+        body = self.entry('24-14')
+        head, rest = body.split('\n嘕\n', 1)
+        smile = rest.split('\n蔫\n', 1)[0]
+        rivers = body.split('\n漹\n', 1)[1].split('\n䗡\n', 1)[0]
+        self.assertIn(r'\textit{qien} ‘where or how', head)
+        self.assertIn(r'\textit{yien} ‘a grammatical particle', head)
+        self.assertIn(r'\textit{qiən} ‘where or how', head)
+        self.assertNotIn(r'\textit{hien}', head)
+        self.assertIn(r'\textit{hien} ‘smile or laugh', smile)
+        self.assertIn(r'\textit{yien} ‘a river said to rise in Xihe', rivers)
+        self.assertIn(r'\textit{qiənH} ‘a river in Yicheng', rivers)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

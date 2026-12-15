@@ -1863,3 +1863,13 @@ are 5,945 exact, 199 partial, 16 different, and 317 without
 parsed same-series readings. 綿 and 緜 both match. All four
 local differences are display-only.
 Prior dispositions leave 235 unadjudicated no-reading flags.
+
+### 24-14 焉: distinguish the three exact cuts and their glosses
+
+The book has 8,821 parsed occurrences across 1,057 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,946 exact, 200 partial, 16 different, and 315 without
+parsed same-series readings. 嘕 matches; 焉 partially matches,
+with comparative `hien` kept outside its exact inventory.
+Three local surfaces differ in readings and three in display only.
+Prior dispositions leave 233 unadjudicated no-reading flags.
