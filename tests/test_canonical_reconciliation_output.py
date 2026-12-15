@@ -1918,6 +1918,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{qwenH} ‘the curved part of a collar or sleeve’', extensions)
         self.assertIn('Co-rhyming 㾓, 弲, 剈 and 蜎 contain 肙', commentary)
 
+    def test_tian_separates_tun_surname_and_swallowing_cuts(self):
+        body, commentary = self.entry('32-15').split(r'\par ', 1)
+        tun = body.split('\n吞\n', 1)[1].split('\n祆\n', 1)[0]
+        self.assertIn(r'\textit{then} ‘a surname’', tun)
+        self.assertIn(r'\textit{thən} ‘swallow or gulp down’', tun)
+        self.assertIn(r'\textit{thenX} ‘an earthworm', body)
+        self.assertNotIn('\n忝\n', body)
+        self.assertIn('36-17 (K. 1247c)', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

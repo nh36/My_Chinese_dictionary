@@ -2157,3 +2157,12 @@ its 烏玄 reading or add the 因 graph 𪔗 to this series.
 The graphic inventory also gives 奫 at 於倫 and 裫 at 烏縣;
 neither takes the pool reading.
 Prior dispositions leave 175 unadjudicated no-reading flags.
+
+### 32-15 天/吞: distinguish the surname and the swallowing word
+
+The book has 8,977 parsed occurrences across 1,087 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,996 exact, 205 partial, 20 different, and 256 without
+parsed same-series readings. Both frozen proposals match.
+The four local differences are display-only.
+Prior dispositions leave 173 unadjudicated no-reading flags.
