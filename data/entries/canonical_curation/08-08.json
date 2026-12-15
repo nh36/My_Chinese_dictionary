@@ -1082,5 +1082,114 @@
     "base_root": "quek",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "08-08-役-yiwek",
+      "status": "approved",
+      "target": {
+        "character": "役",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6292"
+        }
+      },
+      "reading": "yiwek",
+      "english": "serve on frontier garrison duty",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3662",
+        "url": "https://ytenx.org/kyonh/sieux/3662/"
+      },
+      "fanqie": "營隻切"
+    },
+    {
+      "id": "08-08-疫-yiwek",
+      "status": "approved",
+      "target": {
+        "character": "疫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6294"
+        }
+      },
+      "reading": "yiwek",
+      "english": "an epidemic affecting the people",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3662",
+        "url": "https://ytenx.org/kyonh/sieux/3662/"
+      },
+      "fanqie": "營隻切"
+    },
+    {
+      "id": "08-08-垼-yiwek",
+      "status": "approved",
+      "target": {
+        "character": "垼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6293"
+        }
+      },
+      "reading": "yiwek",
+      "english": "an earthen stove for a funeral or an opening of a kiln, as for preceding 坄",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3662",
+        "url": "https://ytenx.org/kyonh/sieux/3662/"
+      },
+      "fanqie": "營隻切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "08-08-疫-yiwek-add",
+      "status": "approved",
+      "target": {
+        "character": "疫",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6294"
+        }
+      },
+      "add_display_forms": [
+        "yiwek"
+      ],
+      "provenance": "Exact Guangyun 營隻 witness."
+    },
+    {
+      "id": "08-08-垼-yiwek-add",
+      "status": "approved",
+      "target": {
+        "character": "垼",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6293"
+        }
+      },
+      "add_display_forms": [
+        "yiwek"
+      ],
+      "provenance": "Exact Guangyun 營隻 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The three exact graphs belong to one received cut. Retain the inherited yiek display as a comparison rather than assigning the two spelling traditions different received rhymes. 垼 follows 坄, not the epidemic entry. The separately headed 度侯 坄 concerns a pottery opening and does not add an exact level reading to 垼.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "08-08, p. 130"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 851"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1026, 3662"
+      }
+    ]
   }
 }

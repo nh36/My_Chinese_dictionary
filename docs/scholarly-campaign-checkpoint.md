@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 694 bounded series
+It covers 1,305 historical series identifiers, with 697 bounded series
 reviews complete. Of the 1,305 identifiers, 1,260 are in the canonical
 document plan and 45 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3650,7 +3650,13 @@ exact cuts describe a dog looking; only 古闃 gives the ape
 gloss. Distinguish the received shrike 鶪 and printed 鵙
 from aspirated 闃, the silence word.
 
-**Next review batches.** Continue at 08-07. Clearing the frozen
+**砉, 役 and 畫 reviewed.** Keep both checked sound cuts.
+Distinguish frontier service, epidemic and the clay stove; exact
+垼 follows 坄 and does not inherit its separate level cut.
+Departing 畫 depicts, while the checked form plans or divides;
+both 繣 cuts describe discord.
+
+**Next review batches.** Continue at 08-10. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

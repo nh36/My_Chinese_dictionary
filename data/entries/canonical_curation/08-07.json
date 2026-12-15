@@ -258,5 +258,68 @@
     "base_root": "quek",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "08-07-砉-hwaek",
+      "status": "approved",
+      "target": {
+        "character": "砉",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9182"
+        }
+      },
+      "reading": "hwaek",
+      "english": "a sound in the cited Zhuangzi passage",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3619",
+        "url": "https://ytenx.org/kyonh/sieux/3619/"
+      },
+      "fanqie": "虎伯切"
+    },
+    {
+      "id": "08-07-砉-hwek",
+      "status": "approved",
+      "target": {
+        "character": "砉",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9182"
+        }
+      },
+      "reading": "hwek",
+      "english": "the sound of things coming apart",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3692",
+        "url": "https://ytenx.org/kyonh/sieux/3692/"
+      },
+      "fanqie": "呼狊切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two checked cuts are both headed. The 虎伯 entry cites the Zhuangzi and explicitly refers to 呼狊. Preserve both transmitted forms without inventing two independent sound words. The spelling-based comparison to 狊 (\\gsclink{08-06}) is not identity with the dog gloss.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "08-07, p. 130"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1260f"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3619, 3692"
+      },
+      {
+        "work": "莊子",
+        "citation": "養生主"
+      }
+    ]
   }
 }

@@ -3512,6 +3512,14 @@ parsed occurrences across 1,259 series. The printed
 shrike variant does not become a second exact head.
 The original and frozen comparisons are unchanged.
 
+### Chapter 8: 砉, 役 and 畫
+
+The shared exact 營隻 cut makes `08-08.json[1]` and
+`[2]` partial without displacing their archived forms.
+The frozen comparison has 5,833 exact, 502 partial,
+36 different and 106 adjudicated literal no-reading
+keys. The parsed and original counts are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

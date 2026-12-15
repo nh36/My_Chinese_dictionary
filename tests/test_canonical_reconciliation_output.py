@@ -1121,6 +1121,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_yi_distinguishes_service_stove_and_epidemic_at_one_exact_cut(self):
+        service, stove = self.entry('08-08').split('\n垼', 1)
+        stove, epidemic = stove.split('\n疫', 1)
+        self.assertIn(r'\textit{yiwek} ‘serve on frontier garrison duty’', service)
+        self.assertIn(r'\textit{yiwek} ‘an earthen stove', stove)
+        self.assertIn(r'\textit{yiwek} ‘an epidemic affecting the people’', epidemic)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
