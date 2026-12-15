@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 748 bounded series
+It covers 1,305 historical series identifiers, with 752 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3784,7 +3784,14 @@ words keep their own glosses, and printed departing 叩 remains
 an inherited comparison. The sources do not settle every
 historical graphic relationship.
 
-**Next review batches.** Continue at 10-04. Clearing the frozen
+**寇, 后, 侯 and 厚 reviewed.** The role of 完 in 寇
+remains open. Retain the two ruler cuts of 后 and do not
+transfer the meanings of 後. Distinguish the archery target
+from the arrowhead and the fitted arrow. The two 厚 cuts
+both concern thickness; their definitions do not require a
+strict division between adjective and noun.
+
+**Next review batches.** Continue at 10-08. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

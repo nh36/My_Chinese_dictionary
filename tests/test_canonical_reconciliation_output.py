@@ -1264,6 +1264,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{giu} ‘in 冤句, a county in Caozhou’', clause)
         self.assertIn(r'\textit{kuwH} ‘manage, in 句當;', clause)
 
+    def test_chapter_ten_distinguishes_target_arrowhead_and_fitted_arrow(self):
+        target, arrow = self.entry('10-06').split('\n鍭', 1)
+        self.assertIn('also an archery target', target)
+        self.assertIn(r'\textit{ḫuw} ‘an arrowhead’', arrow)
+        self.assertIn(r'\textit{ḫuwH} ‘an arrow with a metal head and trimmed feathers’', arrow)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
