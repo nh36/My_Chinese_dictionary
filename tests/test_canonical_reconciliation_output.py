@@ -1028,6 +1028,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertNotIn(rf'\textit{{{reading}}}', double_stream)
             self.assertIn(rf'\textit{{{reading}}}', single_stream)
 
+    def test_sun_keeps_the_departing_head_and_the_level_grass_under_xun(self):
+        body = self.entry('34-28').split(r'\par ', 1)[0]
+        head = body.split('\n蓀\n', 1)[0]
+        branch = body.split(r'\item {\Large{遜}}', 1)[1]
+        self.assertIn(r'\textit{swən} ‘grandchild', head)
+        self.assertIn(r'\textit{swənH} ‘yield', head)
+        parent, herb = branch.split('\n䕖\n', 1)
+        self.assertIn(r'\textit{swənH} ‘flee', parent)
+        self.assertIn(r'\textit{swən} ‘an aromatic herb', herb)
+        self.assertNotIn('\n潠\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

@@ -1368,3 +1368,14 @@ and 甽 retain their inherited readings and add the independently
 attested readings. Three local surfaces flag additions and
 four differ only in display. The prior dispositions leave 393
 unadjudicated no-reading flags.
+
+### 34-28 孫: separate descent from deference and nest the 遜 spelling
+
+The book has 8,322 parsed occurrences across 1,006 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,840 exact, 153 partial, 13 different, and 471 without
+parsed same-series readings. 蓀, 遜 and 愻 match exactly;
+孫 is partial because the departing reading joins the level
+reading. Two local surfaces flag the addition and six differ
+only in display. The prior dispositions leave 389 unadjudicated
+no-reading flags.
