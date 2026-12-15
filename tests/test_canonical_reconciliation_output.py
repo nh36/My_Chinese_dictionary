@@ -779,6 +779,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{dẓiwenH} ‘prepare, the Shuowen spelling with 孨’', completion)
         self.assertNotIn('\n輚\n', body)
 
+    def test_shan_keeps_the_two_fish_readings_and_the_exact_immortal_spellings(self):
+        body = self.entry('24-45').split(r'\par ', 1)[0]
+        fish = body.split('\n汕\n', 1)[1].split('\n訕\n', 1)[0]
+        self.assertIn(r'\textit{ṣeanX} ‘of fish, rise', fish)
+        self.assertIn(r'\textit{ṣaenH} ‘of fish, swim', fish)
+        rising = body.split('\n仚\n', 1)[1].split('\n秈\n', 1)[0]
+        self.assertIn(r'\textit{hien} ‘rise lightly', rising)
+        self.assertNotIn(r'\textit{sien}', rising)
+        self.assertIn('\n僊\n', body.split(r'\item {\Large{仙}}', 1)[1])
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

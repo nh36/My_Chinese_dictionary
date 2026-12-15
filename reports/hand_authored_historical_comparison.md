@@ -1103,3 +1103,13 @@ parsed same-series readings. 轏 matches exactly; 孱, 潺 and
 僝 expand. Two historical surfaces differ only in display and
 six expand. The placement and head-graph dispositions leave
 491 unadjudicated flags.
+
+### 24-45 山: keep the two fish readings and distinguish 仚 from 仙
+
+The book has 8,089 parsed occurrences across 980 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,767 exact, 128 partial, 13 different, and 569 without
+parsed same-series readings. 山, 訕 and 仙 match exactly;
+汕 expands. Nine historical surfaces differ only in display
+and three expand. The placement and head-graph dispositions
+leave 487 unadjudicated flags.
