@@ -3175,6 +3175,15 @@ wood and a county name. The total is **9,689 occurrences
 across 1,250 series**. No original-hand or frozen curated
 comparison changes.
 
+### Chapter 5: 麥 and 來
+
+Restoring inactive 05-22 adds eleven parsed occurrences,
+bringing the book to **9,700 occurrences across 1,251
+series**. The checked wheat and level arrival heads
+remain distinct. The spelling references for 勑 and 猍
+follow 徠 and 𧳟 respectively. No original-hand or
+frozen curated comparison changes.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

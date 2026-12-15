@@ -972,6 +972,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{lik} ‘the name of a county in Pingyuan’', wood)
         self.assertIn(r'\textit{lək} ‘the grain of wood; also a county name’', wood)
 
+    def test_mai_keeps_wheat_separate_from_lai_and_its_spelling_references(self):
+        wheat, arrival = self.entry('05-22').split(r'\item {\Large{來}}', 1)
+        self.assertIn(r'\textit{meak} ‘wheat', wheat)
+        self.assertIn(r'\textit{ləy} ‘come, arrive or return', arrival)
+        self.assertIn(r'\textit{ləy} ‘a wild cat, as for preceding 𧳟’', arrival)
+        self.assertIn(r'\textit{ləyH} ‘labour, as for preceding 徠’', arrival)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 613 bounded series
-reviews complete. Of the 1,305 identifiers, 1,253 are in the canonical
-document plan and 52 remain outside it.
+It covers 1,305 historical series identifiers, with 614 bounded series
+reviews complete. Of the 1,305 identifiers, 1,254 are in the canonical
+document plan and 51 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-50 have none. The three originally flagged as cross-reference-only have
+49 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3429,8 +3429,12 @@ and 朸. The taboo use of 轡 does not make it a reading
 of 勒. 賊 has one checked head for robbery and the
 transmitted explanation of injuring.
 
-**Next review batches.** Finish the separate 05-22 麥/來
-restoration, then continue at 05-24. Clearing the frozen
+**麥 and 來 restored.** Activate 05-22 with the checked
+wheat word and the distinct level arrival word. Keep
+paired 萊, 徠 and 逨. The immediate received references
+are 勑 to 徠 and 猍 to 𧳟.
+
+**Next review batches.** Continue at 05-24. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
