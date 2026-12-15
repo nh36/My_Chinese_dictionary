@@ -1743,3 +1743,12 @@ are 5,924 exact, 184 partial, 14 different, and 355 without
 parsed same-series readings. 衮, 袞 and 蔉 match exactly.
 Five local surfaces differ in display only. Prior dispositions
 leave 273 unadjudicated no-reading flags.
+
+### 34-10 圂: distinguish housing, livestock and turbid water
+
+The book has 8,693 parsed occurrences across 1,044 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,925 exact, 186 partial, 14 different, and 352 without
+parsed same-series readings. 慁 matches; 圂 and 溷 expand.
+Two local surfaces differ in readings and one in display only.
+Prior dispositions leave 270 unadjudicated no-reading flags.

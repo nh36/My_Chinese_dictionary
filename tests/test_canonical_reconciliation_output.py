@@ -1425,6 +1425,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kwənX} ‘of a large body of water', other)
         self.assertNotIn('\n輥\n', body)
 
+    def test_hun_distinguishes_the_livestock_reading_and_stifling_heat(self):
+        body = self.entry('34-10')
+        enclosure, rest = body.split('\n慁\n', 1)
+        water = rest.split('\n溷\n', 1)[1]
+        self.assertIn(r'\textit{ḫwənH} ‘a privy; a pig enclosure’', enclosure)
+        self.assertIn(r'\textit{ḫwaenH} ‘grain-fed domestic animals', enclosure)
+        self.assertIn('\n㥵\n', rest)
+        self.assertIn(r'\textit{ḫwən} ‘oppressive or stifling heat’', water)
+        self.assertNotIn('\n混\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
