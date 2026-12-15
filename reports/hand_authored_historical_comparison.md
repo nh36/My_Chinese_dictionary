@@ -2654,3 +2654,14 @@ Mand2MC NWH `ziə` for exact 似魚, not because a reading
 was dropped. The frozen counts are 6,098 exact, 245 partial,
 28 different and 106 literal no-reading keys; none of the
 no-reading keys is unadjudicated.
+
+### Chapter 1: Two rabbit witnesses
+
+The book has 9,637 parsed occurrences across 1,246 series.
+The original comparison now has 476 identical displays,
+328 display-only differences and 108 reading-set differences.
+Original 01-44 菟 gains the exact dodder reading alongside
+the place name. The frozen 01-46 菟 key now partially matches
+because the same additional cut is present in that separate
+printed series. The frozen counts are 6,097 exact, 246 partial,
+28 different and 106 literal no-reading keys, all adjudicated.

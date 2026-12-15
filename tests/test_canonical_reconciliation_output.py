@@ -295,6 +295,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ziə} ‘walk slowly or unhurriedly', slow)
         self.assertNotIn(r'\textit{zjo}', slow)
 
+    def test_rabbit_witnesses_keep_the_place_and_plant_readings_separate(self):
+        inherited = self.entry('01-44')
+        printed = self.entry('01-46')
+        for witness in (inherited, printed):
+            body = witness.split(r'\par ', 1)[0]
+            self.assertIn(r'\textit{du} ‘in 菟丘, a place name’', body)
+            self.assertIn(r'\textit{thuH} ‘dodder, in 菟絲', body)
+        self.assertIn(r'K. 83n 埜', inherited)
+        self.assertIn(r'\gsclink{01-43}', inherited)
+        self.assertIn(r'\gsclink{01-44}', printed)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

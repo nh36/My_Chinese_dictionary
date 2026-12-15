@@ -1482,8 +1482,8 @@
     {
       "gsc_id": "01-44",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-44}\n\\paragraph{\\textoversetlarge{01-44}{\\huge{兔}}}\n%兔\t%tu4\n{\\large{ta}},\n\\textit{thuH};\t%thuH\t0063a\n菟\t%tu2\n{\\large{\\textsuperscript{herb:}ta}},\n\\textit{du};\t%du\t0063c",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-44}\n\\paragraph{\\textoversetlarge{01-44}{\\huge{兔}}}\n%兔\t%tu4\n{\\large{ta}},\n\\textit{thuH} ‘a hare or rabbit’;\t%thuH\t0063a\n菟\t%tu2\n{\\large{\\textsuperscript{herb:}ta}},\n\\textit{du} ‘in 菟丘, a place name’;\t%du\t0063c\n\\textit{thuH} ‘dodder, in 菟絲; also a surname’;\n\n% Proposed additions from imported sources for 01-44\n\\par The two witnesses have different headings. Schuessler prints K. 83n 埜 here and compares it with 野, whose spellings and exact readings are treated in \\gsclink{01-43}. The inherited 01-44 block instead gives K. 63 兔 and 菟. Preserve that block as its own witness. The exact 兔 head names the hare or rabbit, whereas the 同都 菟 occurs in the place name 菟丘. The same graph has the independent 湯故 cut of the dodder word. See the printed K. 63 series \\gsclink{01-46}; the mismatch does not make 埜 part of the rabbit series.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-44:1",
@@ -1497,7 +1497,11 @@
               "兔"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-44-兔-attested-readings",
+            "01-44-菟-attested-readings"
+          ]
         }
       ]
     },
@@ -1527,7 +1531,7 @@
       "gsc_id": "01-46",
       "kind": "integrated_entry",
       "render_mode": "generated_missing_series",
-      "rendered_latex": "\\gsctarget{01-46}\n\\paragraph{\\textoversetlarge{01-46}{\\huge{兔}}}\n{\\large{l\\textoverset{a}{a}₂}},\n\\textit{thuH};\t%0063a\n菟\t%tu2\n{\\large{\\textsuperscript{herb˸}l\\textoverset{a}{a}}},\n\\textit{du};\t%0063c"
+      "rendered_latex": "\\gsctarget{01-46}\n\\paragraph{\\textoversetlarge{01-46}{\\huge{兔}}}\n{\\large{l\\textoverset{a}{a}₂}},\n\\textit{thuH} ‘a hare or rabbit’;\t%0063a\n菟\t%tu2\n{\\large{\\textsuperscript{herb˸}l\\textoverset{a}{a}}},\n\\textit{du} ‘in 菟丘, a place name’;\t%0063c\n\\textit{thuH} ‘dodder, in 菟絲; also a surname’;\n\\par Schuessler prints K. 63 here, with the hare and plant graphs. The Shuowen takes 兔 as a depiction of the animal. Both it and the dodder form 菟 appear independently under 湯故; the 同都 菟 instead occurs in 菟丘. Karlgren distinguishes the readings and records a loan use of the plant graph for the animal. This does not make every occurrence of 菟 a rabbit word. The earlier relationship between the plant name and the animal name is open. Keep the original hand heading and its distinct provenance in \\gsclink{01-44}."
     },
     {
       "gsc_id": "01-47",

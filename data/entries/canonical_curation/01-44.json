@@ -1,0 +1,93 @@
+{
+  "id": "01-44",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-44",
+    "rhyme_section": 1,
+    "series_number": 44,
+    "k_tokens": [
+      "83n"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 80
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-44-兔-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-44:1",
+      "character": "兔",
+      "before": "\\textit{thuH};\t%thuH\t0063a",
+      "after": "\\textit{thuH} ‘a hare or rabbit’;\t%thuH\t0063a",
+      "readings": [
+        {
+          "reading": "thuH",
+          "fanqie": "湯故切",
+          "english_gloss": "a hare or rabbit",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2346",
+            "url": "https://ytenx.org/kyonh/sieux/2346/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-44-菟-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-44:1",
+      "character": "菟",
+      "before": "\\textit{du};\t%du\t0063c",
+      "after": "\\textit{du} ‘in 菟丘, a place name’;\t%du\t0063c\n\\textit{thuH} ‘dodder, in 菟絲; also a surname’;",
+      "readings": [
+        {
+          "reading": "du",
+          "fanqie": "同都切",
+          "english_gloss": "in 菟丘, a place name",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 282",
+            "url": "https://ytenx.org/kyonh/sieux/282/"
+          }
+        },
+        {
+          "reading": "thuH",
+          "fanqie": "湯故切",
+          "english_gloss": "dodder, in 菟絲; also a surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2346",
+            "url": "https://ytenx.org/kyonh/sieux/2346/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two witnesses have different headings. Schuessler prints K. 83n 埜 here and compares it with 野, whose spellings and exact readings are treated in \\gsclink{01-43}. The inherited 01-44 block instead gives K. 63 兔 and 菟. Preserve that block as its own witness. The exact 兔 head names the hare or rabbit, whereas the 同都 菟 occurs in the place name 菟丘. The same graph has the independent 湯故 cut of the dodder word. See the printed K. 63 series \\gsclink{01-46}; the mismatch does not make 埜 part of the rabbit series.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-44, p. 55"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 83n"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 63, 83n"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 282, 2346"
+      }
+    ]
+  }
+}

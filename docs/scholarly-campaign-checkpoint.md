@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 387 bounded series
+It covers 1,305 historical series identifiers, with 389 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3003,9 +3003,15 @@ reed-head readings of 荼. Keep river 涂 apart from
 mud and plaster 塗. Exact 似魚 徐 uses Mand2MC
 `ziə`; the frozen `zjo` is Baxter notation.
 
+**Both 兔 witnesses reviewed.** 01-44 prints
+埜 in Schuessler and retains the independent hand 兔
+heading. The printed K. 63 series is 01-46.
+Both rabbit witnesses distinguish 同都 菟丘
+from 湯故 菟絲. The earlier plant and animal
+relationship remains open.
+
 **Next review batches.** Continue in Schuessler order
-with the still-unclosed 01-44 and 01-46 兔
-witnesses and 01-45 舁/與/舉, then the
+with 01-45 舁/與/舉, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

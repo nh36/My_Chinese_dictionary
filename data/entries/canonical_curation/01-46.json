@@ -669,5 +669,103 @@
     "base_root": "l\\textoverset{a}{a}",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_decisions": [
+    {
+      "id": "01-46-菟-departing",
+      "status": "approved",
+      "target": {
+        "character": "菟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "580"
+        }
+      },
+      "add_display_forms": [
+        "thuH"
+      ],
+      "provenance": "Separate exact Guangyun 湯故 entry, 小韻 2346."
+    }
+  ],
+  "canonical_reading_glosses": [
+    {
+      "id": "01-46-兔-thuH",
+      "status": "approved",
+      "target": {
+        "character": "兔",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "579"
+        }
+      },
+      "reading": "thuH",
+      "fanqie": "湯故切",
+      "english": "a hare or rabbit",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2346",
+        "url": "https://ytenx.org/kyonh/sieux/2346/"
+      }
+    },
+    {
+      "id": "01-46-菟-du",
+      "status": "approved",
+      "target": {
+        "character": "菟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "580"
+        }
+      },
+      "reading": "du",
+      "fanqie": "同都切",
+      "english": "in 菟丘, a place name",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 282",
+        "url": "https://ytenx.org/kyonh/sieux/282/"
+      }
+    },
+    {
+      "id": "01-46-菟-thuH",
+      "status": "approved",
+      "target": {
+        "character": "菟",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "580"
+        }
+      },
+      "reading": "thuH",
+      "fanqie": "湯故切",
+      "english": "dodder, in 菟絲; also a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2346",
+        "url": "https://ytenx.org/kyonh/sieux/2346/"
+      }
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Schuessler prints K. 63 here, with the hare and plant graphs. The Shuowen takes 兔 as a depiction of the animal. Both it and the dodder form 菟 appear independently under 湯故; the 同都 菟 instead occurs in 菟丘. Karlgren distinguishes the readings and records a loan use of the plant graph for the animal. This does not make every occurrence of 菟 a rabbit word. The earlier relationship between the plant name and the animal name is open. Keep the original hand heading and its distinct provenance in \\gsclink{01-44}.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-46, p. 56"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 63"
+      },
+      {
+        "work": "說文解字",
+        "citation": "兔部 兔"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0063a"
+      }
+    ]
   }
 }
