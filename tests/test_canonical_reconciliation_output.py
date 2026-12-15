@@ -600,6 +600,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{chiaṅ} ‘a musician or performer’', flourishing)
         self.assertIn(r'\textit{chiaṅH} ‘lead or guide’', flourishing)
 
+    def test_yang_preserves_separate_injury_water_and_sheep_group_glosses(self):
+        sunlight = self.entry('03-38')
+        for form, gloss in (
+            ('śiaṅ', 'injure or harm'),
+            ('śiaṅH', 'die before adulthood'),
+            ('thaṅ', 'rush or thrust forward'),
+            ('śiaṅ', 'water flowing copiously'),
+            ('thaṅH', 'hot liquid'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}', sunlight)
+        sheep = self.entry('03-39')
+        self.assertIn(r'\textit{dziaṅ} ‘weak’', sheep)
+        self.assertIn(r'\textit{yaṅ} ‘pretend or deceive', sheep)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

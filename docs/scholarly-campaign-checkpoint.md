@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 491 bounded series
+It covers 1,305 historical series identifiers, with 496 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3184,8 +3184,14 @@ of 永 and 宕 distinct from the received glosses.
 from sovereign and preserve the three 長 cuts without
 settling the early graph's interpretation.
 
-**Next review batches.** Continue with 03-36–03-40
-(丈, 鬯, 昜, 羊 and 商), then through the other
+**丈, 鬯, 昜, 羊 and 商 reviewed.** Keep the textual
+departing 杖 distinct from the exact head. Separate
+the exact premature-death 傷 from injury, retain the
+three 盪 and 湯 cuts, and distinguish the two 佯, 洋
+and 詳 heads. Keep 𧶜 trade and the 商 comparisons distinct.
+
+**Next review batches.** Continue with 03-41–03-45
+(象, 襄, 良, 兩 and 量), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
