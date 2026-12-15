@@ -3252,6 +3252,14 @@ occurrences across 1,252 series**. The departing form is
 the printed comparison, not an exact 廣韻 head. The
 original-hand and frozen curated counts are unchanged.
 
+### Chapter 6: 䧹
+
+Restoring inactive 06-08 adds four parsed occurrences,
+bringing the book to **9,708 across 1,253 series**.
+The later head 䧹 does not replace exact 廣韻 鷹,
+and both 應 cuts are retained. The original-hand and
+frozen curated counts are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
