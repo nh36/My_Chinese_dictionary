@@ -971,6 +971,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{sinH} ‘sincere', heart)
         self.assertNotIn(r'\textit{śin}', variants)
 
+    def test_shen_does_not_import_co_rhyming_graphs_into_doubled_sheng(self):
+        body = self.entry('32-37').split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{ṣin} ‘numerous or standing together', body)
+        for graph in ('莘', '詵', '燊'):
+            self.assertNotIn(f'\n{graph}\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

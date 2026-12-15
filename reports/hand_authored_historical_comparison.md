@@ -1303,3 +1303,12 @@ parsed same-series readings. 信 is partial because the level
 reading joins the retained departing reading; the one local
 historical surface flags that addition. The prior dispositions
 leave 414 unadjudicated no-reading flags.
+
+### 32-37 甡: distinguish doubled 生 from the same-rhyme graphs
+
+The book has 8,270 parsed occurrences across 1,000 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,823 exact, 146 partial, 13 different, and 495 without
+parsed same-series readings. 甡 matches exactly; the one
+historical surface differs only in display. The prior
+dispositions leave 413 unadjudicated no-reading flags.

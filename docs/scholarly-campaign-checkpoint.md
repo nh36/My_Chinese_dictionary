@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 1,003 are in the
-canonical document plan and 302 remain outside it.
-Of the inactive identifiers, 248 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 1,004 are in the
+canonical document plan and 301 remain outside it.
+Of the inactive identifiers, 247 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 496 same-series no-reading flags, 456 are in unclosed
+Of 495 same-series no-reading flags, 455 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 415 unclosed-series no-reading flags outside these
+That leaves 414 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 414 flags are in inactive
+the sell word 賣 `meaH`. The other 413 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1764,7 +1764,19 @@ The relationship of the sincerity and duration uses remains
 open. The single frozen key retains its departing reading
 and adds the level one.
 
+**32-37 甡 — bounded review complete.** The one graph and
+reading preserve doubled 生 in the Odes word for a multitude.
+莘, 詵 and 燊 share its Guangyun small rhyme, but their
+graphic structures differ. The graphic repetition does not
+establish the phonological relationship to 生. The sole
+frozen key matches, and the historical surface differs only
+in display.
+
 ## Deferred expansion beyond the reviewed series
+
+- **32-37 later spellings and derivatives:** Compare 甧 and
+  the later alternants listed for 甡 with their own witnesses
+  before assigning the core Guangyun reading to them.
 
 - **32-36 later alternate spellings:** Compare the transmitted
   variants 𡥪 and 䚱 and the separate modern simplification
