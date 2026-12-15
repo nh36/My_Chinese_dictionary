@@ -214,6 +214,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kae} ‘a textile of the southern commandery', cloth)
         self.assertIn(r'\textit{kaeH} ‘a textile used as 賨 cloth’', cloth)
 
+    def test_kua_distinguishes_four_crossing_cuts_and_level_hollowing(self):
+        body = self.entry('01-22').split('\n跨', 1)[1]
+        cross, rest = body.split('\n荂', 1)
+        hollow = rest.split('\n刳', 1)[1].split('\n郀', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)\}', cross),
+                         ['khuH', 'khwae', 'khwaeX', 'khwaeH'])
+        self.assertRegex(hollow, r'\\textit\{khu\} ‘cut open')
+        self.assertNotRegex(hollow, r'\\textit\{khuH\} ‘cut open')
+
     def test_qu_keeps_both_glance_cuts_and_a_departing_fear_reading(self):
         body = self.entry('01-20').split(r'\par ', 1)[0]
         head, branch = body.split(r'\item {\Large{瞿}}', 1)

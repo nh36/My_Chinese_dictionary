@@ -2537,3 +2537,13 @@ readings. Frozen curation has 6,099 exact, 245 partial,
 27 different and 106 no-reading keys. 䀠 gains `kiu`,
 瞿 gains `kiuH`, and 懼 changes from inherited `giu`
 to exact `giuH` in 01-20. No no-reading disposition changes.
+
+### Chapter 1: 寡 and 夸
+
+The book has 9,614 parsed occurrences across 1,246 series.
+The original comparison now has 618 identical displays,
+217 display-only differences and 77 reading-set differences.
+The four new reading-set flags in 01-22 are 跨 (added
+`khwae` and `khwaeX`), 荂 (added `phiu`), 刳 (level `khu`
+replaces departing `khuH`) and 洿 (added `ḫuX`). The frozen
+counts and no-reading dispositions are unchanged.
