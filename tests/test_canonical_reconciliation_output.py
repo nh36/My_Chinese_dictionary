@@ -1772,6 +1772,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('writes the stone word as 玟, not 玫', commentary)
         self.assertIn(r'\gsclink{33-36}', commentary)
 
+    def test_gui_separates_hill_and_plant_glosses_and_their_cuts(self):
+        body = self.entry('28-02').split(r'\par ', 1)[0]
+        head, old = body.split('\n㱕\n', 1)
+        old, hill = old.split('\n巋\n', 1)
+        hill, plant = hill.split('\n蘬\n', 1)
+        self.assertIn(r'\textit{kiwɨy} ‘return home', head)
+        self.assertIn(r'\textit{kiwɨy} ‘return or marry', old)
+        self.assertIn(r'\textit{khwiy} ‘a group of low hills', hill)
+        self.assertIn(r'\textit{khwiyX} ‘high and steep', hill)
+        self.assertNotIn(r'\textit{khiwɨy}', hill)
+        for reading in ('khwiy', 'khwiyX', 'khiwɨy'):
+            self.assertIn(rf'\textit{{{reading}}} ‘a ', plant)
+        self.assertNotIn('\n皈\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

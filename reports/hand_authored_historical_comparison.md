@@ -2042,3 +2042,12 @@ defeats the conservative parser, but the readings are present
 in the book. None of the affected series contributes a
 frozen no-reading key at this checkpoint, so this diagnosis
 does not change the remaining queue.
+
+### 28-02 歸/㱕: distinguish the hills from the plants
+
+The book has 8,913 parsed occurrences across 1,075 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,975 exact, 205 partial, 17 different, and 280 without
+parsed same-series readings. 歸 and 巋 both match. All six
+local differences are display-only.
+Prior dispositions leave 197 unadjudicated no-reading flags.
