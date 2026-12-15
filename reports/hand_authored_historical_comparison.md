@@ -1609,3 +1609,13 @@ are 5,891 exact, 176 partial, 13 different, and 397 without
 parsed same-series readings. 冀, 兾 and 驥 match exactly.
 Six local surfaces differ in display only. Prior dispositions
 leave 315 unadjudicated no-reading flags.
+
+### 29-06 穴: distinguish the cave and swift-flight graphs and the later bird name
+
+The book has 8,556 parsed occurrences across 1,030 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,893 exact, 177 partial, 13 different, and 394 without
+parsed same-series readings. 穴 and 泬 match exactly; 鴥
+adds the 胡決 bird-name reading. One local surface differs
+in readings and two in display only. Prior dispositions
+leave 312 unadjudicated no-reading flags.

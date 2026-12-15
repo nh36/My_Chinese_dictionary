@@ -1280,6 +1280,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n覬\n', body)
         self.assertNotIn('\n𩥉\n', body)
 
+    def test_xue_separates_exact_swift_flight_from_the_later_bird_name(self):
+        body = self.entry('29-06')
+        bird = body.split('\n鴥\n', 1)[1].split('\n鴪\n', 1)[0]
+        exact = body.split('\n鴪\n', 1)[1].split(r'\par', 1)[0]
+        self.assertIn(r'\textit{yiwit} ‘fly swiftly, of a bird’', bird)
+        self.assertIn(r'\textit{ḫwet} ‘a bird name’', bird)
+        self.assertIn(r'\textit{yiwit} ‘fly swiftly’', exact)
+        self.assertNotIn(r'\textit{ḫwet}', exact)
+        self.assertNotIn('\n䆷\n', body)
+        self.assertNotIn('\n䆝\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
