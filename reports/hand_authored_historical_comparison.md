@@ -2323,3 +2323,13 @@ Six formerly unmatched keys now have same-series readings.
 The 𢀷 key at 33-04 and the 憖 key at 33-14 remain literal
 misses, adjudicated as the wrong printed graphs: 巹 and 甄
 respectively. 72 flags across 61 series remain unadjudicated.
+
+### Chapter 33: six further bounded reviews
+
+The book has 9,281 parsed occurrences across 1,191 series.
+The original comparison is unchanged. Frozen curation has 6,056
+exact, 226 partial, 24 different, and 171 no-reading keys.
+The two partial keys reflect the additional witnessed forms for
+薦 and 齔. 畚 and 本 use Mand2MC `pwonX` rather than the
+frozen `pwənX`, not a different fanqie. 糞 and 奮 match exactly.
+66 flags across 55 series remain unadjudicated.

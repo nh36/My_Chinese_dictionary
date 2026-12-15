@@ -112,6 +112,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('憖', zhen)
         self.assertRegex(zhen, r'\n籈\n[^\n]+\n\\textit\{cin\}[^;\n]+;\n\\textit\{kyien\}')
 
+    def test_chapter_33_preserves_independent_water_rice_and_sack_cuts(self):
+        manure = self.entry('33-32').split(r'\par ', 1)[0]
+        self.assertRegex(manure, r'\n瀵\n[^\n]+\n\\textit\{phiunH\}[^;\n]+;\n\\textit\{piunH\}')
+        self.assertRegex(manure, r'\n䆏\n[^\n]+\n\\textit\{biɨyX\}[^;\n]+;\n\\textit\{biɨyH\}')
+        spread = self.entry('33-33').split(r'\par ', 1)[0]
+        self.assertRegex(spread, r'\n𢅯\n[^\n]+\n\\textit\{biunX\}[^;\n]+;\n\\textit\{biunH\}')
+        self.assertRegex(spread, r'\n𢤬\n[^\n]+\n\\textit\{biunX\}')
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)

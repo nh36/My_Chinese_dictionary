@@ -1,0 +1,84 @@
+{
+  "id": "33-24",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "33-24",
+    "rhyme_section": 33,
+    "series_number": 24,
+    "k_tokens": [
+      "454"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 354
+  },
+  "resolved_series_root": {
+    "character": "齔",
+    "root": "tsit",
+    "display_root": "tsit",
+    "source": "Retained from the historical proposal for 33-24",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "齔",
+      "transliteration_latex": "{\\large{tsit₅}},",
+      "render_latex": "齔\n{\\large{tsit₅}},\n\\textit{chinX};\n\\textit{chinH};",
+      "mc_resolution": {
+        "display_forms": [
+          "chinX",
+          "chinH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "chinX",
+          "english": "shed the milk teeth",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1512",
+              "url": "https://ytenx.org/kyonh/sieux/1512/"
+            }
+          ],
+          "fanqie": "初謹切"
+        },
+        {
+          "status": "approved",
+          "reading": "chinH",
+          "english": "replace the milk teeth; the entry gives traditional ages",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2567",
+              "url": "https://ytenx.org/kyonh/sieux/2567/"
+            }
+          ],
+          "fanqie": "初覲切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The Guangyun enters the same tooth-changing word at 初謹 and 初覲. The two entries refer to each other with alternate cut spellings; only the departing entry gives the traditional ages for boys and girls. Mand2MC has the departing reading; the rising transcription keeps its initial in the same working notation. Schuessler prints both tones and, following Coblin, corrects the initial category in Karlgren. The received graph has 齒 and 匕. A possible earlier alternation is not evidence for two different words.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "33-24 (K. 454), p. 329"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 454"
+      },
+      {
+        "work": "Coblin 1983",
+        "citation": "p. 240, as cited by Schuessler"
+      }
+    ]
+  }
+}
