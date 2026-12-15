@@ -1401,3 +1401,14 @@ parsed same-series readings. 乏, 窆 and 貶 match exactly;
 and the cited rising reading. Two local surfaces flag additions
 and two differ only in display. The prior dispositions leave
 381 unadjudicated no-reading flags.
+
+### 36-09 弇: distinguish exact covering cuts and the dark-word vowel
+
+The book has 8,367 parsed occurrences across 1,009 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,847 exact, 158 partial, 13 different, and 459 without
+parsed same-series readings. 渰 matches exactly; 弇, 揜
+and 黭 retain their inherited readings and add the exact
+rhyme-book values. Eight local historical surfaces flag the
+reading changes. The prior dispositions leave 377
+unadjudicated no-reading flags.

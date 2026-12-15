@@ -1061,6 +1061,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n𪀐\n', body)
         self.assertNotIn('\n𩾳\n', body)
 
+    def test_yan_keeps_the_two_covering_cuts_and_the_inherited_dark_reading(self):
+        body = self.entry('36-09').split(r'\par ', 1)[0]
+        head = body.split('\n𢍔\n', 1)[0]
+        hand = body.split('\n揜\n', 1)[1].split('\n渰\n', 1)[0]
+        dark = body.split('\n黭\n', 1)[1].split('\n媕\n', 1)[0]
+        self.assertIn(r'\textit{kəm} ‘agree', head)
+        self.assertIn(r'\textit{qiemX} ‘cover', head)
+        self.assertIn(r'\textit{qamX} ‘cover something with the hand', hand)
+        self.assertIn(r'\textit{qəmX} ‘dark', dark)
+        self.assertIn(r'\textit{qamX} ‘dark', dark)
+        self.assertNotIn('\n掩\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
