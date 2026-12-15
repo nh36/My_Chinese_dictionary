@@ -1,0 +1,171 @@
+{
+  "id": "01-15",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-15",
+    "rhyme_section": 1,
+    "series_number": 15,
+    "k_tokens": [
+      "36",
+      "1236c"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 73
+  },
+  "proposed_additions": [
+    {
+      "character": "嗄",
+      "render_latex": "嗄\n\\textit{qaeyH};\n\\textit{ṣaeH};",
+      "mc_resolution": {
+        "display_forms": [
+          "qaeyH",
+          "ṣaeH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qaeyH",
+          "fanqie": "於犗切",
+          "english": "the voice fails or goes hoarse",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2500",
+              "url": "https://ytenx.org/kyonh/sieux/2500/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṣaeH",
+          "fanqie": "所嫁切",
+          "english": "grow hoarse, in the Laozi account of crying all day",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2888",
+              "url": "https://ytenx.org/kyonh/sieux/2888/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-15-夏-summer",
+      "status": "approved",
+      "source_block_id": "main.tex:01-15:1",
+      "character": "夏",
+      "before": "\\textit{ḫaeH},\t%haeH\t0036a",
+      "after": "\\textit{ḫaeH} ‘summer’,\t%haeH\t0036a",
+      "readings": [
+        {
+          "reading": "ḫaeH",
+          "fanqie": "胡駕切",
+          "english_gloss": "summer",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2870",
+            "url": "https://ytenx.org/kyonh/sieux/2870/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-15-夏-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-15:1",
+      "character": "夏",
+      "before": "\\textit{ḫaeX};\t%haeX\t0036a",
+      "after": "\\textit{ḫaeX} ‘great; also the Xia names’;\t%haeX\t0036a",
+      "readings": [
+        {
+          "reading": "ḫaeX",
+          "fanqie": "胡雅切",
+          "english_gloss": "great; also the Xia names",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1772",
+            "url": "https://ytenx.org/kyonh/sieux/1772/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-15-廈-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-15:1",
+      "character": "廈",
+      "before": "\\textit{ḫaeX};\t%haeX\t0036c",
+      "after": "\\textit{ḫaeX} ‘a house or hall’;\t%haeX\t0036c",
+      "readings": [
+        {
+          "reading": "ḫaeX",
+          "fanqie": "胡雅切",
+          "english_gloss": "a house or hall",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1772",
+            "url": "https://ytenx.org/kyonh/sieux/1772/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-15-厦-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-15:1",
+      "character": "厦",
+      "before": "\\textit{ḫaeX}.\t%haeX\t0036d",
+      "after": "\\textit{ḫaeX} ‘a house or hall, a variant of 廈’.\t%haeX\t0036d",
+      "readings": [
+        {
+          "reading": "ḫaeX",
+          "fanqie": "胡雅切",
+          "english_gloss": "a house or hall, a variant of 廈",
+          "source": {
+            "work": "教育部異體字字典",
+            "location": "A01223-003 厦 (廈)",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=13436&la=1"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 夏 has the greatness and name senses at 胡雅 and the season at 胡駕. The rising gloss also cites 古下; it does not independently head 夏 under that cut in the received Guangyun. Baxter and Sagart distinguish the initial of the greatness word from that of the season word. The Shuowen explains the human figure through head, hands and feet, but the graphic interpretation is not by itself an etymology of both words. 廈 takes 胡雅; 厦 is a documented variant spelling, not a second exact Song head. The 新附 analysis of 廈 treats 夏 as phonetic. Exact 榎 follows 檟 at 古疋; the tree word remains at \\gsclink{01-16}. Schuessler compares 嗄 ‘breaking voice’ here from K. 1236c. Keep the two exact cuts, 於犗 in 夬 and 所嫁 in 禡. The former agrees in rhyme with the head 喝, rather than the vowel printed in Mand2MC for 嗄. The reference to 於介 in the second gloss does not itself establish a third distinct reading. The 所嫁 note in the Guangyun reports a differing interpretation of the Laozi passage; it glosses the cry as not changing.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-15, p. 48"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 36, 1236c"
+      },
+      {
+        "work": "說文解字",
+        "citation": "夊部 夏；广部新附 廈"
+      },
+      {
+        "work": "教育部異體字字典",
+        "location": "A01223-003 厦",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=13436&la=1"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "citation": "0036a, c, d"
+      }
+    ]
+  }
+}

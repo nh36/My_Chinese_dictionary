@@ -2487,3 +2487,12 @@ series. The original comparison now has 693 identical
 displays, 152 display-only differences and 67 reading-set
 differences. Three inherited graph occurrences gain glosses
 without a reading change. Frozen curation is unchanged.
+
+### 01-15 夏
+
+The book has 9,579 parsed occurrences across 1,246 series.
+The original comparison now has 690 identical displays,
+155 display-only differences and 67 reading-set differences.
+Three inherited graph occurrences gain glosses with unchanged
+readings. Exact 嗄 is added at 於犗 and 所嫁. The frozen
+counts and prior dispositions of 夏, 廈 and 厦 are unchanged.

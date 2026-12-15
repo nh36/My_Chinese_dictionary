@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 359 bounded series
+It covers 1,305 historical series identifiers, with 360 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2899,8 +2899,14 @@ in fragmentary early texts. 下 retains both exact cuts;
 the two 芐 cuts distinguish 蒲苹 and 地黃, not just
 two pronunciations of an undifferentiated plant name.
 
+**夏 reviewed.** Distinguish the 胡駕 season from
+the 胡雅 greatness and name senses. Keep 廈 and
+its spelling 厦, and collate the 於犗 and 所嫁
+readings of Schuessler's comparison 嗄 explicitly.
+The previously adjudicated 36-02 placements stay closed.
+
 **Next review batches.** Continue in Schuessler order
-with 01-15 夏, 01-16 襾 and 01-17 乎, then the
+with 01-16 襾, 01-17 乎, 01-18 虍 and 01-19 巨, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

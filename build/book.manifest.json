@@ -359,8 +359,8 @@
     {
       "gsc_id": "01-15",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-15}\n\\paragraph{\\textoversetlarge{01-15}{\\huge{夏}}}\n%夏\t%xia4\n\\textit{ḫaeH},\t%haeH\t0036a\n%夏\t%xia4\n\\textit{ḫaeX};\t%haeX\t0036a\n廈\t%xia4\n\\textit{ḫaeX};\t%haeX\t0036c\n厦\t%xia4\n\\textit{ḫaeX}.\t%haeX\t0036d",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-15}\n\\paragraph{\\textoversetlarge{01-15}{\\huge{夏}}}\n%夏\t%xia4\n\\textit{ḫaeH} ‘summer’,\t%haeH\t0036a\n%夏\t%xia4\n\\textit{ḫaeX} ‘great; also the Xia names’;\t%haeX\t0036a\n廈\t%xia4\n\\textit{ḫaeX} ‘a house or hall’;\t%haeX\t0036c\n厦\t%xia4\n\\textit{ḫaeX} ‘a house or hall, a variant of 廈’.\t%haeX\t0036d\n\n% Proposed additions from imported sources for 01-15\n嗄\n\\textit{qaeyH} ‘the voice fails or goes hoarse’;\n\\textit{ṣaeH} ‘grow hoarse, in the Laozi account of crying all day’;\n\\par Exact 夏 has the greatness and name senses at 胡雅 and the season at 胡駕. The rising gloss also cites 古下; it does not independently head 夏 under that cut in the received Guangyun. Baxter and Sagart distinguish the initial of the greatness word from that of the season word. The Shuowen explains the human figure through head, hands and feet, but the graphic interpretation is not by itself an etymology of both words. 廈 takes 胡雅; 厦 is a documented variant spelling, not a second exact Song head. The 新附 analysis of 廈 treats 夏 as phonetic. Exact 榎 follows 檟 at 古疋; the tree word remains at \\gsclink{01-16}. Schuessler compares 嗄 ‘breaking voice’ here from K. 1236c. Keep the two exact cuts, 於犗 in 夬 and 所嫁 in 禡. The former agrees in rhyme with the head 喝, rather than the vowel printed in Mand2MC for 嗄. The reference to 於介 in the second gloss does not itself establish a third distinct reading. The 所嫁 note in the Guangyun reports a differing interpretation of the Laozi passage; it glosses the cry as not changing.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-15:1",
@@ -374,7 +374,13 @@
               "夏"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-15-夏-summer",
+            "01-15-夏-attested-readings",
+            "01-15-廈-attested-readings",
+            "01-15-厦-attested-readings"
+          ]
         }
       ]
     },

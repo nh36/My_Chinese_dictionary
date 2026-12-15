@@ -214,6 +214,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kae} ‘a textile of the southern commandery', cloth)
         self.assertIn(r'\textit{kaeH} ‘a textile used as 賨 cloth’', cloth)
 
+    def test_xia_keeps_the_season_distinct_from_the_hall_and_voice_words(self):
+        body = self.entry('01-15').split(r'\par ', 1)[0]
+        head, rest = body.split('\n廈', 1)
+        self.assertIn(r'\textit{ḫaeH} ‘summer’', head)
+        self.assertIn(r'\textit{ḫaeX} ‘great; also the Xia names’', head)
+        hall, voice = rest.split('\n嗄\n', 1)
+        self.assertIn(r'\textit{ḫaeX} ‘a house or hall, a variant of 廈’', hall)
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)\}', voice), ['qaeyH', 'ṣaeH'])
+
     def test_xia_distinguishes_the_plant_senses_at_the_two_qian_cuts(self):
         body = self.entry('01-14').split(r'\par ', 1)[0]
         head, plant = body.split('\n芐', 1)
