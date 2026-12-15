@@ -8,18 +8,18 @@
 
 ## After commit `060d8c43`
 
-- Generated at (UTC): `2026-12-15T15:03:29.546248+00:00`
-- Source commit at audit time: `71ffa8575`
+- Generated at (UTC): `2026-12-15T15:06:31.045168+00:00`
+- Source commit at audit time: `c611b1eac`
 - Canonical book TeX: `build/book.tex`
-- Canonical book TeX line count: `40640`
-- Canonical book TeX SHA-256: `e12dd6b3e773a3e1993e520ca51e56989c65674db82b89bd383433d422413eca`
+- Canonical book TeX line count: `40647`
+- Canonical book TeX SHA-256: `36977bd0c80bc9c6407921a86ffda7e4cee5d1ef09edfb3580bfb22d54e36ab0`
 
 | Context category | Count | Raw `ŋ` count | Subscript count |
 | --- | ---: | ---: | ---: |
 | headword root | 1205 | 0 | 639 |
 | subentry-headword root | 387 | 0 | 312 |
 | ordinary member transliteration | 8145 | 0 | 366 |
-| MC display | 12603 | 0 | 0 |
+| MC display | 12606 | 0 | 0 |
 | source quotation / note | 28 | 0 | 7 |
 | diagnostic/source field | 12855 | 0 | 6 |
 
@@ -72,20 +72,20 @@
 
 | Entry | Line | Surface |
 | --- | ---: | --- |
-| `06-21` | 9789 | `{\large{  *pyṅ\textsuperscript{·aq}}},` |
-| `10-37` | 13250 | `{\large{  *su}},` |
-| `10-37` | 13253 | `{\large{\textsuperscript{aq·}  *su}},` |
+| `06-21` | 9796 | `{\large{  *pyṅ\textsuperscript{·aq}}},` |
 | `10-37` | 13257 | `{\large{  *su}},` |
-| `10-37` | 13261 | `{\large{\textsuperscript{man·}  *su}},` |
-| `10-37` | 13265 | `{\large{\textsuperscript{lax·}  *su}},` |
-| `10-37` | 13268 | `{\large{\textsuperscript{aq·}  *su}},` |
-| `10-37` | 13271 | `{\large{\textsuperscript{can·}  *su}},` |
-| `10-37` | 13274 | `{\large{\textsuperscript{infirm·}  *su}},` |
-| `10-37` | 13277 | `{\large{\textsuperscript{vin·}  *su}},` |
-| `10-37` | 13280 | `{\large{\textsuperscript{fem·}  *su}},` |
-| `10-37` | 13283 | `{\large{\textsuperscript{dic·}  *su}},` |
-| `10-37` | 13286 | `{\large{\textsuperscript{hom·}  *su}},` |
-| `10-37` | 13289 | `{\large{\textsuperscript{ocul·}  *su}},` |
+| `10-37` | 13260 | `{\large{\textsuperscript{aq·}  *su}},` |
+| `10-37` | 13264 | `{\large{  *su}},` |
+| `10-37` | 13268 | `{\large{\textsuperscript{man·}  *su}},` |
+| `10-37` | 13272 | `{\large{\textsuperscript{lax·}  *su}},` |
+| `10-37` | 13275 | `{\large{\textsuperscript{aq·}  *su}},` |
+| `10-37` | 13278 | `{\large{\textsuperscript{can·}  *su}},` |
+| `10-37` | 13281 | `{\large{\textsuperscript{infirm·}  *su}},` |
+| `10-37` | 13284 | `{\large{\textsuperscript{vin·}  *su}},` |
+| `10-37` | 13287 | `{\large{\textsuperscript{fem·}  *su}},` |
+| `10-37` | 13290 | `{\large{\textsuperscript{dic·}  *su}},` |
+| `10-37` | 13293 | `{\large{\textsuperscript{hom·}  *su}},` |
+| `10-37` | 13296 | `{\large{\textsuperscript{ocul·}  *su}},` |
 
 ### Suspicious glottal-root public surfaces requiring editorial review
 
@@ -104,18 +104,18 @@
 | `03-20` | 5590 | `{\large{ʔaṅ\textsuperscript{˸av}}},` |
 | `03-20` | 5594 | `{\large{ʔaṅ\textsuperscript{˸vas}}},` |
 | `03-20` | 5598 | `{\large{\textsuperscript{herb˸}ʔaṅ}},` |
-| `05-10` | 8821 | `{\large{\textsuperscript{or·}ʔyk}},` |
-| `05-10` | 8825 | `{\large{ʔyk\textsuperscript{·av}}},` |
-| `05-10` | 8828 | `{\large{\textsuperscript{vin·}ʔyk}},` |
-| `05-10` | 8832 | `{\large{\textsuperscript{hom·}ʔyk}},` |
-| `05-10` | 8835 | `{\large{\textsuperscript{cor·}ʔyk}},` |
-| `05-10` | 8838 | `{\large{\textsuperscript{arb·}ʔyk}},` |
-| `05-10` | 8841 | `{\large{\textsuperscript{ser·}ʔyk}},` |
-| `05-10` | 8844 | `{\large{\textsuperscript{carn·}ʔyk}},` |
-| `09-10` | 11496 | `{\large{\textsuperscript{man·}ʔeṅ}},` |
-| `09-10` | 11499 | `{\large{\textsuperscript{infirm·}ʔeṅ}},` |
-| `09-10` | 11502 | `{\large{\textsuperscript{ser·}ʔeṅ}},` |
-| `09-10` | 11505 | `{\large{\textsuperscript{or·}ʔeṅ}},` |
+| `05-10` | 8828 | `{\large{\textsuperscript{or·}ʔyk}},` |
+| `05-10` | 8832 | `{\large{ʔyk\textsuperscript{·av}}},` |
+| `05-10` | 8835 | `{\large{\textsuperscript{vin·}ʔyk}},` |
+| `05-10` | 8839 | `{\large{\textsuperscript{hom·}ʔyk}},` |
+| `05-10` | 8842 | `{\large{\textsuperscript{cor·}ʔyk}},` |
+| `05-10` | 8845 | `{\large{\textsuperscript{arb·}ʔyk}},` |
+| `05-10` | 8848 | `{\large{\textsuperscript{ser·}ʔyk}},` |
+| `05-10` | 8851 | `{\large{\textsuperscript{carn·}ʔyk}},` |
+| `09-10` | 11503 | `{\large{\textsuperscript{man·}ʔeṅ}},` |
+| `09-10` | 11506 | `{\large{\textsuperscript{infirm·}ʔeṅ}},` |
+| `09-10` | 11509 | `{\large{\textsuperscript{ser·}ʔeṅ}},` |
+| `09-10` | 11512 | `{\large{\textsuperscript{or·}ʔeṅ}},` |
 | — | — | … 161 more rows omitted |
 
 ## Remaining issues

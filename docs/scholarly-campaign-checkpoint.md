@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 537 bounded series
+It covers 1,305 historical series identifiers, with 541 bounded series
 reviews complete. Of the 1,305 identifiers, 1,251 are in the canonical
 document plan and 54 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3254,8 +3254,14 @@ thoroughfare and fungus readings of 馗, and the two
 exact 艽 heads. Keep the 又 comparison for 怪 tentative
 and refer 厹 to the adjacent 叴, not 仇.
 
-**Next review batches.** Continue with 04-13–04-16
-(久, 丘, 求 and 臼), then the other
+**久, 丘, 求 and 臼 reviewed.** Keep both 灸 and
+㝌 cuts and distinguish the 羑 place name. Separate
+the mound from the earthworm, earth filling from the
+deer description, and the 幽 spoon cut from the
+classical 觩 comparison. The 古文 匶 refers to 柩.
+
+**Next review batches.** Continue with 04-17–04-22
+(又, 尤, 郵, 灰, 喜 and 醫), then the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

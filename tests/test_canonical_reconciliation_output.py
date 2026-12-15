@@ -721,6 +721,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kwiyX} ‘a small head, with a reference to the level cut’', face)
         self.assertIn(r'\textit{khwiyX} ‘an honest or attractive mien, in textual comparisons’', face)
 
+    def test_qiu_keeps_earthwork_deer_and_spoon_cuts_distinct(self):
+        seek = self.entry('04-15')
+        for reading, gloss in (
+            ('kiu', 'fill with earth, in preparing a wall'),
+            ('giuw', 'long, as in the description of a roe deer'),
+            ('gyiw', 'curved, of a ritual spoon'),
+        ):
+            self.assertIn(rf'\textit{{{reading}}} ‘{gloss}’', seek)
+        mortar = self.entry('04-16')
+        self.assertIn(r'\textit{giuwH} ‘a coffin, an old spelling of preceding 柩’', mortar)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
