@@ -230,6 +230,29 @@ class RenderCuratedSeriesTests(unittest.TestCase):
         self.assertIn("% Proposed additions from imported sources for 01-42", rendered)
         self.assertIn("敘\t%xu4", rendered)
 
+    def test_curated_overlay_strips_document_framing_but_keeps_inherited_list(self) -> None:
+        inherited = "\n".join((
+            r"\paragraph{\textoversetlarge{13-26}{\huge{周}}}",
+            r"\textit{ciuw};",
+            r"\begin{itemize}",
+            r"\item inherited comparison",
+            r"\end{itemize}",
+        ))
+        entry = {
+            "id": "13-26",
+            "packet_kind": "existing_addendum",
+            "tex_entry": {"raw_block": r"\begin{document}" + "\n" + inherited + "\n" + r"\end{document}"},
+            "proposed_additions": [],
+            "published_series_commentary": {"status": "published", "text": "Reviewed."},
+        }
+
+        result = render_curated_series.render_curated_entry(entry)
+
+        self.assertIn(inherited, result)
+        self.assertNotIn(r"\begin{document}", result)
+        self.assertNotIn(r"\end{document}", result)
+        self.assertTrue(result.endswith(r"\par Reviewed."))
+
     def test_format_source_verified_gsc_label_requires_verification(self) -> None:
         self.assertEqual(
             render_curated_series.format_source_verified_gsc_label("27-20", "虫", True),

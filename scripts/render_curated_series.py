@@ -2567,13 +2567,15 @@ def render_head_mc_lines(candidate: dict[str, Any]) -> list[str]:
     return lines
 
 
-def strip_column_context_lines(raw_block: str) -> str:
-    filtered_lines = [
-        line.rstrip()
-        for line in raw_block.splitlines()
-        if line.strip() and not any(line.strip().startswith(prefix) for prefix in COLUMN_CONTEXT_PREFIXES)
-    ]
-    return "\n".join(filtered_lines)
+def sanitize_inherited_entry(raw_block: str) -> str:
+    lines = []
+    for line in raw_block.splitlines():
+        stripped = line.strip()
+        if not stripped or stripped in {r"\begin{document}", r"\end{document}"}:
+            continue
+        if not stripped.startswith(COLUMN_CONTEXT_PREFIXES):
+            lines.append(line.rstrip())
+    return "\n".join(lines)
 
 
 def revise_inherited_readings(raw_block: str, decisions: list[dict[str, Any]]) -> str:
@@ -2736,7 +2738,7 @@ def render_curated_entry_baseline(entry: dict[str, Any]) -> str:
     if entry["packet_kind"] == "missing_series":
         rendered = render_missing_series_entry(entry)
     else:
-        wrapped_tex_entry = strip_column_context_lines(entry["tex_entry"]["raw_block"]).rstrip()
+        wrapped_tex_entry = sanitize_inherited_entry(entry["tex_entry"]["raw_block"])
         decisions = [d for d in entry.get('inherited_reading_decisions', []) if d.get('status') == 'approved']
         wrapped_tex_entry = revise_inherited_readings(wrapped_tex_entry, decisions)
         addition_block = render_existing_addendum_entry(entry).rstrip()

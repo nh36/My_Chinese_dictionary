@@ -364,16 +364,7 @@ def cleanup_root_artifacts(repo_root: Path, stem: str) -> None:
 
 
 def sanitize_hand_entry(raw_block: str) -> str:
-    filtered = render_curated_series.strip_column_context_lines(raw_block)
-    lines: list[str] = []
-    for line in filtered.splitlines():
-        stripped = line.strip()
-        if not stripped:
-            continue
-        if stripped in {r"\begin{document}", r"\end{document}"}:
-            continue
-        lines.append(line.rstrip())
-    return "\n".join(lines).rstrip()
+    return render_curated_series.sanitize_inherited_entry(raw_block)
 
 
 def ensure_gsc_target(entry_id: str, rendered_entry: str) -> str:

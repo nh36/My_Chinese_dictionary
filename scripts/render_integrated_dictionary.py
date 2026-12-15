@@ -28,9 +28,7 @@ def load_integrated_records(series_dir: Path) -> list[dict[str, Any]]:
 
 
 def sanitize_hand_entry(raw_block: str) -> str:
-    filtered = render_curated_series.strip_column_context_lines(raw_block)
-    lines = [line for line in filtered.splitlines() if line.strip() and line.strip() not in {r"\end{document}", r"\begin{document}"}]
-    return "\n".join(lines).rstrip()
+    return render_curated_series.sanitize_inherited_entry(raw_block)
 
 
 def render_semantic_section(semantic_data: dict[str, Any]) -> list[str]:
