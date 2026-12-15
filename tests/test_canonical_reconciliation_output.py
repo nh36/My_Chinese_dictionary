@@ -1117,6 +1117,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n麪\n', derivatives)
         self.assertNotIn('\n麵\n', derivatives)
 
+    def test_kan_restores_kan_as_head_and_keeps_the_two_gruel_graphs_apart(self):
+        body = self.entry('24-03').split(r'\par ', 1)[0]
+        head, derivatives = body.split('\n偘\n', 1)
+        self.assertIn(r'\huge{侃}', head)
+        self.assertIn(r'\textit{khanX}', head)
+        self.assertIn(r'\textit{khanH}', head)
+        self.assertIn('\n𩱡\n', derivatives)
+        self.assertIn(r'\textit{kjon} ‘gruel', derivatives)
+        self.assertNotIn('\n𩱤\n', derivatives)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

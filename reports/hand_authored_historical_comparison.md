@@ -1456,3 +1456,13 @@ adds the independent 彌兗 reading without taking the 古太
 annotation as a reading of the same word. Four local surfaces
 flag reading differences and two change only in display. The
 prior dispositions leave 363 unadjudicated no-reading flags.
+
+### 24-03 侃: restore the series head without transferring readings between spellings
+
+The book has 8,420 parsed occurrences across 1,014 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,859 exact, 163 partial, 13 different, and 442 without
+parsed same-series readings. All three local frozen sets
+match: 侃, 諐, and 𩱡. Two local surfaces flag reading
+differences and four differ only in display. The prior
+dispositions leave 360 unadjudicated no-reading flags.
