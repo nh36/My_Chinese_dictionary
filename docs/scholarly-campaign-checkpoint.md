@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 411 bounded series
+It covers 1,305 historical series identifiers, with 414 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3071,7 +3071,13 @@ separate 尃 group without imposing an open-syllable root.
 Record the bronze strap and non-exact textual comparisons;
 the early phonetic analysis remains open.
 
-**Next review batches.** Continue with 01-69–01-73, then the
+**無, 无 and 武 reviewed.** Distinguish the negative 無 from
+the dance word and the exact and later readings of 憮 and 膴.
+The independent 无 heading has 武夫 and the Buddhist 莫胡.
+For 武, distinguish the received 止戈 explanation from the
+early graphic analysis. The inherited Boltz lead remains unverified.
+
+**Next review batches.** Continue with 01-72 巫 and 01-73 馬, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

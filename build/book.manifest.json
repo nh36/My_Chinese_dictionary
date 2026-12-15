@@ -2194,8 +2194,8 @@
     {
       "gsc_id": "01-69",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-69}\n\\paragraph{\\textoversetlarge{01-69}{\\huge{無}}}\t{\\large{ma}},\n%無\t%wu2\n\\textit{miu};\t%mju\t0103a\n廡\t%wu3\n{\\large{{\\textsuperscript{caut·}}ma}},\n\\textit{miuX};\t%mjuX\t0103i\n憮\t%wu3\n{\\large{{\\textsuperscript{cor·}}ma}},\n\\textit{miuX},\t%mjuX\t0103j\n%憮\t%wu3\n\\textit{hu};\t%xu\t0103j\n甒\t%wu3\n{\\large{ma}{\\textsuperscript{·teg}}},\n\\textit{miuX};\t%mjuX\t0103k\n蕪\t%wu2\n{\\large{{\\textsuperscript{herb·}}ma}},\n\\textit{miu};\t%mju\t0103l\n譕\t%mu2\n{\\large{{\\textsuperscript{dic·}}ma}},\n\\textit{miu};\t%mju\t0103m\n幠\t%hu1\n{\\large{{\\textsuperscript{lint·}}ma}},\n\\textit{hu};\t%xu\t0103n\n膴\t%wu2\n{\\large{{\\textsuperscript{carn·}}ma}},\n\\textit{miu},\t%mju\t0103o\n%膴\t%hu1\n\\textit{hiuX},\t%xjuX\t0103o\n%膴\t%hu1\n\\textit{hu};\t%xu\t0103o\n撫\t%fu3\n{\\large{{\\textsuperscript{man·}}ma}},\n\\textit{phiuX};\t%phjuX\t0103p\n鄦\t%xu3\n{\\large{ma{\\textsuperscript{·urb}}}},\n\\textit{hiəX}.\t%xjoX\t0103q\n\\begin{itemize}\n    \\item 舞\t%wu3\n{\\large{ma{\\textsuperscript{·舛}}}},\n\\textit{miuX};\t%mjuX\t0103g\n儛\t%wu3\n\\textit{miuX};\t%mjuX\t0103h\n\\end{itemize}",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-69}\n\\paragraph{\\textoversetlarge{01-69}{\\huge{無}}}\t{\\large{ma}},\n%無\t%wu2\n\\textit{miu} ‘not have; be absent; also a compound surname’;\t%mju\t0103a\n廡\t%wu3\n{\\large{{\\textsuperscript{caut·}}ma}},\n\\textit{miuX} ‘the covered space below a hall’;\t%mjuX\t0103i\n憮\t%wu3\n{\\large{{\\textsuperscript{cor·}}ma}},\n\\textit{miuX} ‘look dejected or disappointed’,\t%mjuX\t0103j\n\\textit{miu} ‘empty’;\n%憮\t%wu3\n\\textit{hu} ‘large, as glossed in the Longkan’;\t%xu\t0103j\n甒\t%wu3\n{\\large{ma}{\\textsuperscript{·teg}}},\n\\textit{miuX} ‘an earthenware jar’;\t%mjuX\t0103k\n蕪\t%wu2\n{\\large{{\\textsuperscript{herb·}}ma}},\n\\textit{miu} ‘overgrown with weeds’;\t%mju\t0103l\n譕\t%mu2\n{\\large{{\\textsuperscript{dic·}}ma}},\n\\textit{miu} ‘words used to induce or persuade, in 譕誘’;\t%mju\t0103m\n幠\t%hu1\n{\\large{{\\textsuperscript{lint·}}ma}},\n\\textit{hu} ‘large or great’;\t%xu\t0103n\n膴\t%wu2\n{\\large{{\\textsuperscript{carn·}}ma}},\n\\textit{miu} ‘boneless dried meat’,\t%mju\t0103o\n%膴\t%hu1\n\\textit{hiuX},\t%xjuX\t0103o\n%膴\t%hu1\n\\textit{hu} ‘boneless dried meat’;\t%xu\t0103o\n\\textit{miuX} ‘rich or fertile, of land’;\n撫\t%fu3\n{\\large{{\\textsuperscript{man·}}ma}},\n\\textit{phiuX} ‘soothe or pacify; also hold or stroke’;\t%phjuX\t0103p\n鄦\t%xu3\n{\\large{ma{\\textsuperscript{·urb}}}},\n\\textit{hiəX} ‘a place name’.\t%xjoX\t0103q\n\\begin{itemize}\n    \\item 舞\t%wu3\n{\\large{ma{\\textsuperscript{·舛}}}},\n\\textit{miuX} ‘dance; also a surname’;\t%mjuX\t0103g\n儛\t%wu3\n\\textit{miuX} ‘dance, a spelling of 舞’;\t%mjuX\t0103h\n\\end{itemize}\n\n% Proposed additions from imported sources for 01-69\n\\par Exact 武夫 gives the absence word 無, while 文甫 has 舞 and its variant 儛. Karlgren identifies early forms of 無 with a figure holding dance implements, and distinguishes that graphic origin from the negative loan. The received Shuowen analyzes the later graphs separately. Do not give the dance gloss to the exact negative head. The rising 憮 has the dejected sense, the exact level 武夫 gives emptiness, and Jiyun 荒胡 separately supports the inherited rounded form. The Longkan distinguishes the rounded ‘large’ gloss from the nasal-onset ‘empty’ one. For 膴, exact 武夫 and 荒烏 both name boneless dried meat, whereas rising 文甫 describes rich and fertile land. Retain inherited hiuX as a printed comparison, not another exact Guangyun head. Keep 撫 and 鄦 in their own cuts. The exact 幠 has ‘large’; the earlier covering use is a separate textual comparison. The shared 無 component does not by itself determine the different onsets.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-69:1",
@@ -2209,15 +2209,31 @@
               "無"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-69-無-attested-readings-miu",
+            "01-69-廡-attested-readings-miuX",
+            "01-69-憮-attested-readings-miuX",
+            "01-69-憮-jiyun-rounded",
+            "01-69-甒-attested-readings-miuX",
+            "01-69-蕪-attested-readings-miu",
+            "01-69-譕-attested-readings-miu",
+            "01-69-幠-attested-readings-hu",
+            "01-69-膴-attested-readings-miu",
+            "01-69-膴-attested-readings-hu",
+            "01-69-撫-attested-readings-phiuX",
+            "01-69-鄦-attested-readings-hiəX",
+            "01-69-舞-attested-readings-miuX",
+            "01-69-儛-attested-readings-miuX"
+          ]
         }
       ]
     },
     {
       "gsc_id": "01-70",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-70}\n\\paragraph{\\textoversetlarge{01-70}{\\huge{无}}}\t{\\large{xx\\textoverset{x}{x}}},\n无\t%wu2\n\\textit{miu}.\t%mju\t0106a",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-70}\n\\paragraph{\\textoversetlarge{01-70}{\\huge{无}}}\n无\t%wu2\n\\textit{miu} ‘absence, in 虛无; also in a compound surname’.\t%mju\t0106a\n\\textit{mu} ‘in the Buddhist formula 南无’;\n\n% Proposed additions from imported sources for 01-70\n\\par The printed K. 106 compares 无 with the negative 無 (\\gsclink{01-69}). Exact 武夫 gives the philosophical expression 虛无 and a compound surname. Independently headed 莫胡 is specifically in the Buddhist formula 南无. The latter is not another pronunciation of the ordinary negative in every context. Preserve the separate historical heading and inherited written duplicate, but do not display the provisional placeholder as a root.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-70:1",
@@ -2231,15 +2247,18 @@
               "无"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-70-无-attested-readings-miu"
+          ]
         }
       ]
     },
     {
       "gsc_id": "01-71",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-71}\n\\paragraph{\\textoversetlarge{01-71}{\\huge{武}}}\t{\\large{m\\textoverset{b}{a}}},\n%武\t%wu3\n\\textit{miuX};\t%mjuX\t0104a\n鵡\t%wu3\n\\textit{miuX};\t%mjuX\t0104f\n賦\t%fu4\n\\textit{piuH}.\t%pjuH\t0104g\nRelevant article by Boltz.",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-71}\n\\paragraph{\\textoversetlarge{01-71}{\\huge{武}}}\t{\\large{m\\textoverset{b}{a}}},\n%武\t%wu3\n\\textit{miuX} ‘martial; a footprint or step; also a place name and surname’;\t%mjuX\t0104a\n鵡\t%wu3\n\\textit{miuX} ‘a parrot, in 鸚鵡’;\t%mjuX\t0104f\n賦\t%fu4\n\\textit{piuH} ‘a rhapsody or literary form; assess or levy a tax’.\t%pjuH\t0104g\nRelevant article by Boltz.\n\n% Proposed additions from imported sources for 01-71\n\\par Exact 文甫 preserves the received 止戈 explanation and gives the footprint or step sense, as well as place and surname uses. The Shuowen cites the classical ethical interpretation; Karlgren's account of the early components is a foot and a dagger-axe. These are not the same claim about how the graph originated. Exact 鵡 names the speaking bird in 鸚鵡, whereas exact 方遇 賦 gives the literary form and taxation. The Shiming comparison with 敷 and 布 (\\gsclink{01-67}) concerns distribution; it does not resolve the different onset or settle the graphic analysis. Keep the inherited Boltz lead without assigning a specific unverified citation.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-71:1",
@@ -2253,7 +2272,12 @@
               "武"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-71-武-attested-readings-miuX",
+            "01-71-鵡-attested-readings-miuX",
+            "01-71-賦-attested-readings-piuH"
+          ]
         }
       ]
     },

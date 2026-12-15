@@ -1,0 +1,73 @@
+{
+  "id": "01-70",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-70",
+    "rhyme_section": 1,
+    "series_number": 70,
+    "k_tokens": [
+      "106"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 87
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-70-无-attested-readings-miu",
+      "status": "approved",
+      "source_block_id": "main.tex:01-70:1",
+      "character": "无",
+      "before": "\\paragraph{\\textoversetlarge{01-70}{\\huge{无}}}\t{\\large{xx\\textoverset{x}{x}}},\n无\t%wu2\n\\textit{miu}.\t%mju\t0106a",
+      "after": "\\paragraph{\\textoversetlarge{01-70}{\\huge{无}}}\n无\t%wu2\n\\textit{miu} ‘absence, in 虛无; also in a compound surname’.\t%mju\t0106a\n\\textit{mu} ‘in the Buddhist formula 南无’;",
+      "readings": [
+        {
+          "reading": "miu",
+          "fanqie": "武夫切",
+          "english_gloss": "absence, in 虛无; also in a compound surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 252",
+            "url": "https://ytenx.org/kyonh/sieux/252/"
+          }
+        },
+        {
+          "reading": "mu",
+          "fanqie": "莫胡切",
+          "english_gloss": "in the Buddhist formula 南无",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 278",
+            "url": "https://ytenx.org/kyonh/sieux/278/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The printed K. 106 compares 无 with the negative 無 (\\gsclink{01-69}). Exact 武夫 gives the philosophical expression 虛无 and a compound surname. Independently headed 莫胡 is specifically in the Buddhist formula 南无. The latter is not another pronunciation of the ordinary negative in every context. Preserve the separate historical heading and inherited written duplicate, but do not display the provisional placeholder as a root.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-70, p. 62"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 106"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 252, 278"
+      },
+      {
+        "work": "周易",
+        "citation": "the transmitted negative spelling 无"
+      }
+    ]
+  }
+}

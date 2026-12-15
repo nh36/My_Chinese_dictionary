@@ -1,0 +1,111 @@
+{
+  "id": "01-71",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-71",
+    "rhyme_section": 1,
+    "series_number": 71,
+    "k_tokens": [
+      "104"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 87
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-71-武-attested-readings-miuX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-71:1",
+      "character": "武",
+      "before": "\\textit{miuX};\t%mjuX\t0104a",
+      "after": "\\textit{miuX} ‘martial; a footprint or step; also a place name and surname’;\t%mjuX\t0104a",
+      "readings": [
+        {
+          "reading": "miuX",
+          "fanqie": "文甫切",
+          "english_gloss": "martial; a footprint or step; also a place name and surname",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1355",
+            "url": "https://ytenx.org/kyonh/sieux/1355/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-71-鵡-attested-readings-miuX",
+      "status": "approved",
+      "source_block_id": "main.tex:01-71:1",
+      "character": "鵡",
+      "before": "\\textit{miuX};\t%mjuX\t0104f",
+      "after": "\\textit{miuX} ‘a parrot, in 鸚鵡’;\t%mjuX\t0104f",
+      "readings": [
+        {
+          "reading": "miuX",
+          "fanqie": "文甫切",
+          "english_gloss": "a parrot, in 鸚鵡",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1355",
+            "url": "https://ytenx.org/kyonh/sieux/1355/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-71-賦-attested-readings-piuH",
+      "status": "approved",
+      "source_block_id": "main.tex:01-71:1",
+      "character": "賦",
+      "before": "\\textit{piuH}.\t%pjuH\t0104g",
+      "after": "\\textit{piuH} ‘a rhapsody or literary form; assess or levy a tax’.\t%pjuH\t0104g",
+      "readings": [
+        {
+          "reading": "piuH",
+          "fanqie": "方遇切",
+          "english_gloss": "a rhapsody or literary form; assess or levy a tax",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2334",
+            "url": "https://ytenx.org/kyonh/sieux/2334/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 文甫 preserves the received 止戈 explanation and gives the footprint or step sense, as well as place and surname uses. The Shuowen cites the classical ethical interpretation; Karlgren's account of the early components is a foot and a dagger-axe. These are not the same claim about how the graph originated. Exact 鵡 names the speaking bird in 鸚鵡, whereas exact 方遇 賦 gives the literary form and taxation. The Shiming comparison with 敷 and 布 (\\gsclink{01-67}) concerns distribution; it does not resolve the different onset or settle the graphic analysis. Keep the inherited Boltz lead without assigning a specific unverified citation.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-71, p. 62"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 104"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1355, 2334"
+      },
+      {
+        "work": "說文解字",
+        "citation": "戈部 武"
+      },
+      {
+        "work": "左傳",
+        "citation": "宣公十二年"
+      },
+      {
+        "work": "釋名",
+        "citation": "釋典藝 賦"
+      }
+    ]
+  }
+}

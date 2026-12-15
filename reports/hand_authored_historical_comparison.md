@@ -2762,3 +2762,12 @@ The 12 new occurrences form the separate K. 771 comparison;
 their presence does not change the original graph keys. The
 three changed inherited reading sets are 簠, 餔 and 鋪.
 Frozen counts and no-reading dispositions are unchanged.
+
+### Chapter 1: 無, 无 and 武
+
+The book has 9,651 parsed occurrences across 1,246 series.
+The original comparison now has 354 identical displays,
+425 display-only differences and 133 reading-set differences.
+The new reading-set flags are 憮, 膴 and 无. Glossing 武
+and its printed witnesses does not change their reading sets.
+Frozen counts and no-reading dispositions are unchanged.

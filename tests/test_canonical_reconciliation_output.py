@@ -395,6 +395,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{bak} ‘silkworm-rearing equipment’', checked)
         self.assertIn(r'\textit{biak} ‘tie or bind’', checked)
 
+    def test_wu_separates_negation_dance_and_the_buddhist_formula(self):
+        section = self.entry('01-69')
+        for form, gloss in (
+            ('miu', 'not have; be absent'), ('miuX', 'dance; also a surname'),
+            ('hu', 'large, as glossed in the Longkan'), ('miuX', 'rich or fertile, of land'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}', section)
+        variant = self.entry('01-70')
+        self.assertIn(r'\textit{miu} ‘absence, in 虛无', variant)
+        self.assertIn(r'\textit{mu} ‘in the Buddhist formula 南无’', variant)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
