@@ -1209,6 +1209,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kiaeṅX} ‘a device for straightening a bow’', frame)
         self.assertIn(r'\textit{giaeṅH} ‘in 檠子, the name of a kind of mat’', frame)
 
+    def test_chapter_nine_separates_open_country_and_empty_from_cloth(self):
+        country, cloth = self.entry('09-08').split('\n絅', 1)
+        cloth = cloth.split('\n泂', 1)[0]
+        self.assertIn(r'\textit{ḫweṅX} ‘empty’', country)
+        self.assertIn(r'\textit{khweṅX} ‘a garment’', cloth)
+        self.assertIn(r'\textit{kweṅ} ‘pull taut’', cloth)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

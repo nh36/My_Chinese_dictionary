@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 717 bounded series
+It covers 1,305 historical series identifiers, with 721 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3717,7 +3717,15 @@ cut, while disposition and water have 胡頂. The transmitted
 explanation of escaping disaster does not settle the earliest
 graphic history.
 
-**Next review batches.** Continue at 09-06. Clearing the frozen
+**耿, 頃, 冋 and 熒 reviewed.** Keep hemp clothing apart
+from the external brightness comparison; distinguish the
+頃 place name and land measure. The rising 空 gloss of 冋 is
+distinct from the open country shared with 坰. Exact 絅 has
+pulling and garment cuts. Under 熒 retain separate glosses for
+the firefly, three faint-sound or compound cuts of 謍, and the
+榮 branch.
+
+**Next review batches.** Continue at 09-10. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
