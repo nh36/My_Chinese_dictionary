@@ -1262,3 +1262,12 @@ are partial because the canonical book adds a second reading
 without dropping the old one. Six historical surfaces flag
 these additions and two differ only in display. The prior
 dispositions leave 427 unadjudicated no-reading flags.
+
+### 32-24 舜: keep the creeping plant and hibiscus readings distinct
+
+The book has 8,249 parsed occurrences across 996 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,817 exact, 142 partial, 13 different, and 505 without
+parsed same-series readings. 舜, 蕣, 瞬 and 瞚 match exactly;
+all eight historical surfaces differ only in display. The prior
+dispositions leave 423 unadjudicated no-reading flags.

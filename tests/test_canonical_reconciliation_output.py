@@ -931,6 +931,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{yinH} ‘earthworm, the additional cut cited', worm)
         self.assertNotIn('\n螾\n', body)
 
+    def test_shun_distinguishes_the_plants_and_keeps_chuan_in_the_rising_tone(self):
+        body = self.entry('32-24').split(r'\par ', 1)[0]
+        creeping = body.split('\n䑞\n', 1)[1].split('\n𡐩\n', 1)[0]
+        hibiscus = body.split('\n蕣\n', 1)[1].split('\n𧂌\n', 1)[0]
+        self.assertIn(r'\textit{śiwinH} ‘a trailing plant', creeping)
+        self.assertIn(r'\textit{śiwinH} ‘rose of Sharon', hibiscus)
+        self.assertIn(r'\textit{chiwinX} ‘turn back to back', body.split('\n僢\n', 1)[1])
+        self.assertNotIn('\n眴\n', body)
+        self.assertNotIn('\n䀢\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
