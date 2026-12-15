@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 682 bounded series
+It covers 1,305 historical series identifiers, with 683 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3605,7 +3605,13 @@ by 澌. Distinguish the four exact 褫 cuts, restore both exact
 㥴 readings, and keep the two footwear cuts of 屣 separate
 from the hair wrapper under 縰.
 
-**Next review batches.** Continue at 07-29. Clearing the frozen
+**卑 reviewed.** Distinguish the external thigh gloss, the cloth
+and floss cuts, the two coffin readings and the wine vessel and
+tree under 椑. Retain 鞞 as a drum spelling alongside its sheath
+and place-name cuts, and distinguish the two clam cuts from
+the mantis spelling reference under 蠯.
+
+**Next review batches.** Continue at 07-30. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

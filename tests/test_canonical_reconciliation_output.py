@@ -1121,6 +1121,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_bei_distinguishes_the_coffin_cuts_from_the_wine_vessel(self):
+        bei = self.entry('07-29')
+        vessels = bei.split('\n椑', 1)[1].split('\n捭', 1)[0]
+        self.assertIn(r'\textit{bey} ‘a round wine vessel’', vessels)
+        self.assertIn(r'\textit{byiek} ‘a coffin’', vessels)
+        self.assertIn(r'\textit{bek} ‘a large coffin’', vessels)
+        self.assertIn(r'\textit{pyiyX} ‘the outer thigh’', bei)
+
     def test_si_keeps_stripping_and_the_untroubled_readings_distinct(self):
         si = self.entry('07-27')
         clothing = si.split('\n褫', 1)[1].split('\n篪', 1)[0]
