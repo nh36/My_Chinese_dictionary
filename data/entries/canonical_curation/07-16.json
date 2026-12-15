@@ -274,5 +274,80 @@
     "base_root": "te",
     "ordinal": 5,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "07-16-豸-ḍieX",
+      "status": "approved",
+      "target": {
+        "character": "豸",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9051"
+        }
+      },
+      "reading": "ḍieX",
+      "english": "a creature without legs in the cited Erya distinction; also a beast stalking its prey",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1220",
+        "url": "https://ytenx.org/kyonh/sieux/1220/"
+      },
+      "fanqie": "池爾切"
+    },
+    {
+      "id": "07-16-豸-ḍeaX",
+      "status": "approved",
+      "target": {
+        "character": "豸",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9051"
+        }
+      },
+      "reading": "ḍeaX",
+      "english": "the fabulous animal 解廌, as for preceding 廌",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1412",
+        "url": "https://ytenx.org/kyonh/sieux/1412/"
+      },
+      "fanqie": "宅買切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "07-16-豸-ḍeaX-add",
+      "status": "approved",
+      "target": {
+        "character": "豸",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9051"
+        }
+      },
+      "add_display_forms": [
+        "ḍeaX"
+      ],
+      "provenance": "Exact Guangyun 宅買 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 池爾 entry gives both the Erya distinction and the Shuowen stalker's posture. The exact 宅買 entry instead follows 廌 in the spelling group for 解廌. Compare the independent tables at \\gsclink{07-17} and \\gsclink{07-07}. Schuessler's proposed role in 繆 (\\gsclink{32-21}) remains a graphic hypothesis.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "07-16, p. 125"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1238b"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1220, 1412"
+      }
+    ]
   }
 }

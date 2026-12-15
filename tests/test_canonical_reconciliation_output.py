@@ -1110,6 +1110,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{jie} ‘delimit territory', bank)
         self.assertIn(r'\textit{teyX} ‘be impeded or held back’', bank)
 
+    def test_zhi_distinguishes_the_stalking_and_fabulous_animal_glosses(self):
+        animal = self.entry('07-16')
+        self.assertIn(r'\textit{ḍieX} ‘a creature without legs', animal)
+        self.assertIn(r'\textit{ḍeaX} ‘the fabulous animal 解廌', animal)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

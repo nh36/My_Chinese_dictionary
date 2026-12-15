@@ -3378,6 +3378,16 @@ brings the book to **9,730 parsed occurrences across
 474 partial, 36 different and 106 literal no-reading**.
 The original comparison is unchanged.
 
+### Chapter 7: 卮 and 豸
+
+The added 宅買 cut makes `07-16.json[0]` partial
+without dropping the 池爾 reading. The received 巵
+spelling is a witness for the existing 卮 reading,
+not a second reading. Frozen curation totals are
+**5,860 exact, 475 partial, 36 different and 106 literal
+no-reading**. The original comparison and parsed totals
+are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
