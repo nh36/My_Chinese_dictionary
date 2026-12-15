@@ -614,6 +614,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{dziaṅ} ‘weak’', sheep)
         self.assertIn(r'\textit{yaṅ} ‘pretend or deceive', sheep)
 
+    def test_rang_and_liang_keep_grain_and_insect_cuts_separate(self):
+        assistance = self.entry('03-42')
+        self.assertIn(r'\textit{ñiaṅ} ‘the stalk of grain', assistance)
+        self.assertIn(r'\textit{ñiaṅX} ‘abundant, in 豐穰’', assistance)
+        good = self.entry('03-43')
+        self.assertIn(r'\textit{laṅ} ‘a mantis, in 螳蜋’', good)
+        self.assertIn(r'\textit{liaṅ} ‘a dung beetle, in 蜣蜋’', good)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

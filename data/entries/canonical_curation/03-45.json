@@ -798,15 +798,13 @@
         }
       },
       "reading": "liaṅ",
-      "english": "measure",
-      "source_gloss_chinese": "量度",
-      "fanqie": "呂張切",
+      "english": "measure or gauge",
       "source": {
         "work": "廣韻",
-        "witness": "四庫全書本",
-        "url": "https://zh.wikisource.org/zh-hant/%E5%8E%9F%E6%9C%AC%E5%BB%A3%E9%9F%BB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B72/2"
+        "location": "小韻 807",
+        "url": "https://ytenx.org/kyonh/sieux/807/"
       },
-      "editorial_note": "A reading-specific lexical sense; neither exhaustive nor a semantic-component label."
+      "fanqie": "呂張切"
     },
     {
       "id": "03-45-量-liaṅH",
@@ -819,15 +817,51 @@
         }
       },
       "reading": "liaṅH",
-      "english": "capacity; measure",
-      "source_gloss_chinese": "合斗斛",
-      "fanqie": "力讓切",
+      "english": "capacity measured by 斗 and 斛",
       "source": {
         "work": "廣韻",
-        "witness": "韻典網 transcription",
+        "location": "小韻 2894",
         "url": "https://ytenx.org/kyonh/sieux/2894/"
       },
-      "editorial_note": "A reading-specific lexical sense; neither exhaustive nor a semantic-component label."
+      "fanqie": "力讓切"
+    },
+    {
+      "id": "03-45-糧-liaṅ",
+      "status": "approved",
+      "target": {
+        "character": "糧",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "5439"
+        }
+      },
+      "reading": "liaṅ",
+      "english": "grain or provisions, also written 粮",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 807",
+        "url": "https://ytenx.org/kyonh/sieux/807/"
+      },
+      "fanqie": "呂張切"
     }
-  ]
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received cuts distinguish measuring from capacity in standard units. Karlgren compares the early graphic form to an object on a weighing device, explicitly tentatively. Exact 糧 refers back to 粮; keep the spelling comparison with the 良 series (\\gsclink{03-43}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "03-45, p. 85"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 737"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 807, 2894"
+      }
+    ]
+  }
 }
