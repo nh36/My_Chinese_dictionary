@@ -1271,3 +1271,14 @@ are 5,817 exact, 142 partial, 13 different, and 505 without
 parsed same-series readings. 舜, 蕣, 瞬 and 瞚 match exactly;
 all eight historical surfaces differ only in display. The prior
 dispositions leave 423 unadjudicated no-reading flags.
+
+### 32-29 晉: keep the exact 仙 cuts apart from inherited 真
+
+The book has 8,257 parsed occurrences across 997 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,820 exact, 143 partial, 13 different, and 501 without
+parsed same-series readings. 晉, 搢 and 縉 match exactly;
+戩 is partial because the exact 即淺 reading joins the
+inherited reading. Two historical surfaces flag this addition
+and six differ only in display. The prior dispositions leave
+419 unadjudicated no-reading flags.

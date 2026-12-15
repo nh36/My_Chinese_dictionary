@@ -941,6 +941,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n眴\n', body)
         self.assertNotIn('\n䀢\n', body)
 
+    def test_jin_separates_the_two_rising_rhymes_and_the_jin_graphs(self):
+        body = self.entry('32-29').split(r'\par ', 1)[0]
+        tree, halberd = body.split('\n榗\n', 1)[1].split('\n戩\n', 1)
+        self.assertIn(r'\textit{tsienH} ‘the name of a tree', tree)
+        self.assertIn(r'\textit{tsienX} ‘blessing or good fortune', halberd)
+        self.assertIn(r'\textit{tsinX} ‘bring to an end', halberd)
+        self.assertIn(r'\textsuperscript{·hallebard}', halberd)
+        self.assertNotIn('\n璡\n', body)
+        self.assertNotIn('\n䗯\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
