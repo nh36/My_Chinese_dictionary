@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 157 bounded series
-reviews complete. Of the 1,305 identifiers, 1,059 are in the canonical
-document plan and 246 remain outside it.
-Of the inactive identifiers, 192 have a historical generated record and
+It covers 1,305 historical series identifiers, with 158 bounded series
+reviews complete. Of the 1,305 identifiers, 1,060 are in the canonical
+document plan and 245 remain outside it.
+Of the inactive identifiers, 191 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 319 same-series no-reading flags, 279 are in unclosed
+Of 317 same-series no-reading flags, 277 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 238 unclosed-series no-reading flags outside these
+That leaves 236 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 237 flags are in inactive
+the sell word 賣 `meaH`. The other 235 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2291,6 +2291,14 @@ to comparative `syimX`. Do not equate 覾 and 瞫. 審
 matches, 瀋 expands and 嬸 differs in transcription.
 The early graphic motivation and the origin of the liquid
 word remain open.
+
+**23-29 綿 — bounded review complete.** Three graphs and
+three graph–reading pairs. Exact 緜 and 綿 share 武延 and
+distinguish fine silk floss from coarse 絮. Exact 矊 uses
+whole 綿; distinguish 矏 with 臱 and 棉 with 木 and 帛.
+Leave the same-cut insects 蝒 and 𧉄 with 面 and 丏.
+緜 and 綿 both match. Shengfu's broader relationship
+with 縣 is comparative, not the received graphic structure.
 
 ## Deferred expansion beyond the reviewed series
 

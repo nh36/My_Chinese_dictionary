@@ -1551,6 +1551,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn(r'\textit{syimX}', kin)
         self.assertNotIn('\n瞫\n', body)
 
+    def test_mian_keeps_both_silk_floss_spellings_and_the_eye_graph(self):
+        body = self.entry('23-29')
+        inherited, rest = body.split('\n緜\n', 1)
+        old, eye = rest.split('\n矊\n', 1)
+        self.assertIn(r'\textit{myien} ‘fine silk floss as opposed to coarse floss', inherited)
+        self.assertIn(r'\textit{myien} ‘fine silk floss as opposed to coarse floss', old)
+        self.assertIn(r'\textit{myien} ‘have dark pupils', eye)
+        for graph in ('棉', '矏', '蝒', '𧉄'):
+            self.assertNotIn(f'\n{graph}\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

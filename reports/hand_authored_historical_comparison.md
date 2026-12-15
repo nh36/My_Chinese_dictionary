@@ -1854,3 +1854,12 @@ parsed same-series readings. 審 matches; 瀋 expands; 嬸
 changes from comparative `syimX` to dictionary `śimX`.
 Four local surfaces differ in readings and two in display only.
 Prior dispositions leave 237 unadjudicated no-reading flags.
+
+### 23-29 綿: restore both exact silk-floss heads and 矊
+
+The book has 8,812 parsed occurrences across 1,056 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,945 exact, 199 partial, 16 different, and 317 without
+parsed same-series readings. 綿 and 緜 both match. All four
+local differences are display-only.
+Prior dispositions leave 235 unadjudicated no-reading flags.
