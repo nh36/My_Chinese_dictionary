@@ -1,0 +1,103 @@
+{
+  "id": "32-11",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "32-11",
+    "rhyme_section": 32,
+    "series_number": 11,
+    "k_tokens": [
+      "1251f"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 344
+  },
+  "resolved_series_root": {
+    "character": "印",
+    "root": "qin",
+    "display_root": "qin",
+    "source": "Editorial transliteration of the corrected 印 heading, not the unrelated historical proposal",
+    "status": "provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "印",
+      "transliteration_latex": "{\\large{qin}},",
+      "render_latex": "印\n{\\large{qin}},\n\\textit{qyinH};",
+      "mc_resolution": {
+        "display_forms": [
+          "qyinH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qyinH",
+          "english": "a seal or official stamp; to seal; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2568",
+              "url": "https://ytenx.org/kyonh/sieux/2568/"
+            }
+          ],
+          "fanqie": "於刃切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "鮣",
+      "transliteration_latex": "{\\large{\\textsuperscript{pis·}qin}},",
+      "render_latex": "鮣\n{\\large{\\textsuperscript{pis·}qin}},\n\\textit{qyinH};",
+      "mc_resolution": {
+        "display_forms": [
+          "qyinH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qyinH",
+          "english": "a fish described as bearing a mark like a seal",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2568",
+              "url": "https://ytenx.org/kyonh/sieux/2568/"
+            }
+          ],
+          "fanqie": "於刃切"
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The early graph shows a hand above a kneeling figure. The later Shuowen analysis treats the posture as compliance and explains the official seal by authority. The exact Guangyun entry lists rank-specific seal materials. 鮣 uses whole 印 and is explicitly named for its markings. Same-cut 𩂥 instead contains 因, and 𣱐 has 垔. Schuessler reconstructs a nasal-final departing form; Baxter and Sagart distinguish the uvular onset and velar nasal in their reconstruction. The archived 覦 is an unrelated 俞 compound (\\gsclink{10-23}); K. 1251f is the printed seal heading.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "32-11 (K. 1251f), p. 319"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1251f"
+      },
+      {
+        "work": "漢語多功能字庫",
+        "location": "印",
+        "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%8D%B0"
+      },
+      {
+        "work": "Baxter–Sagart",
+        "location": "K. 1251f"
+      }
+    ]
+  }
+}

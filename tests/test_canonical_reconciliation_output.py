@@ -1944,6 +1944,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{qiɨnX} ‘the sound of thunder’', rest.split('\n磤\n', 1)[1])
         self.assertIn('Do not give 殷 itself a third exact head', commentary)
 
+    def test_k1251_headings_exclude_the_misassigned_yu_graph(self):
+        seal = self.entry('32-11').split(r'\par ', 1)[0]
+        rush = self.entry('32-27').split(r'\par ', 1)[0]
+        self.assertIn(r'\huge{印}', seal)
+        self.assertIn(r'\textit{qyinH} ‘a fish described as bearing a mark like a seal’', seal)
+        self.assertIn(r'\huge{藺}', rush)
+        self.assertIn(r'\item {\Large{閵}}', rush)
+        self.assertIn(r'\textit{linH} ‘run over with a vehicle', rush)
+        self.assertNotIn('覦', seal + rush)
+        self.assertIn('\n覦\t', self.entry('10-23'))
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

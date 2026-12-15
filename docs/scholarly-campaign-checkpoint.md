@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 191 bounded series
-reviews complete. Of the 1,305 identifiers, 1,093 are in the canonical
-document plan and 212 remain outside it.
-Of the inactive identifiers, 158 have a historical generated record and
+It covers 1,305 historical series identifiers, with 193 bounded series
+reviews complete. Of the 1,305 identifiers, 1,095 are in the canonical
+document plan and 210 remain outside it.
+Of the inactive identifiers, 156 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 252 same-series no-reading flags, 211 are in unclosed
+Of 252 same-series no-reading flags, 209 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 170 unclosed-series no-reading flags outside these
+That leaves 168 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 169 flags are in inactive
+the sell word 賣 `meaH`. The other 167 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2606,13 +2606,17 @@ remain under the printed 26-05 heading. Exact elsewhere
 matches for 蝨, 劓 and 髟 also need explicit dispositions,
 not automatic duplication.
 
-**Pending K. 1251 head corrections.** The printed tables
+**32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27
 (K. 1251ij, p. 321). Both frozen proposals instead key 覦
 to `125l`. The two archived readings of 覦 are already
 printed at 10-23 俞 in legacy notation that the parser does
-not recognize. Do not copy 覦 to the two inactive headings;
-review the printed 印 and 藺/閵 inventories on their own evidence.
+not recognize. Both literal flags are adjudicated misassignments,
+not two omissions. Exact 於刃 gives the seal and the fish
+named for a seal-like mark. Exact 良刃 gives the rush and
+bird words, alongside the planting and trampling graphs
+built on 閵 and the vehicle graph built on whole 藺.
+The source does not establish an earlier equivalence with 粦.
 
 ## Deferred expansion beyond the reviewed series
 

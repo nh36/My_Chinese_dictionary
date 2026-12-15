@@ -2185,3 +2185,13 @@ parsed same-series readings. Both frozen proposals match.
 The surface audit flags the changed order of 殷's three
 readings, not a missing reading; the 慇 difference is display-only.
 Prior dispositions leave 169 unadjudicated no-reading flags.
+
+### 32-11 印 and 32-27 藺/閵: correct duplicate 覦 archive assignments
+
+The book has 8,992 parsed occurrences across 1,091 series.
+The original comparison and all four frozen curation counts are
+unchanged. Both historical `覦` keys remain literal no-reading
+flags at the wrong series identifiers. Both `yiu` and `yiuH`
+already print under 10-23 俞; neither is an omission from 印 or 藺.
+The corrected printed inventories close both dispositions and leave
+167 unadjudicated flags across 152 series.
