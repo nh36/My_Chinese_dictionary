@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 186 bounded series
-reviews complete. Of the 1,305 identifiers, 1,088 are in the canonical
-document plan and 217 remain outside it.
-Of the inactive identifiers, 163 have a historical generated record and
+It covers 1,305 historical series identifiers, with 187 bounded series
+reviews complete. Of the 1,305 identifiers, 1,089 are in the canonical
+document plan and 216 remain outside it.
+Of the inactive identifiers, 162 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 262 same-series no-reading flags, 221 are in unclosed
+Of 260 same-series no-reading flags, 219 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 180 unclosed-series no-reading flags outside these
+That leaves 178 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 179 flags are in inactive
+the sell word 賣 `meaH`. The other 177 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2534,6 +2534,12 @@ Schuessler draws with Tibetan lineage vocabulary concerns
 the category word and does not settle the origin of the silk
 word. Keep both 蘱 cuts, and the sacrificial gloss for 禷.
 Both frozen proposals match.
+
+**32-04 犬/畎 — bounded review complete.** Five graphs and
+five graph–reading pairs. Preserve exact 苦泫 for 犬 and
+姑泫 for 畎, 𡿨, 𤰝 and 汱. The channel spellings 𡿨
+and 𤰝 do not contain 犬; 汱 does, but glosses falling
+or hidden water rather than a furrow. Both frozen proposals match.
 
 **Pending placement within campaign scope.** Review the
 莫杯 stone word under 33-36 文, distinguishing exact 玟

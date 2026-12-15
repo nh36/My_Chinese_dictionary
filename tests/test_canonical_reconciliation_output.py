@@ -1892,6 +1892,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{lwiyH} ‘a kind of sacrifice', sacrifice)
         self.assertIn('not whole 類', commentary)
 
+    def test_quan_distinguishes_the_aspirated_dog_from_channel_spellings(self):
+        body, commentary = self.entry('32-04').split(r'\par ', 1)
+        dog, rest = body.split('\n畎\n', 1)
+        channels, water = rest.split('\n汱\n', 1)
+        self.assertIn(r'\textit{khwenX} ‘a dog', dog)
+        self.assertEqual(channels.count(r'\textit{kwenX}'), 3)
+        self.assertIn('\n𡿨\n', channels)
+        self.assertIn('\n𤰝\n', channels)
+        self.assertIn(r'\textit{kwenX} ‘fall or sink', water)
+        self.assertIn('The latter two do not contain 犬', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

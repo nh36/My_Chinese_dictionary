@@ -2135,3 +2135,12 @@ are 5,990 exact, 205 partial, 20 different, and 262 without
 parsed same-series readings. Both frozen proposals match.
 The three local differences are display-only.
 Prior dispositions leave 179 unadjudicated no-reading flags.
+
+### 32-04 犬/畎: distinguish the dog, channels, and water word
+
+The book has 8,961 parsed occurrences across 1,085 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,992 exact, 205 partial, 20 different, and 260 without
+parsed same-series readings. Both frozen proposals match.
+The four local differences are display-only.
+Prior dispositions leave 177 unadjudicated no-reading flags.
