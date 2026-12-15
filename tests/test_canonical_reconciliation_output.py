@@ -1087,6 +1087,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{keaH} ‘remove or release', release)
         self.assertIn(r'\textit{ḫeaH} ‘bend or wind', release)
 
+    def test_xi_distinguishes_the_bell_and_cauldron(self):
+        metal = self.entry('07-09').split('\n鑴', 1)[1]
+        self.assertIn(r'\textit{hwey} ‘a large cooking cauldron’', metal)
+        self.assertIn(r'\textit{hiwie} ‘a large bell’', metal)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

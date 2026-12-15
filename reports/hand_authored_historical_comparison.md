@@ -3245,14 +3245,6 @@ The frozen curated totals are **5,906 exact, 433 partial,
 32 different and 106 literal no-reading**. The original
 and parsed totals are unchanged.
 
-### Chapter 7: 解
-
-The four received cuts make `07-07.json[0]` partial
-without dropping the inherited 解 readings. The frozen
-curation totals are **5,879 exact, 456 partial,
-36 different and 106 literal no-reading**. The original
-comparison and parsed totals are unchanged.
-
 ### Chapter 6: 擤
 
 Restoring inactive 06-07 brings the book to **9,704 parsed
@@ -3341,6 +3333,22 @@ Added readings make `07-05.json[0]` and
 `cieX` replaces equivalent `tsyeX`; `07-06.json[8]`
 is literally different, not missing. The frozen curation
 comparison is **5,880 exact, 455 partial, 36 different
+and 106 literal no-reading**. The original comparison
+and parsed totals are unchanged.
+
+### Chapter 7: 解
+
+The four received cuts make `07-07.json[0]` partial
+without dropping the inherited 解 readings. The frozen
+curation totals are **5,879 exact, 456 partial,
+36 different and 106 literal no-reading**. The original
+comparison and parsed totals are unchanged.
+
+### Chapter 7: 圭 and 巂
+
+Added exact forms make `07-08.json[6]`, `[7]`, `[11]`,
+`[22]`, `[23]` and `[25]` partial. The frozen curation
+comparison is **5,873 exact, 462 partial, 36 different
 and 106 literal no-reading**. The original comparison
 and parsed totals are unchanged.
 
