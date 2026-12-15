@@ -1703,6 +1703,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{lwanH} ‘be troubled or harassed', troubled)
         self.assertNotIn('\n灓\n', body)
 
+    def test_quan_distinguishes_the_three_spring_readings_from_the_silk_thread(self):
+        body = self.entry('25-40').split(r'\par ', 1)[0]
+        spring, rest = body.split('\n洤\n', 1)
+        alternate, rest = rest.split('\n灥\n', 1)
+        triple, tail = rest.split('\n葲\n', 1)
+        _, thread = tail.split('\n線\n', 1)
+        self.assertIn(r'\textit{dziwen} ‘a spring or source of water; also a name for money', spring)
+        self.assertIn(r'\textit{dziwenH} ‘a spring or source of water’', spring)
+        self.assertIn('written using 全', alternate)
+        self.assertIn(r'\textit{zwin} ‘three communicating springs’', triple)
+        self.assertIn(r'\textit{chiwen} ‘three springs’', triple)
+        self.assertIn(r'\textit{dziwen} ‘a spring or source of water’', triple)
+        self.assertIn(r'\textit{sienH} ‘a thread of silk’', thread)
+        self.assertNotIn('\n綫\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

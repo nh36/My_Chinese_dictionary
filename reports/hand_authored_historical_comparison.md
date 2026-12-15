@@ -1972,3 +1972,12 @@ are 5,964 exact, 203 partial, 17 different, and 293 without
 parsed same-series readings. 𤔔 and 亂 both match. All six
 local differences are display-only.
 Prior dispositions leave 211 unadjudicated no-reading flags.
+
+### 25-40 泉/線: keep the spring, currency, and thread witnesses distinct
+
+The book has 8,893 parsed occurrences across 1,069 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,965 exact, 204 partial, 17 different, and 291 without
+parsed same-series readings. 泉 expands and 線 matches. Three
+local surfaces differ in readings and three in display only.
+Prior dispositions leave 209 unadjudicated no-reading flags.

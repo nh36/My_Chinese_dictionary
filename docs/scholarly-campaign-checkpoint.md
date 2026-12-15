@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 170 bounded series
-reviews complete. Of the 1,305 identifiers, 1,072 are in the canonical
-document plan and 233 remain outside it.
-Of the inactive identifiers, 179 have a historical generated record and
+It covers 1,305 historical series identifiers, with 171 bounded series
+reviews complete. Of the 1,305 identifiers, 1,073 are in the canonical
+document plan and 232 remain outside it.
+Of the inactive identifiers, 178 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 293 same-series no-reading flags, 253 are in unclosed
+Of 291 same-series no-reading flags, 251 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 212 unclosed-series no-reading flags outside these
+That leaves 210 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 211 flags are in inactive
+the sell word 賣 `meaH`. The other 209 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2401,6 +2401,15 @@ Distinguish cited 乱 and the older 𤔐 from independent heads;
 灓 has 䜌 and stays at 25-31. Both frozen proposals match.
 The role of the repeated mouths in old forms and the direction
 of semantic change between order and disorder remain open.
+
+**25-40 泉/線 — bounded review complete.** Six graphs and
+nine graph–reading pairs. Preserve exact 疾緣 泉 for a
+spring and money apart from later 疾眷. Exact 灥 has
+two cuts for three springs; its Jiyun spring reading is
+separate. 洤 contains 全, and exact 線 contains 泉 rather
+than the 戔 of 綫. 泉 expands and 線 matches. The old
+rhyme and the motivation for writing the thread word with
+泉 remain open.
 
 ## Deferred expansion beyond the reviewed series
 
