@@ -1233,6 +1233,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{jieṅ} ‘put or hold grain in a vessel’', vessel)
         self.assertIn(r'\textit{jieṅH} ‘abundant or flourishing;', vessel)
 
+    def test_chapter_nine_keeps_rain_and_the_ethnonym_in_separate_cuts(self):
+        rain = self.entry('09-19').split('\n零', 1)[1].split('\n鴒', 1)[0]
+        self.assertIn(r'\textit{leṅ} ‘fall; also light rain or a surname’', rain)
+        self.assertIn(r'\textit{leṅH} ‘fall, in 零落’', rain)
+        self.assertIn(r'\textit{len} ‘in the name of the Xianling Qiang’', rain)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

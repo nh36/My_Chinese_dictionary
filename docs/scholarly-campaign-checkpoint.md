@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 729 bounded series
+It covers 1,305 historical series identifiers, with 732 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3745,7 +3745,15 @@ gloss. Preserve the branches under 廷, 呈 and 聖. The three
 蜓 cuts include the separate gecko word. Comparisons of the
 shared material do not settle every historical onset.
 
-**Next review batches.** Continue at 09-18. Clearing the frozen
+**霝, 令 and 寧 reviewed.** The falling-rain spelling citation
+does not carry over to every use of 靈. The five exact 令 cuts
+keep sending, the departing decree and goodness glosses, two
+place names and a compound surname distinct. Keep the exact
+寧 and 寍 entries separate from printed 𡨴. The exact departing
+甯 has candidate-local provenance rather than a matching source-row
+anchor; the inherited form is retained and spelling priority remains open.
+
+**Next review batches.** Continue at 09-21. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

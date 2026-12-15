@@ -904,7 +904,8 @@
         "status": "investigate-bs-not-in-mand2mc",
         "authoritative_source": "bs_gsr",
         "display_forms": [
-          "neng"
+          "neng",
+          "neṅH"
         ],
         "mand2mc_nwh_forms": [],
         "mand2mc_bs_forms": [],
@@ -941,7 +942,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{neṅ}},",
-      "render_latex": "甯\t%níng\n{\\large{neṅ}},\n\\textit{neng};\t%837",
+      "render_latex": "甯\t%níng\n{\\large{neṅ}},\n\\textit{neng};\t%837\n\\textit{neṅH};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -952,7 +953,21 @@
         "semantic_component": null
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "neṅH",
+          "english": "a place name or surname; the Shuowen gives a wish",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2994, 乃定切",
+              "url": "https://ytenx.org/kyonh/sieux/2994/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1484,5 +1499,171 @@
     "base_root": "neṅ",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "09-20-寧-neṅ",
+      "status": "approved",
+      "target": {
+        "character": "寧",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6197"
+        }
+      },
+      "reading": "neṅ",
+      "english": "peaceful or at ease; also a wish particle or a place name",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 940",
+        "url": "https://ytenx.org/kyonh/sieux/940/"
+      },
+      "fanqie": "奴丁切"
+    },
+    {
+      "id": "09-20-寍-neṅ",
+      "status": "approved",
+      "target": {
+        "character": "寍",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6199"
+        }
+      },
+      "reading": "neṅ",
+      "english": "peaceful or at ease",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 940",
+        "url": "https://ytenx.org/kyonh/sieux/940/"
+      },
+      "fanqie": "奴丁切"
+    },
+    {
+      "id": "09-20-濘-neṅH",
+      "status": "approved",
+      "target": {
+        "character": "濘",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6200"
+        }
+      },
+      "reading": "neṅH",
+      "english": "muddy, in 泥濘",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2994",
+        "url": "https://ytenx.org/kyonh/sieux/2994/"
+      },
+      "fanqie": "乃定切"
+    },
+    {
+      "id": "09-20-濘-neṅX",
+      "status": "approved",
+      "target": {
+        "character": "濘",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6200"
+        }
+      },
+      "reading": "neṅX",
+      "english": "mud",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1907",
+        "url": "https://ytenx.org/kyonh/sieux/1907/"
+      },
+      "fanqie": "乃挺切"
+    },
+    {
+      "id": "09-20-濘-neyH",
+      "status": "approved",
+      "target": {
+        "character": "濘",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6200"
+        }
+      },
+      "reading": "neyH",
+      "english": "sink or be mired",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2382",
+        "url": "https://ytenx.org/kyonh/sieux/2382/"
+      },
+      "fanqie": "奴計切"
+    },
+    {
+      "id": "09-20-嬣-ṇeaṅ",
+      "status": "approved",
+      "target": {
+        "character": "嬣",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6201"
+        }
+      },
+      "reading": "ṇeaṅ",
+      "english": "in the expression 嬣体",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 899",
+        "url": "https://ytenx.org/kyonh/sieux/899/"
+      },
+      "fanqie": "女耕切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "09-20-濘-neṅX-add",
+      "status": "approved",
+      "target": {
+        "character": "濘",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6200"
+        }
+      },
+      "add_display_forms": [
+        "neṅX"
+      ],
+      "provenance": "Exact Guangyun 乃挺 witness."
+    },
+    {
+      "id": "09-20-濘-neyH-add",
+      "status": "approved",
+      "target": {
+        "character": "濘",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6200"
+        }
+      },
+      "add_display_forms": [
+        "neyH"
+      ],
+      "provenance": "Exact Guangyun 奴計 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "寧 and 寍 have distinct received entries in the same peacefulness cut. Retain the printed 𡨴 comparison rather than assigning it an exact head absent from that small rhyme. The exact 甯 place and surname cut is departing. Keep three mud-related cuts and the separate 女耕 expression. The inherited nested graphic analysis does not establish priority between the transmitted spellings.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "09-20, p. 140"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 837"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 899, 940, 1907, 2382, 2994"
+      }
+    ]
   }
 }
