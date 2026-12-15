@@ -1320,6 +1320,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn('\n䬆\n', body)
         self.assertNotIn('\n栵\n', body)
 
+    def test_li_distinguishes_the_tear_reading_and_the_two_wrench_graph_senses(self):
+        body = self.entry('29-25')
+        tear = body.split('\n淚\n', 1)[1].split('\n唳\n', 1)[0]
+        wrench = body.split('\n捩\n', 1)[1].split('\n綟\n', 1)[0]
+        self.assertIn(r'\textit{lwiyH} ‘tears’', tear)
+        self.assertIn(r'\textit{leyH} ‘a plectrum for the pipa’', wrench)
+        self.assertIn(r'\textit{let} ‘twist or wrench', wrench)
+        self.assertNotIn('\n盭\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

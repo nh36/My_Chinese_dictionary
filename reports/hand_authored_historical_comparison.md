@@ -1648,3 +1648,12 @@ are 5,900 exact, 179 partial, 13 different, and 385 without
 parsed same-series readings. 栗, 慄 and 瑮 match exactly.
 Six local surfaces differ in display only. Prior dispositions
 leave 303 unadjudicated no-reading flags.
+
+### 29-25 戾: preserve the two cuts and distinguish the rounded tear reading
+
+The book has 8,596 parsed occurrences across 1,034 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,903 exact, 179 partial, 13 different, and 382 without
+parsed same-series readings. 戾, 悷 and 淚 match exactly.
+Six local surfaces differ in display only. Prior dispositions
+leave 300 unadjudicated no-reading flags.
