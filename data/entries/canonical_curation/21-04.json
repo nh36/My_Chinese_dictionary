@@ -158,7 +158,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "孑"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kiet",
+          "english": "single or alone",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3521a, 居列切",
+              "url": "https://ytenx.org/kyonh/sieux/3521a/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -283,5 +297,27 @@
     "base_root": "ket",
     "ordinal": 4,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The printed 孑 is the single form. Its exact received cut glosses being alone. Do not replace it with 孒, which is independently headed elsewhere and occurs with 孑 in the name of a small water creature.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-04, p. 232"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 283"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3521a"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1183, 3343, 3359"
+      }
+    ]
   }
 }

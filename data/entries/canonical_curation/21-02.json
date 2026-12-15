@@ -565,7 +565,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hayH",
+          "english": "hurt or harm",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2428, 胡蓋切",
+              "url": "https://ytenx.org/kyonh/sieux/2428/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "犗",
@@ -684,7 +698,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "害"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kaeyH",
+          "english": "a castrated bull",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2498, 古喝切",
+              "url": "https://ytenx.org/kyonh/sieux/2498/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "割",
@@ -869,7 +897,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "害"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kat",
+          "english": "cut, sever, or strip off",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3402, 古達切",
+              "url": "https://ytenx.org/kyonh/sieux/3402/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "轄",
@@ -883,7 +925,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ḫaet"
+          "ḫaet",
+          "khayH"
         ],
         "mand2mc_nwh_forms": [
           "ḫaet"
@@ -1049,7 +1092,7 @@
         "semantic_component": "車"
       },
       "transliteration_latex": "{\\large{k\\textoverset{a}{a}t₂\\textsuperscript{·vehic}}},",
-      "render_latex": "轄\t%xia2 / xiá\n{\\large{k\\textoverset{a}{a}t₂\\textsuperscript{·vehic}}},\n\\textit{ḫaet};\t%0314f",
+      "render_latex": "轄\t%xia2 / xiá\n{\\large{k\\textoverset{a}{a}t₂\\textsuperscript{·vehic}}},\n\\textit{ḫaet};\t%0314f\n\\textit{khayH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "車",
         "phonetic_component": "害",
@@ -1087,7 +1130,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "害"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫaet",
+          "english": "an axle pin, as for 鎋",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3446, 胡瞎切",
+              "url": "https://ytenx.org/kyonh/sieux/3446/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "khayH",
+          "english": "the sound of a cart",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2446, 苦蓋切",
+              "url": "https://ytenx.org/kyonh/sieux/2446/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "豁",
@@ -1178,7 +1247,48 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "害"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hwat",
+          "english": "open or unobstructed",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3416, 呼括切",
+              "url": "https://ytenx.org/kyonh/sieux/3416/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "鎋",
+      "render_latex": "鎋\n\\textit{ḫaet};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "ḫaet"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫaet",
+          "english": "iron pin at the end of a cart axle",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3446, 胡瞎切",
+              "url": "https://ytenx.org/kyonh/sieux/3446/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1904,5 +2014,23 @@
     "base_root": "k\\textoverset{a}{a}t",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The comparative checked 害 is not the received 胡蓋 cut. The axle-pin spellings belong together, but the departing cart-sound reading belongs to exact 轄. The axle-pin graph 舝 keeps its own numbered table (\\gsclink{21-03}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-02, p. 231"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 314"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2428, 2446, 2498, 3402, 3416, 3446"
+      }
+    ]
   }
 }

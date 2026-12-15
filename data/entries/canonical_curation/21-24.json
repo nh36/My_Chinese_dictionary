@@ -408,7 +408,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "剌"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lat",
+          "english": "perverse or contrary",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3397, 盧達切",
+              "url": "https://ytenx.org/kyonh/sieux/3397/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "賴",
@@ -648,7 +662,21 @@
         "base_root": "r\\textoverset{a}{a}",
         "ordinal": 1,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "layH",
+          "english": "rely on, benefit, or good fortune; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2448, 落蓋切",
+              "url": "https://ytenx.org/kyonh/sieux/2448/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "瀨",
@@ -831,7 +859,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "賴"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "layH",
+          "english": "rapids",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2448, 落蓋切",
+              "url": "https://ytenx.org/kyonh/sieux/2448/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "籟",
@@ -939,7 +981,21 @@
         "source": "ids_inferred_phonetic_parent",
         "phonetic_hint": "賴"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "layH",
+          "english": "a pipe with three holes",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2448, 落蓋切",
+              "url": "https://ytenx.org/kyonh/sieux/2448/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "藾",
@@ -1119,7 +1175,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "賴"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "layH",
+          "english": "a kind of artemisia",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2448, 落蓋切",
+              "url": "https://ytenx.org/kyonh/sieux/2448/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "獺",
@@ -1311,7 +1381,33 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "賴"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "that",
+          "english": "an otter, literally water dog",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3395, 他達切",
+              "url": "https://ytenx.org/kyonh/sieux/3395/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṭhaet",
+          "english": "a kind of animal, with a cross-reference to 他達",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3452, 他鎋切",
+              "url": "https://ytenx.org/kyonh/sieux/3452/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "懶",
@@ -1483,7 +1579,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "賴"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lanX",
+          "english": "lazy; popular spelling of 嬾",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1557, 落旱切",
+              "url": "https://ytenx.org/kyonh/sieux/1557/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2223,5 +2333,27 @@
     "base_root": "ra",
     "ordinal": 5,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The independent otter cuts retain their different definitions. The printed checked 藾 is a comparison, not another exact head; do not infer a second 藾 from the checked definitions of 剌 or 癩. The 懶 gloss comes from the head 嬾, not from other members of 落旱.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-24, p. 235"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 272"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1557, 2448, 3395, 3397, 3452"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3397, 癩"
+      }
+    ]
   }
 }

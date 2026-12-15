@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 1,060 bounded series
-reviews complete and 245 remaining. Of the 1,305 identifiers, 1,284 are
-in the canonical document plan and 21 remain outside it.
+It covers 1,305 historical series identifiers, with 1,098 bounded series
+reviews complete and 207 remaining. Of the 1,305 identifiers, 1,285 are
+in the canonical document plan and 20 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-19 have none. The three originally flagged as cross-reference-only have
+18 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3931,10 +3931,21 @@ inherited 20-09 grouping. Separate the ancestral name under 禼
 from the exact 偰 and 契 readings. Keep the two checked 舌
 definitions and the competing Shuowen interpretations of 䀗 distinct.
 
-**Next review batches.** Chapter 21 has 38 numbered positions.
-The printed bowl at 21-32 is outside the current plan and needs
-reconciliation with its existing placement under 本. The empty
-21-38 table is independently headed 𥄎; collate both exact cuts.
+**Chapter 21 complete.** Thirty-eight newly reviewed positions. Restore
+the independent bowl table at 21-32, with both exact 北末 spellings,
+and retain a reciprocal comparison with 本 at 33-27 rather than a second
+primary entry. Separate the three exact 茷 cuts from the two 筏 cuts
+and the separate penalty word at 21-34. Keep the two exact 奈 cuts
+apart from the fruit tree, and the two 敗 cuts distinguished by
+transitivity. Restore 𥄎 at 21-38: three secure Guangyun cuts describe
+eye signalling; the separate 昔 head denotes small eye movement, but
+the transmitted 七役 and corrected 火役 are not interchangeable. The
+Jiyun 許月 is a separate witness. The earlier relationship among
+the eye readings remains open. Count only the numbered tables.
+
+**Next review batches.** Chapter 22 has 19 numbered positions
+(Schuessler pp. 239–243), including inactive 22-15. Reconcile
+its printed table before deciding whether it warrants restoration.
 Clearing the frozen no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

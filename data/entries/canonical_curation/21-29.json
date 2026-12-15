@@ -600,7 +600,33 @@
         "base_root": "sat",
         "ordinal": 2,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṣeat",
+          "english": "kill or put to death",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3438, 所八切",
+              "url": "https://ytenx.org/kyonh/sieux/3438/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṣeayH",
+          "english": "harm or reduce in degree",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2488, 所拜切",
+              "url": "https://ytenx.org/kyonh/sieux/2488/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "閷",
@@ -614,7 +640,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ṣeat"
+          "ṣeat",
+          "ṣeayH"
         ],
         "mand2mc_nwh_forms": [
           "ṣeat"
@@ -669,7 +696,7 @@
         "semantic_component": "閃"
       },
       "transliteration_latex": "{\\large{sat₂\\textsuperscript{·閃}}},",
-      "render_latex": "閷\t%sha1\n{\\large{sat₂\\textsuperscript{·閃}}},\n\\textit{ṣeat};\t%0319e",
+      "render_latex": "閷\t%sha1\n{\\large{sat₂\\textsuperscript{·閃}}},\n\\textit{ṣeat};\t%0319e\n\\textit{ṣeayH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -680,7 +707,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "殺"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṣeayH",
+          "english": "harm or reduce in degree, as for preceding 殺",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2488, 所拜切",
+              "url": "https://ytenx.org/kyonh/sieux/2488/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "樧",
@@ -943,7 +984,61 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "殺"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "sat",
+          "english": "strike with the side of the hand",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3403, 桑割切",
+              "url": "https://ytenx.org/kyonh/sieux/3403/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "榝",
+      "render_latex": "榝\n\\textit{ṣeat};\n\\textit{ṣiet};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "ṣeat",
+          "ṣiet"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṣeat",
+          "english": "a plant like dogwood with red fruit",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3438, 所八切",
+              "url": "https://ytenx.org/kyonh/sieux/3438/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṣiet",
+          "english": "dogwood",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3530, 山列切",
+              "url": "https://ytenx.org/kyonh/sieux/3530/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1499,5 +1594,23 @@
     "base_root": "sat",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received departing 閷 points to 殺; the inherited checked comparison is not another exact 閷 head. Keep exact 榝 in the two plant cuts and 摋 in the hand-strike cut. Do not equate exact 杀 with all uses of 殺.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-29, p. 236"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 319"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2488, 3403, 3438, 3530"
+      }
+    ]
   }
 }

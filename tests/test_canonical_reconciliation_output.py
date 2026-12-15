@@ -1486,6 +1486,30 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{tshet} ‘steal; also shallow’', steal)
         self.assertIn(r'\textit{siet} ‘a kind of insect; also the name of a Shang ancestor’', ancestor)
 
+    def test_chapter_twenty_one_places_both_bowl_spellings_in_the_numbered_table(self):
+        primary, alternate = self.entry('21-32').split('\n盋\n', 1)
+        self.assertIn(r'\textit{pat} ‘a bowl or vessel’', primary)
+        self.assertIn(r'\textit{pat} ‘a bowl or vessel, as for preceding 鉢’', alternate)
+        self.assertIn(r'\gsclink{33-27}', alternate)
+        comparison = self.entry('33-27')
+        self.assertIn(r'\gsclink{21-32}', comparison)
+        self.assertNotIn(r'\textit{pat}', comparison)
+
+    def test_chapter_twenty_one_distinguishes_the_punishment_and_raft_readings(self):
+        foliage, raft = self.entry('21-33').split('\n筏\n', 1)
+        self.assertIn(r'\textit{biət} ‘grow luxuriantly’', foliage)
+        self.assertIn(r'\textit{biət} ‘a large raft, as opposed to a small 桴’', raft)
+        self.assertIn(r'\textit{pat} ‘a small raft, in 箄筏’', raft)
+        self.assertIn(r'\textit{biət} ‘a penalty;', self.entry('21-34'))
+
+    def test_chapter_twenty_one_keeps_disputed_eye_cut_separate_from_secure_readings(self):
+        section = self.entry('21-38')
+        self.assertIn(r'\huge{𥄎}', section)
+        for reading in ('hyiwet', 'miət', 'hwik'):
+            self.assertIn(rf'\textit{{{reading}}} ‘signal to someone by raising the eyes’', section)
+        self.assertIn('七役 is transmitted', section)
+        self.assertIn('correction 火役', section)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

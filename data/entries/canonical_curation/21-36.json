@@ -184,7 +184,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "吠"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "biəyH",
+          "english": "a dog's bark; to bark",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2547, 符廢切",
+              "url": "https://ytenx.org/kyonh/sieux/2547/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -299,5 +313,23 @@
     "base_root": "pot",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The independently headed received reading is the barking word. Schuessler's comparison with barking words in other languages concerns the older final and does not add another exact reading.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-36, p. 238"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 348"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2547"
+      }
+    ]
   }
 }

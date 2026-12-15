@@ -3857,6 +3857,26 @@ adjudicated literal no-reading keys. The checked printed comparison
 under 夬 and the cited 契 spelling of the ancestor's name do not
 constitute additional exact heads.
 
+### Chapter 21: 匃 through 𥄎
+
+The book has 9,858 parsed occurrences across 1,283 parsed series.
+Chapter 21 has no original-hand occurrences; the original-hand
+comparison remains 62 matching displays, 614 display-only differences,
+and 236 reading-set differences. All 180 frozen chapter keys retain
+their archived readings. Twenty-five move from exact to partial
+because the canonical set grew: 楬, 偈, 碣, 竭, 猲, 暍, 餲, 轄,
+櫱, 忕, 硩, 狾, 貰, 泄, 靾, 勩, 洌, 奈, 閷, 胈, 茇, 拔,
+帗, 祓 and 茷. The frozen counts are 5,462 exact, 849 partial,
+36 different, and 130 adjudicated literal no-reading keys.
+
+The restored 21-32 table contains both exact 北末 bowl spellings.
+The checked 鉢 in the later canonical 本 packet is a displacement,
+not a lost reading or a frozen proposal at 33-27; the comparison
+survives there. At 21-38 the numeric placeholder becomes the printed
+𥄎. Three secure cuts are transcribed; the separate 昔 head and the
+competing 七役 and 火役 cuts are recorded without silently choosing
+between them. Lettered tables do not count as numbered positions.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

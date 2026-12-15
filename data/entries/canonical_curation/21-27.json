@@ -182,7 +182,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "柰"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "nayH",
+          "english": "a fruit tree with green, red and white varieties",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2426, 奴帶切",
+              "url": "https://ytenx.org/kyonh/sieux/2426/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "奈",
@@ -196,7 +210,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "nayH"
+          "nayH",
+          "naH"
         ],
         "mand2mc_nwh_forms": [
           "nayH"
@@ -255,7 +270,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{nat}},",
-      "render_latex": "奈\t%nai4\n{\\large{nat}},\n\\textit{nayH};\t%0318b",
+      "render_latex": "奈\t%nai4\n{\\large{nat}},\n\\textit{nayH};\t%0318b\n\\textit{naH};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -274,7 +289,33 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "柰"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "nayH",
+          "english": "be like or encounter; also written 柰",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2426, 奴帶切",
+              "url": "https://ytenx.org/kyonh/sieux/2426/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "naH",
+          "english": "in the question 奈何",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2833, 奴箇切",
+              "url": "https://ytenx.org/kyonh/sieux/2833/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -487,5 +528,23 @@
     "base_root": "nat",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep the fruit tree distinct from the interrogative uses of 奈 despite the historical spelling overlap. 奈 is exact in both the 奴帶 and 奴箇 cuts. Schuessler's account of changes in the formula is comparative evidence, not a basis for giving the extra cut to the tree head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-27, p. 236"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 318"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2426, 2833"
+      }
+    ]
   }
 }

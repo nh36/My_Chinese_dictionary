@@ -238,7 +238,21 @@
             "reason": "palatal_initial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "jieyH",
+          "english": "divine by milfoil",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2403, 時制切",
+              "url": "https://ytenx.org/kyonh/sieux/2403/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "簭",
@@ -305,7 +319,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "筮"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "jieyH",
+          "english": "divine by milfoil, as for preceding 筮",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2403, 時制切",
+              "url": "https://ytenx.org/kyonh/sieux/2403/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "噬",
@@ -511,7 +539,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "筮"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "jieyH",
+          "english": "bite or gnaw",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2403, 時制切",
+              "url": "https://ytenx.org/kyonh/sieux/2403/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "澨",
@@ -630,7 +672,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "筮"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "jieyH",
+          "english": "a river name; in the Three Shi of the Documents",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2403, 時制切",
+              "url": "https://ytenx.org/kyonh/sieux/2403/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -938,5 +994,31 @@
     "base_root": "tet",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received sequence cites the Zhouli for 簭 as an equivalent of 筮. Keep biting and the river name distinct from divination, despite their shared cut.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-16, p. 234"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 336"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2403"
+      },
+      {
+        "work": "周禮",
+        "citation": "春官 簭人"
+      },
+      {
+        "work": "尚書",
+        "citation": "禹貢"
+      }
+    ]
   }
 }

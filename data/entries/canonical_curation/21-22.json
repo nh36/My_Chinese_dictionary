@@ -233,7 +233,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "裔"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yieyH",
+          "english": "a border; descendants; also the edge of a garment",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2404, 餘制切",
+              "url": "https://ytenx.org/kyonh/sieux/2404/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -346,5 +360,27 @@
     "base_root": "let",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact departing head includes edge, posterity and a garment gloss from the Shuowen. The received note calls 𧚞 popular; it does not supply another head in the 餘制 group.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-22, p. 234"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 333"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2404"
+      },
+      {
+        "work": "說文解字",
+        "citation": "衣部 裔"
+      }
+    ]
   }
 }

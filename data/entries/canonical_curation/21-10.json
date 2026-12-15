@@ -576,7 +576,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiəyH",
+          "english": "ability or talent",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2550, 魚肺切",
+              "url": "https://ytenx.org/kyonh/sieux/2550/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "刈",
@@ -739,7 +753,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "乂"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiəyH",
+          "english": "reap or cut vegetation",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2550, 魚肺切",
+              "url": "https://ytenx.org/kyonh/sieux/2550/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "艾",
@@ -970,7 +998,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "乂"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅiəyH",
+          "english": "put in order, as in the Odes",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2550, 魚肺切",
+              "url": "https://ytenx.org/kyonh/sieux/2550/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṅayH",
+          "english": "mugwort; also grow old, foster, or a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2424, 五蓋切",
+              "url": "https://ytenx.org/kyonh/sieux/2424/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1646,5 +1700,27 @@
     "base_root": "ṅat",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The cutting word is defined at exact 刈. The shared cut does not make it the received definition of exact 乂. 艾 has separate received heads for putting in order and for the herb and associated uses.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-10, p. 232"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 347"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2424, 2550"
+      },
+      {
+        "work": "詩經",
+        "citation": "小雅 南山有臺"
+      }
+    ]
   }
 }

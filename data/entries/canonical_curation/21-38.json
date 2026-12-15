@@ -42,12 +42,93 @@
   "candidate_source_tokens": [
     "293"
   ],
-  "proposed_additions": [],
+  "proposed_additions": [
+    {
+      "character": "𥄎",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "hyiwet",
+          "miət",
+          "hwik"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "render_latex": "𥄎\n\\textit{hyiwet};\n\\textit{miət};\n\\textit{hwik};",
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hyiwet",
+          "english": "signal to someone by raising the eyes",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3524, 許劣切",
+              "url": "https://ytenx.org/kyonh/sieux/3524/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "miət",
+          "english": "signal to someone by raising the eyes",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3364, 望發切",
+              "url": "https://ytenx.org/kyonh/sieux/3364/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "hwik",
+          "english": "signal to someone by raising the eyes",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3716, 況逼切",
+              "url": "https://ytenx.org/kyonh/sieux/3716/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "all_candidates": [],
   "notes": [
     "Machine-promoted from a series packet; not yet hand-checked.",
     "Use this file as the staging area for editorial decisions before any merge into main.tex."
   ],
   "series_root_candidates": [],
-  "resolved_series_root": null
+  "resolved_series_root": null,
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The printed K. 293 head is the rare eye graph also treated by Karlgren. The received rhyme book heads it under 許劣, 望發 and 況逼 with the same definition. The 望發 cut does not make it a spelling of the sock word in the same rhyme group (\\gsclink{20-18}). The separate 昔-rhyme head for a small movement has a disputed cut: 七役 is transmitted, while the correction 火役 puts it with the laryngeal series. The Jiyun also records 許月, a separate later witness, and the Leipian specifies movement of the eye. The graphic analysis in the Shuowen combines an eye and 攴; the readings do not establish a direction of derivation.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-38, p. 238"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 293"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3364, 3524, 3671, 3716"
+      },
+      {
+        "work": "說文解字",
+        "citation": "𥄎部 𥄎"
+      },
+      {
+        "work": "集韻 and 類篇",
+        "citation": "入聲十月 許月切, p. 678; 目部, p. 112",
+        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=94094&la=0"
+      }
+    ]
+  }
 }

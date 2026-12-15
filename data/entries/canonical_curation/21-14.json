@@ -147,7 +147,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "that",
+          "english": "a lamb, as for preceding 羍",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3395, 他達切",
+              "url": "https://ytenx.org/kyonh/sieux/3395/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "達",
@@ -375,7 +389,33 @@
         "base_root": "l\\textoverset{a}{a}t",
         "ordinal": 3,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dat",
+          "english": "reach, come through, or be understood; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3399, 唐割切",
+              "url": "https://ytenx.org/kyonh/sieux/3399/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "that",
+          "english": "go to and fro, in 挑達",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3395, 他達切",
+              "url": "https://ytenx.org/kyonh/sieux/3395/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "撻",
@@ -469,7 +509,21 @@
         "source": "ids_inferred_phonetic_parent",
         "phonetic_hint": "達"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "that",
+          "english": "strike or flog",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3395, 他達切",
+              "url": "https://ytenx.org/kyonh/sieux/3395/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "闥",
@@ -563,7 +617,48 @@
         "source": "ids_inferred_phonetic_parent",
         "phonetic_hint": "達"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "that",
+          "english": "the inside of a gate",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3395, 他達切",
+              "url": "https://ytenx.org/kyonh/sieux/3395/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "羍",
+      "render_latex": "羍\n\\textit{that};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "that"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "that",
+          "english": "a lamb",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3395, 他達切",
+              "url": "https://ytenx.org/kyonh/sieux/3395/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -868,5 +963,23 @@
     "base_root": "l\\textoverset{a}{a}t",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The lamb spelling is headed both as 羍 and as 𦍒; 𦍐 is cited. The two exact 達 cuts distinguish reaching from moving to and fro. Schuessler's standing figure and sheep comparison concerns the early graphic form; it is not a lexical definition of 達.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-14, p. 233"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 271"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3395, 3399"
+      }
+    ]
   }
 }

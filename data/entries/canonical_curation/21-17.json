@@ -305,7 +305,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "cieyH",
+          "english": "restrain, stop, or cut off",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2402, 征例切",
+              "url": "https://ytenx.org/kyonh/sieux/2402/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "製",
@@ -515,7 +529,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "制"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "cieyH",
+          "english": "make or cut to shape",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2402, 征例切",
+              "url": "https://ytenx.org/kyonh/sieux/2402/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "掣",
@@ -730,7 +758,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "制"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "chieyH",
+          "english": "pull or drag",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2401, 尺制切",
+              "url": "https://ytenx.org/kyonh/sieux/2401/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "chiet",
+          "english": "draw or pull",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3537, 昌列切",
+              "url": "https://ytenx.org/kyonh/sieux/3537/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "猘",
@@ -851,7 +905,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "制"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kieyH",
+          "english": "a frenzied dog",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2411, 居例切",
+              "url": "https://ytenx.org/kyonh/sieux/2411/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1280,5 +1348,23 @@
     "base_root": "tet",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received gloss, citing the Shuowen, connects 制 with cutting. It does not erase the distinct 制 and 製 entries. The two cuts of 掣 cross-refer and have related definitions; the dog word has its own cut. The data do not settle the earlier root vowels.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-17, p. 234"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 335"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2401, 2402, 2411, 3537"
+      }
+    ]
   }
 }

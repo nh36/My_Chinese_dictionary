@@ -172,7 +172,48 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "憩"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khieyH",
+          "english": "rest",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2409, 去例切",
+              "url": "https://ytenx.org/kyonh/sieux/2409/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "𡳅",
+      "render_latex": "𡳅\n\\textit{khieyH};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "khieyH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khieyH",
+          "english": "rest, as for preceding 憩",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2409, 去例切",
+              "url": "https://ytenx.org/kyonh/sieux/2409/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -273,5 +314,31 @@
     "base_root": "kat",
     "ordinal": 4,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact rest spellings belong to 去例. The same cut also heads 愒, giving covetousness from the Erya and rest from the Shuowen; that overlap supports the printed comparison (\\gsclink{21-01}) but does not collapse the separate headwords or their received glosses.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-06, p. 232"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 329"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2409"
+      },
+      {
+        "work": "爾雅",
+        "citation": "釋言"
+      },
+      {
+        "work": "說文解字",
+        "citation": "心部 愒"
+      }
+    ]
   }
 }

@@ -113,7 +113,21 @@
         "semantic_component": null
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "pat",
+          "english": "the feet turned outwards",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3410, 北末切",
+              "url": "https://ytenx.org/kyonh/sieux/3410/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "癹",
@@ -559,7 +573,21 @@
         "base_root": "pat",
         "ordinal": 2,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "bat",
+          "english": "remove weeds",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3424, 蒲撥切",
+              "url": "https://ytenx.org/kyonh/sieux/3424/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "發",
@@ -711,7 +739,21 @@
         "base_root": "pat",
         "ordinal": 3,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "piət",
+          "english": "shoot, rise, send forth, or open out",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3363, 方伐切",
+              "url": "https://ytenx.org/kyonh/sieux/3363/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "撥",
@@ -892,7 +934,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "發"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "pat",
+          "english": "put in order, sever, or remove",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3410, 北末切",
+              "url": "https://ytenx.org/kyonh/sieux/3410/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "襏",
@@ -986,7 +1042,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "癹"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "pat",
+          "english": "a straw rain cape, in 襏襫",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3410, 北末切",
+              "url": "https://ytenx.org/kyonh/sieux/3410/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "廢",
@@ -1180,7 +1250,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "發"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "piəyH",
+          "english": "cease or abandon; also great",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2544, 方肺切",
+              "url": "https://ytenx.org/kyonh/sieux/2544/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1827,5 +1911,23 @@
     "base_root": "pat",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The printed checked display of 廢 and the non-medial display of 發 remain comparative, not separate exact heads. Keep the graphic 癶 and 癹 distinct from each other and from 犮 (\\gsclink{21-31}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-30, p. 237"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 275"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2544, 3363, 3410, 3424"
+      }
+    ]
   }
 }

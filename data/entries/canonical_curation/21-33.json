@@ -291,7 +291,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "biət",
+          "english": "attack, cut down, or boast of one's merits",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3357, 房越切",
+              "url": "https://ytenx.org/kyonh/sieux/3357/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "茷",
@@ -305,7 +319,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "bayH"
+          "bayH",
+          "biəyH",
+          "biət"
         ],
         "mand2mc_nwh_forms": [
           "bayH"
@@ -437,7 +453,7 @@
         "semantic_component": "艸"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{herb˸}pat₄}},",
-      "render_latex": "茷\t%pei4 / pèi\n{\\large{\\textsuperscript{herb˸}pat₄}},\n\\textit{bayH};\t%0307f",
+      "render_latex": "茷\t%pei4 / pèi\n{\\large{\\textsuperscript{herb˸}pat₄}},\n\\textit{bayH};\t%0307f\n\\textit{biəyH};\n\\textit{biət};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -448,7 +464,85 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "伐"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "bayH",
+          "english": "have abundant leaves",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2430, 博蓋切",
+              "url": "https://ytenx.org/kyonh/sieux/2430/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "biəyH",
+          "english": "have abundant leaves",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2547, 符廢切",
+              "url": "https://ytenx.org/kyonh/sieux/2547/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "biət",
+          "english": "grow luxuriantly",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3357, 房越切",
+              "url": "https://ytenx.org/kyonh/sieux/3357/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "character": "筏",
+      "render_latex": "筏\n\\textit{biət};\n\\textit{pat};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "biət",
+          "pat"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "biət",
+          "english": "a large raft, as opposed to a small 桴",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3357, 房越切",
+              "url": "https://ytenx.org/kyonh/sieux/3357/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "pat",
+          "english": "a small raft, in 箄筏",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3410, 北末切",
+              "url": "https://ytenx.org/kyonh/sieux/3410/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -748,5 +842,23 @@
     "base_root": "pat",
     "ordinal": 4,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Distinguish attacking, rafting and abundant foliage. The three exact 茷 cuts concern growth; the printed flutter sense is comparative. Exact 筏 has both the voiced cut and a separate voiceless raft cut. Compare 罰 (\\gsclink{21-34}) and the printed 犮 group (\\gsclink{21-31}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-33, p. 238"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 307"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2430, 2547, 3357, 3410"
+      }
+    ]
   }
 }

@@ -287,7 +287,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "giet",
+          "english": "expose or dismember as punishment; also the name of a Xia king",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3494, 渠列切",
+              "url": "https://ytenx.org/kyonh/sieux/3494/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "傑",
@@ -470,7 +484,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "桀"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "giet",
+          "english": "outstanding or distinguished",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3494, 渠列切",
+              "url": "https://ytenx.org/kyonh/sieux/3494/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -695,5 +723,23 @@
     "base_root": "k\\textoverset{b}{a}t",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received 桀 and 傑 heads share a cut but not their definitions. The inherited voiceless reading for lifting belongs to the printed comparison, not another exact received 桀 head. The lettered tables at 21-5A and 21-5B do not add numbered completions or readings of exact 桀.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-05, p. 232"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 284"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3494"
+      }
+    ]
   }
 }

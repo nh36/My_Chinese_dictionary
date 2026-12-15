@@ -211,7 +211,21 @@
         "semantic_component": null
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "thayH",
+          "english": "large or unobstructed; formerly written 太",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2422, 他蓋切",
+              "url": "https://ytenx.org/kyonh/sieux/2422/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -315,5 +329,23 @@
     "base_root": "lat",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received 他蓋 cut heads both 泰 and 太. The former cites 太 as an old spelling, but the latter has its own longer definition (\\gsclink{21-12}). Keep the printed numbered tables distinct without inferring two syllables from the spelling distinction.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-13, p. 233"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 316"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2422"
+      }
+    ]
   }
 }

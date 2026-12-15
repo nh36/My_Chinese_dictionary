@@ -347,7 +347,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yieyH",
+          "english": "pull or drag",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2404, 餘制切",
+              "url": "https://ytenx.org/kyonh/sieux/2404/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "洩",
@@ -541,7 +555,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "曳"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yieyH",
+          "english": "the name of a river in Jiujiang, as for preceding 泄",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2404, 餘制切",
+              "url": "https://ytenx.org/kyonh/sieux/2404/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "絏",
@@ -998,5 +1026,27 @@
     "base_root": "let",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact departing 洩 inherits the hydronym from 泄. The checked 泄 cites 洩 for leakage, and checked 紲 cites 絏 for a tether; those are not additional exact checked heads at this table. Compare \\gsclink{21-23}. Retain the printed leaky and dispersive comparisons separately from the received river name.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-21, p. 234"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 338"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2404"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3491"
+      }
+    ]
   }
 }

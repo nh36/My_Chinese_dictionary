@@ -156,7 +156,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅat",
+          "english": "a fragment of bone left after cutting",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3401, 五割切",
+              "url": "https://ytenx.org/kyonh/sieux/3401/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "歹",
@@ -379,5 +393,27 @@
     "base_root": "ṅ\\textoverset{a}{a}t",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The rhyme book heads 歺 in 五割 and remarks that graphs using it also write the component 歹. Preserve the two inherited display forms without counting 歹 as another exact head in this cut. Compare the tree stump (\\gsclink{21-08}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-09, p. 232"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 269"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3401"
+      },
+      {
+        "work": "說文解字",
+        "citation": "歺部 歺"
+      }
+    ]
   }
 }

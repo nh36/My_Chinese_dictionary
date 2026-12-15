@@ -270,7 +270,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "payH",
+          "english": "a shelled mollusc; cowry formerly used as money",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2430, 博蓋切",
+              "url": "https://ytenx.org/kyonh/sieux/2430/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "敗",
@@ -493,7 +507,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "貝"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "baeyH",
+          "english": "break down or fail of oneself",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2495, 薄邁切",
+              "url": "https://ytenx.org/kyonh/sieux/2495/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "paeyH",
+          "english": "break or defeat another",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2505, 補邁切",
+              "url": "https://ytenx.org/kyonh/sieux/2505/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "𣀕",
@@ -568,6 +608,33 @@
         "phonetic_hint": "貝"
       },
       "resolved_node_root": null
+    },
+    {
+      "character": "唄",
+      "render_latex": "唄\n\\textit{baeyH};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "baeyH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "baeyH",
+          "english": "a Buddhist or Indic vocalization",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2495, 薄邁切",
+              "url": "https://ytenx.org/kyonh/sieux/2495/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -932,5 +999,23 @@
     "base_root": "p\\textoverset{a}{a}t",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The rhyme book explicitly distinguishes intransitive and transitive 敗. Keep inherited 𣀕 as a comparison and the Indic gloss under exact 唄. Neither that loan nor the printed Tai comparison makes the cowry head a loan or adds a received reading to it.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-35, p. 238"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 320"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2430, 2495, 2505"
+      }
+    ]
   }
 }

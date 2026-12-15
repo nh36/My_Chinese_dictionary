@@ -113,7 +113,21 @@
         "semantic_component": null
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṅat",
+          "english": "the stump left after cutting a tree",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3401, 五割切",
+              "url": "https://ytenx.org/kyonh/sieux/3401/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -203,5 +217,27 @@
     "base_root": "ṅat",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 五割 head describes a cut tree's remnant. The same cut also heads 櫱 and cites 蘖. The printed comparisons with the bone remnant 歺 (\\gsclink{21-09}) and the related wood or malt spellings do not make them synonyms or settle which graphical connection is original.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-08, p. 232"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 268"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3401"
+      },
+      {
+        "work": "說文解字",
+        "citation": "木部 𣡌"
+      }
+    ]
   }
 }

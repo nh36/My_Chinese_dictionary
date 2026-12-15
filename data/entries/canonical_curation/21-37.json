@@ -361,7 +361,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "mat",
+          "english": "the tip of a tree; an end; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3407, 莫撥切",
+              "url": "https://ytenx.org/kyonh/sieux/3407/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "沫",
@@ -565,7 +579,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "末"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "mat",
+          "english": "foam; also the name of a river in Shu",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3407, 莫撥切",
+              "url": "https://ytenx.org/kyonh/sieux/3407/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "秣",
@@ -684,7 +712,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "末"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "mat",
+          "english": "grain for horses, as for preceding 䬴",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3407, 莫撥切",
+              "url": "https://ytenx.org/kyonh/sieux/3407/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1141,5 +1183,23 @@
     "base_root": "m\\textoverset{a}{a}t",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The tree-tip head and the foam head are distinct. The checked entry for 沫 cites 武泰, but that is not another exact 沫 head in this table. The printed jasmine comparison concerns 茉莉, an Indic loan, not the native meaning of the head 末.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-37, p. 238"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 277"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3407"
+      }
+    ]
   }
 }

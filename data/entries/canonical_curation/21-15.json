@@ -528,7 +528,21 @@
             "reason": "palatal_initial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tayH",
+          "english": "a girdle or belt",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2429, 當蓋切",
+              "url": "https://ytenx.org/kyonh/sieux/2429/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "滯",
@@ -750,7 +764,21 @@
         "base_root": "t\\textoverset{b}{a}t",
         "ordinal": 1,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḍieyH",
+          "english": "stop, stagnate, or remain for long",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2407, 直例切",
+              "url": "https://ytenx.org/kyonh/sieux/2407/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "蔕",
@@ -942,7 +970,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "帶"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "teyH",
+          "english": "the stalk joining a fruit to its plant",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2362, 都計切",
+              "url": "https://ytenx.org/kyonh/sieux/2362/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "墆",
@@ -1084,7 +1126,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "帶"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "deyH",
+          "english": "store up; also dim or concealed",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2365, 特計切",
+              "url": "https://ytenx.org/kyonh/sieux/2365/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "det",
+          "english": "store up or stay",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3476, 徒結切",
+              "url": "https://ytenx.org/kyonh/sieux/3476/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "遰",
@@ -1202,7 +1270,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "帶"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "deyH",
+          "english": "far away; go away or avoid",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2365, 特計切",
+              "url": "https://ytenx.org/kyonh/sieux/2365/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "懘",
@@ -1333,7 +1415,21 @@
         "source": "ids_inferred_phonetic_parent",
         "phonetic_hint": "滯"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "chieyH",
+          "english": "discordant, of music, in 㥈懘",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2401, 尺制切",
+              "url": "https://ytenx.org/kyonh/sieux/2401/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2124,5 +2220,27 @@
     "base_root": "tat",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 墆 cuts both concern accumulation or stopping. The departing 遰 is headed only under 特計, despite the separate inherited sheath comparison. The 尺氏 懘 is a cross-reference to the musical cut, not independent evidence for a new sense.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "21-15, p. 233"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 315"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2362, 2365, 2401, 2407, 2429, 3476"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1229"
+      }
+    ]
   }
 }
