@@ -881,6 +881,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṣeay} ‘make a slip in speaking’', si)
         self.assertIn(r'\textit{tshəy} ‘have many abilities or talents’', si)
 
+    def test_bi_group_distinguishes_printed_piy_and_bridge_comparisons(self):
+        self.assertIn(r'\textit{du} ‘plan or devise, a popular spelling of preceding 圖’', self.entry('04-57'))
+        pi = self.entry('04-58')
+        self.assertIn(r'\huge{圮}', pi)
+        self.assertIn(r'\textit{biyX} ‘collapse, overturn or destroy’', pi)
+        self.assertIn(r'\textit{biyH} ‘be angry or pressed, as for preceding 𡚤’', self.entry('04-59'))
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

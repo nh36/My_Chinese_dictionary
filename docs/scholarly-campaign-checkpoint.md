@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 579 bounded series
+It covers 1,305 historical series identifiers, with 584 bounded series
 reviews complete. Of the 1,305 identifiers, 1,252 are in the canonical
 document plan and 53 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3351,7 +3351,15 @@ refers to preceding 飤. Keep the two 諰 and 偲 cuts
 and separate the beard and jaw comparisons from
 the exact thinking heads.
 
-**Next review batches.** Continue with 04-55 onward. Clearing the frozen
+**絲, 佩, 啚, 圮 and 奰 reviewed.** 佩 and 珮
+share the received voiced cut. Exact 同都 啚
+refers to 圖, not 鄙. Restore printed 圮 in
+place of the numeric placeholder, with the
+Mand2MC reading distinguished from the exact
+level bridge head 圯. Exact 奰 refers to
+preceding 𡚤, not 備.
+
+**Next review batches.** Continue with 04-60 onward. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

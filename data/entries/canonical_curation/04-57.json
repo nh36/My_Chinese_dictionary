@@ -589,5 +589,99 @@
     "base_root": "py",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "04-57-啚-piyX",
+      "status": "approved",
+      "target": {
+        "character": "啚",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7259"
+        }
+      },
+      "reading": "piyX",
+      "english": "hoard or be sparing, in the Shuowen explanation",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1254",
+        "url": "https://ytenx.org/kyonh/sieux/1254/"
+      },
+      "fanqie": "方美切"
+    },
+    {
+      "id": "04-57-啚-du",
+      "status": "approved",
+      "target": {
+        "character": "啚",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7259"
+        }
+      },
+      "reading": "du",
+      "english": "plan or devise, a popular spelling of preceding 圖",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 282",
+        "url": "https://ytenx.org/kyonh/sieux/282/"
+      },
+      "fanqie": "同都切"
+    },
+    {
+      "id": "04-57-鄙-piyX",
+      "status": "approved",
+      "target": {
+        "character": "鄙",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7260"
+        }
+      },
+      "reading": "piyX",
+      "english": "rustic or uncouth; also an outlying district",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1254",
+        "url": "https://ytenx.org/kyonh/sieux/1254/"
+      },
+      "fanqie": "方美切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "04-57-啚-du-add",
+      "status": "approved",
+      "target": {
+        "character": "啚",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "7259"
+        }
+      },
+      "add_display_forms": [
+        "du"
+      ],
+      "provenance": "Exact Guangyun 同都 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 方美 heads distinguish the storage explanation and the outlying district. Karlgren examines storage and border uses of the early forms. The exact 同都 spelling is referred to preceding 圖; it is not a second reading of 鄙.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "04-57, p. 104"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 983"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 282, 1254"
+      }
+    ]
   }
 }

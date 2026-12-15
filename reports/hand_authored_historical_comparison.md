@@ -3078,6 +3078,14 @@ The frozen counts are 5,938 exact, 402 partial, 31 different and
 106 literal no-reading keys, all adjudicated. The original
 comparison is unchanged.
 
+### Chapter 4: 絲, 佩, 啚, 圮 and 奰
+
+Restoring 圮 brings the book to 9,666 parsed occurrences across
+1,249 series. Adding the exact 同都 cut makes 啚 partial without
+removing the archived 方美 reading. The frozen counts are
+5,937 exact, 403 partial, 31 different and 106 literal no-reading
+keys, all adjudicated. The original comparison is unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

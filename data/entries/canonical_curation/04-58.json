@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-06-30T07:39:40.146609+00:00",
   "id": "04-58",
-  "status": "machine-curated-pilot",
+  "status": "editorially-curated",
   "packet_kind": "missing_series",
   "schuessler": {
     "gsc_id": "04-58",
@@ -42,12 +42,84 @@
   "candidate_source_tokens": [
     "1237a'"
   ],
-  "proposed_additions": [],
+  "proposed_additions": [
+    {
+      "character": "圮",
+      "transliteration_latex": "{\\large{bry}},",
+      "render_latex": "圮\n{\\large{bry}},\n\\textit{biyX};",
+      "mand2mc_rows": [
+        {
+          "source_row_number": "9036"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "3175"
+        }
+      ],
+      "mc_resolution": {
+        "display_forms": [
+          "biyX"
+        ],
+        "authoritative_source": "Mand2MC"
+      }
+    }
+  ],
   "all_candidates": [],
   "notes": [
     "Machine-promoted from a series packet; not yet hand-checked.",
     "Use this file as the staging area for editorial decisions before any merge into main.tex."
   ],
   "series_root_candidates": [],
-  "resolved_series_root": null
+  "resolved_series_root": {
+    "character": "圮",
+    "root": "bry",
+    "base_root": "bry",
+    "display_root": "bry",
+    "status": "provisional",
+    "source": "Schuessler's OCM reconstruction of the printed head; provisional"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "04-58-圮-biyX",
+      "status": "approved",
+      "target": {
+        "character": "圮",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9036"
+        }
+      },
+      "reading": "biyX",
+      "english": "collapse, overturn or destroy",
+      "source": {
+        "work": "Karlgren",
+        "location": "GSR 1237a′"
+      }
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Restore the printed 圮 instead of the empty numerical heading. The rising reading and destruction gloss follow Mand2MC and Karlgren's classical comparison. Do not confuse this graph with 圯, which has an exact level bridge head. The related 符鄙 witnesses do not by themselves establish 圮 as an exact received head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "04-58, p. 104"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1237a′"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 187, 1272"
+      },
+      {
+        "work": "說文解字",
+        "citation": "土部 圮"
+      }
+    ]
+  }
 }
