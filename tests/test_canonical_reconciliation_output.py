@@ -872,6 +872,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertNotIn(r'\textit{ṭhiy}', breath)
         self.assertNotIn('\n肆\n', body)
 
+    def test_ai_keeps_the_received_breath_and_later_dimness_cuts_separate(self):
+        body = self.entry('30-06').split(r'\par ', 1)[0]
+        old = body.split('\n𢟪\n', 1)[1].split('\n𢙴\n', 1)[0]
+        self.assertIn(r'\textit{qəyH} ‘kindness', old)
+        self.assertIn(r'\textit{xiɨyH} ‘breathe or sigh', old)
+        dim = body.split('\n曖\n', 1)[1].split('\n僾\n', 1)[0]
+        self.assertIn(r'\textit{qayH} ‘dim, a later pronunciation', dim)
+        self.assertNotIn('\n靄\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

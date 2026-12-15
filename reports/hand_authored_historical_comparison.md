@@ -1201,3 +1201,13 @@ are 5,794 exact, 137 partial, 13 different, and 533 without
 parsed same-series readings. 四, 駟, 柶 and 泗 match exactly.
 All nine historical surfaces differ only in display. The placement
 and head-graph dispositions leave 451 unadjudicated flags.
+
+### 30-06 愛: distinguish affection, walking and the breath word
+
+The book has 8,199 parsed occurrences across 990 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,797 exact, 138 partial, 13 different, and 529 without
+parsed same-series readings. 愛, 薆 and 僾 match exactly;
+曖 retains its historical reading and adds the Jiyun cut.
+Six historical surfaces differ only in display and two expand.
+The placement and head-graph dispositions leave 447 unadjudicated flags.
