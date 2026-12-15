@@ -1297,6 +1297,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṣiuX} ‘count or reckon’', counting)
         self.assertIn(r'\textit{ṣaewk} ‘frequent’', counting)
 
+    def test_chapter_ten_separates_the_exact_vessel_and_motion_cuts(self):
+        vessel = self.entry('10-30').split('\n盨', 1)[1]
+        self.assertIn(r'\textit{siuX};', vessel)
+        self.assertIn(r'\textit{ṣiəX} ‘a vessel for carrying', vessel)
+        motion = self.entry('10-33')
+        self.assertIn(r'\textit{tsuwX} ‘hasten or run’', motion)
+        self.assertIn(r'\textit{tsuwH} ‘go at speed’', motion)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

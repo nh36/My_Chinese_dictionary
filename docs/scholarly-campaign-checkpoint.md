@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 772 bounded series
+It covers 1,305 historical series identifiers, with 776 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3827,7 +3827,14 @@ the asterism; the mound head is 塿. Keep the two sacrifice
 cuts, the sword and engraving readings, and the three 數
 cuts distinct from their printed comparanda.
 
-**Next review batches.** Continue at 10-30. Clearing the frozen
+**須, 乳, 走 and 奏 reviewed.** Distinguish the exact 盨 vessel
+cut from the printed rising comparison. The two 㝅 cuts glossed
+乳 are not readings of 乳. Keep both 走 cuts without forcing a
+walking versus running contrast. The aspirated 湊 and 腠 cuts
+concern joining and the skin; 輻輳 cites a spelling, not a new
+exact cut. The already completed 需 was not recounted.
+
+**Next review batches.** Continue at 10-35. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

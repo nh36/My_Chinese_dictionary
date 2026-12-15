@@ -3702,6 +3702,15 @@ The hand-authored comparison is now 202 matching displays,
 512 display-only differences and 198 reading-set differences.
 The parsed counts and frozen comparison are unchanged.
 
+### Chapter 10: 須, 乳, 走 and 奏
+
+The book still has 9,745 parsed occurrences across 1,261 series.
+Exact 盨 adds a reading without dropping its printed comparison.
+The hand-authored comparison is now 201 matching displays,
+512 display-only differences and 199 reading-set differences.
+The frozen comparison has 5,773 exact, 562 partial, 36 different
+and 106 adjudicated literal no-reading keys.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

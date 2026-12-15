@@ -677,7 +677,7 @@
         "semantic_component": "皿"
       },
       "transliteration_latex": "{\\large{n\\textoverset{b}{o}\\textsuperscript{˸vas}}},",
-      "render_latex": "盨\t%xu3\n{\\large{n\\textoverset{b}{o}\\textsuperscript{˸vas}}},\n\\textit{siuX};\t%0133f",
+      "render_latex": "盨\t%xu3\n{\\large{n\\textoverset{b}{o}\\textsuperscript{˸vas}}},\n\\textit{siuX};\t%0133f\n\\textit{ṣiəX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "皿",
         "phonetic_component": "須",
@@ -1048,5 +1048,118 @@
     "base_root": "n\\textoverset{b}{o}",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "10-30-須-siu",
+      "status": "approved",
+      "target": {
+        "character": "須",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "1124"
+        }
+      },
+      "reading": "siu",
+      "english": "desire; also facial hair and a surname",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 257",
+        "url": "https://ytenx.org/kyonh/sieux/257/"
+      },
+      "fanqie": "相俞切"
+    },
+    {
+      "id": "10-30-鬚-siu",
+      "status": "approved",
+      "target": {
+        "character": "鬚",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "1125"
+        }
+      },
+      "reading": "siu",
+      "english": "facial hair, a popular spelling of 須",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 257",
+        "url": "https://ytenx.org/kyonh/sieux/257/"
+      },
+      "fanqie": "相俞切"
+    },
+    {
+      "id": "10-30-嬃-siu",
+      "status": "approved",
+      "target": {
+        "character": "嬃",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "1126"
+        }
+      },
+      "reading": "siu",
+      "english": "a woman's name",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 257",
+        "url": "https://ytenx.org/kyonh/sieux/257/"
+      },
+      "fanqie": "相俞切"
+    },
+    {
+      "id": "10-30-盨-ṣiəX",
+      "status": "approved",
+      "target": {
+        "character": "盨",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "1127"
+        }
+      },
+      "reading": "ṣiəX",
+      "english": "a vessel for carrying on the head or back",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1338",
+        "url": "https://ytenx.org/kyonh/sieux/1338/"
+      },
+      "fanqie": "疎舉切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "10-30-盨-ṣiəX-add",
+      "status": "approved",
+      "target": {
+        "character": "盨",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "1127"
+        }
+      },
+      "add_display_forms": [
+        "ṣiəX"
+      ],
+      "provenance": "Exact Guangyun 疎舉 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received 須 combines desire with the cited facial-hair gloss and marks 鬚 as the popular spelling. The classical waiting use compares with 需 (\\gsclink{10-31}) without establishing another received cut. The printed rising vessel form is retained as a comparison: the exact 盨 entry instead belongs with 所 in the 語 rhyme.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "10-30, p. 152"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 133"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 257, 1338"
+      }
+    ]
   }
 }

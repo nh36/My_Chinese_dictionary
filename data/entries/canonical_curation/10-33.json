@@ -1,0 +1,62 @@
+{
+  "id": "10-33",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "10-33",
+    "rhyme_section": 10,
+    "series_number": 33,
+    "k_tokens": [
+      "119"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 178
+  },
+  "proposed_additions": [],
+  "inherited_reading_decisions": [
+    {
+      "id": "10-33-走-tsuwX",
+      "status": "approved",
+      "source_block_id": "main.tex:10-33:1",
+      "character": "走",
+      "before": "\\textit{tsuwX}\t%tsuwX\t0119a",
+      "after": "\\textit{tsuwX} ‘hasten or run’;\t%tsuwX\t0119a\n\\textit{tsuwH} ‘go at speed’",
+      "readings": [
+        {
+          "reading": "tsuwX",
+          "fanqie": "子苟切",
+          "english_gloss": "hasten or run",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 1969",
+            "url": "https://ytenx.org/kyonh/sieux/1969/"
+          }
+        },
+        {
+          "reading": "tsuwH",
+          "fanqie": "則候切",
+          "english_gloss": "go at speed",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 3071",
+            "url": "https://ytenx.org/kyonh/sieux/3071/"
+          }
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The rising cut describes hastening; the departing cut expressly describes going at speed. The overlap does not justify forcing an opposition between walking and running. The departing cut is shared with 奏 (\\gsclink{10-34}), not with its gloss.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "10-33, pp. 153"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 119"
+      }
+    ]
+  }
+}
