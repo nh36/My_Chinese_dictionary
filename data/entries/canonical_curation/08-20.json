@@ -1,0 +1,81 @@
+{
+  "id": "08-20",
+  "status": "editorially-curated",
+  "packet_kind": "missing_series",
+  "schuessler": {
+    "gsc_id": "08-20",
+    "rhyme_section": 8,
+    "series_number": 20,
+    "k_tokens": [],
+    "is_cross_reference_only": false,
+    "source_page_number": 158
+  },
+  "resolved_series_root": {
+    "character": "覓",
+    "root": "mek",
+    "base_root": "mek",
+    "display_root": "mek",
+    "status": "provisional",
+    "source": "Schuessler's printed form; provisional"
+  },
+  "proposed_additions": [
+    {
+      "character": "覓",
+      "transliteration_latex": "{\\large{mek}},",
+      "render_latex": "覓\n{\\large{mek}},\n\\textit{mek};",
+      "mand2mc_rows": [],
+      "bs_gsr_rows": [],
+      "shengfu_character_rows": [
+        {
+          "source_row_number": "10206"
+        }
+      ],
+      "mc_resolution": {
+        "display_forms": [
+          "mek"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      }
+    }
+  ],
+  "canonical_reading_glosses": [
+    {
+      "id": "08-20-覓-mek",
+      "status": "approved",
+      "target": {
+        "character": "覓",
+        "source_anchor": {
+          "source_field": "shengfu_character_rows",
+          "source_row_number": "10206"
+        }
+      },
+      "reading": "mek",
+      "english": "seek or look for",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 3685",
+        "url": "https://ytenx.org/kyonh/sieux/3685/"
+      },
+      "fanqie": "莫狄切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact seeking head is distinct from the following 覛, which refers back to it and adds the Shuowen looking gloss. The printed dialect comparisons do not add an exact second cut.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "08-20, p. 133"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa no corresponding numbered item"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3685, 覓"
+      }
+    ]
+  }
+}

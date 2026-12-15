@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 707 bounded series
-reviews complete. Of the 1,305 identifiers, 1,260 are in the canonical
-document plan and 45 remain outside it.
+It covers 1,305 historical series identifiers, with 708 bounded series
+reviews complete. Of the 1,305 identifiers, 1,261 are in the canonical
+document plan and 44 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-43 have none. The three originally flagged as cross-reference-only have
+42 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3681,7 +3681,12 @@ two exact 躄 cuts alongside the inherited 躃 spelling, and
 separate the checked and departing plant readings under 薜.
 The carriage-rail cover 幦 is not the sacrificial vessel lid.
 
-**Next review batches.** Continue at 08-20. Clearing the frozen
+**覓 reviewed and restored.** The exact `mek` means seek or look
+for. Keep it distinct from following 覛, which refers back to 覓
+and adds the Shuowen looking gloss. The printed dialect comparisons
+do not add another exact cut for 覓.
+
+**Next review batches.** Continue at 08-21. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

@@ -1167,6 +1167,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{phyiek} ‘mistaken or deviant’', deviant)
         self.assertIn(r'\textit{phek} ‘deviant or eccentric’', deviant)
 
+    def test_mi_restores_an_independent_seeking_head(self):
+        seeking = self.entry('08-20')
+        self.assertIn(r'\huge{覓}', seeking)
+        self.assertIn(r'\textit{mek} ‘seek or look for’', seeking)
+        self.assertNotIn(r'\textit{meak}', seeking)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

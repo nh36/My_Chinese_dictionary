@@ -3551,6 +3551,12 @@ their archived forms. The frozen counts are 5,825 exact,
 510 partial, 36 different and 106 adjudicated literal no-reading
 keys. The parsed and original counts are unchanged.
 
+### Chapter 8: 覓
+
+Restoring exact 覓 separately from 覛 brings the book to 9,742
+parsed occurrences across 1,260 series. Neither the original
+comparison nor the frozen proposal counts change.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
