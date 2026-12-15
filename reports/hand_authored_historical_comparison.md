@@ -3655,6 +3655,15 @@ chapter close are 5,774 exact, 561 partial, 36 different and 106
 adjudicated literal no-reading keys. The parsed and original
 counts are unchanged.
 
+### Chapter 10: 句, 冓 and 口
+
+Reviewed overlays on the hand-authored entries distinguish
+exact cuts from inherited comparisons without editing `main.tex`.
+The original comparison is now 299 matching displays, 464
+display-only differences and 149 reading-set differences.
+The book remains at 9,745 parsed occurrences across 1,261
+series; the frozen counts are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

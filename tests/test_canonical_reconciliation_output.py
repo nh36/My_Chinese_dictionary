@@ -1257,6 +1257,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{menH} ‘dizzy, in 瞑眩’', eyes)
         self.assertIn(r'\textit{meṅX} ‘a great expanse of water, as for preceding 瀴’', water)
 
+    def test_chapter_ten_keeps_the_four_clause_head_cuts_distinct(self):
+        clause = self.entry('10-01').split('\n鉤', 1)[0]
+        self.assertIn(r'\textit{kiuH} ‘a clause or textual division’', clause)
+        self.assertIn(r'\textit{kuw} ‘curved;', clause)
+        self.assertIn(r'\textit{giu} ‘in 冤句, a county in Caozhou’', clause)
+        self.assertIn(r'\textit{kuwH} ‘manage, in 句當;', clause)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)

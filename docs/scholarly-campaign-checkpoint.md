@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 745 bounded series
+It covers 1,305 historical series identifiers, with 748 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3776,7 +3776,15 @@ commanding and crying out distinct under 名, 命 and 鳴.
 The early rhyme relationships do not need to be resolved to
 close these bounded reviews.
 
-**Next review batches.** Continue at 10-01. Clearing the frozen
+**句, 冓 and 口 reviewed.** Keep the four 句 cuts distinct:
+county name, curvature, textual division and managing affairs.
+The level 冓 cut gives a large-number unit; a ditch is not a
+fumigation basket. The bowing, striking and metal-ornament
+words keep their own glosses, and printed departing 叩 remains
+an inherited comparison. The sources do not settle every
+historical graphic relationship.
+
+**Next review batches.** Continue at 10-04. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
