@@ -808,6 +808,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{khienH} ‘of rain, stop', body)
         self.assertNotIn('\n肈\n', body)
 
+    def test_shi_keeps_the_moan_reading_separate_from_excrement(self):
+        body = self.entry('26-20').split(r'\par ', 1)[0]
+        moan = body.split('\n屎\n', 1)[1].split(r'\begin{itemize}', 1)[0]
+        self.assertIn(r'\textit{xjij} ‘groan or moan, as in 殿屎’', moan)
+        self.assertNotIn(r'\textit{śiyX}', moan)
+        excrement = self.entry('26-19').split('\n屎\t', 1)[1].split('\n矧\t', 1)[0]
+        self.assertIn(r'\textit{śiyX}', excrement)
+        self.assertNotIn(r'\textit{xjij}', excrement)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

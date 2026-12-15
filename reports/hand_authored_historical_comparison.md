@@ -1133,3 +1133,14 @@ parsed same-series readings. 启 and 啟 match exactly;
 綮 and 晵 expand. Three historical surfaces differ only in
 display and four expand. The placement and head-graph
 dispositions leave 479 unadjudicated flags.
+
+### 26-20 尸: split the moan and excrement readings of 屎
+
+The book has 8,116 parsed occurrences across 983 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,774 exact, 133 partial, 13 different, and 557 without
+parsed same-series readings. 尸 and 鳲 match exactly; 屍
+expands, and the excrement reading of 屎 remains at 26-19.
+Four historical surfaces differ only in display and four have
+a changed reading set. The placement and head-graph dispositions
+leave 475 unadjudicated flags.
