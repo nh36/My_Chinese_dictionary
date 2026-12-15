@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 443 bounded series
+It covers 1,305 historical series identifiers, with 446 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3123,8 +3123,13 @@ single 赤 colour cut. Restore exact 尼輒 睪 and distinguish
 the readings of 斁 and 檡. Keep archery, the office and the
 pitch distinct in 射; preserve the 夜 subgroup under 亦.
 
-**Next review batches.** Continue with 02-28–02-30
-(夕, 席 and 若), then through the other
+**夕, 席 and 若 reviewed.** Distinguish evening and grave use,
+and the exact mat and size glosses. Restore the additional
+若 and 婼 cuts. Keep exact 尼質 暱 beside the earlier
+rhyme-based comparison within the inherited 匿 subgroup.
+
+**Next review batches.** Continue with 02-31–02-32
+(乍 and 昔), then through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

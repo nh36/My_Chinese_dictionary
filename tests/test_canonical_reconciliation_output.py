@@ -487,6 +487,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(rf'\textit{{{form}}} ‘{gloss}', section)
         self.assertIn(r'\textit{ṇiep} ‘watch or spy on’', self.entry('02-25'))
 
+    def test_ruo_distinguishes_place_names_and_the_received_ni_cut(self):
+        section = self.entry('02-30')
+        for form, gloss in (
+            ('ñiaeX', 'dry grass; also in 般若 and compound surnames'),
+            ('ñiae', 'a place name in Shu'),
+            ('ñie', 'in the western region name 婼羌'),
+            ('ñiae', 'in the western region name 婼羌'),
+            ('ṇit', 'close or intimate'),
+        ):
+            self.assertIn(rf'\textit{{{form}}} ‘{gloss}’', section)
+        self.assertIn(r'\textit{ṇik};', section)
+        self.assertIn('rhyme of ode 224', section)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

@@ -2841,3 +2841,11 @@ Exact additions make 斥, 睪 and 射 partial matches without
 dropping the archived readings. The frozen counts are 6,079
 exact, 263 partial, 29 different and 106 literal no-reading keys,
 all adjudicated. The original comparison is unchanged.
+
+### Chapter 2: 夕, 席 and 若
+
+The book still has 9,656 parsed occurrences across 1,246 series.
+Exact additions flag 若, 婼 and 暱 in the inherited reading-set
+comparison. Five further inherited glosses change display only.
+The original totals are 334 identical, 439 display-only and
+139 reading-set differences. The frozen counts are unchanged.
