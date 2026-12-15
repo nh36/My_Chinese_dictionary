@@ -1121,6 +1121,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_ci_distinguishes_the_asterism_and_beak_cuts(self):
+        ci = self.entry('07-25')
+        beak = ci.split('\n觜', 1)[1].split('\n㧘', 1)[0]
+        self.assertIn(r'\textit{tsie} ‘an asterism’', beak)
+        self.assertIn(r'\textit{tsiwe} ‘an asterism, in the corrected small rhyme’', beak)
+        self.assertIn(r'\textit{tsiweX} ‘a beak’', beak)
+        self.assertIn(r'\textit{gieH} ‘pile up or accumulate’', ci)
+
     def test_li_keeps_sprinkling_separate_from_sun_exposure(self):
         li = self.entry('07-21')
         sprinkling = li.split('\n灑', 1)[1].split('\n躧', 1)[0]

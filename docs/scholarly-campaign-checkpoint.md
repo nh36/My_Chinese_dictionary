@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 678 bounded series
+It covers 1,305 historical series identifiers, with 679 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3592,7 +3592,14 @@ comparison. Keep the two 荔 plant names and the 詈 abuse
 word separate. The historical lateral-final analysis of 蠡
 and 荔 remains provisional.
 
-**Next review batches.** Continue at 07-25. Clearing the frozen
+**此 reviewed.** Distinguish the jade flaw from bright colour,
+slander from thought, and the departing bones entry from both
+level intestine readings. Rounded level 觜 is a second
+asterism cut, not the rising beak cut; its transcription
+follows the fanqie correction. Leave the relation between
+printed 䳄 and received 鴜 open.
+
+**Next review batches.** Continue at 07-26. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

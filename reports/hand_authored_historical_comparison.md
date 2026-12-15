@@ -3428,6 +3428,15 @@ frozen counts are 5,849 exact, 486 partial, 36 different
 and 106 adjudicated literal no-reading keys. The original
 comparison is unchanged.
 
+### Chapter 7: 此
+
+Added exact forms under 跐, 玼, 胔, 觜 and 㧘 make
+`07-25.json[3]`, `[7]`, `[16]`, `[18]` and `[19]`
+partial without displacing the archived forms. The frozen
+counts are 5,844 exact, 491 partial, 36 different and 106
+adjudicated literal no-reading keys. The parsed and original
+totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.
