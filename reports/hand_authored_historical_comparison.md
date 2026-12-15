@@ -3395,6 +3395,13 @@ occurrences across 1,255 series**. Both exact 廌 cuts are
 now rendered. There are no frozen curated keys for the
 slot; the original and frozen totals are unchanged.
 
+### Chapter 7: 咶 and 豕
+
+The printed licking comparison remains distinct from
+the received breathing heads, and the exact 豕 cut
+adds a gloss without changing the inherited reading.
+The original, frozen and parsed totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 671 bounded series
+It covers 1,305 historical series identifiers, with 673 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3571,7 +3571,12 @@ the spelling group includes 豸 and 𧳋; 池爾 has a
 separate 豸 head with its own gloss. The external deer
 comparison does not identify the fabulous animal.
 
-**Next review batches.** Continue at 07-18. Clearing the frozen
+**咶 and 豕 reviewed.** Keep classical licking distinct
+from the received breathing heads, and refer to 舓 for
+the exact licking gloss. Exact 豕 gives the pig gloss;
+the historical rhyme alternatives remain open.
+
+**Next review batches.** Continue at 07-20. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

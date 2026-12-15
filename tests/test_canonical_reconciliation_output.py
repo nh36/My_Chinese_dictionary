@@ -1115,6 +1115,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ḍieX} ‘a creature without legs', animal)
         self.assertIn(r'\textit{ḍeaX} ‘the fabulous animal 解廌', animal)
 
+    def test_hua_keeps_the_printed_licking_comparison_separate(self):
+        lick = self.entry('07-18')
+        self.assertIn(r'\textit{źieX} ‘lick, in the classical comparison’', lick)
+        self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
+        self.assertIn('咶 heads concern breathing', lick)
+
     def test_zhi_restores_the_independent_xiezhi_head(self):
         animal = self.entry('07-17')
         self.assertIn(r'\huge{廌}', animal)
