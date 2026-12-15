@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 371 bounded series
+It covers 1,305 historical series identifiers, with 373 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -2951,8 +2951,14 @@ the wing or musical-tone word.
 separate. Both inherited 雨 blocks distinguish the
 rising noun from the departing verb.
 
+**華 and 烏/於 reviewed.** Distinguish the flower and
+colour words from the mountain, birch and noise words.
+Exact 於 at 央居 and 哀都 remains separate from the
+satiation comparison; 菸 has distinct level and departing
+glosses.
+
 **Next review batches.** Continue in Schuessler order
-with 01-27 華 and 01-28 烏/於, then the
+with 01-29 五/吾, 01-30 午/許 and 01-31 魚/穌, then the
 other unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 

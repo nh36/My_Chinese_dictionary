@@ -214,6 +214,14 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{kae} ‘a textile of the southern commandery', cloth)
         self.assertIn(r'\textit{kaeH} ‘a textile used as 賨 cloth’', cloth)
 
+    def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
+        body = self.entry('01-28').split(r'\par ', 1)[0]
+        self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
+        plant = body.split('\n菸', 1)[1].split('% Proposed additions', 1)[0]
+        self.assertEqual(re.findall(r'\\textit\{([^}]+)\}', plant), ['・iə', '・iəH'])
+        self.assertIn('wilt or wither', plant)
+        self.assertIn('a malodorous herb', plant)
+
     def test_yu_keeps_both_walking_cuts_and_glosses_both_rain_blocks(self):
         yu = self.entry('01-25').split('\n踽', 1)[1].split('\n瑀', 1)[0]
         self.assertEqual(re.findall(r'\\textit\{([^}]+)\}', yu), ['kiuX', 'khiuX'])

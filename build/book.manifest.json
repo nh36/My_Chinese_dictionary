@@ -922,8 +922,8 @@
     {
       "gsc_id": "01-27",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-27}\n\\paragraph{\\textoversetlarge{01-27}{\\huge{華}}}\n{\\large{qur\\textoverset{a}{a}}},\n%華\t%hua2\n\\textit{ḫwae},\t%hwae\t0044a\n%華\t%hua4\n\\textit{ḫwaeH},\t%hwaeH\t0044a\n%華\t%hua1\n\\textit{hwae};\t%xwae\t0044a\n驊\t%hua2\n{\\large{{\\textsuperscript{equ·}}qur\\textoverset{a}{a}}},\n\\textit{ḫwae};\t%hwae\t0044c\n譁\t%hua2\n{\\large{{\\textsuperscript{dic·}}qur\\textoverset{a}{a}}},\n\\textit{hwae}.\t%xwae\t0044d",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-27}\n\\paragraph{\\textoversetlarge{01-27}{\\huge{華}}}\n{\\large{qur\\textoverset{a}{a}}},\n%華\t%hua2\n\\textit{ḫwae} ‘luxuriant growth or flowering; colour’,\t%hwae\t0044a\n%華\t%hua4\n\\textit{ḫwaeH} ‘Mount Hua, also written 崋’,\t%hwaeH\t0044a\n%華\t%hua1\n\\textit{hwae} ‘a flower or blossom’;\t%xwae\t0044a\n驊\t%hua2\n{\\large{{\\textsuperscript{equ·}}qur\\textoverset{a}{a}}},\n\\textit{ḫwae} ‘in 驊騮, the name of a horse of King Mu’;\t%hwae\t0044c\n譁\t%hua2\n{\\large{{\\textsuperscript{dic·}}qur\\textoverset{a}{a}}},\n\\textit{hwae} ‘clamour or uproar’.\t%xwae\t0044d\n\n% Proposed additions from imported sources for 01-27\n崋\n{\\large{\\textsuperscript{mon·}qur\\textoverset{a}{a}}},\n\\textit{ḫwae} ‘Mount Hua, the western sacred mountain’;\n\\textit{ḫwaeH} ‘Mount Hua; also a prefecture and a surname’;\n樺\n{\\large{\\textsuperscript{arb·}qur\\textoverset{a}{a}}},\n\\textit{ḫwae} ‘a tree, birch’;\n\\textit{ḫwaeH} ‘a tree, birch’;\n鷨\n{\\large{\\textsuperscript{av·}qur\\textoverset{a}{a}}},\n\\textit{ḫwae} ‘a bird resembling a pheasant’;\n\\par Exact 華 takes 戶花 for plant growth and colour; the Guangyun cites the Shuowen spelling 䔢. The voiceless 呼瓜 head also denotes flowers, not noise. Noise is independently headed 譁 at that cut. Exact 華 follows 崋 under 胡化. Keep both cuts of the mountain spelling 崋 and both of the birch spelling 樺, distinct from the flower word. The horse named 驊騮 and the pheasant-like 鷨 have the 戶花 cut. Schuessler considers simple initial \\textit{w} in place of \\textit{wr}, and entertains the comparison with 于 (\\gsclink{01-23}). Neither the inherited root nor the later cut membership settles that earlier choice. The separate 蘤 has its own rising cut 韋委 and is not another exact cut of 華 merely because both mean flower.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-27:1",
@@ -937,15 +937,22 @@
               "華"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-27-華-voiced-level",
+            "01-27-華-mountain",
+            "01-27-華-attested-readings",
+            "01-27-驊-attested-readings",
+            "01-27-譁-attested-readings"
+          ]
         }
       ]
     },
     {
       "gsc_id": "01-28",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{01-28}\n\\paragraph{\\textoversetlarge{01-28}{\\huge{烏}}}\n%烏\t%wu1\n{\\large{a}},\n\\textit{・u};\t%'u\t0061a\n嗚\t%wu1\n{\\large{{\\textsuperscript{or·}}a}},\n\\textit{・u};\t%'u\t0061d\n\\begin{itemize}[noitemsep]\n    \\item {\\Large{於}}\\footnote{I will have to look into this character more.}\t%yu2\n\\textit{・iə},\t%'jo\t0061e\n%於\t%yu4?\n\\textit{・iəH},\t%'joH\t0061e\n%於\t%wu1\n\\textit{・u};\t%'u\t0061e\n棜\t%yu4\n{\\large{{\\textsuperscript{arb·}}a}},\n\\textit{・iəH};\t%'joH\t0061g\n瘀\t%yu1\n{\\large{{\\textsuperscript{infirm·}}a}},\n\\textit{・iəH};\t%'joH\t0061h\n菸\t%yu1\n{\\large{{\\textsuperscript{herb·}}a}},\n\\textit{・iə};\t%'jo\t0061i\n\\end{itemize}",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{01-28}\n\\paragraph{\\textoversetlarge{01-28}{\\huge{烏}}}\n%烏\t%wu1\n{\\large{a}},\n\\textit{・u} ‘a crow; also an interrogative particle and a surname’;\t%'u\t0061a\n嗚\t%wu1\n{\\large{{\\textsuperscript{or·}}a}},\n\\textit{・u} ‘an exclamation, in 嗚呼’;\t%'u\t0061d\n\\begin{itemize}[noitemsep]\n    \\item {\\Large{於}}\\footnote{I will have to look into this character more.}\t%yu2\n\\textit{・iə} ‘at or in; a particle; also in 商於 and as a surname’,\t%'jo\t0061e\n%於\t%yu4?\n\\textit{・iəH} ‘satiate, compared with 飫’,\t%'joH\t0061e\n%於\t%wu1\n\\textit{・u} ‘an exclamation, in 於戲, also written 嗚呼’;\t%'u\t0061e\n棜\t%yu4\n{\\large{{\\textsuperscript{arb·}}a}},\n\\textit{・iəH} ‘a vessel without feet’;\t%'joH\t0061g\n瘀\t%yu1\n{\\large{{\\textsuperscript{infirm·}}a}},\n\\textit{・iəH} ‘blood stasis; congealed blood’;\t%'joH\t0061h\n菸\t%yu1\n{\\large{{\\textsuperscript{herb·}}a}},\n\\textit{・iə} ‘wilt or wither’;\t%'jo\t0061i\n\\textit{・iəH} ‘a malodorous herb’;\n\\end{itemize}\n\n% Proposed additions from imported sources for 01-28\n歍\n{\\large{\\textsuperscript{or·}a}},\n\\textit{・u} ‘bring the lips together’;\n鰞\n{\\large{\\textsuperscript{pis·}a}},\n\\textit{・u} ‘a cuttlefish, in 鰞鰂’;\n螐\n{\\large{\\textsuperscript{serp·}a}},\n\\textit{・u} ‘an insect, in 螐蠋’;\n鴮\n{\\large{\\textsuperscript{av·}a}},\n\\textit{・u} ‘a pelican, in 鴮鸅’;\n瑦\n{\\large{\\textsuperscript{gem·}a}},\n\\textit{・u} ‘a fine stone’;\n\\textit{・uX} ‘a stone resembling jade’;\n鄔\n{\\large{\\textsuperscript{urb·}a}},\n\\textit{・u} ‘a county name’;\n\\textit{・uX} ‘a county name; also a surname’;\n\\textit{・iəH} ‘a county in Taiyuan’;\n塢\n{\\large{\\textsuperscript{terr·}a}},\n\\textit{・uX} ‘a fortified settlement, also written 隖’;\n\\par The exact 烏 head includes the crow and a particle of questioning; 嗚 is independently headed at the same cut for the exclamation. Exact 於 at 哀都 belongs to the exclamatory expression written 於戲 and 嗚呼; 央居 heads the locative and particle uses and the name 商於. The inherited departing value has a distinct satiation sense in Schuessler's comparison. The Guangyun 依倨 head is 飫, not exact 於. Keep the printed 𩜈 comparison distinct from the independently cut vessel 棜, congealed blood 瘀 and malodorous grass 菸. The level 菸 has transmitted wilting evidence, including 集韻 衣虛; do not copy the modern tobacco gloss into either Song reading. The received graphic relationship of the exclamation does not prove a historical derivation of the locative word from the bird. The written 於, 于 and the satiation spellings therefore retain their separate evidence.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:01-28:1",
@@ -959,7 +966,17 @@
               "烏"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "01-28-烏-・u",
+            "01-28-嗚-・u",
+            "01-28-於-・iə",
+            "01-28-於-・iəH",
+            "01-28-於-・u",
+            "01-28-棜-・iəH",
+            "01-28-瘀-・iəH",
+            "01-28-菸-・iə"
+          ]
         }
       ]
     },

@@ -1,0 +1,256 @@
+{
+  "id": "01-27",
+  "status": "editorially-curated",
+  "packet_kind": "existing_addendum",
+  "schuessler": {
+    "gsc_id": "01-27",
+    "rhyme_section": 1,
+    "series_number": 27,
+    "k_tokens": [
+      "44"
+    ],
+    "is_cross_reference_only": false,
+    "source_page_number": 76
+  },
+  "proposed_additions": [
+    {
+      "character": "崋",
+      "transliteration_latex": "{\\large{\\textsuperscript{mon·}qur\\textoverset{a}{a}}},",
+      "render_latex": "崋\n{\\large{\\textsuperscript{mon·}qur\\textoverset{a}{a}}},\n\\textit{ḫwae};\n\\textit{ḫwaeH};",
+      "mc_resolution": {
+        "display_forms": [
+          "ḫwae",
+          "ḫwaeH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwae",
+          "fanqie": "戶花切",
+          "english": "Mount Hua, the western sacred mountain",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 773",
+              "url": "https://ytenx.org/kyonh/sieux/773/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫwaeH",
+          "fanqie": "胡化切",
+          "english": "Mount Hua; also a prefecture and a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2881",
+              "url": "https://ytenx.org/kyonh/sieux/2881/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "樺",
+      "transliteration_latex": "{\\large{\\textsuperscript{arb·}qur\\textoverset{a}{a}}},",
+      "render_latex": "樺\n{\\large{\\textsuperscript{arb·}qur\\textoverset{a}{a}}},\n\\textit{ḫwae};\n\\textit{ḫwaeH};",
+      "mc_resolution": {
+        "display_forms": [
+          "ḫwae",
+          "ḫwaeH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwae",
+          "fanqie": "戶花切",
+          "english": "a tree, birch",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 773",
+              "url": "https://ytenx.org/kyonh/sieux/773/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫwaeH",
+          "fanqie": "胡化切",
+          "english": "a tree, birch",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2881",
+              "url": "https://ytenx.org/kyonh/sieux/2881/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    },
+    {
+      "character": "鷨",
+      "transliteration_latex": "{\\large{\\textsuperscript{av·}qur\\textoverset{a}{a}}},",
+      "render_latex": "鷨\n{\\large{\\textsuperscript{av·}qur\\textoverset{a}{a}}},\n\\textit{ḫwae};",
+      "mc_resolution": {
+        "display_forms": [
+          "ḫwae"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwae",
+          "fanqie": "戶花切",
+          "english": "a bird resembling a pheasant",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 773",
+              "url": "https://ytenx.org/kyonh/sieux/773/"
+            }
+          ]
+        }
+      ],
+      "mand2mc_rows": [],
+      "bs_gsr_rows": []
+    }
+  ],
+  "inherited_reading_decisions": [
+    {
+      "id": "01-27-華-voiced-level",
+      "status": "approved",
+      "source_block_id": "main.tex:01-27:1",
+      "character": "華",
+      "before": "\\textit{ḫwae},\t%hwae\t0044a",
+      "after": "\\textit{ḫwae} ‘luxuriant growth or flowering; colour’,\t%hwae\t0044a",
+      "readings": [
+        {
+          "reading": "ḫwae",
+          "fanqie": "戶花切",
+          "english_gloss": "luxuriant growth or flowering; colour",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 773",
+            "url": "https://ytenx.org/kyonh/sieux/773/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-27-華-mountain",
+      "status": "approved",
+      "source_block_id": "main.tex:01-27:1",
+      "character": "華",
+      "before": "\\textit{ḫwaeH},\t%hwaeH\t0044a",
+      "after": "\\textit{ḫwaeH} ‘Mount Hua, also written 崋’,\t%hwaeH\t0044a",
+      "readings": [
+        {
+          "reading": "ḫwaeH",
+          "fanqie": "胡化切",
+          "english_gloss": "Mount Hua, also written 崋",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 2881",
+            "url": "https://ytenx.org/kyonh/sieux/2881/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-27-華-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-27:1",
+      "character": "華",
+      "before": "\\textit{hwae};\t%xwae\t0044a",
+      "after": "\\textit{hwae} ‘a flower or blossom’;\t%xwae\t0044a",
+      "readings": [
+        {
+          "reading": "hwae",
+          "fanqie": "呼瓜切",
+          "english_gloss": "a flower or blossom",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 775",
+            "url": "https://ytenx.org/kyonh/sieux/775/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-27-驊-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-27:1",
+      "character": "驊",
+      "before": "\\textit{ḫwae};\t%hwae\t0044c",
+      "after": "\\textit{ḫwae} ‘in 驊騮, the name of a horse of King Mu’;\t%hwae\t0044c",
+      "readings": [
+        {
+          "reading": "ḫwae",
+          "fanqie": "戶花切",
+          "english_gloss": "in 驊騮, the name of a horse of King Mu",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 773",
+            "url": "https://ytenx.org/kyonh/sieux/773/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "01-27-譁-attested-readings",
+      "status": "approved",
+      "source_block_id": "main.tex:01-27:1",
+      "character": "譁",
+      "before": "\\textit{hwae}.\t%xwae\t0044d",
+      "after": "\\textit{hwae} ‘clamour or uproar’.\t%xwae\t0044d",
+      "readings": [
+        {
+          "reading": "hwae",
+          "fanqie": "呼瓜切",
+          "english_gloss": "clamour or uproar",
+          "source": {
+            "work": "廣韻",
+            "location": "小韻 775",
+            "url": "https://ytenx.org/kyonh/sieux/775/"
+          }
+        }
+      ]
+    }
+  ],
+  "entry_hierarchy": {
+    "nodes": []
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 華 takes 戶花 for plant growth and colour; the Guangyun cites the Shuowen spelling 䔢. The voiceless 呼瓜 head also denotes flowers, not noise. Noise is independently headed 譁 at that cut. Exact 華 follows 崋 under 胡化. Keep both cuts of the mountain spelling 崋 and both of the birch spelling 樺, distinct from the flower word. The horse named 驊騮 and the pheasant-like 鷨 have the 戶花 cut. Schuessler considers simple initial \\textit{w} in place of \\textit{wr}, and entertains the comparison with 于 (\\gsclink{01-23}). Neither the inherited root nor the later cut membership settles that earlier choice. The separate 蘤 has its own rising cut 韋委 and is not another exact cut of 華 merely because both mean flower.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "01-27, p. 51"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 44"
+      },
+      {
+        "work": "說文解字",
+        "citation": "華部 䔢；山部 崋"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 773, 775, 1216, 2881"
+      }
+    ]
+  }
+}

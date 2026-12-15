@@ -2569,3 +2569,14 @@ The three new flags concern the added 王矩 readings of
 雨 blocks retain their reading sets, with separate noun
 and verb glosses in both. Frozen counts and no-reading
 dispositions are unchanged.
+
+### Chapter 1: 華 and 烏/於
+
+The book has 9,636 parsed occurrences across 1,246 series.
+The original comparison now has 580 identical displays,
+244 display-only differences and 88 reading-set differences.
+The new reading-set flag is 菸: the inherited wilting
+`・iə` is retained beside exact 依倨 `・iəH` for a
+malodorous herb. The departing 於 remains a comparison
+with exact 飫 rather than a new Guangyun head. Frozen
+counts and no-reading dispositions are unchanged.
