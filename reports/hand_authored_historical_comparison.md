@@ -2051,3 +2051,12 @@ are 5,975 exact, 205 partial, 17 different, and 280 without
 parsed same-series readings. 歸 and 巋 both match. All six
 local differences are display-only.
 Prior dispositions leave 197 unadjudicated no-reading flags.
+
+### 28-10 威: retain the distinct mountain cut
+
+The book has 8,920 parsed occurrences across 1,076 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,977 exact, 205 partial, 17 different, and 278 without
+parsed same-series readings. 威 and 崴 both match. All four
+local differences are display-only.
+Prior dispositions leave 195 unadjudicated no-reading flags.

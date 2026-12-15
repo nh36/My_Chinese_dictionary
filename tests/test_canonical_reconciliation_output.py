@@ -1786,6 +1786,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
             self.assertIn(rf'\textit{{{reading}}} ‘a ', plant)
         self.assertNotIn('\n皈\n', body)
 
+    def test_wei_keeps_the_mountain_word_in_its_separate_cut(self):
+        body, commentary = self.entry('28-10').split(r'\par ', 1)
+        main, mountain = body.split('\n崴\n', 1)
+        self.assertIn(r'\textit{qiwɨy} ‘awe or dignity in bearing', main)
+        self.assertIn(r'\textit{qweay} ‘of a mountain', mountain)
+        self.assertNotIn(r'\textit{qiwɨy}', mountain)
+        self.assertNotIn('\n媁\n', body)
+        self.assertNotIn('\n嵔\n', body)
+        self.assertIn(r'蝛', main)
+        self.assertIn(r'蛜 (\gsclink{26-13})', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
