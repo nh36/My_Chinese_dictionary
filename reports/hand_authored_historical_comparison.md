@@ -1981,3 +1981,12 @@ are 5,965 exact, 204 partial, 17 different, and 291 without
 parsed same-series readings. 泉 expands and 線 matches. Three
 local surfaces differ in readings and three in display only.
 Prior dispositions leave 209 unadjudicated no-reading flags.
+
+### 25-44 祘/蒜: separate the garlic and reckoning spellings
+
+The book has 8,896 parsed occurrences across 1,070 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,967 exact, 204 partial, 17 different, and 289 without
+parsed same-series readings. 祘 and 蒜 both match. All four
+local differences are display-only.
+Prior dispositions leave 207 unadjudicated no-reading flags.

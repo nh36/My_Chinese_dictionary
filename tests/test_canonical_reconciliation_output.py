@@ -1718,6 +1718,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{sienH} ‘a thread of silk’', thread)
         self.assertNotIn('\n綫\n', body)
 
+    def test_suan_keeps_the_garlic_spellings_apart_from_the_counting_graphs(self):
+        body, commentary = self.entry('25-44').split(r'\par ', 1)
+        head, rest = body.split('\n蒜\n', 1)
+        garlic, colloquial = rest.split('\n䔉\n', 1)
+        self.assertIn(r'\textit{swanH} ‘see clearly or reckon’', head)
+        self.assertIn(r'\textit{swanH} ‘garlic, a pungent vegetable’', garlic)
+        self.assertIn(r'\textit{swanH} ‘garlic, a colloquial spelling’', colloquial)
+        self.assertNotIn('\n筭\n', body)
+        self.assertNotIn('\n笇\n', body)
+        self.assertIn('狼狄 means of plants, grow sparsely', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
