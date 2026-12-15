@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 769 bounded series
+It covers 1,305 historical series identifiers, with 772 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3820,7 +3820,14 @@ them as another exact cut. Keep the 臾 container comparison
 distinct from duration and goodness, and keep hollow vessels
 and guarding in their own series.
 
-**Next review batches.** Continue at 10-27. Clearing the frozen
+**漏, 陋 and 婁 reviewed.** Distinguish the water clock,
+room corner and historical leak gloss from exact narrowness
+under 陋. Exact 婁 distinguishes dragging from emptiness and
+the asterism; the mound head is 塿. Keep the two sacrifice
+cuts, the sword and engraving readings, and the three 數
+cuts distinct from their printed comparanda.
+
+**Next review batches.** Continue at 10-30. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

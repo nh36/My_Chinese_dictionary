@@ -3696,6 +3696,12 @@ The parsed counts and frozen comparison are unchanged. The
 literal inherited 蝓 query remains visible; it is not an
 independent rhyme-book witness.
 
+### Chapter 10: 漏, 陋 and 婁
+
+The hand-authored comparison is now 202 matching displays,
+512 display-only differences and 198 reading-set differences.
+The parsed counts and frozen comparison are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

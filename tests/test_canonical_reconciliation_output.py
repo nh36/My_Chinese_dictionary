@@ -1291,6 +1291,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{yiu} ‘a snail, in 𧓗蝓’', snail)
         self.assertIn('źiu\tdzyu\tCHECK RMC EADING 0125r;', snail)
 
+    def test_chapter_ten_keeps_frequency_distinct_from_the_counting_cuts(self):
+        counting = self.entry('10-29').split('\n數', 1)[1]
+        self.assertIn(r'\textit{ṣiuH} ‘numbers or calculation’', counting)
+        self.assertIn(r'\textit{ṣiuX} ‘count or reckon’', counting)
+        self.assertIn(r'\textit{ṣaewk} ‘frequent’', counting)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
