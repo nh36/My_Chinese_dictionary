@@ -1878,6 +1878,20 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{qiut} ‘smoke or smoky vapour’', subseries)
         self.assertIn('relative chronology', commentary)
 
+    def test_lei_separates_the_category_silk_and_plant_glosses(self):
+        body, commentary = self.entry('31-19').split(r'\par ', 1)
+        category, rest = body.split('\n頪\n', 1)
+        phonetic, rest = rest.split('\n纇\n', 1)
+        silk, rest = rest.split('\n蘱\n', 1)
+        plant, sacrifice = rest.split('\n禷\n', 1)
+        self.assertIn(r'\textit{lwiyH} ‘a kind, class, or category', category)
+        self.assertIn(r'\textit{lwayH} ‘hard to understand', phonetic)
+        self.assertIn(r'\textit{lwəyH} ‘coarse or knotted silk', silk)
+        self.assertIn(r'\textit{lwiyH} ‘a slender rush-like plant', plant)
+        self.assertIn(r'\textit{lwəyH} ‘a rush-like plant', plant)
+        self.assertIn(r'\textit{lwiyH} ‘a kind of sacrifice', sacrifice)
+        self.assertIn('not whole 類', commentary)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

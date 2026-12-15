@@ -2126,3 +2126,12 @@ are 5,988 exact, 205 partial, 20 different, and 264 without
 parsed same-series readings. Both frozen proposals match.
 The three local differences are display-only.
 Prior dispositions leave 181 unadjudicated no-reading flags.
+
+### 31-19 類/纇: retain the distinct 頪 and silk readings
+
+The book has 8,956 parsed occurrences across 1,084 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,990 exact, 205 partial, 20 different, and 262 without
+parsed same-series readings. Both frozen proposals match.
+The three local differences are display-only.
+Prior dispositions leave 179 unadjudicated no-reading flags.
