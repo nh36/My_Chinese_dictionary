@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 782 bounded series
-reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
-document plan and 43 remain outside it.
+It covers 1,305 historical series identifiers, with 783 bounded series
+reviews complete. Of the 1,305 identifiers, 1,263 are in the canonical
+document plan and 42 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-41 have none. The three originally flagged as cross-reference-only have
+40 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3848,7 +3848,13 @@ Keep the railing support apart from the two raft cuts, and the
 foot apart from the physician's name. Distinguish the ancestral
 rite and animal terms from attaching, the tally and the office.
 
-**Next review batches.** Continue at 10-41. Clearing the frozen
+**Chapter 10 complete through 𠔼.** Restore the independent
+printed table. The rising and departing readings share the
+covering gloss. Later interchange with 冃 does not transfer
+all of that graph's readings. The historical root remains open.
+
+**Next review batches.** Continue with chapter 11, starting at
+11-01. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

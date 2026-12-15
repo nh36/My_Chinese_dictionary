@@ -1322,6 +1322,13 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{phiu} ‘a small wooden raft’', raft)
         self.assertIn(r'\textit{biu} ‘bubbles or foam on the water; also a raft’', raft)
 
+    def test_chapter_ten_restores_the_two_covering_cuts_without_a_root(self):
+        covering = self.entry('10-41')
+        self.assertIn(r'\huge{𠔼}', covering)
+        self.assertIn(r'\textit{muwH} ‘cover over with another layer’', covering)
+        self.assertIn(r'\textit{mawX} ‘cover over with another layer’', covering)
+        self.assertIn('Leave the historical root open.', covering)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
