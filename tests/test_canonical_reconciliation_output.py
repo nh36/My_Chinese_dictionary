@@ -1361,6 +1361,18 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{hiuw} ‘red-and-black lacquer ornament', ornament)
         self.assertNotIn('\n𦸝\n', body)
 
+    def test_bi_distinguishes_the_normalized_head_and_the_nose_branch(self):
+        body = self.entry('29-39')
+        head = body.split('\n痹\n', 1)[0]
+        water = body.split('\n淠\n', 1)[1].split(r'\begin{itemize}', 1)[0]
+        nose = body.split(r'\item {\Large{鼻}}', 1)[1].split(r'\end{itemize}', 1)[0]
+        self.assertIn('normalized graph at 𢌿', head)
+        self.assertIn('\n𢌿\n', head)
+        self.assertIn(r'\textit{phyieyH} ‘a river in Runan', water)
+        self.assertIn(r'\textit{pheyH} ‘a river in Runan', water)
+        self.assertIn(r'\textit{phyieyH} ‘the sound of rushing water', nose)
+        self.assertNotIn('\n䫁\n', nose)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

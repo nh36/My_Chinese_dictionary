@@ -1686,3 +1686,12 @@ are 5,909 exact, 182 partial, 13 different, and 373 without
 parsed same-series readings. 桼, 漆 and 膝 match exactly.
 Six local surfaces differ in display only. Prior dispositions
 leave 291 unadjudicated no-reading flags.
+
+### 29-39 畀: preserve exact 𢌿 and distinguish the 畀 and 鼻 descendants
+
+The book has 8,639 parsed occurrences across 1,038 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,912 exact, 182 partial, 13 different, and 370 without
+parsed same-series readings. 畀, 鼻 and 淠 match exactly.
+One local surface differs in readings and three in display
+only. Prior dispositions leave 288 unadjudicated no-reading flags.
