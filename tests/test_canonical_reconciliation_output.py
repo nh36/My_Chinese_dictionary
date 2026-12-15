@@ -1446,6 +1446,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{dwənH} ‘escape, hide, or depart’', withdrawal)
         self.assertNotIn('\n遁\n', body)
 
+    def test_cun_distinguishes_the_cutting_spellings_and_later_qian_value(self):
+        body = self.entry('34-27')
+        head, rest = body.split('\n忖\n', 1)
+        hand, knife = rest.split('\n𢩭\n', 1)[1].split('\n刌\n', 1)
+        self.assertIn(r'\textit{tshwənH} ‘a unit of length', head)
+        self.assertIn(r'\textit{tshwənX} ‘cut off or sever’', hand)
+        self.assertIn(r'\textit{tshienX} ‘cut apart, the separate later reading', knife)
+        self.assertNotIn('\n䍎\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

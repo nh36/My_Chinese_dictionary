@@ -1761,3 +1761,12 @@ are 5,927 exact, 187 partial, 14 different, and 349 without
 parsed same-series readings. 𢄉 and 遯 match; 豚 expands.
 Four local surfaces differ in readings and two in display only.
 Prior dispositions leave 267 unadjudicated no-reading flags.
+
+### 34-27 寸: distinguish the hand and knife spellings
+
+The book has 8,701 parsed occurrences across 1,046 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,929 exact, 188 partial, 14 different, and 346 without
+parsed same-series readings. 寸 and 忖 match; 刌 expands.
+Two local surfaces differ in readings and five in display only.
+Prior dispositions leave 264 unadjudicated no-reading flags.
