@@ -1329,6 +1329,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{let} ‘twist or wrench', wrench)
         self.assertNotIn('\n盭\n', body)
 
+    def test_ji_keeps_two_jealousy_readings_and_the_plant_creature_distinction(self):
+        body = self.entry('29-29')
+        jealousy = body.split('\n嫉\n', 1)[1].split('\n蒺\n', 1)[0]
+        plant = body.split('\n蒺\n', 1)[1].split('\n㑵\n', 1)[0]
+        creature = body.split('\n𧎿\n', 1)[1].split('\n愱\n', 1)[0]
+        self.assertIn(r'\textit{dzit} ‘resent another', jealousy)
+        self.assertIn(r'\textit{dziyH} ‘envy or be jealous’', jealousy)
+        self.assertIn('puncture vine', plant)
+        self.assertIn('centipede-like creature', creature)
+        self.assertNotIn('\n揤\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

@@ -1,10 +1,10 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 136 bounded series
-reviews complete. Of the 1,305 identifiers, 1,038 are in the canonical
-document plan and 267 remain outside it.
-Of the inactive identifiers, 213 have a historical generated record and
+It covers 1,305 historical series identifiers, with 137 bounded series
+reviews complete. Of the 1,305 identifiers, 1,039 are in the canonical
+document plan and 266 remain outside it.
+Of the inactive identifiers, 212 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -769,7 +769,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 382 same-series no-reading flags, 342 are in unclosed
+Of 379 same-series no-reading flags, 339 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -781,10 +781,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 301 unclosed-series no-reading flags outside these
+That leaves 298 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 300 flags are in inactive
+the sell word 賣 `meaH`. The other 297 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -2101,6 +2101,15 @@ Keep the semantic and phonological comparisons with 盭,
 𩘡 and 䚕 distinct from membership. The earlier origin of
 the arrival sense and of the rounded tear reading remains open.
 All three frozen sets match.
+
+**29-29 疾 — bounded review complete.** Eleven graphs and
+twelve graph–reading pairs. Keep illness and haste in the
+same exact cut of 疾, older 𤕺, both cuts of 嫉, and the
+distinction between plant 蒺 and creature 𧎿 or 螏. Retain
+𠹋 without conjecturing its sense. 揤 and 瘠 have different
+phonophores. 疾 and 蒺 match the frozen sets; 嫉 adds an
+exact reading. The early arrow image does not settle whether
+illness or haste was the first use.
 
 ## Deferred expansion beyond the reviewed series
 

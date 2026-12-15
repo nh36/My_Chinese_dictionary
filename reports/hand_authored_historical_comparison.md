@@ -1657,3 +1657,13 @@ are 5,903 exact, 179 partial, 13 different, and 382 without
 parsed same-series readings. 戾, 悷 and 淚 match exactly.
 Six local surfaces differ in display only. Prior dispositions
 leave 300 unadjudicated no-reading flags.
+
+### 29-29 疾: collate both 嫉 cuts and distinguish the plant from the creature
+
+The book has 8,607 parsed occurrences across 1,035 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,905 exact, 180 partial, 13 different, and 379 without
+parsed same-series readings. 疾 and 蒺 match exactly;
+嫉 adds the departing reading. Two local surfaces differ
+in readings and four in display only. Prior dispositions
+leave 297 unadjudicated no-reading flags.
