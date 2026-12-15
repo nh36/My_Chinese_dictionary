@@ -436,6 +436,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{ṣaek} ‘the alarm of a tiger’', self.entry('02-05'))
         self.assertIn(r'\textit{khwak} ‘hide stripped of its hair’', self.entry('02-06'))
 
+    def test_qu_keeps_both_eye_cuts_and_a_separate_checked_branch(self):
+        opened, checked = self.entry('02-07').split('(K. 778 comparisons)', 1)
+        for form in ('kiu', 'kiuH'):
+            self.assertIn(rf'\textit{{{form}}} ‘look to either side’', opened)
+        self.assertIn(r'\textit{giu};', opened)
+        self.assertIn(r'\textit{giuH} ‘fear or be afraid’', opened)
+        self.assertIn(r'\textit{kiwak} ‘look suddenly or with alarm’', checked)
+        self.assertIn(r'\textit{giwak} ‘a large ape’', checked)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')

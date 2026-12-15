@@ -2374,8 +2374,8 @@
     {
       "gsc_id": "02-07",
       "kind": "integrated_entry",
-      "render_mode": "hand_only",
-      "rendered_latex": "\\gsctarget{02-07}\n\\paragraph{\\textoversetlarge{02-07}{\\huge{䀠}}}\t{\\large{ku\\textoverset{b}{a}}},\n%䀠\t%qu2\n\\textit{kiuH};\t%kjuH\t0096a\n\\begin{itemize}[noitemsep]\n    \\item\n{\\Large{瞿}}\t%qu2\n{\\large{gu\\textoverset{b}{a}}},\n\\textit{giu};\t%gju\t0096c\n衢\t%qu2\n\\textit{giu};\t%gju\t0096d\n躣\t%qu2\n\\textit{giu};\t%gju\t0096e\n鸜\t%qu2\n\\textit{giu};\t%gju\t0096g\n臞\t%qu2\n\\textit{giu},\t%gju\t0096h\n%臞\t%qu2\n\\textit{giuH};\t%gjuH\t0096h\n懼\t%ju4\n\\textit{giu};\t%gju\t0096i\n\\end{itemize}",
+      "render_mode": "hand_with_generated_additions",
+      "rendered_latex": "\\gsctarget{02-07}\n\\paragraph{\\textoversetlarge{02-07}{\\huge{䀠}}}\t{\\large{ku\\textoverset{b}{a}}},\n%䀠\t%qu2\n\\textit{kiuH} ‘look to either side’;\t%kjuH\t0096a\n\\textit{kiu} ‘look to either side’;\n\\begin{itemize}[noitemsep]\n    \\item\n{\\Large{瞿}}\t%qu2\n{\\large{gu\\textoverset{b}{a}}},\n\\textit{giu} ‘the gaze of a bird of prey; also a surname’;\t%gju\t0096c\n\\textit{kiuH} ‘the appearance of looking’;\n衢\t%qu2\n\\textit{giu} ‘a public road or thoroughfare’;\t%gju\t0096d\n躣\t%qu2\n\\textit{giu} ‘the manner of moving, in 躣躣’;\t%gju\t0096e\n鸜\t%qu2\n\\textit{giu} ‘a myna, in 鸜鵒; also a compound surname’;\t%gju\t0096g\n臞\t%qu2\n\\textit{giu} ‘thin or emaciated’,\t%gju\t0096h\n%臞\t%qu2\n\\textit{giuH} ‘thin or emaciated’;\t%gjuH\t0096h\n懼\t%ju4\n\\textit{giu};\t%gju\t0096i\n\\textit{giuH} ‘fear or be afraid’;\n\\end{itemize}\n\n% Proposed additions from imported sources for 02-07\n\\begin{itemize}[noitemsep]\n\\item (K. 778 comparisons)\n矍\n\\textit{kiwak} ‘look suddenly or with alarm’;\n\\textit{hiwak} ‘look alarmed, a classical comparison’;\n攫\n\\textit{kiwak} ‘seize or grasp’;\n玃\n\\textit{kiwak} ‘a large ape’;\n躩\n\\textit{kiwak} ‘turn or move with bent legs’;\n\\textit{khiwak} ‘move with short or cautious steps’;\n貜\n\\textit{kiwak} ‘a large ape, also written 玃’;\n\\textit{giwak} ‘a large ape’;\n\\end{itemize}\n\\par The two exact 䀠 cuts, 舉朱 and 九遇, both describe looking to either side independently of 瞿. Level 瞿 describes the gaze of a bird of prey and also occurs in surnames; departing 瞿 concerns looking. The ancient lance loan is not the exact level gloss. Exact 其遇 gives departing 懼 ‘fear’. Keep the inherited level display as a Mand2MC comparison, not another exact Guangyun cut. The exact 臞 heads distinguish two cuts for emaciation, while 衢 is a thoroughfare, 躣 describes movement, and 鸜 names a bird. The checked K. 778 group compares 矍, 攫, 玃 and 躩. The received Shuowen explains 矍 through a bird about to escape and a hand holding it; the alarmed gaze is separately glossed. The legacy aspirated 矍 is a classical comparison, not a second exact head. Keep the two cuts of 躩 and the exact ape spellings apart from the open-syllable eyes and fear words.",
       "source_blocks": [
         {
           "source_block_id": "main.tex:02-07:1",
@@ -2389,7 +2389,17 @@
               "䀠"
             ],
             "image_refs": []
-          }
+          },
+          "inherited_reading_decision_ids": [
+            "02-07-䀠-attested-readings-kiuH",
+            "02-07-瞿-attested-readings-giu",
+            "02-07-衢-attested-readings-giu",
+            "02-07-躣-attested-readings-giu",
+            "02-07-鸜-attested-readings-giu",
+            "02-07-臞-attested-readings-giu",
+            "02-07-臞-attested-readings-giuH",
+            "02-07-懼-attested-readings-giu"
+          ]
         }
       ]
     },

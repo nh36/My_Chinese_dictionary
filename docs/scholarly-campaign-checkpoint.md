@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 422 bounded series
+It covers 1,305 historical series identifiers, with 423 bounded series
 reviews complete. Of the 1,305 identifiers, 1,250 are in the canonical
 document plan and 55 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3093,9 +3093,14 @@ Distinguish the weapon from grasping, the crevice evidence from
 the exact gloss of 𡭴, and the city wall, coffin and hide.
 The later shape of 郭 does not settle its earliest phonetic structure.
 
-**Next review batches.** Continue with 02-07 䀠/瞿. Review both printed groups
-K. 96 and K. 778, without treating the inherited level 懼 as
-the exact departing reading. Then continue through the other
+**䀠/瞿 reviewed.** Adjudicate both printed groups, K. 96
+and K. 778. Restore both cuts of 䀠 and 瞿 and the exact
+departing 懼, keeping the inherited level display as a
+comparison. Distinguish the checked 矍, 攫, 玃/貜 and 躩
+witnesses without giving them the open-syllable root.
+
+**Next review batches.** Continue with 02-08–02-12
+(蒦, 壑, 赫, 覤 and 霍), then continue through the other
 unclosed active and inactive identifiers. Clearing
 the frozen no-reading queue is not campaign completion.
 
