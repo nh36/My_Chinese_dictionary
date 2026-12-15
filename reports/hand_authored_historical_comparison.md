@@ -2303,3 +2303,13 @@ The original comparison is unchanged. Frozen curation has 6,043
 exact, 224 partial, 22 different, and 188 no-reading keys.
 Six formerly unmatched keys now have same-series readings;
 85 flags across 74 series remain unadjudicated.
+
+### Chapter 32: six bounded reviews
+
+The book has 9,247 parsed occurrences across 1,177 series.
+The original comparison is unchanged. Frozen curation has 6,048
+exact, 224 partial, 22 different, and 183 no-reading keys.
+Five formerly unmatched keys now have same-series readings.
+The restored 尹 at 32-25 has no key in the frozen comparison;
+the 覦 misassignments at 32-11 and 32-27 were adjudicated separately.
+80 flags across 69 series remain unadjudicated.

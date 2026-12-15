@@ -92,6 +92,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         kuai = self.entry('31-03')
         self.assertIn('Guangyun citation gives 由, while the received Liji writes 塊', kuai)
 
+    def test_chapter_32_restores_yin_and_keeps_independent_compound_readings(self):
+        yin = self.entry('32-25').split(r'\par ', 1)[0]
+        self.assertIn(r'\huge{尹}', yin)
+        self.assertNotIn('覦', yin)
+        self.assertRegex(yin, r'\n䪳\n[^\n]+\n\\textit\{yiwinX\} ‘a slanting face’')
+        self.assertRegex(yin, r'\n𨊼\n[^\n]+\n\\textit\{ḫwenX\}')
+        jin = self.entry('32-30').split(r'\par ', 1)[0]
+        self.assertRegex(jin, r'\n璡\n[^\n]+\n\\textit\{tsin\}[^;\n]+;\n\\textit\{tsinH\}')
+        self.assertRegex(jin, r'\n𥳟\n[^\n]+\n\\textit\{tsienX\} ‘a kind of bamboo’')
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
