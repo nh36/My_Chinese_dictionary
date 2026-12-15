@@ -1817,3 +1817,12 @@ parsed same-series readings. 坎 matches; 欠 and 芡 retain
 their exact readings but not the unsupported extra transcriptions.
 Five local surfaces differ in readings and two in display only.
 Prior dispositions leave 249 unadjudicated no-reading flags.
+
+### 37-03 十: separate the juice and county readings of 汁
+
+The book has 8,774 parsed occurrences across 1,052 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,938 exact, 196 partial, 15 different, and 328 without
+parsed same-series readings. 十 and 什 match; 汁 expands.
+One local surface differs in readings and two in display only.
+Prior dispositions leave 246 unadjudicated no-reading flags.

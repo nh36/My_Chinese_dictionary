@@ -1508,6 +1508,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{khəmX} ‘a board', alternate)
         self.assertNotIn('\n埳\n', body)
 
+    def test_shi_labels_the_county_spelling_and_keeps_both_needle_senses(self):
+        body = self.entry('37-03')
+        juice, needle = body.split('\n汁\n', 1)[1].split('\n針\n', 1)
+        self.assertIn(r'\textit{cip} ‘liquid, juice or sap', juice)
+        self.assertIn(r'\textit{jip} ‘a spelling used in the county name', juice)
+        self.assertIn(r'\textit{cim} ‘a sewing needle', needle)
+        self.assertIn(r'\textit{cimH} ‘sew or prick', needle)
+        self.assertNotIn('\n拾\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)
