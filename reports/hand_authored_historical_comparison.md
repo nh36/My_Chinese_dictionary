@@ -3569,6 +3569,13 @@ Restoring the exact head 糸, not 絲, brings the book to
 9,743 parsed occurrences across 1,261 series. Neither the
 original comparison nor the frozen proposal counts change.
 
+### Chapter 8: 脈
+
+The received blood-vessel spelling group, the rain word and
+both 覛 cuts are distinguished in the rendering. Chapter 8
+closes at 9,743 parsed occurrences across 1,261 series; the
+original and frozen comparisons are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

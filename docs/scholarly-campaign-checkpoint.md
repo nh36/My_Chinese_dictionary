@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 711 bounded series
+It covers 1,305 historical series identifiers, with 712 bounded series
 reviews complete. Of the 1,305 identifiers, 1,262 are in the canonical
 document plan and 43 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3696,7 +3696,13 @@ The proposed contribution of 蔑 to the sound remains open.
 means fine silk thread. It is 糸, not 絲. The presence of this
 component in a graph is not by itself evidence of shared sound.
 
-**Next review batches.** Continue at 08-24. Clearing the frozen
+**脈 reviewed; chapter 8 complete.** Keep 𧖴, 脈 and 脉
+together as blood-vessel spellings, apart from the rain word
+霢霂. The exact `meak` of 覛 means look, and its exact `mek`
+follows seeking 覓. The other graph of 霢霂 is cross-referenced
+to 11-24. The historical root remains open.
+
+**Next review batches.** Continue at 09-01. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

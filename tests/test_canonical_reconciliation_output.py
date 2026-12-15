@@ -1185,6 +1185,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{mek} ‘fine silk thread;', thread)
         self.assertNotIn(r'\huge{絲}', thread)
 
+    def test_chapter_eight_keeps_veins_rain_and_both_looking_cuts_distinct(self):
+        vessels, rain = self.entry('08-24').split('\n霢', 1)
+        rain, looking = rain.split('\n覛', 1)
+        self.assertIn('the vessels or channels of blood', vessels)
+        self.assertIn(r'\textit{meak} ‘light rain, in 霢霂’', rain)
+        self.assertIn(r'\textit{meak} ‘look at or inspect;', looking)
+        self.assertIn(r'\textit{mek} ‘seek, as for preceding 覓;', looking)
+        self.assertIn(r'\gsclink{11-24}', looking)
+
     def test_shrike_series_distinguishes_the_specified_head_and_variant(self):
         dog, birds = self.entry('08-06').split('\n鶪', 1)
         exact, variant = birds.split('\n鵙', 1)
