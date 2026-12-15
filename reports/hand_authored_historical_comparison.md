@@ -3352,6 +3352,14 @@ comparison is **5,873 exact, 462 partial, 36 different
 and 106 literal no-reading**. The original comparison
 and parsed totals are unchanged.
 
+### Chapter 7: 規 and 兒
+
+Added exact forms make `07-10.json[1]` and
+`07-11.json[0]`, `[8]` partial. The frozen curation
+comparison is **5,870 exact, 465 partial, 36 different
+and 106 literal no-reading**. The original comparison
+and parsed totals are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

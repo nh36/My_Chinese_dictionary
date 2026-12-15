@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 663 bounded series
+It covers 1,305 historical series identifiers, with 665 bounded series
 reviews complete. Of the 1,305 identifiers, 1,256 are in the canonical
 document plan and 49 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3545,7 +3545,13 @@ readings. The 巂 bird and wheel witnesses remain separate.
 Distinguish 鑴 cauldron from bell; the historical final
 and onset of the series remain open.
 
-**Next review batches.** Continue at 07-10. Clearing the frozen
+**規 and 兒 reviewed.** Distinguish both departing 瞡
+cuts from the inherited level comparison. 窺 follows
+闚 in the received spelling group. Keep the baby and
+surname readings, the three rainbow cuts, and the lion
+and fawn evidence distinct.
+
+**Next review batches.** Continue at 07-12. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables

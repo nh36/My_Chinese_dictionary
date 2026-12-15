@@ -1133,5 +1133,152 @@
     "base_root": "kue",
     "ordinal": 4,
     "numbering_source": "document_order_occurrence"
+  },
+  "canonical_reading_glosses": [
+    {
+      "id": "07-10-規-kiwie",
+      "status": "approved",
+      "target": {
+        "character": "規",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6511"
+        }
+      },
+      "reading": "kiwie",
+      "english": "round or circular; compare the compass in 規矩",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 134",
+        "url": "https://ytenx.org/kyonh/sieux/134/"
+      },
+      "fanqie": "居隋切"
+    },
+    {
+      "id": "07-10-瞡-kiwieH",
+      "status": "approved",
+      "target": {
+        "character": "瞡",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6512"
+        }
+      },
+      "reading": "kiwieH",
+      "english": "look",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2193",
+        "url": "https://ytenx.org/kyonh/sieux/2193/"
+      },
+      "fanqie": "規恚切"
+    },
+    {
+      "id": "07-10-瞡-kiwiyH",
+      "status": "approved",
+      "target": {
+        "character": "瞡",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6512"
+        }
+      },
+      "reading": "kiwiyH",
+      "english": "the appearance of looking",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2232",
+        "url": "https://ytenx.org/kyonh/sieux/2232/"
+      },
+      "fanqie": "居悸切"
+    },
+    {
+      "id": "07-10-窺-khiwie",
+      "status": "approved",
+      "target": {
+        "character": "窺",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6513"
+        }
+      },
+      "reading": "khiwie",
+      "english": "look into or peep, as for preceding 闚",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 103",
+        "url": "https://ytenx.org/kyonh/sieux/103/"
+      },
+      "fanqie": "去隨切"
+    },
+    {
+      "id": "07-10-闚-khiwie",
+      "status": "approved",
+      "target": {
+        "character": "闚",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6514"
+        }
+      },
+      "reading": "khiwie",
+      "english": "look narrowly or peep",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 103",
+        "url": "https://ytenx.org/kyonh/sieux/103/"
+      },
+      "fanqie": "去隨切"
+    }
+  ],
+  "canonical_reading_decisions": [
+    {
+      "id": "07-10-瞡-kiwieH-add",
+      "status": "approved",
+      "target": {
+        "character": "瞡",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6512"
+        }
+      },
+      "add_display_forms": [
+        "kiwieH"
+      ],
+      "provenance": "Exact Guangyun 規恚 witness."
+    },
+    {
+      "id": "07-10-瞡-kiwiyH-add",
+      "status": "approved",
+      "target": {
+        "character": "瞡",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "6512"
+        }
+      },
+      "add_display_forms": [
+        "kiwiyH"
+      ],
+      "provenance": "Exact Guangyun 居悸 witness."
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received 規 head gives circularity; Schuessler's external shape and hook comparisons do not supply additional Chinese heads. The printed level 瞡 comparison is not either of the two headed departing cuts; their close glosses do not erase the 支 and 脂 distinction. In 去隨 the spelling reference runs from 窺 to the preceding 闚, even though the printed table gives 窺 first.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "07-10, p. 123"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 875"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 103, 134, 2193, 2232"
+      }
+    ]
   }
 }

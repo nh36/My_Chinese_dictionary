@@ -1092,6 +1092,12 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{hwey} ‘a large cooking cauldron’', metal)
         self.assertIn(r'\textit{hiwie} ‘a large bell’', metal)
 
+    def test_ni_keeps_level_checked_and_departing_rainbow_readings(self):
+        rainbow = self.entry('07-11').split('\n霓', 1)[1].split('\n蜺', 1)[0]
+        self.assertIn(r'\textit{ṅey} ‘a secondary rainbow’', rainbow)
+        self.assertIn(r'\textit{ṅet} ‘a rainbow’', rainbow)
+        self.assertIn(r'\textit{ṅeyH} ‘a rainbow’', rainbow)
+
     def test_wu_separates_the_two_yan_words_and_marks_the_yu_comparison(self):
         body = self.entry('01-28').split(r'\par ', 1)[0]
         self.assertRegex(body, r'\\textit\{・iəH\} ‘satiate, compared with 飫’')
