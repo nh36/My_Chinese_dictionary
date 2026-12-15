@@ -1395,6 +1395,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('the Zengyun lists it at 徒對', body)
         self.assertNotIn('\n譈\n', body)
 
+    def test_yu_separates_lu_and_bi_derivatives_and_keeps_lu_stone_reading(self):
+        main, branches = self.entry('31-18').split(r'\item {\Large{律}}', 1)
+        rule, brush = branches.split(r'\item {\Large{筆}}', 1)
+        self.assertIn(r'\textit{lwət} ‘project irregularly', main.split('\n硉\n', 1)[1])
+        self.assertIn('\n葎\n', rule)
+        self.assertNotIn('\n潷\n', rule)
+        self.assertIn(r'\textit{pit} ‘strain off the dregs’', brush.split('\n潷\n', 1)[1])
+        self.assertIn('\n𨅗\n', brush)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

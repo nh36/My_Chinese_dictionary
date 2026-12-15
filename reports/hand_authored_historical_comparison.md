@@ -1715,3 +1715,12 @@ parsed same-series readings. 對 and 轛 match exactly;
 懟 adds the later 徒對 witness. One local surface differs
 in readings and two in display only. Prior dispositions
 leave 282 unadjudicated no-reading flags.
+
+### 31-18 聿: distinguish brush, rule and whole-graph derivatives
+
+The book has 8,672 parsed occurrences across 1,041 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,919 exact, 184 partial, 13 different, and 361 without
+parsed same-series readings. 聿, 律 and 筆 match exactly;
+six local surfaces differ in display only. Prior dispositions
+leave 279 unadjudicated no-reading flags.
