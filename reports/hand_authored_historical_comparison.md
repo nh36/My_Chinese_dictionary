@@ -3477,6 +3477,12 @@ glosses are attached to the received spelling 羋, without
 promoting the bear comparison. The original and frozen
 comparisons are unchanged.
 
+### Chapter 7: 買 and 賣
+
+Restoring the departing selling member brings the book to
+9,736 parsed occurrences across 1,257 series. The original
+and frozen comparisons are unchanged.
+
 ### Chapter 3: 羌, 竟, 慶, 競 and 京
 
 The book still has 9,656 parsed occurrences across 1,246 series.

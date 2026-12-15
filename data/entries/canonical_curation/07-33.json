@@ -275,6 +275,23 @@
         "phonetic_hint": "買"
       },
       "resolved_node_root": null
+    },
+    {
+      "character": "賣",
+      "render_latex": "賣\n\\textit{meaH};",
+      "mand2mc_rows": [
+        {
+          "source_row_number": "9063"
+        }
+      ],
+      "bs_gsr_rows": [],
+      "shengfu_character_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "meaH"
+        ],
+        "authoritative_source": "Mand2MC and editorial rhyme-book collation"
+      }
     }
   ],
   "all_candidates": [
@@ -384,5 +401,68 @@
       ]
     }
   ],
-  "resolved_series_root": null
+  "resolved_series_root": null,
+  "canonical_reading_glosses": [
+    {
+      "id": "07-33-買-meaX",
+      "status": "approved",
+      "target": {
+        "character": "買",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9062"
+        }
+      },
+      "reading": "meaX",
+      "english": "buy or purchase",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 1410",
+        "url": "https://ytenx.org/kyonh/sieux/1410/"
+      },
+      "fanqie": "莫蟹切"
+    },
+    {
+      "id": "07-33-賣-meaH",
+      "status": "approved",
+      "target": {
+        "character": "賣",
+        "source_anchor": {
+          "source_field": "mand2mc_rows",
+          "source_row_number": "9063"
+        }
+      },
+      "reading": "meaH",
+      "english": "sell or put goods out",
+      "source": {
+        "work": "廣韻",
+        "location": "小韻 2457",
+        "url": "https://ytenx.org/kyonh/sieux/2457/"
+      },
+      "fanqie": "莫懈切"
+    }
+  ],
+  "canonical_reading_decisions": [],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Restore the printed selling member beside the buying head. Rising 莫蟹 and departing 莫懈 give the complementary directions of exchange. The Shuowen selling explanation uses 𧷓. The independent checked spelling comparison does not replace the exact departing trade word.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "07-33, p. 128"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 1240c, e"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1410, 2457"
+      },
+      {
+        "work": "說文解字",
+        "citation": "買, 𧷓"
+      }
+    ]
+  }
 }

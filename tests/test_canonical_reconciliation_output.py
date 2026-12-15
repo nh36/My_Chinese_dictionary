@@ -1121,6 +1121,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'神帋 gloss is under 舓 with 舐 (\gsclink{07-06})', lick)
         self.assertIn('咶 heads concern breathing', lick)
 
+    def test_mai_keeps_buying_and_selling_at_distinct_cuts(self):
+        buy, sell = self.entry('07-33').split('\n賣\n', 1)
+        self.assertIn(r'\textit{meaX} ‘buy or purchase’', buy)
+        self.assertIn(r'\textit{meaH} ‘sell or put goods out’', sell)
+
     def test_mi_keeps_the_received_sheep_and_surname_glosses(self):
         mi = self.entry('07-32')
         self.assertIn(r'\textit{myieX} ‘bleat, of a sheep; also a Chu surname, written 羋', mi)

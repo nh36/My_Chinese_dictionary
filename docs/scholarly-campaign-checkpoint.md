@@ -1,7 +1,7 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 686 bounded series
+It covers 1,305 historical series identifiers, with 687 bounded series
 reviews complete. Of the 1,305 identifiers, 1,258 are in the canonical
 document plan and 47 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
@@ -3624,7 +3624,12 @@ a settled historical derivation.
 received 羋 entry records a sheep's bleat and the Chu surname;
 the bear word is a comparison, not another gloss for that cut.
 
-**Next review batches.** Continue at 07-33. Clearing the frozen
+**買 and 賣 reviewed.** Restore the printed selling member.
+Rising 莫蟹 and departing 莫懈 describe complementary
+directions of exchange. The Shuowen uses 𧷓 for selling;
+the checked spelling comparison is not the departing word.
+
+**Next review batches.** Continue at 07-34. Clearing the frozen
 no-reading queue is not campaign completion.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
