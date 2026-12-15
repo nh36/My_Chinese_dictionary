@@ -1,9 +1,9 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers. Of those, 994 are in the
-canonical document plan and 311 remain outside it.
-Of the inactive identifiers, 257 have a historical generated record and
+It covers 1,305 historical series identifiers. Of those, 995 are in the
+canonical document plan and 310 remain outside it.
+Of the inactive identifiers, 256 have a historical generated record and
 54 have none. The three previously flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
@@ -768,7 +768,7 @@ belongs to the separate 𥝋 witness at 扶沸切, and 袧 has
 句, not 禺, in its received shape. The historical phonology
 of the nasal-final readings remains unresolved.
 
-Of 529 same-series no-reading flags, 489 are in unclosed
+Of 525 same-series no-reading flags, 485 are in unclosed
 series. All 25 flags under 04-29 止 have now
 been verified at the canonical 04-26 齒 cross-reference destination.
 They remain flags in the literal benchmark, but not omissions.
@@ -780,10 +780,10 @@ This does not settle the division of the two K. 167 groups.
 Four 26-32 屖 flags retain their readings at 26-16.
 The five archived insect keys assigned to 27-20 are accounted for
 in the closed snake review below, not in this placement-only subtotal.
-That leaves 448 unclosed-series no-reading flags outside these
+That leaves 444 unclosed-series no-reading flags outside these
 placement-only groups. One is the already corrected head graph
 at 14-14: the archived 賣 `yuwk` is canonically 𧶠 `yuwk`, not
-the sell word 賣 `meaH`. The other 447 flags are in inactive
+the sell word 賣 `meaH`. The other 443 flags are in inactive
 series and still need classification rather than being counted as missing words.
 The remaining 19 original display flags outside 區 and 禺 have
 been traced to their individual component-notation changes; none
@@ -1680,7 +1680,22 @@ and panting words remains open. Three frozen keys match exactly;
 曖 expands its frozen reading. Six historical surfaces differ
 only in display and two expand.
 
+**30-10 質 — bounded review complete.** The nine graphs and
+14 graph–reading pairs distinguish substance from pledge or
+hostage, exact 貭 and 劕, the implements 鑕 and 櫍, and both
+cuts of 礩. 懫 keeps the two Guangyun stopping readings
+apart from the two Jiyun anger readings; its association with
+懥 and 𦥊 is not exact graphic membership. The role of 斦
+and the lexical history of the two 質 words remain open.
+Three frozen keys match exactly; 懫 retains and expands its
+frozen readings. Four historical surfaces differ only in display
+and four expand.
+
 ## Deferred expansion beyond the reviewed series
+
+- **30-10 later 懫 spellings:** Compare the spellings with
+  至 and their separate witness histories, including 𡏸, 𡒐
+  and 𦥋, without collapsing them into received 懫.
 
 - **30-06 later 愛 spellings:** Compare exact 瞹, 皧 and
   𢜤 by witness, and keep the 靄 readings with its different

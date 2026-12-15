@@ -881,6 +881,15 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{qayH} ‘dim, a later pronunciation', dim)
         self.assertNotIn('\n靄\n', body)
 
+    def test_zhi_keeps_the_four_exact_readings_of_the_anger_and_stopping_graph(self):
+        body = self.entry('30-10').split(r'\par ', 1)[0]
+        anger = body.split('\n懫\n', 1)[1].split('\n礩\n', 1)[0]
+        for reading in ('cit', 'ṭiyH'):
+            self.assertIn(rf'\textit{{{reading}}} ‘stop or block', anger)
+        for reading in ('ṭhiyH', 'ciyH'):
+            self.assertIn(rf'\textit{{{reading}}} ‘be spiteful or angry', anger)
+        self.assertNotIn('\n懥\n', body)
+
     def test_ta_assigns_the_level_reading_to_ta_not_di(self):
         body = self.entry('18-09')
         di, ta = body.split('\n地', 1)[1].split('\n他\t', 1)

@@ -1211,3 +1211,14 @@ parsed same-series readings. 愛, 薆 and 僾 match exactly;
 曖 retains its historical reading and adds the Jiyun cut.
 Six historical surfaces differ only in display and two expand.
 The placement and head-graph dispositions leave 447 unadjudicated flags.
+
+### 30-10 質: distinguish substance, hostage and the stopping word
+
+The book has 8,208 parsed occurrences across 991 series.
+The original comparison is unchanged. The frozen curation keys
+are 5,800 exact, 139 partial, 13 different, and 525 without
+parsed same-series readings. 質, 鑕 and 躓 match exactly.
+懫 retains the two frozen anger readings and adds both stopping
+readings. Four historical surfaces differ only in display and
+four expand. The placement and head-graph dispositions leave
+443 unadjudicated flags.
