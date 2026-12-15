@@ -2313,3 +2313,13 @@ Five formerly unmatched keys now have same-series readings.
 The restored 尹 at 32-25 has no key in the frozen comparison;
 the 覦 misassignments at 32-11 and 32-27 were adjudicated separately.
 80 flags across 69 series remain unadjudicated.
+
+### Chapter 33: eight bounded reviews, including two corrected graph keys
+
+The book has 9,260 parsed occurrences across 1,185 series.
+The original comparison is unchanged. Frozen curation has 6,054
+exact, 224 partial, 22 different, and 177 no-reading keys.
+Six formerly unmatched keys now have same-series readings.
+The 𢀷 key at 33-04 and the 憖 key at 33-14 remain literal
+misses, adjudicated as the wrong printed graphs: 巹 and 甄
+respectively. 72 flags across 61 series remain unadjudicated.

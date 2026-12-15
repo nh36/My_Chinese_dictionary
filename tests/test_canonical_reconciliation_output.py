@@ -102,6 +102,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(jin, r'\n璡\n[^\n]+\n\\textit\{tsin\}[^;\n]+;\n\\textit\{tsinH\}')
         self.assertRegex(jin, r'\n𥳟\n[^\n]+\n\\textit\{tsienX\} ‘a kind of bamboo’')
 
+    def test_chapter_33_preserves_corrected_printed_graphs_and_exact_cuts(self):
+        cup = self.entry('33-04').split(r'\par ', 1)[0]
+        self.assertIn(r'\huge{巹}', cup)
+        self.assertNotIn('𢀷', cup)
+        self.assertRegex(cup, r'\n𧯷\n[^\n]+\n\\textit\{kiɨnX\}')
+        zhen = self.entry('33-14').split(r'\par ', 1)[0]
+        self.assertIn(r'\huge{甄}', zhen)
+        self.assertNotIn('憖', zhen)
+        self.assertRegex(zhen, r'\n籈\n[^\n]+\n\\textit\{cin\}[^;\n]+;\n\\textit\{kyien\}')
+
     def test_ge_readings_and_boat_variant(self):
         body = self.entry('19-01')
         self.assertEqual(body.count('U+2299A.png'), 1)
