@@ -1142,6 +1142,11 @@
         "specified_unverified": 256,
         "unreviewed": 35
       },
+      "reviewed_commentary_clauses": {
+        "editorial_instruction_with_public_explanation": 2,
+        "inherited_fanqie_interpretation": 5,
+        "reviewed_unpaired_fanqie": 1
+      },
       "senses": {
         "lexical_text": 262
       },
@@ -1188,7 +1193,8 @@
         "unreviewed": 221
       },
       "reviewed_commentary_clauses": {
-        "inherited_fanqie_interpretation": 7,
+        "editorial_instruction_with_public_explanation": 2,
+        "inherited_fanqie_interpretation": 13,
         "reviewed_unpaired_fanqie": 1
       },
       "senses": {
@@ -1235,6 +1241,10 @@
       "reading_verification": {
         "specified_unverified": 381,
         "unreviewed": 160
+      },
+      "reviewed_commentary_clauses": {
+        "inherited_fanqie_interpretation": 5,
+        "reviewed_unpaired_fanqie": 1
       },
       "senses": {
         "lexical_text": 384
@@ -1924,10 +1934,10 @@
       "verified": 11
     },
     "reviewed_commentary_clauses": {
-      "editorial_instruction_with_public_explanation": 66,
-      "inherited_fanqie_interpretation": 306,
+      "editorial_instruction_with_public_explanation": 70,
+      "inherited_fanqie_interpretation": 322,
       "reviewed_fanqie": 6,
-      "reviewed_unpaired_fanqie": 79
+      "reviewed_unpaired_fanqie": 81
     },
     "senses": {
       "lexical_text": 11894
@@ -1944,22 +1954,22 @@
   "explicit_fanqie_review": {
     "counts": {
       "already_paired": 1,
-      "needs_interpretation": 114,
-      "reviewed_inherited_interpretation": 306,
+      "needs_interpretation": 96,
+      "reviewed_inherited_interpretation": 322,
       "reviewed_interpretation": 6,
-      "reviewed_unpaired": 79
+      "reviewed_unpaired": 81
     },
     "inherited_screening_counts": {
       "multiple_local_inherited_interpretations": 3,
-      "no_local_inherited_interpretation": 12,
-      "one_local_inherited_interpretation": 99
+      "no_local_inherited_interpretation": 11,
+      "one_local_inherited_interpretation": 82
     }
   },
   "frozen_tex_equivalence": {
     "baseline_ref": "scholarly-reconciliation-baseline",
     "reviewed_public_changes": {
-      "editorial_instruction_with_public_explanation": 66,
-      "inherited_fanqie_interpretation": 306,
+      "editorial_instruction_with_public_explanation": 70,
+      "inherited_fanqie_interpretation": 322,
       "reviewed_fanqie": 6
     },
     "sha256": "67896bde98ea6c44121fe94d4e68d46bbfc693ce433a1ef12088f7c29a513fc0",
@@ -2006,7 +2016,7 @@
       "reading": 14183,
       "translit": 9866
     },
-    "sha256": "790f1137a93d2e732f3e18c56a70a7c9587a724b3213b78d3f93066cec6b5de3"
+    "sha256": "92992e71596a4c6e1ed75ac6aa080289293c1efaf5a3ca6920d1922d8f0e5244"
   },
   "suffixless_fanqie_screen": {
     "basis_counts": {
