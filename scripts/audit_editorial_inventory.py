@@ -67,6 +67,37 @@ def gloss_evidence_queue(model: dict) -> dict:
             "items": queue}
 
 
+def missing_gloss_queue(model: dict) -> dict:
+    """Find comparison candidates without transferring glosses between displays."""
+    glossed_readings = {sense["reading"] for sense in model["senses"].values()}
+    occurrences = model["occurrences"]
+    exact, sibling = defaultdict(list), defaultdict(list)
+
+    def key(reading):
+        return tuple(occurrences[reading["occurrence"]]["graph_tokens"]), reading["transcription"]
+
+    for rid in sorted(glossed_readings):
+        reading = model["readings"][rid]
+        exact[key(reading)].append(rid)
+        sibling[reading["occurrence"]].append(rid)
+    items = []
+    for rid, reading in sorted(model["readings"].items()):
+        if reading["gloss_status"] != "missing":
+            continue
+        occurrence = occurrences[reading["occurrence"]]
+        series = occurrence["series"]
+        candidates = exact[key(reading)]
+        local = [other for other in candidates
+                 if occurrences[model["readings"][other]["occurrence"]]["series"] == series]
+        other_readings = [other for other in sibling[reading["occurrence"]] if other not in candidates]
+        reason = ("same_graph_and_reading_in_series" if local else
+                  "same_graph_and_reading_in_other_series" if candidates else
+                  "only_other_readings_glossed_on_occurrence" if other_readings else "no_gloss_comparison")
+        items.append({"reading": rid, "series": series, "reason": reason, "exact_candidates": candidates,
+                      "other_readings_on_occurrence": other_readings})
+    return {"readings": len(items), "reason_counts": Counter(row["reason"] for row in items), "items": items}
+
+
 def fanqie_review(model: dict) -> dict:
     """Find explicit cut strings; a local reading candidate is not a witness identification."""
     local = defaultdict(list)
@@ -215,6 +246,7 @@ def audit(model: dict) -> dict:
         "attestation_records_by_work": sources,
         "exception_counts": Counter(record["kind"] for record in model["exceptions"]),
         "gloss_evidence_review": gloss_evidence_queue(model),
+        "missing_gloss_review": missing_gloss_queue(model),
         "explicit_fanqie_review": fanqie_review(model),
         "legacy_surface_diagnostics": model.get("legacy_surface_diagnostics", []),
         "prior_reading_verifications": {
@@ -258,7 +290,8 @@ def main() -> None:
                 cuts, csv.DictReader(shengfu), csv.DictReader(mand2mc)
             )
     if args.summary_only:
-        for key in ("gloss_evidence_review", "explicit_fanqie_review", "prior_reading_verifications"):
+        for key in ("gloss_evidence_review", "missing_gloss_review",
+                    "explicit_fanqie_review", "prior_reading_verifications"):
             result[key].pop("items")
         result["legacy_surface_diagnostics"] = Counter(
             row["disposition"] for row in result["legacy_surface_diagnostics"]

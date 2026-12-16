@@ -242,6 +242,17 @@ owner is explicit in the model but unprinted in the frozen edition; the
 audit counts it separately. The legacy gloss-evidence queue is now empty;
 this is not a claim that the attached sources have been verified.
 
+The separate missing-gloss queue accounts for 2,289 reading displays without
+lexical gloss text. A frozen-TeX tail check found no additional single-quoted
+definition on those italic display lines or starting the next content line.
+The inventory flags 33 exact graphic-token-sequence and transcription
+matches with a printed gloss (one in the same series and 32 elsewhere).
+Another 598 have a gloss only on a different reading of the same occurrence;
+the remaining 1,658 have neither comparison. A repeated display is not a
+license to copy a gloss: several of the exact matches in 18-03 are inherited
+comparisons to other series. The detailed queue retains candidates as local
+IDs; the aggregate report publishes counts only.
+
 The comparison interface takes one independent witness row per line with
 `id`, `graph`, authorial `transcription`, `work`, and `locator`, optionally
 `edition`, `witness`, and `fanqie`. A match by graph and transcription is

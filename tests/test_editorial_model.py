@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from editorial_model import earliest_verified, mint_id, title_aliases, validate_inventory
 from editorial_store import load_inventory, write_store
+from audit_editorial_inventory import missing_gloss_queue
 
 
 class EditorialModelTests(unittest.TestCase):
@@ -110,6 +111,23 @@ class EditorialModelTests(unittest.TestCase):
                                 {"footnote": "wrapper"}]
         with self.assertRaisesRegex(ValueError, "Internal note used in layout"):
             validate_inventory(self.model, self.registry)
+
+    def test_missing_gloss_candidates_distinguish_repetition_from_polyphony(self):
+        head, child = self.model["occurrences"].values()
+        self.model["occurrences"].update(repeat={**child, "parent": "head"},
+                                         elsewhere={**child, "series": "01-02", "parent": None})
+        original = self.model["readings"]["reading"]
+        for ident, owner, form in (("local", "repeat", "ñiəX"), ("other", "elsewhere", "ñiəX"),
+                                  ("polyphonic", "child", "kuX"), ("unrelated", "head", "ñiəX")):
+            self.model["readings"][ident] = {**original, "occurrence": owner, "transcription": form,
+                                             "gloss_status": "missing"}
+        queue = {item["reading"]: item for item in missing_gloss_queue(self.model)["items"]}
+        self.assertEqual(queue["local"]["reason"], "same_graph_and_reading_in_series")
+        self.assertEqual(queue["other"]["reason"], "same_graph_and_reading_in_other_series")
+        self.assertEqual(queue["other"]["exact_candidates"], ["reading"])
+        self.assertEqual(queue["polyphonic"]["exact_candidates"], [])
+        self.assertEqual(queue["polyphonic"]["other_readings_on_occurrence"], ["reading"])
+        self.assertEqual(queue["unrelated"]["reason"], "no_gloss_comparison")
 
     def test_persisted_inventory_preserves_layout_and_rejects_duplicate_ids(self):
         self.model["layout"] = [{"graph": "head"}, {"literal": "\\item \u2028"}, {"graph": "child"},
