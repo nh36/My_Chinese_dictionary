@@ -10,7 +10,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
-from editorial_model import validate_inventory
+from editorial_model import FANQIE_CLAUSES, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import split_latex_comment
 from migrate_editorial_inventory import FANQIE, PROSE_MACRO, published_reading, replay
@@ -117,7 +117,7 @@ def fanqie_review(model: dict) -> dict:
             continue
         sid = note["target"]
         reviewed = {c["end"] - len(c["fanqie"]): c for c in note.get("clauses", ())
-                    if c["kind"] == "reviewed_fanqie"}
+                    if c["kind"] in FANQIE_CLAUSES}
         start = 0
         for line, text in enumerate(note["text"].splitlines(keepends=True), 1):
             code = split_latex_comment(text)[0]
@@ -129,7 +129,9 @@ def fanqie_review(model: dict) -> dict:
                 approved = reviewed.get(start + match.start())
                 candidates = sorted(local[sid, cut], key=lambda item: item["attestation"])
                 forms = {item["transcription"] for item in candidates}
-                disposition = ("reviewed_interpretation" if approved else "already_paired" if interpretation else
+                disposition = ("reviewed_inherited_interpretation"
+                               if approved and approved["kind"] == "inherited_fanqie_interpretation" else
+                               "reviewed_interpretation" if approved else "already_paired" if interpretation else
                                "conflicting_local_interpretations" if len(forms) > 1 else
                                "local_candidate_needs_context_check" if forms else
                                "needs_interpretation")

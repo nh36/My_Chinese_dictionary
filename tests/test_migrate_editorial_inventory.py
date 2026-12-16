@@ -277,6 +277,20 @@ class EditorialMigrationTests(unittest.TestCase):
         candidate["mc_resolution"]["status"] = "unreviewed"
         with self.assertRaisesRegex(ValueError, "needs exact local evidence"):
             migrate(document, manifest, ledger, records, registry, dispositions)
+        candidate["reading_glosses"] = [{
+            "status": "approved", "reading": "kuH", "english": "food vessel", "fanqie": "古暮切",
+            "source": {"work": "廣韻", "location": "古暮切"},
+        }]
+        clause = dispositions["commentary_clauses"]["01-01"][0]
+        clause.update(work="guangyun", graph="古")
+        inherited = migrate(document, manifest, ledger, records, registry, dispositions)
+        self.assertIn(r"occurs at \dictfanqie{kuH}{古暮切}", render_semantic(inherited, registry))
+        self.assertEqual(fanqie_review(inherited)["counts"], {"reviewed_inherited_interpretation": 1})
+        attestation, = inherited["attestations"].values()
+        self.assertEqual(attestation["verification"], "specified_unverified")
+        clause["work"] = "jiyun"
+        with self.assertRaisesRegex(ValueError, "needs matching inherited local evidence"):
+            migrate(document, manifest, ledger, records, registry, dispositions)
 
     def test_phonological_screen_retains_polyphony_and_does_not_normalize_cut_graphs(self):
         shengfu = [{"source_row_number": "1", "normalized_character": "古", "normalized_fanqie": "公戶",

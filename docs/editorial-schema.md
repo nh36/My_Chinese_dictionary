@@ -153,7 +153,7 @@ span in the archived passage, alongside its approved public explanation.
 The renderer substitutes only those reviewed spans; neighbouring claims
 remain untouched, and compatibility replay still reads the original passage.
 Clause IDs are anchored to the frozen note, not to the replacement wording.
-The first 35 wording decisions concern the opening chapter through 01-26;
+The first 55 wording decisions concern the opening chapter through 01-39;
 they are not a claim that the rest of the commentary has been reviewed.
 
 The audit also inventories 506 candidate cut strings explicitly ending in
@@ -163,8 +163,12 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-The 499 remaining strings require contextual review; cuts written without
-切 or 反 are outside this screening count.
+Another 11 in 古 and 去 (01-08) are paired after checking each mention
+against the graph, work, written cut and authorial form in the existing
+approved editorial records. They are counted as reviewed interpretations
+of inherited evidence, not as new witness verifications. The 488 remaining
+strings require contextual review; cuts written without 切 or 反 are outside
+this screening count.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source

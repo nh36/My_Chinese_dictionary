@@ -252,6 +252,8 @@ def commentary_clauses(note_id: str, passage: str, decisions: list[dict]) -> lis
             if not FANQIE.fullmatch(cut) or not original.endswith(cut) or not published_reading(decision["transcription"]):
                 raise ValueError(f"Invalid reviewed fanqie clause: {note_id}")
             clause.update(kind="reviewed_fanqie", fanqie=cut, transcription=decision["transcription"])
+            if "work" in decision:
+                clause.update(kind="inherited_fanqie_interpretation", work=decision["work"], graph=decision["graph"])
         else:
             clause.update(kind="editorial_instruction_with_public_explanation", public=decision["public"])
         clauses.append(clause)
@@ -822,15 +824,22 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
     for rid, evidence in by_reading.items():
         readings[rid]["earliest_attestation"] = earliest_verified(evidence)
     exact_cuts = defaultdict(list)
+    inherited_cuts = defaultdict(list)
     for aid, attestation in attestations.items():
+        reading = readings[attestation["reading"]]
+        occurrence = occurrences[reading["occurrence"]]
+        key = (occurrence["series"], attestation.get("transmitted_fanqie"), reading["transcription"])
         if (attestation["verification"], attestation["graph_relation"]) == ("verified", "exact"):
-            reading = readings[attestation["reading"]]
-            sid = occurrences[reading["occurrence"]]["series"]
-            exact_cuts[sid, attestation.get("transmitted_fanqie"), reading["transcription"]].append(aid)
+            exact_cuts[key].append(aid)
+        elif attestation["verification"] == "specified_unverified" and len(occurrence["graph_tokens"]) == 1:
+            inherited_cuts[(*key, attestation["work"], occurrence["graph_tokens"][0])].append(aid)
     for note in notes.values():
         for clause in note.get("clauses", ()):
             if clause["kind"] == "reviewed_fanqie":
                 clause["support"] = sorted(exact_cuts[note["target"], clause["fanqie"], clause["transcription"]])
+            elif clause["kind"] == "inherited_fanqie_interpretation":
+                key = (note["target"], clause["fanqie"], clause["transcription"], clause["work"], clause["graph"])
+                clause["support"] = sorted(inherited_cuts[key])
 
     validate_inventory(model, registry)
     if replay(model) != text:

@@ -11,7 +11,7 @@ import shutil
 import subprocess
 from tempfile import TemporaryDirectory
 
-from editorial_model import title_aliases, validate_inventory
+from editorial_model import FANQIE_CLAUSES, title_aliases, validate_inventory
 from editorial_store import load_inventory
 from migrate_editorial_inventory import PROSE_MACRO, comparison_text, footnote_text, prose_nodes, replay
 
@@ -82,7 +82,7 @@ def semantic_layout(model: dict, registry: dict):
                 text, fragments, cursor = note["text"], [], 0
                 for clause in note.get("clauses", ()):
                     fragments.append(text[cursor:clause["start"]])
-                    if clause["kind"] == "reviewed_fanqie":
+                    if clause["kind"] in FANQIE_CLAUSES:
                         cut = clause["fanqie"]
                         fragments.append(clause["original"].removesuffix(cut))
                         fragments.append(render_fanqie(clause["transcription"], cut))

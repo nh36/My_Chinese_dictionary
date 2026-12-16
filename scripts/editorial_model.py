@@ -12,6 +12,7 @@ VERSION = 1
 SERIES_ID = re.compile(r"[0-9]{2}-[0-9]{2}")
 SERIES_KINDS = {"table", "cross_reference", "inactive", "proposed"}
 GLOSS_STATUSES = {"present", "needs_revision", "known_not_incorporated", "missing", "not_applicable"}
+FANQIE_CLAUSES = {"reviewed_fanqie", "inherited_fanqie_interpretation"}
 READING_STATUSES = {"attested", "inherited", "comparative", "disputed", "unclassified"}
 VERIFICATIONS = {"verified", "specified_unverified", "unspecified", "unreviewed"}
 GRAPH_RELATIONS = {"exact", "variant", "comparative", "unresolved"}
@@ -169,15 +170,22 @@ def validate_inventory(model: dict, registry: dict) -> None:
             if (clause["id"] in identities or not previous_end <= start < end <= len(item["text"])
                     or item["text"][start:end] != clause["original"]):
                 raise ValueError(f"Stale or overlapping commentary clause: {nid}")
-            if clause["kind"] == "reviewed_fanqie":
+            if clause["kind"] in FANQIE_CLAUSES:
                 if not clause["support"] or not clause["original"].endswith(clause["fanqie"]):
-                    raise ValueError(f"Reviewed fanqie needs exact local evidence: {nid}")
+                    qualifier = "exact" if clause["kind"] == "reviewed_fanqie" else "matching inherited"
+                    raise ValueError(f"Reviewed fanqie needs {qualifier} local evidence: {nid}")
                 for aid in clause["support"]:
                     evidence = attestations.get(aid, {})
                     reading = readings.get(evidence.get("reading"), {})
                     occurrence = occurrences.get(reading.get("occurrence"), {})
-                    if (evidence.get("verification") != "verified" or evidence.get("graph_relation") != "exact"
-                            or evidence.get("transmitted_fanqie") != clause["fanqie"]
+                    if clause["kind"] == "reviewed_fanqie":
+                        valid_source = (evidence.get("verification") == "verified"
+                                        and evidence.get("graph_relation") == "exact")
+                    else:
+                        valid_source = (evidence.get("verification") == "specified_unverified"
+                                        and evidence.get("locator") and evidence.get("work") == clause["work"]
+                                        and occurrence.get("graph_tokens") == [clause["graph"]])
+                    if (not valid_source or evidence.get("transmitted_fanqie") != clause["fanqie"]
                             or reading.get("transcription") != clause["transcription"]
                             or occurrence.get("series") != target):
                         raise ValueError(f"Invalid support for reviewed fanqie: {nid}")
