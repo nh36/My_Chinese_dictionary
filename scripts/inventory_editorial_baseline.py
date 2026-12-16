@@ -28,7 +28,22 @@ ARTIFACTS = (
 TARGET = re.compile(r"^\\gsctarget\{(\d\d-\d\d)\}")
 ITALIC = re.compile(r"(?<!\\)\\textit\s*(?=\{)")
 DISPLAY_PREFIX = re.compile(r"^(?:\\item\b|\{*(?:\\large\b|\\Large\b))")
-GLOSS = re.compile(r"^\s*‘((?:[^’]|’(?=\w))*)’")
+GLOSS_OPEN = re.compile(r"^\s*‘")
+
+
+def gloss_argument(text: str) -> tuple[str | None, int]:
+    opening = GLOSS_OPEN.match(text)
+    if not opening:
+        return None, 0
+    depth = 1
+    for pos in range(opening.end(), len(text)):
+        if text[pos] == "‘":
+            depth += 1
+        elif text[pos] == "’" and not (pos + 1 < len(text) and re.match(r"\w", text[pos + 1])):
+            depth -= 1
+            if not depth:
+                return text[opening.end():pos], pos + 1
+    return None, 0
 
 
 def reading_candidates(text: str):
@@ -58,12 +73,11 @@ def reading_candidates(text: str):
                 yield {"series": series, "line": number, "raw": raw, "disposition": "unbalanced_italic"}
                 break
             italic = code[begin:end]
-            gloss = GLOSS.match(code[end:])
-            if gloss:
-                end += gloss.end()
+            gloss, length = gloss_argument(code[end:])
+            end += length
             yield {
                 "series": series, "line": number, "raw": raw,
-                "italic_argument": argument, "gloss": gloss[1] if gloss else None,
+                "italic_argument": argument, "gloss": gloss,
                 "italic_markup": italic, "display_markup": code[begin:end],
                 "position": "inline" if prefix else "leading",
             }

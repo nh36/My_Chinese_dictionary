@@ -16,7 +16,7 @@ class EditorialMigrationTests(unittest.TestCase):
         body = r"""\gsctarget{01-01}
 \paragraph{\textoversetlarge{01-01}{\huge{古}}}
 {\large{ka}},
-\textit{kuX} ‘of old’;
+\textit{kuX} ‘of old; formerly; ancient’;
 \begin{itemize}[noitemsep]
 \item {\Large{固}}
 故
@@ -34,7 +34,7 @@ class EditorialMigrationTests(unittest.TestCase):
             "id": "01-01",
             "curated_entry": {"proposed_additions": [
                 {"character": "古", "reading_glosses": [
-                    {"status": "approved", "reading": "kuX", "english": "of old", "source": source}]},
+                    {"status": "approved", "reading": "kuX", "english": "of old; formerly", "source": source}]},
                 {"character": "故", "reading_glosses": [
                     {"status": "approved", "reading": "kuH", "english": "cause", "source": source}]},
             ]},

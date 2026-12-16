@@ -35,3 +35,9 @@ class ReadingCandidateTests(unittest.TestCase):
         self.assertEqual(broken["disposition"], "unbalanced_italic")
         self.assertEqual(safe["italic_argument"], "kie")
         self.assertNotIn("graph_line", safe)
+
+    def test_nested_single_quotes_stay_inside_the_lexical_gloss(self):
+        tex = "\\gsctarget{18-09}\n\\textit{jiae} ‘a spelling of 蛇 ‘snake’’; \\textit{yae};"
+        first, second = reading_candidates(tex)
+        self.assertEqual(first["gloss"], "a spelling of 蛇 ‘snake’")
+        self.assertEqual(second["italic_argument"], "yae")

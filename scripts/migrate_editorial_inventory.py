@@ -601,7 +601,7 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             sources = gloss.get("sources") or ([gloss["source"]] if "source" in gloss else [])
             matches = reading_index[sid, graph, reading]
             exact = [rid for rid, printed in matches if printed and english and
-                     (printed == english or english in printed.split("; "))]
+                     f"; {english}; " in f"; {printed}; "]
             if source_block and (blocks := inherited_blocks.get(source_block)):
                 exact = [rid for rid in exact if occurrences[readings[rid]["occurrence"]]["block"] in blocks]
             if len(exact) != 1 or not sources:
