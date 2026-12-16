@@ -297,6 +297,13 @@ class EditorialMigrationTests(unittest.TestCase):
         clause["work"] = "jiyun"
         with self.assertRaisesRegex(ValueError, "needs matching inherited local evidence"):
             migrate(document, manifest, ledger, records, registry, dispositions)
+        clause["work"] = "guangyun"
+        candidate["reading_glosses"][0]["source"] = {"work": "廣韻", "url": "https://example.org/transcription"}
+        cited_only = migrate(document, manifest, ledger, records, registry, dispositions)
+        source, = cited_only["attestations"].values()
+        self.assertEqual(source["verification"], "unspecified")
+        self.assertIsNone(source["locator"])
+        self.assertEqual(fanqie_review(cited_only)["counts"], {"reviewed_inherited_interpretation": 1})
 
     def test_phonological_screen_retains_polyphony_and_does_not_normalize_cut_graphs(self):
         shengfu = [{"source_row_number": "1", "normalized_character": "古", "normalized_fanqie": "公戶",

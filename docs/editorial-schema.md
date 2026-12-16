@@ -163,13 +163,16 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 56 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 交 (16-06) and 爻
-(16-07) are paired after checking each mention against the graph, work,
-written cut and authorial form in the existing approved editorial records.
+Another 85 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
+交 (16-06) and 爻 (16-07) are paired after checking each mention against
+the graph, work, written cut and authorial form in the existing approved
+editorial records. Some records cite a work and transcription by URL
+without giving a witness-level locator; these still support the editorial
+interpretation without changing the source record's `unspecified` status.
 They are counted as reviewed interpretations of inherited evidence, not
-as new witness verifications. Of the 443 remaining strings, 292 have
+as new witness verifications. Of the 414 remaining strings, 345 have
 one matching inherited transcription in the same series,
-four have more than one, and 147 have none. This is a review order, not an
+four have more than one, and 65 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 For example, the two 麻-rhyme cuts discussed under 䶥 are not paired here

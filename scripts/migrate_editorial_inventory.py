@@ -12,7 +12,8 @@ import re
 from unicodedata import category
 
 from audit_retrospective_editions import extract_surface
-from editorial_model import VERSION, earliest_verified, mint_id, title_aliases, validate_inventory
+from editorial_model import (VERSION, earliest_verified, has_inherited_cut_source, mint_id,
+                             title_aliases, validate_inventory)
 from editorial_store import write_store
 from inventory_editorial_baseline import ROOT, reading_candidates
 from inventory_tex import extract_paragraph_metadata, parse_braced, split_latex_comment
@@ -832,7 +833,7 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         key = (occurrence["series"], attestation.get("transmitted_fanqie"), reading["transcription"])
         if (attestation["verification"], attestation["graph_relation"]) == ("verified", "exact"):
             exact_cuts[key].append(aid)
-        elif attestation["verification"] == "specified_unverified" and len(occurrence["graph_tokens"]) == 1:
+        elif has_inherited_cut_source(attestation) and len(occurrence["graph_tokens"]) == 1:
             inherited_cuts[(*key, attestation["work"], occurrence["graph_tokens"][0])].append(aid)
     for note in notes.values():
         for clause in note.get("clauses", ()):

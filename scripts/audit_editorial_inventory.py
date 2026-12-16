@@ -10,7 +10,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
-from editorial_model import FANQIE_CLAUSES, validate_inventory
+from editorial_model import FANQIE_CLAUSES, has_inherited_cut_source, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import split_latex_comment
 from migrate_editorial_inventory import FANQIE, PROSE_MACRO, published_reading, replay
@@ -113,8 +113,7 @@ def fanqie_review(model: dict) -> dict:
                      "transcription": reading["transcription"], "work": attestation["work"]}
         if attestation["verification"] == "verified" and attestation["graph_relation"] == "exact":
             local[sid, cut].append(candidate)
-        elif attestation["verification"] == "specified_unverified" and attestation.get("locator") \
-                and len(occurrence["graph_tokens"]) == 1:
+        elif has_inherited_cut_source(attestation) and len(occurrence["graph_tokens"]) == 1:
             inherited[sid, cut].append({**candidate, "graph": occurrence["graph_tokens"][0]})
     rows = []
     inherited_counts = Counter()

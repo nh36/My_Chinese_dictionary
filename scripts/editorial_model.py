@@ -69,6 +69,13 @@ def earliest_verified(attestations: list[dict]) -> dict:
     return {"status": "earliest_currently_verified", "attestation": first["id"]}
 
 
+def has_inherited_cut_source(attestation: dict) -> bool:
+    """A cited work can support interpretation without identifying a witness passage."""
+    return bool(attestation.get("verification") in {"specified_unverified", "unspecified"}
+                and attestation.get("work")
+                and (attestation.get("locator") or (attestation.get("source_ref") or {}).get("url")))
+
+
 def validate_inventory(model: dict, registry: dict) -> None:
     validate_registry(registry)
     if model["format_version"] != VERSION:
@@ -182,8 +189,7 @@ def validate_inventory(model: dict, registry: dict) -> None:
                         valid_source = (evidence.get("verification") == "verified"
                                         and evidence.get("graph_relation") == "exact")
                     else:
-                        valid_source = (evidence.get("verification") == "specified_unverified"
-                                        and evidence.get("locator") and evidence.get("work") == clause["work"]
+                        valid_source = (has_inherited_cut_source(evidence) and evidence["work"] == clause["work"]
                                         and occurrence.get("graph_tokens") == [clause["graph"]])
                     if (not valid_source or evidence.get("transmitted_fanqie") != clause["fanqie"]
                             or reading.get("transcription") != clause["transcription"]
