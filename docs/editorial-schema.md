@@ -174,7 +174,7 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 251, including the completed explicit-cut reviews below,
+Another 266, including the completed explicit-cut reviews below,
 are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
@@ -186,7 +186,7 @@ Ten older source rows name their work only in a citation heading; those
 now have a work ID, but remain unverified. If a locator names distinct
 cuts and no explicit cut was recorded for the gloss, the importer retains
 the whole locator without choosing its first cut.
-Of the 198 strings still awaiting review, 162 have
+Of the 182 strings still awaiting review, 146 have
 one matching inherited transcription in the same series,
 three have more than one, and 33 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
@@ -250,6 +250,10 @@ level-tone weapon reading.
 Ten of the 11 cuts in 16-09 are paired; 居效切 remains a distinct unpaired
 mention for the phonetic-left spelling. All ten in 30-13 are paired,
 including the separate checked cuts 薄孛切 and 蒲沒切.
+All eight cuts in 18-04 are paired; the lotus-stalk and eggplant readings
+of 茄 remain distinct. Seven of the eight in 24-32 are paired; Duan Yucai’s
+vehicle-word 力展切 for 連 is retained separately from the counted *Guǎngyùn*
+reading for the county name 蓮.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source
