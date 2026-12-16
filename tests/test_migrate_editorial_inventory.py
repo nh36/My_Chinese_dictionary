@@ -1,17 +1,56 @@
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from subprocess import CompletedProcess
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from audit_editorial_inventory import audit, fanqie_review, gloss_evidence_queue, screen_fanqie_sources
 from migrate_editorial_inventory import TAG, gloss_evidence_digest, migrate, replay
-from render_editorial_book import alphabetic_marker, render_semantic
+from render_editorial_book import alphabetic_marker, build_release_candidate, render_semantic
 
 
 class EditorialMigrationTests(unittest.TestCase):
+    def test_release_requires_all_active_pdf_destinations_and_never_copies_private_records(self):
+        model = {
+            "format_version": 1, "baseline_ref": TAG,
+            "layout": [{"literal": "\\begin{document}\n\\end{document}"}],
+            "series": {"01-01": {"kind": "table"}, "01-02": {"kind": "cross_reference"},
+                       "01-03": {"kind": "inactive"}},
+            "notes": {"private": {"text": "Not for release"}},
+        }
+
+        def fake_pdf(document, path):
+            path.write_bytes(b"PDF")
+
+        def command_result(stdout):
+            return CompletedProcess([], 0, stdout)
+
+        with tempfile.TemporaryDirectory() as tmp, \
+             patch("render_editorial_book.compile_review_pdf", side_effect=fake_pdf), \
+             patch("render_editorial_book.subprocess.run") as run:
+            path = Path(tmp) / "release"
+            registry = {"works": {}}
+            run.return_value = command_result('1  [ XYZ ] "gsc-01-01"\n1  [ XYZ ] "gsc-01-01"\n')
+            with self.assertRaisesRegex(ValueError, "missing=.*01-02.*repeated=1"):
+                build_release_candidate(model, registry, path)
+            self.assertFalse(path.exists())
+            run.side_effect = [
+                command_result('1  [ XYZ ] "gsc-01-01"\n2  [ XYZ ] "gsc-01-02"\n'),
+                command_result("XeTeX 1\n"),
+            ]
+            build_release_candidate(model, registry, path)
+            self.assertEqual({file.name for file in path.iterdir()}, {"book.pdf", "book.tex", "build-metadata.json"})
+            meta = json.loads((path / "build-metadata.json").read_text())
+            self.assertEqual(meta["active_series_destinations"], 2)
+            self.assertNotIn("Not for release", (path / "book.tex").read_text())
+            with self.assertRaises(FileExistsError):
+                build_release_candidate(model, registry, path)
+
     def test_round_trip_distinguishes_repeated_graphs_and_queues_ambiguous_evidence(self):
         body = r"""\gsctarget{01-01}
 \paragraph{\textoversetlarge{01-01}{\huge{古}}}

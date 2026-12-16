@@ -226,6 +226,11 @@ def validate_layout(model: dict, registry: dict) -> None:
             mark(role, (owner, key))
         elif role in expected:
             mark(role, key)
+        if role in {"series_note", "footnote"}:
+            note = model["notes"][key]
+            body = model["notes"].get(note.get("body_note"), note)
+            if "internal" in {note["disposition"], body["disposition"]}:
+                raise ValueError(f"Internal note used in layout: {key}")
         if role == "footnote" and (type(model["notes"][key].get("number")) is not int
                                    or model["notes"][key]["number"] < 1):
             raise ValueError(f"Invalid layout footnote number: {key}")

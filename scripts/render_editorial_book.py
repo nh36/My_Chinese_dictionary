@@ -1,8 +1,9 @@
-"""Render the structured editorial review edition without replacing the canonical build."""
+"""Render the structured editorial edition and package verified release candidates."""
 
 from __future__ import annotations
 
 import argparse
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
@@ -162,18 +163,78 @@ def compile_review_pdf(document: str, output: Path, repository: Path = ROOT) -> 
         shutil.copyfile(work / "book.pdf", output)
 
 
+def check_pdf_series_destinations(pdf: Path, series: dict) -> int:
+    expected = sorted(sid for sid, item in series.items() if item["kind"] in {"table", "cross_reference"})
+    destinations = subprocess.run(["pdfinfo", "-dests", str(pdf)], check=True,
+                                  text=True, capture_output=True).stdout
+    printed = sorted(re.findall(r'"gsc-(\d\d-\d\d)"\s*$', destinations, re.MULTILINE))
+    if printed != expected:
+        missing, extra = set(expected) - set(printed), set(printed) - set(expected)
+        duplicates = len(printed) - len(set(printed))
+        raise ValueError(f"PDF series destinations differ: missing={sorted(missing)}, "
+                         f"unexpected={sorted(extra)}, repeated={duplicates}")
+    return len(printed)
+
+
+def build_release_candidate(model: dict, registry: dict, directory: Path) -> None:
+    """Write public build products, never the input inventory or private provenance."""
+    directory = directory.resolve()
+    if directory.exists():
+        raise FileExistsError(directory)
+    document = render_semantic(model, registry)
+    with TemporaryDirectory(prefix=".editorial-release-", dir=directory.parent) as tmp:
+        stage = Path(tmp) / "release"
+        stage.mkdir()
+        tex, pdf = stage / "book.tex", stage / "book.pdf"
+        tex.write_text(document, encoding="utf-8")
+        compile_review_pdf(document, pdf)
+        destination_count = check_pdf_series_destinations(pdf, model["series"])
+        glyphs = ROOT / "hard-character-images"
+        glyph_inputs = [(file.relative_to(glyphs).as_posix(), sha256(file.read_bytes()).hexdigest())
+                        for file in sorted(glyphs.glob("*.png"))]
+
+        def digest(value) -> str:
+            return sha256(json.dumps(value, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+
+        # The separate migration summary is not part of the persisted store.
+        inventory = {key: value for key, value in model.items() if key != "summary"}
+        metadata = {
+            "baseline_ref": model["baseline_ref"],
+            "inventory_format_version": model["format_version"],
+            "active_series_destinations": destination_count,
+            "inventory_sha256": digest(inventory),
+            "registry_sha256": digest(registry),
+            "bibliography_sha256": sha256((ROOT / "asia.bib").read_bytes()).hexdigest(),
+            "glyph_set_sha256": digest(glyph_inputs),
+            "artifacts": {file.name: sha256(file.read_bytes()).hexdigest() for file in (tex, pdf)},
+            "tex_engine": subprocess.run(["xelatex", "--version"], check=True, text=True,
+                                         capture_output=True).stdout.splitlines()[0],
+        }
+        (stage / "build-metadata.json").write_text(json.dumps(metadata, indent=2, sort_keys=True) + "\n",
+                                                   encoding="utf-8")
+        stage.rename(directory)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--inventory", type=Path, required=True)
-    parser.add_argument("--output", type=Path, required=True)
+    destination = parser.add_mutually_exclusive_group(required=True)
+    destination.add_argument("--output", type=Path)
+    destination.add_argument("--release-dir", type=Path,
+                             help="new directory for clean semantic TeX, PDF, and build metadata")
     parser.add_argument("--pdf-output", type=Path, help="compile in an isolated directory and copy the review PDF here")
     parser.add_argument("--compatibility", action="store_true", help="replay the original typography")
     args = parser.parse_args()
+    if args.release_dir and (args.pdf_output or args.compatibility):
+        parser.error("--release-dir always produces a clean semantic PDF; do not combine it with review flags")
     if args.pdf_output and args.pdf_output.resolve() == args.output.resolve():
         parser.error("--pdf-output and --output must be different files")
     model = load_inventory(args.inventory)
     registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_bytes())
     validate_inventory(model, registry)
+    if args.release_dir:
+        build_release_candidate(model, registry, args.release_dir)
+        return
     document = replay(model) if args.compatibility else render_semantic(model, registry)
     args.output.write_text(document, encoding="utf-8")
     if args.pdf_output:

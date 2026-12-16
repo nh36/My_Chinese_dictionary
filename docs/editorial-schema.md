@@ -118,6 +118,16 @@ body stored only in the linked series note. All 1,298 commentary passages
 have stable IDs and exact block provenance. Title, fanqie and cross-reference
 rendering inside those passages now reads the note text rather than a second
 layout copy; the summary's presentation counts cover top-level nodes only.
+
+To package a release candidate from a private store, use
+`python3 scripts/render_editorial_book.py --inventory "$store" --release-dir "$scratch/candidate"`.
+The destination must be new. The build writes `book.tex`, `book.pdf` and
+`build-metadata.json` only after a clean compile and a Poppler check that
+every active series, including cross-references, has exactly one PDF
+destination. The metadata records input and artifact digests without
+copying the inventory or internal records. PDF timestamps and TeX/font
+versions can change the PDF digest without changing the scholarly edition.
+
 Linkage is not claim classification. The review renderer normalizes
 recognized bare romanised titles inside these structured commentary
 passages only, preserving quotations, LaTeX arguments and URLs. Ambiguous

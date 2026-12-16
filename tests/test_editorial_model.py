@@ -99,6 +99,18 @@ class EditorialModelTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Unexpected layout graph"):
             validate_inventory(self.model, self.registry)
 
+    def test_layout_rejects_a_public_wrapper_for_an_internal_note(self):
+        body = {"scope": "series", "target": "01-01", "kind": "published_series_note",
+                "disposition": "internal", "text": "Private text"}
+        self.model["notes"] = {
+            "body": body, "wrapper": {"scope": "series", "target": "01-01", "kind": "printed_series_footnote",
+                                      "disposition": "public", "number": 1, "body_note": "body"},
+        }
+        self.model["layout"] = [{"graph": "head"}, {"graph": "child"}, {"reading": "reading", "sense": "sense"},
+                                {"footnote": "wrapper"}]
+        with self.assertRaisesRegex(ValueError, "Internal note used in layout"):
+            validate_inventory(self.model, self.registry)
+
     def test_persisted_inventory_preserves_layout_and_rejects_duplicate_ids(self):
         self.model["layout"] = [{"graph": "head"}, {"literal": "\\item \u2028"}, {"graph": "child"},
                                 {"reading": "reading", "sense": "sense"}]
