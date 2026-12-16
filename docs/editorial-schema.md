@@ -163,17 +163,21 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 46 in 古, 去 (01-08), 予 (01-43) and 虘/且 (01-57) are paired after checking each mention
-against the graph, work, written cut and authorial form in the existing
-approved editorial records. They are counted as reviewed interpretations
-of inherited evidence, not as new witness verifications. Of the 453 remaining
-strings, 302 have one matching inherited transcription in the same series,
+Another 56 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 交 (16-06) and 爻
+(16-07) are paired after checking each mention against the graph, work,
+written cut and authorial form in the existing approved editorial records.
+They are counted as reviewed interpretations of inherited evidence, not
+as new witness verifications. Of the 443 remaining strings, 292 have
+one matching inherited transcription in the same series,
 four have more than one, and 147 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 For example, the two 麻-rhyme cuts discussed under 䶥 are not paired here
 merely because other graphs in 01-57 have those cuts. The separate 魚-rhyme
 cut 側魚切 has a matching 䶥 record and is paired.
+The quoted comparisons among the witnesses for 倄 remain unpaired, and
+the *Kangxi zidian* record for 𡥈 at 古孝切 does not serve in place of
+the *Guǎngyùn* record named in 16-07.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source
