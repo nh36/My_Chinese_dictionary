@@ -12,11 +12,16 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from audit_editorial_inventory import (
     audit, fanqie_review, gloss_evidence_queue, screen_fanqie_sources, suffixless_fanqie_screen,
 )
-from migrate_editorial_inventory import TAG, gloss_evidence_digest, migrate, replay
+from migrate_editorial_inventory import TAG, gloss_evidence_digest, migrate, replay, unique_disposition_keys
 from render_editorial_book import alphabetic_marker, build_release_candidate, render_semantic, verify_semantic_surfaces
 
 
 class EditorialMigrationTests(unittest.TestCase):
+    def test_duplicate_series_key_cannot_overwrite_reviewed_clauses(self):
+        source = '{"commentary_clauses":{"01-01":[{"original":"古暮切"}],"01-01":[]}}'
+        with self.assertRaisesRegex(ValueError, "Duplicate key.*01-01"):
+            json.loads(source, object_pairs_hook=unique_disposition_keys)
+
     def test_release_requires_all_active_pdf_destinations_and_never_copies_private_records(self):
         model = {
             "format_version": 1, "baseline_ref": TAG,

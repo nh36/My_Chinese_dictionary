@@ -883,6 +883,15 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
     return model
 
 
+def unique_disposition_keys(pairs: list[tuple[str, object]]) -> dict:
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"Duplicate key in baseline reading dispositions: {key!r}")
+        result[key] = value
+    return result
+
+
 def main() -> None:
     import csv
 
@@ -896,7 +905,8 @@ def main() -> None:
     args = parser.parse_args()
     baseline = json.loads((ROOT / "data/editorial/consolidation_baseline.json").read_bytes())
     registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_bytes())
-    dispositions = json.loads((ROOT / "data/editorial/baseline_reading_dispositions.json").read_bytes())
+    dispositions = json.loads((ROOT / "data/editorial/baseline_reading_dispositions.json").read_bytes(),
+                              object_pairs_hook=unique_disposition_keys)
     data = {}
     for path in ("build/book.tex", "build/book.manifest.json", "data/editorial/series_scholarly_review.csv"):
         data[path] = (args.baseline_root / path).read_bytes()
