@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from audit_editorial_inventory import (
-    audit, fanqie_review, gloss_evidence_queue, screen_fanqie_sources, suffixless_fanqie_screen,
+    audit, commentary_wording_screen, fanqie_review, gloss_evidence_queue, screen_fanqie_sources, suffixless_fanqie_screen,
 )
 from migrate_editorial_inventory import TAG, commentary_clauses, gloss_evidence_digest, migrate, replay, unique_disposition_keys
 from render_editorial_book import alphabetic_marker, build_release_candidate, render_semantic, verify_semantic_surfaces
@@ -417,6 +417,16 @@ class EditorialMigrationTests(unittest.TestCase):
         ])
         item, = suffixless_fanqie_screen({"notes": {"n": note}, "attestations": {}})["items"]
         self.assertEqual((item["spelling"], item["disposition"]), ("去聲", "reviewed_not_fanqie"))
+
+    def test_wording_queue_excludes_reviewed_clauses_and_comment_text(self):
+        text = "Keep the received reading. Do not equate the graphs. % Retain this private remark.\n\\par Preserve both cuts."
+        public = {"target": "01-01", "kind": "published_series_commentary", "text": text,
+                  "clauses": commentary_clauses("n", text, [
+                      {"original": "Keep the received reading.", "public": "This is the received reading."},
+                  ])}
+        result = commentary_wording_screen({"notes": {"n": public}})
+        self.assertEqual([(r["cue"], r["line_in_note"], r["column"]) for r in result["items"]],
+                         [("Do not", 1, 28), ("Preserve", 2, 6)])
 
     def test_phonological_screen_retains_polyphony_and_does_not_normalize_cut_graphs(self):
         shengfu = [{"source_row_number": "1", "normalized_character": "古", "normalized_fanqie": "公戶",

@@ -28,6 +28,10 @@ CUT_LABEL_AFTER = re.compile(r"\s+(?:cut|fanqie)\b", re.IGNORECASE)
 CUT_CITATION_CUE = re.compile(
     r"\b(?:at|under)\s+(?:(?:level|rising|departing|checked)\s+)?$", re.IGNORECASE
 )
+WORDING_CUE = re.compile(
+    r"(?:^|(?<=[.!?;])\s+|(?<=\\par)\s*)"
+    r"(?P<cue>Keep|Retain|Preserve|Do not|Leave|Record|Use|Treat|Put|Place|Move)\b"
+)
 
 
 def gloss_evidence_queue(model: dict) -> dict:
@@ -236,6 +240,28 @@ def suffixless_fanqie_screen(model: dict) -> dict:
             "items": rows}
 
 
+def commentary_wording_screen(model: dict) -> dict:
+    """Locate likely internal-style instructions without classifying the propositions."""
+    rows = []
+    for nid, note in model["notes"].items():
+        if note["kind"] not in {"published_series_note", "published_series_commentary"}:
+            continue
+        replacements = [(clause["start"], clause["end"]) for clause in note.get("clauses", ())
+                        if clause["kind"] == "editorial_instruction_with_public_explanation"]
+        start = 0
+        for line, text in enumerate(note["text"].splitlines(keepends=True), 1):
+            code = split_latex_comment(text)[0]
+            for match in WORDING_CUE.finditer(code):
+                position = start + match.start("cue")
+                if not any(left <= position < right for left, right in replacements):
+                    rows.append({"note": nid, "series": note["target"], "line_in_note": line,
+                                 "column": match.start("cue") + 1, "cue": match["cue"]})
+            start += len(text)
+    rows.sort(key=lambda row: (row["series"], row["note"], row["line_in_note"], row["column"]))
+    return {"candidate_mentions": len(rows), "candidate_series": len({row["series"] for row in rows}),
+            "cue_counts": Counter(row["cue"] for row in rows), "items": rows}
+
+
 def screen_fanqie_sources(cuts: set[str], shengfu: Iterable[dict], mand2mc: Iterable[dict]) -> dict:
     """Retain exact graph joins across tables as candidates, never witness verification."""
     pairs = {cut.removesuffix("切").removesuffix("反") for cut in cuts}
@@ -342,6 +368,7 @@ def audit(model: dict) -> dict:
         "missing_gloss_review": missing_gloss_queue(model),
         "explicit_fanqie_review": fanqie_review(model),
         "suffixless_fanqie_screen": suffixless_fanqie_screen(model),
+        "commentary_wording_screen": commentary_wording_screen(model),
         "legacy_surface_diagnostics": model.get("legacy_surface_diagnostics", []),
         "prior_reading_verifications": {
             "counts": Counter(row["disposition"] for row in model.get("prior_reading_verifications", ())),
@@ -406,7 +433,8 @@ def main() -> None:
             )
     if args.summary_only:
         for key in ("gloss_evidence_review", "missing_gloss_review",
-                    "explicit_fanqie_review", "suffixless_fanqie_screen", "prior_reading_verifications"):
+                    "explicit_fanqie_review", "suffixless_fanqie_screen", "commentary_wording_screen",
+                    "prior_reading_verifications"):
             result[key].pop("items")
         result["legacy_surface_diagnostics"] = Counter(
             row["disposition"] for row in result["legacy_surface_diagnostics"]

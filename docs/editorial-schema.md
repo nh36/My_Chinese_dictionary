@@ -200,7 +200,11 @@ The first 55 wording decisions concern the opening chapter through 01-39.
 Additional decisions elsewhere address the graphic evidence for 施, 拖 and
 the 㪍 subgroup, distinguish the received spellings 卪/卽 and 卼/𠨜, and
 explain the readings of 搚 and 熠.
-The rest of the commentary has not been fully reviewed.
+The rest of the commentary has not been fully reviewed. A wording
+screen currently finds 675 unreviewed imperative cues in 575 series.
+It skips TeX comments and already replaced clauses. A cue is a review
+lead, not an instruction to rewrite: an imperative can express a real
+scholarly distinction, and uncued prose still needs contextual review.
 
 The audit also inventories 506 candidate cut strings explicitly ending in
 切 or 反 in the original series apparatus. One was already paired with an
