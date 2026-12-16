@@ -135,8 +135,8 @@ Linkage is not claim classification. The review renderer normalizes
 recognized bare romanised titles inside these structured commentary
 passages only, preserving quotations, LaTeX arguments and URLs. Ambiguous
 names that also denote authors remain unchanged. Unclassified comments and
-unusual legacy typography remain in the replay data; most fanqie citations
-still require explicit interpretation. The normal canonical build does not yet
+unusual legacy typography remain in the replay data; the remaining fanqie
+review and the separate suffixless screen are described below. The normal canonical build does not yet
 consume this inventory.
 
 The first structured review proof converged in 405 pages and preserved all
@@ -162,9 +162,9 @@ The renderer substitutes only those reviewed spans; neighbouring claims
 remain untouched, and compatibility replay still reads the original passage.
 Clause IDs are anchored to the frozen note, not to the replacement wording.
 The first 55 wording decisions concern the opening chapter through 01-39.
-Additional decisions in 18-09, 30-13 and 37-12 explain the limits of the
-graphic evidence for 施 and 拖, the argument for the 㪍 subgroup, and
-the readings of the firefly spelling 熠.
+Additional decisions elsewhere address the graphic evidence for 施, 拖 and
+the 㪍 subgroup, distinguish the received spellings 卪/卽 and 卼/𠨜, and
+explain the readings of 搚 and 熠.
 The rest of the commentary has not been fully reviewed.
 
 The audit also inventories 506 candidate cut strings explicitly ending in
@@ -174,7 +174,7 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 266, including the completed explicit-cut reviews below,
+Another 285, including the completed explicit-cut reviews below,
 are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
@@ -186,7 +186,7 @@ Ten older source rows name their work only in a citation heading; those
 now have a work ID, but remain unverified. If a locator names distinct
 cuts and no explicit cut was recorded for the gloss, the importer retains
 the whole locator without choosing its first cut.
-Of the 182 strings still awaiting review, 146 have
+Of the 161 strings still awaiting review, 125 have
 one matching inherited transcription in the same series,
 three have more than one, and 33 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
@@ -254,6 +254,9 @@ All eight cuts in 18-04 are paired; the lotus-stalk and eggplant readings
 of 茄 remain distinct. Seven of the eight in 24-32 are paired; Duan Yucai’s
 vehicle-word 力展切 for 連 is retained separately from the counted *Guǎngyùn*
 reading for the county name 蓮.
+Five of the seven cuts in 29-30 are paired; the references to 即/卽
+are not inferred from other graphs at the same cuts. All seven cuts in
+31-10 and all seven in 35-04 are paired without merging 卼/𠨜 or 拹/搚.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source
