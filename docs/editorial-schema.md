@@ -164,16 +164,17 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 181 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
-交 (16-06), 爻 (16-07), 它/也 (18-09), 沙 (18-15) and 盍 (35-21) are paired after checking each mention against
+Another 198 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
+交 (16-06), 爻 (16-07), 它/也 (18-09), 沙 (18-15), 允/夋 (34-23)
+and 盍 (35-21) are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
 without giving a witness-level locator; these still support the editorial
 interpretation without changing the source record's `unspecified` status.
 They are counted as reviewed interpretations of inherited evidence, not
-as new witness verifications. Of the 290 strings still awaiting review, 234 have
+as new witness verifications. Of the 266 strings still awaiting review, 215 have
 one matching inherited transcription in the same series,
-four have more than one, and 52 have none. This is a review order, not an
+four have more than one, and 47 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 For example, the two 麻-rhyme cuts discussed under 䶥 are not paired here
@@ -184,6 +185,9 @@ retained with recorded exceptions. The *Guǎngyùn* 于罪切 for 倄 is paired
 without extending its verification to the other cuts in the comparison.
 The *Kāngxī zìdiǎn* record for 𡥈 at 古孝切 does not serve in place of the
 *Guǎngyùn* record named in the commentary.
+All 18 explicit cuts in 16-06 were checked; 15 are paired and three are
+retained with recorded exceptions. The distinct 烏叫切 for 窔 is not
+silently paired from the *Jíyùn* 一叫切 for 㝔.
 
 All 74 explicit cuts in 12-08 were checked in context; 65 are paired. The
 nine retained without a pairing have anchored `reviewed_unpaired_fanqie`
@@ -211,6 +215,9 @@ retained with recorded exceptions. The distinct cuts 千可切 and 作可切
 remain paired with the open and rounded readings of 硰 respectively.
 All 19 explicit cuts in 18-09 are paired, including the three for image-backed
 𨠑, without conflating the readings of the snake spellings with those of 他 or 地.
+All 13 explicit cuts in 34-23 were checked; nine are paired and four are
+retained with recorded exceptions. The transmitted 蘇瓦切 cross-reference
+in the 葰 discussion is not silently replaced by the head cut 沙瓦切.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source
