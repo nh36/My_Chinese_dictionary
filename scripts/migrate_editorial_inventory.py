@@ -13,6 +13,7 @@ from unicodedata import category
 
 from audit_retrospective_editions import extract_surface
 from editorial_model import VERSION, earliest_verified, mint_id, title_aliases, validate_inventory
+from editorial_store import write_store
 from inventory_editorial_baseline import ROOT, reading_candidates
 from inventory_tex import extract_paragraph_metadata, parse_braced, split_latex_comment
 
@@ -868,7 +869,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--baseline-root", type=Path, default=ROOT)
     parser.add_argument("--effective-records", required=True, type=Path)
-    parser.add_argument("--output", required=True, type=Path)
+    destination = parser.add_mutually_exclusive_group(required=True)
+    destination.add_argument("--output", type=Path, help="write a single JSON inventory")
+    destination.add_argument("--store", type=Path, help="initialize a new private JSONL record store")
     parser.add_argument("--summary", type=Path)
     args = parser.parse_args()
     baseline = json.loads((ROOT / "data/editorial/consolidation_baseline.json").read_bytes())
@@ -885,7 +888,10 @@ def main() -> None:
     rows = csv.DictReader(data["data/editorial/series_scholarly_review.csv"].decode("utf-8").splitlines())
     model = migrate(data["build/book.tex"].decode("utf-8"), json.loads(data["build/book.manifest.json"]),
                     {row["series_id"]: row for row in rows}, json.loads(effective), registry, dispositions)
-    args.output.write_text(json.dumps(model, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    if args.store:
+        write_store(model, args.store, registry)
+    else:
+        args.output.write_text(json.dumps(model, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     if args.summary:
         args.summary.write_text(json.dumps(model["summary"], indent=2, sort_keys=True) + "\n", encoding="utf-8")
 

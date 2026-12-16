@@ -186,6 +186,10 @@ The source rows and the original transmitted cut strings remain separate.
 
 ## Persisted editorial working copy
 
+To initialize a working copy directly from the verified frozen inputs,
+use `--store "$scratch/editorial-store"` instead of `--output` in the
+migration command above. If you already have the JSON export, use:
+
 ```sh
 python3 scripts/editorial_store.py \
   --inventory "$scratch/editorial-inventory.json" \
