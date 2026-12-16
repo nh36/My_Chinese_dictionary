@@ -342,6 +342,16 @@ class EditorialMigrationTests(unittest.TestCase):
                          [("guangyun", None, "古暮切", "specified_unverified"),
                           ("jiyun", None, None, "specified_unverified"),
                           (None, None, "古暮切", "unspecified")])
+        aid = next(aid for aid, row in model["attestations"].items() if row["work"] == "jiyun")
+        binding = {"fanqie": "古暮切", "reason": "The cited gloss is under the second cut."}
+        dispositions = {"baseline_ref": TAG, "inherited_cut_bindings": {aid: binding}}
+        reviewed = migrate(body, manifest, ledger, records, registry, dispositions)["attestations"][aid]
+        self.assertEqual((reviewed["transmitted_fanqie"], reviewed["verification"]),
+                         ("古暮切", "specified_unverified"))
+        self.assertEqual(reviewed["locator"], citations[1])
+        binding["fanqie"] = "九魚切"
+        with self.assertRaisesRegex(ValueError, "unsupported inherited cut binding"):
+            migrate(body, manifest, ledger, records, registry, dispositions)
 
     def test_suffixless_cut_screen_separates_labels_local_matches_and_explicit_cuts(self):
         model = {

@@ -836,6 +836,14 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             by_reading[attestation["reading"]].append({**attestation, "id": key})
     for rid, evidence in by_reading.items():
         readings[rid]["earliest_attestation"] = earliest_verified(evidence)
+    for aid, decision in (dispositions or {}).get("inherited_cut_bindings", {}).items():
+        evidence = attestations.get(aid, {})
+        cuts = set(FANQIE.findall(evidence.get("locator") or ""))
+        if (not has_inherited_cut_source(evidence) or evidence.get("transmitted_fanqie") is not None
+                or len(cuts) < 2 or decision["fanqie"] not in cuts or not decision["reason"].strip()):
+            raise ValueError(f"Stale or unsupported inherited cut binding: {aid}")
+        evidence["transmitted_fanqie"] = decision["fanqie"]
+        evidence["provenance"]["reviewed_inherited_cut_binding"] = decision["reason"]
     exact_cuts = defaultdict(list)
     inherited_cuts = defaultdict(list)
     for aid, attestation in attestations.items():

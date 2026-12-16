@@ -174,7 +174,7 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 285, including the completed explicit-cut reviews below,
+Another 287, including the completed explicit-cut reviews below,
 are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
@@ -185,10 +185,12 @@ new witness verifications.
 Ten older source rows name their work only in a citation heading; those
 now have a work ID, but remain unverified. If a locator names distinct
 cuts and no explicit cut was recorded for the gloss, the importer retains
-the whole locator without choosing its first cut.
-Of the 161 strings still awaiting review, 125 have
+the whole locator without choosing its first cut. A reviewed binding may
+select a cut that actually occurs in such a locator, with an explicit
+reason tied to that attachment; it does not change witness verification.
+Of the 150 strings still awaiting review, 121 have
 one matching inherited transcription in the same series,
-three have more than one, and 33 have none. This is a review order, not an
+three have more than one, and 26 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 The separate suffixless screen lists 1,167 two-graph mentions: 75 have an
@@ -257,6 +259,10 @@ reading for the county name 蓮.
 Five of the seven cuts in 29-30 are paired; the references to 即/卽
 are not inferred from other graphs at the same cuts. All seven cuts in
 31-10 and all seven in 35-04 are paired without merging 卼/𠨜 or 拹/搚.
+Two of the 11 cuts in 29-05 are paired. The contextual review identifies
+居悸切 for both the river 㳵 and the jade 㻑 within the inherited *Jíyùn*
+citation, without using that grouped locator to assign a cut to every
+graph it accompanied.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source
