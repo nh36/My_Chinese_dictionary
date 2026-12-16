@@ -177,6 +177,12 @@ one matching inherited transcription in the same series,
 four have more than one, and 47 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
+The separate suffixless screen lists 1,167 two-graph mentions: 75 have an
+explicit “cut” or “fanqie” label nearby, and 1,092 match a recorded cut spelling
+elsewhere in the same series. These are candidates, not 1,167 established
+citations: the second group in particular can include ordinary compounds or
+graph names. The detailed screen stays local; the public audit reports only
+aggregate counts.
 For example, the two 麻-rhyme cuts discussed under 䶥 are not paired here
 merely because other graphs in 01-57 have those cuts. The separate 魚-rhyme
 cut 側魚切 has a matching 䶥 record and is paired.

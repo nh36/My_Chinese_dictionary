@@ -9,7 +9,9 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from audit_editorial_inventory import audit, fanqie_review, gloss_evidence_queue, screen_fanqie_sources
+from audit_editorial_inventory import (
+    audit, fanqie_review, gloss_evidence_queue, screen_fanqie_sources, suffixless_fanqie_screen,
+)
 from migrate_editorial_inventory import TAG, gloss_evidence_digest, migrate, replay
 from render_editorial_book import alphabetic_marker, build_release_candidate, render_semantic
 
@@ -317,6 +319,23 @@ class EditorialMigrationTests(unittest.TestCase):
         clause["transcription"] = "kuH"
         with self.assertRaisesRegex(ValueError, "Conflicting fanqie dispositions"):
             migrate(document, manifest, ledger, records, registry, dispositions)
+
+    def test_suffixless_cut_screen_separates_labels_local_matches_and_explicit_cuts(self):
+        model = {
+            "attestations": {"a1": {"reading": "r1", "transmitted_fanqie": "沙瓦切"}},
+            "readings": {"r1": {"occurrence": "g1"}},
+            "occurrences": {"g1": {"series": "34-23"}},
+            "notes": {
+                "n1": {"target": "34-23", "kind": "published_series_commentary",
+                       "text": "The county name has 沙瓦 and the cut 蘇果. Compare 沙瓦切 and 上黨."
+                               "\nThe cut 𡕢感 is cited. % Not the cut 祖峻"},
+                "n2": {"target": "01-01", "kind": "published_series_note", "text": "It also mentions 沙瓦."},
+            },
+        }
+        screen = suffixless_fanqie_screen(model)
+        self.assertEqual([(r["spelling"], r["basis"], r["local_candidates"]) for r in screen["items"]],
+                         [("沙瓦", "same_series_cut_spelling", ["a1"]),
+                          ("蘇果", "labelled_context", []), ("𡕢感", "labelled_context", [])])
 
     def test_phonological_screen_retains_polyphony_and_does_not_normalize_cut_graphs(self):
         shengfu = [{"source_row_number": "1", "normalized_character": "古", "normalized_fanqie": "公戶",

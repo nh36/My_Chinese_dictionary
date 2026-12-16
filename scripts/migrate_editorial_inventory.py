@@ -24,7 +24,8 @@ XREF = re.compile(r"\\gsclink\{(\d\d-\d\d)\}")
 SEMANTIC = re.compile(r"\\textsuperscript\{([^{}]*)\}")
 READING_PREFIX = re.compile(r"\\textit\s*\{")
 GRAPH_TAIL = re.compile(r"\s+(?:\{*\\large\b|\\textit\b)|\s+=\s+|\s*\\footnote\b")
-FANQIE_SURFACE = r"[\u3400-\u9fff\uf900-\ufaff\U00020000-\U000323af]{2}[切反]"
+FANQIE_GRAPH = r"[\u3400-\u9fff\uf900-\ufaff\U00020000-\U000323af]"
+FANQIE_SURFACE = rf"{FANQIE_GRAPH}{{2}}[切反]"
 FANQIE = re.compile(rf"({FANQIE_SURFACE})")
 PROSE_MACRO = re.compile(
     rf"(?P<cut>{FANQIE_SURFACE})\s*\(\\textit\{{(?P<interpretation>[^{{}}\n]+)\}}\)"

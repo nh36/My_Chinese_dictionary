@@ -9,14 +9,21 @@ import csv
 from hashlib import sha256
 import json
 from pathlib import Path
+import re
 
 from editorial_model import has_inherited_cut_source, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import split_latex_comment
-from migrate_editorial_inventory import FANQIE, PROSE_MACRO, published_reading, replay
+from migrate_editorial_inventory import FANQIE, FANQIE_GRAPH, PROSE_MACRO, published_reading, replay
 
 
 ROOT = Path(__file__).resolve().parents[1]
+BARE_CUT = re.compile(rf"(?<!{FANQIE_GRAPH}){FANQIE_GRAPH}{{2}}(?!{FANQIE_GRAPH})")
+CUT_LABEL_BEFORE = re.compile(
+    r"\b(?:cut|fanqie)\b(?:\s+(?:at|as|is|prints|reads|transmitted|written))*\s*[:,]?\s*$",
+    re.IGNORECASE,
+)
+CUT_LABEL_AFTER = re.compile(r"\s+(?:cut|fanqie)\b", re.IGNORECASE)
 
 
 def gloss_evidence_queue(model: dict) -> dict:
@@ -164,6 +171,40 @@ def fanqie_review(model: dict) -> dict:
             "inherited_screening_counts": inherited_counts, "items": rows}
 
 
+def suffixless_fanqie_screen(model: dict) -> dict:
+    """Queue plausible bare spellings without assigning readings or source claims."""
+    local = defaultdict(set)
+    for aid, attestation in model["attestations"].items():
+        cut = attestation.get("transmitted_fanqie")
+        if not cut:
+            continue
+        spelling = cut[:-1] if FANQIE.fullmatch(cut) else cut
+        if BARE_CUT.fullmatch(spelling):
+            reading = model["readings"][attestation["reading"]]
+            sid = model["occurrences"][reading["occurrence"]]["series"]
+            local[sid, spelling].add(aid)
+    rows = []
+    for nid, note in model["notes"].items():
+        if note["kind"] not in {"published_series_note", "published_series_commentary"}:
+            continue
+        sid = note["target"]
+        for line, text in enumerate(note["text"].splitlines(), 1):
+            code = split_latex_comment(text)[0]
+            for match in BARE_CUT.finditer(code):
+                spelling = match[0]
+                candidates = local.get((sid, spelling), ())
+                labelled = (CUT_LABEL_BEFORE.search(code[:match.start()])
+                            or CUT_LABEL_AFTER.match(code, match.end()))
+                if labelled or candidates:
+                    rows.append({"note": nid, "series": sid, "line_in_note": line,
+                                 "column": match.start() + 1, "spelling": spelling,
+                                 "basis": "labelled_context" if labelled else "same_series_cut_spelling",
+                                 "local_candidates": sorted(candidates)})
+    rows.sort(key=lambda row: (row["series"], row["note"], row["line_in_note"], row["column"]))
+    return {"screened_mentions": len(rows), "distinct_spellings": len({row["spelling"] for row in rows}),
+            "basis_counts": Counter(row["basis"] for row in rows), "items": rows}
+
+
 def screen_fanqie_sources(cuts: set[str], shengfu: Iterable[dict], mand2mc: Iterable[dict]) -> dict:
     """Retain exact graph joins across tables as candidates, never witness verification."""
     pairs = {cut.removesuffix("切").removesuffix("反") for cut in cuts}
@@ -269,6 +310,7 @@ def audit(model: dict) -> dict:
         "gloss_evidence_review": gloss_evidence_queue(model),
         "missing_gloss_review": missing_gloss_queue(model),
         "explicit_fanqie_review": fanqie_review(model),
+        "suffixless_fanqie_screen": suffixless_fanqie_screen(model),
         "legacy_surface_diagnostics": model.get("legacy_surface_diagnostics", []),
         "prior_reading_verifications": {
             "counts": Counter(row["disposition"] for row in model.get("prior_reading_verifications", ())),
@@ -313,7 +355,7 @@ def main() -> None:
             )
     if args.summary_only:
         for key in ("gloss_evidence_review", "missing_gloss_review",
-                    "explicit_fanqie_review", "prior_reading_verifications"):
+                    "explicit_fanqie_review", "suffixless_fanqie_screen", "prior_reading_verifications"):
             result[key].pop("items")
         result["legacy_surface_diagnostics"] = Counter(
             row["disposition"] for row in result["legacy_surface_diagnostics"]
