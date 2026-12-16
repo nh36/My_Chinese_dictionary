@@ -195,6 +195,10 @@ def validate_inventory(model: dict, registry: dict) -> None:
                             or reading.get("transcription") != clause["transcription"]
                             or occurrence.get("series") != target):
                         raise ValueError(f"Invalid support for reviewed fanqie: {nid}")
+            elif clause["kind"] == "reviewed_unpaired_fanqie":
+                if (not clause["reason"].strip() or not clause["original"].endswith(clause["fanqie"])
+                        or {"transcription", "support", "public"} & clause.keys()):
+                    raise ValueError(f"Invalid unpaired fanqie disposition: {nid}")
             elif clause["kind"] != "editorial_instruction_with_public_explanation" or not clause["public"].strip():
                 raise ValueError(f"Unclassified reviewed commentary clause: {nid}")
             identities.add(clause["id"])

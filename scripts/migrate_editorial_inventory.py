@@ -251,11 +251,18 @@ def commentary_clauses(note_id: str, passage: str, decisions: list[dict]) -> lis
             "start": start, "end": start + len(original), "original": original,
         }
         if cut := decision.get("fanqie"):
-            if not FANQIE.fullmatch(cut) or not original.endswith(cut) or not published_reading(decision["transcription"]):
+            if not FANQIE.fullmatch(cut) or not original.endswith(cut):
                 raise ValueError(f"Invalid reviewed fanqie clause: {note_id}")
-            clause.update(kind="reviewed_fanqie", fanqie=cut, transcription=decision["transcription"])
-            if "work" in decision:
-                clause.update(kind="inherited_fanqie_interpretation", work=decision["work"], graph=decision["graph"])
+            if "unpaired_reason" in decision:
+                if {"transcription", "work", "graph"} & decision.keys():
+                    raise ValueError(f"Conflicting fanqie dispositions: {note_id}")
+                clause.update(kind="reviewed_unpaired_fanqie", fanqie=cut, reason=decision["unpaired_reason"])
+            else:
+                if not published_reading(decision["transcription"]):
+                    raise ValueError(f"Invalid reviewed fanqie clause: {note_id}")
+                clause.update(kind="reviewed_fanqie", fanqie=cut, transcription=decision["transcription"])
+                if "work" in decision:
+                    clause.update(kind="inherited_fanqie_interpretation", work=decision["work"], graph=decision["graph"])
         else:
             clause.update(kind="editorial_instruction_with_public_explanation", public=decision["public"])
         clauses.append(clause)

@@ -10,7 +10,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
-from editorial_model import FANQIE_CLAUSES, has_inherited_cut_source, validate_inventory
+from editorial_model import has_inherited_cut_source, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import split_latex_comment
 from migrate_editorial_inventory import FANQIE, PROSE_MACRO, published_reading, replay
@@ -100,6 +100,11 @@ def missing_gloss_queue(model: dict) -> dict:
 
 def fanqie_review(model: dict) -> dict:
     """Find explicit cut strings; a local reading candidate is not a witness identification."""
+    reviewed_dispositions = {
+        "inherited_fanqie_interpretation": "reviewed_inherited_interpretation",
+        "reviewed_fanqie": "reviewed_interpretation",
+        "reviewed_unpaired_fanqie": "reviewed_unpaired",
+    }
     local = defaultdict(list)
     inherited = defaultdict(list)
     for aid, attestation in model["attestations"].items():
@@ -122,7 +127,7 @@ def fanqie_review(model: dict) -> dict:
             continue
         sid = note["target"]
         reviewed = {c["end"] - len(c["fanqie"]): c for c in note.get("clauses", ())
-                    if c["kind"] in FANQIE_CLAUSES}
+                    if c["kind"] in reviewed_dispositions}
         start = 0
         for line, text in enumerate(note["text"].splitlines(keepends=True), 1):
             code = split_latex_comment(text)[0]
@@ -134,9 +139,8 @@ def fanqie_review(model: dict) -> dict:
                 approved = reviewed.get(start + match.start())
                 candidates = sorted(local[sid, cut], key=lambda item: item["attestation"])
                 forms = {item["transcription"] for item in candidates}
-                disposition = ("reviewed_inherited_interpretation"
-                               if approved and approved["kind"] == "inherited_fanqie_interpretation" else
-                               "reviewed_interpretation" if approved else "already_paired" if interpretation else
+                disposition = (reviewed_dispositions[approved["kind"]] if approved else
+                               "already_paired" if interpretation else
                                "conflicting_local_interpretations" if len(forms) > 1 else
                                "local_candidate_needs_context_check" if forms else
                                "needs_interpretation")
@@ -150,7 +154,8 @@ def fanqie_review(model: dict) -> dict:
                 rows.append({"note": nid, "series": sid, "line_in_note": line,
                              "column": match.start() + 1, "transmitted": cut,
                              "explicit_interpretation": interpretation,
-                             "reviewed_interpretation": approved["transcription"] if approved else None,
+                             "reviewed_interpretation": approved.get("transcription") if approved else None,
+                             "unpaired_reason": approved.get("reason") if approved else None,
                              "local_candidates": candidates, "inherited_candidates": inherited_candidates,
                              "disposition": disposition})
             start += len(text)

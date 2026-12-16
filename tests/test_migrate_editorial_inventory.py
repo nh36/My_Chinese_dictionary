@@ -305,6 +305,19 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertIsNone(source["locator"])
         self.assertEqual(fanqie_review(cited_only)["counts"], {"reviewed_inherited_interpretation": 1})
 
+        clause.clear()
+        clause.update(original="occurs at 古暮切", fanqie="古暮切", unpaired_reason="The cited spelling differs.")
+        unpaired = migrate(document, manifest, ledger, records, registry, dispositions)
+        review = fanqie_review(unpaired)
+        self.assertEqual(review["counts"], {"reviewed_unpaired": 1})
+        self.assertFalse(review["inherited_screening_counts"])
+        self.assertEqual(review["items"][0]["unpaired_reason"], clause["unpaired_reason"])
+        self.assertEqual(render_semantic(unpaired, registry), render_semantic(candidate_model, registry))
+        self.assertEqual(replay(unpaired), document)
+        clause["transcription"] = "kuH"
+        with self.assertRaisesRegex(ValueError, "Conflicting fanqie dispositions"):
+            migrate(document, manifest, ledger, records, registry, dispositions)
+
     def test_phonological_screen_retains_polyphony_and_does_not_normalize_cut_graphs(self):
         shengfu = [{"source_row_number": "1", "normalized_character": "古", "normalized_fanqie": "公戶",
                     "normalized_source": "廣韻"}]

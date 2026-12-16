@@ -86,6 +86,8 @@ def semantic_layout(model: dict, registry: dict):
                         cut = clause["fanqie"]
                         fragments.append(clause["original"].removesuffix(cut))
                         fragments.append(render_fanqie(clause["transcription"], cut))
+                    elif clause["kind"] == "reviewed_unpaired_fanqie":
+                        fragments.append(clause["original"])
                     else:
                         fragments.append(clause["public"])
                     cursor = clause["end"]

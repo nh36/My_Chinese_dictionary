@@ -170,9 +170,9 @@ editorial records. Some records cite a work and transcription by URL
 without giving a witness-level locator; these still support the editorial
 interpretation without changing the source record's `unspecified` status.
 They are counted as reviewed interpretations of inherited evidence, not
-as new witness verifications. Of the 378 remaining strings, 309 have
+as new witness verifications. Of the 369 strings still awaiting review, 302 have
 one matching inherited transcription in the same series,
-four have more than one, and 65 have none. This is a review order, not an
+four have more than one, and 63 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 For example, the two 麻-rhyme cuts discussed under 䶥 are not paired here
@@ -183,7 +183,9 @@ the *Kangxi zidian* record for 𡥈 at 古孝切 does not serve in place of
 the *Guǎngyùn* record named in 16-07.
 
 All 74 explicit cuts in 12-08 were checked in context; 65 are paired. The
-nine retained without a pairing are the following:
+nine retained without a pairing have anchored `reviewed_unpaired_fanqie`
+clauses with reasons. The audit counts these separately from open reviews;
+the renderer leaves the cited cuts unchanged.
 
 - 丑用切 in the 踵/蹱 witness comparison and 職容切, 丑凶切, and
   丑用切 in the Song *Guǎngyùn* discussion of 蹱: the inherited records
