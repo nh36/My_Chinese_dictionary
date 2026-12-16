@@ -211,7 +211,7 @@ explain the readings of 搚 and 熠.
 The systematic opening pass now covers the flagged wording through
 01-55, distinguishing graphic comparisons and received readings without
 instructing the reader how to edit the book. A wording screen currently
-finds 640 unreviewed imperative cues in 550 series.
+finds 639 unreviewed imperative cues in 549 series.
 It skips TeX comments and already replaced clauses. A cue is a review
 lead, not an instruction to rewrite: an imperative can express a real
 scholarly distinction, and uncued prose still needs contextual review.
@@ -251,12 +251,12 @@ annotations. Both annotated forms (30-16 and 38-24) and the two bare
 surfaces unpaired, with recorded reasons. All 75 labelled candidates
 have a disposition. Two, the lexical expression 火齊 and the tone label
 去聲, are not fanqie. Across the full noncontiguous screen, including
-one manually anchored variant outside the original candidate set, 247
-are paired and 55 retain the written cut without an unsupported reading.
+one manually anchored variant outside the original candidate set, 263
+are paired and 60 retain the written cut without an unsupported reading.
 Paired bare cuts keep both written spellers and do not print the suffix
 supplied by the evidence record. The priority-cued candidates in chapters
-one through thirty are reviewed. The remaining 866 same-series
-string matches are candidates, not citations: 104 have an immediate “at” or
+one through thirty-one are reviewed. The remaining 845 same-series
+string matches are candidates, not citations: 83 have an immediate “at” or
 “under” cue, and 762 do not. The cue prioritizes review; its presence or
 absence cannot classify a spelling on its own. The matches can include ordinary compounds or
 graph names. The detailed screen stays local; the public audit reports only
