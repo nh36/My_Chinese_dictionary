@@ -28,6 +28,8 @@ class CompareLexicographicalInventoryTests(unittest.TestCase):
             ({"transcription": "kuH"}, "additional_reading_candidate"),
             ({"graph": "𠙲"}, "graphic_expression_review"),
             ({"graph": "故"}, "additional_graph_candidate"),
+            ({"role": "cited_variant"}, "cited_variant_reading_match"),
+            ({"role": "cited_variant", "graph": "故"}, "cited_variant_review"),
         ]
         result = compare(model, [{**source, **changes, "id": str(i)}
                                  for i, (changes, _) in enumerate(cases)], registry)

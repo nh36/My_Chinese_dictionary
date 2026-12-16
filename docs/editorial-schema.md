@@ -402,7 +402,7 @@ fixture illustrates these dispositions; it is not a source census.
 
 ## Proposed first source campaign
 
-After publication closeout, pilot an independent *Guǎngyùn* inventory on
+Before publication closeout, pilot an independent *Guǎngyùn* inventory on
 the complete 孤, 胡 and 顧 small rhymes in one identified edition, such as
 the 澤存堂 edition. Pin the consulted transcription or images, record one
 row per headed graph and reading, and preserve the original cut and locator.
@@ -414,3 +414,24 @@ Only extend the process to the rest of the edition once the sample accounts
 for every source row and reproduces the review decisions without manual
 page-by-page comparison of the dictionary. A second edition is comparative
 evidence, not a silent replacement for the first.
+
+The pilot pins two distinct resources:
+
+- The [1704 澤存堂 scan, National Central Library copy 01073](https://commons.wikimedia.org/wiki/File:NCL-01073_%E5%BB%A3%E9%9F%BB.pdf)
+  (357 PDF pages; SHA-256 `c9cac5ed54b9be8af71213d266e2652aee1064d4c80db67513dcef6e42be029c`).
+- The [CJKVI XML consultation transcription](https://kanji-database.sourceforge.net/dict/sbgy/index.html),
+  based on Zhou Zumo's collated text (SHA-256 of `sbgy.xml`:
+  `4bbe2b0faa9c36c2dfcfde00b595f09b88109178ca4318fe36588498046be23c`).
+  Its 胡, 孤 and 顧 groups begin at `w137a0303`, `w137b0101` and
+  `w415b0502`, with 30, 28 and 15 headed entries respectively. These
+  are consultation counts, not scan verification. In particular, retain
+  the written 戸吳切 in this transcription without assuming the scan
+  has the same speller form.
+
+The initial join finds 58 graph/reading matches, two additional-reading
+candidates and thirteen additional-graph candidates. Four of the matches
+have a conflicting cut spelling in the existing evidence; the join itself
+does not identify their cause. The comparison tool gives separately cited
+variants their own dispositions even when their displayed graph and reading
+coincide with an exact attestation. No pilot readings or attestations are
+promoted by these preliminary results.

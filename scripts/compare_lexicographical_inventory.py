@@ -37,8 +37,10 @@ def compare(model: dict, witnesses: list[dict], registry: dict) -> dict:
         key = witness["id"]
         graph, transcription, work = (witness[k] for k in ("graph", "transcription", "work"))
         edition, witness_id = witness.get("edition"), witness.get("witness")
+        role = witness.get("role", "headword")
         if (not key or key in unique or work not in registry["works"]
-                or not graph or not transcription or not witness.get("locator")):
+                or not graph or not transcription or not witness.get("locator")
+                or role not in {"headword", "cited_variant"}):
             raise ValueError(f"Duplicate or invalid source inventory row: {key}")
         if edition and registry["editions"].get(edition, {}).get("work") != work:
             raise ValueError(f"Source inventory edition does not belong to {work}: {key}")
@@ -57,7 +59,9 @@ def compare(model: dict, witnesses: list[dict], registry: dict) -> dict:
                        and (not witness_id or item.get("witness") == witness_id)})
         other_cuts = sorted({item["transmitted_fanqie"] for item in work_evidence
                              if item.get("transmitted_fanqie")} - set(cuts))
-        if readings:
+        if role == "cited_variant":
+            disposition = ("cited_variant_reading_match" if readings else "cited_variant_review")
+        elif readings:
             cut = witness.get("fanqie")
             disposition = ("exact_graph_reading_multiple_verified_cuts" if cut in cuts and len(cuts) > 1 else
                            "exact_graph_reading_and_verified_cut" if cut in cuts else
