@@ -284,7 +284,11 @@ def commentary_clauses(note_id: str, passage: str, decisions: list[dict]) -> lis
                     clause["evidence_fanqie"] = decision["evidence_fanqie"]
                     fanqie_evidence_cut(clause)
         else:
-            clause.update(kind="editorial_instruction_with_public_explanation", public=decision["public"])
+            if "scholarly_reason" in decision:
+                clause.update(kind="reviewed_scholarly_clarification", reason=decision["scholarly_reason"])
+            else:
+                clause["kind"] = "editorial_instruction_with_public_explanation"
+            clause["public"] = decision["public"]
             if spelling := decision.get("non_fanqie"):
                 if not BARE_FANQIE.fullmatch(spelling) or original.count(spelling) != 1:
                     raise ValueError(f"Invalid excluded bare fanqie candidate: {note_id}")

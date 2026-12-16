@@ -211,6 +211,9 @@ def validate_inventory(model: dict, registry: dict) -> None:
                 if (not clause["reason"].strip() or not clause["original"].endswith(clause["fanqie"])
                         or {"transcription", "support", "public", "evidence_fanqie"} & clause.keys()):
                     raise ValueError(f"Invalid unpaired fanqie disposition: {nid}")
+            elif clause["kind"] == "reviewed_scholarly_clarification":
+                if not clause.get("public", "").strip() or not clause.get("reason", "").strip():
+                    raise ValueError(f"Scholarly clarification needs public wording and a reason: {nid}")
             elif clause["kind"] != "editorial_instruction_with_public_explanation" or not clause["public"].strip():
                 raise ValueError(f"Unclassified reviewed commentary clause: {nid}")
             identities.add(clause["id"])

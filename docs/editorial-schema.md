@@ -200,6 +200,10 @@ span in the archived passage, alongside its approved public explanation.
 The renderer substitutes only those reviewed spans; neighbouring claims
 remain untouched, and compatibility replay still reads the original passage.
 Clause IDs are anchored to the frozen note, not to the replacement wording.
+Substantive additions such as the two witness definitions of 凅 are tracked
+separately as `reviewed_scholarly_clarification`. Their rationale stays in
+the editorial record; only the approved wording is rendered, and the
+aggregate equivalence audit counts them separately from wording revisions.
 The first 55 wording decisions concern the opening chapter through 01-39.
 Additional decisions elsewhere address the graphic evidence for 施, 拖 and
 the 㪍 subgroup, distinguish the received spellings 卪/卽 and 卼/𠨜, and

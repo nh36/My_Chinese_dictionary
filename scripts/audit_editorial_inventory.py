@@ -247,7 +247,8 @@ def commentary_wording_screen(model: dict) -> dict:
         if note["kind"] not in {"published_series_note", "published_series_commentary"}:
             continue
         replacements = [(clause["start"], clause["end"]) for clause in note.get("clauses", ())
-                        if clause["kind"] == "editorial_instruction_with_public_explanation"]
+                        if clause["kind"] in {"editorial_instruction_with_public_explanation",
+                                              "reviewed_scholarly_clarification"}]
         start = 0
         for line, text in enumerate(note["text"].splitlines(keepends=True), 1):
             code = split_latex_comment(text)[0]

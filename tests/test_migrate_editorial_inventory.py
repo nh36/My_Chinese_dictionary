@@ -523,12 +523,21 @@ class EditorialMigrationTests(unittest.TestCase):
         model["notes"][wrapper["body_note"]]["text"] = "Revised phonetic qualification."
         self.assertIn(r"\dictcharfootnote{a}{~Revised phonetic qualification.}", render_semantic(model, registry))
 
-        model = migrate(document, manifest, ledger, records, registry, {
+        dispositions = {
             "baseline_ref": TAG,
             "commentary_clauses": {"01-01": [{
                 "original": r"see \gsclink{01-01}.",
                 "public": r"compare \gsclink{01-01}.",
+                "scholarly_reason": "The witness offers a comparison, not an identification.",
             }]},
-        })
+        }
+        model = migrate(document, manifest, ledger, records, registry, dispositions)
         self.assertEqual(replay(model), document)
-        self.assertIn(r"compare \dictxref{01-01}.", render_semantic(model, registry))
+        rendered = render_semantic(model, registry)
+        self.assertIn(r"compare \dictxref{01-01}.", rendered)
+        self.assertNotIn("not an identification", rendered)
+        counts = audit(model)["corpus"]["reviewed_commentary_clauses"]
+        self.assertEqual(counts["reviewed_scholarly_clarification"], 1)
+        dispositions["commentary_clauses"]["01-01"][0]["scholarly_reason"] = ""
+        with self.assertRaisesRegex(ValueError, "Scholarly clarification needs"):
+            migrate(document, manifest, ledger, records, registry, dispositions)
