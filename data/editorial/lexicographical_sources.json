@@ -1,0 +1,37 @@
+{
+  "format_version": 1,
+  "works": {
+    "qieyun": {"title": "切韻", "pinyin": "Qièyùn", "aliases": ["Qieyun", "切韻諸本"], "label": "QY"},
+    "tangyun": {"title": "唐韻", "pinyin": "Tángyùn", "aliases": ["Tangyun"]},
+    "guangyun": {"title": "廣韻", "pinyin": "Guǎngyùn", "aliases": ["Guangyun", "广韵", "宋本廣韻", "大宋重修廣韻", "原本廣韻"], "label": "GY"},
+    "jiyun": {"title": "集韻", "pinyin": "Jíyùn", "aliases": ["Jiyun", "集韵"], "label": "JY"},
+    "yupian": {"title": "玉篇", "pinyin": "Yùpiān", "aliases": ["Yupian"]},
+    "leipian": {"title": "類篇", "pinyin": "Lèipiān", "aliases": ["Leipian"]},
+    "shuowen": {"title": "說文解字", "pinyin": "Shuōwén jiězì", "aliases": ["說文", "Shuowen"]},
+    "shiming": {"title": "釋名", "pinyin": "Shìmíng", "aliases": ["Shiming"]},
+    "erya": {"title": "爾雅", "pinyin": "Ěryǎ", "aliases": ["Erya"]},
+    "wuyin-jiyun": {"title": "五音集韻", "pinyin": "Wǔyīn jíyùn", "aliases": ["Wuyin jiyun"]},
+    "kangxi-zidian": {"title": "康熙字典", "pinyin": "Kāngxī zìdiǎn", "aliases": ["Kangxi zidian"]},
+    "longkan-shoujian": {"title": "龍龕手鑑", "pinyin": "Lóngkān shǒujiàn", "aliases": ["龍龕手鏡"]},
+    "ganlu-zishu": {"title": "干祿字書", "pinyin": "Gānlù zìshū", "aliases": []},
+    "tenrei-bansho-meigi": {"title": "篆隷萬象名義", "pinyin": "Zhuànlì wànxiàng míngyì", "aliases": ["Tenrei banshō meigi"]}
+  },
+  "editions": {
+    "qieyun-wang-renxu": {"work": "qieyun", "name": "大唐刊謬補缺切韻 (Wáng Rénxù recension)", "kind": "recension"},
+    "guangyun-zecuntang": {"work": "guangyun", "name": "澤存堂本", "kind": "printed_edition"},
+    "guangyun-sibu-congkan": {"work": "guangyun", "name": "四部叢刊本", "kind": "printed_edition"},
+    "guangyun-wenyuange": {"work": "guangyun", "name": "文淵閣四庫全書本", "kind": "recension"},
+    "yupian-song": {"work": "yupian", "name": "宋本玉篇", "kind": "recension"},
+    "shuowen-daxu": {"work": "shuowen", "name": "大徐本", "kind": "recension"}
+  },
+  "witnesses": {
+    "qieyun-p5531": {"work": "qieyun", "shelfmark": "P.5531", "repository": "Bibliothèque nationale de France", "kind": "manuscript_fragment"},
+    "qieyun-s2071": {"work": "qieyun", "shelfmark": "S.2071", "kind": "manuscript_fragment"},
+    "tenrei-kosanji": {"work": "tenrei-bansho-meigi", "shelfmark": "高山寺本", "kind": "manuscript"}
+  },
+  "resources": {
+    "suzuki-rhyme-book-database": {"name": "鈴木慎吾 篇韻データベース", "kind": "collation"},
+    "ytenx": {"name": "韻典網", "kind": "transcription"},
+    "mand2mc": {"name": "Mand2MC", "kind": "secondary_compilation"}
+  }
+}

@@ -1,0 +1,146 @@
+"""Vocabulary and integrity rules for the versioned editorial inventory."""
+
+from __future__ import annotations
+
+from collections import defaultdict
+from hashlib import sha256
+import json
+import re
+
+
+VERSION = 1
+SERIES_ID = re.compile(r"[0-9]{2}-[0-9]{2}")
+SERIES_KINDS = {"table", "cross_reference", "inactive", "proposed"}
+GLOSS_STATUSES = {"present", "needs_revision", "known_not_incorporated", "missing", "not_applicable"}
+READING_STATUSES = {"attested", "inherited", "comparative", "disputed", "unclassified"}
+VERIFICATIONS = {"verified", "specified_unverified", "unspecified", "unreviewed"}
+GRAPH_RELATIONS = {"exact", "variant", "comparative", "unresolved"}
+
+
+def mint_id(kind: str, *birth_anchor: str) -> str:
+    """Mint once from immutable migration locators, not mutable field values."""
+    digest = sha256(json.dumps(birth_anchor, ensure_ascii=False).encode("utf-8")).hexdigest()
+    return f"{kind}-{digest[:24]}"
+
+
+def title_aliases(registry: dict) -> dict[str, str]:
+    result = {}
+    for key, work in registry["works"].items():
+        for alias in (work["title"], work["pinyin"], *work["aliases"]):
+            previous = result.setdefault(alias.casefold(), key)
+            if previous != key:
+                raise ValueError(f"Ambiguous work title: {alias}")
+    return result
+
+
+def validate_registry(registry: dict) -> None:
+    if registry["format_version"] != VERSION:
+        raise ValueError("Unsupported source registry version")
+    title_aliases(registry)
+    identities: set[str] = set()
+    for collection in ("works", "editions", "witnesses", "resources"):
+        for key, entry in registry[collection].items():
+            if key in identities:
+                raise ValueError(f"Duplicate registry identity: {key}")
+            identities.add(key)
+            if collection in {"editions", "witnesses"} and entry["work"] not in registry["works"]:
+                raise ValueError(f"Unknown work for {key}")
+            if edition := entry.get("edition"):
+                if registry["editions"].get(edition, {}).get("work") != entry["work"]:
+                    raise ValueError(f"Wrong edition for {key}")
+            if date := entry.get("date_range"):
+                if len(date) != 2 or not all(type(y) is int for y in date) or date[0] > date[1]:
+                    raise ValueError(f"Invalid date range for {key}")
+
+
+def earliest_verified(attestations: list[dict]) -> dict:
+    """Do not resolve overlapping ranges or treat a resource date as a witness date."""
+    exact = [a for a in attestations if a["verification"] == "verified"
+             and a["graph_relation"] == "exact"]
+    if not exact:
+        return {"status": "not_established", "attestation": None}
+    if any(not a.get("date_range") for a in exact):
+        return {"status": "verified_but_not_ordered", "attestation": None}
+    ordered = sorted(exact, key=lambda a: a["date_range"])
+    first, *others = ordered
+    if any(first["date_range"][1] >= a["date_range"][0] for a in others):
+        return {"status": "verified_but_not_ordered", "attestation": None}
+    return {"status": "earliest_currently_verified", "attestation": first["id"]}
+
+
+def validate_inventory(model: dict, registry: dict) -> None:
+    validate_registry(registry)
+    if model["format_version"] != VERSION:
+        raise ValueError("Unsupported editorial inventory version")
+    series = model["series"]
+    occurrences = model["occurrences"]
+    readings = model["readings"]
+    senses = model["senses"]
+    attestations = model["attestations"]
+    notes = model["notes"]
+    for sid, item in series.items():
+        if not SERIES_ID.fullmatch(sid) or item["kind"] not in SERIES_KINDS:
+            raise ValueError(f"Invalid series: {sid}")
+        if any(target not in series for target in item["cross_references"]):
+            raise ValueError(f"Unknown series cross-reference in {sid}")
+        if item["kind"] == "cross_reference" and not item["cross_references"]:
+            raise ValueError(f"Cross-reference entry has no destination: {sid}")
+    for oid, item in occurrences.items():
+        sid = item["series"]
+        if series.get(sid, {}).get("kind") != "table":
+            raise ValueError(f"Occurrence outside an ordinary table: {oid}")
+        if not item["graphic_expression"] or not item["graph_tokens"]:
+            raise ValueError(f"Unidentified graph occurrence: {oid}")
+        visited = {oid}
+        parent = item["parent"]
+        while parent is not None:
+            if parent in visited or occurrences.get(parent, {}).get("series") != sid:
+                raise ValueError(f"Invalid phonetic parent chain for {oid}: {parent}")
+            visited.add(parent)
+            parent = occurrences[parent]["parent"]
+    by_reading = defaultdict(list)
+    for aid, item in attestations.items():
+        rid = item["reading"]
+        if rid not in readings or item["verification"] not in VERIFICATIONS:
+            raise ValueError(f"Invalid attestation: {aid}")
+        if item["graph_relation"] not in GRAPH_RELATIONS:
+            raise ValueError(f"Invalid attested graph relation: {aid}")
+        work, edition, witness, resource = (item.get(k) for k in ("work", "edition", "witness", "resource"))
+        if work is not None and work not in registry["works"]:
+            raise ValueError(f"Unknown attested work: {aid}")
+        if edition is not None and (edition not in registry["editions"]
+                                    or registry["editions"][edition]["work"] != work):
+            raise ValueError(f"Invalid attested edition: {aid}")
+        if witness is not None and (witness not in registry["witnesses"]
+                                     or registry["witnesses"][witness]["work"] != work):
+            raise ValueError(f"Invalid attested witness: {aid}")
+        if resource is not None and resource not in registry["resources"]:
+            raise ValueError(f"Invalid attestation resource: {aid}")
+        if item["verification"] == "verified" and not (work and item.get("locator") and item.get("graph")):
+            raise ValueError(f"Verified attestation lacks a historical source or graph locator: {aid}")
+        owner = occurrences.get(readings[rid]["occurrence"], {})
+        if item["graph_relation"] == "exact" and item.get("graph") not in owner.get("graph_tokens", ()):
+            raise ValueError(f"Attested exact graph differs from its occurrence: {aid}")
+        by_reading[rid].append({**item, "id": aid})
+    for sid, item in senses.items():
+        if item["reading"] not in readings or not item["english"].strip():
+            raise ValueError(f"Unattached or empty lexical sense: {sid}")
+    with_sense = {item["reading"] for item in senses.values()}
+    for rid, item in readings.items():
+        if item["occurrence"] not in occurrences or not item["transcription"].strip():
+            raise ValueError(f"Unattached or empty reading: {rid}")
+        if item["gloss_status"] not in GLOSS_STATUSES or item["status"] not in READING_STATUSES:
+            raise ValueError(f"Unknown editorial reading status: {rid}")
+        if item["gloss_status"] == "present" and rid not in with_sense:
+            raise ValueError(f"Present gloss has no lexical sense: {rid}")
+        if item["verification"] not in VERIFICATIONS:
+            raise ValueError(f"Unknown reading verification status: {rid}")
+        if item["earliest_attestation"] != earliest_verified(by_reading[rid]):
+            raise ValueError(f"Stale earliest-attestation claim: {rid}")
+    note_targets = {"series": series, "occurrence": occurrences, "reading": readings}
+    for nid, item in notes.items():
+        scope, target = item["scope"], item["target"]
+        if scope not in note_targets or target not in note_targets[scope]:
+            raise ValueError(f"Unattached editorial note: {nid}")
+        if item["disposition"] not in {"public", "internal", "needs_classification"}:
+            raise ValueError(f"Unclassified note disposition: {nid}")
