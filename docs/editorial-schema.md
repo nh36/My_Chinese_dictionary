@@ -247,11 +247,12 @@ annotations. Both annotated forms (30-16 and 38-24) and the two bare
 surfaces unpaired, with recorded reasons. All 75 labelled candidates
 have a disposition. Two, the lexical expression 火齊 and the tone label
 去聲, are not fanqie. Across the full noncontiguous screen, including
-one manually anchored variant outside the original candidate set, 97
+one manually anchored variant outside the original candidate set, 118
 are paired and 29 retain the written cut without an unsupported reading.
 Paired bare cuts keep both written spellers and do not print the suffix
-supplied by the evidence record. The remaining 1,042 same-series string
-matches are candidates, not citations: 280 have an immediate “at” or
+supplied by the evidence record. The priority-cued chapter-one candidates
+are all reviewed. The remaining 1,021 same-series string matches are
+candidates, not citations: 259 have an immediate “at” or
 “under” cue, and 762 do not. The cue prioritizes review; its presence or
 absence cannot classify a spelling on its own. The matches can include ordinary compounds or
 graph names. The detailed screen stays local; the public audit reports only
