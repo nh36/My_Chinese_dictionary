@@ -14,6 +14,54 @@ from editorial_store import load_inventory
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def gloss_evidence_queue(model: dict) -> dict:
+    graphs, expressions, readings = defaultdict(list), defaultdict(list), defaultdict(list)
+    for oid, item in model["occurrences"].items():
+        tokens = item["graph_tokens"]
+        if len(tokens) == 1 and not tokens[0].startswith("image:"):
+            graphs[item["series"], tokens[0]].append(oid)
+        else:
+            for token in tokens:
+                expressions[item["series"], token].append(oid)
+    for rid, item in model["readings"].items():
+        readings[item["occurrence"], item["transcription"]].append(rid)
+    groups = defaultdict(list)
+    for row in model["exceptions"]:
+        if row["kind"] == "unresolved_legacy_gloss_evidence":
+            layer = row["locator"].split("/", 1)[0]
+            scope = ("generated" if layer in {"proposed_additions", "canonical_reading_glosses"}
+                     else row["locator"])
+            key = (row["series"], row["graph"], row["reading"], scope,
+                   json.dumps(row["evidence"], sort_keys=True))
+            groups[key].append(row)
+    queue = []
+    for (sid, graph, transcription, _, _), group in groups.items():
+        layers = {row["locator"].split("/", 1)[0] for row in group}
+        aliases = (len(group) == 2 and group[0]["evidence"].get("id")
+                   and layers == {"proposed_additions", "canonical_reading_glosses"})
+        for rows in ([group] if aliases else [[row] for row in group]):
+            row = rows[0]
+            exact_graphs = graphs[sid, graph]
+            candidates = sorted(rid for oid in exact_graphs for rid in readings[oid, transcription])
+            if row["match_count"] > 1:
+                reason = "multiple_reading_displays_match_gloss"
+            elif candidates:
+                reason = "matching_reading_needs_gloss_or_anchor_review"
+            elif exact_graphs:
+                reason = "no_matching_reading_on_exact_graph"
+            elif expressions[sid, graph]:
+                reason = "only_in_graphic_expression"
+            else:
+                reason = "no_matching_graph_token"
+            queue.append({"series": sid, "graph": graph, "transcription": transcription,
+                          "locators": sorted(item["locator"] for item in rows),
+                          "source_block": row.get("source_block"), "reason": reason,
+                          "exact_graph_occurrences": sorted(exact_graphs), "candidate_readings": candidates,
+                          "graphic_expression_occurrences": sorted(expressions[sid, graph])})
+    return {"review_items": len(queue), "reason_counts": Counter(row["reason"] for row in queue),
+            "items": queue}
+
+
 def audit(model: dict) -> dict:
     scopes = defaultdict(lambda: defaultdict(Counter))
     graphs = defaultdict(set)
@@ -74,6 +122,7 @@ def audit(model: dict) -> dict:
         "chapters": scopes,
         "attestation_records_by_work": sources,
         "exception_counts": Counter(record["kind"] for record in model["exceptions"]),
+        "gloss_evidence_review": gloss_evidence_queue(model),
     }
 
 

@@ -71,7 +71,9 @@ after inherited numeric locators are registered separately rather than
 merged into the earlier occurrences of the same graphs.
 
 Existing approved gloss references attach only when the series, graph,
-reading and gloss identify one printed occurrence. A source may be attached
+reading and gloss identify one printed occurrence. A surviving inherited
+source-block ID further restricts the match, as with the independently
+printed readings of 雨 in 01-26. A source may be attached
 without certifying that it is an exact attestation; a grouped or ambiguous
 source remains in the queue. Eleven prior decisions with explicit
 independently verified exact readings and single transmitted cuts are also
@@ -102,6 +104,16 @@ Linkage is not claim classification. Unclassified comments and unusual
 legacy typography remain in the replay data; most fanqie citations and bare
 work titles still require classification. The normal canonical build does not
 yet consume this inventory.
+
+The first structured review proof converged in 405 pages and preserved all
+1,300 named series destinations from the frozen PDF. Representative
+inspection covered the gloss and source hierarchy in 古 (p. 17), the
+image-backed head at 01-18 (p. 24), alphabetic notes at the column boundary
+in 01-38 and 01-56 (pp. 33 and 39), the nested comparisons and three
+footnotes in 13-26 (p. 159), inherited locators in 18-03 (p. 200), and 𡕢
+(p. 385). The two `multicol` footnote warnings in the final log concern
+pp. 17 and 39; both markers and bodies appear on the appropriate pages in
+this proof. This proof predates the reviewed commentary wording below.
 
 Reviewed commentary clauses retain the original instruction and its exact
 span in the archived passage, alongside its approved public explanation.
@@ -146,6 +158,14 @@ The coverage report counts occurrence records, distinct token sequences and
 reading pairs separately, and groups evidence records by verification and
 source work. A commentary record is not a count of reviewed scholarly
 claims. Chapter distinct counts are not additive across chapters.
+The gloss-evidence review queue retains both locators when a generated
+proposal and its canonical gloss carry the same identified approval.
+After attaching the two previously ambiguous 雨 references to their inherited
+block, 150 unresolved records correspond to 116 review items: 61 with
+multiple matching displays, 14 requiring a gloss or anchor comparison,
+22 with no matching reading on the exact graph, two found only in graphic
+expressions, and 17 with no matching graph token. These are review
+dispositions, not scholarly findings of absence.
 
 The comparison interface takes one independent witness row per line with
 `id`, `graph`, authorial `transcription`, `work`, and `locator`, optionally

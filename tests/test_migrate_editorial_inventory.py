@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from audit_editorial_inventory import audit
+from audit_editorial_inventory import audit, gloss_evidence_queue
 from migrate_editorial_inventory import TAG, migrate, replay
 from render_editorial_book import alphabetic_marker, render_semantic
 
@@ -60,6 +60,19 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertEqual(row["reading_gloss_status"], {"present": 3})
         self.assertEqual(row["distinct_inventory"]["graphic_token_sequence_reading_pairs"], 2)
         self.assertEqual(coverage["attestation_records_by_work"], {"guangyun": {"specified_unverified": 1}})
+        self.assertEqual(coverage["gloss_evidence_review"]["reason_counts"],
+                         {"multiple_reading_displays_match_gloss": 1})
+        duplicate = {**unresolved, "evidence": {**unresolved["evidence"], "id": "duplicated-approval"}}
+        model["exceptions"] = [
+            duplicate,
+            {**duplicate, "locator": "canonical_reading_glosses/0"},
+            {**duplicate, "locator": "inherited_reading_decisions/0/readings/0", "source_block": "other"},
+        ]
+        self.assertEqual(gloss_evidence_queue(model)["review_items"], 2)
+        model["exceptions"].pop()
+        item, = gloss_evidence_queue(model)["items"]
+        self.assertEqual(len(item["candidate_readings"]), 2)
+        self.assertEqual(len(item["locators"]), 2)
 
     def test_replay_reads_current_sense_by_id_instead_of_searching_legacy_text(self):
         model = {
@@ -83,6 +96,29 @@ class EditorialMigrationTests(unittest.TestCase):
         model["readings"]["r"]["transcription"] = "ṅaX"
         self.assertIn(r"\textit{ṅaX;}", replay(model))
         self.assertIn(r"\dictreading{ṅaX};", render_semantic(model, {"works": {}}))
+
+    def test_inherited_evidence_follows_its_source_block_when_displays_repeat(self):
+        body = r"""\gsctarget{01-26}
+\paragraph{\textoversetlarge{01-26}{\huge{雨}}}
+\textit{ḫiuH} ‘fall as rain’;
+"""
+        document = ("\\pilotentry{%\n" + body + "}\n") * 2
+        blocks = [{"gsc_id": "01-26", "kind": "integrated_entry", "rendered_latex": body,
+                   "source_blocks": [{"source_block_id": f"main.tex:01-26:{i}"}]} for i in (1, 2)]
+        ledger = {"01-26": {"active_document_plan": "yes", "series_reconciliation": "complete", "notes": ""}}
+        source = {"work": "廣韻", "location": "王遇切"}
+        records = [{"id": "01-26", "curated_entry": {"inherited_reading_decisions": [{
+            "status": "approved", "source_block_id": "main.tex:01-26:2", "character": "雨",
+            "readings": [{"reading": "ḫiuH", "english_gloss": "fall as rain", "source": source}],
+        }]}}]
+        registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_text())
+        model = migrate(document, {"entries": blocks}, ledger, records, registry)
+        self.assertEqual(replay(model), document)
+        self.assertFalse(model["exceptions"])
+        attestation, = model["attestations"].values()
+        reading = model["readings"][attestation["reading"]]
+        second_block = model["series"]["01-26"]["blocks"][1]["id"]
+        self.assertEqual(model["occurrences"][reading["occurrence"]]["block"], second_block)
 
     def test_semantic_review_uses_structured_graph_reading_and_apparatus(self):
         body = r"""\gsctarget{01-01}

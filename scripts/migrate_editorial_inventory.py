@@ -54,14 +54,15 @@ def source_evidence(packet: dict):
     for i, candidate in enumerate(packet.get("proposed_additions", [])):
         for j, gloss in enumerate(candidate.get("reading_glosses") or ()):
             if gloss.get("status") == "approved":
-                yield candidate["character"], gloss, f"proposed_additions/{i}/reading_glosses/{j}"
+                yield candidate["character"], gloss, f"proposed_additions/{i}/reading_glosses/{j}", None
     for i, gloss in enumerate(packet.get("canonical_reading_glosses") or ()):
         if gloss.get("status") == "approved":
-            yield gloss["target"].get("character"), gloss, f"canonical_reading_glosses/{i}"
+            yield gloss["target"].get("character"), gloss, f"canonical_reading_glosses/{i}", None
     for i, decision in enumerate(packet.get("inherited_reading_decisions") or ()):
         if decision.get("status") == "approved":
             for j, gloss in enumerate(decision.get("readings") or ()):
-                yield decision.get("character"), gloss, f"inherited_reading_decisions/{i}/readings/{j}"
+                yield (decision.get("character"), gloss, f"inherited_reading_decisions/{i}/readings/{j}",
+                       decision.get("source_block_id"))
 
 
 def published_reading(argument: str) -> str | None:
@@ -439,11 +440,14 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
     reviewed_clauses = reviewed.get("commentary_clauses", {})
     linked_clauses = set()
     blocks_by_series = defaultdict(list)
+    inherited_blocks = defaultdict(set)
     for first, last, bid, block in spans:
         body = block["rendered_latex"].strip()
         offset = text.index(body, line_offsets[first - 1],
                             line_offsets[last] if last < len(line_offsets) else len(text))
         blocks_by_series[block["gsc_id"]].append((bid, offset, body))
+        for source in block.get("source_blocks") or ():
+            inherited_blocks[source["source_block_id"]].add(bid)
     for oid, occurrence in occurrences.items():
         if len(occurrence["graph_tokens"]) == 1:
             graph_index[occurrence["series"], occurrence["graph_tokens"][0]].append(oid)
@@ -501,17 +505,20 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             disposition = ("internal" if visibility == "internal" else "needs_classification")
             notes[nid] = {"scope": scope, "target": target, "kind": note.get("source_layer"),
                           "disposition": disposition, "text": text_value, "provenance": note}
-        for graph, gloss, locator in source_evidence(packet):
+        for graph, gloss, locator, source_block in source_evidence(packet):
             reading = gloss.get("reading")
             english = gloss.get("english") or gloss.get("english_gloss")
             sources = gloss.get("sources") or ([gloss["source"]] if "source" in gloss else [])
             matches = reading_index[sid, graph, reading]
             exact = [rid for rid, printed in matches if printed and english and
                      (printed == english or english in printed.split("; "))]
+            if source_block and (blocks := inherited_blocks.get(source_block)):
+                exact = [rid for rid in exact if occurrences[readings[rid]["occurrence"]]["block"] in blocks]
             if len(exact) != 1 or not sources:
                 exceptions.append({"kind": "unresolved_legacy_gloss_evidence", "series": sid,
                                    "locator": locator, "graph": graph, "reading": reading,
-                                   "match_count": len(exact), "evidence": gloss})
+                                   "match_count": len(exact), "evidence": gloss,
+                                   **({"source_block": source_block} if source_block else {})})
                 continue
             rid = exact[0]
             for i, source in enumerate(sources):
@@ -528,6 +535,8 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
                     "chinese_definition": gloss.get("source_gloss_chinese") or gloss.get("source_gloss"),
                     "source_ref": source, "provenance": {"series": sid, "legacy_locator": locator},
                 }
+                if source_block:
+                    attestations[aid]["provenance"]["source_block"] = source_block
                 if attestations[aid]["verification"] == "specified_unverified":
                     readings[rid]["verification"] = "specified_unverified"
 
