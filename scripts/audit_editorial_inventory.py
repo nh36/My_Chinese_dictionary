@@ -24,6 +24,9 @@ CUT_LABEL_BEFORE = re.compile(
     re.IGNORECASE,
 )
 CUT_LABEL_AFTER = re.compile(r"\s+(?:cut|fanqie)\b", re.IGNORECASE)
+CUT_CITATION_CUE = re.compile(
+    r"\b(?:at|under)\s+(?:(?:level|rising|departing|checked)\s+)?$", re.IGNORECASE
+)
 
 
 def gloss_evidence_queue(model: dict) -> dict:
@@ -190,6 +193,8 @@ def suffixless_fanqie_screen(model: dict) -> dict:
         sid = note["target"]
         reviewed = {c["end"] - len(c["fanqie"]): c for c in note.get("clauses", ())
                     if c["kind"] == "reviewed_unpaired_fanqie" or "evidence_fanqie" in c}
+        excluded = {c["start"] + c["original"].index(c["non_fanqie"]): c["non_fanqie"]
+                    for c in note.get("clauses", ()) if "non_fanqie" in c}
         start = 0
         for line, text in enumerate(note["text"].splitlines(keepends=True), 1):
             code = split_latex_comment(text)[0]
@@ -205,14 +210,17 @@ def suffixless_fanqie_screen(model: dict) -> dict:
                 approval = reviewed.get(start + match.start())
                 if approval and approval["fanqie"] != spelling:
                     approval = None
+                non_cut = excluded.get(start + match.start()) == spelling
                 if interrupted or labelled or candidates or approval:
                     rows.append({"note": nid, "series": sid, "line_in_note": line,
                                  "column": match.start() + 1, "spelling": spelling,
                                  "basis": ("interposed_annotation" if interrupted else
                                            "labelled_context" if labelled else
                                            "same_series_cut_spelling" if candidates else "manual_review"),
+                                 "citation_cue": bool(CUT_CITATION_CUE.search(code[:match.start()])),
                                  "local_candidates": sorted(candidates),
-                                 "disposition": ("reviewed_inherited_interpretation" if approval and
+                                 "disposition": ("reviewed_not_fanqie" if non_cut else
+                                                 "reviewed_inherited_interpretation" if approval and
                                                  "evidence_fanqie" in approval else
                                                  "reviewed_unpaired" if approval else "candidate"),
                                  "unpaired_reason": approval.get("reason") if approval else None})
@@ -220,7 +228,11 @@ def suffixless_fanqie_screen(model: dict) -> dict:
     rows.sort(key=lambda row: (row["series"], row["note"], row["line_in_note"], row["column"]))
     return {"screened_mentions": len(rows), "distinct_spellings": len({row["spelling"] for row in rows}),
             "basis_counts": Counter(row["basis"] for row in rows),
-            "disposition_counts": Counter(row["disposition"] for row in rows), "items": rows}
+            "disposition_counts": Counter(row["disposition"] for row in rows),
+            "open_same_spelling_counts": Counter("citation_cue" if row["citation_cue"] else "no_citation_cue"
+                                                 for row in rows if row["basis"] == "same_series_cut_spelling"
+                                                 and row["disposition"] == "candidate"),
+            "items": rows}
 
 
 def screen_fanqie_sources(cuts: set[str], shengfu: Iterable[dict], mand2mc: Iterable[dict]) -> dict:

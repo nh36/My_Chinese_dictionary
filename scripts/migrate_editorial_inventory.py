@@ -285,6 +285,10 @@ def commentary_clauses(note_id: str, passage: str, decisions: list[dict]) -> lis
                     fanqie_evidence_cut(clause)
         else:
             clause.update(kind="editorial_instruction_with_public_explanation", public=decision["public"])
+            if spelling := decision.get("non_fanqie"):
+                if not BARE_FANQIE.fullmatch(spelling) or original.count(spelling) != 1:
+                    raise ValueError(f"Invalid excluded bare fanqie candidate: {note_id}")
+                clause["non_fanqie"] = spelling
         clauses.append(clause)
     return sorted(clauses, key=lambda clause: clause["start"])
 

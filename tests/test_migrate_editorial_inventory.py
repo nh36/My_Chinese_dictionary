@@ -366,6 +366,7 @@ class EditorialMigrationTests(unittest.TestCase):
             "notes": {
                 "n1": {"target": "34-23", "kind": "published_series_commentary",
                        "text": "The county name has 沙瓦 and the cut 蘇果. Compare 沙瓦切 and 上黨."
+                               "\nThe text has it under rising 沙瓦."
                                "\nThe cut 𡕢感 is cited. % Not the cut 祖峻"},
                 "n2": {"target": "01-01", "kind": "published_series_note", "text": "It also mentions 沙瓦."},
             },
@@ -373,7 +374,9 @@ class EditorialMigrationTests(unittest.TestCase):
         screen = suffixless_fanqie_screen(model)
         self.assertEqual([(r["spelling"], r["basis"], r["local_candidates"]) for r in screen["items"]],
                          [("沙瓦", "same_series_cut_spelling", ["a1"]),
-                          ("蘇果", "labelled_context", []), ("𡕢感", "labelled_context", [])])
+                          ("蘇果", "labelled_context", []), ("沙瓦", "same_series_cut_spelling", ["a1"]),
+                          ("𡕢感", "labelled_context", [])])
+        self.assertEqual(screen["open_same_spelling_counts"], {"citation_cue": 1, "no_citation_cue": 1})
 
     def test_bare_and_annotated_cuts_can_be_retained_without_inventing_a_pairing(self):
         text = "The cut 沙瓦.\nThe witness has 式任〈荏〉切. % omit 方〈芳〉廢切"
@@ -406,6 +409,14 @@ class EditorialMigrationTests(unittest.TestCase):
         del decision["work"]
         with self.assertRaisesRegex(ValueError, "preserve both transmitted spellers"):
             commentary_clauses("n", note["text"], [decision])
+
+    def test_tone_label_in_a_cut_context_is_not_a_reviewed_cut(self):
+        note = {"target": "28-05", "kind": "published_series_note", "text": "A distinct 去聲 cut."}
+        note["clauses"] = commentary_clauses("n", note["text"], [
+            {"original": "去聲 cut", "public": "departing-tone cut", "non_fanqie": "去聲"},
+        ])
+        item, = suffixless_fanqie_screen({"notes": {"n": note}, "attestations": {}})["items"]
+        self.assertEqual((item["spelling"], item["disposition"]), ("去聲", "reviewed_not_fanqie"))
 
     def test_phonological_screen_retains_polyphony_and_does_not_normalize_cut_graphs(self):
         shengfu = [{"source_row_number": "1", "normalized_character": "古", "normalized_fanqie": "公戶",

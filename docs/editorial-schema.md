@@ -229,12 +229,16 @@ explicit “cut” or “fanqie” label nearby, and 1,092 match a recorded cut 
 elsewhere in the same series. It also finds two cuts with interposed
 annotations. Both annotated forms (30-16 and 38-24) and the two bare
 *Lóngkān shǒujiàn* citations in 34-23 now retain their original written
-surfaces unpaired, with recorded reasons. Eight labelled bare cuts in
-01-14 through 03-04 are paired against matching local graph, work and
-reading evidence, and two are retained unpaired. Paired bare cuts keep
-both written spellers and do not print the suffix supplied by the
-evidence record. These screens do not establish 1,167 suffixless citations:
-the same-series spelling group in particular can include ordinary compounds or
+surfaces unpaired, with recorded reasons. All 75 labelled candidates
+have a disposition. Two, the lexical expression 火齊 and the tone label
+去聲, are not fanqie. Across the full noncontiguous screen, including
+one manually anchored variant outside the original candidate set, 52
+are paired and 29 retain the written cut without an unsupported reading.
+Paired bare cuts keep both written spellers and do not print the suffix
+supplied by the evidence record. The remaining 1,087 same-series string
+matches are candidates, not citations: 321 have an immediate “at” or
+“under” cue, and 766 do not. The cue prioritizes review; its presence or
+absence cannot classify a spelling on its own. The matches can include ordinary compounds or
 graph names. The detailed screen stays local; the public audit reports only
 aggregate counts.
 The 麻-rhyme cuts 側加切 and 鉏加切 and the 魚-rhyme cut 側魚切 are now
