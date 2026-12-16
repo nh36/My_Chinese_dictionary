@@ -159,8 +159,9 @@ The renderer substitutes only those reviewed spans; neighbouring claims
 remain untouched, and compatibility replay still reads the original passage.
 Clause IDs are anchored to the frozen note, not to the replacement wording.
 The first 55 wording decisions concern the opening chapter through 01-39.
-Additional decisions in 18-09 and 37-12 explain the limits of the graphic
-evidence for 施 and 拖 and state the readings of the firefly spelling 熠.
+Additional decisions in 18-09, 30-13 and 37-12 explain the limits of the
+graphic evidence for 施 and 拖, the argument for the 㪍 subgroup, and
+the readings of the firefly spelling 熠.
 The rest of the commentary has not been fully reviewed.
 
 The audit also inventories 506 candidate cut strings explicitly ending in
@@ -170,9 +171,8 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 231 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
-交 (16-06), 爻 (16-07), 夒 (16-27), 可 (18-01), 它/也 (18-09), 沙 (18-15),
-戈 (19-01), 允/夋 (34-23), 盍 (35-21) and 習 (37-12) are paired after checking each mention against
+Another 251, including the completed explicit-cut reviews below,
+are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
 without giving a witness-level locator; these still support the editorial
@@ -183,9 +183,9 @@ Ten older source rows name their work only in a citation heading; those
 now have a work ID, but remain unverified. If a locator names distinct
 cuts and no explicit cut was recorded for the gloss, the importer retains
 the whole locator without choosing its first cut.
-Of the 219 strings still awaiting review, 182 have
+Of the 198 strings still awaiting review, 162 have
 one matching inherited transcription in the same series,
-three have more than one, and 34 have none. This is a review order, not an
+three have more than one, and 33 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 The separate suffixless screen lists 1,167 two-graph mentions: 75 have an
@@ -244,6 +244,9 @@ The 12 explicit cuts in 16-27 and the 11 in 19-01 were checked, with eight
 paired in each. The 夒/獿 discussion preserves 奴交切 and 尼交切 separately;
 the 戈 discussion keeps the nasal-final comparisons distinct from the
 level-tone weapon reading.
+Ten of the 11 cuts in 16-09 are paired; 居效切 remains a distinct unpaired
+mention for the phonetic-left spelling. All ten in 30-13 are paired,
+including the separate checked cuts 薄孛切 and 蒲沒切.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source
