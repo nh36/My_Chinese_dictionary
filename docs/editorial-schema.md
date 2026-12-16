@@ -444,14 +444,32 @@ The pilot pins two distinct resources:
   `4bbe2b0faa9c36c2dfcfde00b595f09b88109178ca4318fe36588498046be23c`).
   Its 胡, 孤 and 顧 groups begin at `w137a0303`, `w137b0101` and
   `w415b0502`, with 30, 28 and 15 headed entries respectively. These
-  are consultation counts, not scan verification. In particular, retain
-  the written 戸吳切 in this transcription without assuming the scan
-  has the same speller form.
+  are consultation counts. On the NCL scan, 胡 begins on PDF p. 55
+  left and ends before 孤 on p. 56 right; 孤 begins and ends on p. 56
+  right, and 顧 is on p. 246 right. The printed totals at these
+  heads are thirty, twenty-eight, and fifteen. In the 胡 cut, the
+  flat-topped first speller is represented as 戸 in the consultation
+  transcription and as 戶 in existing dictionary citations; that
+  Unicode spelling difference alone is not evidence of competing cuts.
 
 The initial join finds 58 graph/reading matches, two additional-reading
 candidates and thirteen additional-graph candidates. Four of the matches
 have a conflicting cut spelling in the existing evidence; the join itself
-does not identify their cause. The comparison tool gives separately cited
+does not identify their cause. All four are this 戸/戶 difference
+(猢, 醐, 糊, 箶). The two additional-reading candidates, 狐 and 弧,
+have `hu` in the inherited dictionary against the pilot group value
+`ḫu`. Leave these forms unchanged pending a reading-specific decision.
+Of the graph candidates, 𪏻, 𠷞 and 𧇡 already appear in the inherited
+prose or gloss apparatus, not as structured lexical heads. The received
+vulgar spelling following 顧 is separately headed, even though its
+gloss calls it vulgar; do not confuse this with a variant mentioned
+inside another head's gloss. The comparison tool gives separately cited
 variants their own dispositions even when their displayed graph and reading
-coincide with an exact attestation. No pilot readings or attestations are
-promoted by these preliminary results.
+coincide with an exact attestation. The other graph candidates are not all
+the same kind: 𠂞 is headed but labelled ancient writing after 乎; 䉉
+is headed twice with different glosses; and the 胍 note mentions a
+second form without making it a head. The 古胡 group also has independent
+heads 𡗷, 𣲖, 𨬟, 箍 and 䐻. Resolve their appropriate series and
+reading-specific senses rather than treating shared small-rhyme membership
+as a common phonetic. No pilot readings or attestations are promoted by
+these preliminary results.
