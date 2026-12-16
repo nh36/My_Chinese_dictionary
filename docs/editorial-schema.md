@@ -174,7 +174,7 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 336, including the completed explicit-cut reviews below,
+Another 349, including the completed explicit-cut reviews below,
 are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
@@ -188,9 +188,9 @@ cuts and no explicit cut was recorded for the gloss, the importer retains
 the whole locator without choosing its first cut. A reviewed binding may
 select a cut that actually occurs in such a locator, with an explicit
 reason tied to that attachment; it does not change witness verification.
-Of the 78 strings still awaiting review, 65 have
+Of the 63 strings still awaiting review, 53 have
 one matching inherited transcription in the same series,
-three have more than one, and ten have none. This is a review order, not an
+one has more than one, and nine have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 The separate suffixless screen lists 1,167 two-graph mentions: 75 have an
@@ -277,6 +277,9 @@ meanings and the two uses of 丸 are distinguished at their cited cuts.
 Three cuts are paired in 30-16, five in 36-21, and all six screened cuts in
 38-24. The 旆 and 沛 mentions at 蒲蓋切 cite different works and lexical
 uses with the same authorial reading; the leafy 肺肺 notes remain distinct.
+All five cuts in 10-10 and 25-03 are paired, as are three of five in 32-28.
+The 樞 pivot remains distinct from the elm word, and the two 古患切
+mentions identify 貫 and 串 in their respective works.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source
