@@ -56,7 +56,8 @@ def audit(model: dict) -> dict:
         sid = target if note["scope"] == "series" else model["occurrences"][target]["series"]
         count(sid, "notes_by_scope", note["scope"])
         count(sid, "notes_by_disposition", note["disposition"])
-        if note["kind"] in {"printed_character_footnote", "printed_footnote", "published_series_commentary"}:
+        if note["kind"] in {"printed_character_footnote", "printed_series_footnote", "printed_footnote",
+                            "published_series_commentary"}:
             count(sid, "apparatus", note["kind"])
     for scope, table in scopes.items():
         table["distinct_inventory"] = {

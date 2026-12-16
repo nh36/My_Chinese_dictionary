@@ -144,12 +144,18 @@ def validate_inventory(model: dict, registry: dict) -> None:
             raise ValueError(f"Unattached editorial note: {nid}")
         if item["disposition"] not in {"public", "internal", "needs_classification"}:
             raise ValueError(f"Unclassified note disposition: {nid}")
+        if "body_note" in item:
+            body = notes.get(item["body_note"], {})
+            if (item["kind"] != "printed_series_footnote" or scope != "series"
+                    or body.get("kind") != "published_series_note" or body.get("target") != target
+                    or not body.get("text")):
+                raise ValueError(f"Invalid printed series footnote body: {nid}")
     if "layout" in model:
         validate_layout(model, registry)
 
 
 def validate_layout(model: dict, registry: dict) -> None:
-    targets = {"graph": model["occurrences"], "reading": model["readings"],
+    targets = {"graph": model["occurrences"], "reading": model["readings"], "series_note": model["notes"],
                "footnote": model["notes"], "work": registry["works"], "cross_reference": model["series"]}
     kinds = targets.keys() | {"literal", "root", "fanqie"}
     displayed = set()
@@ -168,6 +174,8 @@ def validate_layout(model: dict, registry: dict) -> None:
         if role == "footnote" and (type(model["notes"][key].get("number")) is not int
                                    or model["notes"][key]["number"] < 1):
             raise ValueError(f"Invalid layout footnote number: {key}")
+        if role == "series_note" and model["notes"][key]["scope"] != "series":
+            raise ValueError(f"Layout series note targets a character or reading: {key}")
         if role == "reading":
             if key in displayed:
                 raise ValueError(f"Duplicate layout reading: {key}")

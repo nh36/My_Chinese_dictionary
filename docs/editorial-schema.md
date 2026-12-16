@@ -91,10 +91,17 @@ instead. The semantic edition uses 10 pt upright glosses, italic readings,
 qualified source subscripts and explicit alphabetic footnote marks scoped to
 each numbered series, including repeat blocks. Three notes attached to
 comparative examples in 13-26 retain their printed locations and are queued
-without forcing those examples into the lexical inventory. Unclassified
-comments and unusual legacy typography remain in the replay data; most
-fanqie citations and bare work titles still require classification. The normal
-canonical build does not yet consume this inventory.
+without forcing those examples into the lexical inventory. The other
+printed footnotes comprise 13 character notes and 10 series notes about the
+phonetic value. The latter retain their printed footnote wrappers, with the
+body stored only in the linked series note. All 1,298 commentary passages
+have stable IDs and exact block provenance. Title, fanqie and cross-reference
+rendering inside those passages now reads the note text rather than a second
+layout copy; the summary's presentation counts cover top-level nodes only.
+Linkage is not claim classification. Unclassified comments and unusual
+legacy typography remain in the replay data; most fanqie citations and bare
+work titles still require classification. The normal canonical build does not
+yet consume this inventory.
 
 ## Coverage and source screening
 

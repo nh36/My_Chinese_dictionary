@@ -82,12 +82,12 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertIn(r"\textit{ṅa;}", replay(model))
         model["readings"]["r"]["transcription"] = "ṅaX"
         self.assertIn(r"\textit{ṅaX;}", replay(model))
-        self.assertIn(r"\dictreading{ṅaX};", render_semantic(model, {}))
+        self.assertIn(r"\dictreading{ṅaX};", render_semantic(model, {"works": {}}))
 
     def test_semantic_review_uses_structured_graph_reading_and_apparatus(self):
         body = r"""\gsctarget{01-01}
 \paragraph{\textoversetlarge{01-01}{\huge{古}}}
-{\large{ka}},
+{\large{ka}},\footnote{~A qualification on the phonetic value.}
 \textit{kuX} ‘of old’;
 故\footnote{An inherited note.}
 \textit{kuH} ‘cause’;
@@ -100,14 +100,27 @@ class EditorialMigrationTests(unittest.TestCase):
         manifest = {"entries": [{"gsc_id": "01-01", "kind": "integrated_entry", "rendered_latex": body}]}
         ledger = {"01-01": {"active_document_plan": "yes", "series_reconciliation": "complete", "notes": ""}}
         registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_text())
-        model = migrate(document, manifest, ledger, [], registry)
+        commentary = r"\textit{Guangyun}: 古暮切 (\textit{kuH}); see \gsclink{01-01}."
+        records = [{"id": "01-01", "curated_entry": {
+            "published_series_commentary": {"text": commentary},
+            "published_series_note": {"text": "A qualification on the phonetic value."},
+        }}]
+        model = migrate(document, manifest, ledger, records, registry)
         self.assertEqual(replay(model), document)
         note, = [n for n in model["notes"].values() if n["kind"] == "printed_character_footnote"]
         self.assertEqual(model["occurrences"][note["target"]]["graph_tokens"], ["故"])
         rendered = render_semantic(model, registry)
-        self.assertIn(r"\dictgraph{故}\dictcharfootnote{a}{An inherited note.}", rendered)
+        self.assertIn(r"\dictgraph{故}\dictcharfootnote{b}{An inherited note.}", rendered)
         self.assertIn(r"\dicttranslit{ka}", rendered)
         self.assertIn(r"\dictreading{kuX}\space\dictgloss{of old};", rendered)
         self.assertIn(r"\dictwork{Guǎngyùn}: \dictfanqie{kuH}{古暮切}; see \dictxref{01-01}", rendered)
         self.assertNotIn(r"\dictreading{kuH}\dictattestation", rendered)
         self.assertEqual(alphabetic_marker(27), "aa")
+        node, = [node for node in model["layout"] if "series_note" in node]
+        model["notes"][node["series_note"]]["text"] = "Source comparison revised."
+        self.assertIn(r"\par Source comparison revised.", render_semantic(model, registry))
+        self.assertIn(r"\par Source comparison revised.", replay(model))
+        wrapper, = [n for n in model["notes"].values() if n["kind"] == "printed_series_footnote"]
+        self.assertNotIn("text", wrapper)
+        model["notes"][wrapper["body_note"]]["text"] = "Revised phonetic qualification."
+        self.assertIn(r"\dictcharfootnote{a}{~Revised phonetic qualification.}", render_semantic(model, registry))

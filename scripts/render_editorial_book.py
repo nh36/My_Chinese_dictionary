@@ -6,8 +6,8 @@ import argparse
 import json
 from pathlib import Path
 
-from editorial_model import validate_inventory
-from migrate_editorial_inventory import replay
+from editorial_model import title_aliases, validate_inventory
+from migrate_editorial_inventory import footnote_text, prose_nodes, replay
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -60,10 +60,21 @@ def alphabetic_marker(number: int) -> str:
     return marker
 
 
+def semantic_layout(model: dict, registry: dict):
+    aliases = title_aliases(registry)
+    for node in model["layout"]:
+        if note_id := node.get("series_note"):
+            note = model["notes"][note_id]
+            if note["disposition"] != "internal":
+                yield from prose_nodes(note["text"], aliases, model["series"])
+        else:
+            yield node
+
+
 def render_semantic(model: dict, registry: dict) -> str:
     nodes = []
     labels = set()
-    for node in model["layout"]:
+    for node in semantic_layout(model, registry):
         if "literal" in node:
             nodes.append(node["literal"])
             continue
@@ -85,7 +96,8 @@ def render_semantic(model: dict, registry: dict) -> str:
             continue
         if footnote := node.get("footnote"):
             note = model["notes"][footnote]
-            nodes.append(rf"\dictcharfootnote{{{alphabetic_marker(note['number'])}}}{{{note['text']}}}")
+            body = footnote_text(model["notes"], footnote)
+            nodes.append(rf"\dictcharfootnote{{{alphabetic_marker(note['number'])}}}{{{body}}}")
             continue
         reading = model["readings"][node["reading"]]
         nodes.append(rf"\dictreading{{{reading['transcription']}}}")

@@ -181,6 +181,13 @@ def presentation_spans(text, spans, starts, line_offsets, occurrences, owner_by_
     return results
 
 
+def footnote_text(notes: dict, nid: str) -> str:
+    note = notes[nid]
+    if "body_note" in note:
+        return "~" + notes[note["body_note"]]["text"]
+    return note["text"]
+
+
 def replay(model: dict) -> str:
     """Round-trip the legacy presentation; semantic formatting is a separate pass."""
     parts = []
@@ -199,7 +206,10 @@ def replay(model: dict) -> str:
             parts.append(root["prefix"] + root["text"] + "}")
             continue
         if "footnote" in node:
-            parts.append(r"\footnote{" + model["notes"][node["footnote"]]["text"] + "}")
+            parts.append(r"\footnote{" + footnote_text(model["notes"], node["footnote"]) + "}")
+            continue
+        if "series_note" in node:
+            parts.append(model["notes"][node["series_note"]]["text"])
             continue
         reading = model["readings"][node["reading"]]
         argument = node.get("legacy_argument", reading["transcription"] + node.get("italic_suffix", ""))
@@ -337,6 +347,10 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         line_offsets.append(match.end())
     placements = presentation_spans(text, spans, starts, line_offsets, occurrences, owner_by_line,
                                     occurrences_by_line, notes, exceptions, reviewed.get("footnotes", {}))
+    series_footnotes = {
+        (start + len(r"\footnote{~"), end - 1): node["footnote"]
+        for start, end, node in placements if "footnote" in node and text.startswith(r"\footnote{~", start)
+    }
     reading_index = defaultdict(list)
     observed = list(reading_candidates(text))
     reviewed_readings = reviewed.get("readings", {})
@@ -406,20 +420,13 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             reading_index[sid, tokens[0], value].append((rid, gloss))
     if resolved_locators != reviewed_readings.keys() | non_display.keys():
         raise ValueError("Unused reading dispositions")
-    layout, position = [], 0
-    for start, end, node in sorted(placements, key=lambda span: span[:2]):
-        if start < position:
-            if "reading" in node:
-                raise ValueError(f"Overlapping display reading at offset {start}")
-            exceptions.append({"kind": "legacy_presentation_spans_overlap", "offset": start, **node})
-            continue
-        layout.extend(prose_nodes(text[position:start], aliases, series))
-        layout.append(node)
-        position = end
-    layout.extend(prose_nodes(text[position:], aliases, series))
-    model["layout"] = layout
-
     graph_index = defaultdict(list)
+    blocks_by_series = defaultdict(list)
+    for first, last, bid, block in spans:
+        body = block["rendered_latex"].strip()
+        offset = text.index(body, line_offsets[first - 1],
+                            line_offsets[last] if last < len(line_offsets) else len(text))
+        blocks_by_series[block["gsc_id"]].append((bid, offset, body))
     for oid, occurrence in occurrences.items():
         if len(occurrence["graph_tokens"]) == 1:
             graph_index[occurrence["series"], occurrence["graph_tokens"][0]].append(oid)
@@ -440,10 +447,27 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             if not isinstance(note, dict) or not note.get("text"):
                 continue
             nid = mint_id("note", TAG, sid, key)
+            passage = note["text"]
+            matching = [(bid, offset + match.start()) for bid, offset, body in blocks_by_series[sid]
+                        for match in re.finditer(re.escape(passage), body)]
+            locator = {"series": sid, "legacy_field": key}
+            if len(matching) == 1:
+                bid, start = matching[0]
+                locator.update(block=bid, baseline_line=bisect_right(line_offsets, start))
+                end = start + len(passage)
+                if key == "published_series_note" and (footnote := series_footnotes.get((start, end))):
+                    notes[footnote].update(body_note=nid, kind="printed_series_footnote",
+                                           scope="series", target=sid)
+                    del notes[footnote]["text"]
+                else:
+                    placements.append((start, end, {"series_note": nid}))
+            else:
+                exceptions.append({"kind": "legacy_series_note_span_unresolved", "note": nid,
+                                   "series": sid, "match_count": len(matching)})
             notes[nid] = {"scope": "series", "target": sid, "kind": key,
-                          "disposition": "needs_classification", "text": note["text"],
+                          "disposition": "needs_classification", "text": passage,
                           "citations": note.get("sources", []),
-                          "provenance": {"series": sid, "legacy_field": key}}
+                          "provenance": locator}
         for i, note in enumerate(effective_entry.get("normalized_notes") or ()):
             text_value = note.get("text")
             if not text_value:
@@ -514,6 +538,19 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             }
             readings[rid].update(status="attested", verification="verified")
 
+    layout, position = [], 0
+    for start, end, node in sorted(placements, key=lambda span: span[:2]):
+        if start < position:
+            if "reading" in node or "series_note" in node:
+                raise ValueError(f"Overlapping reading or series note at offset {start}: {node}")
+            exceptions.append({"kind": "legacy_presentation_spans_overlap", "offset": start, **node})
+            continue
+        layout.extend(prose_nodes(text[position:start], aliases, series))
+        layout.append(node)
+        position = end
+    layout.extend(prose_nodes(text[position:], aliases, series))
+    model["layout"] = layout
+
     by_reading = defaultdict(list)
     for key, attestation in attestations.items():
         if attestation["verification"] == "verified":
@@ -533,7 +570,8 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         "attestation_statuses": dict(Counter(r["verification"] for r in attestations.values())),
         "presentation_counts": dict(Counter(
             key for node in layout for key in
-            ("graph", "root", "reading", "footnote", "work", "cross_reference", "fanqie") if key in node
+            ("graph", "root", "reading", "footnote", "series_note", "work", "cross_reference", "fanqie")
+            if key in node
         )),
         "printed_character_footnotes": sum(n["kind"] == "printed_character_footnote" for n in notes.values()),
     }
