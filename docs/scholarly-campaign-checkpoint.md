@@ -1,8 +1,8 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 1,193 bounded series
-reviews complete and 112 remaining. Of the 1,305 identifiers, 1,290 are
+It covers 1,305 historical series identifiers, with 1,202 bounded series
+reviews complete and 103 remaining. Of the 1,305 identifiers, 1,290 are
 in the canonical document plan and 15 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
 13 have none. The three originally flagged as cross-reference-only have
@@ -3993,8 +3993,15 @@ The bowing reading of 稽 follows exact 䭬; retain the distinct inherited
 䭫 spelling. Keep the three exact 䀢 cuts, two 楷 and 湝 cuts each,
 and five 比 cuts with their reading-specific definitions.
 
-**Next review batches.** Chapters 27 and 28 have nine open positions
-between them, followed by 12 in chapter 29.
+**Chapters 27 and 28 complete.** Nine newly reviewed positions. Keep
+the four 幾 cuts, two 欷 cuts and the reading-specific glosses of 非,
+騑, 菲 and 蜚. The interrogative 豈 is exact; the joy reading is a
+comparison. Correct the 蟻 link to 18-05. In the 韋 group, exact 讆
+follows 㦣 for sleep-talking rather than 衛 for guarding. In the 畾
+group, rising 累 follows 絫 for piling up or a small weight.
+
+**Next review batch.** Chapter 29 has 12 open positions, followed
+by 27 across chapters 30–32.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

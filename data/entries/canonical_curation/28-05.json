@@ -600,7 +600,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hiwɨy",
+          "english": "soft leather; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 213, 雨非切",
+              "url": "https://ytenx.org/kyonh/sieux/213/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "違",
@@ -996,7 +1010,8 @@
         "status": "investigate-bs-not-in-mand2mc",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "hiwɨy"
+          "hiwɨy",
+          "hiwɨyH"
         ],
         "mand2mc_nwh_forms": [
           "hiwɨy"
@@ -1168,7 +1183,7 @@
         "semantic_component": "囗"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{cla˸}quy₈}},",
-      "render_latex": "圍\t%wei2 / wéi\n{\\large{\\textsuperscript{cla˸}quy₈}},\n\\textit{hiwɨy};\t%0571g",
+      "render_latex": "圍\t%wei2 / wéi\n{\\large{\\textsuperscript{cla˸}quy₈}},\n\\textit{hiwɨy};\t%0571g\n\\textit{hiwɨyH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "囗",
         "phonetic_component": "韋",
@@ -1206,7 +1221,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "韋"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hiwɨy",
+          "english": "guard, enclose or surround",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 213, 雨非切",
+              "url": "https://ytenx.org/kyonh/sieux/213/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "hiwɨyH",
+          "english": "surround",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2277, 于貴切",
+              "url": "https://ytenx.org/kyonh/sieux/2277/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "幃",
@@ -2096,7 +2137,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "韋"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hiwɨyH",
+          "english": "woof as opposed to warp; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2277, 于貴切",
+              "url": "https://ytenx.org/kyonh/sieux/2277/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "葦",
@@ -3280,7 +3335,21 @@
         "base_root": "quat",
         "ordinal": 5,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫiweyH",
+          "english": "guard, protect or border; also a place name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2386, 于歲切",
+              "url": "https://ytenx.org/kyonh/sieux/2386/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "讆",
@@ -3361,7 +3430,21 @@
         "source": "ids_inferred_phonetic_parent",
         "phonetic_hint": "衛"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫiweyH",
+          "english": "speak in sleep, as for preceding 㦣",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2386, 于歲切",
+              "url": "https://ytenx.org/kyonh/sieux/2386/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "躗",
@@ -5027,5 +5110,23 @@
     "base_root": "quy",
     "ordinal": 8,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Both tones of 圍 are exact. The departing cut overlaps with the level gloss for surrounding, not with the weft gloss of exact 緯. The inherited rising 緯 is comparative. The later written group 衛 has a distinct 去聲 cut. In that cut the exact 讆 follows 㦣 for sleep-talking, not the guard gloss of 衛.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "28-05, p. 292"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 571, 342"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 213, 2277, 2386"
+      }
+    ]
   }
 }

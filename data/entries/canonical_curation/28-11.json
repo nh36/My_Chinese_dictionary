@@ -640,7 +640,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ciwiy",
+          "english": "a short-tailed bird",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 172, 職追切",
+              "url": "https://ytenx.org/kyonh/sieux/172/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "推",
@@ -1030,7 +1044,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "dzwəy"
+          "dzwəy",
+          "tshwəy"
         ],
         "mand2mc_nwh_forms": [
           "dzwəy"
@@ -1304,7 +1319,7 @@
         "semantic_component": "山"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{mon˸}tur}},",
-      "render_latex": "崔\t%cui1 / cuī\n{\\large{\\textsuperscript{mon˸}tur}},\n\\textit{dzwəy};\t%0575d'",
+      "render_latex": "崔\t%cui1 / cuī\n{\\large{\\textsuperscript{mon˸}tur}},\n\\textit{dzwəy};\t%0575d'\n\\textit{tshwəy};",
       "wiktionary_semantic_validation": {
         "semantic_component": "山",
         "phonetic_component": "隹",
@@ -1386,7 +1401,33 @@
         "base_root": "tsuy",
         "ordinal": 1,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tshwəy",
+          "english": "a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 372, 倉回切",
+              "url": "https://ytenx.org/kyonh/sieux/372/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "dzwəy",
+          "english": "high or rugged, in 崔嵬",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 375, 昨回切",
+              "url": "https://ytenx.org/kyonh/sieux/375/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "䳡",
@@ -1600,7 +1641,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ciwiy"
+          "ciwiy",
+          "swinX"
         ],
         "mand2mc_nwh_forms": [
           "ciwiy"
@@ -1694,7 +1736,7 @@
         "semantic_component": "鳥"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{av·}tur}},",
-      "render_latex": "鵻\t%zhui1\n{\\large{\\textsuperscript{av·}tur}},\n\\textit{ciwiy};\t%0575f",
+      "render_latex": "鵻\t%zhui1\n{\\large{\\textsuperscript{av·}tur}},\n\\textit{ciwiy};\t%0575f\n\\textit{swinX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1705,7 +1747,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "隹"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ciwiy",
+          "english": "a kind of bird",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 172, 職追切",
+              "url": "https://ytenx.org/kyonh/sieux/172/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "swinX",
+          "english": "the bird called 祝鳩",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1486, 思尹切",
+              "url": "https://ytenx.org/kyonh/sieux/1486/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "錐",
@@ -2865,7 +2933,33 @@
         "base_root": "quiy",
         "ordinal": 1,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiwiy",
+          "english": "only",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 166, 以追切",
+              "url": "https://ytenx.org/kyonh/sieux/166/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "yiwiyX",
+          "english": "assent",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1276, 以水切",
+              "url": "https://ytenx.org/kyonh/sieux/1276/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "蓷",
@@ -3940,7 +4034,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "lwiyX",
-          "yiwiyH"
+          "yiwiyH",
+          "yuwH"
         ],
         "mand2mc_nwh_forms": [
           "lwiyX",
@@ -4113,7 +4208,7 @@
         "semantic_component": "虫"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{serp·}tur}},",
-      "render_latex": "蜼\t%wei4\n{\\large{\\textsuperscript{serp·}tur}},\n\\textit{lwiyX};\t%0575q\n\\textit{yiwiyH};",
+      "render_latex": "蜼\t%wei4\n{\\large{\\textsuperscript{serp·}tur}},\n\\textit{lwiyX};\t%0575q\n\\textit{yiwiyH};\n\\textit{yuwH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "虫",
         "phonetic_component": "隹",
@@ -4151,7 +4246,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "隹"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lwiyX",
+          "english": "a long-tailed monkey with an upturned nose",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1267, 力軌切",
+              "url": "https://ytenx.org/kyonh/sieux/1267/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "yiwiyH",
+          "english": "a long-tailed monkey with an upturned nose",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2244, 以醉切",
+              "url": "https://ytenx.org/kyonh/sieux/2244/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "yuwH",
+          "english": "a long-tailed monkey with an upturned nose",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3056, 余救切",
+              "url": "https://ytenx.org/kyonh/sieux/3056/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "椎",
@@ -7814,5 +7947,23 @@
     "base_root": "tur",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 鵻 cuts name birds; the rising definition specifically cites 祝鳩. All three exact 蜼 cuts describe a long-tailed monkey. The two exact 崔 cuts distinguish the surname and the topographical word. Exact 唯 separates restriction from assent; the inherited voiceless comparison does not add a third exact head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "28-11, p. 293"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 575"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1267, 1276, 1486, 166, 172, 2244, 3056, 372, 375"
+      }
+    ]
   }
 }

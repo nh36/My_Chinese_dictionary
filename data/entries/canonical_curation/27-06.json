@@ -411,7 +411,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "xiɨy",
+          "english": "hope, stop or be rare; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 220, 香衣切",
+              "url": "https://ytenx.org/kyonh/sieux/220/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "悕",
@@ -605,7 +619,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "希"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "xiɨy",
+          "english": "wish or grieve",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 220, 香衣切",
+              "url": "https://ytenx.org/kyonh/sieux/220/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "晞",
@@ -724,7 +752,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "希"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "xiɨy",
+          "english": "dry in the sun",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 220, 香衣切",
+              "url": "https://ytenx.org/kyonh/sieux/220/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "欷",
@@ -738,7 +780,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "xiɨy"
+          "xiɨy",
+          "xiɨyH"
         ],
         "mand2mc_nwh_forms": [
           "xiɨy"
@@ -844,7 +887,7 @@
         "semantic_component": "欠"
       },
       "transliteration_latex": "{\\large{qy₁₂\\textsuperscript{·dehab}}},",
-      "render_latex": "欷\t%xi1\n{\\large{qy₁₂\\textsuperscript{·dehab}}},\n\\textit{xiɨy};\t%0549d",
+      "render_latex": "欷\t%xi1\n{\\large{qy₁₂\\textsuperscript{·dehab}}},\n\\textit{xiɨy};\t%0549d\n\\textit{xiɨyH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -855,7 +898,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "希"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "xiɨy",
+          "english": "sob or sigh, in 歔欷",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 220, 香衣切",
+              "url": "https://ytenx.org/kyonh/sieux/220/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "xiɨyH",
+          "english": "sob or sigh, in 歔欷",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2288, 許既切",
+              "url": "https://ytenx.org/kyonh/sieux/2288/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "狶",
@@ -1211,7 +1280,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "希"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "xiɨy",
+          "english": "a pig",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 220, 香衣切",
+              "url": "https://ytenx.org/kyonh/sieux/220/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "xiɨyX",
+          "english": "the word for pig in Chu, also written 狶",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1321, 虛豈切",
+              "url": "https://ytenx.org/kyonh/sieux/1321/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "睎",
@@ -2133,5 +2228,23 @@
     "base_root": "qy",
     "ordinal": 12,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Both 欷 cuts are exact; they name the same sobbing expression. The rising 豨 explicitly identifies a Chu word and cites 狶, not an additional independent exact 狶 head. The comparison with the needlework spelling 黹 (\\gsclink{27-07}) does not transfer its phonetic analysis to 希.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "27-06, p. 287"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 549"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1321, 220, 2288"
+      }
+    ]
   }
 }

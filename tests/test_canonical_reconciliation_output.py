@@ -71,6 +71,11 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertRegex(diverge, r'\n㔞\n[^\n]+\n\\textit\{khweay\} ‘strong')
         self.assertRegex(diverge, r'\n䓙\n[^\n]+\n\\textit\{khwea\} ‘mixed')
 
+    def test_rising_lei_retains_the_definition_of_its_witness(self):
+        body = self.entry('28-15').split(r'\item {\Large{累}}', 1)[1].split(r'\par ', 1)[0]
+        self.assertIn(r'\textit{liweX} ‘pile up; also a small weight, as for preceding 絫’', body)
+        self.assertIn(r'\textit{liweH} ‘implicate or punish by association’', body)
+
     def test_self_nose_and_ji_keep_their_own_printed_tables(self):
         body = self.entry('26-30')
         self_part = body.split(r'\par ', 1)[0]

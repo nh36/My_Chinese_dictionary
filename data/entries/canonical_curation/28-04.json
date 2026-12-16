@@ -246,7 +246,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwəy",
+          "english": "turn, go against or go astray; also in a place name and surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 367, 戶恢切",
+              "url": "https://ytenx.org/kyonh/sieux/367/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "廻",
@@ -334,7 +348,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ḫwəy"
+          "ḫwəy",
+          "ḫwəyH"
         ],
         "mand2mc_nwh_forms": [
           "ḫwəy"
@@ -487,7 +502,7 @@
         "semantic_component": "辵"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{amb·}quy₇}},",
-      "render_latex": "迴\t%hui2 / huí\n{\\large{\\textsuperscript{amb·}quy₇}},\n\\textit{ḫwəy};\t%0542c",
+      "render_latex": "迴\t%hui2 / huí\n{\\large{\\textsuperscript{amb·}quy₇}},\n\\textit{ḫwəy};\t%0542c\n\\textit{ḫwəyH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "辵",
         "phonetic_component": "回",
@@ -518,7 +533,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "回"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwəy",
+          "english": "turn back or return",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 367, 戶恢切",
+              "url": "https://ytenx.org/kyonh/sieux/367/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫwəyH",
+          "english": "bend; also written 匯",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2520, 胡對切",
+              "url": "https://ytenx.org/kyonh/sieux/2520/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "徊",
@@ -625,7 +666,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "回"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwəy",
+          "english": "pace back and forth, in 徘徊",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 367, 戶恢切",
+              "url": "https://ytenx.org/kyonh/sieux/367/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "洄",
@@ -744,7 +799,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "回"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwəy",
+          "english": "flow upstream or against the current",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 367, 戶恢切",
+              "url": "https://ytenx.org/kyonh/sieux/367/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "蛔",
@@ -1286,5 +1355,23 @@
     "base_root": "quy",
     "ordinal": 7,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact level 迴 is the returning word; 胡對 gives the separate bending gloss and explicitly cites 匯. Keep 廻 as an inherited spelling; the two exact cuts cannot be assigned automatically to it. The water and walking graphs have separate glosses despite the shared cut.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "28-04, p. 292"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 542"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2520, 367"
+      }
+    ]
   }
 }

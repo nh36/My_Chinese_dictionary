@@ -3911,6 +3911,18 @@ follows 𥀹; it does not remove a reading. The 形甸 witness supports
 the inherited voiced departing display for 晛 without making it an
 exact Guangyun head there.
 
+### Chapters 27 and 28
+
+The book still has 9,878 parsed occurrences across 1,288 series.
+Fifteen frozen keys expand, with no prior canonical or frozen
+readings lost. The original-hand comparison is unchanged. The frozen
+totals are 5,268 exact, 1,043 partial, 36 different and 130 adjudicated
+literal no-reading keys.
+
+The exact 讆 in the 韋 branch follows 㦣 for sleep-talking. Rising 累
+follows 絫 for piling up or a small weight. Neither gloss is inferred
+from the adjacent but differently defined reading.
+
 ### Chapter 26: 旨 through 米
 
 The book still has 9,878 parsed occurrences across 1,288 series.
