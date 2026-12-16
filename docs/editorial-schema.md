@@ -163,16 +163,16 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 121 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
-交 (16-06) and 爻 (16-07) are paired after checking each mention against
+Another 137 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
+交 (16-06), 爻 (16-07) and 盍 (35-21) are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
 without giving a witness-level locator; these still support the editorial
 interpretation without changing the source record's `unspecified` status.
 They are counted as reviewed interpretations of inherited evidence, not
-as new witness verifications. Of the 369 strings still awaiting review, 302 have
+as new witness verifications. Of the 347 strings still awaiting review, 283 have
 one matching inherited transcription in the same series,
-four have more than one, and 63 have none. This is a review order, not an
+four have more than one, and 60 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 For example, the two 麻-rhyme cuts discussed under 䶥 are not paired here
@@ -197,6 +197,11 @@ the renderer leaves the cited cuts unchanged.
   覩動切 are paired at their own mentions.
 - 朱用切 for 偅/踵 and 徒東切 for the cloth-producing sense of 橦:
   the available same-cut records concern other graphs.
+
+All 22 explicit cuts in 35-21 were checked; 16 are paired and six are
+retained with recorded exceptions. The distinct cuts 丘倨切, 近倨切 and
+丘據切 remain visible in the 㧁 witness comparison rather than being
+silently treated as one attestation.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source

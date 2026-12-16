@@ -301,7 +301,8 @@ def main() -> None:
             "status": "exact_compatibility_replay", "baseline_ref": model.get("baseline_ref"),
             "sha256": sha256(baseline).hexdigest(),
             "reviewed_public_changes": dict(Counter(c["kind"] for note in model["notes"].values()
-                                                     for c in note.get("clauses", ()))),
+                                                     for c in note.get("clauses", ())
+                                                     if c["kind"] != "reviewed_unpaired_fanqie")),
         }
     if args.shengfu:
         cuts = {item["transmitted"] for item in result["explicit_fanqie_review"]["items"]}
