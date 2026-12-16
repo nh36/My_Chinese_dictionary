@@ -174,7 +174,7 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 300, including the completed explicit-cut reviews below,
+Another 306, including the completed explicit-cut reviews below,
 are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
@@ -188,9 +188,9 @@ cuts and no explicit cut was recorded for the gloss, the importer retains
 the whole locator without choosing its first cut. A reviewed binding may
 select a cut that actually occurs in such a locator, with an explicit
 reason tied to that attachment; it does not change witness verification.
-Of the 130 strings still awaiting review, 106 have
+Of the 114 strings still awaiting review, 99 have
 one matching inherited transcription in the same series,
-three have more than one, and 21 have none. This is a review order, not an
+three have more than one, and 12 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 The separate suffixless screen lists 1,167 two-graph mentions: 75 have an
@@ -199,9 +199,13 @@ elsewhere in the same series. These are candidates, not 1,167 established
 citations: the second group in particular can include ordinary compounds or
 graph names. The detailed screen stays local; the public audit reports only
 aggregate counts.
-For example, the two 麻-rhyme cuts discussed under 䶥 are not paired here
-merely because other graphs in 01-57 have those cuts. The separate 魚-rhyme
-cut 側魚切 has a matching 䶥 record and is paired.
+The 麻-rhyme cuts 側加切 and 鉏加切 and the 魚-rhyme cut 側魚切 are now
+paired from matching 䶥 records, not from other graphs under those cuts.
+The exact alternate cut 才都切 and the inconsistent 𧇣/𧇿 index spellings
+remain among three recorded exceptions in 01-57. Ten of 15 explicit cuts
+in 01-08 and four of six in 10-31 are paired; the uncertain 丘之切 for 抾
+is not counted as a separate reading, and 愞 is not identified with 懦
+on the strength of the cited variant statement.
 All 22 explicit cuts in 16-07 were checked; 12 are paired and ten are
 retained with recorded exceptions. The *Guǎngyùn* 于罪切 for 倄 is paired
 without extending its verification to the other cuts in the comparison.
