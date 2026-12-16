@@ -144,3 +144,35 @@ def validate_inventory(model: dict, registry: dict) -> None:
             raise ValueError(f"Unattached editorial note: {nid}")
         if item["disposition"] not in {"public", "internal", "needs_classification"}:
             raise ValueError(f"Unclassified note disposition: {nid}")
+    if "layout" in model:
+        validate_layout(model, registry)
+
+
+def validate_layout(model: dict, registry: dict) -> None:
+    targets = {"graph": model["occurrences"], "reading": model["readings"],
+               "footnote": model["notes"], "work": registry["works"], "cross_reference": model["series"]}
+    kinds = targets.keys() | {"literal", "root", "fanqie"}
+    displayed = set()
+    for node in model["layout"]:
+        roles = kinds & node.keys()
+        if len(roles) != 1:
+            raise ValueError(f"Layout node has no unique role: {sorted(node)}")
+        role, = roles
+        key = node[role]
+        if role in targets and key not in targets[role]:
+            raise ValueError(f"Unknown layout {role}: {key}")
+        if role == "root" and key not in model["occurrences"].get(node.get("occurrence"), {}).get(
+            "transliterations", {}
+        ):
+            raise ValueError(f"Unknown layout transliteration: {key}")
+        if role == "footnote" and (type(model["notes"][key].get("number")) is not int
+                                   or model["notes"][key]["number"] < 1):
+            raise ValueError(f"Invalid layout footnote number: {key}")
+        if role == "reading":
+            if key in displayed:
+                raise ValueError(f"Duplicate layout reading: {key}")
+            displayed.add(key)
+            if "sense" in node and model["senses"].get(node["sense"], {}).get("reading") != key:
+                raise ValueError(f"Layout sense does not belong to reading: {key}")
+    if displayed != model["readings"].keys():
+        raise ValueError("Layout does not display all readings")

@@ -14,15 +14,22 @@ from unicodedata import category
 from audit_retrospective_editions import extract_surface
 from editorial_model import VERSION, earliest_verified, mint_id, title_aliases, validate_inventory
 from inventory_editorial_baseline import ROOT, reading_candidates
-from inventory_tex import extract_paragraph_metadata, split_latex_comment
+from inventory_tex import extract_paragraph_metadata, parse_braced, split_latex_comment
 
 
 TAG = "scholarly-reconciliation-baseline"
 XREF = re.compile(r"\\gsclink\{(\d\d-\d\d)\}")
 SEMANTIC = re.compile(r"\\textsuperscript\{([^{}]*)\}")
 READING_PREFIX = re.compile(r"\\textit\s*\{")
-GRAPH_TAIL = re.compile(r"\s+(?:\{*\\large\b|\\textit\b)|\s+=\s+")
+GRAPH_TAIL = re.compile(r"\s+(?:\{*\\large\b|\\textit\b)|\s+=\s+|\s*\\footnote\b")
 FANQIE = re.compile(r"([\u3400-\u9fff]{2}[切反])")
+PROSE_MACRO = re.compile(
+    r"(?P<cut>[\u3400-\u9fff]{2}[切反])\s*\(\\textit\{(?P<interpretation>[^{}\n]+)\}\)"
+    r"|\\textit\{(?P<title>[^{}\n]+)\}"
+    r"|\\gsclink\{(?P<target>\d\d-\d\d)\}"
+)
+BRACED_ROOT = re.compile(r"\\large\s*(?=\{)")
+FOOTNOTE = re.compile(r"(?<!\\)\\footnote(?=\{)")
 LEGACY_DECISIONS = ("canonical_scoped_decisions", "canonical_graph_decisions",
                     "canonical_reading_decisions", "inherited_reading_decisions")
 
@@ -89,6 +96,91 @@ def register_manifest(text: str, manifest: dict) -> list:
     return spans
 
 
+def presentation_spans(text, spans, starts, line_offsets, occurrences, owner_by_line,
+                       occurrences_by_line, notes, exceptions, reviewed_footnotes):
+    results = []
+    for oid, item in occurrences.items():
+        line = item["provenance"]["baseline_line"]
+        start = line_offsets[line - 1]
+        end = line_offsets[line] if line < len(line_offsets) else len(text)
+        code = split_latex_comment(text[start:end])[0]
+        expression = item["graphic_expression"]
+        index = code.find(expression)
+        if index < 0:
+            exceptions.append({"kind": "legacy_graph_span_unresolved", "occurrence": oid})
+            continue
+        if code.count(expression) != 1 and item["role"] != "head":
+            exceptions.append({"kind": "legacy_graph_span_ambiguous", "occurrence": oid})
+            continue
+        results.append((start + index, start + index + len(expression), {"graph": oid}))
+
+    for (_, line), oid in owner_by_line.items():
+        start = line_offsets[line - 1]
+        end = line_offsets[line] if line < len(line_offsets) else len(text)
+        code = split_latex_comment(text[start:end])[0]
+        code = re.split(r"\\(?:textit|footnote|baxtersagartnote)\b", code, maxsplit=1)[0]
+        for root in BRACED_ROOT.finditer(code):
+            try:
+                body, stop = parse_braced(code, root.end())
+            except ValueError:
+                window = text[start:line_offsets[min(line + 1, len(line_offsets) - 1)]]
+                try:
+                    body, stop = parse_braced(window, root.end())
+                except ValueError:
+                    exceptions.append({"kind": "legacy_transliteration_span_unresolved", "line": line,
+                                       "occurrence": oid, "raw": code.strip()})
+                    continue
+            token = mint_id("root", oid, str(line), str(root.start()))
+            occurrences[oid].setdefault("transliterations", {})[token] = {
+                "text": body, "prefix": root[0] + "{",
+                "semantic_component_surfaces": SEMANTIC.findall(body),
+            }
+            results.append((start + root.start(), start + stop, {"occurrence": oid, "root": token}))
+
+    order = Counter()
+    used_footnotes = set()
+    for match in FOOTNOTE.finditer(text):
+        line = bisect_right(line_offsets, match.start())
+        block_index = bisect_right(starts, line) - 1
+        if block_index < 0:
+            continue
+        start, end, bid, block = spans[block_index]
+        if not start <= line <= end:
+            continue
+        prefix = text[line_offsets[line - 1]:match.start()]
+        if split_latex_comment(prefix)[1] is not None:
+            continue
+        try:
+            body, note_end = parse_braced(text, match.end())
+        except ValueError:
+            exceptions.append({"kind": "legacy_footnote_span_unresolved", "line": line})
+            continue
+        sid = block["gsc_id"]
+        located = occurrences_by_line[line]
+        owner = owner_by_line.get((sid, line)) or (located[0] if len(located) == 1 else None)
+        if decision := reviewed_footnotes.get(str(line)):
+            candidates = [oid for oid in occurrences_by_line[decision["graph_line"]]
+                          if occurrences[oid]["block"] == bid
+                          and occurrences[oid]["graph_tokens"] == [decision["graph"]]]
+            if len(candidates) != 1 or body != decision["text"]:
+                raise ValueError(f"Stale reviewed footnote anchor: {line}")
+            owner = candidates[0]
+            used_footnotes.add(str(line))
+        nid = mint_id("note", bid, str(line - start), str(len(prefix)))
+        order[sid] += 1
+        if not owner:
+            exceptions.append({"kind": "legacy_footnote_anchor_unresolved", "note": nid, "line": line})
+        notes[nid] = {"scope": "occurrence" if owner else "series", "target": owner or sid,
+                      "kind": "printed_character_footnote" if owner else "printed_footnote",
+                      "text": body, "number": order[sid],
+                      "disposition": "public" if owner else "needs_classification",
+                      "provenance": {"baseline_line": line, "block": bid}}
+        results.append((match.start(), note_end, {"footnote": nid}))
+    if used_footnotes != reviewed_footnotes.keys():
+        raise ValueError("Unused footnote dispositions")
+    return results
+
+
 def replay(model: dict) -> str:
     """Round-trip the legacy presentation; semantic formatting is a separate pass."""
     parts = []
@@ -96,12 +188,56 @@ def replay(model: dict) -> str:
         if "literal" in node:
             parts.append(node["literal"])
             continue
+        if "work" in node or "cross_reference" in node or "fanqie" in node:
+            parts.append(node["baseline_markup"])
+            continue
+        if "graph" in node:
+            parts.append(model["occurrences"][node["graph"]]["graphic_expression"])
+            continue
+        if "root" in node:
+            root = model["occurrences"][node["occurrence"]]["transliterations"][node["root"]]
+            parts.append(root["prefix"] + root["text"] + "}")
+            continue
+        if "footnote" in node:
+            parts.append(r"\footnote{" + model["notes"][node["footnote"]]["text"] + "}")
+            continue
         reading = model["readings"][node["reading"]]
-        argument = node.get("legacy_argument", reading["transcription"])
+        argument = node.get("legacy_argument", reading["transcription"] + node.get("italic_suffix", ""))
         parts.append(node["italic_prefix"] + argument + "}" if "italic_prefix" in node else argument)
         if sense := node.get("sense"):
             parts.append(node["gloss_prefix"] + model["senses"][sense]["english"] + "’")
     return "".join(parts)
+
+
+def prose_nodes(text: str, aliases: dict, series: dict) -> list:
+    """Adapt explicit title italics, cross-references, and paired fanqie citations."""
+    nodes, past, line_start = [], 0, 0
+    for line in text.splitlines(keepends=True):
+        code = split_latex_comment(line)[0]
+        for match in PROSE_MACRO.finditer(code):
+            if cut := match["cut"]:
+                interpretation = published_reading(match["interpretation"])
+                if not interpretation:
+                    continue
+                node = {"fanqie": cut, "interpretation": interpretation}
+            elif title := match["title"]:
+                work = aliases.get(title.casefold()) if title[0].isascii() else None
+                if work is None:
+                    continue
+                node = {"work": work}
+            else:
+                target = match["target"]
+                if target not in series:
+                    continue
+                node = {"cross_reference": target}
+            start = line_start + match.start()
+            nodes.append({"literal": text[past:start], "kind": "legacy_presentation"})
+            nodes.append({**node, "baseline_markup": match[0]})
+            past = line_start + match.end()
+        line_start += len(line)
+    if past < len(text):
+        nodes.append({"literal": text[past:], "kind": "legacy_presentation"})
+    return nodes
 
 
 def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: dict,
@@ -195,10 +331,12 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         }
         occurrences_by_line[line].append(oid)
 
-    layout, position = [], 0
+    position = 0
     line_offsets = [0]
     for match in re.finditer("\n", text):
         line_offsets.append(match.end())
+    placements = presentation_spans(text, spans, starts, line_offsets, occurrences, owner_by_line,
+                                    occurrences_by_line, notes, exceptions, reviewed.get("footnotes", {}))
     reading_index = defaultdict(list)
     observed = list(reading_candidates(text))
     reviewed_readings = reviewed.get("readings", {})
@@ -251,22 +389,34 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         node = {"reading": rid}
         if markup := record.get("italic_markup"):
             node["italic_prefix"] = READING_PREFIX.match(markup)[0]
-        if value != record["italic_argument"]:
+        if record["italic_argument"] == value + ";":
+            node["italic_suffix"] = ";"
+        elif value != record["italic_argument"]:
             node["legacy_argument"] = record["italic_argument"]
         if (gloss := record["gloss"]) is not None:
             sense = mint_id("sense", rid, "published-lexical-text")
             senses[sense] = {"reading": rid, "english": gloss}
             reading["gloss_status"] = "present"
             node.update(sense=sense, gloss_prefix=record["display_markup"][len(record["italic_markup"]):].split("‘", 1)[0] + "‘")
-        layout.extend(({"literal": text[position:start], "kind": "legacy_presentation"}, node))
         position = start + len(record["display_markup"])
+        placements.append((start, position, node))
         readings[rid] = reading
         tokens = occurrences[oid]["graph_tokens"]
         if len(tokens) == 1 and not tokens[0].startswith("image:"):
             reading_index[sid, tokens[0], value].append((rid, gloss))
     if resolved_locators != reviewed_readings.keys() | non_display.keys():
         raise ValueError("Unused reading dispositions")
-    layout.append({"literal": text[position:], "kind": "legacy_presentation"})
+    layout, position = [], 0
+    for start, end, node in sorted(placements, key=lambda span: span[:2]):
+        if start < position:
+            if "reading" in node:
+                raise ValueError(f"Overlapping display reading at offset {start}")
+            exceptions.append({"kind": "legacy_presentation_spans_overlap", "offset": start, **node})
+            continue
+        layout.extend(prose_nodes(text[position:start], aliases, series))
+        layout.append(node)
+        position = end
+    layout.extend(prose_nodes(text[position:], aliases, series))
     model["layout"] = layout
 
     graph_index = defaultdict(list)
@@ -335,6 +485,42 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
                 if attestations[aid]["verification"] == "specified_unverified":
                     readings[rid]["verification"] = "specified_unverified"
 
+        for i, candidate in enumerate(packet.get("proposed_additions") or ()):
+            resolution = candidate.get("mc_resolution") or {}
+            if resolution.get("status") != "independently-verified":
+                continue
+            verified_source = resolution.get("authoritative_source") or ""
+            match = re.fullmatch(r"([^,]+), ([^;，；]+)", verified_source)
+            if not match or not FANQIE.search(match[2]) or re.search(r"variant|citing|異體|古文|俗字", match[2]):
+                continue
+            work = aliases.get(match[1].casefold())
+            forms = resolution.get("display_forms") or []
+            if not work or len(forms) != 1:
+                continue
+            graph = candidate["character"]
+            gloss_matches = reading_index[sid, graph, forms[0]]
+            if len(gloss_matches) != 1:
+                continue
+            rid = gloss_matches[0][0]
+            locator = f"proposed_additions/{i}/mc_resolution"
+            aid = mint_id("attestation", TAG, sid, locator)
+            attestations[aid] = {
+                "reading": rid, "graph": graph, "graph_relation": "exact",
+                "work": work, "locator": match[2], "verification": "verified",
+                "transmitted_fanqie": FANQIE.search(match[2])[1], "interpreted_reading": forms[0],
+                "date_range": registry["works"][work].get("date_range"),
+                "source_ref": {"work": verified_source},
+                "provenance": {"series": sid, "legacy_locator": locator},
+            }
+            readings[rid].update(status="attested", verification="verified")
+
+    by_reading = defaultdict(list)
+    for key, attestation in attestations.items():
+        if attestation["verification"] == "verified":
+            by_reading[attestation["reading"]].append({**attestation, "id": key})
+    for rid, evidence in by_reading.items():
+        readings[rid]["earliest_attestation"] = earliest_verified(evidence)
+
     validate_inventory(model, registry)
     if replay(model) != text:
         raise ValueError("Structured reading migration did not preserve the rendered edition")
@@ -345,6 +531,11 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         "exception_counts": dict(Counter(r["kind"] for r in exceptions)),
         "gloss_statuses": dict(Counter(r["gloss_status"] for r in readings.values())),
         "attestation_statuses": dict(Counter(r["verification"] for r in attestations.values())),
+        "presentation_counts": dict(Counter(
+            key for node in layout for key in
+            ("graph", "root", "reading", "footnote", "work", "cross_reference", "fanqie") if key in node
+        )),
+        "printed_character_footnotes": sum(n["kind"] == "printed_character_footnote" for n in notes.values()),
     }
     return model
 

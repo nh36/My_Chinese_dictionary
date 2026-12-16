@@ -53,8 +53,10 @@ python3 scripts/migrate_editorial_inventory.py \
 ```
 
 The adapter checks the TeX, rendered manifest, ledger and effective records
-against the frozen digests before minting IDs. `layout` separates reading
-and gloss references from legacy presentation fragments. Its compatibility
+against the frozen digests before minting IDs. `layout` references graphs,
+braced transliterations, readings, glosses and printed footnotes by ID.
+It also distinguishes recognised title italics, GSC cross-references and
+explicitly paired fanqie from legacy presentation fragments. Its compatibility
 replay must reproduce the entire original TeX byte for byte. This preserves
 content the adapter has not yet classified, but is not evidence that every
 bit of legacy prose has a semantic representation.
@@ -71,8 +73,51 @@ merged into the earlier occurrences of the same graphs.
 Existing approved gloss references attach only when the series, graph,
 reading and gloss identify one printed occurrence. A source may be attached
 without certifying that it is an exact attestation; a grouped or ambiguous
-source remains in the queue. A note with a unique character anchor can be
-indexed there without silently relocating its printed text. Root strings,
-graphic expressions and unresolved passages retain literal forms pending
-semantic migration. The normal canonical build does not yet consume this
-inventory.
+source remains in the queue. Eleven prior decisions with explicit
+independently verified exact readings and single transmitted cuts are also
+attached. These are not new rhyme-book verifications.
+
+## Semantic review edition
+
+```sh
+python3 scripts/render_editorial_book.py \
+  --inventory "$scratch/editorial-inventory.json" \
+  --output "$scratch/editorial-review.tex"
+```
+
+Run XeLaTeX via `latexmk -xelatex` with access to the repository's bibliography
+and glyph images. Add `--compatibility` to generate the frozen typography
+instead. The semantic edition uses 10 pt upright glosses, italic readings,
+qualified source subscripts and explicit alphabetic footnote marks scoped to
+each numbered series, including repeat blocks. Three notes attached to
+comparative examples in 13-26 retain their printed locations and are queued
+without forcing those examples into the lexical inventory. Unclassified
+comments and unusual legacy typography remain in the replay data; most
+fanqie citations and bare work titles still require classification. The normal
+canonical build does not yet consume this inventory.
+
+## Coverage and source screening
+
+```sh
+python3 scripts/audit_editorial_inventory.py \
+  --inventory "$scratch/editorial-inventory.json" \
+  --output "$scratch/editorial-coverage.json"
+python3 scripts/compare_lexicographical_inventory.py \
+  --inventory "$scratch/editorial-inventory.json" \
+  --source-jsonl "$scratch/source-inventory.jsonl" \
+  --output "$scratch/source-comparison.json"
+```
+
+The coverage report counts occurrence records, distinct token sequences and
+reading pairs separately, and groups evidence records by verification and
+source work. A commentary record is not a count of reviewed scholarly
+claims. Chapter distinct counts are not additive across chapters.
+
+The comparison interface takes one independent witness row per line with
+`id`, `graph`, authorial `transcription`, `work`, and `locator`, optionally
+`edition`, `witness`, and `fanqie`. A match by graph and transcription is
+not witness verification. When the input identifies a witness or edition,
+cuts verified only in other witnesses or editions do not confirm it.
+Compound graphic expressions and readings or graphs absent from the model
+remain candidates for adjudication, not automatic additions. The regression
+fixture illustrates these dispositions; it is not a source census.

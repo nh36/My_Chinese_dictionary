@@ -6,7 +6,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from audit_editorial_inventory import audit
 from migrate_editorial_inventory import migrate, replay
+from render_editorial_book import alphabetic_marker, render_semantic
 
 
 class EditorialMigrationTests(unittest.TestCase):
@@ -53,6 +55,11 @@ class EditorialMigrationTests(unittest.TestCase):
         unresolved, = model["exceptions"]
         self.assertEqual(unresolved["graph"], "故")
         self.assertEqual(unresolved["match_count"], 2)
+        coverage = audit(model)
+        row = coverage["chapters"]["01"]
+        self.assertEqual(row["reading_gloss_status"], {"present": 3})
+        self.assertEqual(row["distinct_inventory"]["graphic_token_sequence_reading_pairs"], 2)
+        self.assertEqual(coverage["attestation_records_by_work"], {"guangyun": {"specified_unverified": 1}})
 
     def test_replay_reads_current_sense_by_id_instead_of_searching_legacy_text(self):
         model = {
@@ -64,3 +71,43 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertEqual(replay(model), "% old\n\\textit{kuX} ‘of old’")
         model["senses"]["s"]["english"] = "ancient"
         self.assertEqual(replay(model), "% old\n\\textit{kuX} ‘ancient’")
+
+    def test_editing_a_reading_keeps_legacy_punctuation_but_not_legacy_spelling(self):
+        model = {
+            "layout": [{"literal": r"\begin{document}"},
+                       {"reading": "r", "italic_prefix": r"\textit{", "italic_suffix": ";"}],
+            "readings": {"r": {"transcription": "ṅa", "earliest_attestation": {"status": "not_established"}}},
+            "attestations": {},
+        }
+        self.assertIn(r"\textit{ṅa;}", replay(model))
+        model["readings"]["r"]["transcription"] = "ṅaX"
+        self.assertIn(r"\textit{ṅaX;}", replay(model))
+        self.assertIn(r"\dictreading{ṅaX};", render_semantic(model, {}))
+
+    def test_semantic_review_uses_structured_graph_reading_and_apparatus(self):
+        body = r"""\gsctarget{01-01}
+\paragraph{\textoversetlarge{01-01}{\huge{古}}}
+{\large{ka}},
+\textit{kuX} ‘of old’;
+故\footnote{An inherited note.}
+\textit{kuH} ‘cause’;
+\par \textit{Guangyun}: 古暮切 (\textit{kuH}); see \gsclink{01-01}.
+"""
+        document = (
+            "\\begin{document}\n\\markright{Schuessler Series}\n\\pilotentry{%\n"
+            + body + "}\n\\end{document}\n"
+        )
+        manifest = {"entries": [{"gsc_id": "01-01", "kind": "integrated_entry", "rendered_latex": body}]}
+        ledger = {"01-01": {"active_document_plan": "yes", "series_reconciliation": "complete", "notes": ""}}
+        registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_text())
+        model = migrate(document, manifest, ledger, [], registry)
+        self.assertEqual(replay(model), document)
+        note, = [n for n in model["notes"].values() if n["kind"] == "printed_character_footnote"]
+        self.assertEqual(model["occurrences"][note["target"]]["graph_tokens"], ["故"])
+        rendered = render_semantic(model, registry)
+        self.assertIn(r"\dictgraph{故}\dictcharfootnote{a}{An inherited note.}", rendered)
+        self.assertIn(r"\dicttranslit{ka}", rendered)
+        self.assertIn(r"\dictreading{kuX}\space\dictgloss{of old};", rendered)
+        self.assertIn(r"\dictwork{Guǎngyùn}: \dictfanqie{kuH}{古暮切}; see \dictxref{01-01}", rendered)
+        self.assertNotIn(r"\dictreading{kuH}\dictattestation", rendered)
+        self.assertEqual(alphabetic_marker(27), "aa")

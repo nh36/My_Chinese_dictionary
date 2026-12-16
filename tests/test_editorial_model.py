@@ -69,3 +69,14 @@ class EditorialModelTests(unittest.TestCase):
         self.assertNotEqual(mint_id("graph", "baseline", "01-01", "block-a"),
                             mint_id("graph", "baseline", "01-01", "block-b"))
         self.assertEqual(title_aliases(self.registry)["guangyun"], "guangyun")
+
+    def test_layout_cannot_omit_readings_or_use_dangling_presentation_nodes(self):
+        layout = [{"reading": "reading", "sense": "sense"}]
+        self.model["layout"] = layout
+        validate_inventory(self.model, self.registry)
+        layout.append({"root": "unknown", "occurrence": "head"})
+        with self.assertRaisesRegex(ValueError, "layout transliteration"):
+            validate_inventory(self.model, self.registry)
+        layout[:] = [{"literal": "Nowhere"}]
+        with self.assertRaisesRegex(ValueError, "does not display all readings"):
+            validate_inventory(self.model, self.registry)
