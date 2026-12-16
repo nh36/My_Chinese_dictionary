@@ -165,17 +165,17 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 215 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
-交 (16-06), 爻 (16-07), 可 (18-01), 它/也 (18-09), 沙 (18-15), 允/夋 (34-23),
-盍 (35-21) and 習 (37-12) are paired after checking each mention against
+Another 231 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
+交 (16-06), 爻 (16-07), 夒 (16-27), 可 (18-01), 它/也 (18-09), 沙 (18-15),
+戈 (19-01), 允/夋 (34-23), 盍 (35-21) and 習 (37-12) are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
 without giving a witness-level locator; these still support the editorial
 interpretation without changing the source record's `unspecified` status.
 They are counted as reviewed interpretations of inherited evidence, not
-as new witness verifications. Of the 242 strings still awaiting review, 196 have
+as new witness verifications. Of the 219 strings still awaiting review, 178 have
 one matching inherited transcription in the same series,
-three have more than one, and 43 have none. This is a review order, not an
+three have more than one, and 38 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 The separate suffixless screen lists 1,167 two-graph mentions: 75 have an
@@ -229,6 +229,10 @@ The 12 explicit cuts in 18-01 and the 12 in 37-12 were also checked:
 nine and eight are paired respectively. The 𠳌 cuts remain unpaired rather
 than borrowed from other graphs, and the 習 reading is not assigned to
 the 盧合切 group.
+The 12 explicit cuts in 16-27 and the 11 in 19-01 were checked, with eight
+paired in each. The 夒/獿 discussion preserves 奴交切 and 尼交切 separately;
+the 戈 discussion keeps the nasal-final comparisons distinct from the
+level-tone weapon reading.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source
