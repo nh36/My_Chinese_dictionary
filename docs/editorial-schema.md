@@ -237,12 +237,12 @@ annotations. Both annotated forms (30-16 and 38-24) and the two bare
 surfaces unpaired, with recorded reasons. All 75 labelled candidates
 have a disposition. Two, the lexical expression 火齊 and the tone label
 去聲, are not fanqie. Across the full noncontiguous screen, including
-one manually anchored variant outside the original candidate set, 52
+one manually anchored variant outside the original candidate set, 57
 are paired and 29 retain the written cut without an unsupported reading.
 Paired bare cuts keep both written spellers and do not print the suffix
-supplied by the evidence record. The remaining 1,087 same-series string
-matches are candidates, not citations: 321 have an immediate “at” or
-“under” cue, and 766 do not. The cue prioritizes review; its presence or
+supplied by the evidence record. The remaining 1,082 same-series string
+matches are candidates, not citations: 320 have an immediate “at” or
+“under” cue, and 762 do not. The cue prioritizes review; its presence or
 absence cannot classify a spelling on its own. The matches can include ordinary compounds or
 graph names. The detailed screen stays local; the public audit reports only
 aggregate counts.
@@ -477,7 +477,9 @@ have a conflicting cut spelling in the existing evidence; the join itself
 does not identify their cause. All four are this 戸/戶 difference
 (猢, 醐, 糊, 箶). The two additional-reading candidates, 狐 and 弧,
 have `hu` in the inherited dictionary against the pilot group value
-`ḫu`. Leave these forms unchanged pending a reading-specific decision.
+`ḫu`. The 瓜 commentary now pairs its bare 戶吳 citation with the inherited
+`hu` authorial form. The transcription difference is recorded rather than
+silently corrected from the pilot group value.
 Of the graph candidates, 𪏻, 𠷞 and 𧇡 already appear in the inherited
 prose or gloss apparatus, not as structured lexical heads. The received
 vulgar spelling following 顧 is separately headed, even though its
