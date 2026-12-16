@@ -13,6 +13,15 @@ SERIES_ID = re.compile(r"[0-9]{2}-[0-9]{2}")
 SERIES_KINDS = {"table", "cross_reference", "inactive", "proposed"}
 GLOSS_STATUSES = {"present", "needs_revision", "known_not_incorporated", "missing", "not_applicable"}
 FANQIE_CLAUSES = {"reviewed_fanqie", "inherited_fanqie_interpretation"}
+
+
+def fanqie_evidence_cut(clause: dict) -> str:
+    cut = clause["fanqie"]
+    cited = clause.get("evidence_fanqie", cut)
+    if "evidence_fanqie" in clause and (clause["kind"] != "inherited_fanqie_interpretation"
+                                       or cited not in (cut + "切", cut + "反")):
+        raise ValueError("A bare fanqie pairing must preserve both transmitted spellers")
+    return cited
 READING_STATUSES = {"attested", "inherited", "comparative", "disputed", "unclassified"}
 VERIFICATIONS = {"verified", "specified_unverified", "unspecified", "unreviewed"}
 GRAPH_RELATIONS = {"exact", "variant", "comparative", "unresolved"}
@@ -194,13 +203,13 @@ def validate_inventory(model: dict, registry: dict) -> None:
                     else:
                         valid_source = (has_inherited_cut_source(evidence) and evidence["work"] == clause["work"]
                                         and occurrence.get("graph_tokens") == [clause["graph"]])
-                    if (not valid_source or evidence.get("transmitted_fanqie") != clause["fanqie"]
+                    if (not valid_source or evidence.get("transmitted_fanqie") != fanqie_evidence_cut(clause)
                             or reading.get("transcription") != clause["transcription"]
                             or occurrence.get("series") != target):
                         raise ValueError(f"Invalid support for reviewed fanqie: {nid}")
             elif clause["kind"] == "reviewed_unpaired_fanqie":
                 if (not clause["reason"].strip() or not clause["original"].endswith(clause["fanqie"])
-                        or {"transcription", "support", "public"} & clause.keys()):
+                        or {"transcription", "support", "public", "evidence_fanqie"} & clause.keys()):
                     raise ValueError(f"Invalid unpaired fanqie disposition: {nid}")
             elif clause["kind"] != "editorial_instruction_with_public_explanation" or not clause["public"].strip():
                 raise ValueError(f"Unclassified reviewed commentary clause: {nid}")

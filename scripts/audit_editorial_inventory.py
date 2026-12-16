@@ -189,7 +189,7 @@ def suffixless_fanqie_screen(model: dict) -> dict:
             continue
         sid = note["target"]
         reviewed = {c["end"] - len(c["fanqie"]): c for c in note.get("clauses", ())
-                    if c["kind"] == "reviewed_unpaired_fanqie"}
+                    if c["kind"] == "reviewed_unpaired_fanqie" or "evidence_fanqie" in c}
         start = 0
         for line, text in enumerate(note["text"].splitlines(keepends=True), 1):
             code = split_latex_comment(text)[0]
@@ -212,8 +212,10 @@ def suffixless_fanqie_screen(model: dict) -> dict:
                                            "labelled_context" if labelled else
                                            "same_series_cut_spelling" if candidates else "manual_review"),
                                  "local_candidates": sorted(candidates),
-                                 "disposition": "reviewed_unpaired" if approval else "candidate",
-                                 "unpaired_reason": approval["reason"] if approval else None})
+                                 "disposition": ("reviewed_inherited_interpretation" if approval and
+                                                 "evidence_fanqie" in approval else
+                                                 "reviewed_unpaired" if approval else "candidate"),
+                                 "unpaired_reason": approval.get("reason") if approval else None})
             start += len(text)
     rows.sort(key=lambda row: (row["series"], row["note"], row["line_in_note"], row["column"]))
     return {"screened_mentions": len(rows), "distinct_spellings": len({row["spelling"] for row in rows}),

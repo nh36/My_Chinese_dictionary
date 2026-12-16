@@ -97,9 +97,9 @@
       },
       "reviewed_commentary_clauses": {
         "editorial_instruction_with_public_explanation": 55,
-        "inherited_fanqie_interpretation": 48,
+        "inherited_fanqie_interpretation": 53,
         "reviewed_fanqie": 5,
-        "reviewed_unpaired_fanqie": 12
+        "reviewed_unpaired_fanqie": 14
       },
       "senses": {
         "lexical_text": 986
@@ -145,6 +145,10 @@
       "reading_verification": {
         "specified_unverified": 326,
         "unreviewed": 41
+      },
+      "reviewed_commentary_clauses": {
+        "editorial_instruction_with_public_explanation": 1,
+        "inherited_fanqie_interpretation": 2
       },
       "senses": {
         "lexical_text": 365
@@ -192,6 +196,9 @@
       "reading_verification": {
         "specified_unverified": 525,
         "unreviewed": 79
+      },
+      "reviewed_commentary_clauses": {
+        "inherited_fanqie_interpretation": 1
       },
       "senses": {
         "lexical_text": 604
@@ -1965,10 +1972,10 @@
       "verified": 11
     },
     "reviewed_commentary_clauses": {
-      "editorial_instruction_with_public_explanation": 79,
-      "inherited_fanqie_interpretation": 398,
+      "editorial_instruction_with_public_explanation": 80,
+      "inherited_fanqie_interpretation": 406,
       "reviewed_fanqie": 6,
-      "reviewed_unpaired_fanqie": 105
+      "reviewed_unpaired_fanqie": 107
     },
     "senses": {
       "lexical_text": 11894
@@ -1994,8 +2001,8 @@
   "frozen_tex_equivalence": {
     "baseline_ref": "scholarly-reconciliation-baseline",
     "reviewed_public_changes": {
-      "editorial_instruction_with_public_explanation": 79,
-      "inherited_fanqie_interpretation": 398,
+      "editorial_instruction_with_public_explanation": 80,
+      "inherited_fanqie_interpretation": 406,
       "reviewed_fanqie": 6
     },
     "sha256": "67896bde98ea6c44121fe94d4e68d46bbfc693ce433a1ef12088f7c29a513fc0",
@@ -2042,7 +2049,7 @@
       "reading": 14183,
       "translit": 9866
     },
-    "sha256": "59f08a271973bca420b785952992909d20f9c27ca3162a22ae835625f1ffdc16"
+    "sha256": "141b4bb2d5d628d4bcc1b7e95d1c76c9b60bf50a7f090041965636fa51429b06"
   },
   "suffixless_fanqie_screen": {
     "basis_counts": {
@@ -2051,8 +2058,9 @@
       "same_series_cut_spelling": 1092
     },
     "disposition_counts": {
-      "candidate": 1165,
-      "reviewed_unpaired": 4
+      "candidate": 1155,
+      "reviewed_inherited_interpretation": 8,
+      "reviewed_unpaired": 6
     },
     "distinct_spellings": 884,
     "screened_mentions": 1169

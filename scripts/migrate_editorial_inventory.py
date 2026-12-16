@@ -12,7 +12,7 @@ import re
 from unicodedata import category
 
 from audit_retrospective_editions import extract_surface
-from editorial_model import (VERSION, earliest_verified, has_inherited_cut_source, mint_id,
+from editorial_model import (VERSION, earliest_verified, fanqie_evidence_cut, has_inherited_cut_source, mint_id,
                              title_aliases, validate_inventory)
 from editorial_store import write_store
 from inventory_editorial_baseline import ROOT, reading_candidates
@@ -260,13 +260,16 @@ def commentary_clauses(note_id: str, passage: str, decisions: list[dict]) -> lis
         }
         if cut := decision.get("fanqie"):
             unpaired = "unpaired_reason" in decision
+            bare_pairing = "evidence_fanqie" in decision
             valid_cut = FANQIE.fullmatch(cut) or (
                 unpaired and (BARE_FANQIE.fullmatch(cut) or ANNOTATED_FANQIE.fullmatch(cut))
+            ) or (
+                bare_pairing and BARE_FANQIE.fullmatch(cut)
             )
             if not valid_cut or not original.endswith(cut):
                 raise ValueError(f"Invalid reviewed fanqie clause: {note_id}")
             if unpaired:
-                if {"transcription", "work", "graph"} & decision.keys():
+                if {"transcription", "work", "graph", "evidence_fanqie"} & decision.keys():
                     raise ValueError(f"Conflicting fanqie dispositions: {note_id}")
                 clause.update(kind="reviewed_unpaired_fanqie", fanqie=cut, reason=decision["unpaired_reason"])
             else:
@@ -275,6 +278,11 @@ def commentary_clauses(note_id: str, passage: str, decisions: list[dict]) -> lis
                 clause.update(kind="reviewed_fanqie", fanqie=cut, transcription=decision["transcription"])
                 if "work" in decision:
                     clause.update(kind="inherited_fanqie_interpretation", work=decision["work"], graph=decision["graph"])
+                if bare_pairing:
+                    if not BARE_FANQIE.fullmatch(cut):
+                        raise ValueError(f"Only bare cut surfaces can name a different evidence form: {note_id}")
+                    clause["evidence_fanqie"] = decision["evidence_fanqie"]
+                    fanqie_evidence_cut(clause)
         else:
             clause.update(kind="editorial_instruction_with_public_explanation", public=decision["public"])
         clauses.append(clause)
@@ -867,7 +875,8 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             if clause["kind"] == "reviewed_fanqie":
                 clause["support"] = sorted(exact_cuts[note["target"], clause["fanqie"], clause["transcription"]])
             elif clause["kind"] == "inherited_fanqie_interpretation":
-                key = (note["target"], clause["fanqie"], clause["transcription"], clause["work"], clause["graph"])
+                key = (note["target"], fanqie_evidence_cut(clause), clause["transcription"],
+                       clause["work"], clause["graph"])
                 clause["support"] = sorted(inherited_cuts[key])
 
     validate_inventory(model, registry)

@@ -394,6 +394,19 @@ class EditorialMigrationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid reviewed fanqie clause"):
             commentary_clauses("n", text, decisions)
 
+    def test_bare_pairing_does_not_exchange_spellers_or_infer_a_work(self):
+        decision = {"original": "the cut 沙瓦", "fanqie": "沙瓦", "evidence_fanqie": "沙瓦切",
+                    "transcription": "ṣwaeX", "work": "guangyun", "graph": "葰"}
+        note = {"target": "34-23", "kind": "published_series_note", "text": "Under the cut 沙瓦."}
+        note["clauses"] = commentary_clauses("n", note["text"], [decision])
+        item, = suffixless_fanqie_screen({"notes": {"n": note}, "attestations": {}})["items"]
+        self.assertEqual((item["spelling"], item["disposition"]), ("沙瓦", "reviewed_inherited_interpretation"))
+        with self.assertRaisesRegex(ValueError, "preserve both transmitted spellers"):
+            commentary_clauses("n", note["text"], [{**decision, "evidence_fanqie": "蘇瓦切"}])
+        del decision["work"]
+        with self.assertRaisesRegex(ValueError, "preserve both transmitted spellers"):
+            commentary_clauses("n", note["text"], [decision])
+
     def test_phonological_screen_retains_polyphony_and_does_not_normalize_cut_graphs(self):
         shengfu = [{"source_row_number": "1", "normalized_character": "古", "normalized_fanqie": "公戶",
                     "normalized_source": "廣韻"}]
