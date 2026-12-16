@@ -322,6 +322,27 @@ class EditorialMigrationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Conflicting fanqie dispositions"):
             migrate(document, manifest, ledger, records, registry, dispositions)
 
+    def test_citation_names_the_work_but_a_multi_cut_locator_selects_no_cut(self):
+        body = (r"\gsctarget{01-01}" "\n" r"\paragraph{\textoversetlarge{01-01}{\huge{古}}}" "\n"
+                r"\textit{kuH} ‘food vessel’;" "\n")
+        manifest = {"entries": [{"gsc_id": "01-01", "kind": "integrated_entry", "rendered_latex": body}]}
+        ledger = {"01-01": {"active_document_plan": "yes", "series_reconciliation": "complete", "notes": ""}}
+        citations = ["宋本廣韻, 古暮切.", "四庫全書本集韻，公戶切 and 古暮切.",
+                     "Unidentified compilation, quoting 廣韻, 古暮切."]
+        records = [{"id": "01-01", "curated_entry": {"proposed_additions": [{
+            "character": "古", "reading_glosses": [
+                {"status": "approved", "reading": "kuH", "english": "food vessel",
+                 "sources": [{"citation": citation} for citation in citations]},
+            ],
+        }]}}]
+        registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_text())
+        model = migrate(body, manifest, ledger, records, registry)
+        self.assertEqual([(a["work"], a["edition"], a["transmitted_fanqie"], a["verification"])
+                          for a in model["attestations"].values()],
+                         [("guangyun", None, "古暮切", "specified_unverified"),
+                          ("jiyun", None, None, "specified_unverified"),
+                          (None, None, "古暮切", "unspecified")])
+
     def test_suffixless_cut_screen_separates_labels_local_matches_and_explicit_cuts(self):
         model = {
             "attestations": {"a1": {"reading": "r1", "transmitted_fanqie": "沙瓦切"}},

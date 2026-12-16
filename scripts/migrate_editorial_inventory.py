@@ -47,6 +47,9 @@ def editorial_work(source: dict, aliases: dict) -> tuple[str | None, str | None]
     name = source.get("work") or ""
     # A comma may introduce a named edition, not another work.
     work = aliases.get(name.casefold()) or aliases.get(name.split(",", 1)[0].casefold())
+    if not name and (citation := source.get("citation")):
+        heading = re.split("[,，]", citation, maxsplit=1)[0].strip().casefold()
+        work = aliases.get(heading) or {"宋本廣韻": "guangyun", "四庫全書本集韻": "jiyun"}.get(heading)
     witness_text = " ".join(str(source.get(k) or "") for k in ("work", "witness", "location"))
     edition = None
     if work == "guangyun":
@@ -724,8 +727,8 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             for i, source in enumerate(sources):
                 work, edition = editorial_work(source, aliases)
                 location = source.get("location") or source.get("citation")
-                cut_match = FANQIE.search(str(location or ""))
-                cut = gloss.get("fanqie") or (cut_match[1] if cut_match else None)
+                located_cuts = set(FANQIE.findall(str(location or "")))
+                cut = gloss.get("fanqie") or (next(iter(located_cuts)) if len(located_cuts) == 1 else None)
                 key = (TAG, sid, locator, str(i))
                 provenance = {"series": sid, "legacy_locator": locator}
                 if source_block:

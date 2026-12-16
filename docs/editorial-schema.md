@@ -177,10 +177,15 @@ the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
 without giving a witness-level locator; these still support the editorial
 interpretation without changing the source record's `unspecified` status.
-They are counted as reviewed interpretations of inherited evidence, not
-as new witness verifications. Of the 219 strings still awaiting review, 178 have
+These pairings are reviewed interpretations of inherited evidence, not
+new witness verifications.
+Ten older source rows name their work only in a citation heading; those
+now have a work ID, but remain unverified. If a locator names distinct
+cuts and no explicit cut was recorded for the gloss, the importer retains
+the whole locator without choosing its first cut.
+Of the 219 strings still awaiting review, 182 have
 one matching inherited transcription in the same series,
-three have more than one, and 38 have none. This is a review order, not an
+three have more than one, and 34 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 The separate suffixless screen lists 1,167 two-graph mentions: 75 have an
