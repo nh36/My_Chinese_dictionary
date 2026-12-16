@@ -347,7 +347,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "dwan"
+          "dwan",
+          "ciwenX",
+          "ciwenH"
         ],
         "mand2mc_nwh_forms": [
           "dwan"
@@ -433,7 +435,7 @@
         "semantic_component": "刀"
       },
       "transliteration_latex": "{\\large{ton\\textsuperscript{·cult}}},",
-      "render_latex": "剸\t%tuan2\n{\\large{ton\\textsuperscript{·cult}}},\n\\textit{dwan};\t%0231c",
+      "render_latex": "剸\t%tuan2\n{\\large{ton\\textsuperscript{·cult}}},\n\\textit{dwan};\t%0231c\n\\textit{ciwenX};\n\\textit{ciwenH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -444,7 +446,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "專"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dwan",
+          "english": "cut off",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 528, 度官切",
+              "url": "https://ytenx.org/kyonh/sieux/528/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ciwenX",
+          "english": "cut finely",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1651, 旨兗切",
+              "url": "https://ytenx.org/kyonh/sieux/1651/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ciwenH",
+          "english": "cut meat",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2755, 之囀切",
+              "url": "https://ytenx.org/kyonh/sieux/2755/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "篿",
@@ -458,7 +498,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ciwen"
+          "ciwen",
+          "dwan"
         ],
         "mand2mc_nwh_forms": [
           "ciwen"
@@ -585,7 +626,7 @@
         "semantic_component": "竹"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{bamb˸}ton}},",
-      "render_latex": "篿\t%zhuan1\n{\\large{\\textsuperscript{bamb˸}ton}},\n\\textit{ciwen};\t%0231d",
+      "render_latex": "篿\t%zhuan1\n{\\large{\\textsuperscript{bamb˸}ton}},\n\\textit{ciwen};\t%0231d\n\\textit{dwan};",
       "wiktionary_semantic_validation": {
         "semantic_component": "竹",
         "phonetic_component": "專",
@@ -623,7 +664,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "專"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dwan",
+          "english": "a bamboo vessel",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 528, 度官切",
+              "url": "https://ytenx.org/kyonh/sieux/528/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ciwen",
+          "english": "split bamboo for divination",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 630, 職緣切",
+              "url": "https://ytenx.org/kyonh/sieux/630/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "轉",
@@ -637,7 +704,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ṭiwenX"
+          "ṭiwenX",
+          "ṭiwenH"
         ],
         "mand2mc_nwh_forms": [
           "ṭiwenX"
@@ -778,7 +846,7 @@
         "semantic_component": "車"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{vehic·}ton}},",
-      "render_latex": "轉\t%zhuan3 / zhuǎn\n{\\large{\\textsuperscript{vehic·}ton}},\n\\textit{ṭiwenX};\t%0231e",
+      "render_latex": "轉\t%zhuan3 / zhuǎn\n{\\large{\\textsuperscript{vehic·}ton}},\n\\textit{ṭiwenX};\t%0231e\n\\textit{ṭiwenH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "車",
         "phonetic_component": "專",
@@ -816,7 +884,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "專"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṭiwenX",
+          "english": "move or turn",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1644, 陟兗切",
+              "url": "https://ytenx.org/kyonh/sieux/1644/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṭiwenH",
+          "english": "revolve or circulate",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2749, 知戀切",
+              "url": "https://ytenx.org/kyonh/sieux/2749/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "傳",
@@ -1238,7 +1332,9 @@
           "jiwen",
           "jiwenX",
           "jiwin",
-          "ciwinX"
+          "ciwinX",
+          "ciwen",
+          "ciwenX"
         ],
         "mand2mc_nwh_forms": [
           "jiwen",
@@ -1400,7 +1496,7 @@
         "semantic_component": "肉"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{carn·}ton}},",
-      "render_latex": "膞\t%chuan3 / zhuan3 / chun2 / zhun3?\n{\\large{\\textsuperscript{carn·}ton}},\n\\textit{jiwen};\t%0231k\n\\textit{jiwenX};\n\\textit{jiwin};\n\\textit{ciwinX};",
+      "render_latex": "膞\t%chuan3 / zhuan3 / chun2 / zhun3?\n{\\large{\\textsuperscript{carn·}ton}},\n\\textit{jiwen};\t%0231k\n\\textit{jiwenX};\n\\textit{jiwin};\n\\textit{ciwinX};\n\\textit{ciwen};\n\\textit{ciwenX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "肉",
         "phonetic_component": "專",
@@ -1431,7 +1527,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "專"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ciwen",
+          "english": "a bird's gizzard",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 630, 職緣切",
+              "url": "https://ytenx.org/kyonh/sieux/630/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "jiwenX",
+          "english": "cut meat",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1649, 市兗切",
+              "url": "https://ytenx.org/kyonh/sieux/1649/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ciwenX",
+          "english": "cut meat",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1651, 旨兗切",
+              "url": "https://ytenx.org/kyonh/sieux/1651/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鱄",
@@ -1632,7 +1766,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "專"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ciwen",
+          "english": "a fish; also a spelling of the assassin 專諸's name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 630, 職緣切",
+              "url": "https://ytenx.org/kyonh/sieux/630/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ciwenX",
+          "english": "a fine edible fish from Dongting Lake",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1651, 旨兗切",
+              "url": "https://ytenx.org/kyonh/sieux/1651/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "竱",
@@ -2095,7 +2255,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "dwan"
+          "dwan",
+          "ḍiwenX"
         ],
         "mand2mc_nwh_forms": [
           "dwan"
@@ -2222,7 +2383,7 @@
         "semantic_component": "手"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{man·}ton}},",
-      "render_latex": "摶\t%tuan2\n{\\large{\\textsuperscript{man·}ton}},\n\\textit{dwan};\t%0231p",
+      "render_latex": "摶\t%tuan2\n{\\large{\\textsuperscript{man·}ton}},\n\\textit{dwan};\t%0231p\n\\textit{ḍiwenX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "手",
         "phonetic_component": "專",
@@ -2260,7 +2421,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "專"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dwan",
+          "english": "round; form into a ball",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 528, 度官切",
+              "url": "https://ytenx.org/kyonh/sieux/528/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḍiwenX",
+          "english": "a unit of one hundred feathers in the Zhouli",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1650, 持兗切",
+              "url": "https://ytenx.org/kyonh/sieux/1650/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "漙",
@@ -3514,5 +3701,23 @@
     "base_root": "ton",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The three exact 剸 cuts concern cutting, but only the departing one specifies meat. The two exact 篿 cuts have different uses for bamboo. Distinguish the three received 膞 cuts, and the measured feathers of 摶 from the level rounding gloss.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "25-25, p. 270"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 231"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1644, 1649, 1650, 1651, 2749, 2755, 528, 630"
+      }
+    ]
   }
 }

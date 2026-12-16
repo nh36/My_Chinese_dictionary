@@ -3911,6 +3911,21 @@ follows 𥀹; it does not remove a reading. The 形甸 witness supports
 the inherited voiced departing display for 晛 without making it an
 exact Guangyun head there.
 
+### Chapter 25: 官 through 全
+
+The book has 9,878 parsed occurrences across 1,288 series.
+Forty-six frozen keys expand, with no prior canonical or frozen
+readings lost. The original-hand comparison is unchanged. The frozen
+totals are 5,307 exact, 1,004 partial, 36 different and 130 adjudicated
+literal no-reading keys.
+
+Restore the independent 冠 table at 25-04. The inactive 25-13 is an
+investigated cross-reference: the five graphs printed at 25-13 and
+the three printed at 23-12 remain in the established joint K. 167
+block at 23-12. Moving them would trade placement discrepancies
+between the two identifiers; the frozen placement dispositions
+remain unchanged. The checked 觼 comparison remains at 20-09.
+
 ### Chapter 24: 干 through 免
 
 The book has 9,876 parsed occurrences across 1,287 parsed series.

@@ -2854,6 +2854,21 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn('\n麪\n', derivatives)
         self.assertNotIn('\n麵\n', derivatives)
 
+    def test_guan_restores_the_independently_numbered_cap_and_capping(self):
+        body = self.entry('25-04').split(r'\par ', 1)[0]
+        self.assertIn(r'\huge{冠}', body)
+        self.assertIn(r'\textit{kwan} ‘headdress', body)
+        self.assertIn(r'\textit{kwanH} ‘put on a cap', body)
+
+    def test_k167_notes_printed_tables_without_displacing_canonical_graphs(self):
+        body = self.entry('23-12')
+        self.assertIn(r'\huge{奐}', body)
+        self.assertIn(r'\item {\Large{敻}}', body)
+        self.assertIn('渙\t', body)
+        self.assertIn('瓊\t', body)
+        self.assertNotIn(r'\gsctarget{25-13}', self.book)
+        self.assertIn(r'\gsclink{20-09}', body)
+
     def test_kan_restores_kan_as_head_and_keeps_the_two_gruel_graphs_apart(self):
         body = self.entry('24-03').split(r'\par ', 1)[0]
         head, derivatives = body.split('\n偘\n', 1)

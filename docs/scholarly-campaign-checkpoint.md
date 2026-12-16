@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 1,163 bounded series
-reviews complete and 142 remaining. Of the 1,305 identifiers, 1,289 are
-in the canonical document plan and 16 remain outside it.
+It covers 1,305 historical series identifiers, with 1,179 bounded series
+reviews complete and 126 remaining. Of the 1,305 identifiers, 1,290 are
+in the canonical document plan and 15 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-14 have none. The three originally flagged as cross-reference-only have
+13 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -3973,11 +3973,20 @@ the two exact uses under 鑽, the three under 酇, and the place-name
 cut from the administrative terms. The 人兮 reading of 臡 has an
 unusual received rhyme classification that remains unresolved.
 
-**Next review batches.** Chapter 25 has 16 open numbered positions.
-The inactive 25-04 is the independently printed 冠. Schuessler's
-25-13 is a separate printed table within Karlgren 167; review its
-evidence jointly with the already completed 23-12 without recounting
-23-12 or duplicating the eight lexical entries already there.
+**Chapter 25 complete.** Sixteen newly reviewed positions. Restore 冠
+at 25-04 for the 古丸 headdress and 古玩 capping. Close 25-13 as an
+investigated cross-reference to the existing joint K. 167 block at
+23-12: the five 奐 and three 敻 graphs occupy distinct printed tables,
+but a separate canonical heading would displace earlier placements.
+The partial-phonetic hypothesis remains open. Keep the two 琯 cuts
+distinct, the exact 亙 separate from printed 亘, and the 煖 and 暖
+definition chain intact. Exact 仝 is an old spelling of 同 at 徒紅
+(12-09), and exact 輇 follows 輲 rather than inheriting the voiceless
+measure comparison.
+
+**Next review batches.** Chapter 26 has 14 open positions. Review the
+inactive 26-32 屖 at its canonical placement in 26-16 without recounting
+26-16. Chapters 27 and 28 have nine open positions between them.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

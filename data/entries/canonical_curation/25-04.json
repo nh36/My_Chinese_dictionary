@@ -1,0 +1,79 @@
+{
+  "id": "25-04",
+  "packet_kind": "missing_series",
+  "status": "editorially-curated",
+  "schuessler": {
+    "gsc_id": "25-04",
+    "rhyme_section": 25,
+    "series_number": 4,
+    "k_tokens": [
+      "160"
+    ],
+    "source_page_number": 290,
+    "is_cross_reference_only": false
+  },
+  "proposed_additions": [
+    {
+      "character": "冠",
+      "render_latex": "冠\n\\textit{kwan};\n\\textit{kwanH};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "kwan",
+          "kwanH"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kwan",
+          "english": "headdress; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 530, 古丸切",
+              "url": "https://ytenx.org/kyonh/sieux/530/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kwanH",
+          "english": "put on a cap or undergo capping; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2652, 古玩切",
+              "url": "https://ytenx.org/kyonh/sieux/2652/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact heads distinguish the headdress and the act of capping. The Shuowen also reads 元 (\\gsclink{25-19}) as phonetic, although the gloss of the head concerns binding up the hair. Do not transfer the exact headdress or ceremonial glosses to the graph 元.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "25-04, p. 265"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 160"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 530, 2652"
+      },
+      {
+        "work": "說文解字",
+        "citation": "冖部 冠"
+      }
+    ]
+  }
+}

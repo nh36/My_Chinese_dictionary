@@ -56,7 +56,9 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "giwen",
-          "kiwenX"
+          "kiwenX",
+          "giwənX",
+          "kiwenH"
         ],
         "mand2mc_nwh_forms": [
           "giwen",
@@ -267,7 +269,7 @@
         "semantic_component": "卩"
       },
       "transliteration_latex": "{\\large{kuen₂\\textsuperscript{˸sign}}},",
-      "render_latex": "卷\t%quan2 / juan3 / quán / juǎn\n{\\large{kuen₂\\textsuperscript{˸sign}}},\n\\textit{giwen};\t%0226a\n\\textit{kiwenX};",
+      "render_latex": "卷\t%quan2 / juan3 / quán / juǎn\n{\\large{kuen₂\\textsuperscript{˸sign}}},\n\\textit{giwen};\t%0226a\n\\textit{kiwenX};\n\\textit{giwənX};\n\\textit{kiwenH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "卩",
         "phonetic_component": "𢍏",
@@ -397,7 +399,57 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "giwen",
+          "english": "bent or curved",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 638, 巨員切",
+              "url": "https://ytenx.org/kyonh/sieux/638/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "giwənX",
+          "english": "a spelling of the surname Quan, also written 圈",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1525, 求晚切",
+              "url": "https://ytenx.org/kyonh/sieux/1525/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kiwenX",
+          "english": "roll up or unroll; the knee bending",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1645, 居轉切",
+              "url": "https://ytenx.org/kyonh/sieux/1645/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kiwenH",
+          "english": "curved, as for preceding 弮",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2731, 居倦切",
+              "url": "https://ytenx.org/kyonh/sieux/2731/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "睠",
@@ -1049,7 +1101,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "giwen"
+          "giwen",
+          "kiwenX",
+          "kiwenH"
         ],
         "mand2mc_nwh_forms": [
           "giwen"
@@ -1213,7 +1267,7 @@
         "semantic_component": "手"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{man·}kuen₂}},",
-      "render_latex": "捲\t%quan2\n{\\large{\\textsuperscript{man·}kuen₂}},\n\\textit{giwen};\t%0226f",
+      "render_latex": "捲\t%quan2\n{\\large{\\textsuperscript{man·}kuen₂}},\n\\textit{giwen};\t%0226f\n\\textit{kiwenX};\n\\textit{kiwenH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "手",
         "phonetic_component": "卷",
@@ -1251,7 +1305,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "卷"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "giwen",
+          "english": "force or vigour",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 638, 巨員切",
+              "url": "https://ytenx.org/kyonh/sieux/638/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kiwenX",
+          "english": "roll up the clothes",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1645, 居轉切",
+              "url": "https://ytenx.org/kyonh/sieux/1645/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kiwenH",
+          "english": "in 西捲, a county name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2731, 居倦切",
+              "url": "https://ytenx.org/kyonh/sieux/2731/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "拳",
@@ -1995,7 +2087,8 @@
           "giwenX",
           "giwənH",
           "khiwənX",
-          "kiwənX"
+          "kiwənX",
+          "giwənX"
         ],
         "mand2mc_nwh_forms": [
           "giwenX",
@@ -2187,7 +2280,7 @@
         "semantic_component": "囗"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{cla˸}kuen₂}},",
-      "render_latex": "圈\t%juan4 / juan3 / juan3?\n{\\large{\\textsuperscript{cla˸}kuen₂}},\n\\textit{giwenX};\t%0226k\n\\textit{giwənH};\n\\textit{khiwənX};\n\\textit{kiwənX};",
+      "render_latex": "圈\t%juan4 / juan3 / juan3?\n{\\large{\\textsuperscript{cla˸}kuen₂}},\n\\textit{giwenX};\t%0226k\n\\textit{giwənH};\n\\textit{khiwənX};\n\\textit{kiwənX};\n\\textit{giwənX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "囗",
         "phonetic_component": "卷",
@@ -2225,7 +2318,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "卷"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "giwənX",
+          "english": "an animal enclosure; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1525, 求晚切",
+              "url": "https://ytenx.org/kyonh/sieux/1525/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "giwenX",
+          "english": "a pen for keeping livestock",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1646, 渠篆切",
+              "url": "https://ytenx.org/kyonh/sieux/1646/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "giwənH",
+          "english": "a place name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2610, 臼万切",
+              "url": "https://ytenx.org/kyonh/sieux/2610/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "券",
@@ -2388,7 +2519,21 @@
         }
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khiwənH",
+          "english": "a tally or covenant",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2598, 去願切",
+              "url": "https://ytenx.org/kyonh/sieux/2598/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "綣",
@@ -4082,5 +4227,23 @@
     "base_root": "kuen",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Keep the exact surname cut of 卷, which refers to 圈, distinct from the other exact cuts for bending or rolling. The received 圈 cuts have two enclosure glosses and a place name. The inherited voiceless rising comparisons do not give further exact heads for 圈.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "25-11, p. 266"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 226"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1525, 1645, 1646, 2598, 2610, 2731, 638"
+      }
+    ]
   }
 }

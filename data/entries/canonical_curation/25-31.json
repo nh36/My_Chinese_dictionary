@@ -55,7 +55,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "lwan"
+          "lwan",
+          "liwen",
+          "liwenH"
         ],
         "mand2mc_nwh_forms": [
           "lwan"
@@ -613,7 +615,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{ron}},",
-      "render_latex": "䜌\t%luan2 / luán\n{\\large{ron}},\n\\textit{lwan};\t%0178a",
+      "render_latex": "䜌\t%luan2 / luán\n{\\large{ron}},\n\\textit{lwan};\t%0178a\n\\textit{liwen};\n\\textit{liwenH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -704,7 +706,45 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lwan",
+          "english": "in 南䜌, a county in Julu",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 531, 落官切",
+              "url": "https://ytenx.org/kyonh/sieux/531/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "liwen",
+          "english": "in 南䜌, a county in Julu",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 640, 呂員切",
+              "url": "https://ytenx.org/kyonh/sieux/640/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "liwenH",
+          "english": "a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2733, 力卷切",
+              "url": "https://ytenx.org/kyonh/sieux/2733/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "巒",
@@ -1125,7 +1165,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "lwan"
+          "lwan",
+          "lwanH",
+          "liwenH"
         ],
         "mand2mc_nwh_forms": [
           "lwan"
@@ -1243,7 +1285,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{ron\\textsuperscript{˸aq}}},",
-      "render_latex": "灓\t%luan2\n{\\large{ron\\textsuperscript{˸aq}}},\n\\textit{lwan};\t%0178e",
+      "render_latex": "灓\t%luan2\n{\\large{ron\\textsuperscript{˸aq}}},\n\\textit{lwan};\t%0178e\n\\textit{lwanH};\n\\textit{liwenH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1254,7 +1296,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "䜌"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lwan",
+          "english": "water leaking, pouring or soaking",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 531, 落官切",
+              "url": "https://ytenx.org/kyonh/sieux/531/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "lwanH",
+          "english": "cross a body of water; also written 亂",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2656, 郎段切",
+              "url": "https://ytenx.org/kyonh/sieux/2656/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "liwenH",
+          "english": "a reference to the 亂 reading",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2733, 力卷切",
+              "url": "https://ytenx.org/kyonh/sieux/2733/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鑾",
@@ -1520,7 +1600,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "liwenX"
+          "liwenX",
+          "lwan"
         ],
         "mand2mc_nwh_forms": [
           "liwenX"
@@ -1658,7 +1739,7 @@
         "semantic_component": "肉"
       },
       "transliteration_latex": "{\\large{ron\\textsuperscript{˸carn}}},",
-      "render_latex": "臠\t%luan2\n{\\large{ron\\textsuperscript{˸carn}}},\n\\textit{liwenX};\t%0178i",
+      "render_latex": "臠\t%luan2\n{\\large{ron\\textsuperscript{˸carn}}},\n\\textit{liwenX};\t%0178i\n\\textit{lwan};",
       "wiktionary_semantic_validation": {
         "semantic_component": "肉",
         "phonetic_component": "䜌",
@@ -1689,7 +1770,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "䜌"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lwan",
+          "english": "thin through illness, in 臠臠",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 531, 落官切",
+              "url": "https://ytenx.org/kyonh/sieux/531/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "liwenX",
+          "english": "a slice of meat; also lean",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1643, 力兗切",
+              "url": "https://ytenx.org/kyonh/sieux/1643/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "孌",
@@ -4139,5 +4246,23 @@
     "base_root": "ron",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Both level cuts of 䜌 name the same county, and the departing cut is a surname. The two departing cuts of 灓 are both exact, but one is only a pronunciation reference. The two 臠 cuts distinguish a person wasted by illness from a meat term which can also describe leanness.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "25-31, p. 272"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 178"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1643, 2656, 2733, 531, 640"
+      }
+    ]
   }
 }

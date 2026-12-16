@@ -507,7 +507,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "thwanH",
+          "english": "in 彖象, the judgments of the Changes",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2658, 通貫切",
+              "url": "https://ytenx.org/kyonh/sieux/2658/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "褖",
@@ -626,7 +640,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "彖"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "thwanH",
+          "english": "a queen's garment",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2658, 通貫切",
+              "url": "https://ytenx.org/kyonh/sieux/2658/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "蝝",
@@ -745,7 +773,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "彖"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiwen",
+          "english": "young locusts; also ant larvae",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 623, 與專切",
+              "url": "https://ytenx.org/kyonh/sieux/623/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "緣",
@@ -970,7 +1012,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "彖"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiwen",
+          "english": "follow; cause or reason",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 623, 與專切",
+              "url": "https://ytenx.org/kyonh/sieux/623/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "yiwenH",
+          "english": "the edging of a garment",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2724, 以絹切",
+              "url": "https://ytenx.org/kyonh/sieux/2724/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "椽",
@@ -1103,7 +1171,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "彖"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḍiwen",
+          "english": "a rafter",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 639, 直攣切",
+              "url": "https://ytenx.org/kyonh/sieux/639/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "瑑",
@@ -1222,7 +1304,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "彖"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḍiwenX",
+          "english": "a design incised on a jade disk",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1650, 持兗切",
+              "url": "https://ytenx.org/kyonh/sieux/1650/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "篆",
@@ -1341,7 +1437,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "彖"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḍiwenX",
+          "english": "seal writing",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1650, 持兗切",
+              "url": "https://ytenx.org/kyonh/sieux/1650/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "腞",
@@ -2754,5 +2864,31 @@
     "base_root": "lon",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received 彖 invokes the Changes; the pig is the Shuowen graphic explanation, not a second exact Guangyun gloss. Do not equate the garment 褖 with the edging word 緣. The exact 篆 and 瑑 belong to the same rising cut but differ in application. The printed comparative aspirated form of 腞 is not another exact head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "25-28, p. 271"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 171"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1650, 2658, 2724, 623, 639"
+      },
+      {
+        "work": "說文解字",
+        "citation": "彑部 彖"
+      },
+      {
+        "work": "周易",
+        "citation": "彖傳"
+      }
+    ]
   }
 }
