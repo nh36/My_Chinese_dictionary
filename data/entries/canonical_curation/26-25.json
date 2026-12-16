@@ -435,7 +435,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṇiy",
+          "english": "harmonize or be at peace",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 154, 女夷切",
+              "url": "https://ytenx.org/kyonh/sieux/154/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "怩",
@@ -583,7 +597,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "ṇiyH",
-          "ṇiyX"
+          "ṇiyX",
+          "ṇiy"
         ],
         "mand2mc_nwh_forms": [
           "ṇiyH",
@@ -725,7 +740,7 @@
         "semantic_component": "木"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{arb·}ni}},",
-      "render_latex": "柅\t%ni3 / nǐ\n{\\large{\\textsuperscript{arb·}ni}},\n\\textit{ṇiyH};\t%0563c\n\\textit{ṇiyX};",
+      "render_latex": "柅\t%ni3 / nǐ\n{\\large{\\textsuperscript{arb·}ni}},\n\\textit{ṇiyH};\t%0563c\n\\textit{ṇiyX};\n\\textit{ṇiy};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -736,7 +751,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "尼"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṇiy",
+          "english": "a tree",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 154, 女夷切",
+              "url": "https://ytenx.org/kyonh/sieux/154/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṇiyX",
+          "english": "a fitting for winding silk; also the fitting in the Changes",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1270, 女履切",
+              "url": "https://ytenx.org/kyonh/sieux/1270/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "泥",
@@ -750,7 +791,8 @@
         "status": "investigate-bs-not-in-mand2mc",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ney"
+          "ney",
+          "neyH"
         ],
         "mand2mc_nwh_forms": [
           "ney"
@@ -943,7 +985,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}ni}},",
-      "render_latex": "泥\t%ni2 / ní\n{\\large{\\textsuperscript{aq·}ni}},\n\\textit{ney};\t%0563d",
+      "render_latex": "泥\t%ni2 / ní\n{\\large{\\textsuperscript{aq·}ni}},\n\\textit{ney};\t%0563d\n\\textit{neyH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "水",
         "phonetic_component": "尼",
@@ -981,7 +1023,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "尼"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ney",
+          "english": "mud; also a river, locality or surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 314, 奴低切",
+              "url": "https://ytenx.org/kyonh/sieux/314/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "neyH",
+          "english": "stick, become bogged down, or fail to pass",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2382, 奴計切",
+              "url": "https://ytenx.org/kyonh/sieux/2382/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "旎",
@@ -2246,5 +2314,27 @@
         }
       }
     }
-  ]
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The tree and the silk-winding fitting belong to two separate exact 柅 cuts. The level and departing exact 泥 distinguish mud and sticking. The inherited departing display under 尼 does not make it a second exact head there.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "26-25, p. 281"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 563"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1270, 154, 2382, 314"
+      },
+      {
+        "work": "周易",
+        "citation": "姤初六 金柅"
+      }
+    ]
+  }
 }

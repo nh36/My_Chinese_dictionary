@@ -478,7 +478,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ciyX",
+          "english": "good or delicious; also intention",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1251, 職雉切",
+              "url": "https://ytenx.org/kyonh/sieux/1251/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "指",
@@ -997,7 +1011,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "旨"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "giy",
+          "english": "preserved fish",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 158, 渠脂切",
+              "url": "https://ytenx.org/kyonh/sieux/158/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "䭫",
@@ -1822,7 +1850,8 @@
         "status": "investigate-bs-not-in-mand2mc",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "key"
+          "key",
+          "kheyX"
         ],
         "mand2mc_nwh_forms": [
           "key"
@@ -2018,7 +2047,7 @@
         "semantic_component": "頁"
       },
       "transliteration_latex": "{\\large{kiy₄\\textsuperscript{·fac}}},",
-      "render_latex": "稽\t%ji1 / jī\n{\\large{kiy₄\\textsuperscript{·fac}}},\n\\textit{key};\t%0552o",
+      "render_latex": "稽\t%ji1 / jī\n{\\large{kiy₄\\textsuperscript{·fac}}},\n\\textit{key};\t%0552o\n\\textit{kheyX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "頁",
         "phonetic_component": "旨",
@@ -2056,7 +2085,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "旨"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "key",
+          "english": "examine, compare, or delay; also a mountain name and surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 303, 古奚切",
+              "url": "https://ytenx.org/kyonh/sieux/303/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kheyX",
+          "english": "bow the head to the ground, as for preceding 䭬",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1402, 康禮切",
+              "url": "https://ytenx.org/kyonh/sieux/1402/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "嗜",
@@ -3362,5 +3417,27 @@
     "base_root": "kiy",
     "ordinal": 4,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The Shuowen interprets 旨 with 甘, relating it to what tastes good. Its received entry also records intention and cites 𣅀. The exact rising 稽 bows the head (\\gsclink{26-02}); distinguish the level examining or delaying word. The inherited rising comparison under 耆 does not make it the exact 旨 cut.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "26-06, p. 276"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 552"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1251, 1402, 158, 303"
+      },
+      {
+        "work": "說文解字",
+        "citation": "甘部 旨"
+      }
+    ]
   }
 }

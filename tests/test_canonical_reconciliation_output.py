@@ -33,6 +33,19 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         end = self.book.find('\\gsctarget{', start + 1)
         return self.book[start:end if end >= 0 else None]
 
+    def test_rare_stop_reading_is_under_its_single_heading(self):
+        body = self.entry('26-28').split(r'\par ', 1)[0]
+        head = body.split('\n秭', 1)[0]
+        self.assertIn(r'\huge{𠂔}', head)
+        self.assertIn(r'\textit{tṣiyX} ‘stop’', head)
+        self.assertEqual(body.count('𠂔'), 1)
+
+    def test_xi_tarry_stays_in_the_existing_placement(self):
+        body = self.entry('26-16')
+        self.assertIn(r'\huge{屖}', body)
+        self.assertIn(r'\textit{sey} ‘tarry, as in 瓠屖’', body)
+        self.assertNotIn(r'\gsctarget{26-32}', self.book)
+
     def test_definitions_have_distinct_numbers(self):
         for series, value in [('09-15', 'leṅ₃'), ('09-16', 'leṅ₄'),
                               ('26-25', 'niy'), ('26-29', 'niy₂')]:

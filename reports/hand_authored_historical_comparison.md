@@ -3911,6 +3911,21 @@ follows 𥀹; it does not remove a reading. The 形甸 witness supports
 the inherited voiced departing display for 晛 without making it an
 exact Guangyun head there.
 
+### Chapter 26: 旨 through 米
+
+The book still has 9,878 parsed occurrences across 1,288 series.
+Twenty-four frozen keys expand, with no prior canonical or frozen
+readings lost. The original-hand comparison is unchanged. The frozen
+totals are 5,283 exact, 1,028 partial, 36 different and 130 adjudicated
+literal no-reading keys.
+
+The four archived keys for the literal inactive 26-32 retain their
+readings at 26-16. The exact 先稽 head 屖 means tarry and does not
+belong with the rhinoceros head 犀 at 26-33. The new exact reading at
+26-28 fills the existing 𠂔 heading rather than duplicating the graph
+as a derivative. Distinguish the exact bowing spelling 䭬 and the
+inherited 䭫 comparison.
+
 ### Chapter 25: 官 through 全
 
 The book has 9,878 parsed occurrences across 1,288 series.

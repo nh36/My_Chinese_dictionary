@@ -275,7 +275,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "liyH",
+          "english": "fortunate, advantageous or sharp; also a place name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2213, 力至切",
+              "url": "https://ytenx.org/kyonh/sieux/2213/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "𥝢",
@@ -579,7 +593,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "利"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ley",
+          "english": "a plough or to plough",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 298, 郎奚切",
+              "url": "https://ytenx.org/kyonh/sieux/298/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "梨",
@@ -744,7 +772,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "利"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "liy",
+          "english": "a pear, as for preceding 棃",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 160, 力脂切",
+              "url": "https://ytenx.org/kyonh/sieux/160/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "棃",
@@ -839,7 +881,21 @@
         "source": "ids_inferred_phonetic_parent",
         "phonetic_hint": "𥝢"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "liy",
+          "english": "a pear",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 160, 力脂切",
+              "url": "https://ytenx.org/kyonh/sieux/160/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "黧",
@@ -1449,7 +1505,21 @@
         "base_root": "rit",
         "ordinal": 3,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ley",
+          "english": "a multitude; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 298, 郎奚切",
+              "url": "https://ytenx.org/kyonh/sieux/298/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "蔾",
@@ -1463,7 +1533,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "liy"
+          "liy",
+          "ley"
         ],
         "mand2mc_nwh_forms": [
           "liy"
@@ -1544,7 +1615,7 @@
         "semantic_component": "艸"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{herb˸}rit₃}},",
-      "render_latex": "蔾\t%li2\n{\\large{\\textsuperscript{herb˸}rit₃}},\n\\textit{liy};\t%0519l",
+      "render_latex": "蔾\t%li2\n{\\large{\\textsuperscript{herb˸}rit₃}},\n\\textit{liy};\t%0519l\n\\textit{ley};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1555,7 +1626,33 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "黎"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "liy",
+          "english": "in 蒺蔾, a thorny plant",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 160, 力脂切",
+              "url": "https://ytenx.org/kyonh/sieux/160/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ley",
+          "english": "in 蔾蘆, a medicinal plant",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 298, 郎奚切",
+              "url": "https://ytenx.org/kyonh/sieux/298/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "藜",
@@ -2588,5 +2685,23 @@
     "base_root": "rit",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "棃 and 梨 are separately written in the received definition chain with one pear gloss. The two exact 蔾 cuts name different plants. Keep the dark 黧 and multitude 黎 glosses distinct, and compare the independent printed 黎 group without allocating all 利 meanings to it.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "26-24, p. 280"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 519"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 160, 2213, 298"
+      }
+    ]
   }
 }

@@ -43,6 +43,33 @@
   ],
   "proposed_additions": [
     {
+      "character": "𠂔",
+      "render_latex": "𠂔\n\\textit{tṣiyX};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "tṣiyX"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tṣiyX",
+          "english": "stop",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1308, 阻史切",
+              "url": "https://ytenx.org/kyonh/sieux/1308/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "character": "姊",
       "in_tex": false,
       "mand2mc_count": 1,
@@ -267,7 +294,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsiyX",
+          "english": "an elder sister",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1257, 將几切",
+              "url": "https://ytenx.org/kyonh/sieux/1257/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "姉",
@@ -648,7 +689,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "𠂔"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsiyX",
+          "english": "a large number; also in the place name 秭歸",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1257, 將几切",
+              "url": "https://ytenx.org/kyonh/sieux/1257/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "笫",
@@ -842,7 +897,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "𠂔"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tṣiyX",
+          "english": "the mat or slats of a bed",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1308, 阻史切",
+              "url": "https://ytenx.org/kyonh/sieux/1308/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "胏",
@@ -961,7 +1030,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "𠂔"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tṣiyX",
+          "english": "dried meat on a bone",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1308, 阻史切",
+              "url": "https://ytenx.org/kyonh/sieux/1308/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "柹",
@@ -1080,7 +1163,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "𠂔"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dẓiyX",
+          "english": "a fruit, the persimmon",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1300, 鉏里切",
+              "url": "https://ytenx.org/kyonh/sieux/1300/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "柿",
@@ -1723,13 +1820,14 @@
   ],
   "resolved_series_root": {
     "root": "sy",
-    "source": "head_graph_supplement",
+    "source": "editorial_head_attestation",
     "character": "𠂔",
     "oc_bs": "*srɯʔ",
     "confidence": "provisional-oc",
     "support_count": 1,
     "supporting_sources": [
-      "head_graph_supplement"
+      "head_graph_supplement",
+      "guangyun_1308"
     ],
     "head_gloss": "to stop",
     "head_note": "Karlgren's head graph 0554a is absent from current Mand2MC and BS-GSR imports.",
@@ -1737,5 +1835,23 @@
     "base_root": "sy",
     "ordinal": 6,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Supply the exact 阻史 head of the printed 𠂔. The Shuowen cut cited in the entry is a separate witness. The same small rhyme heads the bed slats and bone-in dried meat, not the large number or elder sister. The received fruit head is 柹; keep the other graph spelling 柿 without treating it as another exact head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "26-28, p. 282"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 554"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1257, 1300, 1308"
+      }
+    ]
   }
 }

@@ -1,8 +1,8 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 1,179 bounded series
-reviews complete and 126 remaining. Of the 1,305 identifiers, 1,290 are
+It covers 1,305 historical series identifiers, with 1,193 bounded series
+reviews complete and 112 remaining. Of the 1,305 identifiers, 1,290 are
 in the canonical document plan and 15 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
 13 have none. The three originally flagged as cross-reference-only have
@@ -3984,9 +3984,17 @@ definition chain intact. Exact 仝 is an old spelling of 同 at 徒紅
 (12-09), and exact 輇 follows 輲 rather than inheriting the voiceless
 measure comparison.
 
-**Next review batches.** Chapter 26 has 14 open positions. Review the
-inactive 26-32 屖 at its canonical placement in 26-16 without recounting
-26-16. Chapters 27 and 28 have nine open positions between them.
+**Chapter 26 complete.** Fourteen newly reviewed positions. Keep the
+independently printed 屖 (26-32) in the established 26-16 block, whose
+earlier completion is not recounted. Exact 先稽 means tarry. The
+comparison with 棲 and the proposed borrowing for 遲 remain hypotheses.
+At 26-28, the exact 阻史 reading follows the single rare 𠂔 heading.
+The bowing reading of 稽 follows exact 䭬; retain the distinct inherited
+䭫 spelling. Keep the three exact 䀢 cuts, two 楷 and 湝 cuts each,
+and five 比 cuts with their reading-specific definitions.
+
+**Next review batches.** Chapters 27 and 28 have nine open positions
+between them, followed by 12 in chapter 29.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

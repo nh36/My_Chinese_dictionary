@@ -289,7 +289,21 @@
             "reason": "palatal_initial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "śiyX",
+          "english": "an arrow; also state, swear, set straight or upright",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1261, 式視切",
+              "url": "https://ytenx.org/kyonh/sieux/1261/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "屎",
@@ -639,7 +653,21 @@
         "base_root": "liy",
         "ordinal": 2,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḍiyX",
+          "english": "pheasant; also a measure of a wall",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1262, 直几切",
+              "url": "https://ytenx.org/kyonh/sieux/1262/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "矧",
@@ -814,7 +842,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "śiwinH"
+          "śiwinH",
+          "śi",
+          "śimX"
         ],
         "mand2mc_nwh_forms": [
           "śiwinH"
@@ -870,7 +900,7 @@
         "semantic_component": "目"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ocul·}liy}},",
-      "render_latex": "䀢\t%shun4\n{\\large{\\textsuperscript{ocul·}liy}},\n\\textit{śiwinH};\t%0560k",
+      "render_latex": "䀢\t%shun4\n{\\large{\\textsuperscript{ocul·}liy}},\n\\textit{śiwinH};\t%0560k\n\\textit{śi};\n\\textit{śimX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -881,7 +911,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "矢"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "śi",
+          "english": "in 䀢的, a way of looking",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 193, 書之切",
+              "url": "https://ytenx.org/kyonh/sieux/193/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "śimX",
+          "english": "blink",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1986, 式任〈荏〉切",
+              "url": "https://ytenx.org/kyonh/sieux/1986/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "śiwinH",
+          "english": "blink, following the preceding definition chain",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2578, 舒閏切",
+              "url": "https://ytenx.org/kyonh/sieux/2578/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "薙",
@@ -1063,7 +1131,45 @@
         "source": "ids_inferred_phonetic_parent",
         "phonetic_hint": "雉"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ziyX",
+          "english": "burn grass",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1255, 徐姊切",
+              "url": "https://ytenx.org/kyonh/sieux/1255/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḍiyX",
+          "english": "cut grass; also in a name for 辛夷",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1262, 直几切",
+              "url": "https://ytenx.org/kyonh/sieux/1262/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "theyH",
+          "english": "clear away grass",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2364, 他計切",
+              "url": "https://ytenx.org/kyonh/sieux/2364/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1656,5 +1762,23 @@
     "base_root": "liy",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The three exact 䀢 cuts must not be reduced to the inherited departing one. The two blinking attestations share a definition. The exact 喜夷 屎 repeats the sound of groaning at \\gsclink{26-20}, not the ordinary rising word. The three exact 薙 cuts distinguish burning, cutting and clearing grass. The level comparison under 矢 is not another exact arrow cut.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "26-19, p. 279"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 560"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1255, 1261, 1262, 193, 1986, 2364, 2578"
+      }
+    ]
   }
 }

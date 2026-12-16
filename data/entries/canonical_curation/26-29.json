@@ -538,7 +538,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tshiyH",
+          "english": "order or sequence; halt for three nights; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2228, 七四切",
+              "url": "https://ytenx.org/kyonh/sieux/2228/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "佽",
@@ -657,7 +671,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "次"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tshiyH",
+          "english": "assist, benefit or take turns; also in a Han military title",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2228, 七四切",
+              "url": "https://ytenx.org/kyonh/sieux/2228/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "絘",
@@ -1349,7 +1377,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "次"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsiy",
+          "english": "cooked grain for a sacrifice",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 148, 即夷切",
+              "url": "https://ytenx.org/kyonh/sieux/148/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "資",
@@ -3448,5 +3490,23 @@
     "base_root": "niy",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 次 and 佽 share 七四 but have different definitions. The exact 粢 is in 即夷, the same received cut as 齍 (\\gsclink{26-27}); the inherited departing form does not establish a second exact 粢 head or make the two received grain spellings identical.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "26-29, p. 282"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 555"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 148, 2228"
+      }
+    ]
   }
 }

@@ -497,7 +497,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiy",
+          "english": "level, equal, easy or destroy; also an ethnonym",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 145, 以脂切",
+              "url": "https://ytenx.org/kyonh/sieux/145/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "侇",
@@ -808,7 +822,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "夷"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiy",
+          "english": "one's mother's sister or one's wife's sister",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 145, 以脂切",
+              "url": "https://ytenx.org/kyonh/sieux/145/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "洟",
@@ -1039,7 +1067,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "夷"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiy",
+          "english": "nasal discharge, cited with tears in the Changes",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 145, 以脂切",
+              "url": "https://ytenx.org/kyonh/sieux/145/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "theyH",
+          "english": "nasal discharge",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2364, 他計切",
+              "url": "https://ytenx.org/kyonh/sieux/2364/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "痍",
@@ -1320,7 +1374,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "yiy"
+          "yiy",
+          "dey"
         ],
         "mand2mc_nwh_forms": [
           "yiy"
@@ -1426,7 +1481,7 @@
         "semantic_component": "木"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{arb·}ly₁₀}},",
-      "render_latex": "桋\t%yi2\n{\\large{\\textsuperscript{arb·}ly₁₀}},\n\\textit{yiy};\t%0551j",
+      "render_latex": "桋\t%yi2\n{\\large{\\textsuperscript{arb·}ly₁₀}},\n\\textit{yiy};\t%0551j\n\\textit{dey};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1437,7 +1492,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "夷"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiy",
+          "english": "a tree",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 145, 以脂切",
+              "url": "https://ytenx.org/kyonh/sieux/145/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "dey",
+          "english": "a long branch of a tree",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 301, 杜奚切",
+              "url": "https://ytenx.org/kyonh/sieux/301/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "荑",
@@ -1579,7 +1660,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "夷"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiy",
+          "english": "in 莁荑, a plant name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 145, 以脂切",
+              "url": "https://ytenx.org/kyonh/sieux/145/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "dey",
+          "english": "a newly emerged shoot or budding ear",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 301, 杜奚切",
+              "url": "https://ytenx.org/kyonh/sieux/301/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2399,5 +2506,27 @@
     "base_root": "ly",
     "ordinal": 10,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 洟 cuts concern nasal discharge, not the tears in 涕 (\\gsclink{26-15}). Exact 桋 and 荑 in 杜奚 distinguish a long branch and a new shoot. The exact level 夷's written-form explanation is not itself proof of a historical relationship between all its glosses.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "26-17, p. 279"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 551"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 145, 2364, 301"
+      },
+      {
+        "work": "周易",
+        "citation": "萃上六"
+      }
+    ]
   }
 }
