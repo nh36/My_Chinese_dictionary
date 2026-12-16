@@ -121,7 +121,7 @@ class Occurrence:
         }
 
 
-def extract_surface(text: str) -> tuple[list[Occurrence], Counter]:
+def extract_surface(text: str, *, diagnostic_rows: list | None = None) -> tuple[list[Occurrence], Counter]:
     records = []
     diagnostics = Counter()
     # Removing notes before parsing prevents their graphs and italics from joining members.
@@ -133,6 +133,11 @@ def extract_surface(text: str) -> tuple[list[Occurrence], Counter]:
     active = None
     secondary_depth = None
     pending_item = False
+
+    def diagnose(kind: str) -> None:
+        diagnostics[kind] += 1
+        if diagnostic_rows is not None:
+            diagnostic_rows.append({"kind": kind, "series": series, "line": number, "raw": raw})
 
     for number, (raw, code) in enumerate(zip(original_lines, visible_lines, strict=True), 1):
         code = code.strip()
@@ -205,7 +210,7 @@ def extract_surface(text: str) -> tuple[list[Occurrence], Counter]:
             code = code[len(prefix):].strip()
         elif is_item and stack:
             stack[-1] = ()
-            diagnostics["unparsed_item_lines"] += 1
+            diagnose("unparsed_item_lines")
         if not code:
             continue
         if ROOT_LINE.match(code) or ROOT_PREFIX_LINE.fullmatch(code) or code in {"=", ":"}:
@@ -213,7 +218,7 @@ def extract_surface(text: str) -> tuple[list[Occurrence], Counter]:
                 active.roots.append(code)
                 active.evidence.append((number, raw))
             else:
-                diagnostics["unassigned_root_lines"] += 1
+                diagnose("unassigned_root_lines")
             continue
         if code.startswith(r"\textit{"):
             forms, rest = reading_forms(code)
@@ -223,7 +228,7 @@ def extract_surface(text: str) -> tuple[list[Occurrence], Counter]:
                 if rest:
                     active.glosses.append(code)
             else:
-                diagnostics["unassigned_or_unparsed_reading_lines"] += 1
+                diagnose("unassigned_or_unparsed_reading_lines")
             continue
         # Headings and prose end the current display sequence.
         active = None

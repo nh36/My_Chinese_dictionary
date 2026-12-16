@@ -70,6 +70,13 @@ confirmed non-italic reading displays. The four graph expressions beginning
 after inherited numeric locators are registered separately rather than
 merged into the earlier occurrences of the same graphs.
 
+The audit retains all 37 original parser warnings by exact frozen line.
+Of those, 15 readings and the six transliterations associated with numeric
+locators in 18-03 are now structured, and one italic form is documented as
+prose. The other 15 lines are comparison headings or comparative equations
+kept in the original display, including the nested material at 13-26.
+They are not counted as new lexical readings or exact source attestations.
+
 Existing approved gloss references attach only when the series, graph,
 reading and gloss identify one printed occurrence. A surviving inherited
 source-block ID further restricts the match, as with the independently
@@ -116,8 +123,9 @@ in 01-38 and 01-56 (pp. 33 and 39), the nested comparisons and three
 footnotes in 13-26 (p. 159), inherited locators in 18-03 (p. 200), and 𡕢
 (p. 385). The two `multicol` footnote warnings in the final log concern
 pp. 17 and 39; both markers and bodies appear on the appropriate pages in
-this proof. This proof predates bare-title normalization and the reviewed
-commentary wording below.
+this proof. A second 405-page proof with bare-title normalization and the
+first reviewed wording changes also preserved all named destinations and
+reported no missing glyphs. It predates the six new fanqie renderings below.
 
 Reviewed commentary clauses retain the original instruction and its exact
 span in the archived passage, alongside its approved public explanation.

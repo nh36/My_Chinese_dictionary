@@ -20,6 +20,20 @@ class RetrospectiveSurfaceTests(unittest.TestCase):
         self.assertEqual(graph_expression("𠀀\U000e0100"), ("𠀀\U000e0100",))
         self.assertEqual(graph_expression(r"\includegraphics[height=1em]{glyph.png}"), ("image:glyph.png",))
 
+    def test_parser_diagnostics_can_retain_original_locators(self):
+        source = r"""\gsctarget{99-01}
+\begin{itemize}
+\item \textbf{Editorial label}
+{\large{ka}},
+\textit{kaX}; % an unassigned reading
+\end{itemize}"""
+        rows = []
+        records, diagnostics = extract_surface(source, diagnostic_rows=rows)
+        self.assertFalse(records)
+        self.assertEqual(list(diagnostics.values()), [1, 1, 1])
+        self.assertEqual([(row["series"], row["line"]) for row in rows], [("99-01", line) for line in (3, 4, 5)])
+        self.assertEqual(rows[-1]["raw"], r"\textit{kaX}; % an unassigned reading")
+
     def test_graph_readings_and_line_numbers_survive_nested_notes(self):
         source = r"""\gsctarget{99-01}
 甲

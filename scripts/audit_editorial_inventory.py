@@ -202,6 +202,7 @@ def audit(model: dict) -> dict:
         "exception_counts": Counter(record["kind"] for record in model["exceptions"]),
         "gloss_evidence_review": gloss_evidence_queue(model),
         "explicit_fanqie_review": fanqie_review(model),
+        "legacy_surface_diagnostics": model.get("legacy_surface_diagnostics", []),
     }
 
 

@@ -289,7 +289,8 @@ def prose_nodes(text: str, aliases: dict, series: dict, *, matcher: re.Pattern =
 def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: dict,
             dispositions: dict | None = None) -> dict:
     aliases = title_aliases(registry)
-    parsed, diagnostics = extract_surface(text)
+    diagnostic_rows = []
+    parsed, diagnostics = extract_surface(text, diagnostic_rows=diagnostic_rows)
     spans = register_manifest(text, manifest)
     starts = [span[0] for span in spans]
     crossrefs = {sid for sid, row in ledger.items() if row["active_document_plan"] == "yes"}
@@ -381,8 +382,23 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
     line_offsets = [0]
     for match in re.finditer("\n", text):
         line_offsets.append(match.end())
-    placements = presentation_spans(text, spans, starts, line_offsets, occurrences, owner_by_line,
+    root_owners = dict(owner_by_line)
+    reviewed_roots = {}
+    for key, decision in reviewed.get("root_anchors", {}).items():
+        line = int(key)
+        first, last, bid, block = spans[bisect_right(starts, line) - 1]
+        candidates = [oid for oid in occurrences_by_line[decision["graph_line"]]
+                      if occurrences[oid]["block"] == bid and occurrences[oid]["graph_tokens"] == [decision["graph"]]]
+        if not (first <= line <= last and len(candidates) == 1 and BRACED_ROOT.search(raw_lines[line - 1])):
+            raise ValueError(f"Stale reviewed transliteration anchor: {line}")
+        owner, = candidates
+        root_owners[block["gsc_id"], line] = reviewed_roots[line] = owner
+    placements = presentation_spans(text, spans, starts, line_offsets, occurrences, root_owners,
                                     occurrences_by_line, notes, exceptions, reviewed.get("footnotes", {}))
+    for line, owner in reviewed_roots.items():
+        if not any(start >= line_offsets[line - 1] and start < line_offsets[line] and node.get("occurrence") == owner
+                   and "root" in node for start, _, node in placements):
+            raise ValueError(f"Reviewed transliteration was not structured: {line}")
     series_footnotes = {
         (start + len(r"\footnote{~"), end - 1): node["footnote"]
         for start, end, node in placements if "footnote" in node and text.startswith(r"\footnote{~", start)
@@ -603,6 +619,26 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         position = end
     layout.extend(prose_nodes(text[position:], aliases, series))
     model["layout"] = layout
+    recovered_readings = defaultdict(list)
+    for rid, reading in readings.items():
+        recovered_readings[reading["provenance"]["baseline_line"]].append(rid)
+    comparison_cases = {(group["series"], line): group for group in reviewed.get("comparison_diagnostics", ())
+                        for line in group["lines"]}
+    for row in diagnostic_rows:
+        line = row["line"]
+        if row["kind"] == "unassigned_or_unparsed_reading_lines":
+            if line in recovered_readings:
+                row.update(disposition="structured_reading_recovered", reading_ids=recovered_readings[line])
+            elif decision := non_display.get(str(line)):
+                row.update(disposition="not_a_display_reading", reason=decision["reason"])
+        elif row["kind"] == "unassigned_root_lines" and line in reviewed_roots:
+            row.update(disposition="structured_transliteration_recovered", occurrence=reviewed_roots[line])
+        elif row["kind"] == "unparsed_item_lines" and (group := comparison_cases.pop((row["series"], line), None)):
+            row.update(disposition="reviewed_comparison_retained", role=group["role"], reason=group["reason"])
+        row.setdefault("disposition", "needs_review")
+    if comparison_cases:
+        raise ValueError("Unused comparison diagnostics dispositions")
+    model["legacy_surface_diagnostics"] = diagnostic_rows
 
     by_reading = defaultdict(list)
     for key, attestation in attestations.items():
