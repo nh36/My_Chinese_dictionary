@@ -153,8 +153,9 @@ span in the archived passage, alongside its approved public explanation.
 The renderer substitutes only those reviewed spans; neighbouring claims
 remain untouched, and compatibility replay still reads the original passage.
 Clause IDs are anchored to the frozen note, not to the replacement wording.
-The first 55 wording decisions concern the opening chapter through 01-39;
-they are not a claim that the rest of the commentary has been reviewed.
+The first 55 wording decisions concern the opening chapter through 01-39.
+An additional decision in 18-09 explains the limits of the graphic evidence
+for 施 and 拖; the rest of the commentary has not been fully reviewed.
 
 The audit also inventories 506 candidate cut strings explicitly ending in
 切 or 反 in the original series apparatus. One was already paired with an
@@ -163,14 +164,14 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 155 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
-交 (16-06), 爻 (16-07), 沙 (18-15) and 盍 (35-21) are paired after checking each mention against
+Another 174 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
+交 (16-06), 爻 (16-07), 它/也 (18-09), 沙 (18-15) and 盍 (35-21) are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
 without giving a witness-level locator; these still support the editorial
 interpretation without changing the source record's `unspecified` status.
 They are counted as reviewed interpretations of inherited evidence, not
-as new witness verifications. Of the 326 strings still awaiting review, 265 have
+as new witness verifications. Of the 307 strings still awaiting review, 246 have
 one matching inherited transcription in the same series,
 four have more than one, and 57 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
@@ -206,6 +207,8 @@ silently treated as one attestation.
 All 21 explicit cuts in 18-15 were checked; 18 are paired and three are
 retained with recorded exceptions. The distinct cuts 千可切 and 作可切
 remain paired with the open and rounded readings of 硰 respectively.
+All 19 explicit cuts in 18-09 are paired, including the three for image-backed
+𨠑, without conflating the readings of the snake spellings with those of 他 or 地.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source
