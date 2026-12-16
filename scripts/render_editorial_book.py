@@ -5,10 +5,11 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+import re
 
 from editorial_model import title_aliases, validate_inventory
 from editorial_store import load_inventory
-from migrate_editorial_inventory import footnote_text, prose_nodes, replay
+from migrate_editorial_inventory import PROSE_MACRO, footnote_text, prose_nodes, replay
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -63,6 +64,13 @@ def alphabetic_marker(number: int) -> str:
 
 def semantic_layout(model: dict, registry: dict):
     aliases = title_aliases(registry)
+    names = sorted((alias for alias in aliases if alias.isascii()), key=lambda alias: (-len(alias), alias))
+    matcher = PROSE_MACRO
+    if names:
+        protected = r"""‘(?:[^’\n]|’(?=\w))*’|“[^”\n]*”|`[^'\n]*'|"[^"\n]*"|\[[^\]\n]*\]|https?://\S+|(?P<argument>\{)"""
+        matcher = re.compile(PROSE_MACRO.pattern + "|" + protected
+                             + r"|(?<![\w\\])(?P<bare_title>(?ai:" + "|".join(map(re.escape, names))
+                             + r"))(?!\w)")
     for node in model["layout"]:
         if note_id := node.get("series_note"):
             note = model["notes"][note_id]
@@ -72,7 +80,7 @@ def semantic_layout(model: dict, registry: dict):
                     fragments.extend((text[cursor:clause["start"]], clause["public"]))
                     cursor = clause["end"]
                 fragments.append(text[cursor:])
-                yield from prose_nodes("".join(fragments), aliases, model["series"])
+                yield from prose_nodes("".join(fragments), aliases, model["series"], matcher=matcher)
         else:
             yield node
 

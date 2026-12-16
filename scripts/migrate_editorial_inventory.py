@@ -235,12 +235,22 @@ def replay(model: dict) -> str:
     return "".join(parts)
 
 
-def prose_nodes(text: str, aliases: dict, series: dict) -> list:
+def prose_nodes(text: str, aliases: dict, series: dict, *, matcher: re.Pattern = PROSE_MACRO) -> list:
     """Adapt explicit title italics, cross-references, and paired fanqie citations."""
     nodes, past, line_start = [], 0, 0
     for line in text.splitlines(keepends=True):
         code = split_latex_comment(line)[0]
-        for match in PROSE_MACRO.finditer(code):
+        protected_end = 0
+        for match in matcher.finditer(code):
+            if match.start() < protected_end:
+                continue
+            groups = match.groupdict()
+            if groups.get("argument"):
+                try:
+                    _, protected_end = parse_braced(code, match.start())
+                except ValueError:
+                    protected_end = len(code)
+                continue
             if cut := match["cut"]:
                 interpretation = published_reading(match["interpretation"])
                 if not interpretation:
@@ -251,11 +261,14 @@ def prose_nodes(text: str, aliases: dict, series: dict) -> list:
                 if work is None:
                     continue
                 node = {"work": work}
-            else:
-                target = match["target"]
+            elif title := groups.get("bare_title"):
+                node = {"work": aliases[title.casefold()]}
+            elif target := match["target"]:
                 if target not in series:
                     continue
                 node = {"cross_reference": target}
+            else:
+                continue
             start = line_start + match.start()
             nodes.append({"literal": text[past:start], "kind": "legacy_presentation"})
             nodes.append({**node, "baseline_markup": match[0]})

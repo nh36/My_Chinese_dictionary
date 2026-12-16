@@ -156,6 +156,11 @@ class EditorialMigrationTests(unittest.TestCase):
         model["notes"][node["series_note"]]["text"] = "Source comparison revised."
         self.assertIn(r"\par Source comparison revised.", render_semantic(model, registry))
         self.assertIn(r"\par Source comparison revised.", replay(model))
+        model["notes"][node["series_note"]]["text"] = (
+            r"Guangyun \parencite[Guangyun]{Guangyun} quotes ‘Jiyun’."
+        )
+        self.assertIn(r"\dictwork{Guǎngyùn} \parencite[Guangyun]{Guangyun} quotes ‘Jiyun’.",
+                      render_semantic(model, registry))
         wrapper, = [n for n in model["notes"].values() if n["kind"] == "printed_series_footnote"]
         self.assertNotIn("text", wrapper)
         model["notes"][wrapper["body_note"]]["text"] = "Revised phonetic qualification."

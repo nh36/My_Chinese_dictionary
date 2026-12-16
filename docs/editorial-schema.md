@@ -100,10 +100,13 @@ body stored only in the linked series note. All 1,298 commentary passages
 have stable IDs and exact block provenance. Title, fanqie and cross-reference
 rendering inside those passages now reads the note text rather than a second
 layout copy; the summary's presentation counts cover top-level nodes only.
-Linkage is not claim classification. Unclassified comments and unusual
-legacy typography remain in the replay data; most fanqie citations and bare
-work titles still require classification. The normal canonical build does not
-yet consume this inventory.
+Linkage is not claim classification. The review renderer normalizes
+recognized bare romanised titles inside these structured commentary
+passages only, preserving quotations, LaTeX arguments and URLs. Ambiguous
+names that also denote authors remain unchanged. Unclassified comments and
+unusual legacy typography remain in the replay data; most fanqie citations
+still require explicit interpretation. The normal canonical build does not yet
+consume this inventory.
 
 The first structured review proof converged in 405 pages and preserved all
 1,300 named series destinations from the frozen PDF. Representative
@@ -113,7 +116,8 @@ in 01-38 and 01-56 (pp. 33 and 39), the nested comparisons and three
 footnotes in 13-26 (p. 159), inherited locators in 18-03 (p. 200), and 𡕢
 (p. 385). The two `multicol` footnote warnings in the final log concern
 pp. 17 and 39; both markers and bodies appear on the appropriate pages in
-this proof. This proof predates the reviewed commentary wording below.
+this proof. This proof predates bare-title normalization and the reviewed
+commentary wording below.
 
 Reviewed commentary clauses retain the original instruction and its exact
 span in the archived passage, alongside its approved public explanation.
