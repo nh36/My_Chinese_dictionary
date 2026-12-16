@@ -29,6 +29,7 @@ TARGET = re.compile(r"^\\gsctarget\{(\d\d-\d\d)\}")
 ITALIC = re.compile(r"(?<!\\)\\textit\s*(?=\{)")
 DISPLAY_PREFIX = re.compile(r"^(?:\\item\b|\{*(?:\\large\b|\\Large\b))")
 GLOSS_OPEN = re.compile(r"^\s*‘")
+PLURAL_POSSESSIVE_TAIL = re.compile(r"\s+[A-Za-z]+[^‘’\\]*’(?=[ ,;.!?:]|$)")
 
 
 def gloss_argument(text: str) -> tuple[str | None, int]:
@@ -40,6 +41,8 @@ def gloss_argument(text: str) -> tuple[str | None, int]:
         if text[pos] == "‘":
             depth += 1
         elif text[pos] == "’" and not (pos + 1 < len(text) and re.match(r"\w", text[pos + 1])):
+            if depth == 1 and text[pos - 1:pos].lower() == "s" and PLURAL_POSSESSIVE_TAIL.match(text, pos + 1):
+                continue
             depth -= 1
             if not depth:
                 return text[opening.end():pos], pos + 1

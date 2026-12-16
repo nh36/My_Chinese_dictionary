@@ -23,7 +23,7 @@ MACROS = r"""
 \newcommand{\dictreading}[1]{\textit{#1}}
 \newcommand{\dictgloss}[1]{{\upshape\fontsize{10}{12}\selectfont`#1'}}
 \newcommand{\dictattestation}[1]{\textsubscript{\normalfont\upshape\scriptsize #1}}
-\newcommand{\dictfanqie}[2]{\dictreading{#1}\space(#2)}
+\newcommand{\dictfanqie}[2]{\mbox{\dictreading{#1}\space(#2)}}
 \newcommand{\dictwork}[1]{\textit{#1}}
 \newcommand{\dictxref}[1]{\gsclink{#1}}
 \newcommand{\dictcharfootnote}[2]{%
@@ -112,6 +112,9 @@ def render_semantic(model: dict, registry: dict) -> str:
             continue
         if cid := node.get("comparison"):
             nodes.append(comparison_text(model["comparisons"][cid]))
+            continue
+        if sense := node.get("sense_display"):
+            nodes.append(r"\dictgloss{" + model["senses"][sense]["english"] + "}")
             continue
         if graph := node.get("graph"):
             nodes.append(r"\dictgraph{" + model["occurrences"][graph]["graphic_expression"] + "}")

@@ -41,3 +41,9 @@ class ReadingCandidateTests(unittest.TestCase):
         first, second = reading_candidates(tex)
         self.assertEqual(first["gloss"], "a spelling of 蛇 ‘snake’")
         self.assertEqual(second["italic_argument"], "yae")
+
+    def test_plural_possessive_does_not_close_the_gloss(self):
+        tex = "\\gsctarget{01-01}\n\\textit{ḫu} ‘subsist on others’ food; gruel’; \\textit{ku};"
+        first, second = reading_candidates(tex)
+        self.assertEqual(first["gloss"], "subsist on others’ food; gruel")
+        self.assertEqual(second["italic_argument"], "ku")

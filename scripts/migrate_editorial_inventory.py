@@ -278,6 +278,9 @@ def replay(model: dict) -> str:
         if "comparison" in node:
             parts.append(comparison_text(model["comparisons"][node["comparison"]]))
             continue
+        if "sense_display" in node:
+            parts.append("‘" + model["senses"][node["sense_display"]]["english"] + "’")
+            continue
         reading = model["readings"][node["reading"]]
         argument = node.get("legacy_argument", reading["transcription"] + node.get("italic_suffix", ""))
         parts.append(node["italic_prefix"] + argument + "}" if "italic_prefix" in node else argument)
@@ -460,6 +463,7 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
     reading_index = defaultdict(list)
     observed = list(reading_candidates(text))
     reviewed_readings = reviewed.get("readings", {})
+    detached_glosses = dict(reviewed.get("detached_glosses", {}))
     non_display = reviewed.get("non_display_italics", {})
     for key, decision in reviewed_readings.items():
         if decision.get("presentation") != "plain":
@@ -513,21 +517,36 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             node["italic_suffix"] = ";"
         elif value != record["italic_argument"]:
             node["legacy_argument"] = record["italic_argument"]
-        if (gloss := record["gloss"]) is not None:
+        gloss = record["gloss"]
+        if detached := detached_glosses.pop(str(line), None):
+            gloss_text = "‘" + detached["english"] + "’"
+            end = start + len(record["display_markup"])
+            line_end = line_offsets[line] if line < len(line_offsets) else len(text)
+            suffix = text[end:line_end]
+            if (gloss is not None or value != detached["reading"]
+                    or occurrences[oid]["graph_tokens"] != [detached["graph"]] or suffix.count(gloss_text) != 1):
+                raise ValueError(f"Stale detached gloss locator: {line}")
+            gloss = detached["english"]
+            gloss_start = end + suffix.index(gloss_text)
+        if gloss is not None:
             sense = mint_id("sense", rid, "published-lexical-text")
             senses[sense] = {"reading": rid, "english": gloss}
             reading["gloss_status"] = "present"
-            node.update(sense=sense, gloss_prefix=record["display_markup"][len(record["italic_markup"]):].split("‘", 1)[0] + "‘")
+            if detached:
+                placements.append((gloss_start, gloss_start + len(gloss_text), {"sense_display": sense}))
+            else:
+                node.update(sense=sense, gloss_prefix=record["display_markup"][len(record["italic_markup"]):].split("‘", 1)[0] + "‘")
         position = start + len(record["display_markup"])
         placements.append((start, position, node))
         readings[rid] = reading
         tokens = occurrences[oid]["graph_tokens"]
         if len(tokens) == 1 and not tokens[0].startswith("image:"):
             reading_index[sid, tokens[0], value].append((rid, gloss))
-    if resolved_locators != reviewed_readings.keys() | non_display.keys():
+    if resolved_locators != reviewed_readings.keys() | non_display.keys() or detached_glosses:
         raise ValueError("Unused reading dispositions")
     graph_index = defaultdict(list)
     reviewed_clauses = reviewed.get("commentary_clauses", {})
+    reviewed_evidence_glosses = dict(reviewed.get("reviewed_evidence_glosses", {}))
     linked_clauses = set()
     blocks_by_series = defaultdict(list)
     inherited_blocks = defaultdict(set)
@@ -598,6 +617,11 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         for graph, gloss, locator, source_block in source_evidence(packet):
             reading = gloss.get("reading")
             english = gloss.get("english") or gloss.get("english_gloss")
+            adjustment = reviewed_evidence_glosses.pop(f"{sid}/{locator}", None)
+            if adjustment:
+                if (graph, reading, english) != (adjustment["graph"], adjustment["reading"], adjustment["original"]):
+                    raise ValueError(f"Stale reviewed gloss evidence: {sid}/{locator}")
+                english = adjustment["published"]
             sources = gloss.get("sources") or ([gloss["source"]] if "source" in gloss else [])
             matches = reading_index[sid, graph, reading]
             exact = [rid for rid, printed in matches if printed and english and
@@ -605,6 +629,8 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             if source_block and (blocks := inherited_blocks.get(source_block)):
                 exact = [rid for rid in exact if occurrences[readings[rid]["occurrence"]]["block"] in blocks]
             if len(exact) != 1 or not sources:
+                if adjustment:
+                    raise ValueError(f"Reviewed gloss evidence has no unique printed target: {sid}/{locator}")
                 exceptions.append({"kind": "unresolved_legacy_gloss_evidence", "series": sid,
                                    "locator": locator, "graph": graph, "reading": reading,
                                    "match_count": len(exact), "evidence": gloss,
@@ -627,6 +653,8 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
                 }
                 if source_block:
                     attestations[aid]["provenance"]["source_block"] = source_block
+                if adjustment:
+                    attestations[aid]["provenance"]["gloss_evidence_disposition"] = adjustment["reason"]
                 if attestations[aid]["verification"] == "specified_unverified":
                     readings[rid]["verification"] = "specified_unverified"
 
@@ -673,12 +701,14 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             prior.update(disposition="exact_attestation_imported", reading=rid, attestation=aid)
     model["prior_reading_verifications"] = prior_verifications
 
+    if reviewed_evidence_glosses:
+        raise ValueError("Unused evidence gloss dispositions")
     if linked_clauses != reviewed_clauses.keys():
         raise ValueError("Unused commentary clause dispositions")
     layout, position = [], 0
     for start, end, node in sorted(placements, key=lambda span: span[:2]):
         if start < position:
-            if "reading" in node or "series_note" in node or "comparison" in node:
+            if any(key in node for key in ("reading", "series_note", "comparison", "sense_display")):
                 raise ValueError(f"Overlapping structured display at offset {start}: {node}")
             exceptions.append({"kind": "legacy_presentation_spans_overlap", "offset": start, **node})
             continue
@@ -735,7 +765,8 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         "attestation_statuses": dict(Counter(r["verification"] for r in attestations.values())),
         "presentation_counts": dict(Counter(
             key for node in layout for key in
-            ("graph", "root", "reading", "footnote", "series_note", "comparison", "work", "cross_reference", "fanqie")
+            ("graph", "root", "reading", "sense_display", "footnote", "series_note", "comparison",
+             "work", "cross_reference", "fanqie")
             if key in node
         )),
         "printed_character_footnotes": sum(n["kind"] == "printed_character_footnote" for n in notes.values()),

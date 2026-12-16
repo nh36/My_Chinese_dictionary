@@ -97,6 +97,26 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertIn(r"\textit{ṅaX;}", replay(model))
         self.assertIn(r"\dictreading{ṅaX};", render_semantic(model, {"works": {}}))
 
+    def test_reviewed_detached_gloss_remains_editable_after_an_equation(self):
+        body = r"""\gsctarget{01-22}
+\paragraph{\textoversetlarge{01-22}{\huge{瓠}}}
+\textit{ḫu} = {\large{ɢua}} ‘a gourd used as a flask’;
+"""
+        document = "\\begin{document}\n\\pilotentry{%\n" + body + "}\n\\end{spacing}\n"
+        manifest = {"entries": [{"gsc_id": "01-22", "kind": "integrated_entry", "rendered_latex": body}]}
+        ledger = {"01-22": {"active_document_plan": "yes", "series_reconciliation": "complete", "notes": ""}}
+        registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_text())
+        reviewed = {"baseline_ref": TAG, "detached_glosses": {
+            "5": {"graph": "瓠", "reading": "ḫu", "english": "a gourd used as a flask"},
+        }}
+        model = migrate(document, manifest, ledger, [], registry, reviewed)
+        self.assertEqual(replay(model), document)
+        sense, = model["senses"].values()
+        self.assertEqual(sense["reading"], next(iter(model["readings"])))
+        sense["english"] = "a flask gourd"
+        self.assertIn(r"\textit{ḫu} = {\large{ɢua}} ‘a flask gourd’;", replay(model))
+        self.assertIn(r"\dictgloss{a flask gourd};", render_semantic(model, registry))
+
     def test_inherited_evidence_follows_its_source_block_when_displays_repeat(self):
         body = r"""\gsctarget{01-26}
 \paragraph{\textoversetlarge{01-26}{\huge{雨}}}

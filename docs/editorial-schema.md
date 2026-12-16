@@ -210,9 +210,11 @@ The gloss-evidence review queue retains both locators when a generated
 proposal and its canonical gloss carry the same identified approval.
 After attaching the two previously ambiguous 雨 references to their inherited
 block, preserving inner quotation marks and matching unchanged multi-clause
-gloss excerpts recovered 11 more references. The 139 unresolved records
-correspond to 105 review items: 61 with
-multiple matching displays, three requiring a gloss or anchor comparison,
+gloss excerpts recovered 11 more references. Three further references were
+attached after recovering the plural possessive in 餬, capturing the gloss after
+the transliteration equation in 瓠, and reviewing the shortened rubbing sense
+of 莎 without reinstating its variant-writing qualification. The 136 unresolved
+records correspond to 102 review items: 61 with multiple matching displays,
 22 with no matching reading on the exact graph, two found only in graphic
 expressions, and 17 with no matching graph token. These are review
 dispositions, not scholarly findings of absence.
