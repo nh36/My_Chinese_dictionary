@@ -134,6 +134,20 @@
       {"graph": "澹", "reading": "damH", "approval_sha256": "164681021904acb29d3c4660d84fdf792082825617904f0f7257aa4fe739edf6", "lines": [40616, 40672], "locators": ["proposed_additions/12/reading_glosses/2"]}
     ]
   },
+  "reading_owners": {
+    "13116": {
+      "series": "10-01", "graph": "煦", "previous_graph_line": 13114, "previous_graph": "昫",
+      "anchor": "\\textit{hiuH}; 煦\t%xu4",
+      "readings": {"13118": "hiuH", "13120": "hiuX"},
+      "reason": "The inline 煦 starts a new member of the 昫 subgroup after the preceding reading."
+    },
+    "22350": {
+      "series": "18-18", "graph": "塺", "previous_graph_line": 22345, "previous_graph": "麻",
+      "anchor": "%塺\t%mo4",
+      "readings": {"22351": "maH", "22352": "mwəy"},
+      "reason": "The comment and approved inherited decision identify the two dust readings as 塺; no graph is printed at this position."
+    }
+  },
   "inherited_evidence_targets": {
     "01-19": [
       {"graph": "𩰤", "reading": "giuX", "locator": "inherited_reading_decisions/15/readings/0", "line": 1725, "tokens": ["image:U+29C24.png"], "transcription": "giuX"},
@@ -142,6 +156,9 @@
     "01-38": [
       {"graph": "𦑥", "reading": "cəH", "locator": "inherited_reading_decisions/19/readings/0", "line": 2540, "tokens": ["image:U+26465.png"], "transcription": "cəH"},
       {"graph": "𣃈", "reading": "ṭiak", "locator": "inherited_reading_decisions/32/readings/0", "line": 2581, "tokens": ["image:U+230C8.png"], "transcription": "ṭiak"}
+    ],
+    "01-43": [
+      {"graph": "𨑦", "reading": "ziə", "locator": "inherited_reading_decisions/2/readings/0", "line": 2741, "tokens": ["image:U+24282.png"], "transcription": "ziə", "reason": "The published series commentary and approved source block identify the walking graph irrespective of the inherited filename."}
     ],
     "01-57": [
       {"graph": "𪓐", "reading": "tṣhiəX", "locator": "inherited_reading_decisions/2/readings/0", "line": 3332, "tokens": ["image:U+2A4D0.png"], "transcription": "tṣhiəX"},
@@ -154,6 +171,7 @@
       {"graph": "甫", "reading": "piuX", "locator": "inherited_reading_decisions/6/readings/0", "line": 3690, "tokens": ["甫", "image:甫.png"], "transcription": "piuX"}
     ],
     "10-10": [
+      {"graph": "樞", "reading": "quw", "locator": "inherited_reading_decisions/13/readings/0", "line": 13358, "tokens": ["樞"], "transcription": "・uw", "published_gloss": "a kind of elm", "reason": "The Mand2MC reference concerns ownership and the reading only; the separate Schuessler record supports the printed gloss."},
       {"graph": "區", "reading": "quw", "locator": "inherited_reading_decisions/0/readings/0", "line": 13300, "tokens": ["區"], "transcription": "・uw"},
       {"graph": "嘔", "reading": "quw", "locator": "inherited_reading_decisions/5/readings/0", "line": 13326, "tokens": ["嘔"], "transcription": "・uw"},
       {"graph": "嘔", "reading": "quwX", "locator": "inherited_reading_decisions/5/readings/1", "line": 13328, "tokens": ["嘔"], "transcription": "・uwX"},

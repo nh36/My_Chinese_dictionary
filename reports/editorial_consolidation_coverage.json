@@ -4,7 +4,7 @@
       "specified_unverified": 2
     },
     "guangyun": {
-      "specified_unverified": 14791,
+      "specified_unverified": 14795,
       "unspecified": 258,
       "verified": 11
     },
@@ -37,7 +37,7 @@
       "specified_unverified": 60
     },
     "unidentified_work": {
-      "unspecified": 541
+      "unspecified": 543
     },
     "wuyin-jiyun": {
       "specified_unverified": 2,
@@ -59,7 +59,7 @@
       },
       "attestation_records": {
         "specified_unverified": 931,
-        "unspecified": 42,
+        "unspecified": 43,
         "verified": 9
       },
       "distinct_inventory": {
@@ -484,14 +484,14 @@
         "published_series_commentary": 41
       },
       "attestation_records": {
-        "specified_unverified": 525,
-        "unspecified": 1
+        "specified_unverified": 527,
+        "unspecified": 2
       },
       "distinct_inventory": {
-        "graphic_token_sequence_reading_pairs": 467,
-        "graphic_token_sequences": 305,
+        "graphic_token_sequence_reading_pairs": 468,
+        "graphic_token_sequences": 306,
         "image_paths": 0,
-        "non_image_graph_tokens": 305
+        "non_image_graph_tokens": 306
       },
       "notes_by_disposition": {
         "internal": 58,
@@ -504,7 +504,7 @@
       "occurrences": {
         "head": 41,
         "member": 262,
-        "subordinate_phonetic": 6
+        "subordinate_phonetic": 7
       },
       "reading_earliest_attestation": {
         "not_established": 468
@@ -514,8 +514,8 @@
         "present": 430
       },
       "reading_verification": {
-        "specified_unverified": 427,
-        "unreviewed": 41
+        "specified_unverified": 429,
+        "unreviewed": 39
       },
       "senses": {
         "lexical_text": 430
@@ -859,14 +859,17 @@
         "published_series_commentary": 19
       },
       "attestation_records": {
-        "specified_unverified": 474,
+        "specified_unverified": 476,
         "unspecified": 3
       },
       "distinct_inventory": {
         "graphic_token_sequence_reading_pairs": 480,
-        "graphic_token_sequences": 308,
+        "graphic_token_sequences": 309,
         "image_paths": 1,
-        "non_image_graph_tokens": 307
+        "non_image_graph_tokens": 308
+      },
+      "nonprinting_occurrences": {
+        "comment_anchored": 1
       },
       "notes_by_disposition": {
         "internal": 18,
@@ -879,7 +882,7 @@
       },
       "occurrences": {
         "head": 19,
-        "member": 284,
+        "member": 285,
         "subordinate_phonetic": 30
       },
       "reading_earliest_attestation": {
@@ -890,8 +893,8 @@
         "present": 453
       },
       "reading_verification": {
-        "specified_unverified": 448,
-        "unreviewed": 50
+        "specified_unverified": 450,
+        "unreviewed": 48
       },
       "senses": {
         "lexical_text": 453
@@ -1817,8 +1820,8 @@
       "published_series_commentary": 1298
     },
     "attestation_records": {
-      "specified_unverified": 15312,
-      "unspecified": 948,
+      "specified_unverified": 15316,
+      "unspecified": 950,
       "verified": 11
     },
     "comparisons": {
@@ -1826,10 +1829,13 @@
       "graphic_comparison": 13
     },
     "distinct_inventory": {
-      "graphic_token_sequence_reading_pairs": 13964,
-      "graphic_token_sequences": 9690,
+      "graphic_token_sequence_reading_pairs": 13965,
+      "graphic_token_sequences": 9692,
       "image_paths": 16,
-      "non_image_graph_tokens": 9676
+      "non_image_graph_tokens": 9678
+    },
+    "nonprinting_occurrences": {
+      "comment_anchored": 1
     },
     "notes_by_disposition": {
       "internal": 3255,
@@ -1843,8 +1849,8 @@
     },
     "occurrences": {
       "head": 1304,
-      "member": 7946,
-      "subordinate_phonetic": 651
+      "member": 7947,
+      "subordinate_phonetic": 652
     },
     "reading_earliest_attestation": {
       "earliest_currently_verified": 11,
@@ -1855,8 +1861,8 @@
       "present": 11894
     },
     "reading_verification": {
-      "specified_unverified": 11214,
-      "unreviewed": 2958,
+      "specified_unverified": 11218,
+      "unreviewed": 2954,
       "verified": 11
     },
     "reviewed_commentary_clauses": {
@@ -1873,8 +1879,7 @@
     }
   },
   "exception_counts": {
-    "classified_non_display_italic": 1,
-    "unresolved_legacy_gloss_evidence": 6
+    "classified_non_display_italic": 1
   },
   "explicit_fanqie_review": {
     "counts": {
@@ -1893,11 +1898,8 @@
     "status": "exact_compatibility_replay"
   },
   "gloss_evidence_review": {
-    "reason_counts": {
-      "no_matching_graph_token": 5,
-      "no_matching_reading_on_exact_graph": 1
-    },
-    "review_items": 6
+    "reason_counts": {},
+    "review_items": 0
   },
   "legacy_surface_diagnostics": {
     "not_a_display_reading": 1,

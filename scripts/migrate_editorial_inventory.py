@@ -107,6 +107,8 @@ def presentation_spans(text, spans, starts, line_offsets, occurrences, owner_by_
                        occurrences_by_line, notes, exceptions, reviewed_footnotes):
     results = []
     for oid, item in occurrences.items():
+        if item.get("display_status") == "implicit":
+            continue
         line = item["provenance"]["baseline_line"]
         start = line_offsets[line - 1]
         end = line_offsets[line] if line < len(line_offsets) else len(text)
@@ -413,6 +415,37 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
     if reviewed and reviewed["baseline_ref"] != TAG:
         raise ValueError("Reading dispositions belong to a different baseline")
     raw_lines = text.split("\n")
+    reviewed_owners = {}
+    for key, decision in reviewed.get("reading_owners", {}).items():
+        line = int(key)
+        sid = decision["series"]
+        graph = decision["graph"]
+        first, last, bid, block = spans[bisect_right(starts, line) - 1]
+        anchors = [oid for oid in occurrences_by_line[decision["previous_graph_line"]]
+                   if occurrences[oid]["block"] == bid
+                   and occurrences[oid]["graph_tokens"] == [decision["previous_graph"]]]
+        if not (len(anchors) == 1 and first <= line <= last and block["gsc_id"] == sid
+                and raw_lines[line - 1] == decision["anchor"]):
+            raise ValueError(f"Stale reviewed reading owner: {line}")
+        old, = anchors
+        oid = mint_id("graph", bid, str(line - first), "reviewed_reading_owner")
+        implicit = raw_lines[line - 1].lstrip().startswith("%")
+        roots = [] if implicit else [raw_lines[line]]
+        occurrences[oid] = {
+            "series": sid, "block": bid, "parent": old, "role": "member",
+            "graphic_expression": graph, "graph_tokens": [graph], "image_paths": [],
+            "transliteration_fragments": roots,
+            "semantic_component_surfaces": [label for root in roots for label in SEMANTIC.findall(root)],
+            "provenance": {"baseline_line": line, "printed_graph_line": raw_lines[line - 1],
+                           "disposition": decision["reason"]},
+        }
+        if implicit:
+            occurrences[oid]["display_status"] = "implicit"
+        elif occurrences[old]["role"] == "member":
+            occurrences[old]["role"] = "subordinate_phonetic"
+        occurrences_by_line[line].append(oid)
+        for reading_line, argument in decision["readings"].items():
+            reviewed_owners[sid, int(reading_line)] = (oid, old, argument)
     for key, decision in reviewed.get("graph_occurrences", {}).items():
         line = int(key)
         graph = decision["graph"]
@@ -435,6 +468,11 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
     for match in re.finditer("\n", text):
         line_offsets.append(match.end())
     root_owners = dict(owner_by_line)
+    for key, decision in reviewed.get("reading_owners", {}).items():
+        line = int(key)
+        if not raw_lines[line - 1].lstrip().startswith("%"):
+            oid, = occurrences_by_line[line]
+            root_owners[decision["series"], line + 1] = oid
     reviewed_roots = {}
     for key, decision in reviewed.get("root_anchors", {}).items():
         line = int(key)
@@ -510,6 +548,11 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             exceptions.append({"kind": "unresolved_legacy_reading_candidate", **record})
             continue
         rid = mint_id("reading", oid, str(line), str(start - line_offsets[line - 1]))
+        if relocated := reviewed_owners.pop((sid, line), None):
+            target, previous, argument = relocated
+            if oid != previous or value != argument:
+                raise ValueError(f"Stale reviewed reading ownership: {line}")
+            oid = target
         reading = {
             "occurrence": oid, "transcription": value, "status": "inherited", "verification": "unreviewed",
             "earliest_attestation": earliest_verified([]), "gloss_status": "missing",
@@ -548,7 +591,7 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         tokens = occurrences[oid]["graph_tokens"]
         if len(tokens) == 1 and not tokens[0].startswith("image:"):
             reading_index[sid, tokens[0], value].append((rid, gloss))
-    if resolved_locators != reviewed_readings.keys() | non_display.keys() or detached_glosses:
+    if resolved_locators != reviewed_readings.keys() | non_display.keys() or detached_glosses or reviewed_owners:
         raise ValueError("Unused reading dispositions")
     graph_index = defaultdict(list)
     reviewed_clauses = reviewed.get("commentary_clauses", {})
@@ -646,8 +689,9 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
                            and readings[rid]["transcription"] == target["transcription"]]
             else:
                 matches = reading_index[sid, graph, reading]
-            exact = [rid for rid, printed in matches if printed and english and
-                     f"; {english}; " in f"; {printed}; "]
+            exact = [rid for rid, printed in matches if printed and
+                     ((english and f"; {english}; " in f"; {printed}; ")
+                      or (not english and target and printed == target.get("published_gloss")))]
             if source_block and (blocks := inherited_blocks.get(source_block)):
                 exact = [rid for rid in exact if occurrences[readings[rid]["occurrence"]]["block"] in blocks]
             repeated = repeated_glosses.pop((sid, locator), None)

@@ -158,6 +158,8 @@ def audit(model: dict) -> dict:
     for occurrence in model["occurrences"].values():
         sid = occurrence["series"]
         count(sid, "occurrences", occurrence["role"])
+        if occurrence.get("display_status") == "implicit":
+            count(sid, "nonprinting_occurrences", "comment_anchored")
         for scope in ("all", sid[:2]):
             graphs[scope].add(tuple(occurrence["graph_tokens"]))
             graph_tokens[scope].update(occurrence["graph_tokens"])

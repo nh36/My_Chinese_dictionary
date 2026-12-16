@@ -221,9 +221,13 @@ key and do not count as independent witnesses or newly verified evidence.
 Another 35 records were linked to individually checked lines where the
 published reading uses a null-initial mark or the graph is represented by
 its PNG (sometimes alongside its Unicode form). The original approval and
-the actual printed spelling remain distinct. The six remaining records
-need review of reading ownership, a potential graphic variant, or missing
-gloss metadata; they are not scholarly findings of absence.
+the actual printed spelling remain distinct. The final six records were
+linked by checking the named graph behind the inherited 𨑦 image, keeping
+the ownership evidence for 樞 distinct from its gloss source, and moving
+the existing reading records for 煦 and 塺 to their correct owners. The 塺
+owner is explicit in the model but unprinted in the frozen edition; the
+audit counts it separately. The legacy gloss-evidence queue is now empty;
+this is not a claim that the attached sources have been verified.
 
 The comparison interface takes one independent witness row per line with
 `id`, `graph`, authorial `transcription`, `work`, and `locator`, optionally

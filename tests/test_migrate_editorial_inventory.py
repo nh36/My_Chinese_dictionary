@@ -182,6 +182,36 @@ class EditorialMigrationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "no unique printed target"):
             migrate(document, manifest, ledger, records, registry, reviewed)
 
+    def test_corrected_reading_owners_preserve_existing_ids_and_hidden_graphs(self):
+        body = r"""\gsctarget{10-01}
+\paragraph{\textoversetlarge{10-01}{\huge{昫}}}
+\textit{hiuH}; 煦
+{\large{ko}},
+\textit{hiuH} ‘sunshine’;
+%塺
+\textit{maH} ‘dust’;
+"""
+        document = "\\pilotentry{%\n" + body + "}\n\\end{spacing}\n"
+        manifest = {"entries": [{"gsc_id": "10-01", "kind": "integrated_entry", "rendered_latex": body}]}
+        ledger = {"10-01": {"active_document_plan": "yes", "series_reconciliation": "complete", "notes": ""}}
+        registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_text())
+        owners = {
+            "4": {"series": "10-01", "graph": "煦", "previous_graph_line": 3, "previous_graph": "昫",
+                  "anchor": r"\textit{hiuH}; 煦", "reason": "inline member", "readings": {"6": "hiuH"}},
+            "7": {"series": "10-01", "graph": "塺", "previous_graph_line": 3, "previous_graph": "昫",
+                  "anchor": "%塺", "reason": "commented graph", "readings": {"8": "maH"}},
+        }
+        original = migrate(document, manifest, ledger, [], registry)
+        corrected = migrate(document, manifest, ledger, [], registry,
+                            {"baseline_ref": TAG, "reading_owners": owners})
+        self.assertEqual(corrected["readings"].keys(), original["readings"].keys())
+        self.assertEqual(corrected["senses"], original["senses"])
+        self.assertEqual(replay(corrected), document)
+        graphs = corrected["occurrences"]
+        self.assertEqual([graphs[r["occurrence"]]["graph_tokens"] for r in corrected["readings"].values()],
+                         [["昫"], ["煦"], ["塺"]])
+        self.assertEqual(audit(corrected)["corpus"]["nonprinting_occurrences"], {"comment_anchored": 1})
+
     def test_reviewed_fanqie_needs_exact_evidence_but_preserves_original_wording(self):
         prose = "The food vessel sense occurs at 古暮切."
         body = (r"\gsctarget{01-01}" "\n" r"\paragraph{\textoversetlarge{01-01}{\huge{古}}}" "\n"
