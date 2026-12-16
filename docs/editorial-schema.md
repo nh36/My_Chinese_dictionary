@@ -527,12 +527,16 @@ The 澤存堂 image reads 久病 for 痼 where the consultation gives 太病,
 and 又音姑 for 酤 where the consultation has 又旨姑. Treat those as
 differences between the image and the consultation, not normalized cuts.
 For 凅 the image and the consultation both have 閉, whereas the inherited
-definition cites 開 and the English accordingly says “open.” Retain the
-inherited gloss pending direct examination of the cited NDL witness;
-the existing exact-cut determination does not verify its definition.
+definition cites 開 and the English accordingly says “open.” Direct
+inspection of [NDL WA35-3, canvas R0000018 right](https://dl.ndl.go.jp/api/iiif/2545275/R0000018/full/1800,/0/default.jpg)
+confirms 開 in the cited Song copy (image SHA-256
+`eeaa754054f941e12a8c6d5805f5f67e0ae87de6cf1bc9da621fb648b0b4f2df`).
+The lexical gloss is retained and both readings of the gloss text are
+distinguished in the public commentary. This is a witness difference
+in the definition, not an additional lexical pronunciation.
 The remaining six unglossed readings and the vulgar form are explicit
-pilot candidates, not automatic additions. No lexical record or
-attestation was changed by this collation.
+pilot candidates, not automatic additions. The collation does not
+change the inherited lexical record or upgrade its attestation status.
 
 ### 孤 small-rhyme collation
 
