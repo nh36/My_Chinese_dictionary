@@ -13,7 +13,7 @@ from audit_editorial_inventory import (
     audit, fanqie_review, gloss_evidence_queue, screen_fanqie_sources, suffixless_fanqie_screen,
 )
 from migrate_editorial_inventory import TAG, gloss_evidence_digest, migrate, replay
-from render_editorial_book import alphabetic_marker, build_release_candidate, render_semantic
+from render_editorial_book import alphabetic_marker, build_release_candidate, render_semantic, verify_semantic_surfaces
 
 
 class EditorialMigrationTests(unittest.TestCase):
@@ -428,6 +428,11 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertIn(r"\dicttranslit{ka}", rendered)
         self.assertIn(r"\dictreading{kuX}\space\dictgloss{of old};", rendered)
         self.assertIn(r"\dictwork{Guǎngyùn}: \dictfanqie{kuH}{古暮切}; see \dictxref{01-01}", rendered)
+        surfaces = verify_semantic_surfaces(model, registry, rendered)
+        self.assertEqual((surfaces["reading"], surfaces["gloss"], surfaces["charfootnote"]), (2, 2, 2))
+        with self.assertRaisesRegex(ValueError, "differs from the inventory"):
+            verify_semantic_surfaces(model, registry,
+                                     rendered.replace(r"\dictreading{kuX}", r"\dictreading{kuH}", 1))
         paired, = fanqie_review(model)["items"]
         self.assertEqual(paired["explicit_interpretation"], "kuH")
         self.assertEqual(paired["disposition"], "already_paired")

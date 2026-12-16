@@ -15,6 +15,7 @@ from editorial_model import has_inherited_cut_source, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import split_latex_comment
 from migrate_editorial_inventory import FANQIE, FANQIE_GRAPH, PROSE_MACRO, published_reading, replay
+from render_editorial_book import verify_semantic_surfaces
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -324,6 +325,7 @@ def main() -> None:
     parser.add_argument("--inventory", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--frozen-tex", type=Path, help="require the compatibility replay to match this frozen TeX")
+    parser.add_argument("--semantic-tex", type=Path, help="require ordered scholarly surfaces to match this proof TeX")
     parser.add_argument("--summary-only", action="store_true", help="omit detailed locators and evidence candidates")
     parser.add_argument("--shengfu", type=Path, help="optionally screen the imported Shengfu CSV for explicit cuts")
     parser.add_argument("--mand2mc", type=Path, help="with --shengfu, report authorial forms from the imported CSV")
@@ -346,6 +348,13 @@ def main() -> None:
                                                      for c in note.get("clauses", ())
                                                      if c["kind"] != "reviewed_unpaired_fanqie")),
         }
+    if args.semantic_tex:
+        proof = args.semantic_tex.read_bytes()
+        try:
+            surfaces = verify_semantic_surfaces(model, registry, proof.decode("utf-8"))
+        except ValueError as exc:
+            parser.error(str(exc))
+        result["semantic_tex_surfaces"] = {"sha256": sha256(proof).hexdigest(), "ordered_counts": surfaces}
     if args.shengfu:
         cuts = {item["transmitted"] for item in result["explicit_fanqie_review"]["items"]}
         with args.shengfu.open(encoding="utf-8-sig", newline="") as shengfu, \

@@ -124,7 +124,8 @@ layout copy; the summary's presentation counts cover top-level nodes only.
 To package a release candidate from a private store, use
 `python3 scripts/render_editorial_book.py --inventory "$store" --release-dir "$scratch/candidate"`.
 The destination must be new. The build writes `book.tex`, `book.pdf` and
-`build-metadata.json` only after a clean compile and a Poppler check that
+`build-metadata.json` only after checking the ordered lexical and footnote
+surfaces against the inventory, a clean compile, and a Poppler check that
 every active series, including cross-references, has exactly one PDF
 destination. The metadata records input and artifact digests without
 copying the inventory or internal records. PDF timestamps and TeX/font
@@ -288,6 +289,7 @@ replace the normal canonical build.
 python3 scripts/audit_editorial_inventory.py \
   --inventory "$scratch/editorial-inventory.json" \
   --frozen-tex /path/to/baseline/build/book.tex \
+  --semantic-tex "$scratch/editorial-review.tex" \
   --output "$scratch/editorial-coverage.json"
 python3 scripts/compare_lexicographical_inventory.py \
   --inventory "$scratch/editorial-inventory.json" \
@@ -302,6 +304,12 @@ claims. Chapter distinct counts are not additive across chapters.
 The optional `--frozen-tex` comparison fails if the compatibility replay
 differs by even one byte. Its recorded equivalence concerns the replay,
 not the semantic edition's typesetting and reviewed apparatus changes.
+The optional `--semantic-tex` comparison independently reads the emitted
+macros back in order and compares their arguments to the structured graph
+expressions, transliterations, readings, glosses, source subscripts and
+footnotes. It rejects a changed reading or a moved gloss even if counts
+are unchanged. It does not certify the surrounding prose, raw legacy
+comparisons, or pagination.
 Use `--summary-only` when circulating aggregate chapter and source counts;
 the complete local audit includes evidence locators and candidate rows.
 The [editorial coverage report](../reports/editorial_consolidation_coverage.json)

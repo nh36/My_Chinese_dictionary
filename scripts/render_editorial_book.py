@@ -13,6 +13,7 @@ from tempfile import TemporaryDirectory
 
 from editorial_model import FANQIE_CLAUSES, title_aliases, validate_inventory
 from editorial_store import load_inventory
+from inventory_tex import parse_braced, split_latex_comment
 from migrate_editorial_inventory import PROSE_MACRO, comparison_text, footnote_text, prose_nodes, replay
 
 
@@ -157,6 +158,53 @@ def render_semantic(model: dict, registry: dict) -> str:
     return head + MACROS + sep + body
 
 
+def verify_semantic_surfaces(model: dict, registry: dict, document: str) -> dict[str, int]:
+    """Check ordered lexical and footnote surfaces in emitted TeX against the records."""
+    expected = []
+    for node in model["layout"]:
+        if graph := node.get("graph"):
+            expected.append(("graph", model["occurrences"][graph]["graphic_expression"]))
+        elif root := node.get("root"):
+            expected.append(("translit", model["occurrences"][node["occurrence"]]["transliterations"][root]["text"]))
+        elif rid := node.get("reading"):
+            reading = model["readings"][rid]
+            expected.append(("reading", reading["transcription"]))
+            if label := reading_attestation_label(reading, model["attestations"], registry):
+                expected.append(("attestation", label))
+        elif fid := node.get("footnote"):
+            expected.append(("charfootnote", alphabetic_marker(model["notes"][fid]["number"]),
+                             footnote_text(model["notes"], fid)))
+        if sense := node.get("sense") or node.get("sense_display"):
+            expected.append(("gloss", model["senses"][sense]["english"]))
+
+    _, boundary, body = document.partition(r"\begin{document}")
+    if not boundary:
+        raise ValueError("Semantic proof has no document boundary")
+    command = re.compile(r"(?<!\\)\\dict(graph|translit|reading|attestation|gloss|charfootnote)(?=\{)")
+    actual = []
+    end = 0
+    for match in command.finditer(body):
+        if match.start() < end:
+            continue
+        prefix = body[body.rfind("\n", 0, match.start()) + 1:match.start()]
+        if split_latex_comment(prefix)[1] is not None:
+            continue
+        macro = match[1]
+        argument, end = parse_braced(body, match.end())
+        if macro == "charfootnote":
+            text, end = parse_braced(body, end)
+            actual.append((macro, argument, text))
+        else:
+            actual.append((macro, argument))
+    for index, (seen, wanted) in enumerate(zip(actual, expected), 1):
+        if seen != wanted:
+            raise ValueError(f"Semantic TeX surface {index} differs from the inventory ({wanted[0]})")
+    if len(actual) != len(expected):
+        raise ValueError(f"Semantic TeX has {len(actual)} scholarly surfaces; expected {len(expected)}")
+    return {role: sum(surface[0] == role for surface in actual)
+            for role in sorted({surface[0] for surface in actual})}
+
+
 def compile_review_pdf(document: str, output: Path, repository: Path = ROOT) -> None:
     with TemporaryDirectory(prefix="editorial-review-") as directory:
         work = Path(directory)
@@ -187,6 +235,7 @@ def build_release_candidate(model: dict, registry: dict, directory: Path) -> Non
     if directory.exists():
         raise FileExistsError(directory)
     document = render_semantic(model, registry)
+    surface_counts = verify_semantic_surfaces(model, registry, document)
     with TemporaryDirectory(prefix=".editorial-release-", dir=directory.parent) as tmp:
         stage = Path(tmp) / "release"
         stage.mkdir()
@@ -207,6 +256,7 @@ def build_release_candidate(model: dict, registry: dict, directory: Path) -> Non
             "baseline_ref": model["baseline_ref"],
             "inventory_format_version": model["format_version"],
             "active_series_destinations": destination_count,
+            "semantic_surface_counts": surface_counts,
             "inventory_sha256": digest(inventory),
             "registry_sha256": digest(registry),
             "bibliography_sha256": sha256((ROOT / "asia.bib").read_bytes()).hexdigest(),
