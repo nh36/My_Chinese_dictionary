@@ -31,6 +31,7 @@ PROSE_MACRO = re.compile(
 )
 BRACED_ROOT = re.compile(r"\\large\s*(?=\{)")
 FOOTNOTE = re.compile(r"(?<!\\)\\footnote(?=\{)")
+COMPARISON = re.compile(r"^(?P<indent> *)\\item (?P<graph>\S+) (?P<forms>[^<]+?) +<")
 LEGACY_DECISIONS = ("canonical_scoped_decisions", "canonical_graph_decisions",
                     "canonical_reading_decisions", "inherited_reading_decisions")
 
@@ -190,6 +191,46 @@ def footnote_text(notes: dict, nid: str) -> str:
     return note["text"]
 
 
+def comparison_text(comparison: dict) -> str:
+    return comparison["graph"] + " " + ", ".join(comparison["readings"])
+
+
+def comparison_spans(raw_lines, line_offsets, diagnostics, cases, notes):
+    comparisons, placements, parents = {}, [], defaultdict(list)
+    footnotes_by_line = defaultdict(list)
+    for note in notes.values():
+        if note["kind"] == "printed_footnote":
+            footnotes_by_line[note["provenance"]["baseline_line"]].append(note)
+    for row in diagnostics:
+        line, sid = row["line"], row["series"]
+        group = cases.get((sid, line))
+        if not group or group["role"] != "comparison_equation":
+            continue
+        match = COMPARISON.match(raw_lines[line - 1])
+        forms = match["forms"].split(", ") if match else []
+        if not forms or not all(published_reading(form) == form for form in forms):
+            raise ValueError(f"Stale reviewed comparison equation: {line}")
+        indent = len(match["indent"])
+        stack = parents[sid]
+        while stack and stack[-1][0] >= indent:
+            stack.pop()
+        cid = mint_id("comparison", TAG, sid, str(line))
+        comparisons[cid] = {"series": sid, "graph": match["graph"], "readings": forms,
+                            "parent": stack[-1][1] if stack else None,
+                            "provenance": {"baseline_line": line}}
+        stack.append((indent, cid))
+        start, end = match.start("graph"), match.end("forms")
+        if comparison_text(comparisons[cid]) != raw_lines[line - 1][start:end]:
+            raise ValueError(f"Reviewed comparison spelling did not round-trip: {line}")
+        offset = line_offsets[line - 1]
+        placements.append((offset + start, offset + end, {"comparison": cid}))
+        row.update(disposition="structured_comparison_retained", comparison=cid, reason=group["reason"])
+        del cases[sid, line]
+        for note in footnotes_by_line[line]:
+            note.update(scope="comparison", target=cid, kind="printed_comparison_footnote", disposition="public")
+    return comparisons, placements
+
+
 def commentary_clauses(note_id: str, passage: str, decisions: list[dict]) -> list[dict]:
     clauses = []
     for decision in decisions:
@@ -233,6 +274,9 @@ def replay(model: dict) -> str:
             continue
         if "series_note" in node:
             parts.append(model["notes"][node["series_note"]]["text"])
+            continue
+        if "comparison" in node:
+            parts.append(comparison_text(model["comparisons"][node["comparison"]]))
             continue
         reading = model["readings"][node["reading"]]
         argument = node.get("legacy_argument", reading["transcription"] + node.get("italic_suffix", ""))
@@ -396,6 +440,15 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         root_owners[block["gsc_id"], line] = reviewed_roots[line] = owner
     placements = presentation_spans(text, spans, starts, line_offsets, occurrences, root_owners,
                                     occurrences_by_line, notes, exceptions, reviewed.get("footnotes", {}))
+    comparison_cases = {(group["series"], line): group for group in reviewed.get("comparison_diagnostics", ())
+                        for line in group["lines"]}
+    comparisons, comparison_placements = comparison_spans(raw_lines, line_offsets, diagnostic_rows,
+                                                          comparison_cases, notes)
+    model["comparisons"] = comparisons
+    placements.extend(comparison_placements)
+    exceptions[:] = [row for row in exceptions if not (
+        row["kind"] == "legacy_footnote_anchor_unresolved" and notes[row["note"]]["scope"] == "comparison"
+    )]
     for line, owner in reviewed_roots.items():
         if not any(start >= line_offsets[line - 1] and start < line_offsets[line] and node.get("occurrence") == owner
                    and "root" in node for start, _, node in placements):
@@ -625,8 +678,8 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
     layout, position = [], 0
     for start, end, node in sorted(placements, key=lambda span: span[:2]):
         if start < position:
-            if "reading" in node or "series_note" in node:
-                raise ValueError(f"Overlapping reading or series note at offset {start}: {node}")
+            if "reading" in node or "series_note" in node or "comparison" in node:
+                raise ValueError(f"Overlapping structured display at offset {start}: {node}")
             exceptions.append({"kind": "legacy_presentation_spans_overlap", "offset": start, **node})
             continue
         layout.extend(prose_nodes(text[position:start], aliases, series))
@@ -637,8 +690,6 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
     recovered_readings = defaultdict(list)
     for rid, reading in readings.items():
         recovered_readings[reading["provenance"]["baseline_line"]].append(rid)
-    comparison_cases = {(group["series"], line): group for group in reviewed.get("comparison_diagnostics", ())
-                        for line in group["lines"]}
     for row in diagnostic_rows:
         line = row["line"]
         if row["kind"] == "unassigned_or_unparsed_reading_lines":
@@ -684,7 +735,7 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         "attestation_statuses": dict(Counter(r["verification"] for r in attestations.values())),
         "presentation_counts": dict(Counter(
             key for node in layout for key in
-            ("graph", "root", "reading", "footnote", "series_note", "work", "cross_reference", "fanqie")
+            ("graph", "root", "reading", "footnote", "series_note", "comparison", "work", "cross_reference", "fanqie")
             if key in node
         )),
         "printed_character_footnotes": sum(n["kind"] == "printed_character_footnote" for n in notes.values()),

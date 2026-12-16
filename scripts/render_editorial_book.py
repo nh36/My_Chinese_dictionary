@@ -12,7 +12,7 @@ from tempfile import TemporaryDirectory
 
 from editorial_model import title_aliases, validate_inventory
 from editorial_store import load_inventory
-from migrate_editorial_inventory import PROSE_MACRO, footnote_text, prose_nodes, replay
+from migrate_editorial_inventory import PROSE_MACRO, comparison_text, footnote_text, prose_nodes, replay
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -109,6 +109,9 @@ def render_semantic(model: dict, registry: dict) -> str:
             continue
         if fanqie := node.get("fanqie"):
             nodes.append(render_fanqie(node.get("interpretation"), fanqie))
+            continue
+        if cid := node.get("comparison"):
+            nodes.append(comparison_text(model["comparisons"][cid]))
             continue
         if graph := node.get("graph"):
             nodes.append(r"\dictgraph{" + model["occurrences"][graph]["graphic_expression"] + "}")

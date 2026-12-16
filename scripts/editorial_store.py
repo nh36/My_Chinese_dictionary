@@ -11,6 +11,7 @@ from editorial_model import validate_inventory
 
 ROOT = Path(__file__).resolve().parents[1]
 KEYED = ("series", "occurrences", "readings", "senses", "attestations", "notes")
+OPTIONAL_KEYED = ("comparisons",)
 ORDERED = ("layout", "exceptions")
 AUDIT_TRAILS = ("legacy_surface_diagnostics", "prior_reading_verifications")
 
@@ -19,7 +20,7 @@ def load_inventory(path: Path) -> dict:
     if not path.is_dir():
         return json.loads(path.read_bytes())
     model = json.loads((path / "inventory.json").read_bytes())
-    for collection in KEYED:
+    for collection in (*KEYED, *(key for key in OPTIONAL_KEYED if (path / f"{key}.jsonl").is_file())):
         records = {}
         with (path / f"{collection}.jsonl").open(encoding="utf-8") as rows:
             for line, row in enumerate(rows, 1):
@@ -39,12 +40,12 @@ def write_store(model: dict, directory: Path, registry: dict) -> None:
     if any(key not in model for key in (*KEYED, *ORDERED)):
         raise ValueError("A persisted inventory requires all record collections and the document layout")
     directory.mkdir(mode=0o700, exist_ok=False)
-    collections = (*KEYED, *ORDERED, *(key for key in AUDIT_TRAILS if key in model))
+    collections = (*KEYED, *ORDERED, *(key for key in (*OPTIONAL_KEYED, *AUDIT_TRAILS) if key in model))
     header = {key: value for key, value in model.items() if key not in (*collections, "summary")}
     (directory / "inventory.json").write_text(json.dumps(header, ensure_ascii=False, indent=2, sort_keys=True)
                                              + "\n", encoding="utf-8")
     for collection in collections:
-        rows = sorted(model[collection].items()) if collection in KEYED else model[collection]
+        rows = sorted(model[collection].items()) if collection in (*KEYED, *OPTIONAL_KEYED) else model[collection]
         with (directory / f"{collection}.jsonl").open("w", encoding="utf-8", newline="\n") as output:
             for record in rows:
                 output.write(json.dumps(record, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n")

@@ -158,6 +158,33 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertEqual(list(result["exact_spelling_candidates"]), ["公戶"])
         self.assertEqual(result["exact_spelling_candidates"]["公戶"]["forms"], ["kuH", "kuX"])
 
+    def test_comparative_equations_do_not_create_lexical_readings_or_unattached_notes(self):
+        body = r"""\gsctarget{13-26}
+\paragraph{\textoversetlarge{13-26}{\huge{周}}}
+\textit{ciuw};
+\begin{itemize}
+    \item 闌 lan < *[r]an = ran
+    \begin{itemize}
+        \item 讕 lan, lanX < *g.ra:n\footnote{A proposed reconstruction.} = ran
+    \end{itemize}
+\end{itemize}
+"""
+        manifest = {"entries": [{"gsc_id": "13-26", "kind": "integrated_entry", "rendered_latex": body}]}
+        ledger = {"13-26": {"active_document_plan": "yes", "series_reconciliation": "complete", "notes": ""}}
+        registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_text())
+        dispositions = {"baseline_ref": TAG, "comparison_diagnostics": [{
+            "series": "13-26", "lines": [5, 7], "role": "comparison_equation", "reason": "Comparison.",
+        }]}
+        model = migrate(body, manifest, ledger, [], registry, dispositions)
+        self.assertEqual(replay(model), body)
+        self.assertEqual(len(model["readings"]), 1)
+        parent, child = model["comparisons"]
+        self.assertEqual(model["comparisons"][child]["parent"], parent)
+        self.assertEqual(model["comparisons"][child]["readings"], ["lan", "lanX"])
+        note, = model["notes"].values()
+        self.assertEqual((note["scope"], note["target"]), ("comparison", child))
+        self.assertFalse(model["exceptions"])
+
     def test_semantic_review_uses_structured_graph_reading_and_apparatus(self):
         body = r"""\gsctarget{01-01}
 \paragraph{\textoversetlarge{01-01}{\huge{古}}}

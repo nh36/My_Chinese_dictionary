@@ -78,6 +78,7 @@ def validate_inventory(model: dict, registry: dict) -> None:
     senses = model["senses"]
     attestations = model["attestations"]
     notes = model["notes"]
+    comparisons = model.get("comparisons", {})
     for sid, item in series.items():
         if not SERIES_ID.fullmatch(sid) or item["kind"] not in SERIES_KINDS:
             raise ValueError(f"Invalid series: {sid}")
@@ -137,7 +138,18 @@ def validate_inventory(model: dict, registry: dict) -> None:
             raise ValueError(f"Unknown reading verification status: {rid}")
         if item["earliest_attestation"] != earliest_verified(by_reading[rid]):
             raise ValueError(f"Stale earliest-attestation claim: {rid}")
-    note_targets = {"series": series, "occurrence": occurrences, "reading": readings}
+    for cid, item in comparisons.items():
+        sid = item["series"]
+        if series.get(sid, {}).get("kind") != "table" or not item["graph"] or not item["readings"]:
+            raise ValueError(f"Invalid graphic comparison: {cid}")
+        visited = {cid}
+        parent = item["parent"]
+        while parent is not None:
+            if parent in visited or comparisons.get(parent, {}).get("series") != sid:
+                raise ValueError(f"Invalid comparison parent chain for {cid}: {parent}")
+            visited.add(parent)
+            parent = comparisons[parent]["parent"]
+    note_targets = {"series": series, "occurrence": occurrences, "reading": readings, "comparison": comparisons}
     for nid, item in notes.items():
         scope, target = item["scope"], item["target"]
         if scope not in note_targets or target not in note_targets[scope]:
@@ -179,6 +191,7 @@ def validate_inventory(model: dict, registry: dict) -> None:
 
 def validate_layout(model: dict, registry: dict) -> None:
     targets = {"graph": model["occurrences"], "reading": model["readings"], "series_note": model["notes"],
+               "comparison": model.get("comparisons", {}),
                "footnote": model["notes"], "work": registry["works"], "cross_reference": model["series"]}
     kinds = targets.keys() | {"literal", "root", "fanqie"}
     displayed = set()

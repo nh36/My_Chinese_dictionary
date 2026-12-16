@@ -1,10 +1,13 @@
 # My Chinese dictionary
 
-This repository currently centers on a hand-edited XeLaTeX source, `main.tex`, for Nathan W. Hill's dictionary of Chinese characters in transliteration. The authoritative scholarly content is still in the LaTeX; the supporting tooling in this checkout is currently focused on documenting the build and inventorying the source safely.
+This repository produces Nathan W. Hill's dictionary of Chinese characters in transliteration.
+The current canonical build combines the hand-edited `main.tex` with approved
+curation, the document plan, and declared historical sources. The structured
+editorial inventory is a separate review workflow pending publication closeout.
 
 ## Repository highlights
 
-- `main.tex` — authoritative XeLaTeX source for the dictionary
+- `main.tex` — authoritative hand-authored source and witness to the author's editorial decisions
 - `asia.bib` — bibliography used by the LaTeX document
 - `hard-character-images/` — PNG glyph assets for rare or hard-to-render characters
 - `AGENTS.md` — implementation handoff and phased pipeline plan
@@ -20,10 +23,10 @@ Build the canonical generated book:
 python3 scripts/build_book.py
 ```
 
-Do not refresh the integrated inputs in the canonical checkout: the current
-upstream curation and checked-in integrated snapshots diverge, and a refresh
-changes unrelated scholarly content. Investigate refreshes in an isolated
-worktree as described in [the build reconciliation notes](docs/hill-migration-build-blocker.md).
+The normal command builds the effective records from editorial inputs. It does
+not read the checked-in integrated snapshots. Do not edit the snapshots or
+generated TeX to make a canonical scholarly change; `--refresh-integrated`
+is retired for canonical builds.
 
 Open the canonical generated book:
 
@@ -35,6 +38,14 @@ The canonical output contract is:
 
 - `build/book.tex`
 - `build/book.pdf`
+
+### Structured editorial review edition
+
+The [editorial workflow](docs/editorial-schema.md#lossless-corpus-import)
+explains how to reproduce the frozen baseline, build an editable record store,
+compile its semantic review PDF and audit equivalence. Keep complete store
+exports private; they include internal notes. The review commands do not
+replace `build/book.tex` or `build/book.pdf`.
 
 ### Review/debug PDFs (secondary diagnostics only)
 

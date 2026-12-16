@@ -108,6 +108,7 @@ def fanqie_review(model: dict) -> dict:
                              "reviewed_interpretation": approved["transcription"] if approved else None,
                              "local_candidates": candidates, "disposition": disposition})
             start += len(text)
+    rows.sort(key=lambda row: (row["series"], row["note"], row["line_in_note"], row["column"]))
     return {"counts": Counter(row["disposition"] for row in rows), "items": rows}
 
 
@@ -177,14 +178,24 @@ def audit(model: dict) -> dict:
         work = attestation.get("work") or "unidentified_work"
         count(sid, "attestation_records", attestation["verification"])
         sources[work][attestation["verification"]] += 1
+    for comparison in model.get("comparisons", {}).values():
+        count(comparison["series"], "comparisons", "graphic_comparison")
+        for _ in comparison["readings"]:
+            count(comparison["series"], "comparisons", "comparative_reading_surface")
     for note in model["notes"].values():
         target = note["target"]
         if note["scope"] == "reading":
             target = model["readings"][target]["occurrence"]
-        sid = target if note["scope"] == "series" else model["occurrences"][target]["series"]
+        if note["scope"] == "series":
+            sid = target
+        elif note["scope"] == "comparison":
+            sid = model["comparisons"][target]["series"]
+        else:
+            sid = model["occurrences"][target]["series"]
         count(sid, "notes_by_scope", note["scope"])
         count(sid, "notes_by_disposition", note["disposition"])
         if note["kind"] in {"printed_character_footnote", "printed_series_footnote", "printed_footnote",
+                            "printed_comparison_footnote",
                             "published_series_commentary"}:
             count(sid, "apparatus", note["kind"])
         for clause in note.get("clauses", ()):
@@ -216,6 +227,7 @@ def main() -> None:
     parser.add_argument("--inventory", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--frozen-tex", type=Path, help="require the compatibility replay to match this frozen TeX")
+    parser.add_argument("--summary-only", action="store_true", help="omit detailed locators and evidence candidates")
     parser.add_argument("--shengfu", type=Path, help="optionally screen the imported Shengfu CSV for explicit cuts")
     parser.add_argument("--mand2mc", type=Path, help="with --shengfu, report authorial forms from the imported CSV")
     args = parser.parse_args()
@@ -243,6 +255,14 @@ def main() -> None:
             result["phonological_table_screening"] = screen_fanqie_sources(
                 cuts, csv.DictReader(shengfu), csv.DictReader(mand2mc)
             )
+    if args.summary_only:
+        for key in ("gloss_evidence_review", "explicit_fanqie_review", "prior_reading_verifications"):
+            result[key].pop("items")
+        result["legacy_surface_diagnostics"] = Counter(
+            row["disposition"] for row in result["legacy_surface_diagnostics"]
+        )
+        if "phonological_table_screening" in result:
+            result["phonological_table_screening"].pop("exact_spelling_candidates")
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
                            encoding="utf-8")
 

@@ -14,7 +14,8 @@ that cite it.
 | `readings` | Minted identity; one occurrence, transcription, reading/gloss/verification statuses |
 | `senses` | Minted identity; one reading, English text without enclosing typographical quotes |
 | `attestations` | Minted identity; one reading, exact/variant/comparative graph relationship, work, optional edition, witness and consultation resource |
-| `notes` | Minted identity; series, occurrence or reading target and public/internal/classification disposition |
+| `notes` | Minted identity; series, occurrence, reading or comparison target and public/internal/classification disposition |
+| `comparisons` | Minted identity; series, optional comparative parent, graph and inherited reading surfaces outside lexical counts |
 
 Maps are keyed by identity; order belongs to explicit layout or ordering
 fields, not to the identities. Mint identifiers once at import from a
@@ -73,9 +74,11 @@ merged into the earlier occurrences of the same graphs.
 The audit retains all 37 original parser warnings by exact frozen line.
 Of those, 15 readings and the six transliterations associated with numeric
 locators in 18-03 are now structured, and one italic form is documented as
-prose. The other 15 lines are comparison headings or comparative equations
-kept in the original display, including the nested material at 13-26.
-They are not counted as new lexical readings or exact source attestations.
+prose. Two other lines are reviewed comparison headings. The last 13 are
+nested comparative equations at 13-26: their graphs, 15 inherited reading
+surfaces and parent links are structured separately from lexical readings.
+The original reconstruction text and display remain, and the comparative
+surfaces do not count as exact source attestations.
 
 Existing approved gloss references attach only when the series, graph,
 reading and gloss identify one printed occurrence. A surviving inherited
@@ -103,9 +106,9 @@ directory with the checked-in bibliography and glyph images, without the
 canonical build artifacts. Add `--compatibility` to generate the frozen
 typography instead. The semantic edition uses 10 pt upright glosses, italic readings,
 qualified source subscripts and explicit alphabetic footnote marks scoped to
-each numbered series, including repeat blocks. Three notes attached to
-comparative examples in 13-26 retain their printed locations and are queued
-without forcing those examples into the lexical inventory. The other
+each numbered series, including repeat blocks. Three notes are attached to
+their structured comparative examples in 13-26 without forcing those
+examples into the lexical inventory. The other
 printed footnotes comprise 13 character notes and 10 series notes about the
 phonetic value. The latter retain their printed footnote wrappers, with the
 body stored only in the linked series note. All 1,298 commentary passages
@@ -198,6 +201,8 @@ claims. Chapter distinct counts are not additive across chapters.
 The optional `--frozen-tex` comparison fails if the compatibility replay
 differs by even one byte. Its recorded equivalence concerns the replay,
 not the semantic edition's typesetting and reviewed apparatus changes.
+Use `--summary-only` when circulating aggregate chapter and source counts;
+the complete local audit includes evidence locators and candidate rows.
 The gloss-evidence review queue retains both locators when a generated
 proposal and its canonical gloss carry the same identified approval.
 After attaching the two previously ambiguous 雨 references to their inherited
