@@ -10,11 +10,12 @@ import re
 from tempfile import TemporaryDirectory
 
 from editorial_model import validate_inventory
-from editorial_store import load_inventory
-from render_editorial_book import ROOT, remove_comment_text, render_semantic, verify_semantic_surfaces
+from editorial_store import ROOT, load_inventory
 
 
 def publication_payload(model: dict, registry: dict) -> tuple[bytes, dict]:
+    from render_editorial_book import remove_comment_text, render_semantic, verify_semantic_surfaces
+
     validate_inventory(model, registry)
     document = remove_comment_text(render_semantic(model, registry))
     counts = verify_semantic_surfaces(model, registry, document, comments_removed=True)

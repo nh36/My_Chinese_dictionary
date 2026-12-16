@@ -146,7 +146,17 @@ After reviewing the exact preview, export with the same `--inventory`,
 `--publication-dir` pointing to a new directory, and `--approved-sha256`
 set to the reviewed preview hash. The resulting build input contains only
 rendered TeX and an allowlisted manifest, not editable scholarly records.
-Do not publish an unreviewed preview or change the default build yet.
+Build a verified package using only that projection:
+
+```sh
+python3 scripts/render_editorial_book.py \
+  --publication "$projection" --release-dir "$scratch/public-proof"
+```
+
+This mode checks the input TeX digest and exact PDF series destinations
+without loading the editorial inventory. A clean TeX run reporting missing
+glyphs is a build failure. Do not publish an unreviewed preview or change
+the default build yet.
 
 Linkage is not claim classification. The review renderer normalizes
 recognized bare romanised titles inside these structured commentary

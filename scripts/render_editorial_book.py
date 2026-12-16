@@ -227,6 +227,8 @@ def compile_review_pdf(document: str, output: Path, repository: Path = ROOT) -> 
             (work / resource).symlink_to(repository / resource)
         subprocess.run(["latexmk", "-xelatex", "-interaction=nonstopmode", "-halt-on-error",
                         "-no-shell-escape", "book.tex"], cwd=work, check=True)
+        if "Missing character:" in (work / "book.log").read_text(encoding="utf-8", errors="replace"):
+            raise ValueError("XeLaTeX reported missing characters in the editorial proof")
         shutil.copyfile(work / "book.pdf", output)
 
 
@@ -243,20 +245,17 @@ def check_pdf_series_destinations(pdf: Path, series: dict) -> int:
     return len(printed)
 
 
-def build_release_candidate(model: dict, registry: dict, directory: Path) -> None:
-    """Write public build products, never the input inventory or private provenance."""
+def package_semantic_release(document: str, series: dict, directory: Path, inputs: dict) -> None:
     directory = directory.resolve()
     if directory.exists():
         raise FileExistsError(directory)
-    document = render_semantic(model, registry)
-    surface_counts = verify_semantic_surfaces(model, registry, document)
     with TemporaryDirectory(prefix=".editorial-release-", dir=directory.parent) as tmp:
         stage = Path(tmp) / "release"
         stage.mkdir()
         tex, pdf = stage / "book.tex", stage / "book.pdf"
         tex.write_text(document, encoding="utf-8")
         compile_review_pdf(document, pdf)
-        destination_count = check_pdf_series_destinations(pdf, model["series"])
+        destination_count = check_pdf_series_destinations(pdf, series)
         glyphs = ROOT / "hard-character-images"
         glyph_inputs = [(file.relative_to(glyphs).as_posix(), sha256(file.read_bytes()).hexdigest())
                         for file in sorted(glyphs.glob("*.png"))]
@@ -264,15 +263,9 @@ def build_release_candidate(model: dict, registry: dict, directory: Path) -> Non
         def digest(value) -> str:
             return sha256(json.dumps(value, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 
-        # The separate migration summary is not part of the persisted store.
-        inventory = {key: value for key, value in model.items() if key != "summary"}
         metadata = {
-            "baseline_ref": model["baseline_ref"],
-            "inventory_format_version": model["format_version"],
+            **inputs,
             "active_series_destinations": destination_count,
-            "semantic_surface_counts": surface_counts,
-            "inventory_sha256": digest(inventory),
-            "registry_sha256": digest(registry),
             "bibliography_sha256": sha256((ROOT / "asia.bib").read_bytes()).hexdigest(),
             "glyph_set_sha256": digest(glyph_inputs),
             "artifacts": {file.name: sha256(file.read_bytes()).hexdigest() for file in (tex, pdf)},
@@ -284,9 +277,30 @@ def build_release_candidate(model: dict, registry: dict, directory: Path) -> Non
         stage.rename(directory)
 
 
+def build_release_candidate(model: dict, registry: dict, directory: Path) -> None:
+    """Write public build products, never the input inventory or private provenance."""
+    document = render_semantic(model, registry)
+    surface_counts = verify_semantic_surfaces(model, registry, document)
+
+    def digest(value) -> str:
+        return sha256(json.dumps(value, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+
+    # The separate migration summary is not part of the persisted store.
+    inventory = {key: value for key, value in model.items() if key != "summary"}
+    package_semantic_release(document, model["series"], directory, {
+        "baseline_ref": model["baseline_ref"],
+        "inventory_format_version": model["format_version"],
+        "semantic_surface_counts": surface_counts,
+        "inventory_sha256": digest(inventory),
+        "registry_sha256": digest(registry),
+    })
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--inventory", type=Path, required=True)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--inventory", type=Path)
+    source.add_argument("--publication", type=Path, help="reviewed public projection directory")
     destination = parser.add_mutually_exclusive_group(required=True)
     destination.add_argument("--output", type=Path)
     destination.add_argument("--release-dir", type=Path,
@@ -296,6 +310,19 @@ def main() -> None:
     args = parser.parse_args()
     if args.release_dir and (args.pdf_output or args.compatibility):
         parser.error("--release-dir always produces a clean semantic PDF; do not combine it with review flags")
+    if args.publication:
+        if not args.release_dir:
+            parser.error("--publication requires --release-dir")
+        from export_editorial_publication import load_publication
+
+        document, publication = load_publication(args.publication)
+        series = {sid: {"kind": "table"} for sid in publication["active_series"]}
+        package_semantic_release(document, series, args.release_dir, {
+            "publication_format_version": publication["format_version"],
+            "publication_tex_sha256": publication["tex_sha256"],
+            "semantic_surface_counts": publication["semantic_surface_counts"],
+        })
+        return
     if args.pdf_output and args.pdf_output.resolve() == args.output.resolve():
         parser.error("--pdf-output and --output must be different files")
     model = load_inventory(args.inventory)

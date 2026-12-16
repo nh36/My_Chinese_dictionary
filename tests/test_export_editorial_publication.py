@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from export_editorial_publication import export_publication, load_publication, publication_payload
+from render_editorial_book import main as render_main
 
 
 class EditorialPublicationTests(unittest.TestCase):
@@ -44,6 +45,16 @@ class EditorialPublicationTests(unittest.TestCase):
             export_publication(tex, metadata, path, metadata["tex_sha256"])
             self.assertEqual(load_publication(path), (tex.decode(), metadata))
             self.assertEqual(metadata["active_series"], ["01-01"])
+            release = Path(tmp) / "release"
+            with patch.object(sys, "argv", ["render_editorial_book.py", "--publication", str(path),
+                                             "--release-dir", str(release)]), \
+                 patch("render_editorial_book.load_inventory", side_effect=AssertionError("private input")), \
+                 patch("render_editorial_book.package_semantic_release") as package:
+                render_main()
+            package.assert_called_once_with(tex.decode(), {"01-01": {"kind": "table"}}, release, {
+                "publication_format_version": 1, "publication_tex_sha256": metadata["tex_sha256"],
+                "semantic_surface_counts": {},
+            })
             (path / "book.tex").write_bytes(tex + b"changed")
             with self.assertRaisesRegex(ValueError, "TeX digest"):
                 load_publication(path)
