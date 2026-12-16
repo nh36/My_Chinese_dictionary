@@ -50,18 +50,21 @@ def reading_candidates(text: str):
             continue
         end = first.start()
         while match := ITALIC.match(code, end):
+            begin = match.start()
             start = match.end()
             try:
                 argument, end = parse_braced(code, start)
             except ValueError:
                 yield {"series": series, "line": number, "raw": raw, "disposition": "unbalanced_italic"}
                 break
+            italic = code[begin:end]
             gloss = GLOSS.match(code[end:])
             if gloss:
                 end += gloss.end()
             yield {
                 "series": series, "line": number, "raw": raw,
                 "italic_argument": argument, "gloss": gloss[1] if gloss else None,
+                "italic_markup": italic, "display_markup": code[begin:end],
                 "position": "inline" if prefix else "leading",
             }
             end += len(separator[0]) if (separator := re.match(r"[ ,;.]+", code[end:])) else 0

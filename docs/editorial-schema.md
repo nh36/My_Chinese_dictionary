@@ -38,3 +38,41 @@ not establish an order. The supported claim is *earliest currently
 verified*, not absence from older sources. The registry makes no
 unverified dates for manuscript fragments and assigns no fragment to
 the Wáng recension by default.
+
+## Lossless corpus import
+
+Rebuild `effective-records.json` from the [frozen draft](editorial-consolidation-baseline.md).
+Then run from the consolidation checkout:
+
+```sh
+python3 scripts/migrate_editorial_inventory.py \
+  --baseline-root /path/to/baseline \
+  --effective-records "$scratch/effective-records.json" \
+  --output "$scratch/editorial-inventory.json" \
+  --summary "$scratch/migration-summary.json"
+```
+
+The adapter checks the TeX, rendered manifest, ledger and effective records
+against the frozen digests before minting IDs. `layout` separates reading
+and gloss references from legacy presentation fragments. Its compatibility
+replay must reproduce the entire original TeX byte for byte. This preserves
+content the adapter has not yet classified, but is not evidence that every
+bit of legacy prose has a semantic representation.
+
+The [migration summary](../data/editorial/consolidation_migration.json)
+counts reading occurrences and existing gloss texts, not verified historical
+senses. Several senses can still survive in one gloss text. The adapter
+accounts for the previously unassigned italic displays using explicitly
+reviewed baseline locators, separates one prose italic, and preserves two
+confirmed non-italic reading displays. The four graph expressions beginning
+after inherited numeric locators are registered separately rather than
+merged into the earlier occurrences of the same graphs.
+
+Existing approved gloss references attach only when the series, graph,
+reading and gloss identify one printed occurrence. A source may be attached
+without certifying that it is an exact attestation; a grouped or ambiguous
+source remains in the queue. A note with a unique character anchor can be
+indexed there without silently relocating its printed text. Root strings,
+graphic expressions and unresolved passages retain literal forms pending
+semantic migration. The normal canonical build does not yet consume this
+inventory.
