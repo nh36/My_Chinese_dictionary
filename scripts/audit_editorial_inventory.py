@@ -14,12 +14,11 @@ import re
 from editorial_model import has_inherited_cut_source, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import split_latex_comment
-from migrate_editorial_inventory import FANQIE, FANQIE_GRAPH, PROSE_MACRO, published_reading, replay
+from migrate_editorial_inventory import ANNOTATED_FANQIE, BARE_FANQIE, FANQIE, PROSE_MACRO, published_reading, replay
 from render_editorial_book import verify_semantic_surfaces
 
 
 ROOT = Path(__file__).resolve().parents[1]
-BARE_CUT = re.compile(rf"(?<!{FANQIE_GRAPH}){FANQIE_GRAPH}{{2}}(?!{FANQIE_GRAPH})")
 CUT_LABEL_BEFORE = re.compile(
     r"\b(?:cut|fanqie)\b(?:\s+(?:at|as|is|prints|reads|transmitted|written))*\s*[:,]?\s*$",
     re.IGNORECASE,
@@ -180,7 +179,7 @@ def suffixless_fanqie_screen(model: dict) -> dict:
         if not cut:
             continue
         spelling = cut[:-1] if FANQIE.fullmatch(cut) else cut
-        if BARE_CUT.fullmatch(spelling):
+        if BARE_FANQIE.fullmatch(spelling):
             reading = model["readings"][attestation["reading"]]
             sid = model["occurrences"][reading["occurrence"]]["series"]
             local[sid, spelling].add(aid)
@@ -189,21 +188,37 @@ def suffixless_fanqie_screen(model: dict) -> dict:
         if note["kind"] not in {"published_series_note", "published_series_commentary"}:
             continue
         sid = note["target"]
-        for line, text in enumerate(note["text"].splitlines(), 1):
+        reviewed = {c["end"] - len(c["fanqie"]): c for c in note.get("clauses", ())
+                    if c["kind"] == "reviewed_unpaired_fanqie"}
+        start = 0
+        for line, text in enumerate(note["text"].splitlines(keepends=True), 1):
             code = split_latex_comment(text)[0]
-            for match in BARE_CUT.finditer(code):
+            annotated = list(ANNOTATED_FANQIE.finditer(code))
+            for match in annotated + list(BARE_FANQIE.finditer(code)):
                 spelling = match[0]
+                interrupted = match in annotated
+                if not interrupted and any(c.start() <= match.start() < c.end() for c in annotated):
+                    continue
                 candidates = local.get((sid, spelling), ())
                 labelled = (CUT_LABEL_BEFORE.search(code[:match.start()])
                             or CUT_LABEL_AFTER.match(code, match.end()))
-                if labelled or candidates:
+                approval = reviewed.get(start + match.start())
+                if approval and approval["fanqie"] != spelling:
+                    approval = None
+                if interrupted or labelled or candidates or approval:
                     rows.append({"note": nid, "series": sid, "line_in_note": line,
                                  "column": match.start() + 1, "spelling": spelling,
-                                 "basis": "labelled_context" if labelled else "same_series_cut_spelling",
-                                 "local_candidates": sorted(candidates)})
+                                 "basis": ("interposed_annotation" if interrupted else
+                                           "labelled_context" if labelled else
+                                           "same_series_cut_spelling" if candidates else "manual_review"),
+                                 "local_candidates": sorted(candidates),
+                                 "disposition": "reviewed_unpaired" if approval else "candidate",
+                                 "unpaired_reason": approval["reason"] if approval else None})
+            start += len(text)
     rows.sort(key=lambda row: (row["series"], row["note"], row["line_in_note"], row["column"]))
     return {"screened_mentions": len(rows), "distinct_spellings": len({row["spelling"] for row in rows}),
-            "basis_counts": Counter(row["basis"] for row in rows), "items": rows}
+            "basis_counts": Counter(row["basis"] for row in rows),
+            "disposition_counts": Counter(row["disposition"] for row in rows), "items": rows}
 
 
 def screen_fanqie_sources(cuts: set[str], shengfu: Iterable[dict], mand2mc: Iterable[dict]) -> dict:

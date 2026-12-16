@@ -197,9 +197,13 @@ the readings in the Dunhuang witnesses cited in 01-01 are not substituted
 from the later *Guǎngyùn* record, and the 25-43 *Guǎngyùn* cut on 筭 is not
 paired using the *Jíyùn* attachment on 算. This review does not cover cuts
 written without 切 or 反, or interposed editorial annotations.
-The separate suffixless screen lists 1,167 two-graph mentions: 75 have an
+The separate screen lists 1,167 suffixless two-graph mentions: 75 have an
 explicit “cut” or “fanqie” label nearby, and 1,092 match a recorded cut spelling
-elsewhere in the same series. These are candidates, not 1,167 established
+elsewhere in the same series. It also finds two cuts with interposed
+annotations. Both annotated forms (30-16 and 38-24) and the two bare
+*Lóngkān shǒujiàn* citations in 34-23 now retain their original written
+surfaces unpaired, with recorded reasons. These screens do not establish
+1,167 suffixless
 citations: the second group in particular can include ordinary compounds or
 graph names. The detailed screen stays local; the public audit reports only
 aggregate counts.

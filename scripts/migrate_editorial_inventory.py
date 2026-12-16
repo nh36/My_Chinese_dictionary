@@ -27,6 +27,10 @@ GRAPH_TAIL = re.compile(r"\s+(?:\{*\\large\b|\\textit\b)|\s+=\s+|\s*\\footnote\b
 FANQIE_GRAPH = r"[\u3400-\u9fff\uf900-\ufaff\U00020000-\U000323af]"
 FANQIE_SURFACE = rf"{FANQIE_GRAPH}{{2}}[切反]"
 FANQIE = re.compile(rf"({FANQIE_SURFACE})")
+BARE_FANQIE = re.compile(rf"(?<!{FANQIE_GRAPH}){FANQIE_GRAPH}{{2}}(?!{FANQIE_GRAPH})")
+ANNOTATED_FANQIE = re.compile(
+    rf"{FANQIE_GRAPH}(?:〈{FANQIE_GRAPH}〉{FANQIE_GRAPH}|{FANQIE_GRAPH}〈{FANQIE_GRAPH}〉)[切反]"
+)
 PROSE_MACRO = re.compile(
     rf"(?P<cut>{FANQIE_SURFACE})\s*\(\\textit\{{(?P<interpretation>[^{{}}\n]+)\}}\)"
     r"|\\textit\{(?P<title>[^{}\n]+)\}"
@@ -255,9 +259,13 @@ def commentary_clauses(note_id: str, passage: str, decisions: list[dict]) -> lis
             "start": start, "end": start + len(original), "original": original,
         }
         if cut := decision.get("fanqie"):
-            if not FANQIE.fullmatch(cut) or not original.endswith(cut):
+            unpaired = "unpaired_reason" in decision
+            valid_cut = FANQIE.fullmatch(cut) or (
+                unpaired and (BARE_FANQIE.fullmatch(cut) or ANNOTATED_FANQIE.fullmatch(cut))
+            )
+            if not valid_cut or not original.endswith(cut):
                 raise ValueError(f"Invalid reviewed fanqie clause: {note_id}")
-            if "unpaired_reason" in decision:
+            if unpaired:
                 if {"transcription", "work", "graph"} & decision.keys():
                     raise ValueError(f"Conflicting fanqie dispositions: {note_id}")
                 clause.update(kind="reviewed_unpaired_fanqie", fanqie=cut, reason=decision["unpaired_reason"])

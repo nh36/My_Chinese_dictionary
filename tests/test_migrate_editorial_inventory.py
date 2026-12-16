@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from audit_editorial_inventory import (
     audit, fanqie_review, gloss_evidence_queue, screen_fanqie_sources, suffixless_fanqie_screen,
 )
-from migrate_editorial_inventory import TAG, gloss_evidence_digest, migrate, replay, unique_disposition_keys
+from migrate_editorial_inventory import TAG, commentary_clauses, gloss_evidence_digest, migrate, replay, unique_disposition_keys
 from render_editorial_book import alphabetic_marker, build_release_candidate, render_semantic, verify_semantic_surfaces
 
 
@@ -374,6 +374,25 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertEqual([(r["spelling"], r["basis"], r["local_candidates"]) for r in screen["items"]],
                          [("沙瓦", "same_series_cut_spelling", ["a1"]),
                           ("蘇果", "labelled_context", []), ("𡕢感", "labelled_context", [])])
+
+    def test_bare_and_annotated_cuts_can_be_retained_without_inventing_a_pairing(self):
+        text = "The cut 沙瓦.\nThe witness has 式任〈荏〉切. % omit 方〈芳〉廢切"
+        decisions = [
+            {"original": "cut 沙瓦", "fanqie": "沙瓦", "unpaired_reason": "Different witness."},
+            {"original": "has 式任〈荏〉切", "fanqie": "式任〈荏〉切", "unpaired_reason": "Annotated witness."},
+        ]
+        note = {"target": "38-24", "kind": "published_series_note", "text": text,
+                "clauses": commentary_clauses("n", text, decisions)}
+        model = {"notes": {"n": note}, "attestations": {}}
+        screen = suffixless_fanqie_screen(model)
+        self.assertEqual([(r["spelling"], r["basis"], r["disposition"]) for r in screen["items"]],
+                         [("沙瓦", "labelled_context", "reviewed_unpaired"),
+                         ("式任〈荏〉切", "interposed_annotation", "reviewed_unpaired")])
+        self.assertFalse(fanqie_review(model)["items"])
+        del decisions[1]["unpaired_reason"]
+        decisions[1]["transcription"] = "śimX"
+        with self.assertRaisesRegex(ValueError, "Invalid reviewed fanqie clause"):
+            commentary_clauses("n", text, decisions)
 
     def test_phonological_screen_retains_polyphony_and_does_not_normalize_cut_graphs(self):
         shengfu = [{"source_row_number": "1", "normalized_character": "古", "normalized_fanqie": "公戶",
