@@ -164,24 +164,26 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 174 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
+Another 181 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
 交 (16-06), 爻 (16-07), 它/也 (18-09), 沙 (18-15) and 盍 (35-21) are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
 without giving a witness-level locator; these still support the editorial
 interpretation without changing the source record's `unspecified` status.
 They are counted as reviewed interpretations of inherited evidence, not
-as new witness verifications. Of the 307 strings still awaiting review, 246 have
+as new witness verifications. Of the 290 strings still awaiting review, 234 have
 one matching inherited transcription in the same series,
-four have more than one, and 57 have none. This is a review order, not an
+four have more than one, and 52 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 For example, the two 麻-rhyme cuts discussed under 䶥 are not paired here
 merely because other graphs in 01-57 have those cuts. The separate 魚-rhyme
 cut 側魚切 has a matching 䶥 record and is paired.
-The quoted comparisons among the witnesses for 倄 remain unpaired, and
-the *Kangxi zidian* record for 𡥈 at 古孝切 does not serve in place of
-the *Guǎngyùn* record named in 16-07.
+All 22 explicit cuts in 16-07 were checked; 12 are paired and ten are
+retained with recorded exceptions. The *Guǎngyùn* 于罪切 for 倄 is paired
+without extending its verification to the other cuts in the comparison.
+The *Kāngxī zìdiǎn* record for 𡥈 at 古孝切 does not serve in place of the
+*Guǎngyùn* record named in the commentary.
 
 All 74 explicit cuts in 12-08 were checked in context; 65 are paired. The
 nine retained without a pairing have anchored `reviewed_unpaired_fanqie`
