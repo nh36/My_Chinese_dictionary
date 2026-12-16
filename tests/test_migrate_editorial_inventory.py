@@ -314,7 +314,9 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertEqual(review["counts"], {"reviewed_unpaired": 1})
         self.assertFalse(review["inherited_screening_counts"])
         self.assertEqual(review["items"][0]["unpaired_reason"], clause["unpaired_reason"])
-        self.assertEqual(render_semantic(unpaired, registry), render_semantic(candidate_model, registry))
+        self.assertEqual(render_semantic(unpaired, registry),
+                         render_semantic(candidate_model, registry).replace("occurs at 古暮切",
+                                                                          r"occurs at \dictcut{古暮切}"))
         self.assertEqual(replay(unpaired), document)
         clause["transcription"] = "kuH"
         with self.assertRaisesRegex(ValueError, "Conflicting fanqie dispositions"):

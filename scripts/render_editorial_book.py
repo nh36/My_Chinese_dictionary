@@ -25,6 +25,7 @@ MACROS = r"""
 \newcommand{\dictgloss}[1]{{\upshape\fontsize{10}{12}\selectfont`#1'}}
 \newcommand{\dictattestation}[1]{\textsubscript{\normalfont\upshape\scriptsize #1}}
 \newcommand{\dictfanqie}[2]{\mbox{\dictreading{#1}\space(#2)}}
+\newcommand{\dictcut}[1]{\mbox{#1}}
 \newcommand{\dictwork}[1]{\textit{#1}}
 \newcommand{\dictxref}[1]{\gsclink{#1}}
 \newcommand{\dictcharfootnote}[2]{%
@@ -87,7 +88,9 @@ def semantic_layout(model: dict, registry: dict):
                         fragments.append(clause["original"].removesuffix(cut))
                         fragments.append(render_fanqie(clause["transcription"], cut))
                     elif clause["kind"] == "reviewed_unpaired_fanqie":
-                        fragments.append(clause["original"])
+                        cut = clause["fanqie"]
+                        fragments.append(clause["original"].removesuffix(cut))
+                        fragments.append(rf"\dictcut{{{cut}}}")
                     else:
                         fragments.append(clause["public"])
                     cursor = clause["end"]

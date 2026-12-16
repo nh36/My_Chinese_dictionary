@@ -147,6 +147,11 @@ pp. 17 and 39; both markers and bodies appear on the appropriate pages in
 this proof. A second 405-page proof with bare-title normalization and the
 first reviewed wording changes also preserved all named destinations and
 reported no missing glyphs. It predates the six new fanqie renderings below.
+The clean package through the 盍 review also has 405 pages and all 1,300
+active destinations. Pages 148 and 375 show the paired cuts and the
+unpaired textual comparisons. The proposed 他紅切 restoration split across
+a line on p. 148, prompting nonbreaking typesetting for reviewed cuts that
+do not have a safe interpretation to print beside them.
 
 Reviewed commentary clauses retain the original instruction and its exact
 span in the archived passage, alongside its approved public explanation.
@@ -199,7 +204,8 @@ silently paired from the *Jíyùn* 一叫切 for 㝔.
 All 74 explicit cuts in 12-08 were checked in context; 65 are paired. The
 nine retained without a pairing have anchored `reviewed_unpaired_fanqie`
 clauses with reasons. The audit counts these separately from open reviews;
-the renderer leaves the cited cuts unchanged.
+the renderer keeps each cited cut together without supplying a reading or
+changing the transmitted characters.
 
 - 丑用切 in the 踵/蹱 witness comparison and 職容切, 丑凶切, and
   丑用切 in the Song *Guǎngyùn* discussion of 蹱: the inherited records
