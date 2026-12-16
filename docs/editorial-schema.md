@@ -177,7 +177,7 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 369, including the completed explicit-cut reviews below,
+Another 398, including the completed explicit-cut reviews below,
 are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
@@ -191,11 +191,12 @@ cuts and no explicit cut was recorded for the gloss, the importer retains
 the whole locator without choosing its first cut. A reviewed binding may
 select a cut that actually occurs in such a locator, with an explicit
 reason tied to that attachment; it does not change witness verification.
-Of the 39 strings still awaiting review, 32 have
-one matching inherited transcription in the same series and seven
-have none. This is a review order, not an
-automatic reading assignment: a contextual match still requires the right
-graph and work. Cuts written without 切 or 反 are outside this screening count.
+All 506 screened strings now have a disposition. The remaining 101 are
+reviewed unpaired, with reasons retained in the structured notes. For example,
+the readings in the Dunhuang witnesses cited in 01-01 are not substituted
+from the later *Guǎngyùn* record, and the 25-43 *Guǎngyùn* cut on 筭 is not
+paired using the *Jíyùn* attachment on 算. This review does not cover cuts
+written without 切 or 反, or interposed editorial annotations.
 The separate suffixless screen lists 1,167 two-graph mentions: 75 have an
 explicit “cut” or “fanqie” label nearby, and 1,092 match a recorded cut spelling
 elsewhere in the same series. These are candidates, not 1,167 established
