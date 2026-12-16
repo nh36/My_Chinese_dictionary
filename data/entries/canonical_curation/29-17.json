@@ -2377,7 +2377,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "det",
-          "ṭhit"
+          "ṭhit",
+          "ṭaet"
         ],
         "mand2mc_nwh_forms": [
           "det",
@@ -2493,7 +2494,7 @@
         "semantic_component": "目"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ocul·}lit}},",
-      "render_latex": "眣\t%die2\n{\\large{\\textsuperscript{ocul·}lit}},\n\\textit{det};\t%0402l\n\\textit{ṭhit};",
+      "render_latex": "眣\t%die2\n{\\large{\\textsuperscript{ocul·}lit}},\n\\textit{det};\t%0402l\n\\textit{ṭhit};\n\\textit{ṭaet};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -2504,7 +2505,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "失"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṭhit",
+          "english": "eyes not straight",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3298, 丑栗切",
+              "url": "https://ytenx.org/kyonh/sieux/3298/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṭaet",
+          "english": "eyes exposed or protruding",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3465, 陟鎋切",
+              "url": "https://ytenx.org/kyonh/sieux/3465/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "det",
+          "english": "eyes protruding",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3476, 徒結切",
+              "url": "https://ytenx.org/kyonh/sieux/3476/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -3701,5 +3740,23 @@
     "base_root": "lit",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact dental-series cuts do not exhaust the spellings for protruding eyes: 陟鎋 supplies a separate received entry citing the Shenglei. The graphic and phonological comparison is not evidence that the three cuts are interchangeable in citation.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "29-17, p. 300"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 402"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3298, 3465, 3476"
+      }
+    ]
   }
 }

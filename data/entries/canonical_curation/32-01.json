@@ -61,7 +61,8 @@
           "khanH",
           "khean",
           "kheaṅ",
-          "khyinH"
+          "khyinH",
+          "khan"
         ],
         "mand2mc_nwh_forms": [
           "ḫen",
@@ -219,7 +220,7 @@
         "semantic_component": "又"
       },
       "transliteration_latex": "{\\large{kin₂\\textsuperscript{·dextr}}},",
-      "render_latex": "臤\t%qian1\n{\\large{kin₂\\textsuperscript{·dextr}}},\n\\textit{ḫen};\t%0368a\n\\textit{khanH};\n\\textit{khean};\n\\textit{kheaṅ};\n\\textit{khyinH};",
+      "render_latex": "臤\t%qian1\n{\\large{kin₂\\textsuperscript{·dextr}}},\n\\textit{ḫen};\t%0368a\n\\textit{khanH};\n\\textit{khean};\n\\textit{kheaṅ};\n\\textit{khyinH};\n\\textit{khan};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -324,7 +325,57 @@
         "base_root": "kin",
         "ordinal": 3,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khan",
+          "english": "firm",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 519, 苦寒切",
+              "url": "https://ytenx.org/kyonh/sieux/519/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "khean",
+          "english": "firm",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 558, 苦閑切",
+              "url": "https://ytenx.org/kyonh/sieux/558/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫen",
+          "english": "an old spelling of 賢",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 581, 胡田切",
+              "url": "https://ytenx.org/kyonh/sieux/581/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "khyinH",
+          "english": "firm",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2560, 去刃切",
+              "url": "https://ytenx.org/kyonh/sieux/2560/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "堅",
@@ -542,7 +593,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "khen"
+          "khen",
+          "khean"
         ],
         "mand2mc_nwh_forms": [
           "khen"
@@ -692,7 +744,7 @@
         "semantic_component": "手"
       },
       "transliteration_latex": "{\\large{kin\\textsuperscript{˸man}}},",
-      "render_latex": "掔\t%qian1\n{\\large{kin\\textsuperscript{˸man}}},\n\\textit{khen};\t%0368d",
+      "render_latex": "掔\t%qian1\n{\\large{kin\\textsuperscript{˸man}}},\n\\textit{khen};\t%0368d\n\\textit{khean};",
       "wiktionary_semantic_validation": {
         "semantic_component": "手",
         "phonetic_component": "臤",
@@ -730,7 +782,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "臤"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khean",
+          "english": "firm, as in the Erya; also secure",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 558, 苦閑切",
+              "url": "https://ytenx.org/kyonh/sieux/558/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "khen",
+          "english": "firm, substantial or hold",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 587, 苦堅切",
+              "url": "https://ytenx.org/kyonh/sieux/587/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "賢",
@@ -949,7 +1027,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "臤"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫen",
+          "english": "worthy, capable or great; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 581, 胡田切",
+              "url": "https://ytenx.org/kyonh/sieux/581/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "緊",
@@ -3286,5 +3378,23 @@
     "base_root": "kin",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The three received firmness cuts of 臤 do not erase the old-spelling entry associated with 賢. The inherited departing back-vowel and velar-final displays are not additional exact heads. 掔 has two received cuts; the 先 entry itself cites the 山 comparison.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "32-01, p. 316"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 368, 377"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 519, 558, 581, 587, 2560"
+      }
+    ]
   }
 }

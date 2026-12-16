@@ -404,7 +404,21 @@
         "base_root": "quiy",
         "ordinal": 5,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hweyH",
+          "english": "benevolent or compliant; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2375, 胡桂切",
+              "url": "https://ytenx.org/kyonh/sieux/2375/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "叀",
@@ -418,7 +432,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "hweyH"
+          "hweyH",
+          "źiwenH"
         ],
         "mand2mc_nwh_forms": [
           "hweyH"
@@ -918,7 +933,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{quiy₃}},",
-      "render_latex": "叀\t%hui4\n{\\large{quiy₃}},\n\\textit{hweyH};\t%0533b",
+      "render_latex": "叀\t%hui4\n{\\large{quiy₃}},\n\\textit{hweyH};\t%0533b\n\\textit{źiwenH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
       "resolved_node_root": {
@@ -966,7 +981,21 @@
         "base_root": "quiy",
         "ordinal": 4,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "źiwenH",
+          "english": "meticulously careful, as glossed in the Shuowen",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2747, 時釧切",
+              "url": "https://ytenx.org/kyonh/sieux/2747/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "蟪",
@@ -1616,7 +1645,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "siweyH"
+          "siweyH",
+          "hweyH"
         ],
         "mand2mc_nwh_forms": [
           "siweyH"
@@ -1748,7 +1778,7 @@
         "semantic_component": "糸"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ser·}quiy₃}},",
-      "render_latex": "繐\t%sui4\n{\\large{\\textsuperscript{ser·}quiy₃}},\n\\textit{siweyH};\t%0533i",
+      "render_latex": "繐\t%sui4\n{\\large{\\textsuperscript{ser·}quiy₃}},\n\\textit{siweyH};\t%0533i\n\\textit{hweyH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "糸",
         "phonetic_component": "惠",
@@ -1786,7 +1816,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "惠"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hweyH",
+          "english": "a fine-cloth curtain",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2375, 胡桂切",
+              "url": "https://ytenx.org/kyonh/sieux/2375/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "siweyH",
+          "english": "fine cloth yarn, as for preceding 𦄑",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2385, 相銳切",
+              "url": "https://ytenx.org/kyonh/sieux/2385/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2820,5 +2876,27 @@
     "base_root": "quiy",
     "ordinal": 3,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact cuts of 繐 concern a fine-cloth curtain and fine yarn. Printed 叀 alongside 惠 and the corresponding Mand2MC reading are not the exact 時釧 head glossed 小謹 in the received rhyme book. Compare the 穗 and 穟 spellings without moving either head (\\gsclink{29-09}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "29-08, p. 297"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 533"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2375, 2385, 2747"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2747"
+      }
+    ]
   }
 }

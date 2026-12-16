@@ -76,6 +76,16 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{liweX} ‘pile up; also a small weight, as for preceding 絫’', body)
         self.assertIn(r'\textit{liweH} ‘implicate or punish by association’', body)
 
+    def test_restored_stroke_and_projection_have_independent_headings(self):
+        stroke = self.entry('30-15')
+        self.assertIn(r'\huge{乀}', stroke)
+        self.assertIn(r'\textit{phiut} ‘a stroke described as bending to the left’', stroke)
+        projection = self.entry('31-13')
+        self.assertIn(r'\huge{凸}', projection)
+        self.assertIn(r'\textit{dwət} ‘protrude’', projection)
+        self.assertIn(r'\textit{det} ‘rise high or stand out’', projection)
+        self.assertIn(r'\gsclink{31-12}', projection)
+
     def test_self_nose_and_ji_keep_their_own_printed_tables(self):
         body = self.entry('26-30')
         self_part = body.split(r'\par ', 1)[0]

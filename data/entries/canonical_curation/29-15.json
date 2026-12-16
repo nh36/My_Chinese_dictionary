@@ -1300,7 +1300,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ṭit"
+          "ṭit",
+          "cit"
         ],
         "mand2mc_nwh_forms": [
           "ṭit"
@@ -1406,7 +1407,7 @@
         "semantic_component": "金"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{met·}tit}},",
-      "render_latex": "銍\t%zhi4\n{\\large{\\textsuperscript{met·}tit}},\n\\textit{ṭit};\t%0413g",
+      "render_latex": "銍\t%zhi4\n{\\large{\\textsuperscript{met·}tit}},\n\\textit{ṭit};\t%0413g\n\\textit{cit};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1417,7 +1418,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "至"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "cit",
+          "english": "a county name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3285, 之日切",
+              "url": "https://ytenx.org/kyonh/sieux/3285/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṭit",
+          "english": "reap; a short grain sickle; also an old county name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3300, 陟栗切",
+              "url": "https://ytenx.org/kyonh/sieux/3300/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "窒",
@@ -1637,7 +1664,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "至"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṭit",
+          "english": "stop up",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3300, 陟栗切",
+              "url": "https://ytenx.org/kyonh/sieux/3300/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tet",
+          "english": "block or obstruct",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3489, 丁結切",
+              "url": "https://ytenx.org/kyonh/sieux/3489/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "桎",
@@ -2067,7 +2120,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "det"
+          "det",
+          "ṭhit",
+          "tet"
         ],
         "mand2mc_nwh_forms": [
           "det"
@@ -2197,7 +2252,7 @@
         "semantic_component": "口"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{or·}tit}},",
-      "render_latex": "咥\t%die2\n{\\large{\\textsuperscript{or·}tit}},\n\\textit{det};\t%0413m",
+      "render_latex": "咥\t%die2\n{\\large{\\textsuperscript{or·}tit}},\n\\textit{det};\t%0413m\n\\textit{ṭhit};\n\\textit{tet};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -2208,7 +2263,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "至"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṭhit",
+          "english": "laugh",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3298, 丑栗切",
+              "url": "https://ytenx.org/kyonh/sieux/3298/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "det",
+          "english": "laugh or bite",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3476, 徒結切",
+              "url": "https://ytenx.org/kyonh/sieux/3476/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tet",
+          "english": "in the surname 蛇咥",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3489, 丁結切",
+              "url": "https://ytenx.org/kyonh/sieux/3489/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "垤",
@@ -4323,5 +4416,23 @@
     "base_root": "tit",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact stopping-up cuts are 陟栗 and 丁結; the inherited threshold reading of 窒 is not an additional Guangyun head. The 丁結 surname 咥 belongs separately from laughter and the biting example in the Changes.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "29-15, p. 299"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 413"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3285, 3298, 3300, 3476, 3489"
+      }
+    ]
   }
 }

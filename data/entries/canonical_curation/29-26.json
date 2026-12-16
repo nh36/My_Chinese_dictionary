@@ -346,7 +346,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ñit",
+          "english": "the sun",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3286, 人質切",
+              "url": "https://ytenx.org/kyonh/sieux/3286/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "衵",
@@ -360,7 +374,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ñit"
+          "ñit",
+          "ṇit"
         ],
         "mand2mc_nwh_forms": [
           "ñit"
@@ -480,7 +495,7 @@
         "semantic_component": "衣"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{vest·}nit}},",
-      "render_latex": "衵\t%ri4 / rì\n{\\large{\\textsuperscript{vest·}nit}},\n\\textit{ñit};\t%0404e",
+      "render_latex": "衵\t%ri4 / rì\n{\\large{\\textsuperscript{vest·}nit}},\n\\textit{ñit};\t%0404e\n\\textit{ṇit};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -491,7 +506,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "日"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ñit",
+          "english": "a woman's garment worn next to the body",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3286, 人質切",
+              "url": "https://ytenx.org/kyonh/sieux/3286/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṇit",
+          "english": "a garment worn next to the body",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3294, 尼質切",
+              "url": "https://ytenx.org/kyonh/sieux/3294/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "馹",
@@ -1014,7 +1055,21 @@
         "source": "ids_inferred_phonetic_parent",
         "phonetic_hint": "圼"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "net",
+          "english": "a river name; also black soil in water",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3479, 奴結切",
+              "url": "https://ytenx.org/kyonh/sieux/3479/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1600,5 +1655,23 @@
     "base_root": "nit",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two received cuts of 衵 retain the same basic meaning. The definition of 圼 follows 涅; this is a received spelling relationship, not proof that the dental-nasal words share the root of 日.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "29-26, p. 301"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 404"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3286, 3294, 3479"
+      }
+    ]
   }
 }

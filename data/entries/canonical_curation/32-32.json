@@ -234,7 +234,33 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzinX",
+          "english": "exhaust or end",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1474, 慈忍切",
+              "url": "https://ytenx.org/kyonh/sieux/1474/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsinX",
+          "english": "fully forward or back, in the quoted seating rule",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1475, 即忍切",
+              "url": "https://ytenx.org/kyonh/sieux/1475/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "燼",
@@ -413,7 +439,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "盡"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzinH",
+          "english": "what remains of a candle",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2561, 徐〖疾〗刃切",
+              "url": "https://ytenx.org/kyonh/sieux/2561/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "藎",
@@ -507,7 +547,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "盡"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzinH",
+          "english": "advance; also a plant name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2561, 徐〖疾〗刃切",
+              "url": "https://ytenx.org/kyonh/sieux/2561/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "贐",
@@ -660,7 +714,21 @@
         "semantic_component": null
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzinH",
+          "english": "tribute, goods or a gift at an audience",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2561, 徐〖疾〗刃切",
+              "url": "https://ytenx.org/kyonh/sieux/2561/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "津",
@@ -843,7 +911,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "盡"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsin",
+          "english": "a ford or crossing",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 416, 將鄰切",
+              "url": "https://ytenx.org/kyonh/sieux/416/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1275,5 +1357,23 @@
     "base_root": "tsin",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 盡 cuts cross-reference each other with different examples. Keep exact 賮 distinct from the inherited written variant 贐; that spelling relationship does not turn 津 into an additional departing head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "32-32, p. 322"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 381"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 416, 1474, 1475, 2561"
+      }
+    ]
   }
 }

@@ -2012,7 +2012,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ḫet"
+          "ḫet",
+          "keat"
         ],
         "mand2mc_nwh_forms": [
           "ḫet"
@@ -2164,7 +2165,7 @@
         "semantic_component": "頁"
       },
       "transliteration_latex": "{\\large{kit\\textsuperscript{·fac}}},",
-      "render_latex": "頡\t%xie2\n{\\large{kit\\textsuperscript{·fac}}},\n\\textit{ḫet};\t%0393r",
+      "render_latex": "頡\t%xie2\n{\\large{kit\\textsuperscript{·fac}}},\n\\textit{ḫet};\t%0393r\n\\textit{keat};",
       "wiktionary_semantic_validation": {
         "semantic_component": "頁",
         "phonetic_component": "吉",
@@ -2231,7 +2232,33 @@
         "base_root": "kit",
         "ordinal": 2,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "keat",
+          "english": "in 頡羹侯, a title in the Han history",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3436, 古黠切",
+              "url": "https://ytenx.org/kyonh/sieux/3436/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫet",
+          "english": "fly upward in 頡頏; a straight neck; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3478, 胡結切",
+              "url": "https://ytenx.org/kyonh/sieux/3478/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "髻",
@@ -2450,7 +2477,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "吉"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "keyH",
+          "english": "a knot of tied-up hair",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2369, 古詣切",
+              "url": "https://ytenx.org/kyonh/sieux/2369/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "秸",
@@ -2994,7 +3035,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ḫet"
+          "ḫet",
+          "xet"
         ],
         "mand2mc_nwh_forms": [
           "ḫet"
@@ -3114,7 +3156,7 @@
         "semantic_component": "手"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{man·}kit₂}},",
-      "render_latex": "擷\t%xie2 / xié\n{\\large{\\textsuperscript{man·}kit₂}},\n\\textit{ḫet};\t%0393z",
+      "render_latex": "擷\t%xie2 / xié\n{\\large{\\textsuperscript{man·}kit₂}},\n\\textit{ḫet};\t%0393z\n\\textit{xet};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -3125,7 +3167,33 @@
         "source": "shengfu_secondary_component",
         "phonetic_hint": "頡"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫet",
+          "english": "pluck or gather",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3478, 胡結切",
+              "url": "https://ytenx.org/kyonh/sieux/3478/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "xet",
+          "english": "cross-reference to the plucking or gathering word",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3486, 虎結切",
+              "url": "https://ytenx.org/kyonh/sieux/3486/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -4683,5 +4751,27 @@
     "base_root": "kit",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The voiceless 頡 names a title rather than the rising flight of the voiced reading. The 虎結 head for 擷 points back to 胡結 rather than giving a second meaning. The exact hair-knot head 髻 is departing; the inherited checked comparison is not another exact head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "29-01, p. 296"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 393"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2369, 3436, 3478, 3486"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3486"
+      }
+    ]
   }
 }

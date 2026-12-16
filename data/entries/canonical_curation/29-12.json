@@ -148,7 +148,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "一"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qyit",
+          "english": "one; the beginning of counting",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3290, 於悉切",
+              "url": "https://ytenx.org/kyonh/sieux/3290/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -263,5 +277,23 @@
     "ordinal": 1,
     "display_root": "ʔit",
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received group defines 一 as the beginning of counting and also gives 壹 separately (\\gsclink{29-13}). Their homophony and numeral spelling relationship do not collapse the independent printed tables.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "29-12, p. 298"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 394"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3290"
+      }
+    ]
   }
 }

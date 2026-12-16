@@ -475,7 +475,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qyit",
+          "english": "single or undivided; also joined or sincere",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3290, 於悉切",
+              "url": "https://ytenx.org/kyonh/sieux/3290/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "噎",
@@ -682,7 +696,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "壹"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qet",
+          "english": "choke on food",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3484, 烏結切",
+              "url": "https://ytenx.org/kyonh/sieux/3484/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "㦤",
@@ -1219,7 +1247,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "qeyH"
+          "qeyH",
+          "qiyH"
         ],
         "mand2mc_nwh_forms": [
           "qeyH"
@@ -1327,7 +1356,7 @@
         "semantic_component": "土"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{terr·}ʔit₂}},",
-      "render_latex": "㙪\t%yi4\n{\\large{\\textsuperscript{terr·}ʔit₂}},\n\\textit{qeyH};\t%0395j",
+      "render_latex": "㙪\t%yi4\n{\\large{\\textsuperscript{terr·}ʔit₂}},\n\\textit{qeyH};\t%0395j\n\\textit{qiyH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1338,7 +1367,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "壹"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qiyH",
+          "english": "overcast",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2229, 乙冀切",
+              "url": "https://ytenx.org/kyonh/sieux/2229/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qeyH",
+          "english": "an overcast, dusty sky",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2372, 於計切",
+              "url": "https://ytenx.org/kyonh/sieux/2372/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "殪",
@@ -2180,5 +2235,23 @@
     "ordinal": 2,
     "display_root": "ʔit₂",
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Exact 壹 and 一 share 於悉 without sharing a definition. The level of graphic comparison between 壹 and the two departing branches does not erase the distinction between the 乙冀 and 於計 heads; both cuts of 㙪 are received.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "29-13, p. 299"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 395"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2229, 2372, 3290, 3484"
+      }
+    ]
   }
 }

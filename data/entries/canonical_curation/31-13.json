@@ -1,0 +1,73 @@
+{
+  "id": "31-13",
+  "packet_kind": "missing_series",
+  "status": "editorially-curated",
+  "schuessler": {
+    "gsc_id": "31-13",
+    "rhyme_section": 31,
+    "series_number": 13,
+    "k_tokens": [],
+    "source_page_number": 338,
+    "is_cross_reference_only": false
+  },
+  "proposed_additions": [
+    {
+      "character": "凸",
+      "render_latex": "凸\n\\textit{dwət};\n\\textit{det};",
+      "mand2mc_rows": [],
+      "shengfu_character_rows": [],
+      "bs_gsr_rows": [],
+      "mc_resolution": {
+        "display_forms": [
+          "dwət",
+          "det"
+        ],
+        "authoritative_source": "Editorial rhyme-book collation"
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dwət",
+          "english": "protrude",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3378, 陀骨切",
+              "url": "https://ytenx.org/kyonh/sieux/3378/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "det",
+          "english": "rise high or stand out",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3476, 徒結切",
+              "url": "https://ytenx.org/kyonh/sieux/3476/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact Guangyun cuts describe projection or raised shape. Schuessler treats 凸 as a later graph corresponding to K. 489a 突 (\\gsclink{31-12}). His printed series cross-reference says 31-8, but the cited Karlgren item and graph belong to 31-12. The graphic comparison does not merge the two independent tables.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "31-12 and 31-13, p. 313"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 489a (突)"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3378, 3476"
+      }
+    ]
+  }
+}

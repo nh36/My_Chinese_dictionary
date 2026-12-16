@@ -1,11 +1,11 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 1,202 bounded series
-reviews complete and 103 remaining. Of the 1,305 identifiers, 1,290 are
-in the canonical document plan and 15 remain outside it.
+It covers 1,305 historical series identifiers, with 1,241 bounded series
+reviews complete and 64 remaining. Of the 1,305 identifiers, 1,292 are
+in the canonical document plan and 13 remain outside it.
 Of the inactive identifiers, 2 have a historical generated record and
-13 have none. The three originally flagged as cross-reference-only have
+11 have none. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -4000,8 +4000,17 @@ comparison. Correct the 蟻 link to 18-05. In the 韋 group, exact 讆
 follows 㦣 for sleep-talking rather than 衛 for guarding. In the 畾
 group, rising 累 follows 絫 for piling up or a small weight.
 
-**Next review batch.** Chapter 29 has 12 open positions, followed
-by 27 across chapters 30–32.
+**Chapters 29–32 complete.** Thirty-nine newly reviewed positions.
+The checked 蹕 gloss follows 䟆 for halting traffic, and the two exact
+繐 cuts distinguish fine yarn from a fine-cloth curtain. Restore the
+independently numbered 乀 (30-15), not a variant reading of 丿, and
+凸 (31-13), with its two received cuts. Schuessler's printed link
+for 凸 gives 31-8 but identifies K. 489a 突 at 31-12. Preserve the
+distinctions between firmness and the old spelling of 賢 under 臤,
+and among the attestations of 䀏, 眴, 咽 and 闐/窴.
+
+**Next review batch.** Sixty-four numbered positions remain across
+chapters 33–38.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27

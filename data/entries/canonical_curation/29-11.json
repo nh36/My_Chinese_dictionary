@@ -724,7 +724,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "yiwit"
+          "yiwit",
+          "źiwit"
         ],
         "mand2mc_nwh_forms": [
           "yiwit"
@@ -830,7 +831,7 @@
         "semantic_component": "馬"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{equ·}qut}},",
-      "render_latex": "驈\t%yu4\n{\\large{\\textsuperscript{equ·}qut}},\n\\textit{yiwit};\t%0507e",
+      "render_latex": "驈\t%yu4\n{\\large{\\textsuperscript{equ·}qut}},\n\\textit{yiwit};\t%0507e\n\\textit{źiwit};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -841,7 +842,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "矞"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "źiwit",
+          "english": "a black horse with white thighs",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3323, 食聿切",
+              "url": "https://ytenx.org/kyonh/sieux/3323/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "yiwit",
+          "english": "a black horse with white thighs",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3326, 餘律切",
+              "url": "https://ytenx.org/kyonh/sieux/3326/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鷸",
@@ -1655,7 +1682,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "kweat"
+          "kweat",
+          "kwaet"
         ],
         "mand2mc_nwh_forms": [
           "kweat"
@@ -1735,7 +1763,7 @@
         "semantic_component": "刀"
       },
       "transliteration_latex": "{\\large{qut\\textsuperscript{·cult}}},",
-      "render_latex": "劀\t%gua1\n{\\large{qut\\textsuperscript{·cult}}},\n\\textit{kweat};\t%0507k",
+      "render_latex": "劀\t%gua1\n{\\large{qut\\textsuperscript{·cult}}},\n\\textit{kweat};\t%0507k\n\\textit{kwaet};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1746,7 +1774,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "矞"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kweat",
+          "english": "scrape unhealthy flesh from a wound",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3435, 古滑切",
+              "url": "https://ytenx.org/kyonh/sieux/3435/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kwaet",
+          "english": "sharp",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3453, 古䫄切",
+              "url": "https://ytenx.org/kyonh/sieux/3453/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "譎",
@@ -2131,7 +2185,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "kwet"
+          "kwet",
+          "źiwit",
+          "yiwit"
         ],
         "mand2mc_nwh_forms": [
           "kwet"
@@ -2249,7 +2305,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}qut}},",
-      "render_latex": "潏\t%jue2\n{\\large{\\textsuperscript{aq·}qut}},\n\\textit{kwet};\t%0507o",
+      "render_latex": "潏\t%jue2\n{\\large{\\textsuperscript{aq·}qut}},\n\\textit{kwet};\t%0507o\n\\textit{źiwit};\n\\textit{yiwit};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -2260,7 +2316,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "矞"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "źiwit",
+          "english": "an artificial islet",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3323, 食聿切",
+              "url": "https://ytenx.org/kyonh/sieux/3323/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "yiwit",
+          "english": "water flowing",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3326, 餘律切",
+              "url": "https://ytenx.org/kyonh/sieux/3326/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kwet",
+          "english": "a spring emerging; also a river name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3473, 古穴切",
+              "url": "https://ytenx.org/kyonh/sieux/3473/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "瞲",
@@ -2390,7 +2484,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "矞"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "xwet",
+          "english": "look in astonishment",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3471, 呼決切",
+              "url": "https://ytenx.org/kyonh/sieux/3471/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -3769,5 +3877,23 @@
     "base_root": "qut",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The three 潏 cuts have different received definitions, whereas the two 驈 cuts cross-reference each other for the same horse. The second exact cut of 劀 means sharp rather than scraping a wound. The departing comparison for 瞲 is not a second exact Guangyun head. Schuessler reports no Shijing rhyme for these graphs.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "29-11, p. 298"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 507"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3323, 3326, 3435, 3453, 3471, 3473"
+      }
+    ]
   }
 }

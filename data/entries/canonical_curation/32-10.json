@@ -813,7 +813,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "qin"
+          "qin",
+          "qen"
         ],
         "mand2mc_nwh_forms": [
           "qin"
@@ -965,7 +966,7 @@
         "semantic_component": "土"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{terr·}qin}},",
-      "render_latex": "湮\t%yin1\n{\\large{\\textsuperscript{terr·}qin}},\n\\textit{qin};\t%0483e",
+      "render_latex": "湮\t%yin1\n{\\large{\\textsuperscript{terr·}qin}},\n\\textit{qin};\t%0483e\n\\textit{qen};",
       "wiktionary_semantic_validation": {
         "semantic_component": "土",
         "phonetic_component": "垔",
@@ -1003,7 +1004,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "垔"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qin",
+          "english": "sink or fall",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 403, 於真切",
+              "url": "https://ytenx.org/kyonh/sieux/403/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qen",
+          "english": "fall, as glossed in the Erya",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 582, 烏前切",
+              "url": "https://ytenx.org/kyonh/sieux/582/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "闉",
@@ -2275,5 +2302,23 @@
     "base_root": "qin",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Both exact 湮 cuts concern falling or sinking and the 烏前 cut cross-references 因 as a reading. The smoke spelling 煙 in this group should not absorb all readings of 烟 at \\gsclink{32-09}.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "32-10, p. 319"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 483"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 403, 582"
+      }
+    ]
   }
 }

@@ -140,7 +140,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "qiwɨyH"
+          "qiwɨyH",
+          "qiut"
         ],
         "mand2mc_nwh_forms": [
           "qiwɨyH"
@@ -396,7 +397,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{ʔut}},",
-      "render_latex": "尉\t%wei4\n{\\large{ʔut}},\n\\textit{qiwɨyH};\t%0525b",
+      "render_latex": "尉\t%wei4\n{\\large{ʔut}},\n\\textit{qiwɨyH};\t%0525b\n\\textit{qiut};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
       "resolved_node_root": {
@@ -442,7 +443,33 @@
         "base_root": "qut",
         "ordinal": 2,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qiwɨyH",
+          "english": "a watch or supervisory officer; also compared with a flatiron",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2282, 於胃切",
+              "url": "https://ytenx.org/kyonh/sieux/2282/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qiut",
+          "english": "a flatiron; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3342, 紆物切",
+              "url": "https://ytenx.org/kyonh/sieux/3342/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "熨",
@@ -584,7 +611,33 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "尉"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qiwɨyH",
+          "english": "the common spelling cited under 尉",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2282, 於胃切",
+              "url": "https://ytenx.org/kyonh/sieux/2282/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qiut",
+          "english": "apply heat to smooth silk",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3342, 紆物切",
+              "url": "https://ytenx.org/kyonh/sieux/3342/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "慰",
@@ -1138,7 +1191,33 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "尉"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qiwɨyH",
+          "english": "motherwort, in 茺蔚",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2282, 於胃切",
+              "url": "https://ytenx.org/kyonh/sieux/2282/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qiut",
+          "english": "a kind of plant; also a prefecture name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3342, 紆物切",
+              "url": "https://ytenx.org/kyonh/sieux/3342/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "褽",
@@ -1907,5 +1986,23 @@
     "base_root": "ʔut",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 尉 cuts distinguish the entry beginning with the officer gloss from the checked iron and surname entry. The Shuowen's 㷉 explains the image of heat pressing silk. Exact 蔚 has two heads, not a third one corresponding to the inherited level comparison.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "31-09, p. 313"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 525"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2282, 3342"
+      }
+    ]
   }
 }

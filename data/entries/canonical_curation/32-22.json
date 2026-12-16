@@ -463,7 +463,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "śin",
+          "english": "extend; also the ninth earthly branch, a place name and a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 410, 失人切",
+              "url": "https://ytenx.org/kyonh/sieux/410/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "伸",
@@ -671,7 +685,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "申"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "śin",
+          "english": "stretch out or straighten",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 410, 失人切",
+              "url": "https://ytenx.org/kyonh/sieux/410/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "呻",
@@ -1004,7 +1032,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "申"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "śin",
+          "english": "a broad sash",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 410, 失人切",
+              "url": "https://ytenx.org/kyonh/sieux/410/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "神",
@@ -1216,7 +1258,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "申"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "jin",
+          "english": "a spirit or numinous being; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 407, 食鄰切",
+              "url": "https://ytenx.org/kyonh/sieux/407/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "𣍃",
@@ -1500,7 +1556,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "申"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "denH",
+          "english": "lightning",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2699, 堂練切",
+              "url": "https://ytenx.org/kyonh/sieux/2699/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2317,5 +2387,23 @@
     "base_root": "lin",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The inherited graphic comparison to lightning is no reason to give 電 the exact 失人 reading. The received branches for extending, girdling and spirits have independent definitions.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "32-22, p. 321"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 385"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 407, 410, 2699"
+      }
+    ]
   }
 }

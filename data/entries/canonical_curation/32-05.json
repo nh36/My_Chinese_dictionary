@@ -437,7 +437,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwen",
+          "english": "dark or profound",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 595, 胡涓切",
+              "url": "https://ytenx.org/kyonh/sieux/595/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "泫",
@@ -1983,7 +1997,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "khen"
+          "khen",
+          "khenH"
         ],
         "mand2mc_nwh_forms": [
           "khen"
@@ -2153,7 +2168,7 @@
         "semantic_component": "牛"
       },
       "transliteration_latex": "{\\large{quin\\textsuperscript{˸bos}}},",
-      "render_latex": "牽\t%qian1 / qiān\n{\\large{quin\\textsuperscript{˸bos}}},\n\\textit{khen};\t%0366k",
+      "render_latex": "牽\t%qian1 / qiān\n{\\large{quin\\textsuperscript{˸bos}}},\n\\textit{khen};\t%0366k\n\\textit{khenH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "牛",
         "phonetic_component": "玄",
@@ -2184,7 +2199,33 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "玄"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khen",
+          "english": "lead, pull or connect; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 587, 苦堅切",
+              "url": "https://ytenx.org/kyonh/sieux/587/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "khenH",
+          "english": "lead or pull",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2704, 苦甸切",
+              "url": "https://ytenx.org/kyonh/sieux/2704/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鮌",
@@ -3642,5 +3683,23 @@
     "base_root": "quin",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 牽 forms mean pulling in both tones. The transmitted cross-reference between the tones is not evidence that they have one historical formation. Schuessler's competing rounded-initial analyses of the 玄 series remain open.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "32-05, p. 317"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 366"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 587, 595, 2704"
+      }
+    ]
   }
 }

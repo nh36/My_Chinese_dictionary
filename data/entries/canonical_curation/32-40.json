@@ -362,7 +362,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "min",
+          "english": "the people",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 433, 彌鄰切",
+              "url": "https://ytenx.org/kyonh/sieux/433/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "泯",
@@ -520,7 +534,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "民"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "min",
+          "english": "sink or disappear",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 433, 彌鄰切",
+              "url": "https://ytenx.org/kyonh/sieux/433/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "minX",
+          "english": "the appearance of water; also disappear or be exhausted",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1482, 武盡切",
+              "url": "https://ytenx.org/kyonh/sieux/1482/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "珉",
@@ -856,7 +896,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "民"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "men",
+          "english": "sleep",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 589, 莫賢切",
+              "url": "https://ytenx.org/kyonh/sieux/589/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "痻",
@@ -1008,7 +1062,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "昏"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "min",
+          "english": "illness",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 428, 武巾切",
+              "url": "https://ytenx.org/kyonh/sieux/428/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "敃",
@@ -1999,7 +2067,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "hwən"
+          "hwən",
+          "hwənX",
+          "hwənH"
         ],
         "mand2mc_nwh_forms": [
           "hwən"
@@ -2117,7 +2187,7 @@
         "semantic_component": "心"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{cor·}miṅ₂}},",
-      "render_latex": "惛\t%hun1\n{\\large{\\textsuperscript{cor·}miṅ₂}},\n\\textit{hwən};\t%0457n",
+      "render_latex": "惛\t%hun1\n{\\large{\\textsuperscript{cor·}miṅ₂}},\n\\textit{hwən};\t%0457n\n\\textit{hwənX};\n\\textit{hwənH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -2128,7 +2198,45 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "昏"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hwən",
+          "english": "not understand or be dark",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 499, 呼昆切",
+              "url": "https://ytenx.org/kyonh/sieux/499/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "hwənX",
+          "english": "confused, or suddenly ill",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1546, 虛本切",
+              "url": "https://ytenx.org/kyonh/sieux/1546/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "hwənH",
+          "english": "be confused or forget",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2628, 呼悶切",
+              "url": "https://ytenx.org/kyonh/sieux/2628/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "惽",
@@ -4940,5 +5048,23 @@
     "base_root": "miṅ",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact sleep reading under 眠 is level. Preserve the inherited forms of 痻 but mark the distinction from its exact 武巾 head. Three tones of 惛 are received with related but distinct wording. The transmitted spelling 昬, cited under 昏, is not another exact head for every inherited comparison.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "32-40, p. 323"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 457"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 428, 433, 499, 589, 1482, 1546, 2628"
+      }
+    ]
   }
 }

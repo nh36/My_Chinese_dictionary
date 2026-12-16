@@ -418,7 +418,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiyH",
+          "english": "a basis; also reach",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2239, 羊至切",
+              "url": "https://ytenx.org/kyonh/sieux/2239/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "逮",
@@ -1249,7 +1263,21 @@
         "base_root": "ryp",
         "ordinal": 3,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "siyH",
+          "english": "set out, extend or be unrestrained; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2230, 息利切",
+              "url": "https://ytenx.org/kyonh/sieux/2230/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "㣈",
@@ -1506,7 +1534,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "隶"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "siyH",
+          "english": "bury a coffin in a pit",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2230, 息利切",
+              "url": "https://ytenx.org/kyonh/sieux/2230/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "殔",
@@ -1636,7 +1678,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "隶"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiyH",
+          "english": "bury; in the Shiming, temporary interment by the roadside",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2239, 羊至切",
+              "url": "https://ytenx.org/kyonh/sieux/2239/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "隸",
@@ -2583,5 +2639,23 @@
     "base_root": "ryp",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received burial entries distribute 肂 and 殔 across different exact cuts; the inherited cross-comparisons do not make both graphs exact heads in both places. The root graph 隶 refers also to reading it like 代. Keep the two exact 逮 cuts and the servant word 隸 distinct.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "30-11, p. 307"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 509"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2230, 2239"
+      }
+    ]
   }
 }

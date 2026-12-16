@@ -1360,7 +1360,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "bit"
+          "bit",
+          "byit"
         ],
         "mand2mc_nwh_forms": [
           "bit"
@@ -1466,7 +1467,7 @@
         "semantic_component": "馬"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{equ·}pit₂}},",
-      "render_latex": "駜\t%bi4\n{\\large{\\textsuperscript{equ·}pit₂}},\n\\textit{bit};\t%0405f",
+      "render_latex": "駜\t%bi4\n{\\large{\\textsuperscript{equ·}pit₂}},\n\\textit{bit};\t%0405f\n\\textit{byit};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1477,7 +1478,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "必"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "byit",
+          "english": "a fat horse",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3308, 毗必切",
+              "url": "https://ytenx.org/kyonh/sieux/3308/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "bit",
+          "english": "a fat horse",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3314, 房密切",
+              "url": "https://ytenx.org/kyonh/sieux/3314/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "苾",
@@ -1775,7 +1802,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "bet"
+          "bet",
+          "pyinH",
+          "met"
         ],
         "mand2mc_nwh_forms": [
           "bet"
@@ -1927,7 +1956,7 @@
         "semantic_component": "見"
       },
       "transliteration_latex": "{\\large{pit₂\\textsuperscript{·vid}}},",
-      "render_latex": "覕\t%bie2\n{\\large{pit₂\\textsuperscript{·vid}}},\n\\textit{bet};\t%0405i",
+      "render_latex": "覕\t%bie2\n{\\large{pit₂\\textsuperscript{·vid}}},\n\\textit{bet};\t%0405i\n\\textit{pyinH};\n\\textit{met};",
       "wiktionary_semantic_validation": {
         "semantic_component": "見",
         "phonetic_component": "必",
@@ -1965,7 +1994,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "必"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "pyinH",
+          "english": "not see one another",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2556, 必刃切",
+              "url": "https://ytenx.org/kyonh/sieux/2556/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "met",
+          "english": "not see one another",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3482, 莫結切",
+              "url": "https://ytenx.org/kyonh/sieux/3482/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "柲",
@@ -1980,7 +2035,9 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "piyH",
-          "pit"
+          "pit",
+          "byit",
+          "bet"
         ],
         "mand2mc_nwh_forms": [
           "piyH",
@@ -2136,7 +2193,7 @@
         "semantic_component": "木"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{arb·}pit₂}},",
-      "render_latex": "柲\t%bi4 / bì\n{\\large{\\textsuperscript{arb·}pit₂}},\n\\textit{piyH};\t%0405j\n\\textit{pit};",
+      "render_latex": "柲\t%bi4 / bì\n{\\large{\\textsuperscript{arb·}pit₂}},\n\\textit{piyH};\t%0405j\n\\textit{pit};\n\\textit{byit};\n\\textit{bet};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -2147,7 +2204,57 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "必"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "piyH",
+          "english": "the shaft of a halberd",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2204, 兵媚切",
+              "url": "https://ytenx.org/kyonh/sieux/2204/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "byit",
+          "english": "a counterpart or pair",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3308, 毗必切",
+              "url": "https://ytenx.org/kyonh/sieux/3308/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "pit",
+          "english": "a handle",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3317, 鄙密切",
+              "url": "https://ytenx.org/kyonh/sieux/3317/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "bet",
+          "english": "in 支柲",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3488, 蒲結切",
+              "url": "https://ytenx.org/kyonh/sieux/3488/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "毖",
@@ -2266,7 +2373,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "piyH"
+          "piyH",
+          "byit",
+          "pit"
         ],
         "mand2mc_nwh_forms": [
           "piyH"
@@ -2430,7 +2539,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}pit₂}},",
-      "render_latex": "泌\t%bi4\n{\\large{\\textsuperscript{aq·}pit₂}},\n\\textit{piyH};\t%0405l",
+      "render_latex": "泌\t%bi4\n{\\large{\\textsuperscript{aq·}pit₂}},\n\\textit{piyH};\t%0405l\n\\textit{byit};\n\\textit{pit};",
       "wiktionary_semantic_validation": {
         "semantic_component": "水",
         "phonetic_component": "必",
@@ -2468,7 +2577,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "必"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "piyH",
+          "english": "the appearance of a spring",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2204, 兵媚切",
+              "url": "https://ytenx.org/kyonh/sieux/2204/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "byit",
+          "english": "water flowing in a narrow channel",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3308, 毗必切",
+              "url": "https://ytenx.org/kyonh/sieux/3308/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "pit",
+          "english": "water flowing, in 泌瀄",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3317, 鄙密切",
+              "url": "https://ytenx.org/kyonh/sieux/3317/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "祕",
@@ -2793,7 +2940,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "mit"
+          "mit",
+          "myit"
         ],
         "mand2mc_nwh_forms": [
           "mit"
@@ -2945,7 +3093,7 @@
         "semantic_component": "宀"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{tect˸}pit₂}},",
-      "render_latex": "宓\t%mi4\n{\\large{\\textsuperscript{tect˸}pit₂}},\n\\textit{mit};\t%0405o",
+      "render_latex": "宓\t%mi4\n{\\large{\\textsuperscript{tect˸}pit₂}},\n\\textit{mit};\t%0405o\n\\textit{myit};",
       "wiktionary_semantic_validation": {
         "semantic_component": "宀",
         "phonetic_component": "必",
@@ -3019,7 +3167,33 @@
         "base_root": "mit",
         "ordinal": 1,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "myit",
+          "english": "peaceful, silent or still",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3305, 彌畢切",
+              "url": "https://ytenx.org/kyonh/sieux/3305/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "mit",
+          "english": "in 祕宓; also compared with 謐",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3313, 美畢〖筆〗切",
+              "url": "https://ytenx.org/kyonh/sieux/3313/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "密",
@@ -6060,5 +6234,23 @@
     "base_root": "pit",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The halberd shaft, handle, pairing, and 支柲 do not all have the same exact cut. The received 覕 cuts are 莫結 and 必刃. The inherited 蒲結 reading is a printed comparison, not another exact entry. The two 宓 cuts differ in division; the placement of these checked forms does not settle Schuessler's reconstruction of the departing branch.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "29-41, p. 303"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 405"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2204, 2556, 3305, 3308, 3313, 3314, 3317, 3482, 3488"
+      }
+    ]
   }
 }

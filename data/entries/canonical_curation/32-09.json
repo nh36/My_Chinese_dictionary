@@ -1028,7 +1028,8 @@
           "qen",
           "qenH",
           "qin",
-          "qwen"
+          "qwen",
+          "qet"
         ],
         "mand2mc_nwh_forms": [
           "qen",
@@ -1239,7 +1240,7 @@
         "semantic_component": "口"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{or·}ʔin}},",
-      "render_latex": "咽\t%yan1 / yan4 / yin1 / yuan1 / yān / yàn\n{\\large{\\textsuperscript{or·}ʔin}},\n\\textit{qen};\t%0370h\n\\textit{qenH};\n\\textit{qin};\n\\textit{qwen};",
+      "render_latex": "咽\t%yan1 / yan4 / yin1 / yuan1 / yān / yàn\n{\\large{\\textsuperscript{or·}ʔin}},\n\\textit{qen};\t%0370h\n\\textit{qenH};\n\\textit{qin};\n\\textit{qwen};\n\\textit{qet};",
       "wiktionary_semantic_validation": {
         "semantic_component": "口",
         "phonetic_component": "因",
@@ -1277,7 +1278,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "因"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qen",
+          "english": "the throat",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 582, 烏前切",
+              "url": "https://ytenx.org/kyonh/sieux/582/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qenH",
+          "english": "swallow",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2707, 於甸切",
+              "url": "https://ytenx.org/kyonh/sieux/2707/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qet",
+          "english": "choke or sob",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3484, 烏結切",
+              "url": "https://ytenx.org/kyonh/sieux/3484/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "烟",
@@ -1291,7 +1330,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "qen"
+          "qen",
+          "qin"
         ],
         "mand2mc_nwh_forms": [
           "qen"
@@ -1399,7 +1439,7 @@
         "semantic_component": "火"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ign·}ʔin}},",
-      "render_latex": "烟\t%yan1 / yān\n{\\large{\\textsuperscript{ign·}ʔin}},\n\\textit{qen};\t%0370i",
+      "render_latex": "烟\t%yan1 / yān\n{\\large{\\textsuperscript{ign·}ʔin}},\n\\textit{qen};\t%0370i\n\\textit{qin};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1410,7 +1450,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "因"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qin",
+          "english": "fumes or the vapour of heaven and earth",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 403, 於真切",
+              "url": "https://ytenx.org/kyonh/sieux/403/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qen",
+          "english": "smoke, as for the preceding head",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 582, 烏前切",
+              "url": "https://ytenx.org/kyonh/sieux/582/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "恩",
@@ -2473,5 +2539,23 @@
     "base_root": "ʔin",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Separate the throat, swallowing and choking readings of 咽. The unchanged inherited comparisons are not further exact heads. The two 烟 entries have separate received contexts; the 於真 definition cites the Changes expression written 絪縕.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "32-09, p. 318"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 370"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 403, 582, 2707, 3484"
+      }
+    ]
   }
 }

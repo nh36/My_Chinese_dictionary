@@ -54,7 +54,8 @@
         "status": "investigate-bs-not-in-mand2mc",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "źiwit"
+          "źiwit",
+          "ḍwit"
         ],
         "mand2mc_nwh_forms": [
           "źiwit"
@@ -119,7 +120,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{lut₂}},",
-      "render_latex": "朮\t%zhu2 / zhú\n{\\large{lut₂}},\n\\textit{źiwit};\t%0497a",
+      "render_latex": "朮\t%zhu2 / zhú\n{\\large{lut₂}},\n\\textit{źiwit};\t%0497a\n\\textit{ḍwit};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -130,7 +131,33 @@
         "semantic_component": null
       },
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "źiwit",
+          "english": "a grain, as for preceding 秫",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3323, 食聿切",
+              "url": "https://ytenx.org/kyonh/sieux/3323/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḍwit",
+          "english": "a medicinal plant",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3332, 直律切",
+              "url": "https://ytenx.org/kyonh/sieux/3332/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "秫",
@@ -532,7 +559,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "朮"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "źiwit",
+          "english": "an art or technique; also a road within a settlement",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3323, 食聿切",
+              "url": "https://ytenx.org/kyonh/sieux/3323/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "述",
@@ -722,7 +763,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "朮"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "źiwit",
+          "english": "transmit or set down in writing; also follow",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3323, 食聿切",
+              "url": "https://ytenx.org/kyonh/sieux/3323/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鉥",
@@ -1330,7 +1385,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "朮"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "swit",
+          "english": "entice or lead on",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3328, 辛聿切",
+              "url": "https://ytenx.org/kyonh/sieux/3328/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1836,5 +1905,23 @@
     "base_root": "lut",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The checked grain and medicinal-plant heads of 朮 have separate cuts and definitions. Distinguish the exact technique and transmission words even though they share 食聿. The printed 鉥 comparison does not constitute a separate exact head with that graphic form.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "31-17, p. 314"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 497"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3323, 3328, 3332"
+      }
+    ]
   }
 }

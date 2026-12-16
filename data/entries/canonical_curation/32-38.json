@@ -133,7 +133,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "pyinH"
+          "pyinH",
+          "pyin"
         ],
         "mand2mc_nwh_forms": [
           "pyinH"
@@ -214,7 +215,7 @@
         "semantic_component": "人"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{hom·}pin₂}},",
-      "render_latex": "儐\t%bin4\n{\\large{\\textsuperscript{hom·}pin₂}},\n\\textit{pyinH};\t%0389g",
+      "render_latex": "儐\t%bin4\n{\\large{\\textsuperscript{hom·}pin₂}},\n\\textit{pyinH};\t%0389g\n\\textit{pyin};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -225,7 +226,33 @@
         "source": "shengfu_secondary_component",
         "phonetic_hint": "賓"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "pyin",
+          "english": "show respect",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 411, 必鄰切",
+              "url": "https://ytenx.org/kyonh/sieux/411/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "pyinH",
+          "english": "act as a ceremonial attendant or guide",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2556, 必刃切",
+              "url": "https://ytenx.org/kyonh/sieux/2556/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "擯",
@@ -1698,7 +1725,8 @@
         "status": "investigate-bs-not-in-mand2mc",
         "authoritative_source": "bs_gsr",
         "display_forms": [
-          "pjin"
+          "pjin",
+          "pyin"
         ],
         "mand2mc_nwh_forms": [],
         "mand2mc_bs_forms": [],
@@ -1792,7 +1820,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{pin\\textsuperscript{˸conch}}},",
-      "render_latex": "賓\t%bīn\n{\\large{pin\\textsuperscript{˸conch}}},\n\\textit{pjin};\t%0389a",
+      "render_latex": "賓\t%bīn\n{\\large{pin\\textsuperscript{˸conch}}},\n\\textit{pjin};\t%0389a\n\\textit{pyin};",
       "wiktionary_semantic_validation": {
         "semantic_component": "貝",
         "phonetic_component": "𡧍",
@@ -1922,7 +1950,21 @@
         "base_root": "pin",
         "ordinal": 2,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "pyin",
+          "english": "show respect or welcome; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 411, 必鄰切",
+              "url": "https://ytenx.org/kyonh/sieux/411/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2663,5 +2705,23 @@
     "base_root": "pin",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The level honorific and departing ceremonial cuts of 儐 are both received. The exact guest graph is 賓; the inherited 賔 displays do not create two further exact heads. The inherited spelling of the guest reading is retained beside the same-cut reference.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "32-38, p. 323"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 389"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 411, 2556"
+      }
+    ]
   }
 }

@@ -372,7 +372,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "miɨyH",
+          "english": "the eighth earthly branch",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2275, 無沸切",
+              "url": "https://ytenx.org/kyonh/sieux/2275/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "味",
@@ -578,7 +592,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "未"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "miɨyH",
+          "english": "flavour; the five tastes",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2275, 無沸切",
+              "url": "https://ytenx.org/kyonh/sieux/2275/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "魅",
@@ -1398,7 +1426,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "未"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "mwəyH",
+          "english": "dark or obscure",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2511, 莫佩切",
+              "url": "https://ytenx.org/kyonh/sieux/2511/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "沬",
@@ -1412,7 +1454,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "mwəyH"
+          "mwəyH",
+          "miɨyH"
         ],
         "mand2mc_nwh_forms": [
           "mwəyH"
@@ -1505,7 +1548,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}myt₂}},",
-      "render_latex": "沬\t%mei4\n{\\large{\\textsuperscript{aq·}myt₂}},\n\\textit{mwəyH};\t%0531p",
+      "render_latex": "沬\t%mei4\n{\\large{\\textsuperscript{aq·}myt₂}},\n\\textit{mwəyH};\t%0531p\n\\textit{miɨyH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1516,7 +1559,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "未"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "miɨyH",
+          "english": "a river name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2275, 無沸切",
+              "url": "https://ytenx.org/kyonh/sieux/2275/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "𩎟",
@@ -2421,5 +2478,23 @@
     "base_root": "myt",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact river name 沬 shares 無沸 with the branch name 未 and the taste word 味. The inherited Mand2MC 沬 reading is a separate comparison. The shared phonetic does not turn the names and the taste, darkness and sleep words into one definition.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "30-21, p. 309"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 531"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 2275, 2511"
+      }
+    ]
   }
 }

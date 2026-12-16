@@ -1456,7 +1456,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ḫwen"
+          "ḫwen",
+          "ḫwenX",
+          "ḫwenH"
         ],
         "mand2mc_nwh_forms": [
           "ḫwen"
@@ -1503,7 +1505,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{quiṅ}},",
-      "render_latex": "䀏\t%xuan2?\n{\\large{quiṅ}},\n\\textit{ḫwen};\t%0391g",
+      "render_latex": "䀏\t%xuan2?\n{\\large{quiṅ}},\n\\textit{ḫwen};\t%0391g\n\\textit{ḫwenX};\n\\textit{ḫwenH};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -1578,7 +1580,33 @@
         "base_root": "quiṅ",
         "ordinal": 2,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫwenX",
+          "english": "the eyes move or shake",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1613, 胡畎切",
+              "url": "https://ytenx.org/kyonh/sieux/1613/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫwenH",
+          "english": "the eyes move or shake",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2697, 黃練切",
+              "url": "https://ytenx.org/kyonh/sieux/2697/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "筠",
@@ -3053,5 +3081,23 @@
     "base_root": "quiṅ",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 䀏 cuts give the same meaning, distinct from the inherited level display. 勻 has a separately transmitted series; compare 旬 (\\gsclink{32-08}) without merging the K. 391 and K. 392 tables.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "32-07, p. 317"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 391"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1613, 2697"
+      }
+    ]
   }
 }

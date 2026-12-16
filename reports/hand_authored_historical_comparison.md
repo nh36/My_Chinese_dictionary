@@ -3911,6 +3911,19 @@ follows 𥀹; it does not remove a reading. The 形甸 witness supports
 the inherited voiced departing display for 晛 without making it an
 exact Guangyun head there.
 
+### Chapters 29–32
+
+The book has 9,880 parsed occurrences across 1,290 series. Sixty-one
+frozen keys expand, with no prior canonical or frozen readings lost.
+The original-hand comparison is unchanged. The frozen totals are
+5,207 exact, 1,104 partial, 36 different and 130 adjudicated literal
+no-reading keys.
+
+The new headings are 30-15 乀 at 敷勿 and 31-13 凸 at 陀骨 and 徒結.
+They do not displace 丿 or 突. The exact 相銳 繐 follows 𦄑 for fine
+yarn, and the exact 蹕 follows 䟆 for halting traffic. Retain the
+distinct exact 時釧 叀 and 虎結 擷 attestations.
+
 ### Chapters 27 and 28
 
 The book still has 9,878 parsed occurrences across 1,288 series.
