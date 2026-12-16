@@ -137,6 +137,15 @@ not the membership or edition of every graph mentioned by the commentary.
 The 499 remaining strings require contextual review; cuts written without
 切 or 反 are outside this screening count.
 
+Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
+to the audit to screen those explicit cuts against the existing source
+tables. Of 346 distinct two-character spellings, 257 occur in Shengfu
+and 220 yield at least one authorial transcription from an exact-character
+Mand2MC join. Of those, 160 yield multiple recorded forms. Even a single
+candidate needs contextual confirmation: the join does not establish that
+the two source rows represent the same reading or historical witness.
+The source rows and the original transmitted cut strings remain separate.
+
 ## Persisted editorial working copy
 
 ```sh

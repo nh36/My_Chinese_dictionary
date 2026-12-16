@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from audit_editorial_inventory import audit, fanqie_review, gloss_evidence_queue
+from audit_editorial_inventory import audit, fanqie_review, gloss_evidence_queue, screen_fanqie_sources
 from migrate_editorial_inventory import TAG, migrate, replay
 from render_editorial_book import alphabetic_marker, render_semantic
 
@@ -142,6 +142,17 @@ class EditorialMigrationTests(unittest.TestCase):
         candidate["mc_resolution"]["status"] = "unreviewed"
         with self.assertRaisesRegex(ValueError, "needs exact local evidence"):
             migrate(document, manifest, ledger, records, registry, dispositions)
+
+    def test_phonological_screen_retains_polyphony_and_does_not_normalize_cut_graphs(self):
+        shengfu = [{"source_row_number": "1", "normalized_character": "古", "normalized_fanqie": "公戶",
+                    "normalized_source": "廣韻"}]
+        mand2mc = [{"source_row_number": str(i), "normalized_character": graph, "normalized_mc_nwh": form,
+                    "normalized_guangyun": "001.01"}
+                   for i, (graph, form) in enumerate([("古", "kuX"), ("古", "kuH"), ("故", "ku")], 1)]
+        result = screen_fanqie_sources({"公戶切", "公户切"}, shengfu, mand2mc)
+        self.assertEqual(result["pairs_with_multiple_recorded_forms"], 1)
+        self.assertEqual(list(result["exact_spelling_candidates"]), ["公戶"])
+        self.assertEqual(result["exact_spelling_candidates"]["公戶"]["forms"], ["kuH", "kuX"])
 
     def test_semantic_review_uses_structured_graph_reading_and_apparatus(self):
         body = r"""\gsctarget{01-01}

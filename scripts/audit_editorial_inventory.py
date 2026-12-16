@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter, defaultdict
+from collections.abc import Iterable
+import csv
 import json
 from pathlib import Path
 
@@ -108,6 +110,36 @@ def fanqie_review(model: dict) -> dict:
     return {"counts": Counter(row["disposition"] for row in rows), "items": rows}
 
 
+def screen_fanqie_sources(cuts: set[str], shengfu: Iterable[dict], mand2mc: Iterable[dict]) -> dict:
+    """Retain exact graph joins across tables as candidates, never witness verification."""
+    pairs = {cut.removesuffix("切").removesuffix("反") for cut in cuts}
+    sources = defaultdict(list)
+    for row in shengfu:
+        spelling = row["normalized_fanqie"]
+        pair = spelling.removesuffix("切").removesuffix("反")
+        if pair in pairs and row["normalized_character"]:
+            sources[pair].append(row)
+    graphs = {row["normalized_character"] for rows in sources.values() for row in rows}
+    mc = defaultdict(list)
+    for row in mand2mc:
+        graph, form = row["normalized_character"], row["normalized_mc_nwh"]
+        if graph in graphs and form:
+            mc[graph].append({"row": row["source_row_number"], "transcription": form,
+                              "guangyun_locator": row["normalized_guangyun"]})
+    screened = {}
+    for pair, rows in sorted(sources.items()):
+        evidence = [{"shengfu_row": row["source_row_number"], "graph": row["normalized_character"],
+                     "shengfu_normalized_fanqie": row["normalized_fanqie"],
+                     "shengfu_normalized_source": row["normalized_source"],
+                     "mand2mc_exact_graph_candidates": mc[row["normalized_character"]]} for row in rows]
+        forms = sorted({item["transcription"] for row in evidence for item in row["mand2mc_exact_graph_candidates"]})
+        screened[pair] = {"forms": forms, "evidence": evidence}
+    return {"screened_pairs": len(pairs), "pairs_with_shengfu_rows": len(screened),
+            "pairs_with_mand2mc_forms": sum(bool(item["forms"]) for item in screened.values()),
+            "pairs_with_multiple_recorded_forms": sum(len(item["forms"]) > 1 for item in screened.values()),
+            "exact_spelling_candidates": screened}
+
+
 def audit(model: dict) -> dict:
     scopes = defaultdict(lambda: defaultdict(Counter))
     graphs = defaultdict(set)
@@ -177,11 +209,23 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--inventory", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--shengfu", type=Path, help="optionally screen the imported Shengfu CSV for explicit cuts")
+    parser.add_argument("--mand2mc", type=Path, help="with --shengfu, report authorial forms from the imported CSV")
     args = parser.parse_args()
+    if bool(args.shengfu) != bool(args.mand2mc):
+        parser.error("--shengfu and --mand2mc must be supplied together")
     model = load_inventory(args.inventory)
     registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_bytes())
     validate_inventory(model, registry)
-    args.output.write_text(json.dumps(audit(model), ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+    result = audit(model)
+    if args.shengfu:
+        cuts = {item["transmitted"] for item in result["explicit_fanqie_review"]["items"]}
+        with args.shengfu.open(encoding="utf-8-sig", newline="") as shengfu, \
+             args.mand2mc.open(encoding="utf-8-sig", newline="") as mand2mc:
+            result["phonological_table_screening"] = screen_fanqie_sources(
+                cuts, csv.DictReader(shengfu), csv.DictReader(mand2mc)
+            )
+    args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
                            encoding="utf-8")
 
 
