@@ -150,6 +150,15 @@ def validate_inventory(model: dict, registry: dict) -> None:
                     or body.get("kind") != "published_series_note" or body.get("target") != target
                     or not body.get("text")):
                 raise ValueError(f"Invalid printed series footnote body: {nid}")
+        previous_end = 0
+        identities = set()
+        for clause in item.get("clauses", ()):
+            start, end = clause["start"], clause["end"]
+            if (clause["id"] in identities or not previous_end <= start < end <= len(item["text"])
+                    or item["text"][start:end] != clause["original"] or not clause["public"].strip()):
+                raise ValueError(f"Stale or overlapping commentary clause: {nid}")
+            identities.add(clause["id"])
+            previous_end = end
     if "layout" in model:
         validate_layout(model, registry)
 

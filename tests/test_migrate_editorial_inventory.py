@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from audit_editorial_inventory import audit
-from migrate_editorial_inventory import migrate, replay
+from migrate_editorial_inventory import TAG, migrate, replay
 from render_editorial_book import alphabetic_marker, render_semantic
 
 
@@ -124,3 +124,13 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertNotIn("text", wrapper)
         model["notes"][wrapper["body_note"]]["text"] = "Revised phonetic qualification."
         self.assertIn(r"\dictcharfootnote{a}{~Revised phonetic qualification.}", render_semantic(model, registry))
+
+        model = migrate(document, manifest, ledger, records, registry, {
+            "baseline_ref": TAG,
+            "commentary_clauses": {"01-01": [{
+                "original": r"see \gsclink{01-01}.",
+                "public": r"compare \gsclink{01-01}.",
+            }]},
+        })
+        self.assertEqual(replay(model), document)
+        self.assertIn(r"compare \dictxref{01-01}.", render_semantic(model, registry))

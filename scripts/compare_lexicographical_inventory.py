@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 
 from editorial_model import validate_inventory
+from editorial_store import load_inventory
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -81,7 +82,7 @@ def main() -> None:
     parser.add_argument("--source-jsonl", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
-    model = json.loads(args.inventory.read_bytes())
+    model = load_inventory(args.inventory)
     registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_bytes())
     validate_inventory(model, registry)
     witnesses = [json.loads(line) for line in args.source_jsonl.read_text(encoding="utf-8").splitlines()

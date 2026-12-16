@@ -103,6 +103,33 @@ legacy typography remain in the replay data; most fanqie citations and bare
 work titles still require classification. The normal canonical build does not
 yet consume this inventory.
 
+Reviewed commentary clauses retain the original instruction and its exact
+span in the archived passage, alongside its approved public explanation.
+The renderer substitutes only those reviewed spans; neighbouring claims
+remain untouched, and compatibility replay still reads the original passage.
+Clause IDs are anchored to the frozen note, not to the replacement wording.
+The first six decisions concern 鼓 (01-02), 壺 (01-05) and 戶 (01-06);
+they are not a claim that the rest of the commentary has been reviewed.
+
+## Persisted editorial working copy
+
+```sh
+python3 scripts/editorial_store.py \
+  --inventory "$scratch/editorial-inventory.json" \
+  --store "$scratch/editorial-store"
+```
+
+The store keeps one keyed record per JSONL line in each entity collection,
+plus ordered layout and exception collections and an inventory header.
+Rendering, auditing and source comparison accept either this directory or
+the migration export as `--inventory`. The store can be read without the
+frozen TeX, effective records or migration adapter running. Edit the existing
+ID rather than regenerating records from the baseline after an editorial
+change. Store generation refuses to overwrite an existing working copy.
+The complete migration retains internal notes and evidence; keep working
+copies in a private directory, not in public Git. Persistence does not yet
+replace the normal canonical build.
+
 ## Coverage and source screening
 
 ```sh

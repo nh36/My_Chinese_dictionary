@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 
 from editorial_model import title_aliases, validate_inventory
+from editorial_store import load_inventory
 from migrate_editorial_inventory import footnote_text, prose_nodes, replay
 
 
@@ -66,7 +67,12 @@ def semantic_layout(model: dict, registry: dict):
         if note_id := node.get("series_note"):
             note = model["notes"][note_id]
             if note["disposition"] != "internal":
-                yield from prose_nodes(note["text"], aliases, model["series"])
+                text, fragments, cursor = note["text"], [], 0
+                for clause in note.get("clauses", ()):
+                    fragments.extend((text[cursor:clause["start"]], clause["public"]))
+                    cursor = clause["end"]
+                fragments.append(text[cursor:])
+                yield from prose_nodes("".join(fragments), aliases, model["series"])
         else:
             yield node
 
@@ -128,7 +134,7 @@ def main() -> None:
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--compatibility", action="store_true", help="replay the original typography")
     args = parser.parse_args()
-    model = json.loads(args.inventory.read_bytes())
+    model = load_inventory(args.inventory)
     registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_bytes())
     validate_inventory(model, registry)
     document = replay(model) if args.compatibility else render_semantic(model, registry)

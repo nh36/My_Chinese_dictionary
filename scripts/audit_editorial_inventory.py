@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 
 from editorial_model import validate_inventory
+from editorial_store import load_inventory
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -59,6 +60,8 @@ def audit(model: dict) -> dict:
         if note["kind"] in {"printed_character_footnote", "printed_series_footnote", "printed_footnote",
                             "published_series_commentary"}:
             count(sid, "apparatus", note["kind"])
+        for clause in note.get("clauses", ()):
+            count(sid, "reviewed_commentary_clauses", clause["kind"])
     for scope, table in scopes.items():
         table["distinct_inventory"] = {
             "graphic_token_sequences": len(graphs[scope]),
@@ -79,7 +82,7 @@ def main() -> None:
     parser.add_argument("--inventory", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
-    model = json.loads(args.inventory.read_bytes())
+    model = load_inventory(args.inventory)
     registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_bytes())
     validate_inventory(model, registry)
     args.output.write_text(json.dumps(audit(model), ensure_ascii=False, indent=2, sort_keys=True) + "\n",

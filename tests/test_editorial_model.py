@@ -1,6 +1,7 @@
 import copy
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -8,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from editorial_model import earliest_verified, mint_id, title_aliases, validate_inventory
+from editorial_store import load_inventory, write_store
 
 
 class EditorialModelTests(unittest.TestCase):
@@ -80,3 +82,18 @@ class EditorialModelTests(unittest.TestCase):
         layout[:] = [{"literal": "Nowhere"}]
         with self.assertRaisesRegex(ValueError, "does not display all readings"):
             validate_inventory(self.model, self.registry)
+
+    def test_persisted_inventory_preserves_layout_and_rejects_duplicate_ids(self):
+        self.model["layout"] = [{"literal": "\\item 㼋\u2028"}, {"reading": "reading", "sense": "sense"}]
+        self.model["exceptions"] = []
+        with tempfile.TemporaryDirectory() as temp_dir:
+            path = Path(temp_dir) / "store"
+            write_store(self.model, path, self.registry)
+            self.assertEqual(load_inventory(path), self.model)
+            with self.assertRaises(FileExistsError):
+                write_store(self.model, path, self.registry)
+            readings = path / "readings.jsonl"
+            row = readings.read_text(encoding="utf-8")
+            readings.write_text(row * 2, encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "duplicate ID"):
+                load_inventory(path)

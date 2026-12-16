@@ -188,6 +188,21 @@ def footnote_text(notes: dict, nid: str) -> str:
     return note["text"]
 
 
+def commentary_clauses(note_id: str, passage: str, decisions: list[dict]) -> list[dict]:
+    clauses = []
+    for decision in decisions:
+        original = decision["original"]
+        if not original or passage.count(original) != 1:
+            raise ValueError(f"Stale editorial commentary clause: {note_id}")
+        start = passage.index(original)
+        clauses.append({
+            "id": mint_id("clause", note_id, str(start)),
+            "start": start, "end": start + len(original), "original": original,
+            "kind": "editorial_instruction_with_public_explanation", "public": decision["public"],
+        })
+    return sorted(clauses, key=lambda clause: clause["start"])
+
+
 def replay(model: dict) -> str:
     """Round-trip the legacy presentation; semantic formatting is a separate pass."""
     parts = []
@@ -421,6 +436,8 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
     if resolved_locators != reviewed_readings.keys() | non_display.keys():
         raise ValueError("Unused reading dispositions")
     graph_index = defaultdict(list)
+    reviewed_clauses = reviewed.get("commentary_clauses", {})
+    linked_clauses = set()
     blocks_by_series = defaultdict(list)
     for first, last, bid, block in spans:
         body = block["rendered_latex"].strip()
@@ -468,6 +485,11 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
                           "disposition": "needs_classification", "text": passage,
                           "citations": note.get("sources", []),
                           "provenance": locator}
+            if key == "published_series_commentary" and sid in reviewed_clauses:
+                if len(matching) != 1:
+                    raise ValueError(f"Reviewed commentary is not uniquely displayed: {sid}")
+                notes[nid]["clauses"] = commentary_clauses(nid, passage, reviewed_clauses[sid])
+                linked_clauses.add(sid)
         for i, note in enumerate(effective_entry.get("normalized_notes") or ()):
             text_value = note.get("text")
             if not text_value:
@@ -538,6 +560,8 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             }
             readings[rid].update(status="attested", verification="verified")
 
+    if linked_clauses != reviewed_clauses.keys():
+        raise ValueError("Unused commentary clause dispositions")
     layout, position = [], 0
     for start, end, node in sorted(placements, key=lambda span: span[:2]):
         if start < position:
