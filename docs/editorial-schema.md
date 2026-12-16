@@ -140,7 +140,7 @@ span in the archived passage, alongside its approved public explanation.
 The renderer substitutes only those reviewed spans; neighbouring claims
 remain untouched, and compatibility replay still reads the original passage.
 Clause IDs are anchored to the frozen note, not to the replacement wording.
-The first 16 wording decisions concern the opening chapter through 01-16;
+The first 35 wording decisions concern the opening chapter through 01-26;
 they are not a claim that the rest of the commentary has been reviewed.
 
 The audit also inventories 506 candidate cut strings explicitly ending in
@@ -203,6 +203,9 @@ differs by even one byte. Its recorded equivalence concerns the replay,
 not the semantic edition's typesetting and reviewed apparatus changes.
 Use `--summary-only` when circulating aggregate chapter and source counts;
 the complete local audit includes evidence locators and candidate rows.
+The [editorial coverage report](../reports/editorial_consolidation_coverage.json)
+is an aggregate snapshot of the review migration, not a claim of
+canonical publication or exhaustive source verification.
 The gloss-evidence review queue retains both locators when a generated
 proposal and its canonical gloss carry the same identified approval.
 After attaching the two previously ambiguous 雨 references to their inherited
