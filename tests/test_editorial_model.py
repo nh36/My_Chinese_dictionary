@@ -112,6 +112,25 @@ class EditorialModelTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Internal note used in layout"):
             validate_inventory(self.model, self.registry)
 
+    def test_layout_cannot_omit_commentary_or_duplicate_a_linked_footnote_body(self):
+        prose = {"scope": "series", "target": "01-01", "disposition": "needs_classification"}
+        self.model["notes"] = {
+            "commentary": {**prose, "kind": "published_series_commentary", "text": "Justified comparison."},
+            "body": {**prose, "kind": "published_series_note", "text": "A qualification."},
+            "wrapper": {**prose, "kind": "printed_series_footnote", "disposition": "public",
+                        "number": 1, "body_note": "body"},
+        }
+        layout = [{"graph": "head"}, {"graph": "child"}, {"reading": "reading", "sense": "sense"},
+                  {"footnote": "wrapper"}]
+        self.model["layout"] = layout
+        with self.assertRaisesRegex(ValueError, "does not display all note"):
+            validate_inventory(self.model, self.registry)
+        layout.append({"series_note": "commentary"})
+        validate_inventory(self.model, self.registry)
+        layout.append({"series_note": "body"})
+        with self.assertRaisesRegex(ValueError, "Duplicate layout note: body"):
+            validate_inventory(self.model, self.registry)
+
     def test_missing_gloss_candidates_distinguish_repetition_from_polyphony(self):
         head, child = self.model["occurrences"].values()
         self.model["occurrences"].update(repeat={**child, "parent": "head"},

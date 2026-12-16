@@ -62,8 +62,10 @@ replay must reproduce the entire original TeX byte for byte. This preserves
 content the adapter has not yet classified, but is not evidence that every
 bit of legacy prose has a semantic representation.
 The layout validator requires exactly one display link for every printed
-graph, transliteration, lexical reading, gloss and graphic comparison. A
-comment-anchored graph can own readings without acquiring a printed head.
+graph, transliteration, lexical reading, gloss, graphic comparison and
+piece of public apparatus. A linked series-footnote body counts through
+its wrapper, not as a second commentary block. A comment-anchored graph
+can own readings without acquiring a printed head.
 
 The [migration summary](../data/editorial/consolidation_migration.json)
 counts reading occurrences and existing gloss texts, not verified historical

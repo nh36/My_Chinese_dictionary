@@ -16,6 +16,9 @@ FANQIE_CLAUSES = {"reviewed_fanqie", "inherited_fanqie_interpretation"}
 READING_STATUSES = {"attested", "inherited", "comparative", "disputed", "unclassified"}
 VERIFICATIONS = {"verified", "specified_unverified", "unspecified", "unreviewed"}
 GRAPH_RELATIONS = {"exact", "variant", "comparative", "unresolved"}
+PRINTED_FOOTNOTES = {"printed_character_footnote", "printed_comparison_footnote",
+                     "printed_series_footnote", "printed_footnote"}
+SERIES_PROSE = {"published_series_note", "published_series_commentary"}
 
 
 def mint_id(kind: str, *birth_anchor: str) -> str:
@@ -212,11 +215,16 @@ def validate_layout(model: dict, registry: dict) -> None:
                "comparison": model.get("comparisons", {}), "sense_display": model["senses"],
                "footnote": model["notes"], "work": registry["works"], "cross_reference": model["series"]}
     kinds = targets.keys() | {"literal", "root", "fanqie"}
+    unresolved_prose = {item["note"] for item in model.get("exceptions", ())
+                        if item["kind"] == "legacy_series_note_span_unresolved"}
     expected = {
         "reading": set(model["readings"]),
         "graph": {oid for oid, item in model["occurrences"].items() if item.get("display_status") != "implicit"},
         "sense_display": set(model["senses"]),
         "comparison": set(model.get("comparisons", {})),
+        "note": {nid for nid, note in model["notes"].items() if note["disposition"] != "internal"
+                 and (note["kind"] in PRINTED_FOOTNOTES
+                      or note["kind"] in SERIES_PROSE and nid not in unresolved_prose)},
         "root": {(oid, root) for oid, item in model["occurrences"].items()
                  for root in item.get("transliterations", {})},
     }
@@ -249,6 +257,11 @@ def validate_layout(model: dict, registry: dict) -> None:
             body = model["notes"].get(note.get("body_note"), note)
             if "internal" in {note["disposition"], body["disposition"]}:
                 raise ValueError(f"Internal note used in layout: {key}")
+            if note["kind"] not in (PRINTED_FOOTNOTES if role == "footnote" else SERIES_PROSE):
+                raise ValueError(f"Wrong note kind for layout {role}: {key}")
+            mark("note", key)
+            if body_id := note.get("body_note"):
+                mark("note", body_id)
         if role == "footnote" and (type(model["notes"][key].get("number")) is not int
                                    or model["notes"][key]["number"] < 1):
             raise ValueError(f"Invalid layout footnote number: {key}")
