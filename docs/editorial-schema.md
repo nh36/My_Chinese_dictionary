@@ -190,6 +190,10 @@ do not have a safe interpretation to print beside them.
 A later proof confirms that 他紅切 stays on one line. The packaged proof
 through commit `f00fb5c3c` also has 405 pages, all 1,300 destinations and no
 missing-character diagnostics, and passes the ordered surface gate.
+A comment-free preview of the `7c34dbf36` inventory also clean-built to
+405 pages with 1,300 destinations and no missing-character diagnostics.
+Pages 322, 362, and 401 show the intact annotated cuts and the two
+bare county-name cuts. This is a private preview, not the current release.
 
 Reviewed commentary clauses retain the original instruction and its exact
 span in the archived passage, alongside its approved public explanation.
@@ -200,8 +204,10 @@ The first 55 wording decisions concern the opening chapter through 01-39.
 Additional decisions elsewhere address the graphic evidence for 施, 拖 and
 the 㪍 subgroup, distinguish the received spellings 卪/卽 and 卼/𠨜, and
 explain the readings of 搚 and 熠.
-The rest of the commentary has not been fully reviewed. A wording
-screen currently finds 675 unreviewed imperative cues in 575 series.
+The systematic opening pass now covers the flagged wording through
+01-55, distinguishing graphic comparisons and received readings without
+instructing the reader how to edit the book. A wording screen currently
+finds 657 unreviewed imperative cues in 563 series.
 It skips TeX comments and already replaced clauses. A cue is a review
 lead, not an instruction to rewrite: an imperative can express a real
 scholarly distinction, and uncued prose still needs contextual review.
