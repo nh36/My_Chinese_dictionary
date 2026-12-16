@@ -259,6 +259,13 @@ immediate “at” or “under” priority cue now have a disposition. The remai
 762 same-series string matches lack that cue. They can still be citations,
 ordinary compounds or graph names; cue absence does not classify them.
 The detailed screen stays local; the public audit reports only aggregate counts.
+The residual review tiers use the immediate words on the same TeX line:
+290 matches follow a reading or witness descriptor such as “exact” or
+“departing”; 74 precede a head or group noun; 140 follow a relation or
+coordinating word; and 258 have none of these hints. Apply those rules in
+that order so each open match belongs to one tier. Read the surrounding
+passage for each decision, including the last tier: the screen cannot
+infer a head, work, witness, or transcription.
 The 麻-rhyme cuts 側加切 and 鉏加切 and the 魚-rhyme cut 側魚切 are now
 paired from matching 䶥 records, not from other graphs under those cuts.
 The exact alternate cut 才都切 and the inconsistent 𧇣/𧇿 index spellings

@@ -28,6 +28,14 @@ CUT_LABEL_AFTER = re.compile(r"\s+(?:cut|fanqie)\b", re.IGNORECASE)
 CUT_CITATION_CUE = re.compile(
     r"\b(?:at|under)\s+(?:(?:level|rising|departing|checked)\s+)?$", re.IGNORECASE
 )
+CUT_DESCRIPTION_CUE = re.compile(
+    r"\b(?:exact|received|transmitted|printed|later|voiced|unvoiced|level|rising|departing|checked)\s+$",
+    re.IGNORECASE,
+)
+CUT_NEARBY_NOUN = re.compile(r"\s+(?:small rhyme|heads?|entries|entry|group|word)\b", re.IGNORECASE)
+CUT_RELATION_CUE = re.compile(
+    r"\b(?:has|gives|takes|with|both|cites|before|and|from|as|to|of|beside|versus)\s+$", re.IGNORECASE
+)
 WORDING_CUE = re.compile(
     r"(?:^|(?<=[.!?;])\s+|(?<=\\par)\s*)"
     r"(?P<cue>Keep|Retain|Preserve|Do not|Leave|Record|Use|Treat|Put|Place|Move)\b"
@@ -217,12 +225,25 @@ def suffixless_fanqie_screen(model: dict) -> dict:
                     approval = None
                 non_cut = excluded.get(start + match.start()) == spelling
                 if interrupted or labelled or candidates or approval:
+                    before = code[:match.start()]
+                    citation_cue = bool(CUT_CITATION_CUE.search(before))
+                    hint = None
+                    if candidates and not (interrupted or labelled or approval or non_cut or citation_cue):
+                        if CUT_DESCRIPTION_CUE.search(before):
+                            hint = "reading_or_witness_description"
+                        elif CUT_NEARBY_NOUN.match(code, match.end()):
+                            hint = "following_head_or_group_noun"
+                        elif CUT_RELATION_CUE.search(before):
+                            hint = "relation_or_coordination"
+                        else:
+                            hint = "other"
                     rows.append({"note": nid, "series": sid, "line_in_note": line,
                                  "column": match.start() + 1, "spelling": spelling,
                                  "basis": ("interposed_annotation" if interrupted else
                                            "labelled_context" if labelled else
                                            "same_series_cut_spelling" if candidates else "manual_review"),
-                                 "citation_cue": bool(CUT_CITATION_CUE.search(code[:match.start()])),
+                                 "citation_cue": citation_cue,
+                                 "uncued_context_hint": hint,
                                  "local_candidates": sorted(candidates),
                                  "disposition": ("reviewed_not_fanqie" if non_cut else
                                                  "reviewed_inherited_interpretation" if approval and
@@ -237,6 +258,8 @@ def suffixless_fanqie_screen(model: dict) -> dict:
             "open_same_spelling_counts": Counter("citation_cue" if row["citation_cue"] else "no_citation_cue"
                                                  for row in rows if row["basis"] == "same_series_cut_spelling"
                                                  and row["disposition"] == "candidate"),
+            "open_uncued_context_counts": Counter(row["uncued_context_hint"] for row in rows
+                                                  if row["uncued_context_hint"] is not None),
             "items": rows}
 
 
