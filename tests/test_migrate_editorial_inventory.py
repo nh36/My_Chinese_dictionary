@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from audit_editorial_inventory import audit, fanqie_review, gloss_evidence_queue, screen_fanqie_sources
-from migrate_editorial_inventory import TAG, migrate, replay
+from migrate_editorial_inventory import TAG, gloss_evidence_digest, migrate, replay
 from render_editorial_book import alphabetic_marker, render_semantic
 
 
@@ -73,6 +73,22 @@ class EditorialMigrationTests(unittest.TestCase):
         item, = gloss_evidence_queue(model)["items"]
         self.assertEqual(len(item["candidate_readings"]), 2)
         self.assertEqual(len(item["locators"]), 2)
+
+        ledger_reading_lines = sorted(model["readings"][rid]["provenance"]["baseline_line"]
+                                      for rid in item["candidate_readings"])
+        repeated = {"baseline_ref": TAG, "repeated_gloss_displays": {"01-01": [{
+            "graph": "故", "reading": "kuH", "approval_sha256": gloss_evidence_digest(unresolved["evidence"]),
+            "lines": ledger_reading_lines, "locators": [unresolved["locator"]],
+        }]}}
+        resolved = migrate(document, manifest, ledger, effective, registry, repeated)
+        shared = [a for a in resolved["attestations"].values() if "shared_display_evidence" in a["provenance"]]
+        self.assertEqual({a["reading"] for a in shared}, set(item["candidate_readings"]))
+        self.assertEqual(len({a["provenance"]["shared_display_evidence"] for a in shared}), 1)
+        self.assertFalse(resolved["exceptions"])
+        self.assertEqual(replay(resolved), document)
+        ledger_reading_lines[0] -= 1
+        with self.assertRaisesRegex(ValueError, "Stale repeated gloss display"):
+            migrate(document, manifest, ledger, effective, registry, repeated)
 
     def test_replay_reads_current_sense_by_id_instead_of_searching_legacy_text(self):
         model = {

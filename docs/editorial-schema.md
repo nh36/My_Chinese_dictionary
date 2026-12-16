@@ -213,9 +213,13 @@ block, preserving inner quotation marks and matching unchanged multi-clause
 gloss excerpts recovered 11 more references. Three further references were
 attached after recovering the plural possessive in 餬, capturing the gloss after
 the transliteration equation in 瓠, and reviewing the shortened rubbing sense
-of 莎 without reinstating its variant-writing qualification. The 136 unresolved
-records correspond to 102 review items: 61 with multiple matching displays,
-22 with no matching reading on the exact graph, two found only in graphic
+of 莎 without reinstating its variant-writing qualification. For 61 approvals
+with duplicate displays, a reversible gloss substitution in the frozen
+renderer showed that each approval fed both printed lines. Both displays and
+all legacy locators are retained. The attached records share a provenance
+key and do not count as independent witnesses or newly verified evidence.
+The remaining 41 records need individual review: 22 with no matching reading
+on the exact graph, two found only in graphic
 expressions, and 17 with no matching graph token. These are review
 dispositions, not scholarly findings of absence.
 
