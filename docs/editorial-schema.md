@@ -218,10 +218,12 @@ with duplicate displays, a reversible gloss substitution in the frozen
 renderer showed that each approval fed both printed lines. Both displays and
 all legacy locators are retained. The attached records share a provenance
 key and do not count as independent witnesses or newly verified evidence.
-The remaining 41 records need individual review: 22 with no matching reading
-on the exact graph, two found only in graphic
-expressions, and 17 with no matching graph token. These are review
-dispositions, not scholarly findings of absence.
+Another 35 records were linked to individually checked lines where the
+published reading uses a null-initial mark or the graph is represented by
+its PNG (sometimes alongside its Unicode form). The original approval and
+the actual printed spelling remain distinct. The six remaining records
+need review of reading ownership, a potential graphic variant, or missing
+gloss metadata; they are not scholarly findings of absence.
 
 The comparison interface takes one independent witness row per line with
 `id`, `graph`, authorial `transcription`, `work`, and `locator`, optionally

@@ -465,6 +465,7 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         for start, end, node in placements if "footnote" in node and text.startswith(r"\footnote{~", start)
     }
     reading_index = defaultdict(list)
+    reading_by_line = defaultdict(list)
     observed = list(reading_candidates(text))
     reviewed_readings = reviewed.get("readings", {})
     detached_glosses = dict(reviewed.get("detached_glosses", {}))
@@ -543,6 +544,7 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
         position = start + len(record["display_markup"])
         placements.append((start, position, node))
         readings[rid] = reading
+        reading_by_line[sid, line].append((rid, gloss))
         tokens = occurrences[oid]["graph_tokens"]
         if len(tokens) == 1 and not tokens[0].startswith("image:"):
             reading_index[sid, tokens[0], value].append((rid, gloss))
@@ -551,6 +553,10 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
     graph_index = defaultdict(list)
     reviewed_clauses = reviewed.get("commentary_clauses", {})
     reviewed_evidence_glosses = dict(reviewed.get("reviewed_evidence_glosses", {}))
+    reviewed_evidence_targets = {
+        (sid, case["locator"]): case for sid, cases in reviewed.get("inherited_evidence_targets", {}).items()
+        for case in cases
+    }
     repeated_glosses = {
         (sid, locator): case for sid, cases in reviewed.get("repeated_gloss_displays", {}).items()
         for case in cases for locator in case["locators"]
@@ -631,7 +637,15 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
                     raise ValueError(f"Stale reviewed gloss evidence: {sid}/{locator}")
                 english = adjustment["published"]
             sources = gloss.get("sources") or ([gloss["source"]] if "source" in gloss else [])
-            matches = reading_index[sid, graph, reading]
+            target = reviewed_evidence_targets.pop((sid, locator), None)
+            if target:
+                if (graph, reading) != (target["graph"], target["reading"]):
+                    raise ValueError(f"Stale inherited evidence spelling: {sid}/{locator}")
+                matches = [(rid, printed) for rid, printed in reading_by_line[sid, target["line"]]
+                           if occurrences[readings[rid]["occurrence"]]["graph_tokens"] == target["tokens"]
+                           and readings[rid]["transcription"] == target["transcription"]]
+            else:
+                matches = reading_index[sid, graph, reading]
             exact = [rid for rid, printed in matches if printed and english and
                      f"; {english}; " in f"; {printed}; "]
             if source_block and (blocks := inherited_blocks.get(source_block)):
@@ -644,7 +658,7 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
                         or lines != repeated["lines"]):
                     raise ValueError(f"Stale repeated gloss display: {sid}/{locator}")
             elif len(exact) != 1 or not sources:
-                if adjustment:
+                if adjustment or target:
                     raise ValueError(f"Reviewed gloss evidence has no unique printed target: {sid}/{locator}")
                 exceptions.append({"kind": "unresolved_legacy_gloss_evidence", "series": sid,
                                    "locator": locator, "graph": graph, "reading": reading,
@@ -662,6 +676,8 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
                     provenance["source_block"] = source_block
                 if adjustment:
                     provenance["gloss_evidence_disposition"] = adjustment["reason"]
+                if target:
+                    provenance["reviewed_display_match"] = target
                 if repeated:
                     provenance["shared_display_evidence"] = mint_id("approval", TAG, sid, repeated["locators"][0], str(i))
                 verification = "specified_unverified" if work and location else "unspecified"
@@ -720,7 +736,7 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             prior.update(disposition="exact_attestation_imported", reading=rid, attestation=aid)
     model["prior_reading_verifications"] = prior_verifications
 
-    if reviewed_evidence_glosses or repeated_glosses:
+    if reviewed_evidence_glosses or repeated_glosses or reviewed_evidence_targets:
         raise ValueError("Unused evidence gloss dispositions")
     if linked_clauses != reviewed_clauses.keys():
         raise ValueError("Unused commentary clause dispositions")

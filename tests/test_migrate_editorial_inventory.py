@@ -156,6 +156,32 @@ class EditorialMigrationTests(unittest.TestCase):
         second_block = model["series"]["01-26"]["blocks"][1]["id"]
         self.assertEqual(model["occurrences"][reading["occurrence"]]["block"], second_block)
 
+    def test_inherited_evidence_can_target_an_explicit_image_and_spelling_alias(self):
+        body = r"""\gsctarget{10-10}
+\paragraph{\textoversetlarge{10-10}{\includegraphics{區.png}}}
+\textit{・uw} ‘a surname’;
+"""
+        document = "\\pilotentry{%\n" + body + "}\n\\end{spacing}\n"
+        manifest = {"entries": [{"gsc_id": "10-10", "kind": "integrated_entry", "rendered_latex": body}]}
+        ledger = {"10-10": {"active_document_plan": "yes", "series_reconciliation": "complete", "notes": ""}}
+        records = [{"id": "10-10", "curated_entry": {"inherited_reading_decisions": [{
+            "status": "approved", "character": "區",
+            "readings": [{"reading": "quw", "english_gloss": "a surname",
+                          "source": {"work": "廣韻", "location": "烏侯切"}}],
+        }]}}]
+        registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_text())
+        target = {"locator": "inherited_reading_decisions/0/readings/0", "graph": "區", "reading": "quw",
+                  "line": 4, "tokens": ["image:區.png"], "transcription": "・uw"}
+        reviewed = {"baseline_ref": TAG, "inherited_evidence_targets": {"10-10": [target]}}
+        model = migrate(document, manifest, ledger, records, registry, reviewed)
+        attestation, = model["attestations"].values()
+        self.assertEqual(attestation["verification"], "specified_unverified")
+        self.assertEqual(model["readings"][attestation["reading"]]["transcription"], "・uw")
+        self.assertEqual(replay(model), document)
+        target["tokens"] = ["區"]
+        with self.assertRaisesRegex(ValueError, "no unique printed target"):
+            migrate(document, manifest, ledger, records, registry, reviewed)
+
     def test_reviewed_fanqie_needs_exact_evidence_but_preserves_original_wording(self):
         prose = "The food vessel sense occurs at 古暮切."
         body = (r"\gsctarget{01-01}" "\n" r"\paragraph{\textoversetlarge{01-01}{\huge{古}}}" "\n"
