@@ -86,10 +86,12 @@ class EditorialModelTests(unittest.TestCase):
     def test_persisted_inventory_preserves_layout_and_rejects_duplicate_ids(self):
         self.model["layout"] = [{"literal": "\\item 㼋\u2028"}, {"reading": "reading", "sense": "sense"}]
         self.model["exceptions"] = []
+        self.model["legacy_surface_diagnostics"] = [{"series": "01-01", "line": 10, "raw": "㼋"}]
         with tempfile.TemporaryDirectory() as temp_dir:
             path = Path(temp_dir) / "store"
             write_store(self.model, path, self.registry)
             self.assertEqual(load_inventory(path), self.model)
+            self.assertTrue((path / "legacy_surface_diagnostics.jsonl").is_file())
             with self.assertRaises(FileExistsError):
                 write_store(self.model, path, self.registry)
             readings = path / "readings.jsonl"

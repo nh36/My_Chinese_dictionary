@@ -139,6 +139,10 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertEqual(replay(model), document)
         self.assertIn(r"occurs at \dictfanqie{kuH}{古暮切}", render_semantic(model, registry))
         self.assertEqual(fanqie_review(model)["counts"], {"reviewed_interpretation": 1})
+        candidate["mc_resolution"]["authoritative_source"] = "廣韻, 古暮切 and 公戶切"
+        unverified = migrate(document, manifest, ledger, records, registry)
+        self.assertFalse(unverified["attestations"])
+        self.assertEqual(unverified["prior_reading_verifications"][0]["disposition"], "no_single_explicit_cut_locator")
         candidate["mc_resolution"]["status"] = "unreviewed"
         with self.assertRaisesRegex(ValueError, "needs exact local evidence"):
             migrate(document, manifest, ledger, records, registry, dispositions)

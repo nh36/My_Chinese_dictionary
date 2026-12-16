@@ -12,6 +12,7 @@ from editorial_model import validate_inventory
 ROOT = Path(__file__).resolve().parents[1]
 KEYED = ("series", "occurrences", "readings", "senses", "attestations", "notes")
 ORDERED = ("layout", "exceptions")
+AUDIT_TRAILS = ("legacy_surface_diagnostics", "prior_reading_verifications")
 
 
 def load_inventory(path: Path) -> dict:
@@ -27,7 +28,7 @@ def load_inventory(path: Path) -> dict:
                     raise ValueError(f"Invalid or duplicate ID in {collection}.jsonl:{line}: {ident!r}")
                 records[ident] = record
         model[collection] = records
-    for collection in ORDERED:
+    for collection in (*ORDERED, *(key for key in AUDIT_TRAILS if (path / f"{key}.jsonl").is_file())):
         with (path / f"{collection}.jsonl").open(encoding="utf-8") as rows:
             model[collection] = [json.loads(row) for row in rows]
     return model
@@ -38,10 +39,11 @@ def write_store(model: dict, directory: Path, registry: dict) -> None:
     if any(key not in model for key in (*KEYED, *ORDERED)):
         raise ValueError("A persisted inventory requires all record collections and the document layout")
     directory.mkdir(mode=0o700, exist_ok=False)
-    header = {key: value for key, value in model.items() if key not in (*KEYED, *ORDERED, "summary")}
+    collections = (*KEYED, *ORDERED, *(key for key in AUDIT_TRAILS if key in model))
+    header = {key: value for key, value in model.items() if key not in (*collections, "summary")}
     (directory / "inventory.json").write_text(json.dumps(header, ensure_ascii=False, indent=2, sort_keys=True)
                                              + "\n", encoding="utf-8")
-    for collection in (*KEYED, *ORDERED):
+    for collection in collections:
         rows = sorted(model[collection].items()) if collection in KEYED else model[collection]
         with (directory / f"{collection}.jsonl").open("w", encoding="utf-8", newline="\n") as output:
             for record in rows:

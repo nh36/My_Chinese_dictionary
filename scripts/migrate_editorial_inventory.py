@@ -298,6 +298,7 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
     series = {}
     occurrences, readings, senses, attestations, notes = {}, {}, {}, {}, {}
     exceptions = []
+    prior_verifications = []
     model = {
         "format_version": VERSION, "baseline_ref": TAG, "series": series,
         "occurrences": occurrences, "readings": readings, "senses": senses,
@@ -581,19 +582,31 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             if resolution.get("status") != "independently-verified":
                 continue
             verified_source = resolution.get("authoritative_source") or ""
+            graph = candidate["character"]
+            forms = resolution.get("display_forms") or []
+            locator = f"proposed_additions/{i}/mc_resolution"
+            prior = {"series": sid, "graph": graph, "forms": forms, "locator": locator,
+                     "source_as_recorded": verified_source}
+            prior_verifications.append(prior)
             match = re.fullmatch(r"([^,]+), ([^;，；]+)", verified_source)
-            if not match or not FANQIE.search(match[2]) or re.search(r"variant|citing|異體|古文|俗字", match[2]):
+            if not match or len(FANQIE.findall(match[2])) != 1:
+                prior["disposition"] = "no_single_explicit_cut_locator"
+                continue
+            if re.search(r"variant|citing|異體|古文|俗字", match[2], re.IGNORECASE):
+                prior["disposition"] = "variant_or_citation_needs_review"
                 continue
             work = aliases.get(match[1].casefold())
-            forms = resolution.get("display_forms") or []
-            if not work or len(forms) != 1:
+            if not work:
+                prior["disposition"] = "work_not_uniquely_identified"
                 continue
-            graph = candidate["character"]
+            if len(forms) != 1:
+                prior["disposition"] = "form_not_uniquely_identified"
+                continue
             gloss_matches = reading_index[sid, graph, forms[0]]
             if len(gloss_matches) != 1:
+                prior["disposition"] = "display_not_uniquely_identified"
                 continue
             rid = gloss_matches[0][0]
-            locator = f"proposed_additions/{i}/mc_resolution"
             aid = mint_id("attestation", TAG, sid, locator)
             attestations[aid] = {
                 "reading": rid, "graph": graph, "graph_relation": "exact",
@@ -604,6 +617,8 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
                 "provenance": {"series": sid, "legacy_locator": locator},
             }
             readings[rid].update(status="attested", verification="verified")
+            prior.update(disposition="exact_attestation_imported", reading=rid, attestation=aid)
+    model["prior_reading_verifications"] = prior_verifications
 
     if linked_clauses != reviewed_clauses.keys():
         raise ValueError("Unused commentary clause dispositions")

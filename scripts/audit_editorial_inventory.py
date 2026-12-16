@@ -6,13 +6,14 @@ import argparse
 from collections import Counter, defaultdict
 from collections.abc import Iterable
 import csv
+from hashlib import sha256
 import json
 from pathlib import Path
 
 from editorial_model import validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import split_latex_comment
-from migrate_editorial_inventory import FANQIE, PROSE_MACRO, published_reading
+from migrate_editorial_inventory import FANQIE, PROSE_MACRO, published_reading, replay
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -203,6 +204,10 @@ def audit(model: dict) -> dict:
         "gloss_evidence_review": gloss_evidence_queue(model),
         "explicit_fanqie_review": fanqie_review(model),
         "legacy_surface_diagnostics": model.get("legacy_surface_diagnostics", []),
+        "prior_reading_verifications": {
+            "counts": Counter(row["disposition"] for row in model.get("prior_reading_verifications", ())),
+            "items": model.get("prior_reading_verifications", []),
+        },
     }
 
 
@@ -210,6 +215,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--inventory", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--frozen-tex", type=Path, help="require the compatibility replay to match this frozen TeX")
     parser.add_argument("--shengfu", type=Path, help="optionally screen the imported Shengfu CSV for explicit cuts")
     parser.add_argument("--mand2mc", type=Path, help="with --shengfu, report authorial forms from the imported CSV")
     args = parser.parse_args()
@@ -219,6 +225,17 @@ def main() -> None:
     registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_bytes())
     validate_inventory(model, registry)
     result = audit(model)
+    if args.frozen_tex:
+        baseline = args.frozen_tex.read_bytes()
+        compatibility = replay(model).encode("utf-8")
+        if compatibility != baseline:
+            parser.error("compatibility replay differs from --frozen-tex")
+        result["frozen_tex_equivalence"] = {
+            "status": "exact_compatibility_replay", "baseline_ref": model.get("baseline_ref"),
+            "sha256": sha256(baseline).hexdigest(),
+            "reviewed_public_changes": dict(Counter(c["kind"] for note in model["notes"].values()
+                                                     for c in note.get("clauses", ()))),
+        }
     if args.shengfu:
         cuts = {item["transmitted"] for item in result["explicit_fanqie_review"]["items"]}
         with args.shengfu.open(encoding="utf-8-sig", newline="") as shengfu, \

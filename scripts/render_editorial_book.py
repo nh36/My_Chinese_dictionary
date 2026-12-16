@@ -6,6 +6,9 @@ import argparse
 import json
 from pathlib import Path
 import re
+import shutil
+import subprocess
+from tempfile import TemporaryDirectory
 
 from editorial_model import title_aliases, validate_inventory
 from editorial_store import load_inventory
@@ -142,17 +145,33 @@ def render_semantic(model: dict, registry: dict) -> str:
     return head + MACROS + sep + body
 
 
+def compile_review_pdf(document: str, output: Path, repository: Path = ROOT) -> None:
+    with TemporaryDirectory(prefix="editorial-review-") as directory:
+        work = Path(directory)
+        (work / "book.tex").write_text(document, encoding="utf-8")
+        for resource in ("asia.bib", "hard-character-images"):
+            (work / resource).symlink_to(repository / resource)
+        subprocess.run(["latexmk", "-xelatex", "-interaction=nonstopmode", "-halt-on-error",
+                        "-no-shell-escape", "book.tex"], cwd=work, check=True)
+        shutil.copyfile(work / "book.pdf", output)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--inventory", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--pdf-output", type=Path, help="compile in an isolated directory and copy the review PDF here")
     parser.add_argument("--compatibility", action="store_true", help="replay the original typography")
     args = parser.parse_args()
+    if args.pdf_output and args.pdf_output.resolve() == args.output.resolve():
+        parser.error("--pdf-output and --output must be different files")
     model = load_inventory(args.inventory)
     registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_bytes())
     validate_inventory(model, registry)
     document = replay(model) if args.compatibility else render_semantic(model, registry)
     args.output.write_text(document, encoding="utf-8")
+    if args.pdf_output:
+        compile_review_pdf(document, args.pdf_output)
 
 
 if __name__ == "__main__":

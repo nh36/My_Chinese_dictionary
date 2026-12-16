@@ -85,18 +85,23 @@ without certifying that it is an exact attestation; a grouped or ambiguous
 source remains in the queue. Eleven prior decisions with explicit
 independently verified exact readings and single transmitted cuts are also
 attached. These are not new rhyme-book verifications.
+The audit tracks all 355 prior independent determinations. The other 344
+lack a single explicit transmitted cut locator in the saved determination;
+they remain traceable for review and are not promoted to exact attestations.
 
 ## Semantic review edition
 
 ```sh
 python3 scripts/render_editorial_book.py \
   --inventory "$scratch/editorial-inventory.json" \
-  --output "$scratch/editorial-review.tex"
+  --output "$scratch/editorial-review.tex" \
+  --pdf-output "$scratch/editorial-review.pdf"
 ```
 
-Run XeLaTeX via `latexmk -xelatex` with access to the repository's bibliography
-and glyph images. Add `--compatibility` to generate the frozen typography
-instead. The semantic edition uses 10 pt upright glosses, italic readings,
+`--pdf-output` is optional. It runs `latexmk -xelatex` in a fresh temporary
+directory with the checked-in bibliography and glyph images, without the
+canonical build artifacts. Add `--compatibility` to generate the frozen
+typography instead. The semantic edition uses 10 pt upright glosses, italic readings,
 qualified source subscripts and explicit alphabetic footnote marks scoped to
 each numbered series, including repeat blocks. Three notes attached to
 comparative examples in 13-26 retain their printed locations and are queued
@@ -132,7 +137,7 @@ span in the archived passage, alongside its approved public explanation.
 The renderer substitutes only those reviewed spans; neighbouring claims
 remain untouched, and compatibility replay still reads the original passage.
 Clause IDs are anchored to the frozen note, not to the replacement wording.
-The first six wording decisions concern 鼓 (01-02), 壺 (01-05) and 戶 (01-06);
+The first 16 wording decisions concern the opening chapter through 01-16;
 they are not a claim that the rest of the commentary has been reviewed.
 
 The audit also inventories 506 candidate cut strings explicitly ending in
@@ -178,6 +183,7 @@ replace the normal canonical build.
 ```sh
 python3 scripts/audit_editorial_inventory.py \
   --inventory "$scratch/editorial-inventory.json" \
+  --frozen-tex /path/to/baseline/build/book.tex \
   --output "$scratch/editorial-coverage.json"
 python3 scripts/compare_lexicographical_inventory.py \
   --inventory "$scratch/editorial-inventory.json" \
@@ -189,6 +195,9 @@ The coverage report counts occurrence records, distinct token sequences and
 reading pairs separately, and groups evidence records by verification and
 source work. A commentary record is not a count of reviewed scholarly
 claims. Chapter distinct counts are not additive across chapters.
+The optional `--frozen-tex` comparison fails if the compatibility replay
+differs by even one byte. Its recorded equivalence concerns the replay,
+not the semantic edition's typesetting and reviewed apparatus changes.
 The gloss-evidence review queue retains both locators when a generated
 proposal and its canonical gloss carry the same identified approval.
 After attaching the two previously ambiguous 雨 references to their inherited
@@ -206,3 +215,18 @@ cuts verified only in other witnesses or editions do not confirm it.
 Compound graphic expressions and readings or graphs absent from the model
 remain candidates for adjudication, not automatic additions. The regression
 fixture illustrates these dispositions; it is not a source census.
+
+## Proposed first source campaign
+
+After publication closeout, pilot an independent *Guǎngyùn* inventory on
+the complete 孤, 胡 and 顧 small rhymes in one identified edition, such as
+the 澤存堂 edition. Pin the consulted transcription or images, record one
+row per headed graph and reading, and preserve the original cut and locator.
+Keep citations of variants distinct from separately headed graph evidence.
+Compare this inventory to the canonical store before making any additions.
+Review the candidate graphs, readings, conflicting cuts and repeated
+occurrences; record unresolved adjudications rather than forcing matches.
+Only extend the process to the rest of the edition once the sample accounts
+for every source row and reproduces the review decisions without manual
+page-by-page comparison of the dictionary. A second edition is comparative
+evidence, not a silent replacement for the first.
