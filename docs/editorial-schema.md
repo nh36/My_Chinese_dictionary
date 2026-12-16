@@ -155,6 +155,9 @@ active destinations. Pages 148 and 375 show the paired cuts and the
 unpaired textual comparisons. The proposed 他紅切 restoration split across
 a line on p. 148, prompting nonbreaking typesetting for reviewed cuts that
 do not have a safe interpretation to print beside them.
+A later proof confirms that 他紅切 stays on one line. The packaged proof
+through commit `f00fb5c3c` also has 405 pages, all 1,300 destinations and no
+missing-character diagnostics, and passes the ordered surface gate.
 
 Reviewed commentary clauses retain the original instruction and its exact
 span in the archived passage, alongside its approved public explanation.
@@ -174,7 +177,7 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 349, including the completed explicit-cut reviews below,
+Another 369, including the completed explicit-cut reviews below,
 are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
@@ -188,9 +191,9 @@ cuts and no explicit cut was recorded for the gloss, the importer retains
 the whole locator without choosing its first cut. A reviewed binding may
 select a cut that actually occurs in such a locator, with an explicit
 reason tied to that attachment; it does not change witness verification.
-Of the 63 strings still awaiting review, 53 have
-one matching inherited transcription in the same series,
-one has more than one, and nine have none. This is a review order, not an
+Of the 39 strings still awaiting review, 32 have
+one matching inherited transcription in the same series and seven
+have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
 graph and work. Cuts written without 切 or 反 are outside this screening count.
 The separate suffixless screen lists 1,167 two-graph mentions: 75 have an
@@ -280,6 +283,10 @@ uses with the same authorial reading; the leafy 肺肺 notes remain distinct.
 All five cuts in 10-10 and 25-03 are paired, as are three of five in 32-28.
 The 樞 pivot remains distinct from the elm word, and the two 古患切
 mentions identify 貫 and 串 in their respective works.
+Of the four cuts in each of 17-15, 24-48, 24-57, 25-35, 26-10 and 28-09,
+three are paired in each except 24-48 and 25-35, where all four are paired.
+The two received 渠追切 groups in 26-10 retain distinct authorial readings
+instead of receiving a single interpretation.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source
