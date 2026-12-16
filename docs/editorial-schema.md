@@ -61,6 +61,9 @@ explicitly paired fanqie from legacy presentation fragments. Its compatibility
 replay must reproduce the entire original TeX byte for byte. This preserves
 content the adapter has not yet classified, but is not evidence that every
 bit of legacy prose has a semantic representation.
+The layout validator requires exactly one display link for every printed
+graph, transliteration, lexical reading, gloss and graphic comparison. A
+comment-anchored graph can own readings without acquiring a printed head.
 
 The [migration summary](../data/editorial/consolidation_migration.json)
 counts reading occurrences and existing gloss texts, not verified historical
@@ -80,8 +83,8 @@ surfaces and parent links are structured separately from lexical readings.
 The original reconstruction text and display remain, and the comparative
 surfaces do not count as exact source attestations.
 
-Existing approved gloss references attach only when the series, graph,
-reading and gloss identify one printed occurrence. A surviving inherited
+Existing approved gloss references ordinarily attach when the series,
+graph, reading and gloss identify one printed occurrence. A surviving inherited
 source-block ID further restricts the match, as with the independently
 printed readings of 雨 in 01-26. A source may be attached
 without certifying that it is an exact attestation; a grouped or ambiguous

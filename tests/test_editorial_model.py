@@ -73,18 +73,35 @@ class EditorialModelTests(unittest.TestCase):
         self.assertEqual(title_aliases(self.registry)["guangyun"], "guangyun")
 
     def test_layout_cannot_omit_readings_or_use_dangling_presentation_nodes(self):
-        layout = [{"reading": "reading", "sense": "sense"}]
+        layout = [{"graph": "head"}, {"graph": "child"}, {"reading": "reading", "sense": "sense"}]
         self.model["layout"] = layout
         validate_inventory(self.model, self.registry)
         layout.append({"root": "unknown", "occurrence": "head"})
         with self.assertRaisesRegex(ValueError, "layout transliteration"):
             validate_inventory(self.model, self.registry)
         layout[:] = [{"literal": "Nowhere"}]
-        with self.assertRaisesRegex(ValueError, "does not display all readings"):
+        with self.assertRaisesRegex(ValueError, "does not display all reading"):
+            validate_inventory(self.model, self.registry)
+
+    def test_layout_cannot_lose_or_duplicate_a_gloss_or_print_an_implicit_graph(self):
+        self.model["occurrences"]["child"]["display_status"] = "implicit"
+        layout = [{"graph": "head"}, {"reading": "reading"}]
+        self.model["layout"] = layout
+        with self.assertRaisesRegex(ValueError, "does not display all sense_display"):
+            validate_inventory(self.model, self.registry)
+        layout.append({"sense_display": "sense"})
+        validate_inventory(self.model, self.registry)
+        layout[-2]["sense"] = "sense"
+        with self.assertRaisesRegex(ValueError, "Duplicate layout sense_display"):
+            validate_inventory(self.model, self.registry)
+        layout.pop()
+        layout.append({"graph": "child"})
+        with self.assertRaisesRegex(ValueError, "Unexpected layout graph"):
             validate_inventory(self.model, self.registry)
 
     def test_persisted_inventory_preserves_layout_and_rejects_duplicate_ids(self):
-        self.model["layout"] = [{"literal": "\\item 㼋\u2028"}, {"reading": "reading", "sense": "sense"}]
+        self.model["layout"] = [{"graph": "head"}, {"literal": "\\item \u2028"}, {"graph": "child"},
+                                {"reading": "reading", "sense": "sense"}]
         self.model["exceptions"] = []
         self.model["legacy_surface_diagnostics"] = [{"series": "01-01", "line": 10, "raw": "㼋"}]
         with tempfile.TemporaryDirectory() as temp_dir:

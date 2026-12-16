@@ -194,7 +194,23 @@ def validate_layout(model: dict, registry: dict) -> None:
                "comparison": model.get("comparisons", {}), "sense_display": model["senses"],
                "footnote": model["notes"], "work": registry["works"], "cross_reference": model["series"]}
     kinds = targets.keys() | {"literal", "root", "fanqie"}
-    displayed = set()
+    expected = {
+        "reading": set(model["readings"]),
+        "graph": {oid for oid, item in model["occurrences"].items() if item.get("display_status") != "implicit"},
+        "sense_display": set(model["senses"]),
+        "comparison": set(model.get("comparisons", {})),
+        "root": {(oid, root) for oid, item in model["occurrences"].items()
+                 for root in item.get("transliterations", {})},
+    }
+    displayed = {kind: set() for kind in expected}
+
+    def mark(role, key):
+        if key not in expected[role]:
+            raise ValueError(f"Unexpected layout {role}: {key}")
+        if key in displayed[role]:
+            raise ValueError(f"Duplicate layout {role}: {key}")
+        displayed[role].add(key)
+
     for node in model["layout"]:
         roles = kinds & node.keys()
         if len(roles) != 1:
@@ -203,20 +219,23 @@ def validate_layout(model: dict, registry: dict) -> None:
         key = node[role]
         if role in targets and key not in targets[role]:
             raise ValueError(f"Unknown layout {role}: {key}")
-        if role == "root" and key not in model["occurrences"].get(node.get("occurrence"), {}).get(
-            "transliterations", {}
-        ):
-            raise ValueError(f"Unknown layout transliteration: {key}")
+        if role == "root":
+            owner = node.get("occurrence")
+            if (owner, key) not in expected["root"]:
+                raise ValueError(f"Unknown layout transliteration: {key}")
+            mark(role, (owner, key))
+        elif role in expected:
+            mark(role, key)
         if role == "footnote" and (type(model["notes"][key].get("number")) is not int
                                    or model["notes"][key]["number"] < 1):
             raise ValueError(f"Invalid layout footnote number: {key}")
         if role == "series_note" and model["notes"][key]["scope"] != "series":
             raise ValueError(f"Layout series note targets a character or reading: {key}")
         if role == "reading":
-            if key in displayed:
-                raise ValueError(f"Duplicate layout reading: {key}")
-            displayed.add(key)
-            if "sense" in node and model["senses"].get(node["sense"], {}).get("reading") != key:
-                raise ValueError(f"Layout sense does not belong to reading: {key}")
-    if displayed != model["readings"].keys():
-        raise ValueError("Layout does not display all readings")
+            if "sense" in node:
+                if model["senses"].get(node["sense"], {}).get("reading") != key:
+                    raise ValueError(f"Layout sense does not belong to reading: {key}")
+                mark("sense_display", node["sense"])
+    for role, keys in expected.items():
+        if displayed[role] != keys:
+            raise ValueError(f"Layout does not display all {role} records")
