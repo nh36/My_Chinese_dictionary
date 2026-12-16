@@ -43,9 +43,10 @@ The canonical output contract is:
 
 The [editorial workflow](docs/editorial-schema.md#lossless-corpus-import)
 explains how to reproduce the frozen baseline, build an editable record store,
-compile its semantic review PDF and audit equivalence. Keep complete store
-exports private; they include internal notes. The review commands do not
-replace `build/book.tex` or `build/book.pdf`.
+compile its semantic review PDF, package a release candidate with build
+metadata, and audit equivalence. Keep complete store exports private; they
+include internal notes. The review commands do not replace `build/book.tex`
+or `build/book.pdf`.
 
 ### Review/debug PDFs (secondary diagnostics only)
 

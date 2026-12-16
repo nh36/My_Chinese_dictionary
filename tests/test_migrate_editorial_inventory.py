@@ -281,6 +281,12 @@ class EditorialMigrationTests(unittest.TestCase):
             "status": "approved", "reading": "kuH", "english": "food vessel", "fanqie": "古暮切",
             "source": {"work": "廣韻", "location": "古暮切"},
         }]
+        candidate_model = migrate(document, manifest, ledger, records, registry)
+        candidates = fanqie_review(candidate_model)
+        self.assertEqual(candidates["inherited_screening_counts"], {"one_local_inherited_interpretation": 1})
+        row, = candidates["items"]
+        self.assertEqual(row["disposition"], "needs_interpretation")
+        self.assertFalse(row["local_candidates"])
         clause = dispositions["commentary_clauses"]["01-01"][0]
         clause.update(work="guangyun", graph="古")
         inherited = migrate(document, manifest, ledger, records, registry, dispositions)

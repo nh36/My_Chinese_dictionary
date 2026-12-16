@@ -101,17 +101,23 @@ def missing_gloss_queue(model: dict) -> dict:
 def fanqie_review(model: dict) -> dict:
     """Find explicit cut strings; a local reading candidate is not a witness identification."""
     local = defaultdict(list)
+    inherited = defaultdict(list)
     for aid, attestation in model["attestations"].items():
-        if attestation["verification"] != "verified" or attestation["graph_relation"] != "exact":
-            continue
         cut = attestation.get("transmitted_fanqie")
         if not cut:
             continue
         reading = model["readings"][attestation["reading"]]
-        sid = model["occurrences"][reading["occurrence"]]["series"]
-        local[sid, cut].append({"attestation": aid, "reading": attestation["reading"],
-                                "transcription": reading["transcription"], "work": attestation["work"]})
+        occurrence = model["occurrences"][reading["occurrence"]]
+        sid = occurrence["series"]
+        candidate = {"attestation": aid, "reading": attestation["reading"],
+                     "transcription": reading["transcription"], "work": attestation["work"]}
+        if attestation["verification"] == "verified" and attestation["graph_relation"] == "exact":
+            local[sid, cut].append(candidate)
+        elif attestation["verification"] == "specified_unverified" and attestation.get("locator") \
+                and len(occurrence["graph_tokens"]) == 1:
+            inherited[sid, cut].append({**candidate, "graph": occurrence["graph_tokens"][0]})
     rows = []
+    inherited_counts = Counter()
     for nid, note in model["notes"].items():
         if note["kind"] not in {"published_series_note", "published_series_commentary"}:
             continue
@@ -135,14 +141,23 @@ def fanqie_review(model: dict) -> dict:
                                "conflicting_local_interpretations" if len(forms) > 1 else
                                "local_candidate_needs_context_check" if forms else
                                "needs_interpretation")
+                inherited_candidates = sorted(inherited[sid, cut], key=lambda item: item["attestation"])
+                if not approved and not interpretation:
+                    inherited_forms = {item["transcription"] for item in inherited_candidates}
+                    review = ("no_local_inherited_interpretation" if not inherited_forms else
+                              "one_local_inherited_interpretation" if len(inherited_forms) == 1 else
+                              "multiple_local_inherited_interpretations")
+                    inherited_counts[review] += 1
                 rows.append({"note": nid, "series": sid, "line_in_note": line,
                              "column": match.start() + 1, "transmitted": cut,
                              "explicit_interpretation": interpretation,
                              "reviewed_interpretation": approved["transcription"] if approved else None,
-                             "local_candidates": candidates, "disposition": disposition})
+                             "local_candidates": candidates, "inherited_candidates": inherited_candidates,
+                             "disposition": disposition})
             start += len(text)
     rows.sort(key=lambda row: (row["series"], row["note"], row["line_in_note"], row["column"]))
-    return {"counts": Counter(row["disposition"] for row in rows), "items": rows}
+    return {"counts": Counter(row["disposition"] for row in rows),
+            "inherited_screening_counts": inherited_counts, "items": rows}
 
 
 def screen_fanqie_sources(cuts: set[str], shengfu: Iterable[dict], mand2mc: Iterable[dict]) -> dict:

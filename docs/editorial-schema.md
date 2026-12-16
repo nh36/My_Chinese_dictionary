@@ -163,12 +163,14 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 11 in 古 and 去 (01-08) are paired after checking each mention
+Another 25 in 古, 去 (01-08) and 予 (01-43) are paired after checking each mention
 against the graph, work, written cut and authorial form in the existing
 approved editorial records. They are counted as reviewed interpretations
-of inherited evidence, not as new witness verifications. The 488 remaining
-strings require contextual review; cuts written without 切 or 反 are outside
-this screening count.
+of inherited evidence, not as new witness verifications. Of the 474 remaining
+strings, 323 have one matching inherited transcription in the same series,
+four have more than one, and 147 have none. This is a review order, not an
+automatic reading assignment: a contextual match still requires the right
+graph and work. Cuts written without 切 or 反 are outside this screening count.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source
