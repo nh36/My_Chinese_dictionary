@@ -9,6 +9,8 @@ from pathlib import Path
 
 from editorial_model import validate_inventory
 from editorial_store import load_inventory
+from inventory_tex import split_latex_comment
+from migrate_editorial_inventory import FANQIE, PROSE_MACRO, published_reading
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -60,6 +62,50 @@ def gloss_evidence_queue(model: dict) -> dict:
                           "graphic_expression_occurrences": sorted(expressions[sid, graph])})
     return {"review_items": len(queue), "reason_counts": Counter(row["reason"] for row in queue),
             "items": queue}
+
+
+def fanqie_review(model: dict) -> dict:
+    """Find explicit cut strings; a local reading candidate is not a witness identification."""
+    local = defaultdict(list)
+    for aid, attestation in model["attestations"].items():
+        if attestation["verification"] != "verified" or attestation["graph_relation"] != "exact":
+            continue
+        cut = attestation.get("transmitted_fanqie")
+        if not cut:
+            continue
+        reading = model["readings"][attestation["reading"]]
+        sid = model["occurrences"][reading["occurrence"]]["series"]
+        local[sid, cut].append({"attestation": aid, "reading": attestation["reading"],
+                                "transcription": reading["transcription"], "work": attestation["work"]})
+    rows = []
+    for nid, note in model["notes"].items():
+        if note["kind"] not in {"published_series_note", "published_series_commentary"}:
+            continue
+        sid = note["target"]
+        reviewed = {c["end"] - len(c["fanqie"]): c for c in note.get("clauses", ())
+                    if c["kind"] == "reviewed_fanqie"}
+        start = 0
+        for line, text in enumerate(note["text"].splitlines(keepends=True), 1):
+            code = split_latex_comment(text)[0]
+            explicit = {match.start(): published_reading(match["interpretation"])
+                        for match in PROSE_MACRO.finditer(code) if match["cut"]}
+            for match in FANQIE.finditer(code):
+                cut = match[1]
+                interpretation = explicit.get(match.start())
+                approved = reviewed.get(start + match.start())
+                candidates = sorted(local[sid, cut], key=lambda item: item["attestation"])
+                forms = {item["transcription"] for item in candidates}
+                disposition = ("reviewed_interpretation" if approved else "already_paired" if interpretation else
+                               "conflicting_local_interpretations" if len(forms) > 1 else
+                               "local_candidate_needs_context_check" if forms else
+                               "needs_interpretation")
+                rows.append({"note": nid, "series": sid, "line_in_note": line,
+                             "column": match.start() + 1, "transmitted": cut,
+                             "explicit_interpretation": interpretation,
+                             "reviewed_interpretation": approved["transcription"] if approved else None,
+                             "local_candidates": candidates, "disposition": disposition})
+            start += len(text)
+    return {"counts": Counter(row["disposition"] for row in rows), "items": rows}
 
 
 def audit(model: dict) -> dict:
@@ -123,6 +169,7 @@ def audit(model: dict) -> dict:
         "attestation_records_by_work": sources,
         "exception_counts": Counter(record["kind"] for record in model["exceptions"]),
         "gloss_evidence_review": gloss_evidence_queue(model),
+        "explicit_fanqie_review": fanqie_review(model),
     }
 
 

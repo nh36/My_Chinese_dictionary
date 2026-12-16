@@ -124,8 +124,18 @@ span in the archived passage, alongside its approved public explanation.
 The renderer substitutes only those reviewed spans; neighbouring claims
 remain untouched, and compatibility replay still reads the original passage.
 Clause IDs are anchored to the frozen note, not to the replacement wording.
-The first six decisions concern 鼓 (01-02), 壺 (01-05) and 戶 (01-06);
+The first six wording decisions concern 鼓 (01-02), 壺 (01-05) and 戶 (01-06);
 they are not a claim that the rest of the commentary has been reviewed.
+
+The audit also inventories 506 candidate cut strings explicitly ending in
+切 or 反 in the original series apparatus. One was already paired with an
+authorial transcription. Five in 古 (01-01) and one in 爻 (16-07) now
+reference previously verified exact cut evidence for the authorial
+interpretation. The renderer prints the reading first and preserves the
+transmitted spelling in parentheses. This corroborates the sound value,
+not the membership or edition of every graph mentioned by the commentary.
+The 499 remaining strings require contextual review; cuts written without
+切 or 反 are outside this screening count.
 
 ## Persisted editorial working copy
 

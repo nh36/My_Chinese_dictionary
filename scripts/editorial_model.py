@@ -155,8 +155,22 @@ def validate_inventory(model: dict, registry: dict) -> None:
         for clause in item.get("clauses", ()):
             start, end = clause["start"], clause["end"]
             if (clause["id"] in identities or not previous_end <= start < end <= len(item["text"])
-                    or item["text"][start:end] != clause["original"] or not clause["public"].strip()):
+                    or item["text"][start:end] != clause["original"]):
                 raise ValueError(f"Stale or overlapping commentary clause: {nid}")
+            if clause["kind"] == "reviewed_fanqie":
+                if not clause["support"] or not clause["original"].endswith(clause["fanqie"]):
+                    raise ValueError(f"Reviewed fanqie needs exact local evidence: {nid}")
+                for aid in clause["support"]:
+                    evidence = attestations.get(aid, {})
+                    reading = readings.get(evidence.get("reading"), {})
+                    occurrence = occurrences.get(reading.get("occurrence"), {})
+                    if (evidence.get("verification") != "verified" or evidence.get("graph_relation") != "exact"
+                            or evidence.get("transmitted_fanqie") != clause["fanqie"]
+                            or reading.get("transcription") != clause["transcription"]
+                            or occurrence.get("series") != target):
+                        raise ValueError(f"Invalid support for reviewed fanqie: {nid}")
+            elif clause["kind"] != "editorial_instruction_with_public_explanation" or not clause["public"].strip():
+                raise ValueError(f"Unclassified reviewed commentary clause: {nid}")
             identities.add(clause["id"])
             previous_end = end
     if "layout" in model:

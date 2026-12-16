@@ -22,9 +22,10 @@ XREF = re.compile(r"\\gsclink\{(\d\d-\d\d)\}")
 SEMANTIC = re.compile(r"\\textsuperscript\{([^{}]*)\}")
 READING_PREFIX = re.compile(r"\\textit\s*\{")
 GRAPH_TAIL = re.compile(r"\s+(?:\{*\\large\b|\\textit\b)|\s+=\s+|\s*\\footnote\b")
-FANQIE = re.compile(r"([\u3400-\u9fff]{2}[切反])")
+FANQIE_SURFACE = r"[\u3400-\u9fff\uf900-\ufaff\U00020000-\U000323af]{2}[切反]"
+FANQIE = re.compile(rf"({FANQIE_SURFACE})")
 PROSE_MACRO = re.compile(
-    r"(?P<cut>[\u3400-\u9fff]{2}[切反])\s*\(\\textit\{(?P<interpretation>[^{}\n]+)\}\)"
+    rf"(?P<cut>{FANQIE_SURFACE})\s*\(\\textit\{{(?P<interpretation>[^{{}}\n]+)\}}\)"
     r"|\\textit\{(?P<title>[^{}\n]+)\}"
     r"|\\gsclink\{(?P<target>\d\d-\d\d)\}"
 )
@@ -196,11 +197,17 @@ def commentary_clauses(note_id: str, passage: str, decisions: list[dict]) -> lis
         if not original or passage.count(original) != 1:
             raise ValueError(f"Stale editorial commentary clause: {note_id}")
         start = passage.index(original)
-        clauses.append({
+        clause = {
             "id": mint_id("clause", note_id, str(start)),
             "start": start, "end": start + len(original), "original": original,
-            "kind": "editorial_instruction_with_public_explanation", "public": decision["public"],
-        })
+        }
+        if cut := decision.get("fanqie"):
+            if not FANQIE.fullmatch(cut) or not original.endswith(cut) or not published_reading(decision["transcription"]):
+                raise ValueError(f"Invalid reviewed fanqie clause: {note_id}")
+            clause.update(kind="reviewed_fanqie", fanqie=cut, transcription=decision["transcription"])
+        else:
+            clause.update(kind="editorial_instruction_with_public_explanation", public=decision["public"])
+        clauses.append(clause)
     return sorted(clauses, key=lambda clause: clause["start"])
 
 
@@ -603,6 +610,16 @@ def migrate(text: str, manifest: dict, ledger: dict, effective: list, registry: 
             by_reading[attestation["reading"]].append({**attestation, "id": key})
     for rid, evidence in by_reading.items():
         readings[rid]["earliest_attestation"] = earliest_verified(evidence)
+    exact_cuts = defaultdict(list)
+    for aid, attestation in attestations.items():
+        if (attestation["verification"], attestation["graph_relation"]) == ("verified", "exact"):
+            reading = readings[attestation["reading"]]
+            sid = occurrences[reading["occurrence"]]["series"]
+            exact_cuts[sid, attestation.get("transmitted_fanqie"), reading["transcription"]].append(aid)
+    for note in notes.values():
+        for clause in note.get("clauses", ()):
+            if clause["kind"] == "reviewed_fanqie":
+                clause["support"] = sorted(exact_cuts[note["target"], clause["fanqie"], clause["transcription"]])
 
     validate_inventory(model, registry)
     if replay(model) != text:

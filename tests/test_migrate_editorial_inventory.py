@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from audit_editorial_inventory import audit, gloss_evidence_queue
+from audit_editorial_inventory import audit, fanqie_review, gloss_evidence_queue
 from migrate_editorial_inventory import TAG, migrate, replay
 from render_editorial_book import alphabetic_marker, render_semantic
 
@@ -120,6 +120,29 @@ class EditorialMigrationTests(unittest.TestCase):
         second_block = model["series"]["01-26"]["blocks"][1]["id"]
         self.assertEqual(model["occurrences"][reading["occurrence"]]["block"], second_block)
 
+    def test_reviewed_fanqie_needs_exact_evidence_but_preserves_original_wording(self):
+        prose = "The food vessel sense occurs at 古暮切."
+        body = (r"\gsctarget{01-01}" "\n" r"\paragraph{\textoversetlarge{01-01}{\huge{古}}}" "\n"
+                r"\textit{kuH} ‘food vessel’;" "\n" r"\par " + prose + "\n")
+        document = "\\begin{document}\n\\markright{Schuessler Series}\n" + body + "\\end{document}\n"
+        manifest = {"entries": [{"gsc_id": "01-01", "kind": "integrated_entry", "rendered_latex": body}]}
+        ledger = {"01-01": {"active_document_plan": "yes", "series_reconciliation": "complete", "notes": ""}}
+        candidate = {"character": "古", "mc_resolution": {"status": "independently-verified",
+                     "authoritative_source": "廣韻, 古暮切", "display_forms": ["kuH"]}}
+        records = [{"id": "01-01", "curated_entry": {"published_series_commentary": {"text": prose},
+                                                  "proposed_additions": [candidate]}}]
+        dispositions = {"baseline_ref": TAG, "commentary_clauses": {"01-01": [{
+            "original": "occurs at 古暮切", "fanqie": "古暮切", "transcription": "kuH",
+        }]}}
+        registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_text())
+        model = migrate(document, manifest, ledger, records, registry, dispositions)
+        self.assertEqual(replay(model), document)
+        self.assertIn(r"occurs at \dictfanqie{kuH}{古暮切}", render_semantic(model, registry))
+        self.assertEqual(fanqie_review(model)["counts"], {"reviewed_interpretation": 1})
+        candidate["mc_resolution"]["status"] = "unreviewed"
+        with self.assertRaisesRegex(ValueError, "needs exact local evidence"):
+            migrate(document, manifest, ledger, records, registry, dispositions)
+
     def test_semantic_review_uses_structured_graph_reading_and_apparatus(self):
         body = r"""\gsctarget{01-01}
 \paragraph{\textoversetlarge{01-01}{\huge{古}}}
@@ -150,6 +173,9 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertIn(r"\dicttranslit{ka}", rendered)
         self.assertIn(r"\dictreading{kuX}\space\dictgloss{of old};", rendered)
         self.assertIn(r"\dictwork{Guǎngyùn}: \dictfanqie{kuH}{古暮切}; see \dictxref{01-01}", rendered)
+        paired, = fanqie_review(model)["items"]
+        self.assertEqual(paired["explicit_interpretation"], "kuH")
+        self.assertEqual(paired["disposition"], "already_paired")
         self.assertNotIn(r"\dictreading{kuH}\dictattestation", rendered)
         self.assertEqual(alphabetic_marker(27), "aa")
         node, = [node for node in model["layout"] if "series_note" in node]
@@ -161,6 +187,9 @@ class EditorialMigrationTests(unittest.TestCase):
         )
         self.assertIn(r"\dictwork{Guǎngyùn} \parencite[Guangyun]{Guangyun} quotes ‘Jiyun’.",
                       render_semantic(model, registry))
+        model["notes"][node["series_note"]]["text"] = r"Compare 𡕢感反 (\textit{kamX})."
+        self.assertIn(r"\dictfanqie{kamX}{𡕢感反}", render_semantic(model, registry))
+        self.assertEqual(fanqie_review(model)["items"][0]["transmitted"], "𡕢感反")
         wrapper, = [n for n in model["notes"].values() if n["kind"] == "printed_series_footnote"]
         self.assertNotIn("text", wrapper)
         model["notes"][wrapper["body_note"]]["text"] = "Revised phonetic qualification."

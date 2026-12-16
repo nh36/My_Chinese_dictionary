@@ -77,7 +77,13 @@ def semantic_layout(model: dict, registry: dict):
             if note["disposition"] != "internal":
                 text, fragments, cursor = note["text"], [], 0
                 for clause in note.get("clauses", ()):
-                    fragments.extend((text[cursor:clause["start"]], clause["public"]))
+                    fragments.append(text[cursor:clause["start"]])
+                    if clause["kind"] == "reviewed_fanqie":
+                        cut = clause["fanqie"]
+                        fragments.append(clause["original"].removesuffix(cut))
+                        fragments.append(render_fanqie(clause["transcription"], cut))
+                    else:
+                        fragments.append(clause["public"])
                     cursor = clause["end"]
                 fragments.append(text[cursor:])
                 yield from prose_nodes("".join(fragments), aliases, model["series"], matcher=matcher)
