@@ -503,5 +503,79 @@ is headed twice with different glosses; and the 胍 note mentions a
 second form without making it a head. The 古胡 group also has independent
 heads 𡗷, 𣲖, 𨬟, 箍 and 䐻. Resolve their appropriate series and
 reading-specific senses rather than treating shared small-rhyme membership
-as a common phonetic. No pilot readings or attestations are promoted by
-these preliminary results.
+as a common phonetic. The initial join alone does not promote any reading
+or attestation.
+
+### 顧 small-rhyme collation
+
+The fifteen heads on PDF p. 246 right run from 顧 through 凅, immediately
+before the 誤 small rhyme. The three consecutive columns below are in
+reading order, right to left. The printed cut is 古暮切 and the head
+gives 十五. The XML identifiers locate consultation rows, not the
+澤存堂 witness. The collation checks membership; it does not mark every
+definition or alternate pronunciation as verified.
+
+| Consultation IDs | Heads in the scan, in order | Dictionary disposition |
+| --- | --- | --- |
+| `w415b0502`–`0504` | 顧, vulgar form of 顧, 雇 | 顧 and 雇 match existing `kuH` readings in 01-06. The separately headed vulgar form (頋 in the XML) has no lexical record; retain it as a pilot addition candidate pending an exact glyph representation. |
+| `w415b0601`–`0606` | 稒, 故, 酤, 沽, 痼, 固 | All six match existing `kuH` readings in 01-01. 稒 names the county 稒陽; the sale sense of 酤 is shared by 沽 here. 故, 痼 and 固 are present without a printed gloss at this reading, not absent heads. |
+| `w415b0701`–`0706` | 錮, 㽽, 鯝, 䍛, 棝, 凅 | All six match existing `kuH` readings in 01-01. 錮, 㽽 and 棝 are unglossed at this reading. 鯝 and 䍛 retain their existing reading-specific glosses; the fish-trap sense is legible even though the beginning of the 䍛 gloss is not secure. 凅 needs a definition check rather than a new reading. |
+
+The 雇 note gives an alternate pronunciation for the bird sense; this
+does not replace the independently headed hiring word under 古暮.
+The 澤存堂 image reads 久病 for 痼 where the consultation gives 太病,
+and 又音姑 for 酤 where the consultation has 又旨姑. Treat those as
+differences between the image and the consultation, not normalized cuts.
+For 凅 the image and the consultation both have 閉, whereas the inherited
+definition cites 開 and the English accordingly says “open.” Retain the
+inherited gloss pending direct examination of the cited NDL witness;
+the existing exact-cut determination does not verify its definition.
+The remaining six unglossed readings and the vulgar form are explicit
+pilot candidates, not automatic additions. No lexical record or
+attestation was changed by this collation.
+
+### 孤 small-rhyme collation
+
+The 澤存堂 scan (PDF p. 56 right) gives 古胡切 and 二十八 at 孤.
+The five columns below account for the 28 heads before 徒. In the table,
+rare characters use the consultation encoding; this does not assert an
+exact glyph match at the level of individual strokes.
+
+| Consultation IDs | Heads in witness order | Dictionary disposition |
+| --- | --- | --- |
+| `w137b0101`–`0104` | 孤, 苽, 菰, 胍 | The first three have `ku` readings. 胍 is an additional head; the belly description and the graph cited inside it are not two independent heads. |
+| `w137b0201`–`0208` | 𡗷, 姑, 辜, 呱, 𣲖, 酤, 觚, 蛄 | Six `ku` matches. 𡗷 (large appearance) and 𣲖 (water in 雁門) are additional heads, not extra senses of neighbouring characters. |
+| `w137b0301`–`0307` | 箛, 鴣, 橭, 𠷞, 沽, 柧, 𨬟 | Five `ku` matches. The 𠷞 head is not satisfied by mention in dictionary prose. The 𨬟 arrow head is distinct from the citation of 僕姑 within its gloss. |
+| `w137b0401`–`0406` | 䉉, 𧇡, 盬, 嫴, 罛, 軱 | Four `ku` matches. Keep the angular-vessel sense of 䉉 separate from the independently headed 䉉 under 胡. The 𧇡 head is an addition candidate even though 姑 is cited as its spelling in a received text. |
+| `w137b0501`–`0503` | 箍, 䐻, 㼋 | 㼋 matches an existing `ku` reading. 箍 and 䐻 are additional heads for binding with strips and a dried-meat expression respectively. |
+
+This leaves 19 graph/reading matches and nine graph candidates. The XML's
+`w137b0503a` is marked `added_word`, not `word_head`: no separate head
+intervenes between 㼋 and 徒 in the scan. Separate alternate readings
+within a note from the membership of its host head, especially the
+additional cuts in the 酤 note. None of the nine graph candidates alone
+establishes the phonetic series or transliteration needed for an addition.
+
+### 胡 small-rhyme collation
+
+The scan gives the 戸-shaped first speller, 吳切, and 三十 after the
+long 胡 gloss. The headed sequence runs down the left leaf of PDF p. 55;
+the group ends before 孤 on p. 56. This table identifies the heads by
+their consultation encodings where the native character shape is not
+secure; it does not normalize the witness to those encodings.
+
+| Consultation IDs | Heads in witness order | Dictionary disposition |
+| --- | --- | --- |
+| `w137a0303`, `0501`–`0503` | 胡, 𩑶, 𠴱, 壺 | All four have matching `ḫu` readings; 𠴱 is separately headed despite referring back to the preceding definition. |
+| `w137a0601` | 狐 | The fox head is independently present. Retain the authorial `hu`; the group match is not a warrant to add a second reading. |
+| `w137a0701`–`0704` | 瓳, 餬, 瑚, 湖 | Four `ḫu` matches. The graph following the alternate-writing cue inside the 餬 definition is not a fifth head; its exact encoding is left open. |
+| `w137a0801`–`0810` | 鶘, 猢, 醐, 𪏻, 䊀, 𪍒, 糊, 弧, 乎, 𠂞 | Seven `ḫu` matches. 弧 is independently headed for the bow sense but retains authorial `hu`. 𪏻 and the ancient spelling 𠂞 are additional heads. Do not equate the separate glue-related heads solely because the notes connect them; the exact strokes of their printed forms remain uncertain. |
+| `w137a0901`–`0905` | 𪕱, 瓠, 葫, 㾰, 魱 | Five `ḫu` matches. The alternate written form within the 𪕱 note and the alternate pronunciation in the 瓠 note do not add headed entries to this rhyme. |
+| `w137a1001`–`1006` | 箶, 䉉, 𥶜, 𧛞, 㯛, 虖 | Five `ḫu` matches. 䉉 is an additional head in the edge or ridge sense, distinct from its occurrence under 孤. Some wording in the 𥶜 and 𧛞 notes is not secure; membership does not establish a gloss for either. |
+
+Across 胡, 孤 and 顧, the collation accounts for all 73 headed positions:
+58 graph/reading matches, two authorial transcription differences, and
+13 graph candidates. This is a witness membership result. The spelling
+and definition exceptions above, the editorial treatment of credible
+gloss and graph additions, and any new structured witness attachments
+remain separate from the membership count.
