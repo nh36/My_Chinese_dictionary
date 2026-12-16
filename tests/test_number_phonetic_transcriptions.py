@@ -11,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import build_book  # noqa: E402
 import number_phonetic_transcriptions  # noqa: E402
 
 
@@ -245,55 +246,41 @@ class NumberPhoneticTranscriptionsTests(unittest.TestCase):
         )
 
     def test_source_document_plan_matches_active_render_modes(self) -> None:
-        manifest = json.loads((ROOT / "data/entries/integrated_series_manifest.json").read_text())
-        later = set(manifest.pop("post_snapshot_records", ()))
-        for field in ("records", "curated_records"):
-            manifest[field] = [entry_id for entry_id in manifest[field] if entry_id not in later]
-        # A series may have gained its first curation since the historical snapshot.
-        legacy_curation = ROOT / "data/entries/curation"
-        manifest["curated_records"] = [
-            entry_id for entry_id in manifest["curated_records"]
-            if (legacy_curation / f"{entry_id}.json").exists()
-        ]
-        with tempfile.TemporaryDirectory() as tmp:
-            path = Path(tmp) / "snapshot-plan.json"
-            path.write_text(json.dumps(manifest), encoding="utf-8")
-            plan = number_phonetic_transcriptions.build_source_document_plan(
-                path,
-                ROOT / "data/current_tex_entries.json",
-                ROOT / "key references/My_Chinese_dictionary/main.tex",
-                legacy_curation,
-            )
-        integrated = number_phonetic_transcriptions.load_integrated_records(ROOT / "data/entries/integrated_series")
+        manifest = ROOT / "data/entries/integrated_series_manifest.json"
+        curation = ROOT / "data/entries/canonical_curation"
+        pilot = ROOT / build_book.build_integrated_series.DEFAULT_PILOT_SOURCE
+        plan = number_phonetic_transcriptions.build_source_document_plan(
+            manifest, ROOT / "data/current_tex_entries.json", pilot, curation,
+        )
+        integrated = build_book.build_authoritative_records(ROOT / "main.tex", manifest, curation, pilot)
         self.assertEqual([(r["id"], r["render_mode"]) for r in plan],
                          [(r["id"], r["render_mode"]) for r in integrated])
         self.assertEqual(sum(len(r["additional_hand_entries"]) for r in plan), 6)
-        entries = number_phonetic_transcriptions.load_entries(ROOT / "data/entries/curation")
+        entries = number_phonetic_transcriptions.load_entries(curation)
         self.assertEqual(
             number_phonetic_transcriptions.apply_numbering(copy.deepcopy(entries), plan),
             number_phonetic_transcriptions.apply_numbering(copy.deepcopy(entries), integrated),
         )
 
     def test_current_generated_root_labels_are_unique(self) -> None:
-        entries = copy.deepcopy(number_phonetic_transcriptions.load_entries(ROOT / "data/entries/curation"))
-        integrated_records = number_phonetic_transcriptions.load_integrated_records(
-            ROOT / "data/entries/integrated_series"
+        curation = ROOT / "data/entries/canonical_curation"
+        records = build_book.build_authoritative_records(
+            ROOT / "main.tex", ROOT / "data/entries/integrated_series_manifest.json", curation,
+            ROOT / build_book.build_integrated_series.DEFAULT_PILOT_SOURCE,
         )
-        summary = number_phonetic_transcriptions.apply_numbering(
-            entries,
-            integrated_records=integrated_records,
-        )
+        build_book.apply_effective_editorial_state(records, curation)
+        entries = [item["curated_entry"] for item in records if item.get("curated_entry")]
         seen: set[str] = set()
         duplicates: set[str] = set()
-        for occurrence in number_phonetic_transcriptions.iter_document_root_occurrences(entries):
+        for occurrence in number_phonetic_transcriptions.iter_integrated_document_root_occurrences(entries, records):
             if not occurrence["mutable"]:
                 continue
-            root = occurrence["root_data"].get("display_root") or occurrence["root_data"].get("root")
+            root = occurrence["current_root"]
             if root in seen:
                 duplicates.add(root)
             seen.add(root)
         self.assertFalse(duplicates)
-        self.assertEqual(summary["order_source"], "integrated_render_order")
+        self.assertTrue(seen)
 
     def test_current_integrated_order_has_no_numbering_mismatches(self) -> None:
         entries = copy.deepcopy(number_phonetic_transcriptions.load_entries(ROOT / "data/entries/curation"))

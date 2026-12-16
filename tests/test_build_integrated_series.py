@@ -22,21 +22,25 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
             output = Path(tmp) / 'book.tex'
             subprocess.run([sys.executable, str(ROOT / 'scripts/build_book.py'),
                             '--output-tex', str(output), '--report-out', str(Path(tmp) / 'report.md'),
+                            '--introduction-output', str(Path(tmp) / 'introduction.tex'),
                             '--no-compile'], cwd=ROOT, check=True, capture_output=True, text=True)
             book = output.read_text(encoding='utf-8')
             self.assertRegex(book, r'教[^\n]*\n[^\n]*\n\\textit\{kaewH\} ‘teach; instruct’;[^\n]*\n\\textit\{kaew\} ‘imitate’;' )
             self.assertIn('涸\n{\\large{\\textsuperscript{aq·}k\\textoverset{a}{a}}},\n\\textit{ḫak};', book)
-            for text in (r'\textit{ḫaeṅ} ‘walk; go’;', r'\textit{ḫaṅ} ‘row; rank’;',
+            for text in (r'\textit{ḫaeṅ} ‘walk, go or depart; also a surname’;', r'\textit{ḫaṅ} ‘a rank or row’;',
                          r'\textit{ḍiəwṅX} ‘thick; weighty’;', r'\textit{ḍiəwṅH} ‘do again’;',
-                         r'\textit{hiwaṅ} ‘king; ruler’;', r'\textit{hiwaṅH} ‘rule as king; flourish’;',
-                         r'\textit{ḍiaṅ} ‘long; lasting’;', r'\textit{ḍiaṅH} ‘abundant’;',
-                         r'\textit{ṭiaṅX} ‘great’;', r'\textit{ṣiX} ‘employ; command’;',
-                         r'\textit{ṣiH} ‘envoy’;', r'\textit{miun} ‘hear’;',
-                         r'\textit{miunH} ‘renown’;', r'\textit{lieṅ} ‘send; dispatch’;',
-                         r'\textit{lieṅH} ‘command; law’;', r'\textit{liaṅ} ‘measure’;',
-                         r'\textit{liaṅH} ‘capacity; measure’;', r'\textit{nanH} ‘calamity’;',
-                         r'\textit{nan} ‘difficult’;', r'\textit{kaewH} ‘awake from sleep’;',
-                         r'\textit{kaewk} ‘understand; awaken’;'):
+                         r'\textit{hiwaṅ} ‘a king or ruler; also great and a surname’;',
+                         r'\textit{hiwaṅH} ‘rule as king; also flourish’;',
+                         r'\textit{ḍiaṅ} ‘long in time or distance; also constant’;',
+                         r'\textit{ḍiaṅH} ‘many or much’;',
+                         r'\textit{ṭiaṅX} ‘great or senior; also in a compound surname’;',
+                         r'\textit{ṣiX} ‘employ; command’;',
+                         r'\textit{ṣiH} ‘envoy, in the classical comparison; the received head refers to the rising cut’;',
+                         r'\textit{miun} ‘hear’;', r'\textit{miunH} ‘renown’;',
+                         r'\textit{lieṅ} ‘send or cause’;', r'\textit{lieṅH} ‘good; also command, decree or law’;',
+                         r'\textit{liaṅ} ‘measure or gauge’;', r'\textit{liaṅH} ‘capacity measured by 斗 and 斛’;',
+                         r'\textit{nanH} ‘calamity’;', r'\textit{nan} ‘difficult’;',
+                         r'\textit{kaewH} ‘in 睡覺, sleep’;', r'\textit{kaewk} ‘perceive, understand or awaken’;'):
                 self.assertIn(text, book)
 
     def test_duplicate_source_blocks_keep_distinct_identity(self) -> None:
@@ -323,10 +327,16 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
                     self.assertEqual(record['curated_entry']['resolved_series_root']['root'], change['after'])
                     self.assertEqual(record['curated_entry']['unrelated_test_field'], 'preserved')
 
+    def unprocessed_graph_identity_record(self):
+        records = build_book.build_authoritative_records(
+            ROOT / 'main.tex', ROOT / 'data/entries/integrated_series_manifest.json',
+            ROOT / 'data/entries/canonical_curation', ROOT / build_integrated_series.DEFAULT_PILOT_SOURCE,
+        )
+        return next(r for r in records if r['id'] == '14-14')
+
     def test_graph_identity_decision_preserves_source_evidence(self) -> None:
-        records = build_book.load_integrated_records(ROOT / 'data/entries/integrated_series')
-        record = next(r for r in records if r['id'] == '14-14')
-        build_book.apply_approved_curation([record], ROOT / 'data/entries/curation')
+        record = self.unprocessed_graph_identity_record()
+        build_book.apply_approved_curation([record], ROOT / 'data/entries/canonical_curation')
         entry = record['curated_entry']
         head = entry['proposed_additions'][0]
         self.assertEqual(head['character'], '𧶠')
@@ -337,8 +347,7 @@ class BuildIntegratedSeriesTests(unittest.TestCase):
                              for item in entry['proposed_additions']))
 
     def test_graph_identity_rejects_changed_semantic_rendering(self) -> None:
-        record = next(r for r in build_book.load_integrated_records(ROOT / 'data/entries/integrated_series')
-                      if r['id'] == '14-14')
+        record = self.unprocessed_graph_identity_record()
         entry = json.loads((ROOT / 'data/entries/canonical_curation/14-14.json').read_text(encoding='utf-8'))
         entry['canonical_graph_decisions'][0]['source_semantic_render_fragment'] = 'unexpected fragment'
         with tempfile.TemporaryDirectory() as tmp:
