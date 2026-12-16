@@ -163,14 +163,14 @@ reference previously verified exact cut evidence for the authorial
 interpretation. The renderer prints the reading first and preserves the
 transmitted spelling in parentheses. This corroborates the sound value,
 not the membership or edition of every graph mentioned by the commentary.
-Another 85 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
+Another 121 in 古, 去 (01-08), 予 (01-43), 虘/且 (01-57), 重/童 (12-08),
 交 (16-06) and 爻 (16-07) are paired after checking each mention against
 the graph, work, written cut and authorial form in the existing approved
 editorial records. Some records cite a work and transcription by URL
 without giving a witness-level locator; these still support the editorial
 interpretation without changing the source record's `unspecified` status.
 They are counted as reviewed interpretations of inherited evidence, not
-as new witness verifications. Of the 414 remaining strings, 345 have
+as new witness verifications. Of the 378 remaining strings, 309 have
 one matching inherited transcription in the same series,
 four have more than one, and 65 have none. This is a review order, not an
 automatic reading assignment: a contextual match still requires the right
@@ -181,6 +181,20 @@ cut 側魚切 has a matching 䶥 record and is paired.
 The quoted comparisons among the witnesses for 倄 remain unpaired, and
 the *Kangxi zidian* record for 𡥈 at 古孝切 does not serve in place of
 the *Guǎngyùn* record named in 16-07.
+
+All 74 explicit cuts in 12-08 were checked in context; 65 are paired. The
+nine retained without a pairing are the following:
+
+- 丑用切 in the 踵/蹱 witness comparison and 職容切, 丑凶切, and
+  丑用切 in the Song *Guǎngyùn* discussion of 蹱: the inherited records
+  do not establish the required witness and spelling together.
+- 他紅切 in the proposed restoration of 潼: the supported 曈 reading
+  is paired at its own attestations, not used as evidence for the restoration.
+- 覩𪁪切 for 湩 and 都動切 in the Siku *Jíyùn*: no inherited record
+  supplies that exact cut in the cited context; the distinct 都𪁪切 and
+  覩動切 are paired at their own mentions.
+- 朱用切 for 偅/踵 and 徒東切 for the cloth-producing sense of 橦:
+  the available same-cut records concern other graphs.
 
 Supply `--shengfu data/derived/shengfu.csv --mand2mc data/derived/mand2mc.csv`
 to the audit to screen those explicit cuts against the existing source
