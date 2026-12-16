@@ -155,8 +155,13 @@ python3 scripts/render_editorial_book.py \
 
 This mode checks the input TeX digest and exact PDF series destinations
 without loading the editorial inventory. A clean TeX run reporting missing
-glyphs is a build failure. Do not publish an unreviewed preview or change
-the default build yet.
+glyphs is a build failure. On an authorized checkout, pass `--publication`
+to `scripts/audit_editorial_inventory.py` alongside the private inventory
+to compare the complete public TeX and manifest against a fresh projection.
+Unlike the ordered lexical surface check, this also rejects a rehashed
+change to visible commentary or layout. It does not adjudicate whether
+every intended change from the frozen edition is justified. Do not publish
+an unreviewed preview or change the default build yet.
 
 Linkage is not claim classification. The review renderer normalizes
 recognized bare romanised titles inside these structured commentary

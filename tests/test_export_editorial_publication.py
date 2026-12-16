@@ -1,3 +1,4 @@
+from hashlib import sha256
 import json
 import sys
 import tempfile
@@ -9,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from export_editorial_publication import export_publication, load_publication, publication_payload
+from audit_editorial_inventory import verify_publication_projection
 from render_editorial_book import main as render_main
 
 
@@ -55,6 +57,16 @@ class EditorialPublicationTests(unittest.TestCase):
                 "publication_format_version": 1, "publication_tex_sha256": metadata["tex_sha256"],
                 "semantic_surface_counts": {},
             })
+            with patch("export_editorial_publication.validate_inventory"):
+                self.assertEqual(verify_publication_projection(model, {"works": {}}, path),
+                                 (tex.decode(), metadata))
             (path / "book.tex").write_bytes(tex + b"changed")
             with self.assertRaisesRegex(ValueError, "TeX digest"):
                 load_publication(path)
+            changed = tex.replace(b"new wording", b"changed wording")
+            independently_rehashed = Path(tmp) / "changed"
+            changed_metadata = {**metadata, "tex_sha256": sha256(changed).hexdigest()}
+            export_publication(changed, changed_metadata, independently_rehashed, changed_metadata["tex_sha256"])
+            with patch("export_editorial_publication.validate_inventory"):
+                with self.assertRaisesRegex(ValueError, "differs from the declared editorial inventory"):
+                    verify_publication_projection(model, {"works": {}}, independently_rehashed)

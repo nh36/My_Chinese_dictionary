@@ -13,6 +13,7 @@ import re
 
 from editorial_model import has_inherited_cut_source, validate_inventory
 from editorial_store import load_inventory
+from export_editorial_publication import load_publication, publication_payload
 from inventory_tex import split_latex_comment
 from migrate_editorial_inventory import ANNOTATED_FANQIE, BARE_FANQIE, FANQIE, PROSE_MACRO, published_reading, replay
 from render_editorial_book import verify_semantic_surfaces
@@ -355,6 +356,7 @@ def main() -> None:
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--frozen-tex", type=Path, help="require the compatibility replay to match this frozen TeX")
     parser.add_argument("--semantic-tex", type=Path, help="require ordered scholarly surfaces to match this proof TeX")
+    parser.add_argument("--publication", type=Path, help="require the entire public projection to match the inventory")
     parser.add_argument("--summary-only", action="store_true", help="omit detailed locators and evidence candidates")
     parser.add_argument("--shengfu", type=Path, help="optionally screen the imported Shengfu CSV for explicit cuts")
     parser.add_argument("--mand2mc", type=Path, help="with --shengfu, report authorial forms from the imported CSV")
@@ -384,6 +386,17 @@ def main() -> None:
         except ValueError as exc:
             parser.error(str(exc))
         result["semantic_tex_surfaces"] = {"sha256": sha256(proof).hexdigest(), "ordered_counts": surfaces}
+    if args.publication:
+        try:
+            published, metadata = verify_publication_projection(model, registry, args.publication)
+        except ValueError as exc:
+            parser.error(str(exc))
+        result["publication_equivalence"] = {
+            "status": "exact_semantic_projection",
+            "sha256": sha256(published.encode("utf-8")).hexdigest(),
+            "active_series": len(metadata["active_series"]),
+            "ordered_counts": metadata["semantic_surface_counts"],
+        }
     if args.shengfu:
         cuts = {item["transmitted"] for item in result["explicit_fanqie_review"]["items"]}
         with args.shengfu.open(encoding="utf-8-sig", newline="") as shengfu, \
@@ -402,6 +415,14 @@ def main() -> None:
             result["phonological_table_screening"].pop("exact_spelling_candidates")
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
                            encoding="utf-8")
+
+
+def verify_publication_projection(model: dict, registry: dict, directory: Path) -> tuple[str, dict]:
+    published, metadata = load_publication(directory)
+    expected, expected_metadata = publication_payload(model, registry)
+    if published.encode("utf-8") != expected or metadata != expected_metadata:
+        raise ValueError("Public projection differs from the declared editorial inventory")
+    return published, metadata
 
 
 if __name__ == "__main__":
