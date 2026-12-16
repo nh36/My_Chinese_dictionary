@@ -158,7 +158,19 @@ def render_semantic(model: dict, registry: dict) -> str:
     return head + MACROS + sep + body
 
 
-def verify_semantic_surfaces(model: dict, registry: dict, document: str) -> dict[str, int]:
+def remove_comment_text(document: str) -> str:
+    lines = []
+    for physical_line in document.splitlines(keepends=True):
+        line = physical_line.rstrip("\r\n")
+        ending = physical_line[len(line):]
+        code, comment = split_latex_comment(line)
+        # Retain TeX's suppression of the end-of-line token.
+        lines.append(code + ("%" if comment is not None else "") + ending)
+    return "".join(lines)
+
+
+def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
+                             comments_removed: bool = False) -> dict[str, int]:
     """Check ordered lexical and footnote surfaces in emitted TeX against the records."""
     expected = []
     for node in model["layout"]:
@@ -176,6 +188,8 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str) -> dict
                              footnote_text(model["notes"], fid)))
         if sense := node.get("sense") or node.get("sense_display"):
             expected.append(("gloss", model["senses"][sense]["english"]))
+    if comments_removed:
+        expected = [tuple(remove_comment_text(value) for value in surface) for surface in expected]
 
     _, boundary, body = document.partition(r"\begin{document}")
     if not boundary:

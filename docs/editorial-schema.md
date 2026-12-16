@@ -131,6 +131,23 @@ destination. The metadata records input and artifact digests without
 copying the inventory or internal records. PDF timestamps and TeX/font
 versions can change the PDF digest without changing the scholarly edition.
 
+For the future public build input, generate a comment-free preview inside
+a private directory:
+
+```sh
+python3 scripts/export_editorial_publication.py \
+  --inventory "$store" --preview "$scratch/publication-preview.tex"
+```
+
+Review the visible prose, footnotes, and source references as well as the
+lexical surfaces. Removing TeX comments and omitting private record fields
+does not identify unpublished material accidentally placed in visible prose.
+After reviewing the exact preview, export with the same `--inventory`,
+`--publication-dir` pointing to a new directory, and `--approved-sha256`
+set to the reviewed preview hash. The resulting build input contains only
+rendered TeX and an allowlisted manifest, not editable scholarly records.
+Do not publish an unreviewed preview or change the default build yet.
+
 Linkage is not claim classification. The review renderer normalizes
 recognized bare romanised titles inside these structured commentary
 passages only, preserving quotations, LaTeX arguments and URLs. Ambiguous
