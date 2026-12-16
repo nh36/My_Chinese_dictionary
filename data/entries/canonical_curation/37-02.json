@@ -611,7 +611,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "gip",
+          "english": "reach, overtake or connect",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3755, 其立切",
+              "url": "https://ytenx.org/kyonh/sieux/3755/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "彶",
@@ -1824,7 +1838,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "giep"
+          "giep",
+          "giaep"
         ],
         "mand2mc_nwh_forms": [
           "giep"
@@ -1976,7 +1991,7 @@
         "semantic_component": "木"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{arb·}ryp₄}},",
-      "render_latex": "极\t%ji2\n{\\large{\\textsuperscript{arb·}ryp₄}},\n\\textit{giep};\t%0681m",
+      "render_latex": "极\t%ji2\n{\\large{\\textsuperscript{arb·}ryp₄}},\n\\textit{giep};\t%0681m\n\\textit{giaep};",
       "wiktionary_semantic_validation": {
         "semantic_component": "木",
         "phonetic_component": "及",
@@ -2014,7 +2029,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "及"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "giep",
+          "english": "a board for a donkey's load",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3823, 其輒切",
+              "url": "https://ytenx.org/kyonh/sieux/3823/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "giaep",
+          "english": "in 极插",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3868, 巨業切",
+              "url": "https://ytenx.org/kyonh/sieux/3868/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "笈",
@@ -2028,7 +2069,10 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "giep"
+          "giep",
+          "gip",
+          "tsheap",
+          "giaep"
         ],
         "mand2mc_nwh_forms": [
           "giep"
@@ -2206,7 +2250,7 @@
         "semantic_component": "竹"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{bamb˸}ryp₄}},",
-      "render_latex": "笈\t%ji2\n{\\large{\\textsuperscript{bamb˸}ryp₄}},\n\\textit{giep};\t%0681o",
+      "render_latex": "笈\t%ji2\n{\\large{\\textsuperscript{bamb˸}ryp₄}},\n\\textit{giep};\t%0681o\n\\textit{gip};\n\\textit{tsheap};\n\\textit{giaep};",
       "wiktionary_semantic_validation": {
         "semantic_component": "竹",
         "phonetic_component": "及",
@@ -2244,7 +2288,57 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "及"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "gip",
+          "english": "a portable case for books",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3755, 其立切",
+              "url": "https://ytenx.org/kyonh/sieux/3755/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "giep",
+          "english": "a portable case for books",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3823, 其輒切",
+              "url": "https://ytenx.org/kyonh/sieux/3823/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsheap",
+          "english": "a portable case for books",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3848, 楚洽切",
+              "url": "https://ytenx.org/kyonh/sieux/3848/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "giaep",
+          "english": "a book case",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3868, 巨業切",
+              "url": "https://ytenx.org/kyonh/sieux/3868/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -3329,5 +3423,23 @@
     "base_root": "ryp",
     "ordinal": 4,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The four exact 笈 cuts share a gloss; they do not prove that the two 極-like forms of 极 are interchangeable. The book-case term is distinct from the donkey's load board.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "37-02, p. 354"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 681"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3755, 3823, 3848, 3868"
+      }
+    ]
   }
 }

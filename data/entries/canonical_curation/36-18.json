@@ -163,7 +163,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ñiemX"
+          "ñiemX",
+          "ñiem"
         ],
         "mand2mc_nwh_forms": [
           "ñiemX"
@@ -543,7 +544,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{nam}},",
-      "render_latex": "冉\t%ran3\n{\\large{nam}},\n\\textit{ñiemX};\t%0622b",
+      "render_latex": "冉\t%ran3\n{\\large{nam}},\n\\textit{ñiemX};\t%0622b\n\\textit{ñiem};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
       "resolved_node_root": {
@@ -606,7 +607,33 @@
         "base_root": "nam",
         "ordinal": 2,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ñiem",
+          "english": "drooping hair",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1108, 汝鹽切",
+              "url": "https://ytenx.org/kyonh/sieux/1108/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ñiemX",
+          "english": "walk slowly, in 冉冉; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2043, 而琰切",
+              "url": "https://ytenx.org/kyonh/sieux/2043/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "呥",
@@ -1498,7 +1525,21 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "冉"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tham",
+          "english": "an ear without a rim; also a personal name or surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1093, 他酣切",
+              "url": "https://ytenx.org/kyonh/sieux/1093/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "耼",
@@ -2572,5 +2613,23 @@
     "base_root": "nam",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact cuts of 冉 give different definitions. Preserve the separate inherited head 冄 and later graphic spellings without transferring the two exact readings automatically. 聃 heads the ear word under 他酣.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "36-18, p. 351"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 622"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1093, 1108, 2043"
+      }
+    ]
   }
 }

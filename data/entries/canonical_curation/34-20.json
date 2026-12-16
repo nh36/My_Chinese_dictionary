@@ -300,7 +300,21 @@
             "reason": "palatal_initial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "chiwen",
+          "english": "a river or watercourse",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 622, 昌緣切",
+              "url": "https://ytenx.org/kyonh/sieux/622/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "䡅",
@@ -395,7 +409,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "川"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṭhwin",
+          "english": "a carriage for a coffin, as for preceding 輴",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 435, 丑倫切",
+              "url": "https://ytenx.org/kyonh/sieux/435/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "順",
@@ -768,7 +796,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "川"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "źiwin",
+          "english": "round coloured braid",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 440, 食倫切",
+              "url": "https://ytenx.org/kyonh/sieux/440/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "zwin",
+          "english": "round coloured braid",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 448, 詳遵切",
+              "url": "https://ytenx.org/kyonh/sieux/448/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "巡",
@@ -1710,5 +1764,23 @@
     "base_root": "lun",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Both exact 紃 cuts give the braided cord, while the received 䡅 defines a funeral vehicle by reference to 輴 (\\gsclink{34-21}). That written-form comparison does not merge the two numbered tables.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "34-20, p. 337"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 462"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 435, 440, 448, 622"
+      }
+    ]
   }
 }

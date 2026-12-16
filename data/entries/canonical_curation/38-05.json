@@ -55,7 +55,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "heamH"
+          "heamH",
+          "khəmX"
         ],
         "mand2mc_nwh_forms": [
           "heamH"
@@ -578,7 +579,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{kom}},",
-      "render_latex": "臽\t%xian4 / xiàn\n{\\large{kom}},\n\\textit{heamH};\t%0672a",
+      "render_latex": "臽\t%xian4 / xiàn\n{\\large{kom}},\n\\textit{heamH};\t%0672a\n\\textit{khəmX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -699,7 +700,33 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khəmX",
+          "english": "a small pit",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2015, 苦感切",
+              "url": "https://ytenx.org/kyonh/sieux/2015/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "heamH",
+          "english": "a small pit",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3159, 戶韽切",
+              "url": "https://ytenx.org/kyonh/sieux/3159/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "陷",
@@ -899,7 +926,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "heamX"
+          "heamX",
+          "khəmX",
+          "heamH"
         ],
         "mand2mc_nwh_forms": [
           "heamX"
@@ -1005,7 +1034,7 @@
         "semantic_component": "金"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{met·}kom}},",
-      "render_latex": "錎\t%xian4\n{\\large{\\textsuperscript{met·}kom}},\n\\textit{heamX};\t%0672d",
+      "render_latex": "錎\t%xian4\n{\\large{\\textsuperscript{met·}kom}},\n\\textit{heamX};\t%0672d\n\\textit{khəmX};\n\\textit{heamH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1016,7 +1045,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "臽"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khəmX",
+          "english": "linked metal rings",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2015, 苦感切",
+              "url": "https://ytenx.org/kyonh/sieux/2015/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "heamH",
+          "english": "a ring on a carriage",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3159, 戶韽切",
+              "url": "https://ytenx.org/kyonh/sieux/3159/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "埳",
@@ -1391,7 +1446,10 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "həmX"
+          "həmX",
+          "qiaem",
+          "yiemX",
+          "qeamH"
         ],
         "mand2mc_nwh_forms": [
           "həmX"
@@ -1521,7 +1579,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}kom}},",
-      "render_latex": "淊\t%han4\n{\\large{\\textsuperscript{aq·}kom}},\n\\textit{həmX};\t%0672g",
+      "render_latex": "淊\t%han4\n{\\large{\\textsuperscript{aq·}kom}},\n\\textit{həmX};\t%0672g\n\\textit{qiaem};\n\\textit{yiemX};\n\\textit{qeamH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1532,7 +1590,57 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "臽"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qiaem",
+          "english": "in 淊沒, sinking or submergence",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1136, 乙咸切",
+              "url": "https://ytenx.org/kyonh/sieux/1136/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "həmX",
+          "english": "mud and water mixed; also written 涵",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2016, 胡感切",
+              "url": "https://ytenx.org/kyonh/sieux/2016/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "yiemX",
+          "english": "water overflowing, in 㶘淊",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2033, 以冉切",
+              "url": "https://ytenx.org/kyonh/sieux/2033/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qeamH",
+          "english": "sink in water",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3160, 於陷切",
+              "url": "https://ytenx.org/kyonh/sieux/3160/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "窞",
@@ -4258,5 +4366,23 @@
     "base_root": "kom",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 臽 entries agree on a pit, whereas 錎 distinguishes linked rings from a carriage fitting. The four 淊 entries are attested, with distinct definitions and written contexts. Do not transfer every one of them to 涵.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "38-05, p. 361"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 672"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1136, 2015, 2016, 2033, 3159, 3160"
+      }
+    ]
   }
 }

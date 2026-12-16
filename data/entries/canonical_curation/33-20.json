@@ -395,7 +395,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ñinH",
+          "english": "the cutting edge of a blade",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2553, 而振切",
+              "url": "https://ytenx.org/kyonh/sieux/2553/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "仞",
@@ -1396,7 +1410,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "刃"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṇin",
+          "english": "a single strand of cord",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 420, 女鄰切",
+              "url": "https://ytenx.org/kyonh/sieux/420/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "認",
@@ -1410,7 +1438,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ñinH"
+          "ñinH",
+          "ñiṅH"
         ],
         "mand2mc_nwh_forms": [
           "ñinH"
@@ -1576,7 +1605,7 @@
         "semantic_component": "言"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{dic·}nyn₂}},",
-      "render_latex": "認\t%ren4 / rèn\n{\\large{\\textsuperscript{dic·}nyn₂}},\n\\textit{ñinH};\t%0456j",
+      "render_latex": "認\t%ren4 / rèn\n{\\large{\\textsuperscript{dic·}nyn₂}},\n\\textit{ñinH};\t%0456j\n\\textit{ñiṅH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "言",
         "phonetic_component": "忍",
@@ -1614,7 +1643,33 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "忍"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ñinH",
+          "english": "recognize",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2553, 而振切",
+              "url": "https://ytenx.org/kyonh/sieux/2553/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ñiṅH",
+          "english": "recognize an object",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3008, 而證切",
+              "url": "https://ytenx.org/kyonh/sieux/3008/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "䵑",
@@ -2627,5 +2682,23 @@
     "base_root": "nyn",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Both received cuts of 認 mean recognition, the 而證 head specifying an object. The exact 女鄰 紉 is a single cord; neither the inherited comparison under 紉 nor the gluing parallel alone establishes an additional exact Guangyun head for 紉.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "33-20, p. 329"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 456"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 420, 2553, 3008"
+      }
+    ]
   }
 }

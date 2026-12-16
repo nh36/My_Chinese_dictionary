@@ -433,7 +433,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khwin",
+          "english": "a round granary",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 427, 去倫切",
+              "url": "https://ytenx.org/kyonh/sieux/427/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "箘",
@@ -589,7 +603,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "gwinX"
+          "gwinX",
+          "giwənX"
         ],
         "mand2mc_nwh_forms": [
           "gwinX"
@@ -755,7 +770,7 @@
         "semantic_component": "艸"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{herb˸}kun₂}},",
-      "render_latex": "菌\t%jun4 / jùn\n{\\large{\\textsuperscript{herb˸}kun₂}},\n\\textit{gwinX};\t%0485c",
+      "render_latex": "菌\t%jun4 / jùn\n{\\large{\\textsuperscript{herb˸}kun₂}},\n\\textit{gwinX};\t%0485c\n\\textit{giwənX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "艸",
         "phonetic_component": "囷",
@@ -793,7 +808,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "囷"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "gwinX",
+          "english": "a ground fungus; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1479, 渠殞切",
+              "url": "https://ytenx.org/kyonh/sieux/1479/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "giwənX",
+          "english": "a mushroom",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1525, 求晚切",
+              "url": "https://ytenx.org/kyonh/sieux/1525/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "麕",
@@ -2116,5 +2157,23 @@
     "base_root": "kun",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The round granary's exact entry cites further cuts but does not head both as independent entries. The two exact 菌 cuts concern fungi. The inherited 稛 and 攟 spellings belong to a secondary graphic branch and are not separate exact Guangyun heads.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "34-11, p. 334"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 485"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 427, 1479, 1525"
+      }
+    ]
   }
 }

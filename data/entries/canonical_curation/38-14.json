@@ -55,7 +55,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "yim"
+          "yim",
+          "yuw"
         ],
         "mand2mc_nwh_forms": [
           "yim"
@@ -483,7 +484,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{lum}},",
-      "render_latex": "冘\t%yin2\n{\\large{lum}},\n\\textit{yim};\t%0656a",
+      "render_latex": "冘\t%yin2\n{\\large{lum}},\n\\textit{yim};\t%0656a\n\\textit{yuw};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
       "resolved_node_root": {
@@ -601,7 +602,33 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yuw",
+          "english": "hesitate, in 冘豫",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 990, 以周切",
+              "url": "https://ytenx.org/kyonh/sieux/990/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "yim",
+          "english": "a way of walking",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1055, 餘針切",
+              "url": "https://ytenx.org/kyonh/sieux/1055/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "沈",
@@ -922,7 +949,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "冘"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḍim",
+          "english": "sink or submerge; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1050, 直深切",
+              "url": "https://ytenx.org/kyonh/sieux/1050/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "śimX",
+          "english": "a state name, also written 邥; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1986, 式任〈荏〉切",
+              "url": "https://ytenx.org/kyonh/sieux/1986/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḍimH",
+          "english": "cross-reference to the level sinking word",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3088, 直禁切",
+              "url": "https://ytenx.org/kyonh/sieux/3088/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "酖",
@@ -1203,7 +1268,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "cimH",
-          "cimX"
+          "cimX",
+          "ḍim"
         ],
         "mand2mc_nwh_forms": [
           "cimH",
@@ -1401,7 +1467,7 @@
         "semantic_component": "木"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{arb·}lum}},",
-      "render_latex": "枕\t%zhen4 / zhen3 / zhèn / zhěn\n{\\large{\\textsuperscript{arb·}lum}},\n\\textit{cimH};\t%0656g\n\\textit{cimX};",
+      "render_latex": "枕\t%zhen4 / zhen3 / zhèn / zhěn\n{\\large{\\textsuperscript{arb·}lum}},\n\\textit{cimH};\t%0656g\n\\textit{cimX};\n\\textit{ḍim};",
       "wiktionary_semantic_validation": {
         "semantic_component": "木",
         "phonetic_component": "冘",
@@ -1439,7 +1505,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "冘"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḍim",
+          "english": "a peg to tether an ox",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1050, 直深切",
+              "url": "https://ytenx.org/kyonh/sieux/1050/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "cimX",
+          "english": "a pillow; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1985, 章荏切",
+              "url": "https://ytenx.org/kyonh/sieux/1985/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "cimH",
+          "english": "rest the head on a pillow",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3089, 之任切",
+              "url": "https://ytenx.org/kyonh/sieux/3089/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "忱",
@@ -2038,7 +2142,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "təm"
+          "təm",
+          "təmX"
         ],
         "mand2mc_nwh_forms": [
           "təm"
@@ -2176,7 +2281,7 @@
         "semantic_component": "耳"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aur·}lum}},",
-      "render_latex": "耽\t%dan1 / dān\n{\\large{\\textsuperscript{aur·}lum}},\n\\textit{təm};\t%0656l",
+      "render_latex": "耽\t%dan1 / dān\n{\\large{\\textsuperscript{aur·}lum}},\n\\textit{təm};\t%0656l\n\\textit{təmX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "耳",
         "phonetic_component": "冘",
@@ -2207,7 +2312,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "冘"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "təm",
+          "english": "ears hang down; also be engrossed in pleasure",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1081, 丁含切",
+              "url": "https://ytenx.org/kyonh/sieux/1081/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "təmX",
+          "english": "stare like a tiger",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2018, 都感切",
+              "url": "https://ytenx.org/kyonh/sieux/2018/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "髧",
@@ -4006,5 +4137,23 @@
     "base_root": "lum",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The hesitant and walking uses of 冘 have independently received cuts. Separate the ox peg from the two pillow cuts of 枕. The exact surname or state entry 沈 is not a second rising reading of the sinking word.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "38-14, p. 363"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 656"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 990, 1050, 1055, 1081, 1985, 1986, 2018, 3088, 3089"
+      }
+    ]
   }
 }

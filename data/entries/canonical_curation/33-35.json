@@ -341,7 +341,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "mwən",
+          "english": "a door or gate",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 486, 莫奔切",
+              "url": "https://ytenx.org/kyonh/sieux/486/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "悶",
@@ -355,7 +369,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "mwən"
+          "mwən",
+          "mwənH"
         ],
         "mand2mc_nwh_forms": [
           "mwən"
@@ -493,7 +508,7 @@
         "semantic_component": "心"
       },
       "transliteration_latex": "{\\large{myn\\textsuperscript{˸cor}}},",
-      "render_latex": "悶\t%men1\n{\\large{myn\\textsuperscript{˸cor}}},\n\\textit{mwən};\t%0441d",
+      "render_latex": "悶\t%men1\n{\\large{myn\\textsuperscript{˸cor}}},\n\\textit{mwən};\t%0441d\n\\textit{mwənH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "心",
         "phonetic_component": "門",
@@ -531,7 +546,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "門"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "mwənH",
+          "english": "oppressed or distressed",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2618, 莫困切",
+              "url": "https://ytenx.org/kyonh/sieux/2618/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "捫",
@@ -1151,7 +1180,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "門"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "miunH",
+          "english": "ask or inquire; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2581, 亡運切",
+              "url": "https://ytenx.org/kyonh/sieux/2581/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "閩",
@@ -1382,7 +1425,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "門"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "min",
+          "english": "Min-Yue, described in the source as a snake people",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 428, 武巾切",
+              "url": "https://ytenx.org/kyonh/sieux/428/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "miun",
+          "english": "Min-Yue",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 455, 無分切",
+              "url": "https://ytenx.org/kyonh/sieux/455/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2088,5 +2157,23 @@
       },
       "editorial_note": "A reading-specific sense; the range of meanings is not exhausted by this gloss."
     }
-  ]
+  ],
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The inherited level form under 悶 is not the exact 莫困 head for distress. Both exact 閩 heads refer to Min-Yue. The characteristic in the first definition belongs to the source's description, not a second gloss derived from the reading.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "33-35, p. 332"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 441"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 428, 455, 486, 2581, 2618"
+      }
+    ]
+  }
 }

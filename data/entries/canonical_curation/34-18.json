@@ -374,7 +374,21 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "𦎧"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "jiwin",
+          "english": "clear, unadorned or simple; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 438, 常倫切",
+              "url": "https://ytenx.org/kyonh/sieux/438/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "醇",
@@ -850,7 +864,21 @@
         "source": "ids_inferred_phonetic_parent",
         "phonetic_hint": "敦"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dwəyH",
+          "english": "the bronze shoe at the butt of a spear",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2509, 徒對切",
+              "url": "https://ytenx.org/kyonh/sieux/2509/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鶉",
@@ -988,7 +1016,21 @@
       "render_latex": "鶉\t%tuan2 / chun2 / chún\n{\\large{tun₂\\textsuperscript{·av}}},\n\\textit{dwan};\t%0464j\n\\textit{jiwin};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "jiwin",
+          "english": "a quail",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 438, 常倫切",
+              "url": "https://ytenx.org/kyonh/sieux/438/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "諄",
@@ -1002,7 +1044,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ciwin"
+          "ciwin",
+          "ciwinH"
         ],
         "mand2mc_nwh_forms": [
           "ciwin"
@@ -1154,7 +1197,7 @@
         "semantic_component": "言"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{dic·}tun₂}},",
-      "render_latex": "諄\t%zhun1\n{\\large{\\textsuperscript{dic·}tun₂}},\n\\textit{ciwin};\t%0464l",
+      "render_latex": "諄\t%zhun1\n{\\large{\\textsuperscript{dic·}tun₂}},\n\\textit{ciwin};\t%0464l\n\\textit{ciwinH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "言",
         "phonetic_component": "𦎧",
@@ -1192,7 +1235,33 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "𦎧"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ciwin",
+          "english": "earnest or sincere",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 434, 章倫切",
+              "url": "https://ytenx.org/kyonh/sieux/434/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ciwinH",
+          "english": "repeat an admonition with care",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2574, 之閏切",
+              "url": "https://ytenx.org/kyonh/sieux/2574/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "犉",
@@ -1303,7 +1372,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ciwin"
+          "ciwin",
+          "twən"
         ],
         "mand2mc_nwh_forms": [
           "ciwin"
@@ -1409,10 +1479,36 @@
         "semantic_component": "心"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{cor·}tun₂}},",
-      "render_latex": "惇\t%dun1\n{\\large{\\textsuperscript{cor·}tun₂}},\n\\textit{ciwin};\t%0464n",
+      "render_latex": "惇\t%dun1\n{\\large{\\textsuperscript{cor·}tun₂}},\n\\textit{ciwin};\t%0464n\n\\textit{twən};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ciwin",
+          "english": "honest in heart",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 434, 章倫切",
+              "url": "https://ytenx.org/kyonh/sieux/434/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "twən",
+          "english": "substantial or sincere",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 490, 都昆切",
+              "url": "https://ytenx.org/kyonh/sieux/490/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "蜳",
@@ -1934,7 +2030,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "thwəy",
-          "thwən"
+          "thwən",
+          "jiwin"
         ],
         "mand2mc_nwh_forms": [
           "thwəy",
@@ -2064,10 +2161,24 @@
         "semantic_component": "火"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{ign·}tun₂}},",
-      "render_latex": "焞\t%tun1 / tūn\n{\\large{\\textsuperscript{ign·}tun₂}},\n\\textit{thwəy};\t%0464r\n\\textit{thwən};",
+      "render_latex": "焞\t%tun1 / tūn\n{\\large{\\textsuperscript{ign·}tun₂}},\n\\textit{thwəy};\t%0464r\n\\textit{thwən};\n\\textit{jiwin};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "jiwin",
+          "english": "bright",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 438, 常倫切",
+              "url": "https://ytenx.org/kyonh/sieux/438/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "暾",
@@ -2308,7 +2419,21 @@
       "render_latex": "啍\t%tun1\n{\\large{\\textsuperscript{or·}tun₂}},\n\\textit{dwən};\t%0464t\n\\textit{thwən};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": null,
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dwən",
+          "english": "the breath or manner of speaking",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 492, 徒渾切",
+              "url": "https://ytenx.org/kyonh/sieux/492/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "憝",
@@ -3718,5 +3843,23 @@
     "base_root": "tun",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact spear fitting 鐓 explicitly compares the received spelling 錞. The musical instrument at 常倫 is an exact 錞, not another exact 鐓 head. The rising and other inherited comparisons are kept apart from these two definitions. Both exact 諄 cuts and both exact 惇 cuts have reading-specific wording.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "34-18, p. 337"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 464"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 434, 438, 490, 492, 2509, 2574"
+      }
+    ]
   }
 }

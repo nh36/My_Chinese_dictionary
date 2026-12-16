@@ -1213,7 +1213,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "兼"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khemX",
+          "english": "a monkey's cheek pouch",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2056, 苦簟切",
+              "url": "https://ytenx.org/kyonh/sieux/2056/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "慊",
@@ -1343,7 +1357,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "兼"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khemX",
+          "english": "dissatisfied",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2056, 苦簟切",
+              "url": "https://ytenx.org/kyonh/sieux/2056/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "歉",
@@ -1604,7 +1632,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "兼"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khemX",
+          "english": "not have enough to eat",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2056, 苦簟切",
+              "url": "https://ytenx.org/kyonh/sieux/2056/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kheamX",
+          "english": "not have enough to eat",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2067, 苦減切",
+              "url": "https://ytenx.org/kyonh/sieux/2067/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kheamH",
+          "english": "in 歉喙",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3163, 口陷切",
+              "url": "https://ytenx.org/kyonh/sieux/3163/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "謙",
@@ -1825,7 +1891,9 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "lem",
-          "ṇiem"
+          "ṇiem",
+          "liemX",
+          "lemX"
         ],
         "mand2mc_nwh_forms": [
           "lem",
@@ -1953,7 +2021,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}kem}},",
-      "render_latex": "溓\t%lian2 / nian2\n{\\large{\\textsuperscript{aq·}kem}},\n\\textit{lem};\t%0627g\n\\textit{ṇiem};",
+      "render_latex": "溓\t%lian2 / nian2\n{\\large{\\textsuperscript{aq·}kem}},\n\\textit{lem};\t%0627g\n\\textit{ṇiem};\n\\textit{liemX};\n\\textit{lemX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1964,7 +2032,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "兼"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lem",
+          "english": "a shallow stream or a channel that breaks off",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1127, 勒兼切",
+              "url": "https://ytenx.org/kyonh/sieux/1127/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "liemX",
+          "english": "thin ice",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2034, 良冉切",
+              "url": "https://ytenx.org/kyonh/sieux/2034/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "lemX",
+          "english": "thin ice",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2057, 力忝切",
+              "url": "https://ytenx.org/kyonh/sieux/2057/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "熑",
@@ -4665,5 +4771,23 @@
     "base_root": "kem",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 慊 cut concerns dissatisfaction; the checked comparison for satisfaction stays separate. The two rising 歉 entries agree on insufficient food. Two received cuts of 溓 describe thin ice, distinct from the level watercourse entry.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "36-07, p. 348"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 627"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1127, 2034, 2056, 2057, 2067, 3163"
+      }
+    ]
   }
 }

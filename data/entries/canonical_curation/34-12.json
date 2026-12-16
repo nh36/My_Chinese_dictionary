@@ -297,7 +297,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kiun",
+          "english": "a ruler; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 462, 舉云切",
+              "url": "https://ytenx.org/kyonh/sieux/462/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "羣",
@@ -969,7 +983,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "君"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kwin",
+          "english": "an animal of the deer family",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 425, 居筠切",
+              "url": "https://ytenx.org/kyonh/sieux/425/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "頵",
@@ -984,7 +1012,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "qwin",
-          "khwin"
+          "khwin",
+          "kwin"
         ],
         "mand2mc_nwh_forms": [
           "qwin",
@@ -1075,7 +1104,7 @@
         "semantic_component": "頁"
       },
       "transliteration_latex": "{\\large{qur\\textsuperscript{·fac}}},",
-      "render_latex": "頵\t%yun1\n{\\large{qur\\textsuperscript{·fac}}},\n\\textit{qwin};\t%0459j\n\\textit{khwin};",
+      "render_latex": "頵\t%yun1\n{\\large{qur\\textsuperscript{·fac}}},\n\\textit{qwin};\t%0459j\n\\textit{khwin};\n\\textit{kwin};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1086,7 +1115,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "君"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kwin",
+          "english": "large-headed",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 425, 居筠切",
+              "url": "https://ytenx.org/kyonh/sieux/425/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qwin",
+          "english": "large-headed",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 431, 於倫切",
+              "url": "https://ytenx.org/kyonh/sieux/431/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "窘",
@@ -1173,7 +1228,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "君"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "gwinX",
+          "english": "pressed or in straits",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1479, 渠殞切",
+              "url": "https://ytenx.org/kyonh/sieux/1479/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -1743,5 +1812,23 @@
     "base_root": "qur",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact 頵 cuts agree on the large-head gloss. The received dorsal stop under 居筠 is also in the deer word 麏; it should not be assigned to 君 or silently substituted for the inherited aspirated 頵 comparison.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "34-12, p. 335"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 459"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 425, 431, 462, 1479"
+      }
+    ]
   }
 }

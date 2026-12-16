@@ -792,7 +792,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kaem",
+          "english": "oversee or inspect",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1148, 古銜切",
+              "url": "https://ytenx.org/kyonh/sieux/1148/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鑑",
@@ -806,7 +820,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ḫaemH"
+          "ḫaemH",
+          "kaem",
+          "kaemH"
         ],
         "mand2mc_nwh_forms": [
           "ḫaemH"
@@ -958,7 +974,7 @@
         "semantic_component": "金"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{met·}k\\textoverset{a}{a}m}},",
-      "render_latex": "鑑\t%jian4\n{\\large{\\textsuperscript{met·}k\\textoverset{a}{a}m}},\n\\textit{ḫaemH};\t%0609c",
+      "render_latex": "鑑\t%jian4\n{\\large{\\textsuperscript{met·}k\\textoverset{a}{a}m}},\n\\textit{ḫaemH};\t%0609c\n\\textit{kaem};\n\\textit{kaemH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "金",
         "phonetic_component": "監",
@@ -996,7 +1012,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "監"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kaem",
+          "english": "a vessel for taking water from the moon; also bright",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1148, 古銜切",
+              "url": "https://ytenx.org/kyonh/sieux/1148/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kaemH",
+          "english": "a mirror, warning or reflection",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3169, 格懺切",
+              "url": "https://ytenx.org/kyonh/sieux/3169/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "礛",
@@ -1129,7 +1171,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ḫaemX"
+          "ḫaemX",
+          "hamX"
         ],
         "mand2mc_nwh_forms": [
           "ḫaemX"
@@ -1267,7 +1310,7 @@
         "semantic_component": "土"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{terr·}k\\textoverset{a}{a}m}},",
-      "render_latex": "壏\t%xian4\n{\\large{\\textsuperscript{terr·}k\\textoverset{a}{a}m}},\n\\textit{ḫaemX};\t%0609e",
+      "render_latex": "壏\t%xian4\n{\\large{\\textsuperscript{terr·}k\\textoverset{a}{a}m}},\n\\textit{ḫaemX};\t%0609e\n\\textit{hamX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "土",
         "phonetic_component": "監",
@@ -1305,7 +1348,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "監"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hamX",
+          "english": "hard earth",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2030, 呼覽切",
+              "url": "https://ytenx.org/kyonh/sieux/2030/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫaemX",
+          "english": "hard earth",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2079, 胡黤切",
+              "url": "https://ytenx.org/kyonh/sieux/2079/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "㯺",
@@ -1319,7 +1388,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ḫaemX"
+          "ḫaemX",
+          "hamX",
+          "ḫaemH"
         ],
         "mand2mc_nwh_forms": [
           "ḫaemX"
@@ -1390,7 +1461,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{k\\textoverset{a}{a}m}},",
-      "render_latex": "㯺\t%jian4\n{\\large{k\\textoverset{a}{a}m}},\n\\textit{ḫaemX};\t%0609f",
+      "render_latex": "㯺\t%jian4\n{\\large{k\\textoverset{a}{a}m}},\n\\textit{ḫaemX};\t%0609f\n\\textit{hamX};\n\\textit{ḫaemH};",
       "wiktionary_semantic_validation": null,
       "semantic_assignment": {
         "token": null,
@@ -1441,7 +1512,33 @@
         "base_root": "k\\textoverset{a}{a}m",
         "ordinal": 2,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hamX",
+          "english": "firm ground, following the preceding definition",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2030, 呼覽切",
+              "url": "https://ytenx.org/kyonh/sieux/2030/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ḫaemH",
+          "english": "a large chest",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3175, 胡懺切",
+              "url": "https://ytenx.org/kyonh/sieux/3175/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "檻",
@@ -2635,7 +2732,8 @@
         "status": "investigate-bs-not-in-mand2mc",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "yiem"
+          "yiem",
+          "yiemH"
         ],
         "mand2mc_nwh_forms": [
           "yiem"
@@ -2768,7 +2866,7 @@
       "tex_occurrence_candidates": [],
       "semantic_candidates_from_ids": [],
       "transliteration_latex": "{\\large{k\\textoverset{a}{a}m\\textsuperscript{˸sal}}},",
-      "render_latex": "鹽\t%yan2 / yán / yàn\n{\\large{k\\textoverset{a}{a}m\\textsuperscript{˸sal}}},\n\\textit{yiem};\t%0609n",
+      "render_latex": "鹽\t%yan2 / yán / yàn\n{\\large{k\\textoverset{a}{a}m\\textsuperscript{˸sal}}},\n\\textit{yiem};\t%0609n\n\\textit{yiemH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "鹵",
         "phonetic_component": "監",
@@ -2814,7 +2912,33 @@
         "source": "wiktionary_semantic_validation",
         "phonetic_hint": "監"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiem",
+          "english": "salt; also a prefecture name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1099, 余廉切",
+              "url": "https://ytenx.org/kyonh/sieux/1099/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "yiemH",
+          "english": "cure with salt",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3128, 以贍切",
+              "url": "https://ytenx.org/kyonh/sieux/3128/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "攬",
@@ -4540,5 +4664,23 @@
     "base_root": "k\\textoverset{a}{a}m",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The level 鑑 is not the departing mirror entry. The 胡黤 and 呼覽 壏 attestations agree on hard earth. Exact 鹽 distinguishes salt from salting; do not extend the departing reading to the graphic relatives by analogy.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "36-05, p. 347"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 609"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1099, 1148, 2030, 2079, 3128, 3169, 3175"
+      }
+    ]
   }
 }

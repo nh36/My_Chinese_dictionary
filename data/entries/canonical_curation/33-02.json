@@ -825,7 +825,33 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kiɨn",
+          "english": "sixteen liang; also chop wood",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 467, 舉欣切",
+              "url": "https://ytenx.org/kyonh/sieux/467/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kiɨnH",
+          "english": "examine closely, in 斤斤",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2591, 居焮切",
+              "url": "https://ytenx.org/kyonh/sieux/2591/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "釿",
@@ -839,7 +865,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "kiɨn"
+          "kiɨn",
+          "ṅinX"
         ],
         "mand2mc_nwh_forms": [
           "kiɨn"
@@ -945,7 +972,7 @@
         "semantic_component": "金"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{met·}kyr}},",
-      "render_latex": "釿\t%jin1\n{\\large{\\textsuperscript{met·}kyr}},\n\\textit{kiɨn};\t%0443d",
+      "render_latex": "釿\t%jin1\n{\\large{\\textsuperscript{met·}kyr}},\n\\textit{kiɨn};\t%0443d\n\\textit{ṅinX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -956,7 +983,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "斤"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kiɨn",
+          "english": "cut or sever",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 467, 舉欣切",
+              "url": "https://ytenx.org/kyonh/sieux/467/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṅinX",
+          "english": "make even; also sever",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1477, 宜引切",
+              "url": "https://ytenx.org/kyonh/sieux/1477/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "靳",
@@ -2244,7 +2297,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "giɨy",
-          "ṅiɨn"
+          "ṅiɨn",
+          "ṅən"
         ],
         "mand2mc_nwh_forms": [
           "giɨy",
@@ -2422,7 +2476,7 @@
         "semantic_component": "土"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{terr·}kyr}},",
-      "render_latex": "圻\t%qi2 / yin2 / yín\n{\\large{\\textsuperscript{terr·}kyr}},\n\\textit{giɨy};\t%0443l\n\\textit{ṅiɨn};",
+      "render_latex": "圻\t%qi2 / yin2 / yín\n{\\large{\\textsuperscript{terr·}kyr}},\n\\textit{giɨy};\t%0443l\n\\textit{ṅiɨn};\n\\textit{ṅən};",
       "wiktionary_semantic_validation": {
         "semantic_component": "土",
         "phonetic_component": "斤",
@@ -2460,7 +2514,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "斤"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "giɨy",
+          "english": "a boundary, also the capital territory",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 218, 渠希切",
+              "url": "https://ytenx.org/kyonh/sieux/218/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṅiɨn",
+          "english": "a border or bank",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 468, 語斤切",
+              "url": "https://ytenx.org/kyonh/sieux/468/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṅən",
+          "english": "same definition as the preceding head",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 506, 五根切",
+              "url": "https://ytenx.org/kyonh/sieux/506/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "頎",
@@ -5408,5 +5500,23 @@
     "base_root": "kyr",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 斤 cuts give a weight or chopping and attentive examination respectively. The 釿 cuts share the cutting gloss. The three 圻 cuts cannot be reduced to the inherited pair. 蘄 also has multiple received cuts, covering a place and herb names.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "33-02, p. 326"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 443"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 192, 218, 219, 466, 467, 468, 506, 1477, 2591"
+      }
+    ]
   }
 }

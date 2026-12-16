@@ -57,7 +57,8 @@
         "display_forms": [
           "dam",
           "hiem",
-          "yiemH"
+          "yiemH",
+          "yiem"
         ],
         "mand2mc_nwh_forms": [
           "dam",
@@ -613,7 +614,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{qam}},",
-      "render_latex": "炎\t%tan2 / yan2 / yan4\n{\\large{qam}},\n\\textit{dam};\t%0617a\n\\textit{hiem};\n\\textit{yiemH};",
+      "render_latex": "炎\t%tan2 / yan2 / yan4\n{\\large{qam}},\n\\textit{dam};\t%0617a\n\\textit{hiem};\n\\textit{yiemH};\n\\textit{yiem};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -720,7 +721,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiem",
+          "english": "heat, or rising flame",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1110, 于廉切",
+              "url": "https://ytenx.org/kyonh/sieux/1110/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "燄",
@@ -914,7 +929,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "yiemX"
+          "yiemX",
+          "źiemX"
         ],
         "mand2mc_nwh_forms": [
           "yiemX"
@@ -1068,7 +1084,7 @@
         "semantic_component": "刀"
       },
       "transliteration_latex": "{\\large{qam\\textsuperscript{·cult}}},",
-      "render_latex": "剡\t%yan3 / yǎn\n{\\large{qam\\textsuperscript{·cult}}},\n\\textit{yiemX};\t%0617d",
+      "render_latex": "剡\t%yan3 / yǎn\n{\\large{qam\\textsuperscript{·cult}}},\n\\textit{yiemX};\t%0617d\n\\textit{źiemX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "刀",
         "phonetic_component": "炎",
@@ -1099,7 +1115,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "炎"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "yiemX",
+          "english": "shave or sharpen; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2033, 以冉切",
+              "url": "https://ytenx.org/kyonh/sieux/2033/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "źiemX",
+          "english": "a county in Kuaiji",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2051, 時染切",
+              "url": "https://ytenx.org/kyonh/sieux/2051/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "掞",
@@ -2715,7 +2757,9 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "damH",
-          "damX"
+          "damX",
+          "dam",
+          "yiemX"
         ],
         "mand2mc_nwh_forms": [
           "damH",
@@ -2903,7 +2947,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}qam}},",
-      "render_latex": "淡\t%dan4\n{\\large{\\textsuperscript{aq·}qam}},\n\\textit{damH};\t%0617o\n\\textit{damX};",
+      "render_latex": "淡\t%dan4\n{\\large{\\textsuperscript{aq·}qam}},\n\\textit{damH};\t%0617o\n\\textit{damX};\n\\textit{dam};\n\\textit{yiemX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "水",
         "phonetic_component": "炎",
@@ -2941,7 +2985,57 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "炎"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dam",
+          "english": "the appearance of water",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1087, 徒甘切",
+              "url": "https://ytenx.org/kyonh/sieux/1087/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "damX",
+          "english": "full water; also bland",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2025, 徒敢切",
+              "url": "https://ytenx.org/kyonh/sieux/2025/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "yiemX",
+          "english": "the appearance of water, in 澹淡",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2033, 以冉切",
+              "url": "https://ytenx.org/kyonh/sieux/2033/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "damH",
+          "english": "the taste of water",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3124, 徒濫切",
+              "url": "https://ytenx.org/kyonh/sieux/3124/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "餤",
@@ -4595,5 +4689,23 @@
     "base_root": "qam",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact head 炎 is level; the inherited transcriptions are distinct comparisons. The two exact 剡 cuts separate sharpening from a county name. The four exact 淡 cuts differentiate water descriptions and taste. Compare the independently printed 閃 (\\gsclink{36-15}) without importing its glosses to 覢.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "36-14, p. 350"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 617"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1087, 1110, 2025, 2033, 2051, 3124"
+      }
+    ]
   }
 }

@@ -482,7 +482,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kam",
+          "english": "sweet or pleasant",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1088, 古三切",
+              "url": "https://ytenx.org/kyonh/sieux/1088/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "泔",
@@ -2013,7 +2027,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "甘"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "han",
+          "english": "in 邯鄲, a county name and compound surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 507, 胡安切",
+              "url": "https://ytenx.org/kyonh/sieux/507/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ham",
+          "english": "a form of speech in the Jiang and Xiang regions",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1095, 胡甘切",
+              "url": "https://ytenx.org/kyonh/sieux/1095/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2974,5 +3014,23 @@
     "base_root": "kam",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Distinguish the labial-final syllable of the dialect expression from the county name 邯鄲. The two exact 邯 entries cross-reference the spelling without sharing a definition.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "36-01, p. 346"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 606"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 507, 1088, 1095"
+      }
+    ]
   }
 }

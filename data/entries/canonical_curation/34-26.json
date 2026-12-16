@@ -568,7 +568,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tswən",
+          "english": "honoured, high or esteemed; also a libation vessel",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 488, 祖昆切",
+              "url": "https://ytenx.org/kyonh/sieux/488/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "樽",
@@ -1735,7 +1749,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "尊"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzwən",
+          "english": "sit or crouch",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 489, 徂尊切",
+              "url": "https://ytenx.org/kyonh/sieux/489/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鐏",
@@ -3344,5 +3372,23 @@
     "base_root": "tsun",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received entry puts sitting and crouching in the same 徂尊 head. The inherited aspirated 蹲 comparison is not a separate exact Guangyun heading. Keep the title and vessel definitions of 尊 distinct within 祖昆.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "34-26, p. 339"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 430"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 488, 489"
+      }
+    ]
   }
 }

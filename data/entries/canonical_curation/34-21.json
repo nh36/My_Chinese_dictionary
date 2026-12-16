@@ -465,7 +465,33 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dwənX",
+          "english": "the personal name Zhao Dun",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1537, 徒損切",
+              "url": "https://ytenx.org/kyonh/sieux/1537/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "źiwinX",
+          "english": "a shield",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1489, 食尹切",
+              "url": "https://ytenx.org/kyonh/sieux/1489/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "楯",
@@ -480,7 +506,9 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "dwənX",
-          "jiwinX"
+          "jiwinX",
+          "ṭhwin",
+          "zwin"
         ],
         "mand2mc_nwh_forms": [
           "dwənX",
@@ -627,7 +655,7 @@
         "semantic_component": "木"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{arb·}lun₂}},",
-      "render_latex": "楯\t%dun4 / shun3 / shǔn\n{\\large{\\textsuperscript{arb·}lun₂}},\n\\textit{dwənX};\t%0465b\n\\textit{jiwinX};",
+      "render_latex": "楯\t%dun4 / shun3 / shǔn\n{\\large{\\textsuperscript{arb·}lun₂}},\n\\textit{dwənX};\t%0465b\n\\textit{jiwinX};\n\\textit{ṭhwin};\n\\textit{zwin};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -638,7 +666,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "盾"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṭhwin",
+          "english": "a tree",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 435, 丑倫切",
+              "url": "https://ytenx.org/kyonh/sieux/435/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "zwin",
+          "english": "a railing",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 448, 詳遵切",
+              "url": "https://ytenx.org/kyonh/sieux/448/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "jiwinX",
+          "english": "a railing",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1489, 食尹切",
+              "url": "https://ytenx.org/kyonh/sieux/1489/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "揗",
@@ -1157,7 +1223,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "盾"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dwənX",
+          "english": "flee",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1537, 徒損切",
+              "url": "https://ytenx.org/kyonh/sieux/1537/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "dwənH",
+          "english": "flee, hide or leave",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2622, 徒困切",
+              "url": "https://ytenx.org/kyonh/sieux/2622/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "循",
@@ -2400,5 +2492,23 @@
     "base_root": "lun",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The shield and personal name 盾 are separate exact heads. Two exact 楯 cuts give railings and the level 丑倫 gives a tree. Keep the two cuts of 遁, comparing the written form 遯 (\\gsclink{34-22}).",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "34-21, p. 338"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 465"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 435, 448, 1489, 1537, 2622"
+      }
+    ]
   }
 }

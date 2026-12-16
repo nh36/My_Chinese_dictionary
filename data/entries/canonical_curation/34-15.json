@@ -302,7 +302,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hiun",
+          "english": "the appearance of rising heat or smoke",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 461, 許云切",
+              "url": "https://ytenx.org/kyonh/sieux/461/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "燻",
@@ -470,7 +484,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "hiun"
+          "hiun",
+          "hiunH"
         ],
         "mand2mc_nwh_forms": [
           "hiun"
@@ -636,7 +651,7 @@
         "semantic_component": "艸"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{herb˸}qun₂}},",
-      "render_latex": "薰\t%xun1 / xūn\n{\\large{\\textsuperscript{herb˸}qun₂}},\n\\textit{hiun};\t%0461e",
+      "render_latex": "薰\t%xun1 / xūn\n{\\large{\\textsuperscript{herb˸}qun₂}},\n\\textit{hiun};\t%0461e\n\\textit{hiunH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "艸",
         "phonetic_component": "熏",
@@ -674,7 +689,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "熏"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hiun",
+          "english": "an aromatic plant or incense; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 461, 許云切",
+              "url": "https://ytenx.org/kyonh/sieux/461/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "hiunH",
+          "english": "to perfume, or incense",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2583, 許運切",
+              "url": "https://ytenx.org/kyonh/sieux/2583/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "勳",
@@ -1067,7 +1108,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "hiun"
+          "hiun",
+          "hiunH"
         ],
         "mand2mc_nwh_forms": [
           "hiun"
@@ -1173,7 +1215,7 @@
         "semantic_component": "月"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{luna·}qun₂}},",
-      "render_latex": "臐\t%xun1\n{\\large{\\textsuperscript{luna·}qun₂}},\n\\textit{hiun};\t%0461i",
+      "render_latex": "臐\t%xun1\n{\\large{\\textsuperscript{luna·}qun₂}},\n\\textit{hiun};\t%0461i\n\\textit{hiunH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1184,7 +1226,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "熏"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hiun",
+          "english": "a savoury term for sheep meat in the Yili commentary",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 461, 許云切",
+              "url": "https://ytenx.org/kyonh/sieux/461/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "hiunH",
+          "english": "mutton broth",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2583, 許運切",
+              "url": "https://ytenx.org/kyonh/sieux/2583/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "壎",
@@ -2002,5 +2070,23 @@
     "base_root": "qun",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Both cuts of 薰 and 臐 are exact. The sheep and pig terms in the cited ritual commentary are both savoury, but the departing 臐 head specifies mutton broth.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "34-15, p. 336"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 461"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 461, 2583"
+      }
+    ]
   }
 }

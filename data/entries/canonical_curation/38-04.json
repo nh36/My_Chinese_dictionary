@@ -718,7 +718,21 @@
             "reason": "palatal_initial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "heam",
+          "english": "all, together or alike; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1133, 胡讒切",
+              "url": "https://ytenx.org/kyonh/sieux/1133/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "諴",
@@ -2100,7 +2114,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "cim"
+          "cim",
+          "giem",
+          "gem"
         ],
         "mand2mc_nwh_forms": [
           "cim"
@@ -2194,7 +2210,7 @@
         "semantic_component": "金"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{met·}kym₈}},",
-      "render_latex": "鍼\t%zhen1\n{\\large{\\textsuperscript{met·}kym₈}},\n\\textit{cim};\t%0671o",
+      "render_latex": "鍼\t%zhen1\n{\\large{\\textsuperscript{met·}kym₈}},\n\\textit{cim};\t%0671o\n\\textit{giem};\n\\textit{gem};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -2205,7 +2221,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "咸"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "cim",
+          "english": "a needle for sewing",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1049, 職深切",
+              "url": "https://ytenx.org/kyonh/sieux/1049/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "giem",
+          "english": "in the personal name 鍼虎",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1118, 巨淹切",
+              "url": "https://ytenx.org/kyonh/sieux/1118/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "gem",
+          "english": "a supplemental cut cross-referencing the needle reading",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1123, 巨鹽切",
+              "url": "https://ytenx.org/kyonh/sieux/1123/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "憾",
@@ -3708,5 +3762,23 @@
     "base_root": "kym",
     "ordinal": 8,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The three exact 鍼 cuts do not constitute three separate needle senses. 巨淹 explicitly gives a name and 巨鹽 refers the reader to the 針 reading. Do not assign those cuts to the different graphic branch 箴.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "38-04, p. 361"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 671"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1049, 1118, 1123, 1133"
+      }
+    ]
   }
 }

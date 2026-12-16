@@ -335,7 +335,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "biəm",
+          "english": "ordinarily, all, or more than one; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1155, 符咸〖䒦〗切",
+              "url": "https://ytenx.org/kyonh/sieux/1155/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "芃",
@@ -349,7 +363,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "buwṅ"
+          "buwṅ",
+          "biuwṅ"
         ],
         "mand2mc_nwh_forms": [
           "buwṅ"
@@ -489,7 +504,7 @@
         "semantic_component": "艸"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{herb˸}pom}},",
-      "render_latex": "芃\t%peng2\n{\\large{\\textsuperscript{herb˸}pom}},\n\\textit{buwṅ};\t%0625b",
+      "render_latex": "芃\t%peng2\n{\\large{\\textsuperscript{herb˸}pom}},\n\\textit{buwṅ};\t%0625b\n\\textit{biuwṅ};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -500,7 +515,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "凡"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "biuwṅ",
+          "english": "luxuriant vegetation",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 16, 房戎切",
+              "url": "https://ytenx.org/kyonh/sieux/16/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "buwṅ",
+          "english": "luxuriant vegetation",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 31, 薄紅切",
+              "url": "https://ytenx.org/kyonh/sieux/31/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "帆",
@@ -514,7 +555,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "biəm"
+          "biəm",
+          "biəmH"
         ],
         "mand2mc_nwh_forms": [
           "biəm"
@@ -666,7 +708,7 @@
         "semantic_component": "巾"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{lint·}pom}},",
-      "render_latex": "帆\t%fan1\n{\\large{\\textsuperscript{lint·}pom}},\n\\textit{biəm};\t%0625d",
+      "render_latex": "帆\t%fan1\n{\\large{\\textsuperscript{lint·}pom}},\n\\textit{biəm};\t%0625d\n\\textit{biəmH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "巾",
         "phonetic_component": "凡",
@@ -704,7 +746,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "凡"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "biəm",
+          "english": "a sail; also written 颿",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1155, 符咸〖䒦〗切",
+              "url": "https://ytenx.org/kyonh/sieux/1155/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "biəmH",
+          "english": "a boat takes the wind",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3178, 扶泛切",
+              "url": "https://ytenx.org/kyonh/sieux/3178/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "軓",
@@ -3116,5 +3184,23 @@
     "base_root": "pom",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Two exact 帆 cuts distinguish the sailing cloth and the vessel using wind. The two received 芃 cuts gloss luxuriant vegetation. Schuessler's Han rhyme observations on 風 and 楓 do not give independent rhyme-book cuts.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "36-26, p. 353"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 625"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 16, 31, 1155, 3178"
+      }
+    ]
   }
 }

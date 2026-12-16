@@ -906,7 +906,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "㐱"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "cin",
+          "english": "a field boundary",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 401, 側〖職〗鄰切",
+              "url": "https://ytenx.org/kyonh/sieux/401/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "cinX",
+          "english": "a path between fields",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1466, 章忍切",
+              "url": "https://ytenx.org/kyonh/sieux/1466/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "紾",
@@ -1058,7 +1084,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "㐱"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "cinX",
+          "english": "an unlined garment, also written 縝",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1466, 章忍切",
+              "url": "https://ytenx.org/kyonh/sieux/1466/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṭienX",
+          "english": "twist a rope",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1622, 知演切",
+              "url": "https://ytenx.org/kyonh/sieux/1622/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "袗",
@@ -1072,7 +1124,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "cinX"
+          "cinX",
+          "cinH"
         ],
         "mand2mc_nwh_forms": [
           "cinX"
@@ -1192,7 +1245,7 @@
         "semantic_component": "衣"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{vest·}tyn}},",
-      "render_latex": "袗\t%zhen3 / zhěn\n{\\large{\\textsuperscript{vest·}tyn}},\n\\textit{cinX};\t%0453f",
+      "render_latex": "袗\t%zhen3 / zhěn\n{\\large{\\textsuperscript{vest·}tyn}},\n\\textit{cinX};\t%0453f\n\\textit{cinH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1203,7 +1256,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "㐱"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "cinX",
+          "english": "a black garment, also written 裖",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1466, 章忍切",
+              "url": "https://ytenx.org/kyonh/sieux/1466/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "cinH",
+          "english": "a black garment",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2551, 章刃切",
+              "url": "https://ytenx.org/kyonh/sieux/2551/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "軫",
@@ -1553,7 +1632,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "㐱"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṭin",
+          "english": "precious, weighty or treasured",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 414, 陟鄰切",
+              "url": "https://ytenx.org/kyonh/sieux/414/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "疹",
@@ -3862,5 +3955,23 @@
     "base_root": "tyn",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact garment and rope cuts of 紾 do not exhaust the inherited transcriptions; keep those comparisons distinct. The two exact 袗 cuts agree in gloss. Exact 畛 distinguishes the boundary from the path, without establishing another departing head.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "33-15, p. 328"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 453"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 401, 414, 1466, 1622, 2551"
+      }
+    ]
   }
 }

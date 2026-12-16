@@ -86,6 +86,17 @@ class CanonicalReconciliationOutputTests(unittest.TestCase):
         self.assertIn(r'\textit{det} ‘rise high or stand out’', projection)
         self.assertIn(r'\gsclink{31-12}', projection)
 
+    def test_jia_distinguishes_the_lined_garment_from_the_collar(self):
+        body = self.entry('37-01').split('\n袷', 1)[1].split('\n給', 1)[0]
+        self.assertIn(r'\textit{keap} ‘a lined garment without padding’', body)
+        self.assertIn(r'\textit{kiaep} ‘a garment collar, as for preceding 衱’', body)
+
+    def test_skullcap_keeps_both_attested_cuts_under_its_rare_heading(self):
+        body = self.entry('36-28').split(r'\par ', 1)[0]
+        self.assertIn(r'\huge{𡕢}', body)
+        self.assertIn(r'\textit{miemX} ‘the skullcap’', body)
+        self.assertIn(r'\textit{miəmX} ‘the skullcap’', body)
+
     def test_self_nose_and_ji_keep_their_own_printed_tables(self):
         body = self.entry('26-30')
         self_part = body.split(r'\par ', 1)[0]

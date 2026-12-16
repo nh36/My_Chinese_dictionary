@@ -733,7 +733,33 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "jimX",
+          "english": "exceed or be extreme",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1988, 常枕切",
+              "url": "https://ytenx.org/kyonh/sieux/1988/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "jimH",
+          "english": "go too far",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3101, 時鴆切",
+              "url": "https://ytenx.org/kyonh/sieux/3101/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "煁",
@@ -2817,7 +2843,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "khəm"
+          "khəm",
+          "ṭimX"
         ],
         "mand2mc_nwh_forms": [
           "khəm"
@@ -3053,7 +3080,7 @@
         "semantic_component": "戈"
       },
       "transliteration_latex": "{\\large{qym₂\\textsuperscript{·hallebard}}},",
-      "render_latex": "戡\t%kan1\n{\\large{qym₂\\textsuperscript{·hallebard}}},\n\\textit{khəm};\t%0658q",
+      "render_latex": "戡\t%kan1\n{\\large{qym₂\\textsuperscript{·hallebard}}},\n\\textit{khəm};\t%0658q\n\\textit{ṭimX};",
       "wiktionary_semantic_validation": {
         "semantic_component": "戈",
         "phonetic_component": "甚",
@@ -3130,7 +3157,33 @@
         "base_root": "qym",
         "ordinal": 3,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khəm",
+          "english": "overcome or subdue",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1082, 口含切",
+              "url": "https://ytenx.org/kyonh/sieux/1082/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṭimX",
+          "english": "cut a little",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2002, 張甚切",
+              "url": "https://ytenx.org/kyonh/sieux/2002/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "嵁",
@@ -3146,7 +3199,9 @@
         "display_forms": [
           "kheam",
           "khəm",
-          "ṅəm"
+          "ṅəm",
+          "ṅəmX",
+          "dẓeamX"
         ],
         "mand2mc_nwh_forms": [
           "kheam",
@@ -3283,7 +3338,7 @@
         "semantic_component": "山"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{mon·}qym₃}},",
-      "render_latex": "嵁\t%kan1\n{\\large{\\textsuperscript{mon·}qym₃}},\n\\textit{kheam};\t%0658r\n\\textit{khəm};\n\\textit{ṅəm};",
+      "render_latex": "嵁\t%kan1\n{\\large{\\textsuperscript{mon·}qym₃}},\n\\textit{kheam};\t%0658r\n\\textit{khəm};\n\\textit{ṅəm};\n\\textit{ṅəmX};\n\\textit{dẓeamX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -3294,7 +3349,69 @@
         "source": "shengfu_phonetic_component",
         "phonetic_hint": "戡"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "khəm",
+          "english": "a crag, in 嵁崿",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1082, 口含切",
+              "url": "https://ytenx.org/kyonh/sieux/1082/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṅəm",
+          "english": "a crag, in 嵁㟧",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1086, 五含切",
+              "url": "https://ytenx.org/kyonh/sieux/1086/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kheam",
+          "english": "an uneven rocky mountain",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1142, 苦咸切",
+              "url": "https://ytenx.org/kyonh/sieux/1142/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ṅəmX",
+          "english": "the shape of a crag, in 嵁崿",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2012, 五感切",
+              "url": "https://ytenx.org/kyonh/sieux/2012/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "dẓeamX",
+          "english": "a precipitous mountain",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2069, 士減切",
+              "url": "https://ytenx.org/kyonh/sieux/2069/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -5037,5 +5154,23 @@
     "base_root": "qym",
     "ordinal": 2,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The 諶 and 甚 graphic relationship does not assign both extremity cuts to 諶. The two exact 戡 cuts distinguish overcoming from cutting. The five exact 嵁 attestations describe rocky forms without requiring one earlier reconstruction.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "38-11, p. 362"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 658"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1082, 1086, 1142, 1988, 2002, 2012, 2069, 3101"
+      }
+    ]
   }
 }

@@ -402,7 +402,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫiun",
+          "english": "say; also an old form of 雲 and a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 456, 王分切",
+              "url": "https://ytenx.org/kyonh/sieux/456/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "雲",
@@ -612,7 +626,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "云"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫiun",
+          "english": "clouds; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 456, 王分切",
+              "url": "https://ytenx.org/kyonh/sieux/456/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "妘",
@@ -1259,7 +1287,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "云"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ḫiun",
+          "english": "an aromatic herb",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 456, 王分切",
+              "url": "https://ytenx.org/kyonh/sieux/456/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "魂",
@@ -2184,5 +2226,23 @@
     "base_root": "quyr",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The received 云 entry explicitly cites the old cloud spelling, but the speech definition is distinct. The exact aromatic-herb 芸 is level. Preserve the inherited departing comparison without treating it as another exact head. Compare the inherited 魂 spelling and reading here without assigning either to 云.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "34-14, p. 335"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 460"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 456"
+      }
+    ]
   }
 }

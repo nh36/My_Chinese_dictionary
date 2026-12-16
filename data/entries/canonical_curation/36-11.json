@@ -683,7 +683,21 @@
         "base_root": "tam",
         "ordinal": 3,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ciem",
+          "english": "arrive; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1104, 職廉切",
+              "url": "https://ytenx.org/kyonh/sieux/1104/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "噡",
@@ -2023,7 +2037,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "tam"
+          "tam",
+          "təm",
+          "tamH"
         ],
         "mand2mc_nwh_forms": [
           "tam"
@@ -2141,7 +2157,7 @@
         "semantic_component": "瓦"
       },
       "transliteration_latex": "{\\large{tam\\textsuperscript{·teg}}},",
-      "render_latex": "甔\t%dan1\n{\\large{tam\\textsuperscript{·teg}}},\n\\textit{tam};\t%0619i",
+      "render_latex": "甔\t%dan1\n{\\large{tam\\textsuperscript{·teg}}},\n\\textit{tam};\t%0619i\n\\textit{təm};\n\\textit{tamH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -2152,7 +2168,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "詹"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "təm",
+          "english": "a large jar that holds one shi",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1081, 丁含切",
+              "url": "https://ytenx.org/kyonh/sieux/1081/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tam",
+          "english": "a small jar",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1089, 都甘切",
+              "url": "https://ytenx.org/kyonh/sieux/1089/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tamH",
+          "english": "a large jar",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3126, 都濫切",
+              "url": "https://ytenx.org/kyonh/sieux/3126/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "膽",
@@ -2519,7 +2573,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "damH",
-          "damX"
+          "damX",
+          "dam"
         ],
         "mand2mc_nwh_forms": [
           "damH",
@@ -2709,7 +2764,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}tam}},",
-      "render_latex": "澹\t%dan4 / dàn\n{\\large{\\textsuperscript{aq·}tam}},\n\\textit{damH};\t%0619n\n\\textit{damX};",
+      "render_latex": "澹\t%dan4 / dàn\n{\\large{\\textsuperscript{aq·}tam}},\n\\textit{damH};\t%0619n\n\\textit{damX};\n\\textit{dam};",
       "wiktionary_semantic_validation": {
         "semantic_component": "水",
         "phonetic_component": "詹",
@@ -2747,7 +2802,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "詹"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dam",
+          "english": "in the compound surname 澹臺",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1087, 徒甘切",
+              "url": "https://ytenx.org/kyonh/sieux/1087/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "damX",
+          "english": "the appearance of water; also quiet",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2025, 徒敢切",
+              "url": "https://ytenx.org/kyonh/sieux/2025/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "damH",
+          "english": "water shaking or moving",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3124, 徒濫切",
+              "url": "https://ytenx.org/kyonh/sieux/3124/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "厃",
@@ -4586,5 +4679,23 @@
     "base_root": "tam",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The three 甔 cuts distinguish jar sizes and diverge in rhyme. The three 澹 cuts give a surname and two water definitions. Guangyun heads 擔 in two tones under 都; that is not a warrant to remove the inherited palatal comparisons.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "36-11, p. 349"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 619"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1081, 1087, 1089, 1104, 2025, 3124, 3126"
+      }
+    ]
   }
 }

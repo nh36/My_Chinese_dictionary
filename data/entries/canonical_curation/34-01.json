@@ -439,7 +439,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kwən",
+          "english": "elder brother, later, or same; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 484, 古渾切",
+              "url": "https://ytenx.org/kyonh/sieux/484/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "崐",
@@ -998,7 +1012,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "kwən"
+          "kwən",
+          "kwənX"
         ],
         "mand2mc_nwh_forms": [
           "kwən"
@@ -1104,7 +1119,7 @@
         "semantic_component": "金"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{met·}kun}},",
-      "render_latex": "錕\t%kun1\n{\\large{\\textsuperscript{met·}kun}},\n\\textit{kwən};\t%0417h",
+      "render_latex": "錕\t%kun1\n{\\large{\\textsuperscript{met·}kun}},\n\\textit{kwən};\t%0417h\n\\textit{kwənX};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1115,7 +1130,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "昆"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "kwən",
+          "english": "reddish iron from which swords can be made",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 484, 古渾切",
+              "url": "https://ytenx.org/kyonh/sieux/484/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "kwənX",
+          "english": "a fitting in a wheel hub",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1539, 古本切",
+              "url": "https://ytenx.org/kyonh/sieux/1539/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鯤",
@@ -1640,7 +1681,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "昆"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hwənX",
+          "english": "flow together; also primal confusion",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1530, 胡本切",
+              "url": "https://ytenx.org/kyonh/sieux/1530/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "焜",
@@ -1843,7 +1898,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "昆"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "hwənX",
+          "english": "a blaze or firelight",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1530, 胡本切",
+              "url": "https://ytenx.org/kyonh/sieux/1530/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2792,5 +2861,23 @@
     "base_root": "kun",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Both 錕 cuts are exact, distinguishing the metal from the wheel fitting. The exact 混 and 焜 share 胡本 but have separate definitions. The inherited voiceless readings do not establish parallel Guangyun heads.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "34-01, p. 333"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 417"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 484, 1530, 1539"
+      }
+    ]
   }
 }

@@ -529,7 +529,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "miun",
+          "english": "pattern, writing or literary composition; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 455, 無分切",
+              "url": "https://ytenx.org/kyonh/sieux/455/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "抆",
@@ -671,7 +685,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "文"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "miunX",
+          "english": "wipe",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1499, 武粉切",
+              "url": "https://ytenx.org/kyonh/sieux/1499/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "miunH",
+          "english": "wipe",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2581, 亡運切",
+              "url": "https://ytenx.org/kyonh/sieux/2581/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "汶",
@@ -686,7 +726,9 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "miunH",
-          "mwən"
+          "mwən",
+          "min",
+          "miun"
         ],
         "mand2mc_nwh_forms": [
           "miunH",
@@ -876,7 +918,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}myn₂}},",
-      "render_latex": "汶\t%wen4 / men / mén\n{\\large{\\textsuperscript{aq·}myn₂}},\n\\textit{miunH};\t%0475i\n\\textit{mwən};",
+      "render_latex": "汶\t%wen4 / men / mén\n{\\large{\\textsuperscript{aq·}myn₂}},\n\\textit{miunH};\t%0475i\n\\textit{mwən};\n\\textit{min};\n\\textit{miun};",
       "wiktionary_semantic_validation": {
         "semantic_component": "水",
         "phonetic_component": "文",
@@ -914,7 +956,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "文"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "min",
+          "english": "the commandery Wenshan",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 428, 武巾切",
+              "url": "https://ytenx.org/kyonh/sieux/428/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "miun",
+          "english": "sticky saliva",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 455, 無分切",
+              "url": "https://ytenx.org/kyonh/sieux/455/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "miunH",
+          "english": "a river name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2581, 亡運切",
+              "url": "https://ytenx.org/kyonh/sieux/2581/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "紊",
@@ -3566,22 +3646,19 @@
   },
   "published_series_commentary": {
     "status": "published",
-    "text": "The Guangyun writes the fine-stone word in 玟瑰 with 文, and the Shuowen analyzes 文 as phonetic. Retain the Mand2MC reading \\textit{min}: under 武巾, the Guangyun cites 玟 as a spelling of 珉, a fine stone ranked below jade, without printing it as the head. This is separate from exact 莫杯 玟. The later spelling 玫 writes 攵 and should not be assigned to 枚 solely on this account (\\gsclink{27-13}). The two transmitted readings do not establish that the words represented by 玟 had a common origin.",
+    "text": "The three exact 汶 heads give a commandery, saliva and a river, not merely two readings of the river name. Both exact 抆 cuts mean wipe. The inherited rising or front-vowel jewel comparisons should not replace the exact 莫杯 玟.",
     "sources": [
       {
-        "work": "廣韻",
-        "location": "小韻 428, cited under 珉",
-        "url": "https://ytenx.org/kyonh/sieux/428/"
+        "work": "Schuessler 2009",
+        "citation": "33-36, p. 332"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 475"
       },
       {
         "work": "廣韻",
-        "location": "小韻 368",
-        "url": "https://ytenx.org/kyonh/sieux/368/"
-      },
-      {
-        "work": "教育部異體字字典",
-        "location": "玟・玫",
-        "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=-27582&la=0"
+        "citation": "小韻 368, 428, 455, 1499, 2581"
       }
     ]
   }

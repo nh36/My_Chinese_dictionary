@@ -492,7 +492,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qim",
+          "english": "sound or musical tone",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1066, 於金切",
+              "url": "https://ytenx.org/kyonh/sieux/1066/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "愔",
@@ -640,7 +654,8 @@
         "authoritative_source": "mand2mc",
         "display_forms": [
           "qim",
-          "qimH"
+          "qimH",
+          "qəm"
         ],
         "mand2mc_nwh_forms": [
           "qim",
@@ -768,7 +783,7 @@
         "semantic_component": "口"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{or·}qym}},",
-      "render_latex": "喑\t%yin1 / yin4\n{\\large{\\textsuperscript{or·}qym}},\n\\textit{qim};\t%0653d\n\\textit{qimH};",
+      "render_latex": "喑\t%yin1 / yin4\n{\\large{\\textsuperscript{or·}qym}},\n\\textit{qim};\t%0653d\n\\textit{qimH};\n\\textit{qəm};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -779,7 +794,45 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "音"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "qim",
+          "english": "weep loudly without a voice",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1066, 於金切",
+              "url": "https://ytenx.org/kyonh/sieux/1066/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qəm",
+          "english": "weep without a voice",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1075, 烏含切",
+              "url": "https://ytenx.org/kyonh/sieux/1075/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "qimH",
+          "english": "voice or sound",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3093, 於禁切",
+              "url": "https://ytenx.org/kyonh/sieux/3093/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "瘖",
@@ -2436,5 +2489,23 @@
     "base_root": "qym",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two level 喑 cuts describe voiceless crying, whereas the exact departing entry gives sound. Keep the primary 音 definition separate from these particular voice conditions.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "38-07, p. 362"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 653"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1066, 1075, 3093"
+      }
+    ]
   }
 }

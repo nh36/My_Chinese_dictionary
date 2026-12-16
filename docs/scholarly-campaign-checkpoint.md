@@ -1,11 +1,12 @@
 # Scholarly campaign checkpoint
 
 Track scholarly decisions in `data/editorial/series_scholarly_review.csv`.
-It covers 1,305 historical series identifiers, with 1,241 bounded series
-reviews complete and 64 remaining. Of the 1,305 identifiers, 1,292 are
-in the canonical document plan and 13 remain outside it.
-Of the inactive identifiers, 2 have a historical generated record and
-11 have none. The three originally flagged as cross-reference-only have
+All 1,305 bounded series reviews are complete. The canonical document
+plan contains 1,300 identifiers. Five remain inactive: 03-51, 25-13,
+26-32, 35-01 and 38-01. Of these, 25-13 and 26-32 have historical
+generated records. Completion records a scholarly disposition, not
+proof that all proposed readings, placements or historical relations
+are resolved. The three originally flagged as cross-reference-only have
 their own printed character and reading tables. Schuessler (2009) p. 47
 prints 去 and its series (01-08), p. 297 prints 季 and 悸 (29-05), and
 pp. 341–342 print 胠, 劫, 怯, 盍, 嗑 and other members (35-01).
@@ -4009,8 +4010,25 @@ for 凸 gives 31-8 but identifies K. 489a 突 at 31-12. Preserve the
 distinctions between firmness and the old spelling of 賢 under 臤,
 and among the attestations of 䀏, 眴, 咽 and 闐/窴.
 
-**Next review batch.** Sixty-four numbered positions remain across
-chapters 33–38.
+**Chapters 33–38 complete.** Sixty-four newly reviewed positions,
+including the inactive 38-01. Restore eight independently numbered
+headings: 嫩, 豳, 耷, 奄, 閃, 尖, 𡕢 and 澀. Keep the 36-08 奄
+table distinct from K. 615 at 36-09. Exact 息絹 䠣 follows 𦌔
+for a net to catch an animal by the foot; departing 饌 follows 䉵
+for preparing food. In 37-01 the 古洽 袷 is a lined garment,
+whereas the 居怯 entry follows 衱 for a garment collar.
+The rising 飲 follows 㱃 at 38-03; keep the separately numbered
+38-08 for the departing causative, as in the established placement.
+
+**38-01 western deity — bounded review complete; graph unresolved.**
+Schuessler (2009), p. 360, cites Sōrui 481 and SW 3037 for the
+printed deity graph and compares the written form 夷 in the 堯典.
+In [“甲骨文‘四方神名与风名’释读补苴”](https://yyyj.cbpt.cnki.net/portal/journal/portal/client/paper/18f828a4635a09e67710bd4458f7ac7a),
+《语言研究》43(4), 98–108, Zhang Pengfei (2023) distinguishes
+the deity graph in 合集 14294 from the west wind written 彝 or 夷.
+No exact Guangyun head or verified encoded equivalent was established.
+Keep the slot inactive rather than substitute a comparison or
+present a later divine name as the original graph.
 
 **32-11 印 and 32-27 藺/閵 — bounded reviews complete.** The printed tables
 give 印 at 32-11 (K. 1251f, p. 319) and 藺/閵 at 32-27
@@ -4025,6 +4043,11 @@ built on 閵 and the vehicle graph built on whole 藺.
 The source does not establish an earlier equivalence with 粦.
 
 ## Deferred expansion beyond the reviewed series
+
+- **38-01 western-deity glyph:** Identify an independently verifiable
+  representation from the cited witnesses before activating the
+  heading. Do not copy the published glyph image into the book or
+  use 夷, 彝 or 蓐收 as a substitute.
 
 - **17-11 鑿:** Trace the departing hole or socket reading in
   Schuessler against additional transmitted witnesses. The three

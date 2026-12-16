@@ -467,7 +467,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "liep"
+          "liep",
+          "lap"
         ],
         "mand2mc_nwh_forms": [
           "liep"
@@ -573,7 +574,7 @@
         "semantic_component": "手"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{man·}rap}},",
-      "render_latex": "擸\t%lie4\n{\\large{\\textsuperscript{man·}rap}},\n\\textit{liep};\t%0637d",
+      "render_latex": "擸\t%lie4\n{\\large{\\textsuperscript{man·}rap}},\n\\textit{liep};\t%0637d\n\\textit{lap};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -584,7 +585,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "巤"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lap",
+          "english": "break or snap",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3794, 盧盍切",
+              "url": "https://ytenx.org/kyonh/sieux/3794/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "liep",
+          "english": "put in order or grasp",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3813, 良涉切",
+              "url": "https://ytenx.org/kyonh/sieux/3813/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "獵",
@@ -905,7 +932,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "liep"
+          "liep",
+          "lap"
         ],
         "mand2mc_nwh_forms": [
           "liep"
@@ -999,7 +1027,7 @@
         "semantic_component": "辶"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{amb·}rap}},",
-      "render_latex": "邋\t%lie4\n{\\large{\\textsuperscript{amb·}rap}},\n\\textit{liep};\t%0637g",
+      "render_latex": "邋\t%lie4\n{\\large{\\textsuperscript{amb·}rap}},\n\\textit{liep};\t%0637g\n\\textit{lap};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1010,7 +1038,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "巤"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "lap",
+          "english": "a manner of walking, in 邋遢",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3794, 盧盍切",
+              "url": "https://ytenx.org/kyonh/sieux/3794/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "liep",
+          "english": "go forward or onward",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3813, 良涉切",
+              "url": "https://ytenx.org/kyonh/sieux/3813/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "鬣",
@@ -2043,5 +2097,23 @@
     "base_root": "rap",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact cuts apply to both graphs but carry distinct definitions. The shared branches with 巤 and 鬣 are a graphic comparison, not proof that all readings describe bristles.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "35-12, p. 343"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 637"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3794, 3813"
+      }
+    ]
   }
 }

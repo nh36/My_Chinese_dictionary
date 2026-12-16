@@ -3911,6 +3911,37 @@ follows 𥀹; it does not remove a reading. The 形甸 witness supports
 the inherited voiced departing display for 晛 without making it an
 exact Guangyun head there.
 
+### Final numbered-series audit: chapters 33–38
+
+The final book contains 9,897 parsed graph occurrences across 1,298
+series. The canonical plan has 1,300 numbered targets: 04-29 and
+13-74 are cross-reference paragraphs with no independent graph
+occurrences for this parser. The eight restored headings do not
+displace any earlier parsed readings. Against the chapters 29–32
+book, 105 distinct frozen keys expanded, with no prior canonical or
+frozen readings lost. The final TeX SHA-256 is
+`67896bde98ea6c44121fe94d4e68d46bbfc693ce433a1ef12088f7c29a513fc0`.
+
+The 6,477 frozen keys now comprise 5,103 exact reading sets, 1,208
+partial matches, 36 different sets and 130 adjudicated literal
+no-reading keys. Tracing the original 855 literal flags individually,
+572 now have exact matches, 186 partial matches, 18 different sets
+and 79 still have no parsed same-series reading. The other 51 literal
+flags were not absent at the original benchmark. A literal flag
+does not imply an omission: the dispositions above distinguish
+intentional placements, graph or notation differences, parser
+limitations and rejected proposals. No literal flag was added in
+the final pass.
+
+The original-hand comparison ends at 62 matching displays, 614
+display differences with the same reading set, and 236 reading-set
+differences. Of the original 48 display flags, 37 are still
+display-only and 11 now differ in readings. Ten of those 11
+retain the original reading set; the exception is the documented
+replacement of departing `khuH` with exact level `khu` for 刳.
+These counts compare renderings, not revisions to the authoritative
+hand-authored source.
+
 ### Chapters 29–32
 
 The book has 9,880 parsed occurrences across 1,290 series. Sixty-one

@@ -642,7 +642,21 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tṣeamX",
+          "english": "execute by cutting",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2071, 側減切",
+              "url": "https://ytenx.org/kyonh/sieux/2071/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "摲",
@@ -1457,7 +1471,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "斬"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tsiem",
+          "english": "soak or penetrate",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1116, 子廉切",
+              "url": "https://ytenx.org/kyonh/sieux/1116/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "dziemX",
+          "english": "gradually advance; also a river name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2047, 慈染切",
+              "url": "https://ytenx.org/kyonh/sieux/2047/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "塹",
@@ -2855,5 +2895,23 @@
     "base_root": "tsam",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact 漸 cuts are not the inherited three-form set. The word for gradual advance and the river name share the rising cut; the level definition concerns ingress or soaking.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "36-22, p. 352"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 611"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1116, 2047, 2071"
+      }
+    ]
   }
 }

@@ -55,7 +55,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ciem"
+          "ciem",
+          "ciemH"
         ],
         "mand2mc_nwh_forms": [
           "ciem"
@@ -953,7 +954,7 @@
         "semantic_component": null
       },
       "transliteration_latex": "{\\large{tem}},",
-      "render_latex": "占\t%zhan1 / zhān\n{\\large{tem}},\n\\textit{ciem};\t%0618a",
+      "render_latex": "占\t%zhan1 / zhān\n{\\large{tem}},\n\\textit{ciem};\t%0618a\n\\textit{ciemH};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-top-level",
@@ -1071,7 +1072,33 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ciem",
+          "english": "read an omen or portent",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1104, 職廉切",
+              "url": "https://ytenx.org/kyonh/sieux/1104/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ciemH",
+          "english": "firm or fixed",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3142, 章豔切",
+              "url": "https://ytenx.org/kyonh/sieux/3142/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "沾",
@@ -1085,7 +1112,9 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "ṭiem"
+          "ṭiem",
+          "them",
+          "temH"
         ],
         "mand2mc_nwh_forms": [
           "ṭiem"
@@ -1263,7 +1292,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}tem}},",
-      "render_latex": "沾\t%zhan1 / zhān\n{\\large{\\textsuperscript{aq·}tem}},\n\\textit{ṭiem};\t%0618c",
+      "render_latex": "沾\t%zhan1 / zhān\n{\\large{\\textsuperscript{aq·}tem}},\n\\textit{ṭiem};\t%0618c\n\\textit{them};\n\\textit{temH};",
       "wiktionary_semantic_validation": {
         "semantic_component": "水",
         "phonetic_component": "占",
@@ -1330,7 +1359,45 @@
         "base_root": "tem",
         "ordinal": 2,
         "numbering_source": "document_order_occurrence"
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṭiem",
+          "english": "a river in Shangdang",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1111, 張廉切",
+              "url": "https://ytenx.org/kyonh/sieux/1111/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "them",
+          "english": "a river reaching the Qi; also moisten or benefit",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1124, 他兼切",
+              "url": "https://ytenx.org/kyonh/sieux/1124/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "temH",
+          "english": "a river in Shangdang",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3145, 都念切",
+              "url": "https://ytenx.org/kyonh/sieux/3145/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "霑",
@@ -2369,7 +2436,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "temH"
+          "temH",
+          "ṭim"
         ],
         "mand2mc_nwh_forms": [
           "temH"
@@ -2531,7 +2599,7 @@
         "semantic_component": "土"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{terr·}tem}},",
-      "render_latex": "坫\t%dian4\n{\\large{\\textsuperscript{terr·}tem}},\n\\textit{temH};\t%0618k",
+      "render_latex": "坫\t%dian4\n{\\large{\\textsuperscript{terr·}tem}},\n\\textit{temH};\t%0618k\n\\textit{ṭim};",
       "wiktionary_semantic_validation": {
         "semantic_component": "土",
         "phonetic_component": "占",
@@ -2569,7 +2637,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "占"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "ṭim",
+          "english": "put down temporarily",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1051, 知林切",
+              "url": "https://ytenx.org/kyonh/sieux/1051/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "temH",
+          "english": "a screen or barrier",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3145, 都念切",
+              "url": "https://ytenx.org/kyonh/sieux/3145/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "玷",
@@ -5636,5 +5730,23 @@
     "base_root": "tem",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Each exact 沾 cut keeps its specific received definition. The checked 怗 head is independently attested and does not constitute a second exact reading of 貼 or 沾. The inherited departing readings of 玷 and 㓠 do not add exact heads beside 多忝.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "36-12, p. 350"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 618"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 1051, 1104, 1111, 1124, 2054, 3142, 3145, 3830"
+      }
+    ]
   }
 }

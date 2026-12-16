@@ -57,7 +57,8 @@
         "display_forms": [
           "biun",
           "pieH",
-          "pwən"
+          "pwən",
+          "biɨy"
         ],
         "mand2mc_nwh_forms": [
           "biun",
@@ -714,7 +715,7 @@
         "semantic_component": "貝"
       },
       "transliteration_latex": "{\\large{pur\\textsuperscript{˸conch}}},",
-      "render_latex": "賁\t%fen2 / bi4 / ben1 / fén\n{\\large{pur\\textsuperscript{˸conch}}},\n\\textit{biun};\t%0437a\n\\textit{pieH};\n\\textit{pwən};",
+      "render_latex": "賁\t%fen2 / bi4 / ben1 / fén\n{\\large{pur\\textsuperscript{˸conch}}},\n\\textit{biun};\t%0437a\n\\textit{pieH};\n\\textit{pwən};\n\\textit{biɨy};",
       "wiktionary_semantic_validation": {
         "semantic_component": "貝",
         "phonetic_component": "卉",
@@ -841,7 +842,57 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "biɨy",
+          "english": "a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 216, 符非切",
+              "url": "https://ytenx.org/kyonh/sieux/216/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "biun",
+          "english": "a three-legged turtle",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 458, 符分切",
+              "url": "https://ytenx.org/kyonh/sieux/458/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "pwən",
+          "english": "valiant; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 496, 博昆切",
+              "url": "https://ytenx.org/kyonh/sieux/496/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "pieH",
+          "english": "ornament; also a hexagram and surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2160, 彼義切",
+              "url": "https://ytenx.org/kyonh/sieux/2160/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "噴",
@@ -1484,7 +1535,21 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "賁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "piunH",
+          "english": "fall prostrate",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2585, 方問切",
+              "url": "https://ytenx.org/kyonh/sieux/2585/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "𩞑",
@@ -2184,7 +2249,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "biun"
+          "biun",
+          "phwən"
         ],
         "mand2mc_nwh_forms": [
           "biun"
@@ -2290,7 +2356,7 @@
         "semantic_component": "水"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{aq·}pur}},",
-      "render_latex": "濆\t%fen2\n{\\large{\\textsuperscript{aq·}pur}},\n\\textit{biun};\t%0437o",
+      "render_latex": "濆\t%fen2\n{\\large{\\textsuperscript{aq·}pur}},\n\\textit{biun};\t%0437o\n\\textit{phwən};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -2301,7 +2367,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "賁"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "biun",
+          "english": "the edge of water; also a river name",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 458, 符分切",
+              "url": "https://ytenx.org/kyonh/sieux/458/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "phwən",
+          "english": "spurting or spraying",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 500, 普魂切",
+              "url": "https://ytenx.org/kyonh/sieux/500/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "羵",
@@ -4518,5 +4610,23 @@
     "base_root": "pur",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The four exact 賁 heads cover a surname, turtle, valour and ornamentation. The first is not simply another reading for the hexagram. Exact 濆 has different definitions in its two cuts.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "33-29, p. 330"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 437"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 216, 458, 496, 500, 2160, 2585"
+      }
+    ]
   }
 }

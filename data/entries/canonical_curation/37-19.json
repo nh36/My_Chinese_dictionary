@@ -428,7 +428,33 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tship",
+          "english": "whisper slander",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3746, 七入切",
+              "url": "https://ytenx.org/kyonh/sieux/3746/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsip",
+          "english": "cross-reference to the whispering word",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3754, 子入切",
+              "url": "https://ytenx.org/kyonh/sieux/3754/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "緝",
@@ -639,7 +665,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "tship"
+          "tship",
+          "tsip"
         ],
         "mand2mc_nwh_forms": [
           "tship"
@@ -745,7 +772,7 @@
         "semantic_component": "艸"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{herb˸}sip}},",
-      "render_latex": "葺\t%qi4\n{\\large{\\textsuperscript{herb˸}sip}},\n\\textit{tship};\t%0688c",
+      "render_latex": "葺\t%qi4\n{\\large{\\textsuperscript{herb˸}sip}},\n\\textit{tship};\t%0688c\n\\textit{tsip};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -756,7 +783,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "咠"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "tship",
+          "english": "repair or patch",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3746, 七入切",
+              "url": "https://ytenx.org/kyonh/sieux/3746/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsip",
+          "english": "thatch",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3754, 子入切",
+              "url": "https://ytenx.org/kyonh/sieux/3754/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "輯",
@@ -1669,7 +1722,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "tsiep"
+          "tsiep",
+          "dzip"
         ],
         "mand2mc_nwh_forms": [
           "tsiep"
@@ -1725,7 +1779,7 @@
         "semantic_component": "木"
       },
       "transliteration_latex": "{\\large{\\textsuperscript{arb·}sip₂}},",
-      "render_latex": "檝\t%ji2\n{\\large{\\textsuperscript{arb·}sip₂}},\n\\textit{tsiep};\t%0688i",
+      "render_latex": "檝\t%ji2\n{\\large{\\textsuperscript{arb·}sip₂}},\n\\textit{tsiep};\t%0688i\n\\textit{dzip};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1736,7 +1790,33 @@
         "source": "ids_inferred_phonetic_parent",
         "phonetic_hint": "戢"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "dzip",
+          "english": "an oar",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3750, 秦入切",
+              "url": "https://ytenx.org/kyonh/sieux/3750/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "tsiep",
+          "english": "an oar, as for the preceding head",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3810, 即葉切",
+              "url": "https://ytenx.org/kyonh/sieux/3810/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -2595,5 +2675,23 @@
     "base_root": "sip",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The two exact cuts of 葺 distinguish patching and thatching. The two 咠 cuts cross-reference the whispering or slandering word. Both exact 檝 cuts denote an oar; exact 輯 has the harmony definition under 秦入.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "37-19, p. 357"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 688"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3746, 3750, 3754, 3810"
+      }
+    ]
   }
 }

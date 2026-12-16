@@ -654,7 +654,21 @@
             "reason": "no_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "cip",
+          "english": "hold, manage, guard or take into custody",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3748, 之入切",
+              "url": "https://ytenx.org/kyonh/sieux/3748/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "縶",
@@ -1080,7 +1094,8 @@
         "display_forms": [
           "nep",
           "ciep",
-          "cip"
+          "cip",
+          "dzip"
         ],
         "mand2mc_nwh_forms": [
           "nep",
@@ -1247,7 +1262,7 @@
         "semantic_component": "心"
       },
       "transliteration_latex": "{\\large{tip\\textsuperscript{˸cor}}},",
-      "render_latex": "慹\t%zhe2 / zhi2 / zhí\n{\\large{tip\\textsuperscript{˸cor}}},\n\\textit{nep};\t%0685h\n\\textit{ciep};\n\\textit{cip};",
+      "render_latex": "慹\t%zhe2 / zhi2 / zhí\n{\\large{tip\\textsuperscript{˸cor}}},\n\\textit{nep};\t%0685h\n\\textit{ciep};\n\\textit{cip};\n\\textit{dzip};",
       "wiktionary_semantic_validation": null,
       "hierarchy_assignment": {
         "status": "assigned-to-candidate-node",
@@ -1258,7 +1273,57 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "執"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "cip",
+          "english": "afraid",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3748, 之入切",
+              "url": "https://ytenx.org/kyonh/sieux/3748/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "dzip",
+          "english": "afraid",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3750, 秦入切",
+              "url": "https://ytenx.org/kyonh/sieux/3750/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "ciep",
+          "english": "motionless",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3820, 之涉切",
+              "url": "https://ytenx.org/kyonh/sieux/3820/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "nep",
+          "english": "motionless",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3835, 奴協切",
+              "url": "https://ytenx.org/kyonh/sieux/3835/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "蓻",
@@ -2187,7 +2252,8 @@
         "status": "mand2mc-authoritative",
         "authoritative_source": "mand2mc",
         "display_forms": [
-          "temH"
+          "temH",
+          "dep"
         ],
         "mand2mc_nwh_forms": [
           "temH"
@@ -2353,7 +2419,7 @@
         "semantic_component": "土"
       },
       "transliteration_latex": "{\\large{tip\\textsuperscript{˸terr}}},",
-      "render_latex": "墊\t%dian4 / diàn\n{\\large{tip\\textsuperscript{˸terr}}},\n\\textit{temH};\t%0685o",
+      "render_latex": "墊\t%dian4 / diàn\n{\\large{tip\\textsuperscript{˸terr}}},\n\\textit{temH};\t%0685o\n\\textit{dep};",
       "wiktionary_semantic_validation": {
         "semantic_component": "土",
         "phonetic_component": "執",
@@ -2391,7 +2457,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "執"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "temH",
+          "english": "low; also a place name in Baling",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3145, 都念切",
+              "url": "https://ytenx.org/kyonh/sieux/3145/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "dep",
+          "english": "a place name in Bazhong",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 3834, 徒協切",
+              "url": "https://ytenx.org/kyonh/sieux/3834/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "all_candidates": [
@@ -3585,5 +3677,23 @@
     "base_root": "tip",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "Fear and immobility are separately defined in the four exact 慹 entries. The two 墊 attested places are not one geographical gloss; the departed reading also gives ‘low’.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "37-08, p. 355"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 685"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 3145, 3748, 3750, 3820, 3834, 3835"
+      }
+    ]
   }
 }

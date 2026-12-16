@@ -442,7 +442,33 @@
             "reason": "explicit_i_medial"
           }
         ]
-      }
+      },
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "sen",
+          "english": "before or first; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 575, 蘇前切",
+              "url": "https://ytenx.org/kyonh/sieux/575/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "senH",
+          "english": "in 先後, wives of brothers or related wives; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 2694, 蘇佃切",
+              "url": "https://ytenx.org/kyonh/sieux/2694/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "毨",
@@ -1310,7 +1336,33 @@
         "source": "ids_parent_family_inference",
         "phonetic_hint": "先"
       },
-      "resolved_node_root": null
+      "resolved_node_root": null,
+      "reading_glosses": [
+        {
+          "status": "approved",
+          "reading": "seyX",
+          "english": "wash or bathe; also a surname",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1400, 先禮切",
+              "url": "https://ytenx.org/kyonh/sieux/1400/"
+            }
+          ]
+        },
+        {
+          "status": "approved",
+          "reading": "senX",
+          "english": "in 姑洗, a pitch-pipe standard",
+          "sources": [
+            {
+              "work": "廣韻",
+              "location": "小韻 1602, 蘇典切",
+              "url": "https://ytenx.org/kyonh/sieux/1602/"
+            }
+          ]
+        }
+      ]
     },
     {
       "character": "侁",
@@ -2751,5 +2803,23 @@
     "base_root": "syr",
     "ordinal": 1,
     "numbering_source": "document_order_occurrence"
+  },
+  "published_series_commentary": {
+    "status": "published",
+    "text": "The exact departing 先後 entry compares 娣姒 and does not repeat the independent level definition. The 先禮 washing head of 洗 is distinct from the pitch-standard name in 蘇典.",
+    "sources": [
+      {
+        "work": "Schuessler 2009",
+        "citation": "33-25, p. 329"
+      },
+      {
+        "work": "Karlgren",
+        "citation": "Grammata Serica Recensa 478"
+      },
+      {
+        "work": "廣韻",
+        "citation": "小韻 575, 1400, 1602, 2694"
+      }
+    ]
   }
 }
