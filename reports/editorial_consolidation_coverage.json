@@ -228,8 +228,8 @@
       },
       "notes_by_disposition": {
         "internal": 237,
-        "needs_classification": 65,
-        "public": 1
+        "needs_classification": 53,
+        "public": 13
       },
       "notes_by_scope": {
         "occurrence": 74,
@@ -252,8 +252,9 @@
         "unreviewed": 60
       },
       "reviewed_commentary_clauses": {
-        "editorial_instruction_with_public_explanation": 2,
-        "inherited_fanqie_interpretation": 5
+        "editorial_instruction_with_public_explanation": 14,
+        "inherited_fanqie_interpretation": 11,
+        "reviewed_unpaired_fanqie": 1
       },
       "senses": {
         "lexical_text": 539
@@ -1968,11 +1969,11 @@
     }
   },
   "commentary_wording_screen": {
-    "candidate_mentions": 556,
-    "candidate_series": 486,
+    "candidate_mentions": 551,
+    "candidate_series": 481,
     "cue_counts": {
       "Do not": 86,
-      "Keep": 358,
+      "Keep": 353,
       "Leave": 3,
       "Preserve": 61,
       "Retain": 46,
@@ -2006,8 +2007,8 @@
     },
     "notes_by_disposition": {
       "internal": 3276,
-      "needs_classification": 1117,
-      "public": 217
+      "needs_classification": 1105,
+      "public": 229
     },
     "notes_by_scope": {
       "comparison": 3,
@@ -2034,11 +2035,11 @@
       "verified": 60
     },
     "reviewed_commentary_clauses": {
-      "editorial_instruction_with_public_explanation": 382,
-      "inherited_fanqie_interpretation": 934,
+      "editorial_instruction_with_public_explanation": 394,
+      "inherited_fanqie_interpretation": 940,
       "reviewed_fanqie": 6,
       "reviewed_scholarly_clarification": 1,
-      "reviewed_unpaired_fanqie": 186
+      "reviewed_unpaired_fanqie": 187
     },
     "senses": {
       "lexical_text": 11910
@@ -2064,8 +2065,8 @@
   "frozen_tex_equivalence": {
     "baseline_ref": "scholarly-reconciliation-baseline",
     "reviewed_public_changes": {
-      "editorial_instruction_with_public_explanation": 382,
-      "inherited_fanqie_interpretation": 934,
+      "editorial_instruction_with_public_explanation": 394,
+      "inherited_fanqie_interpretation": 940,
       "reviewed_fanqie": 6,
       "reviewed_scholarly_clarification": 1
     },
@@ -2113,31 +2114,31 @@
       "reading": 14183,
       "translit": 9866
     },
-    "sha256": "972757c575fa0bf7a7cd508f0f13bbb99eb73c9ed4345804a03972c1d6b725e8"
+    "sha256": "cb6b4112c8d0c438ad959b1c0b730c77b270b8e867d37c9d8bbc82ca82304a45"
   },
   "suffixless_fanqie_screen": {
     "basis_counts": {
       "interposed_annotation": 2,
       "labelled_context": 75,
-      "manual_review": 7,
+      "manual_review": 8,
       "same_series_cut_spelling": 1092
     },
     "disposition_counts": {
-      "candidate": 553,
-      "reviewed_inherited_interpretation": 536,
+      "candidate": 547,
+      "reviewed_inherited_interpretation": 542,
       "reviewed_not_fanqie": 2,
-      "reviewed_unpaired": 85
+      "reviewed_unpaired": 86
     },
-    "distinct_spellings": 890,
+    "distinct_spellings": 891,
     "open_same_spelling_counts": {
-      "no_citation_cue": 553
+      "no_citation_cue": 547
     },
     "open_uncued_context_counts": {
-      "following_head_or_group_noun": 63,
-      "other": 195,
-      "reading_or_witness_description": 185,
+      "following_head_or_group_noun": 61,
+      "other": 193,
+      "reading_or_witness_description": 183,
       "relation_or_coordination": 110
     },
-    "screened_mentions": 1176
+    "screened_mentions": 1177
   }
 }
