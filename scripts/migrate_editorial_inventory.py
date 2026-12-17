@@ -12,7 +12,7 @@ import re
 from unicodedata import category
 
 from audit_retrospective_editions import extract_surface
-from editorial_model import (VERSION, earliest_verified, fanqie_evidence_cut, has_inherited_cut_source, mint_id,
+from editorial_model import (PRINTED_FOOTNOTES, VERSION, earliest_verified, fanqie_evidence_cut, has_inherited_cut_source, mint_id,
                              title_aliases, validate_inventory)
 from editorial_store import write_store
 from inventory_editorial_baseline import ROOT, reading_candidates
@@ -314,8 +314,12 @@ def replay(model: dict) -> str:
             root = model["occurrences"][node["occurrence"]]["transliterations"][node["root"]]
             parts.append(root["prefix"] + root["text"] + "}")
             continue
-        if "footnote" in node:
-            parts.append(r"\footnote{" + footnote_text(model["notes"], node["footnote"]) + "}")
+        archived = node.get("archived_note")
+        footnote = node.get("footnote")
+        if archived and model["notes"][archived]["kind"] in PRINTED_FOOTNOTES:
+            footnote = archived
+        if footnote:
+            parts.append(r"\footnote{" + footnote_text(model["notes"], footnote) + "}")
             continue
         if note_id := node.get("series_note") or node.get("archived_note"):
             parts.append(model["notes"][note_id]["text"])

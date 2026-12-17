@@ -153,6 +153,9 @@ python3 scripts/export_editorial_publication.py \
 Review the visible prose, footnotes, and source references as well as the
 lexical surfaces. Removing TeX comments and omitting private record fields
 does not identify unpublished material accidentally placed in visible prose.
+Apply reviewed wording to the structured note, including inherited footnotes,
+rather than patching preview TeX. Semantic rendering and its footnote audit
+use the reviewed wording; compatibility replay retains the original note.
 After reviewing the exact preview, export with the same `--inventory`,
 `--publication-dir` pointing to a new directory, and `--approved-sha256`
 set to the reviewed preview hash. The resulting build input contains only

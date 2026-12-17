@@ -14,7 +14,7 @@ from tempfile import TemporaryDirectory
 from editorial_model import FANQIE_CLAUSES, title_aliases, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import parse_braced, split_latex_comment
-from migrate_editorial_inventory import PROSE_MACRO, footnote_text, prose_nodes, replay
+from migrate_editorial_inventory import PROSE_MACRO, prose_nodes, replay
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -85,6 +85,32 @@ def comparison_arguments(comparison: dict) -> tuple[str, str]:
     return comparison["graph"], ", ".join(rf"\dictreading{{{reading}}}" for reading in comparison["readings"])
 
 
+def reviewed_prose(note: dict) -> str:
+    text, fragments, cursor = note["text"], [], 0
+    for clause in note.get("clauses", ()):
+        fragments.append(text[cursor:clause["start"]])
+        if clause["kind"] in FANQIE_CLAUSES:
+            cut = clause["fanqie"]
+            fragments.append(clause["original"].removesuffix(cut))
+            fragments.append(render_fanqie(clause["transcription"], cut))
+        elif clause["kind"] == "reviewed_unpaired_fanqie":
+            cut = clause["fanqie"]
+            fragments.append(clause["original"].removesuffix(cut))
+            fragments.append(rf"\dictcut{{{cut}}}")
+        else:
+            fragments.append(clause["public"])
+        cursor = clause["end"]
+    fragments.append(text[cursor:])
+    return "".join(fragments)
+
+
+def semantic_footnote(notes: dict, nid: str) -> str:
+    note = notes[nid]
+    if "body_note" in note:
+        return "~" + reviewed_prose(notes[note["body_note"]])
+    return reviewed_prose(note)
+
+
 def semantic_layout(model: dict, registry: dict):
     aliases = title_aliases(registry)
     names = sorted((alias for alias in aliases if alias.isascii()), key=lambda alias: (-len(alias), alias))
@@ -100,25 +126,10 @@ def semantic_layout(model: dict, registry: dict):
         if note_id := node.get("series_note"):
             note = model["notes"][note_id]
             if note["disposition"] != "internal":
-                text, fragments, cursor = note["text"], [], 0
-                for clause in note.get("clauses", ()):
-                    fragments.append(text[cursor:clause["start"]])
-                    if clause["kind"] in FANQIE_CLAUSES:
-                        cut = clause["fanqie"]
-                        fragments.append(clause["original"].removesuffix(cut))
-                        fragments.append(render_fanqie(clause["transcription"], cut))
-                    elif clause["kind"] == "reviewed_unpaired_fanqie":
-                        cut = clause["fanqie"]
-                        fragments.append(clause["original"].removesuffix(cut))
-                        fragments.append(rf"\dictcut{{{cut}}}")
-                    else:
-                        fragments.append(clause["public"])
-                    cursor = clause["end"]
-                fragments.append(text[cursor:])
                 commentary = note["kind"] == "published_series_commentary"
                 if commentary:
                     yield {"literal": r"\dictcommentary{"}
-                yield from prose_nodes("".join(fragments), aliases, model["series"], matcher=matcher)
+                yield from prose_nodes(reviewed_prose(note), aliases, model["series"], matcher=matcher)
                 if commentary:
                     yield {"literal": "}"}
         else:
@@ -164,7 +175,7 @@ def render_semantic(model: dict, registry: dict) -> str:
             continue
         if footnote := node.get("footnote"):
             note = model["notes"][footnote]
-            body = footnote_text(model["notes"], footnote)
+            body = semantic_footnote(model["notes"], footnote)
             nodes.append(rf"\dictcharfootnote{{{alphabetic_marker(note['number'])}}}{{{body}}}")
             continue
         reading = model["readings"][node["reading"]]
@@ -217,7 +228,7 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
                 expected.append(("attestation", label))
         elif fid := node.get("footnote"):
             expected.append(("charfootnote", alphabetic_marker(model["notes"][fid]["number"]),
-                             footnote_text(model["notes"], fid)))
+                             semantic_footnote(model["notes"], fid)))
         elif cid := node.get("comparison"):
             expected.append(("comparison", *comparison_arguments(model["comparisons"][cid])))
         if sense := node.get("sense") or node.get("sense_display"):

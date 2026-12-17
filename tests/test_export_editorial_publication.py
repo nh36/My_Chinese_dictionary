@@ -11,10 +11,34 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from export_editorial_publication import export_publication, load_publication, publication_payload
 from audit_editorial_inventory import verify_publication_projection
+from migrate_editorial_inventory import replay
 from render_editorial_book import main as render_main
 
 
 class EditorialPublicationTests(unittest.TestCase):
+    def test_reviewed_footnote_omits_private_wording_from_projection(self):
+        body = "Unreleased editorial correspondence."
+        model = {
+            "series": {},
+            "notes": {"note": {"number": 1, "text": body, "clauses": [
+                {"start": 0, "end": len(body), "kind": "reviewed_scholarly_clarification",
+                 "public": "Explanation of the displayed notation."},
+            ]}, "archived": {"kind": "printed_character_footnote", "text": "Editorial reminder."}},
+            "layout": [
+                {"literal": "\\begin{document}\n"},
+                {"footnote": "note"},
+                {"archived_note": "archived"},
+                {"literal": "\n\\end{document}\n"},
+            ],
+        }
+        with patch("export_editorial_publication.validate_inventory"):
+            tex, metadata = publication_payload(model, {"works": {}})
+        self.assertIn(b"\\dictcharfootnote{a}{Explanation of the displayed notation.}", tex)
+        self.assertNotIn(body.encode(), tex)
+        self.assertNotIn(b"Editorial reminder.", tex)
+        self.assertIn(r"\footnote{Editorial reminder.}", replay(model))
+        self.assertEqual(metadata["semantic_surface_counts"], {"charfootnote": 1})
+
     def test_export_requires_review_of_exact_surface_and_excludes_private_data(self):
         private = "PRIVATE-NOT-FOR-PRINT"
         archived = "FROZEN-REPLAY-ONLY"
