@@ -22,22 +22,28 @@ class EditorialPublicationTests(unittest.TestCase):
             "series": {},
             "notes": {"note": {"number": 1, "text": body, "clauses": [
                 {"start": 0, "end": len(body), "kind": "reviewed_scholarly_clarification",
-                 "public": "Explanation of the displayed notation."},
+                 "public": "The Shuowen explains the graph."},
             ]}, "archived": {"kind": "printed_character_footnote", "text": "Editorial reminder."}},
             "layout": [
                 {"literal": "\\begin{document}\n"},
                 {"footnote": "note"},
                 {"archived_note": "archived"},
+                {"sense_display": "sense"},
                 {"literal": "\n\\end{document}\n"},
             ],
+            "senses": {"sense": {"english": "a variant in the Shuowen",
+                                 "gloss_prefix": ""}},
         }
         with patch("export_editorial_publication.validate_inventory"):
-            tex, metadata = publication_payload(model, {"works": {}})
-        self.assertIn(b"\\dictcharfootnote{a}{Explanation of the displayed notation.}", tex)
+            tex, metadata = publication_payload(model, {"works": {
+                "shuowen": {"title": "說文解字", "pinyin": "Shuōwén jiězì", "aliases": ["Shuowen"]},
+            }})
+        self.assertIn(r"\dictcharfootnote{a}{The \dictwork{Shuōwén jiězì} explains the graph.}".encode(), tex)
+        self.assertIn(r"\dictgloss{a variant in the \dictwork{Shuōwén jiězì}}".encode(), tex)
         self.assertNotIn(body.encode(), tex)
         self.assertNotIn(b"Editorial reminder.", tex)
         self.assertIn(r"\footnote{Editorial reminder.}", replay(model))
-        self.assertEqual(metadata["semantic_surface_counts"], {"charfootnote": 1})
+        self.assertEqual(metadata["semantic_surface_counts"], {"charfootnote": 1, "gloss": 1})
 
     def test_export_requires_review_of_exact_surface_and_excludes_private_data(self):
         private = "PRIVATE-NOT-FOR-PRINT"

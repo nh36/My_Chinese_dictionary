@@ -178,8 +178,8 @@ every intended change from the frozen edition is justified. Do not publish
 an unreviewed preview or change the default build yet.
 
 Linkage is not claim classification. The review renderer normalizes
-recognized bare romanised titles inside these structured commentary
-passages only, preserving quotations, LaTeX arguments and URLs. Ambiguous
+recognized bare romanised titles in structured commentary, lexical glosses,
+and footnotes, preserving quotations, LaTeX arguments and URLs. Ambiguous
 names that also denote authors remain unchanged. Unclassified comments and
 unusual legacy typography remain in the replay data; the remaining fanqie
 review and the separate suffixless screen are described below. The normal canonical build does not yet

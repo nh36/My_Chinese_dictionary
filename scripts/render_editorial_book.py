@@ -111,7 +111,7 @@ def semantic_footnote(notes: dict, nid: str) -> str:
     return reviewed_prose(note)
 
 
-def semantic_layout(model: dict, registry: dict):
+def prose_tokenizer(model: dict, registry: dict):
     aliases = title_aliases(registry)
     names = sorted((alias for alias in aliases if alias.isascii()), key=lambda alias: (-len(alias), alias))
     matcher = PROSE_MACRO
@@ -120,6 +120,16 @@ def semantic_layout(model: dict, registry: dict):
         matcher = re.compile(PROSE_MACRO.pattern + "|" + protected
                              + r"|(?<![\w\\])(?P<bare_title>(?ai:" + "|".join(map(re.escape, names))
                              + r"))(?!\w)")
+    return lambda text: prose_nodes(text, aliases, model["series"], matcher=matcher)
+
+
+def title_markup(text: str, tokenize, registry: dict) -> str:
+    return "".join(rf"\dictwork{{{registry['works'][node['work']]['pinyin']}}}"
+                   if "work" in node else node.get("literal", node.get("baseline_markup", ""))
+                   for node in tokenize(text))
+
+
+def semantic_layout(model: dict, tokenize):
     for node in model["layout"]:
         if "archived_note" in node:
             continue
@@ -129,7 +139,7 @@ def semantic_layout(model: dict, registry: dict):
                 commentary = note["kind"] == "published_series_commentary"
                 if commentary:
                     yield {"literal": r"\dictcommentary{"}
-                yield from prose_nodes(reviewed_prose(note), aliases, model["series"], matcher=matcher)
+                yield from tokenize(reviewed_prose(note))
                 if commentary:
                     yield {"literal": "}"}
         else:
@@ -139,7 +149,8 @@ def semantic_layout(model: dict, registry: dict):
 def render_semantic(model: dict, registry: dict) -> str:
     nodes = []
     labels = set()
-    for node in semantic_layout(model, registry):
+    tokenize = prose_tokenizer(model, registry)
+    for node in semantic_layout(model, tokenize):
         if "literal" in node:
             nodes.append(node["literal"])
             continue
@@ -157,7 +168,7 @@ def render_semantic(model: dict, registry: dict) -> str:
             nodes.append(rf"\dictcomparison{{{graph}}}{{{readings}}}")
             continue
         if sense := node.get("sense_display"):
-            nodes.append(r"\dictgloss{" + model["senses"][sense]["english"] + "}")
+            nodes.append(r"\dictgloss{" + title_markup(model["senses"][sense]["english"], tokenize, registry) + "}")
             continue
         if graph := node.get("graph"):
             occurrence = model["occurrences"][graph]
@@ -175,7 +186,7 @@ def render_semantic(model: dict, registry: dict) -> str:
             continue
         if footnote := node.get("footnote"):
             note = model["notes"][footnote]
-            body = semantic_footnote(model["notes"], footnote)
+            body = title_markup(semantic_footnote(model["notes"], footnote), tokenize, registry)
             nodes.append(rf"\dictcharfootnote{{{alphabetic_marker(note['number'])}}}{{{body}}}")
             continue
         reading = model["readings"][node["reading"]]
@@ -184,7 +195,7 @@ def render_semantic(model: dict, registry: dict) -> str:
             nodes.append(rf"\dictattestation{{{label}}}")
             labels.add(label)
         if sense := node.get("sense"):
-            nodes.append(r"\space\dictgloss{" + model["senses"][sense]["english"] + "}")
+            nodes.append(r"\space\dictgloss{" + title_markup(model["senses"][sense]["english"], tokenize, registry) + "}")
         nodes.append(node.get("italic_suffix", ""))
     text = "".join(nodes)
     head, sep, body = text.partition(r"\begin{document}")
@@ -216,6 +227,7 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
                              comments_removed: bool = False) -> dict[str, int]:
     """Check ordered lexical, comparative and footnote surfaces in emitted TeX."""
     expected = []
+    tokenize = prose_tokenizer(model, registry)
     for node in model["layout"]:
         if graph := node.get("graph"):
             expected.append(("graph", model["occurrences"][graph]["graphic_expression"]))
@@ -228,11 +240,11 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
                 expected.append(("attestation", label))
         elif fid := node.get("footnote"):
             expected.append(("charfootnote", alphabetic_marker(model["notes"][fid]["number"]),
-                             semantic_footnote(model["notes"], fid)))
+                             title_markup(semantic_footnote(model["notes"], fid), tokenize, registry)))
         elif cid := node.get("comparison"):
             expected.append(("comparison", *comparison_arguments(model["comparisons"][cid])))
         if sense := node.get("sense") or node.get("sense_display"):
-            expected.append(("gloss", model["senses"][sense]["english"]))
+            expected.append(("gloss", title_markup(model["senses"][sense]["english"], tokenize, registry)))
     if comments_removed:
         expected = [tuple(remove_comment_text(value) for value in surface) for surface in expected]
 
