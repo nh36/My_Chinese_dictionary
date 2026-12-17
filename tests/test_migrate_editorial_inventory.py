@@ -471,6 +471,14 @@ class EditorialMigrationTests(unittest.TestCase):
         note, = model["notes"].values()
         self.assertEqual((note["scope"], note["target"]), ("comparison", child))
         self.assertFalse(model["exceptions"])
+        model["layout"].insert(0, {"literal": "\\begin{document}\n"})
+        semantic = render_semantic(model, registry)
+        matching = r"\dictcomparison{讕}{\dictreading{lan}, \dictreading{lanX}} < *g.ra:n"
+        self.assertIn(matching, semantic)
+        counts = verify_semantic_surfaces(model, registry, semantic)
+        self.assertEqual((counts["comparison"], counts["reading"]), (2, 1))
+        with self.assertRaisesRegex(ValueError, r"differs from the inventory \(comparison\)"):
+            verify_semantic_surfaces(model, registry, semantic.replace(matching, matching.replace("lanX", "lanH")))
 
     def test_semantic_review_uses_structured_graph_reading_and_apparatus(self):
         body = r"""\gsctarget{01-01}

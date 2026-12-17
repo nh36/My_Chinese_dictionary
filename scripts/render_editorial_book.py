@@ -14,7 +14,7 @@ from tempfile import TemporaryDirectory
 from editorial_model import FANQIE_CLAUSES, title_aliases, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import parse_braced, split_latex_comment
-from migrate_editorial_inventory import PROSE_MACRO, comparison_text, footnote_text, prose_nodes, replay
+from migrate_editorial_inventory import PROSE_MACRO, footnote_text, prose_nodes, replay
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,6 +31,7 @@ MACROS = r"""
 \newcommand{\dictscript}[1]{\raisebox{0.65ex}{\normalfont\dictsize{8}{10}#1}}
 \newcommand{\dicttranslit}[1]{{\rmfamily\dictsize{14}{17}\let\textsuperscript\dictscript#1}}
 \newcommand{\dictreading}[1]{{\fontsize{12}{14}\selectfont\itshape#1}}
+\newcommand{\dictcomparison}[2]{\dictgraph{#1} #2}
 \newcommand{\dictgloss}[1]{{\dictsize{10}{12}`#1'}}
 \newcommand{\dictattestation}[1]{\raisebox{-0.3ex}{\normalfont\dictsize{8}{10}#1}}
 \newcommand{\dictfanqie}[2]{\mbox{\dictreading{#1}\space\upshape(#2)}}
@@ -78,6 +79,10 @@ def alphabetic_marker(number: int) -> str:
         number, residue = divmod(number - 1, 26)
         marker = chr(ord("a") + residue) + marker
     return marker
+
+
+def comparison_arguments(comparison: dict) -> tuple[str, str]:
+    return comparison["graph"], ", ".join(rf"\dictreading{{{reading}}}" for reading in comparison["readings"])
 
 
 def semantic_layout(model: dict, registry: dict):
@@ -137,7 +142,8 @@ def render_semantic(model: dict, registry: dict) -> str:
             nodes.append(render_fanqie(node.get("interpretation"), fanqie))
             continue
         if cid := node.get("comparison"):
-            nodes.append(comparison_text(model["comparisons"][cid]))
+            graph, readings = comparison_arguments(model["comparisons"][cid])
+            nodes.append(rf"\dictcomparison{{{graph}}}{{{readings}}}")
             continue
         if sense := node.get("sense_display"):
             nodes.append(r"\dictgloss{" + model["senses"][sense]["english"] + "}")
@@ -197,7 +203,7 @@ def remove_comment_text(document: str) -> str:
 
 def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
                              comments_removed: bool = False) -> dict[str, int]:
-    """Check ordered lexical and footnote surfaces in emitted TeX against the records."""
+    """Check ordered lexical, comparative and footnote surfaces in emitted TeX."""
     expected = []
     for node in model["layout"]:
         if graph := node.get("graph"):
@@ -212,6 +218,8 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
         elif fid := node.get("footnote"):
             expected.append(("charfootnote", alphabetic_marker(model["notes"][fid]["number"]),
                              footnote_text(model["notes"], fid)))
+        elif cid := node.get("comparison"):
+            expected.append(("comparison", *comparison_arguments(model["comparisons"][cid])))
         if sense := node.get("sense") or node.get("sense_display"):
             expected.append(("gloss", model["senses"][sense]["english"]))
     if comments_removed:
@@ -220,7 +228,7 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
     _, boundary, body = document.partition(r"\begin{document}")
     if not boundary:
         raise ValueError("Semantic proof has no document boundary")
-    command = re.compile(r"(?<!\\)\\dict(graph|translit|reading|attestation|gloss|charfootnote)(?=\{)")
+    command = re.compile(r"(?<!\\)\\dict(graph|translit|reading|attestation|gloss|charfootnote|comparison)(?=\{)")
     actual = []
     end = 0
     for match in command.finditer(body):
@@ -231,7 +239,7 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
             continue
         macro = match[1]
         argument, end = parse_braced(body, match.end())
-        if macro == "charfootnote":
+        if macro in {"charfootnote", "comparison"}:
             text, end = parse_braced(body, end)
             actual.append((macro, argument, text))
         else:

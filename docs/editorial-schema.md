@@ -132,12 +132,15 @@ layout copy; the summary's presentation counts cover top-level nodes only.
 To package a release candidate from a private store, use
 `python3 scripts/render_editorial_book.py --inventory "$store" --release-dir "$scratch/candidate"`.
 The destination must be new. The build writes `book.tex`, `book.pdf` and
-`build-metadata.json` only after checking the ordered lexical and footnote
+`build-metadata.json` only after checking the ordered lexical, comparative and footnote
 surfaces against the inventory, a clean compile, and a Poppler check that
 every active series, including cross-references, has exactly one PDF
 destination. The metadata records input and artifact digests without
 copying the inventory or internal records. PDF timestamps and TeX/font
 versions can change the PDF digest without changing the scholarly edition.
+Comparative equations use the same upright graph and italic reading styles as
+lexical rows. They remain separate from lexical counts, and the equation's
+reconstruction and its footnote attachment are preserved.
 
 For the future public build input, generate a comment-free preview inside
 a private directory:
