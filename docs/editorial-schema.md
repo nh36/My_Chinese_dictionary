@@ -259,24 +259,24 @@ annotations. Both annotated forms (30-16 and 38-24) and the two bare
 surfaces unpaired, with recorded reasons. All 75 labelled candidates
 have a disposition. Two, the lexical expression 火齊 and the tone label
 去聲, are not fanqie. Across the full noncontiguous screen, including
-two manually anchored citations outside the original candidate set, 396
+two manually anchored citations outside the original candidate set, 406
 are paired and 76 retain the written cut without an unsupported reading.
 Paired bare cuts keep both written spellers and do not print the suffix
 supplied by the evidence record. All 280 same-series candidates with the
 immediate “at” or “under” priority cue now have a disposition. The remaining
-697 same-series string matches lack that cue. They can still be citations,
+687 same-series string matches lack that cue. They can still be citations,
 ordinary compounds or graph names; cue absence does not classify them.
 The detailed screen stays local; the public audit reports only aggregate counts.
 The residual review tiers use the immediate words on the same TeX line:
-269 matches follow a reading or witness descriptor such as “exact” or
-“departing”; 71 precede a head or group noun; 122 follow a relation or
-coordinating word; and 235 have none of these hints. Apply those rules in
+265 matches follow a reading or witness descriptor such as “exact” or
+“departing”; 71 precede a head or group noun; 118 follow a relation or
+coordinating word; and 233 have none of these hints. Apply those rules in
 that order so each open match belongs to one tier. Read the surrounding
 passage for each decision, including the last tier: the screen cannot
 infer a head, work, witness, or transcription.
 
 The closeout reviews complete passages and classifies their scope in the
-private working store. The first thirty-four series, 01-01 through 01-34, have
+private working store. The first forty series, 01-01 through 01-40, have
 been reviewed as series commentary; their relationships and contrasts
 depend on more than one graph or reading. The 古 passage separates
 graphic analysis, witness comparison and phonological interpretation
