@@ -209,6 +209,12 @@ A comment-free preview of the `7c34dbf36` inventory also clean-built to
 Pages 322, 362, and 401 show the intact annotated cuts and the two
 bare county-name cuts. This is a private preview, not the current release.
 
+The all-chapter private approval proof has 407 pages, all 1,300 active
+series destinations, and no missing-character diagnostics. Representative
+pages were inspected for image-backed graphs, multi-reading entries, nested
+comparisons, source subscripts, and footnote placement. The exact preview
+remains private pending authorial approval; the canonical build is unchanged.
+
 Reviewed commentary clauses retain the original instruction and its exact
 span in the archived passage, alongside its approved public explanation.
 The renderer substitutes only those reviewed spans; neighbouring claims
