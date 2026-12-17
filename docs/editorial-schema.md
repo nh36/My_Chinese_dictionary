@@ -278,14 +278,14 @@ infer a head, work, witness, or transcription.
 The closeout reviews complete passages and classifies their scope in the
 private working store. All 113 series in chapters one and two have been
 reviewed as series commentary, with no unreviewed cut candidates left
-in either chapter. Review has continued through 03-26.
+in either chapter. Review has continued through 03-36.
 The separate 31-record classification queue is closed: ten published
 series footnote bodies remain public, and 21 handwritten source records
 are retained internally. Internal prose intentionally present in the
 frozen edition can be referenced by an `archived_note` layout node:
 compatibility replay retains its original text, but semantic rendering
 omits it. Classification does not itself resolve any question recorded
-in an internal note. The remaining 1,159 classifications are full series
+in an internal note. The remaining 1,149 classifications are full series
 commentaries.
 
 The reviewed relationships and contrasts
