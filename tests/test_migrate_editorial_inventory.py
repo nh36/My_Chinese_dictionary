@@ -511,7 +511,9 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertEqual(paired["explicit_interpretation"], "kuH")
         self.assertEqual(paired["disposition"], "already_paired")
         self.assertNotIn(r"\dictreading{kuH}\dictattestation", rendered)
-        self.assertIn(r"\newcommand{\dictattestation}[1]{\textsuperscript", rendered)
+        self.assertIn(r"\newcommand{\dictattestation}[1]{\raisebox{-0.3ex}{\normalfont\dictsize{8}{10}", rendered)
+        self.assertIn(r"\dicthead{\dictgraph{\huge{古}}}", rendered)
+        self.assertIn(r"\dictcommentary{\dictwork{Guǎngyùn}", rendered)
         unglossed = body.replace(" ‘cause’", "")
         unglossed_document = document.replace(body, unglossed)
         updated = migrate(unglossed_document,
@@ -527,7 +529,7 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertEqual(alphabetic_marker(27), "aa")
         node, = [node for node in model["layout"] if "series_note" in node]
         model["notes"][node["series_note"]]["text"] = "Source comparison revised."
-        self.assertIn(r"\par Source comparison revised.", render_semantic(model, registry))
+        self.assertIn(r"\par \dictcommentary{Source comparison revised.}", render_semantic(model, registry))
         self.assertIn(r"\par Source comparison revised.", replay(model))
         model["notes"][node["series_note"]]["text"] = (
             r"Guangyun \parencite[Guangyun]{Guangyun} quotes ‘Jiyun’."

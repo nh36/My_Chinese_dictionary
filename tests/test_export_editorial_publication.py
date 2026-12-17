@@ -20,7 +20,8 @@ class EditorialPublicationTests(unittest.TestCase):
         model = {
             "series": {"01-01": {"kind": "table", "private": private}, "01-02": {"kind": "inactive"}},
             "notes": {
-                "note": {"text": "old wording", "disposition": "public", "clauses": [
+                "note": {"kind": "published_series_commentary", "text": "old wording",
+                         "disposition": "public", "clauses": [
                     {"start": 0, "end": 11, "kind": "editorial_instruction_with_public_explanation",
                      "public": "new wording", "original": private},
                 ]},
@@ -36,7 +37,7 @@ class EditorialPublicationTests(unittest.TestCase):
         }
         with patch("export_editorial_publication.validate_inventory"):
             tex, metadata = publication_payload(model, {"works": {}})
-        self.assertIn(b"Printed\\% sign %\nnew wording", tex)
+        self.assertIn(b"Printed\\% sign %\n\\dictcommentary{new wording}", tex)
         self.assertNotIn(b"old wording", tex)
         self.assertNotIn(private, tex.decode() + json.dumps(metadata))
         with tempfile.TemporaryDirectory() as tmp:

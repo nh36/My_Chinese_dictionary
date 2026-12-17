@@ -20,24 +20,36 @@ from migrate_editorial_inventory import PROSE_MACRO, comparison_text, footnote_t
 ROOT = Path(__file__).resolve().parents[1]
 MACROS = r"""
 % Semantic dictionary macros; page layout is inherited.
-\DeclareRobustCommand{\dictgraph}[1]{#1}
-\newcommand{\dicttranslit}[1]{\large{#1}}
-\newcommand{\dictreading}[1]{\textit{#1}}
-\newcommand{\dictgloss}[1]{{\upshape\fontsize{10}{12}\selectfont`#1'}}
-\newcommand{\dictattestation}[1]{\textsuperscript{\normalfont\upshape\scriptsize #1}}
-\newcommand{\dictfanqie}[2]{\mbox{\dictreading{#1}\space(#2)}}
-\newcommand{\dictcut}[1]{\mbox{#1}}
+\newcommand{\dictsize}[2]{\upshape\fontsize{#1}{#2}\selectfont}
+\newcommand{\dictgraphsize}{\dictsize{12}{14}}
+\DeclareRobustCommand{\dictgraph}[1]{{\dictgraphsize#1}}
+\newcommand{\dicthead}[1]{{\def\dictgraphsize{\dictsize{25}{28}}\let\huge\relax#1}}
+\newcommand{\dictsubhead}[1]{{\def\dictgraphsize{\dictsize{17}{20}}\let\Large\relax#1}}
+\providecommand{\textoversetlarge}[2]{}
+\renewcommand{\textoversetlarge}[2]{%
+  \begin{tabular}[b]{@{}c@{}}{\dictsize{8}{10}#1}\\[-0.2em]#2\end{tabular}}
+\newcommand{\dictscript}[1]{\raisebox{0.65ex}{\normalfont\dictsize{8}{10}#1}}
+\newcommand{\dicttranslit}[1]{{\rmfamily\dictsize{14}{17}\let\textsuperscript\dictscript#1}}
+\newcommand{\dictreading}[1]{{\fontsize{12}{14}\selectfont\itshape#1}}
+\newcommand{\dictgloss}[1]{{\dictsize{10}{12}`#1'}}
+\newcommand{\dictattestation}[1]{\raisebox{-0.3ex}{\normalfont\dictsize{8}{10}#1}}
+\newcommand{\dictfanqie}[2]{\mbox{\dictreading{#1}\space\upshape(#2)}}
+\newcommand{\dictcut}[1]{\mbox{\upshape#1}}
 \newcommand{\dictwork}[1]{\textit{#1}}
 \newcommand{\dictxref}[1]{\gsclink{#1}}
+\newcommand{\dictcommentary}[1]{\par\smallskip{\normalfont\dictsize{12}{14}#1\par}}
+\makeatletter
 \newcommand{\dictcharfootnote}[2]{%
   \begingroup
   \renewcommand{\thefootnote}{#1}%
   \renewcommand{\thempfootnote}{#1}%
-  \footnote[1]{#2}%
+  \def\@makefnmark{\hbox{\dictscript{\@thefnmark}}}%
+  \footnote[1]{\normalfont\dictsize{10}{12}#2}%
   \endgroup}
+\makeatother
 """
 SOURCE_LEGEND = (
-    r"\par\smallskip\noindent Source superscripts give the earliest exact attestation "
+    r"\par\smallskip\noindent Source subscripts give the earliest exact attestation "
     r"currently verified for the reading, not a claim that earlier witnesses lack it."
     r"\par\smallskip" "\n"
 )
@@ -96,7 +108,12 @@ def semantic_layout(model: dict, registry: dict):
                         fragments.append(clause["public"])
                     cursor = clause["end"]
                 fragments.append(text[cursor:])
+                commentary = note["kind"] == "published_series_commentary"
+                if commentary:
+                    yield {"literal": r"\dictcommentary{"}
                 yield from prose_nodes("".join(fragments), aliases, model["series"], matcher=matcher)
+                if commentary:
+                    yield {"literal": "}"}
         else:
             yield node
 
@@ -124,7 +141,14 @@ def render_semantic(model: dict, registry: dict) -> str:
             nodes.append(r"\dictgloss{" + model["senses"][sense]["english"] + "}")
             continue
         if graph := node.get("graph"):
-            nodes.append(r"\dictgraph{" + model["occurrences"][graph]["graphic_expression"] + "}")
+            occurrence = model["occurrences"][graph]
+            display = r"\dictgraph{" + occurrence["graphic_expression"] + "}"
+            role = occurrence["role"]
+            if role == "head":
+                display = rf"\dicthead{{{display}}}"
+            elif role == "subordinate_phonetic":
+                display = rf"\dictsubhead{{{display}}}"
+            nodes.append(display)
             continue
         if root := node.get("root"):
             root_text = model["occurrences"][node["occurrence"]]["transliterations"][root]["text"]
@@ -151,7 +175,7 @@ def render_semantic(model: dict, registry: dict) -> str:
         marker = r"\markright{Schuessler Series}"
         left, header, right = body.partition(marker)
         if not header:
-            raise ValueError("No dictionary heading at which to declare source superscripts")
+            raise ValueError("No dictionary heading at which to declare source subscripts")
         works = "; ".join(rf"{work['label']} = \dictwork{{{work['pinyin']}}}"
                           for work in registry["works"].values() if work.get("label") in labels)
         body = left + header + "\n" + SOURCE_LEGEND + r"\noindent " + works + r".\par" + right
