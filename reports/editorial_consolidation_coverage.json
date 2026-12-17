@@ -6,7 +6,7 @@
     "guangyun": {
       "specified_unverified": 14798,
       "unspecified": 258,
-      "verified": 11
+      "verified": 26
     },
     "hanshu": {
       "specified_unverified": 1,
@@ -60,7 +60,7 @@
       "attestation_records": {
         "specified_unverified": 931,
         "unspecified": 43,
-        "verified": 9
+        "verified": 24
       },
       "distinct_inventory": {
         "graphic_token_sequence_reading_pairs": 1007,
@@ -70,8 +70,8 @@
       },
       "notes_by_disposition": {
         "internal": 41,
-        "needs_classification": 84,
-        "public": 7
+        "needs_classification": 74,
+        "public": 17
       },
       "notes_by_scope": {
         "occurrence": 24,
@@ -83,27 +83,28 @@
         "subordinate_phonetic": 65
       },
       "reading_earliest_attestation": {
-        "earliest_currently_verified": 9,
-        "not_established": 1029
+        "earliest_currently_verified": 19,
+        "not_established": 1018,
+        "verified_but_not_ordered": 1
       },
       "reading_gloss_status": {
-        "missing": 52,
-        "present": 986
+        "missing": 46,
+        "present": 992
       },
       "reading_verification": {
-        "specified_unverified": 900,
-        "unreviewed": 129,
-        "verified": 9
+        "specified_unverified": 895,
+        "unreviewed": 123,
+        "verified": 20
       },
       "reviewed_commentary_clauses": {
-        "editorial_instruction_with_public_explanation": 76,
-        "inherited_fanqie_interpretation": 119,
+        "editorial_instruction_with_public_explanation": 96,
+        "inherited_fanqie_interpretation": 127,
         "reviewed_fanqie": 5,
         "reviewed_scholarly_clarification": 1,
-        "reviewed_unpaired_fanqie": 14
+        "reviewed_unpaired_fanqie": 16
       },
       "senses": {
-        "lexical_text": 986
+        "lexical_text": 992
       },
       "series": {
         "table": 73
@@ -1990,7 +1991,7 @@
     "attestation_records": {
       "specified_unverified": 15326,
       "unspecified": 940,
-      "verified": 11
+      "verified": 26
     },
     "comparisons": {
       "comparative_reading_surface": 15,
@@ -2007,8 +2008,8 @@
     },
     "notes_by_disposition": {
       "internal": 3255,
-      "needs_classification": 1329,
-      "public": 26
+      "needs_classification": 1319,
+      "public": 36
     },
     "notes_by_scope": {
       "comparison": 3,
@@ -2021,27 +2022,28 @@
       "subordinate_phonetic": 652
     },
     "reading_earliest_attestation": {
-      "earliest_currently_verified": 11,
-      "not_established": 14172
+      "earliest_currently_verified": 21,
+      "not_established": 14161,
+      "verified_but_not_ordered": 1
     },
     "reading_gloss_status": {
-      "missing": 2289,
-      "present": 11894
+      "missing": 2283,
+      "present": 11900
     },
     "reading_verification": {
-      "specified_unverified": 11223,
-      "unreviewed": 2949,
-      "verified": 11
+      "specified_unverified": 11218,
+      "unreviewed": 2943,
+      "verified": 22
     },
     "reviewed_commentary_clauses": {
-      "editorial_instruction_with_public_explanation": 132,
-      "inherited_fanqie_interpretation": 731,
+      "editorial_instruction_with_public_explanation": 152,
+      "inherited_fanqie_interpretation": 739,
       "reviewed_fanqie": 6,
       "reviewed_scholarly_clarification": 1,
-      "reviewed_unpaired_fanqie": 174
+      "reviewed_unpaired_fanqie": 176
     },
     "senses": {
-      "lexical_text": 11894
+      "lexical_text": 11900
     },
     "series": {
       "cross_reference": 2,
@@ -2064,8 +2066,8 @@
   "frozen_tex_equivalence": {
     "baseline_ref": "scholarly-reconciliation-baseline",
     "reviewed_public_changes": {
-      "editorial_instruction_with_public_explanation": 132,
-      "inherited_fanqie_interpretation": 731,
+      "editorial_instruction_with_public_explanation": 152,
+      "inherited_fanqie_interpretation": 739,
       "reviewed_fanqie": 6,
       "reviewed_scholarly_clarification": 1
     },
@@ -2084,9 +2086,9 @@
     "structured_transliteration_recovered": 6
   },
   "missing_gloss_review": {
-    "readings": 2289,
+    "readings": 2283,
     "reason_counts": {
-      "no_gloss_comparison": 1658,
+      "no_gloss_comparison": 1652,
       "only_other_readings_glossed_on_occurrence": 598,
       "same_graph_and_reading_in_other_series": 32,
       "same_graph_and_reading_in_series": 1
@@ -2106,38 +2108,38 @@
   },
   "semantic_tex_surfaces": {
     "ordered_counts": {
-      "attestation": 11,
+      "attestation": 21,
       "charfootnote": 26,
-      "gloss": 11894,
+      "gloss": 11900,
       "graph": 9902,
       "reading": 14183,
       "translit": 9866
     },
-    "sha256": "eb0756924fa82f2c290e69051c3c2748940cad6297cbe677d161c8dbce1601c0"
+    "sha256": "5a36d54ae40db39e732f8c001f6ad9e682716e52a7d583d5bfd2376cdbe766ec"
   },
   "suffixless_fanqie_screen": {
     "basis_counts": {
       "interposed_annotation": 2,
       "labelled_context": 75,
-      "manual_review": 1,
+      "manual_review": 2,
       "same_series_cut_spelling": 1092
     },
     "disposition_counts": {
-      "candidate": 762,
-      "reviewed_inherited_interpretation": 333,
+      "candidate": 753,
+      "reviewed_inherited_interpretation": 341,
       "reviewed_not_fanqie": 2,
-      "reviewed_unpaired": 73
+      "reviewed_unpaired": 75
     },
-    "distinct_spellings": 885,
+    "distinct_spellings": 886,
     "open_same_spelling_counts": {
-      "no_citation_cue": 762
+      "no_citation_cue": 753
     },
     "open_uncued_context_counts": {
       "following_head_or_group_noun": 74,
-      "other": 258,
-      "reading_or_witness_description": 290,
+      "other": 255,
+      "reading_or_witness_description": 284,
       "relation_or_coordination": 140
     },
-    "screened_mentions": 1170
+    "screened_mentions": 1171
   }
 }

@@ -511,6 +511,19 @@ class EditorialMigrationTests(unittest.TestCase):
         self.assertEqual(paired["explicit_interpretation"], "kuH")
         self.assertEqual(paired["disposition"], "already_paired")
         self.assertNotIn(r"\dictreading{kuH}\dictattestation", rendered)
+        self.assertIn(r"\newcommand{\dictattestation}[1]{\textsuperscript", rendered)
+        unglossed = body.replace(" ‘cause’", "")
+        unglossed_document = document.replace(body, unglossed)
+        updated = migrate(unglossed_document,
+                          {"entries": [{**manifest["entries"][0], "rendered_latex": unglossed}]},
+                          ledger, records, registry)
+        reading_node, = [n for n in updated["layout"] if n.get("reading")
+                         and updated["readings"][n["reading"]]["transcription"] == "kuH"]
+        reading_node["sense"] = "new-sense"
+        updated["senses"]["new-sense"] = {"reading": reading_node["reading"], "english": "cause"}
+        updated["readings"][reading_node["reading"]]["gloss_status"] = "present"
+        self.assertEqual(replay(updated), unglossed_document)
+        self.assertIn(r"\dictreading{kuH}\space\dictgloss{cause};", render_semantic(updated, registry))
         self.assertEqual(alphabetic_marker(27), "aa")
         node, = [node for node in model["layout"] if "series_note" in node]
         model["notes"][node["series_note"]]["text"] = "Source comparison revised."

@@ -329,7 +329,7 @@ def replay(model: dict) -> str:
         reading = model["readings"][node["reading"]]
         argument = node.get("legacy_argument", reading["transcription"] + node.get("italic_suffix", ""))
         parts.append(node["italic_prefix"] + argument + "}" if "italic_prefix" in node else argument)
-        if sense := node.get("sense"):
+        if (sense := node.get("sense")) and "gloss_prefix" in node:
             parts.append(node["gloss_prefix"] + model["senses"][sense]["english"] + "’")
     return "".join(parts)
 

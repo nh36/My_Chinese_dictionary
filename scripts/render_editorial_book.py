@@ -24,7 +24,7 @@ MACROS = r"""
 \newcommand{\dicttranslit}[1]{\large{#1}}
 \newcommand{\dictreading}[1]{\textit{#1}}
 \newcommand{\dictgloss}[1]{{\upshape\fontsize{10}{12}\selectfont`#1'}}
-\newcommand{\dictattestation}[1]{\textsubscript{\normalfont\upshape\scriptsize #1}}
+\newcommand{\dictattestation}[1]{\textsuperscript{\normalfont\upshape\scriptsize #1}}
 \newcommand{\dictfanqie}[2]{\mbox{\dictreading{#1}\space(#2)}}
 \newcommand{\dictcut}[1]{\mbox{#1}}
 \newcommand{\dictwork}[1]{\textit{#1}}
@@ -37,7 +37,7 @@ MACROS = r"""
   \endgroup}
 """
 SOURCE_LEGEND = (
-    r"\par\smallskip\noindent Source subscripts give the earliest exact attestation "
+    r"\par\smallskip\noindent Source superscripts give the earliest exact attestation "
     r"currently verified for the reading, not a claim that earlier witnesses lack it."
     r"\par\smallskip" "\n"
 )
@@ -151,7 +151,7 @@ def render_semantic(model: dict, registry: dict) -> str:
         marker = r"\markright{Schuessler Series}"
         left, header, right = body.partition(marker)
         if not header:
-            raise ValueError("No dictionary heading at which to declare source subscripts")
+            raise ValueError("No dictionary heading at which to declare source superscripts")
         works = "; ".join(rf"{work['label']} = \dictwork{{{work['pinyin']}}}"
                           for work in registry["works"].values() if work.get("label") in labels)
         body = left + header + "\n" + SOURCE_LEGEND + r"\noindent " + works + r".\par" + right

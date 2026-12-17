@@ -110,7 +110,7 @@ python3 scripts/render_editorial_book.py \
 directory with the checked-in bibliography and glyph images, without the
 canonical build artifacts. Add `--compatibility` to generate the frozen
 typography instead. The semantic edition uses 10 pt upright glosses, italic readings,
-qualified source subscripts and explicit alphabetic footnote marks scoped to
+qualified source superscripts and explicit alphabetic footnote marks scoped to
 each numbered series, including repeat blocks. Three notes are attached to
 their structured comparative examples in 13-26 without forcing those
 examples into the lexical inventory. The other
@@ -251,21 +251,30 @@ annotations. Both annotated forms (30-16 and 38-24) and the two bare
 surfaces unpaired, with recorded reasons. All 75 labelled candidates
 have a disposition. Two, the lexical expression 火齊 and the tone label
 去聲, are not fanqie. Across the full noncontiguous screen, including
-one manually anchored variant outside the original candidate set, 333
-are paired and 73 retain the written cut without an unsupported reading.
+two manually anchored citations outside the original candidate set, 341
+are paired and 75 retain the written cut without an unsupported reading.
 Paired bare cuts keep both written spellers and do not print the suffix
 supplied by the evidence record. All 280 same-series candidates with the
 immediate “at” or “under” priority cue now have a disposition. The remaining
-762 same-series string matches lack that cue. They can still be citations,
+753 same-series string matches lack that cue. They can still be citations,
 ordinary compounds or graph names; cue absence does not classify them.
 The detailed screen stays local; the public audit reports only aggregate counts.
 The residual review tiers use the immediate words on the same TeX line:
-290 matches follow a reading or witness descriptor such as “exact” or
+284 matches follow a reading or witness descriptor such as “exact” or
 “departing”; 74 precede a head or group noun; 140 follow a relation or
-coordinating word; and 258 have none of these hints. Apply those rules in
+coordinating word; and 255 have none of these hints. Apply those rules in
 that order so each open match belongs to one tier. Read the surrounding
 passage for each decision, including the last tier: the screen cannot
 infer a head, work, witness, or transcription.
+
+The closeout reviews complete passages and classifies their scope in the
+private working store. The first ten series, 01-01 through 01-10, have
+been reviewed as series commentary; their relationships and contrasts
+depend on more than one graph or reading. The 古 passage separates
+graphic analysis, witness comparison and phonological interpretation
+without formulaic headings. The 鼓 passage distinguishes the drum words
+from compounds in which the drum graph is semantic rather than phonetic.
+Archival notes and frozen compatibility replay remain unchanged.
 The 麻-rhyme cuts 側加切 and 鉏加切 and the 魚-rhyme cut 側魚切 are now
 paired from matching 䶥 records, not from other graphs under those cuts.
 The exact alternate cut 才都切 and the inconsistent 𧇣/𧇿 index spellings
@@ -407,7 +416,7 @@ differs by even one byte. Its recorded equivalence concerns the replay,
 not the semantic edition's typesetting and reviewed apparatus changes.
 The optional `--semantic-tex` comparison independently reads the emitted
 macros back in order and compares their arguments to the structured graph
-expressions, transliterations, readings, glosses, source subscripts and
+expressions, transliterations, readings, glosses, source labels and
 footnotes. It rejects a changed reading or a moved gloss even if counts
 are unchanged. It does not certify the surrounding prose, raw legacy
 comparisons, or pagination.
@@ -543,9 +552,16 @@ confirms 開 in the cited Song copy (image SHA-256
 The lexical gloss is retained and both readings of the gloss text are
 distinguished in the public commentary. This is a witness difference
 in the definition, not an additional lexical pronunciation.
-The remaining six unglossed readings and the vulgar form are explicit
-pilot candidates, not automatic additions. The collation does not
-change the inherited lexical record or upgrade its attestation status.
+The private editorial store now supplies reading-specific glosses for all
+six previously unglossed `kuH` displays. The fourteen existing readings
+have individual 澤存堂 witness attachments; 古暮切 is printed at the
+small-rhyme head, not repeated at each entry. 凅 also has a separate
+attachment to the Song copy, with its distinct definition. The fish-trap
+head has verified membership, but the initial uncertain wording of its
+definition was not transcribed as exact. The separately headed vulgar form
+is deferred: the consultation encoding is not yet secure enough to adopt
+as the witness graph. This accounts for all fifteen positions without
+adding a graphic occurrence or a reading.
 
 ### 孤 small-rhyme collation
 

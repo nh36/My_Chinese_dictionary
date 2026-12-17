@@ -35,11 +35,14 @@
     "shuowen-daxu": {"work": "shuowen", "name": "大徐本", "kind": "recension"}
   },
   "witnesses": {
+    "guangyun-ncl-01073": {"work": "guangyun", "edition": "guangyun-zecuntang", "shelfmark": "01073", "repository": "National Central Library", "kind": "printed_copy", "date_range": [1704, 1704]},
+    "guangyun-ndl-wa35-3": {"work": "guangyun", "shelfmark": "WA35-3", "repository": "National Diet Library", "kind": "printed_copy"},
     "qieyun-p5531": {"work": "qieyun", "shelfmark": "P.5531", "repository": "Bibliothèque nationale de France", "kind": "manuscript_fragment"},
     "qieyun-s2071": {"work": "qieyun", "shelfmark": "S.2071", "kind": "manuscript_fragment"},
     "tenrei-kosanji": {"work": "tenrei-bansho-meigi", "shelfmark": "高山寺本", "kind": "manuscript"}
   },
   "resources": {
+    "guangyun-cjkvi-sbgy": {"name": "CJKVI sbgy.xml (Zhou Zumo collation)", "kind": "transcription"},
     "suzuki-rhyme-book-database": {"name": "鈴木慎吾 篇韻データベース", "kind": "collation"},
     "ytenx": {"name": "韻典網", "kind": "transcription"},
     "mand2mc": {"name": "Mand2MC", "kind": "secondary_compilation"}
