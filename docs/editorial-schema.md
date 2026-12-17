@@ -109,9 +109,17 @@ python3 scripts/render_editorial_book.py \
 `--pdf-output` is optional. It runs `latexmk -xelatex` in a fresh temporary
 directory with the checked-in bibliography and glyph images, without the
 canonical build artifacts. Add `--compatibility` to generate the frozen
-typography instead. The semantic edition uses 10 pt upright glosses, italic readings,
-qualified source superscripts and explicit alphabetic footnote marks scoped to
-each numbered series, including repeat blocks. Three notes are attached to
+typography instead. The semantic edition uses upright graphs at 25 pt
+(principal), 17 pt (subordinate phonetic) or 12 pt (ordinary member),
+with the GSC number above the principal graph in upright 8 pt type.
+Transliterations use upright roman 14 pt type with upright 8 pt semantic
+superscripts and the existing 4.7 pt division overset. The 12 pt italic
+Middle Chinese reading is followed by its qualified upright 8 pt source
+subscript, then its upright 10 pt single-quoted gloss. Commentary follows
+the lexical display in 12 pt prose with modest spacing and no obligatory
+heading. Footnotes use upright 8 pt alphabetic superscripts scoped to each
+numbered series, including repeat blocks, and 10 pt prose bodies.
+Three notes are attached to
 their structured comparative examples in 13-26 without forcing those
 examples into the lexical inventory. The other
 printed footnotes comprise 13 character notes and 10 series notes about the
@@ -251,24 +259,24 @@ annotations. Both annotated forms (30-16 and 38-24) and the two bare
 surfaces unpaired, with recorded reasons. All 75 labelled candidates
 have a disposition. Two, the lexical expression 火齊 and the tone label
 去聲, are not fanqie. Across the full noncontiguous screen, including
-two manually anchored citations outside the original candidate set, 345
+two manually anchored citations outside the original candidate set, 362
 are paired and 75 retain the written cut without an unsupported reading.
 Paired bare cuts keep both written spellers and do not print the suffix
 supplied by the evidence record. All 280 same-series candidates with the
 immediate “at” or “under” priority cue now have a disposition. The remaining
-749 same-series string matches lack that cue. They can still be citations,
+732 same-series string matches lack that cue. They can still be citations,
 ordinary compounds or graph names; cue absence does not classify them.
 The detailed screen stays local; the public audit reports only aggregate counts.
 The residual review tiers use the immediate words on the same TeX line:
-282 matches follow a reading or witness descriptor such as “exact” or
-“departing”; 74 precede a head or group noun; 139 follow a relation or
-coordinating word; and 254 have none of these hints. Apply those rules in
+279 matches follow a reading or witness descriptor such as “exact” or
+“departing”; 74 precede a head or group noun; 132 follow a relation or
+coordinating word; and 247 have none of these hints. Apply those rules in
 that order so each open match belongs to one tier. Read the surrounding
 passage for each decision, including the last tier: the screen cannot
 infer a head, work, witness, or transcription.
 
 The closeout reviews complete passages and classifies their scope in the
-private working store. The first fourteen series, 01-01 through 01-14, have
+private working store. The first twenty series, 01-01 through 01-20, have
 been reviewed as series commentary; their relationships and contrasts
 depend on more than one graph or reading. The 古 passage separates
 graphic analysis, witness comparison and phonological interpretation
@@ -602,9 +610,28 @@ secure; it does not normalize the witness to those encodings.
 | `w137a0901`–`0905` | 𪕱, 瓠, 葫, 㾰, 魱 | Five `ḫu` matches. The alternate written form within the 𪕱 note and the alternate pronunciation in the 瓠 note do not add headed entries to this rhyme. |
 | `w137a1001`–`1006` | 箶, 䉉, 𥶜, 𧛞, 㯛, 虖 | Five `ḫu` matches. 䉉 is an additional head in the edge or ridge sense, distinct from its occurrence under 孤. Some wording in the 𥶜 and 𧛞 notes is not secure; membership does not establish a gloss for either. |
 
-Across 胡, 孤 and 顧, the collation accounts for all 73 headed positions:
-58 graph/reading matches, two authorial transcription differences, and
-13 graph candidates. This is a witness membership result. The spelling
-and definition exceptions above, the editorial treatment of credible
-gloss and graph additions, and any new structured witness attachments
-remain separate from the membership count.
+The private pilot now records a disposition for all 73 headed positions.
+Of the 58 existing graph/reading matches, 55 have an exact 澤存堂
+attachment; the printed strokes of 𪍒, 𥶜 and 𧛞 need further graphic
+collation before exact verification. 狐 and 弧 have witness attachments
+with the retained authorial `hu`, without adding a second lexical reading.
+The group cut supplies the context for these heads, not a separately
+printed fanqie. The two verified definitions for 凅 remain distinct.
+
+The 13 proposed graph additions are deferred, not counted as new
+lexical records. The vulgar 顧 spelling and the ancient spelling after
+乎 require secure glyph identification. The separate glue heading 𪏻
+requires comparison of its printed strokes against the related spellings.
+胍 and the two independently headed 䉉 positions need graph and phonetic
+analysis; their meanings do not supply a common phonetic history.
+𡗷, 𣲖, 𨬟, 箍 and 䐻 require a secure phonetic placement, not just a
+small-rhyme reading. The shrine and spirit head 𠷞 and the 𧇡息 head
+are already discussed in 01-01, but that discussion does not establish
+their lexical layout and graphic parents. The individual source positions,
+contexts and reasons are retained in the private pilot records.
+
+Sixteen reading-specific glosses were supplied for existing readings
+(four under 胡, six under 孤 and six under 顧). The structured pilot adds
+57 澤存堂 attachments and the separate NDL 凅 attachment. This is a
+source-position result, not complete gloss or graph coverage of the work.
+Edition-wide review still requires editorial acceptance of the workflow.
