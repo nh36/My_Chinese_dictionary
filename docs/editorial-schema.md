@@ -263,35 +263,34 @@ surfaces unpaired, with recorded reasons. All 75 labelled candidates
 have a disposition. Three are not fanqie: the lexical expression 火齊,
 the tone label 去聲, and the direct homophone notation 音移. Across the full
 noncontiguous screen, including 45 manually anchored citations outside the
-original candidate set, 890 are paired and 171 retain the written cut
+original candidate set, 902 are paired and 175 retain the written cut
 without an unsupported reading.
 Paired bare cuts keep both written spellers and do not print the suffix
 supplied by the evidence record. All 280 same-series candidates with the
 immediate “at” or “under” priority cue now have a disposition. The remaining
-150 same-series string matches lack that cue. They can still be citations,
+134 same-series string matches lack that cue. They can still be citations,
 ordinary compounds or graph names; cue absence does not classify them.
 The detailed screen stays local; the public audit reports only aggregate counts.
 The residual review tiers use the immediate words on the same TeX line:
-52 matches follow a reading or witness descriptor such as “exact” or
-“departing”; 18 precede a head or group noun; 32 follow a relation or
-coordinating word; and 48 have none of these hints. Apply those rules in
+45 matches follow a reading or witness descriptor such as “exact” or
+“departing”; 17 precede a head or group noun; 31 follow a relation or
+coordinating word; and 41 have none of these hints. Apply those rules in
 that order so each open match belongs to one tier. Read the surrounding
 passage for each decision, including the last tier: the screen cannot
 infer a head, work, witness, or transcription.
 
 The closeout reviews complete passages and classifies their scope in the
-private working store. The 1,089 series commentaries in chapters one through
-thirty-one have been reviewed, with no unreviewed cut candidates left in those
+private working store. The 1,129 series commentaries in chapters one through
+thirty-two have been reviewed, with no unreviewed cut candidates left in those
 chapters. The inactive 03-51 position and the active cross-references
-04-29 and 13-74 have no commentary to classify. Review through 32-12
-brings the total to 1,101.
+04-29 and 13-74 have no commentary to classify.
 The separate 31-record classification queue is closed: ten published
 series footnote bodies remain public, and 21 handwritten source records
 are retained internally. Internal prose intentionally present in the
 frozen edition can be referenced by an `archived_note` layout node:
 compatibility replay retains its original text, but semantic rendering
 omits it. Classification does not itself resolve any question recorded
-in an internal note. The remaining 197 classifications are full series
+in an internal note. The remaining 169 classifications are full series
 commentaries.
 
 The reviewed relationships and contrasts
