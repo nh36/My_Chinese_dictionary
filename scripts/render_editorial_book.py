@@ -90,6 +90,8 @@ def semantic_layout(model: dict, registry: dict):
                              + r"|(?<![\w\\])(?P<bare_title>(?ai:" + "|".join(map(re.escape, names))
                              + r"))(?!\w)")
     for node in model["layout"]:
+        if "archived_note" in node:
+            continue
         if note_id := node.get("series_note"):
             note = model["notes"][note_id]
             if note["disposition"] != "internal":

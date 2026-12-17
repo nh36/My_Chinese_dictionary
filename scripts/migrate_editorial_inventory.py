@@ -317,8 +317,8 @@ def replay(model: dict) -> str:
         if "footnote" in node:
             parts.append(r"\footnote{" + footnote_text(model["notes"], node["footnote"]) + "}")
             continue
-        if "series_note" in node:
-            parts.append(model["notes"][node["series_note"]]["text"])
+        if note_id := node.get("series_note") or node.get("archived_note"):
+            parts.append(model["notes"][note_id]["text"])
             continue
         if "comparison" in node:
             parts.append(comparison_text(model["comparisons"][node["comparison"]]))

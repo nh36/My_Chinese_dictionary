@@ -279,7 +279,16 @@ The closeout reviews complete passages and classifies their scope in the
 private working store. All 73 first-chapter series, 01-01 through 01-73, have
 been reviewed as series commentary, with no unreviewed cut candidates
 left in that chapter. Series 02-01 through 02-03 have also been reviewed.
-Their relationships and contrasts
+The separate 31-record classification queue is closed: ten published
+series footnote bodies remain public, and 21 handwritten source records
+are retained internally. Internal prose intentionally present in the
+frozen edition can be referenced by an `archived_note` layout node:
+compatibility replay retains its original text, but semantic rendering
+omits it. Classification does not itself resolve any question recorded
+in an internal note. The remaining 1,222 classifications are full series
+commentaries.
+
+The reviewed relationships and contrasts
 depend on more than one graph or reading. The 古 passage separates
 graphic analysis, witness comparison and phonological interpretation
 without formulaic headings. The 鼓 passage distinguishes the drum words

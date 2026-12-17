@@ -224,6 +224,7 @@ def validate_inventory(model: dict, registry: dict) -> None:
 
 def validate_layout(model: dict, registry: dict) -> None:
     targets = {"graph": model["occurrences"], "reading": model["readings"], "series_note": model["notes"],
+               "archived_note": model["notes"],
                "comparison": model.get("comparisons", {}), "sense_display": model["senses"],
                "footnote": model["notes"], "work": registry["works"], "cross_reference": model["series"]}
     kinds = targets.keys() | {"literal", "root", "fanqie"}
@@ -257,6 +258,8 @@ def validate_layout(model: dict, registry: dict) -> None:
         key = node[role]
         if role in targets and key not in targets[role]:
             raise ValueError(f"Unknown layout {role}: {key}")
+        if role == "archived_note" and model["notes"][key]["disposition"] != "internal":
+            raise ValueError(f"Archived layout note must be internal: {key}")
         if role == "root":
             owner = node.get("occurrence")
             if (owner, key) not in expected["root"]:

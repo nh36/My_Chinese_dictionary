@@ -17,6 +17,7 @@ from render_editorial_book import main as render_main
 class EditorialPublicationTests(unittest.TestCase):
     def test_export_requires_review_of_exact_surface_and_excludes_private_data(self):
         private = "PRIVATE-NOT-FOR-PRINT"
+        archived = "FROZEN-REPLAY-ONLY"
         model = {
             "series": {"01-01": {"kind": "table", "private": private}, "01-02": {"kind": "inactive"}},
             "notes": {
@@ -26,11 +27,13 @@ class EditorialPublicationTests(unittest.TestCase):
                      "public": "new wording", "original": private},
                 ]},
                 "internal": {"text": private, "disposition": "internal"},
+                "archived": {"text": archived, "disposition": "internal"},
             },
             "layout": [
                 {"literal": "\\begin{document}\nPrinted\\% sign %" + private + "\n"},
                 {"series_note": "note"},
                 {"series_note": "internal"},
+                {"archived_note": "archived"},
                 {"literal": "\n\\end{document}\n"},
             ],
             "attestations": {"a": {"locator": private}},
@@ -40,6 +43,7 @@ class EditorialPublicationTests(unittest.TestCase):
         self.assertIn(b"Printed\\% sign %\n\\dictcommentary{new wording}", tex)
         self.assertNotIn(b"old wording", tex)
         self.assertNotIn(private, tex.decode() + json.dumps(metadata))
+        self.assertNotIn(archived, tex.decode() + json.dumps(metadata))
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "publication"
             with self.assertRaisesRegex(ValueError, "approval does not match"):
