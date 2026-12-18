@@ -158,13 +158,16 @@ def reviewed_position(rid: str, decision: list, key: str, text: str, layers: lis
     return old, new, reason, placement
 
 
-def unique_position_keys(pairs: list) -> dict:
-    result = {}
-    for key, value in pairs:
-        if key in result:
-            raise ValueError(f"Duplicate graphic position root: {key}")
-        result[key] = value
-    return result
+def read_decisions(path: Path) -> dict:
+    def unique_keys(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError(f"Duplicate graphic decision key in {path.name}: {key}")
+            result[key] = value
+        return result
+
+    return json.loads(path.read_bytes(), object_pairs_hook=unique_keys)
 
 
 def anchored_matches(model: dict, selected: dict) -> list:
@@ -511,12 +514,12 @@ def main() -> None:
         fields = line.split("\t")
         if len(fields) >= 3 and not line.startswith("#"):
             ids[fields[1]].extend(part.split("[")[0] for part in fields[2:])
-    policy = load("data/editorial/graphic_pass1_batch2.json")
-    policy["convergences"] = load("data/editorial/graphic_pass1_convergences.json")
+    policy = read_decisions(ROOT / "data/editorial/graphic_pass1_batch2.json")
+    policy["convergences"] = read_decisions(ROOT / "data/editorial/graphic_pass1_convergences.json")
     anchored_additions = {}
     anchored_inventory = []
     for path in args.anchored_additions or ():
-        extra = json.loads(path.read_bytes())
+        extra = read_decisions(path)
         anchored_inventory.extend(extra.pop("inventory_additions", ()))
         if overlap := anchored_additions.keys() & extra.keys():
             raise ValueError(f"Duplicate graphic addition anchors: {sorted(overlap)}")
@@ -524,11 +527,11 @@ def main() -> None:
     policy["anchored_additions"] = anchored_additions
     policy["anchored_inventory_additions"] = anchored_inventory
     if args.anchored_convergences:
-        policy["anchored_convergences"] = json.loads(args.anchored_convergences.read_bytes())
+        policy["anchored_convergences"] = read_decisions(args.anchored_convergences)
     if args.han_review:
-        policy["han_review"] = json.loads(args.han_review.read_bytes())
+        policy["han_review"] = read_decisions(args.han_review)
     if args.position_review:
-        policy["position_review"] = json.loads(args.position_review.read_bytes(), object_pairs_hook=unique_position_keys)
+        policy["position_review"] = read_decisions(args.position_review)
     model, report = apply_batch(load_inventory(args.inventory), load("data/semantic_components/canonical_semantics.json"),
                                 policy, ids)
     if args.semantic_tex:

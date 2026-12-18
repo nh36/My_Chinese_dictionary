@@ -2,13 +2,14 @@ import json
 import unittest
 from pathlib import Path
 import sys
+from tempfile import TemporaryDirectory
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from audit_graphic_transliterations import apply_port
 from apply_graphic_transliteration_batch import (
     add_root, anchored_addition, apply_batch, classify_anchored_matches, classify_convergences, new_collisions, recover_root_owner,
-    unique_position_keys, verify_printed_labels,
+    read_decisions, verify_printed_labels,
 )
 from editorial_graphics import check_added_root, graphic_transliteration, root_anchor
 from migrate_editorial_inventory import replay
@@ -420,8 +421,19 @@ class GraphicPresentationTests(unittest.TestCase):
         decisions.append(decisions[0])
         with self.assertRaisesRegex(ValueError, "duplicate graphic position layers"):
             apply_batch(model, registry, policy, {})
-        with self.assertRaisesRegex(ValueError, "Duplicate graphic position root"):
-            json.loads('{"fix": [], "fix": []}', object_pairs_hook=unique_position_keys)
+
+    def test_decision_manifests_reject_duplicate_readings_and_nested_anchors(self):
+        cases = [
+            ('{"reading-a": ["first"], "reading-a": ["second"]}', "reading-a"),
+            ('{"provisional_roots": {"root-a": ["first"], "root-a": ["second"]}}', "root-a"),
+        ]
+        with TemporaryDirectory() as directory:
+            manifest = Path(directory) / "decisions.json"
+            for content, key in cases:
+                with self.subTest(key=key):
+                    manifest.write_text(content, encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, rf"Duplicate graphic decision key in decisions\.json: {key}"):
+                        read_decisions(manifest)
 
     def test_exact_provisional_root_replacement_cannot_overwrite_an_established_root(self):
         inherited = r"xx\textoverset{x}{x}"
