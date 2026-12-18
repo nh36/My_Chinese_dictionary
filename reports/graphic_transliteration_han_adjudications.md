@@ -1,6 +1,6 @@
 # Pass 1 — source-backed Han-layer adjudication
 
-The [decision register](../data/editorial/graphic_pass1_han_adjudications.json) applies eight further corrections without changing a reading or phonetic base. The cumulative total is 89 of 96 Han-bearing occurrences replaced; seven remain as explicit scholarly holds, not as approved notation. This does not close Pass 1.
+The [decision register](../data/editorial/graphic_pass1_han_adjudications.json) applies nine further corrections without changing a reading or phonetic base. The cumulative total is 90 of 96 Han-bearing occurrences replaced; six remain as explicit scholarly holds, not as approved notation. This does not close Pass 1.
 
 | Occurrence | Decision and evidence |
 |---|---|
@@ -15,7 +15,7 @@ The [decision register](../data/editorial/graphic_pass1_han_adjudications.json) 
 
 The remaining candidates have distinct reasons for holding. In 藝 the *Jíyùn* variant of 埶 supports planting but does not explain the later 云 ([B00538-003](https://dict.variants.moe.edu.tw/dictView.jsp?ID=55903&la=0)). In 賾 the *Yùpiān* classification under 𦣞 does not establish a jaw determiner ([B04831](https://dict.variants.moe.edu.tw/dictView.jsp?ID=71997&la=0)). For 靜 the transmitted phonetic is 爭, not a determiner ([A04502](https://dict.variants.moe.edu.tw/dictView.jsp?ID=49802&la=1)). For [寧](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf//search.php?word=%E5%AF%A7), the relation of 丂 to the received shape is better established than its interpretation as a breath component.
 
-The CUHK accounts of [翊/翌](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%BF%8C) and [卿](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf//search.php?word=%E5%8D%BF) distinguish loans, historical phonetics, and earlier and later forms. Those distinctions preclude a one-character conversion into a Latin determiner. In 㓄 the *Guǎngyùn* senses are digging and reddish-black ([C00433](https://dict.variants.moe.edu.tw/dictView.jsp?ID=79214&la=0)); neither establishes 冘 as semantic.
+For [卿](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%8D%BF), the existing `coram` denotes the paired facing figures, not ordinary `hom`. The transmitted paired figure and the early meal interpretation support the graphic label without making the meal scene the proven origin of every official use. In [翊/翌](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%BF%8C), competing accounts still preclude converting the inherited spelling straight into a Latin determiner. In 㓄 the *Guǎngyùn* senses are digging and reddish-black ([C00433](https://dict.variants.moe.edu.tw/dictView.jsp?ID=79214&la=0)); neither establishes 冘 as semantic.
 
 For 賾, the [reported *Jīngdiǎn shìwén* variant 嘖](https://zi.tools/zi/%E8%B3%BE) in the Jing recension of the *Yìjīng* places the same obscurity word in a graph with 口, while the *Shuōwén* analyzes that graph's shouting word with 口 and phonetic 責. The textual variant supports considering substitution or loan; it does not transfer the mouth or shouting interpretation to 賾 or establish `ment` there.
 
