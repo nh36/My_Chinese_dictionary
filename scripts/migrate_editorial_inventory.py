@@ -312,6 +312,8 @@ def replay(model: dict) -> str:
             continue
         if "root" in node:
             root = model["occurrences"][node["occurrence"]]["transliterations"][node["root"]]
+            if "graphic_addition" in root:
+                continue
             parts.append(root["prefix"] + root["text"] + "}")
             continue
         archived = node.get("archived_note")

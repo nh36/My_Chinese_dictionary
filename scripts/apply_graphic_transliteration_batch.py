@@ -1,0 +1,235 @@
+"""Apply the second Pass 1 batch and record scoped decisions and remaining candidates."""
+
+import argparse
+from collections import Counter, defaultdict
+from copy import deepcopy
+import json
+from pathlib import Path
+
+from audit_graphic_transliterations import has_han, surface_key
+from editorial_graphics import SUPERSCRIPT, graphic_transliteration, root_anchor
+from editorial_store import ROOT, load_inventory, write_store
+
+
+def graph_key(occurrence: dict) -> str:
+    return occurrence["series"] + " " + "".join(occurrence["graph_tokens"])
+
+
+def add_root(model: dict, oid: str, reading: str, text: str, evidence: str) -> dict:
+    occurrence = model["occurrences"][oid]
+    if occurrence.get("transliterations"):
+        raise ValueError(f"Graphic addition already has a root: {graph_key(occurrence)}")
+    root = {"text": text, "graphic_addition": {"decision": "GT-004", "evidence": evidence, "reading": reading}}
+    rid = "graphic-root-" + root_anchor(oid + ":" + reading)[:24]
+    occurrence["transliterations"] = {rid: root}
+    return {"root": rid, "occurrence": oid}
+
+
+def new_collisions(entries: list, field: str) -> list:
+    groups = defaultdict(list)
+    for row in entries:
+        groups[surface_key(row[field])].append(row)
+    return [
+        {"surface": surface, "members": [{k: row[k] for k in ("occurrence", "key", "before", field)}
+                                         for row in group]}
+        for surface, group in sorted(groups.items())
+        if len({surface_key(row["before"]) for row in group}) > 1
+    ]
+
+
+def classify_convergences(groups: list, decisions: dict) -> None:
+    seen = set()
+    for group in groups:
+        key = "|".join(sorted({member["key"] for member in group["members"]}))
+        decision = decisions.get(key)
+        if key in seen or decision not in {"shared_notation", "intentional_variant", "unresolved_inherited_label"}:
+            raise ValueError(f"Unreviewed convergence: {key}")
+        group["disposition"] = decision
+        seen.add(key)
+    if stale := decisions.keys() - seen:
+        raise ValueError(f"Stale convergence decisions: {sorted(stale)}")
+
+
+def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[dict, dict]:
+    result = deepcopy(source)
+    labels = defaultdict(set)
+    inventory = {item["abbreviation"]: item for item in registry["items"]}
+    for item in registry["items"]:
+        labels[item["graph_raw"]].add(item["abbreviation"])
+    result["graphic_inventory"] = [{k: inventory[label][k] for k in ("graph_raw", "abbreviation", "expanded_latin")}
+                                   for label in policy["graphic_inventory_additions"]]
+    occurrences = result["occurrences"]
+    explicit = set(policy["explicit_edits"])
+    han_special = set(policy["han_hold"]) | set(policy["han_overrides"])
+    defaults = Counter()
+    dispositions, entries = [], []
+
+    def disposition(kind, state, oid, key, old, new, evidence):
+        dispositions.append({"kind": kind, "status": state, "occurrence": oid, "key": key,
+                             "inherited": old, "display": new, "evidence": evidence})
+
+    for node in result["layout"]:
+        if "root" not in node:
+            continue
+        oid, rid = node["occurrence"], node["root"]
+        occurrence = occurrences[oid]
+        root = occurrence["transliterations"][rid]
+        before = graphic_transliteration(root)
+        key = graph_key(occurrence)
+        graphs = occurrence["graph_tokens"]
+        edits = []
+        scoped = policy["explicit_edits"].get(key)
+        if scoped and (not scoped[0] or scoped[0] in SUPERSCRIPT.findall(before)):
+            if key not in explicit:
+                raise ValueError(f"Ambiguous scoped edit at {key}")
+            explicit.remove(key)
+            old, new, reason = scoped
+            old_explicit = old
+            edits.append([old, new])
+            disposition("scoped", "implemented", oid, key, old, new, reason)
+        else:
+            old_explicit = None
+        for label in SUPERSCRIPT.findall(before):
+            part = label.rstrip(":˸")
+            if label != part and part in policy["default_prefixes"]:
+                defaults[part] += 1
+                visible = set(policy["default_prefixes"][part])
+                if label == old_explicit:
+                    disposition("default", "superseded_by_scoped_correction", oid, key, label, None,
+                                "The inherited label itself requires revision; see the scoped determination.")
+                elif any(visible & set(d) for graph in graphs for d in ids.get(graph, [])):
+                    edits.append([label, part + "·"])
+                    disposition("default", "implemented", oid, key, label, part + "·",
+                                "Inherited determiner and visible local decomposition agree; ordinary position.")
+                else:
+                    disposition("default", "unresolved", oid, key, label, label,
+                                "The expected component is not explicit in the local decomposition; review the inherited layer.")
+            if has_han(label):
+                han_special.discard(key)
+                base = label.strip("·:˸")
+                if key in policy["han_hold"]:
+                    disposition("han", "unresolved", oid, key, label, label, policy["han_hold"][key])
+                    continue
+                matches = labels[base]
+                use = policy["han_overrides"].get(key)
+                if not use and len(matches) == 1:
+                    use = next(iter(matches))
+                if not use:
+                    raise ValueError(f"Han placeholder without a disposition: {key} {label}")
+                new = "·" + use if label[0] in "·:˸" else use + "·"
+                edits.append([label, new])
+                reason = "Confirmed variant or approved determiner mapping." if key in policy["han_overrides"] else (
+                    "Use the registered Latin label for the same inherited graphic layer; no phonetic reassignment.")
+                disposition("han", "implemented", oid, key, label, new, reason)
+        if edits:
+            if root["text"] != before:
+                raise ValueError(f"Overlapping decision batches at {key}")
+            if any(new.strip("·:ˣ") not in inventory for _, new in edits):
+                raise ValueError(f"Unregistered replacement at {key}")
+            root["graphic_presentation"] = {"decision": "GT-008", "anchor": root_anchor(root["text"]), "edits": edits}
+        after = graphic_transliteration(root)
+        hypothetical = SUPERSCRIPT.sub(
+            lambda match: r"\textsuperscript{" + (
+                match[1].replace("˸", "·").replace(":", "·")
+                if match[1].strip("˸:") in inventory and match[1].strip("˸:") not in {"prior", "discr"}
+                else match[1]) + "}", before)
+        entries.append({"occurrence": oid, "root": rid, "key": key, "before": before,
+                        "after": after, "hypothetical": hypothetical})
+    if explicit or han_special or sum(defaults.values()) != policy["expected_default_candidates"]:
+        raise ValueError(f"Batch inputs have drifted: {sorted(explicit | han_special)}, {defaults}")
+
+    remaining = {f"{series} {g}": text for series, rows in policy["additions"].items() for g, text in rows.items()}
+    first_reading = set()
+    new_layout = []
+    for node in result["layout"]:
+        if reading := node.get("reading"):
+            oid = result["readings"][reading]["occurrence"]
+            occurrence = occurrences[oid]
+            key = graph_key(occurrence)
+            if oid not in first_reading and key in remaining and not occurrence.get("transliterations"):
+                evidence = ("Author-approved shared graphic value with 瞷." if key == "23-05 瞯" else
+                            "Retained series hierarchy and received graphic analysis; preserve the established phonetic value.")
+                value = remaining.pop(key)
+                left, sep, right = value.partition("·")
+                if value.startswith(r"\textsuperscript{"):
+                    if any(label.strip("·:ˣ") not in inventory for label in SUPERSCRIPT.findall(value)):
+                        raise ValueError(f"Unregistered added determiner: {key}")
+                elif sep:
+                    if left in inventory:
+                        value = r"\textsuperscript{" + left + "·}" + right
+                    elif right in inventory:
+                        value = left + r"\textsuperscript{·" + right + "}"
+                    else:
+                        raise ValueError(f"Unregistered added determiner: {key}")
+                new_layout.append(add_root(result, oid, reading, value, evidence))
+                disposition("addition", "implemented", oid, key, None, value, evidence)
+            first_reading.add(oid)
+        new_layout.append(node)
+    if remaining:
+        raise ValueError(f"Missing addition anchors: {sorted(remaining)}")
+    result["layout"] = new_layout
+
+    first = set()
+    missing = []
+    for node in result["layout"]:
+        oid = node.get("graph")
+        if oid not in first_reading:
+            continue
+        o = occurrences[oid]
+        key, tokens = graph_key(o), tuple(o["graph_tokens"])
+        if not o.get("transliterations"):
+            parent = occurrences.get(o.get("parent"), {})
+            parent_values = [root["text"] for root in parent.get("transliterations", {}).values()]
+            if not parent:
+                obstacle = "No established root at this principal head; series value requires review."
+            elif any(r"\textoverset{x}{x}" in value for value in parent_values):
+                obstacle = "Parent carries a provisional division placeholder, not an authorized phonetic value."
+            elif not parent_values:
+                obstacle = "Parent lacks a structured root; retain the graphic attachment pending the series analysis."
+            elif len(parent_values) > 1:
+                obstacle = "Parent offers multiple values; evidence is needed to select the applicable value."
+            else:
+                obstacle = "Parent has a value, but its transfer or the function of an additional layer is not yet adjudicated."
+            missing.append({"occurrence": oid, "key": key, "first_graph_key": tokens not in first,
+                            "status": "unresolved" if key != "20-01 闊" else "comparative",
+                            "parent": graph_key(parent) if parent else None, "parent_values": parent_values,
+                            "evidence": policy["missing_evidence"].get(key, obstacle)})
+        first.add(tokens)
+    applied = new_collisions(entries, "after")
+    classify_convergences(applied, policy["convergences"])
+    return result, {
+        "default_candidates": dict(defaults),
+        "dispositions": dispositions,
+        "counts": {kind: dict(Counter(d["status"] for d in dispositions if d["kind"] == kind))
+                   for kind in sorted({d["kind"] for d in dispositions})},
+        "hypothetical_punctuation_edits": sum(a["before"] != a["hypothetical"] for a in entries),
+        "hypothetical_collisions": new_collisions(entries, "hypothetical"),
+        "applied_collisions": applied,
+        "added_roots": sum(d["kind"] == "addition" for d in dispositions),
+        "missing_roots": missing,
+    }
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--inventory", required=True, type=Path)
+    parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--store", type=Path, help="new private working store")
+    args = parser.parse_args()
+    load = lambda name: json.loads((ROOT / name).read_bytes())
+    ids = defaultdict(list)
+    for line in (ROOT / "data/raw/cjkvi_ids.txt").read_text(encoding="utf-8").splitlines():
+        fields = line.split("\t")
+        if len(fields) >= 3 and not line.startswith("#"):
+            ids[fields[1]].extend(part.split("[")[0] for part in fields[2:])
+    policy = load("data/editorial/graphic_pass1_batch2.json")
+    policy["convergences"] = load("data/editorial/graphic_pass1_convergences.json")
+    model, report = apply_batch(load_inventory(args.inventory), load("data/semantic_components/canonical_semantics.json"),
+                                policy, ids)
+    if args.store:
+        write_store(model, args.store, load("data/editorial/lexicographical_sources.json"))
+    args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

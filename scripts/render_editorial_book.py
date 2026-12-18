@@ -55,6 +55,18 @@ SOURCE_LEGEND = (
     r"currently verified for the reading, not a claim that earlier witnesses lack it."
     r"\par\smallskip" "\n"
 )
+GRAPHIC_INVENTORY_END = "\\end{itemize}\n\\end{spacing}\n\\end{multicols*}"
+
+
+def graphic_inventory_rows(model: dict) -> list[str]:
+    rows = []
+    for item in model.get("graphic_inventory", []):
+        graph, label, latin = (item[key] for key in ("graph_raw", "abbreviation", "expanded_latin"))
+        if not (re.fullmatch(r"[^\x00-\x7f\s]+", graph) and re.fullmatch(r"[a-z]+", label)
+                and re.fullmatch(r"[a-z]+", latin)):
+            raise ValueError("Invalid added graphic inventory row")
+        rows.append(rf"\item {graph} \textbf{{{label}}} {latin}")
+    return rows
 
 
 def reading_attestation_label(reading: dict, attestations: dict, registry: dict) -> str | None:
@@ -182,8 +194,10 @@ def render_semantic(model: dict, registry: dict) -> str:
             nodes.append(display)
             continue
         if root := node.get("root"):
-            root_text = graphic_transliteration(model["occurrences"][node["occurrence"]]["transliterations"][root])
-            nodes.append(r"\dicttranslit{" + root_text + "}")
+            record = model["occurrences"][node["occurrence"]]["transliterations"][root]
+            nodes.append(r"\dicttranslit{" + graphic_transliteration(record) + "}")
+            if "graphic_addition" in record:
+                nodes.append(r",\space ")
             continue
         if footnote := node.get("footnote"):
             note = model["notes"][footnote]
@@ -202,6 +216,10 @@ def render_semantic(model: dict, registry: dict) -> str:
     head, sep, body = text.partition(r"\begin{document}")
     if not sep:
         raise ValueError("Editorial document layout has no document boundary")
+    if rows := graphic_inventory_rows(model):
+        if body.count(GRAPHIC_INVENTORY_END) != 1:
+            raise ValueError("Graphic inventory list has no unique insertion point")
+        body = body.replace(GRAPHIC_INVENTORY_END, "\n".join(rows) + "\n" + GRAPHIC_INVENTORY_END)
     if labels:
         marker = r"\markright{Schuessler Series}"
         left, header, right = body.partition(marker)

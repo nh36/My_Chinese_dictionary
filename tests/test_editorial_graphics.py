@@ -5,10 +5,44 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from audit_graphic_transliterations import apply_port
-from editorial_graphics import graphic_transliteration
+from apply_graphic_transliteration_batch import add_root, classify_convergences, new_collisions
+from editorial_graphics import check_added_root, graphic_transliteration, root_anchor
 
 
 class GraphicPresentationTests(unittest.TestCase):
+    def test_scoped_edits_keep_multiple_layers_overset_and_subscript(self):
+        inherited = r"\textsuperscript{hom·}{\textsuperscript{vest˸}}k\textoverset{b}{a}ṅ₂"
+        decision = {"decision": "GT-008", "anchor": root_anchor(inherited),
+                    "edits": [["vest˸", "vestˣ"], ["", "·av"]]}
+        self.assertEqual(graphic_transliteration({"text": inherited, "graphic_presentation": decision}),
+                         inherited.replace("vest˸", "vestˣ") + r"\textsuperscript{·av}")
+        with self.assertRaisesRegex(ValueError, "Stale"):
+            graphic_transliteration({"text": inherited + "₃", "graphic_presentation": decision})
+
+    def test_added_roots_are_stable_and_reject_arbitrary_tex(self):
+        model = {"occurrences": {"o": {"series": "23-05", "graph_tokens": ["瞯"]}}}
+        node = add_root(model, "o", "r", r"\textsuperscript{ocul·}ken", "Shared graphic value.")
+        root = model["occurrences"]["o"]["transliterations"][node["root"]]
+        check_added_root(root)
+        self.assertEqual(root["graphic_addition"]["reading"], "r")
+        with self.assertRaisesRegex(ValueError, "Invalid added"):
+            check_added_root({**root, "text": r"\input{unchecked}"})
+        with self.assertRaisesRegex(ValueError, "already has a root"):
+            add_root(model, "o", "r", "ken", "Shared graphic value.")
+
+    def test_unclassified_convergence_is_rejected(self):
+        rows = [
+            {"occurrence": "a", "key": "18-05 鵝", "before": r"ṅay\textsuperscript{·av}",
+             "after": r"ṅay\textsuperscript{·av}"},
+            {"occurrence": "b", "key": "18-05 鵞", "before": r"ṅay\textsuperscript{:av}",
+             "after": r"ṅay\textsuperscript{·av}"},
+        ]
+        groups = new_collisions(rows, "after")
+        with self.assertRaisesRegex(ValueError, "Unreviewed convergence"):
+            classify_convergences(groups, {})
+        classify_convergences(groups, {"18-05 鵝|18-05 鵞": "intentional_variant"})
+        self.assertEqual(groups[0]["disposition"], "intentional_variant")
+
     def test_scoped_port_leaves_phonetic_value_and_outer_semantic_layer_intact(self):
         inherited = r"\textsuperscript{hom·}{\textsuperscript{port˸}}k\textoverset{b}{a}ṅ₂"
         root = {"text": inherited, "graphic_presentation": {

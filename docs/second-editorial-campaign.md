@@ -14,7 +14,9 @@ The public [all-chapter review edition](https://github.com/nh36/My_Chinese_dicti
 
 Scholarly English is a concern throughout, but not a wholesale revision in Pass 1. **Only Pass 1 is authorized.** The next pass and the completion of each pass require explicit authorial approval. A decision to share a review PDF is not approval to replace the canonical edition.
 
-## Status: Pass 1, Checkpoint 1
+## Status: Pass 1, Checkpoint 2 — implementation in progress
+
+The [implementation report](../reports/graphic_transliteration_checkpoint_2.md), [batch decisions](../data/editorial/graphic_pass1_batch2.json), and [convergence register](../data/editorial/graphic_pass1_convergences.json) record the current corrections and open cases. They supersede the corresponding proposals below, not the frozen baselines. Only Pass 1 remains authorized; this checkpoint is not a request to adopt the structured edition.
 
 The baseline, controlled 門 correction, population diagnostics and revised notation specification are in the [Checkpoint 1 report](../reports/graphic_transliteration_checkpoint_1.md). The [structured issue and deferred-work ledger](../data/editorial/second_campaign_issues.json) records authorial decisions, outstanding analyses, evidence and checks; [GT-001](../data/editorial/graphic_port_decisions.json) is the accepted scope of the initial correction. The [machine-readable audit](../reports/graphic_transliteration_checkpoint_1.json) records all Han superscripts, the first-root screen and the collision results. The actual correction is carried in the separate private working store; it has not been applied to published assets.
 

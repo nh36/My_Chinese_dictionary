@@ -7,7 +7,7 @@ from hashlib import sha256
 import json
 import re
 
-from editorial_graphics import graphic_transliteration
+from editorial_graphics import check_added_root, graphic_transliteration
 
 
 VERSION = 1
@@ -117,6 +117,11 @@ def validate_inventory(model: dict, registry: dict) -> None:
         for root in item.get("transliterations", {}).values():
             if "graphic_presentation" in root:
                 graphic_transliteration(root)
+            if "graphic_addition" in root:
+                check_added_root(root)
+                anchor = root["graphic_addition"]["reading"]
+                if readings.get(anchor, {}).get("occurrence") != oid:
+                    raise ValueError(f"Graphic addition is not anchored to its own reading: {oid}")
         visited = {oid}
         parent = item["parent"]
         while parent is not None:
@@ -255,7 +260,7 @@ def validate_layout(model: dict, registry: dict) -> None:
             raise ValueError(f"Duplicate layout {role}: {key}")
         displayed[role].add(key)
 
-    for node in model["layout"]:
+    for index, node in enumerate(model["layout"]):
         roles = kinds & node.keys()
         if len(roles) != 1:
             raise ValueError(f"Layout node has no unique role: {sorted(node)}")
@@ -270,6 +275,11 @@ def validate_layout(model: dict, registry: dict) -> None:
             if (owner, key) not in expected["root"]:
                 raise ValueError(f"Unknown layout transliteration: {key}")
             mark(role, (owner, key))
+            root = model["occurrences"][owner]["transliterations"][key]
+            if addition := root.get("graphic_addition"):
+                if (index + 1 == len(model["layout"])
+                        or model["layout"][index + 1].get("reading") != addition["reading"]):
+                    raise ValueError(f"Added root is not adjacent to its reading: {owner}")
         elif role in expected:
             mark(role, key)
         if role in {"series_note", "footnote"}:

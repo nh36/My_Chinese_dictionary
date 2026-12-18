@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "active_pass": 1,
-  "checkpoint": 1,
+  "checkpoint": 2,
   "issues": [
     {
       "id": "GT-001",
@@ -14,41 +14,48 @@
     },
     {
       "id": "GT-002",
-      "status": "awaiting authorial decision",
+      "status": "partially implemented",
       "problem": "IDS finds 門-bearing forms not marked port; structural presence does not establish a semantic determiner.",
-      "proposal": "Keep 門-series and inherited phonetic relationships unchanged. Adjudicate unlabelled candidate compounds and 闋 tect· separately.",
+      "decision": "Correct 闋 and supply port· for 闃, 閫, 閘 and 闒. Do not mark the 門 phonetic series as door-determined. Hold 閹 until the 奄-series phonetic value is established, and retain unresolved comparative and cross-series attachments.",
       "evidence": "Pass 1 report and other_direct_ids_or_gate_heads"
     },
     {
       "id": "GT-003",
-      "status": "awaiting authorial decision",
+      "status": "partially implemented",
       "problem": "84 Han-bearing superscript spellings occur 96 times; not all are straightforward semantic placeholders.",
-      "proposal": "Reuse validated exact or variant registry entries before coining abbreviations. Consider gress for 彳 in 𢕕.",
+      "decision": "Use registered graphic labels in 81 occurrences, including the approved gress for 彳. Fifteen contextual analyses remain open.",
       "evidence": "han_superscripts in the Pass 1 audit; existing canonical semantic inventory",
       "regression": "Complete superscript coverage at Checkpoint 1; semantic validation gate remains open"
     },
     {
       "id": "GT-004",
-      "status": "awaiting authorial decision",
+      "status": "partially implemented",
       "original": "The review edition prints distinct 瞯 and 瞷 occurrences in 23-05.",
       "problem": "瞯 lacks a structured and visible graphic transliteration; 415 other first graph-token keys also screen as lacking a structured root.",
-      "proposal": "Adjudicate lexical first introductions against the TeX. Consider a shared ocul·ken graphic analysis for 瞯 and 瞷 without merging readings or senses.",
+      "decision": "Add 85 anchored roots, including the approved shared ocul·ken analysis for 瞯 and 瞷 without merging readings or senses. Continue auditing distinct lexical occurrences.",
       "evidence": "23-05 and missing_first_structured_roots in the Pass 1 audit"
     },
     {
       "id": "GT-005",
-      "status": "under investigation",
+      "status": "implemented for scoped decisions",
       "problem": "Most roots preserve inherited TeX but do not distinguish phonetic identity, value and significant position as explicit fields.",
-      "proposal": "Keep inherited roots; encode determiner, placement, base and optional significant relations only for approved analyses.",
+      "decision": "Anchor ordered superscript changes to the exact inherited text and additions to the first reading of the same occurrence. Preserve compatibility replay.",
       "evidence": "Structured occurrence records, graphic_presentation pilot and substantive collision examples",
       "regression": "Ordered rendered surfaces are checked, but do not validate graphic analysis."
     },
     {
       "id": "GT-006",
-      "status": "awaiting authorial decision",
+      "status": "partially implemented",
       "problem": "Unrestricted punctuation normalization can erase meaningful distinctions even though the scoped port correction creates no new collision.",
-      "proposal": "Preserve direction for 忠/忡, retain significant contrasts in 暈/暉 and 裹/裸, and consider intentional convergence for 鵝/鵞.",
-      "evidence": "Pass 1 collision report and inherited exact transliterations"
+      "decision": "Preserve direction for 忠/忡 and the significant 暈/暉 and 裹/裸 contrasts. Implement the authorized 鵝/鵞 convergence. Gate new convergences in the implemented punctuation tranche against an explicit register.",
+      "evidence": "graphic_pass1_convergences.json; wider counterfactual screen remains a research queue"
+    },
+    {
+      "id": "GT-008",
+      "status": "partially implemented",
+      "problem": "Ordinary inherited colons and Latin label inconsistencies remain distributed across the dictionary.",
+      "decision": "Implement the supported predictable defaults and the scoped repairs. Retain the ten flagged default cases and unresolved non-default inventory questions for individual review.",
+      "evidence": "graphic_pass1_batch2.json; graphic_transliteration_checkpoint_2.md"
     }
   ],
   "deferred": [

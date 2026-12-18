@@ -1,5 +1,6 @@
 """Render scoped graphic-transliteration decisions without modifying inherited TeX."""
 
+from hashlib import sha256
 import re
 
 
@@ -15,6 +16,28 @@ def graphic_transliteration(root: dict) -> str:
     decision = root.get("graphic_presentation")
     if decision is None:
         return text
+    if "edits" in decision:
+        if (set(decision) != {"decision", "anchor", "edits"}
+                or not decision["decision"] or decision["anchor"] != root_anchor(text)
+                or not decision["edits"]):
+            raise ValueError("Stale graphic transliteration anchor")
+        replacements = {}
+        labels = SUPERSCRIPT.findall(text)
+        prefix = suffix = ""
+        for edit in decision["edits"]:
+            old, new = edit
+            if old == "" and re.fullmatch(r"[a-z]+·", new) and not prefix and new not in labels:
+                prefix = r"\textsuperscript{" + new + "}"
+                continue
+            if old == "" and re.fullmatch(r"·[a-z]+", new) and not suffix and new not in labels:
+                suffix = r"\textsuperscript{" + new + "}"
+                continue
+            if (old in replacements or labels.count(old) != 1
+                    or not re.fullmatch(r"[·:]?[a-z]+[·:ˣ]?", new)):
+                raise ValueError("Invalid graphic superscript replacement")
+            replacements[old] = new
+        revised = SUPERSCRIPT.sub(lambda m: r"\textsuperscript{" + replacements.get(m[1], m[1]) + "}", text)
+        return prefix + revised + suffix
     match = PORT_PREFIX.match(text)
     if (set(decision) != {"decision", "inherited", "separator"}
             or decision["decision"] != "GT-001"
@@ -24,3 +47,15 @@ def graphic_transliteration(root: dict) -> str:
             or sum(s in {"port:", "port˸", "port·"} for s in SUPERSCRIPT.findall(text)) != 1):
         raise ValueError("Stale or unsupported graphic presentation decision")
     return text[:match.start(1)] + "port·" + text[match.end(1):]
+
+
+def root_anchor(text: str) -> str:
+    return sha256(text.encode("utf-8")).hexdigest()
+
+
+def check_added_root(root: dict) -> None:
+    if (set(root["graphic_addition"]) != {"decision", "evidence", "reading"}
+            or not all(root["graphic_addition"].values())
+            or not re.fullmatch(r"(?:[^\s{}\\%#&$]|\\textsuperscript\{[·:]?[a-z]+[·:ˣ]?\}"
+                                r"|\\textoverset\{[ab]\}\{[^{}\\]+\})+", root["text"])):
+        raise ValueError("Invalid added graphic transliteration")
