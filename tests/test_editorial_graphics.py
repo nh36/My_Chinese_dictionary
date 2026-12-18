@@ -239,6 +239,34 @@ class GraphicPresentationTests(unittest.TestCase):
         self.assertEqual(graphic_transliteration(root), inherited.replace("port˸", "port·"))
         self.assertEqual(root["text"], inherited)
 
+    def test_graphic_layer_relocation_preserves_the_base_and_other_layers(self):
+        inherited = r"\textsuperscript{囧˸}\textsuperscript{cor·}m\textoverset{a}{a}ṅ₂"
+        model = {
+            "layout": [{"root": "r", "occurrence": "o"}], "readings": {},
+            "occurrences": {"o": {"series": "03-68", "graph_tokens": ["盟"],
+                                  "transliterations": {"r": {"text": inherited}}}},
+        }
+        registry = {"items": [{"graph_raw": "皿", "abbreviation": "vas", "expanded_latin": "vas"},
+                              {"graph_raw": "心", "abbreviation": "cor", "expanded_latin": "cor"}]}
+        relocation = {"root": "r", "anchor": root_anchor(inherited), "placement": "suffix"}
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {"03-68 盟": "Held."},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "han_review": {"replacements": {"03-68 盟": ["囧˸", "·vas", "Received layer.", relocation]}}}
+        revised, _ = apply_batch(model, registry, policy, {})
+        root = revised["occurrences"]["o"]["transliterations"]["r"]
+        self.assertEqual(graphic_transliteration(root),
+                         r"\textsuperscript{cor·}m\textoverset{a}{a}ṅ₂\textsuperscript{·vas}")
+        self.assertEqual(root["text"], inherited)
+        reordered = r"m\textoverset{a}{a}ṅ₂\textsuperscript{囧˸}"
+        with self.assertRaisesRegex(ValueError, "Invalid graphic superscript relocation"):
+            graphic_transliteration({"text": reordered, "graphic_presentation": {
+                **root["graphic_presentation"], "anchor": root_anchor(reordered),
+            }})
+        relocation["root"] = "another-root"
+        with self.assertRaisesRegex(ValueError, "Stale reviewed Han relocation"):
+            apply_batch(model, registry, policy, {})
+
     def test_inherited_or_unreviewed_presentation_is_unchanged(self):
         for text in (r"\textsuperscript{sol˸}kuyr", r"\textsuperscript{port˸}raṅ",
                      r"myn\textsuperscript{˸aur}"):

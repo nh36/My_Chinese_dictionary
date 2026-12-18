@@ -264,10 +264,15 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                     if key in reviewed:
                         if key not in replacements:
                             raise ValueError(f"Ambiguous reviewed Han layer: {key}")
-                        expected, new, reason = replacements.pop(key)
+                        expected, new, reason, *relocation = replacements.pop(key)
                         if label != expected:
                             raise ValueError(f"Stale reviewed Han layer: {key}")
-                        edits.append([label, new])
+                        edit = [label, new]
+                        if relocation:
+                            if relocation != [{"root": rid, "anchor": root_anchor(root["text"]), "placement": "suffix"}]:
+                                raise ValueError(f"Stale reviewed Han relocation: {key}")
+                            edit.append("suffix")
+                        edits.append(edit)
                         disposition("han", "implemented", oid, key, label, new, reason)
                     else:
                         reason = holds.pop(key, policy["han_hold"][key])
@@ -295,7 +300,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         if edits:
             if root["text"] != before:
                 raise ValueError(f"Overlapping decision batches at {key}")
-            if any(new.strip("·:ˣ") not in inventory for _, new in edits):
+            if any(new.strip("·:ˣ") not in inventory for _, new, *_ in edits):
                 raise ValueError(f"Unregistered replacement at {key}")
             root["graphic_presentation"] = {"decision": "GT-008", "anchor": root_anchor(root["text"]), "edits": edits}
         if rid in provisional_roots:

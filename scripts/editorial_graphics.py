@@ -34,7 +34,16 @@ def graphic_transliteration(root: dict) -> str:
         labels = SUPERSCRIPT.findall(text)
         prefix = suffix = ""
         for edit in decision["edits"]:
-            old, new = edit
+            old, new, *placement = edit
+            if placement:
+                marker = r"\textsuperscript{" + old + "}"
+                if (placement != ["suffix"] or suffix or not text.startswith(marker)
+                        or old in replacements or labels.count(old) != 1
+                        or new in labels or not re.fullmatch(r"·[a-z]+", new)):
+                    raise ValueError("Invalid graphic superscript relocation")
+                replacements[old] = ""
+                suffix = r"\textsuperscript{" + new + "}"
+                continue
             if old == "" and re.fullmatch(r"[a-z]+·", new) and not prefix and new not in labels:
                 prefix = r"\textsuperscript{" + new + "}"
                 continue
@@ -45,7 +54,11 @@ def graphic_transliteration(root: dict) -> str:
                     or not re.fullmatch(GRAPHIC_LABEL, new)):
                 raise ValueError("Invalid graphic superscript replacement")
             replacements[old] = new
-        revised = SUPERSCRIPT.sub(lambda m: r"\textsuperscript{" + replacements.get(m[1], m[1]) + "}", text)
+        def replace_layer(match):
+            label = replacements.get(match[1], match[1])
+            return r"\textsuperscript{" + label + "}" if label else ""
+
+        revised = SUPERSCRIPT.sub(replace_layer, text)
         return prefix + revised + suffix
     match = PORT_PREFIX.match(text)
     if (set(decision) != {"decision", "inherited", "separator"}
