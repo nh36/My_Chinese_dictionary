@@ -546,6 +546,11 @@ class GraphicPresentationTests(unittest.TestCase):
             [("keep", 0, "mon:", "retained"), ("keep", 1, "˸or", "unreviewed"),
              ("hold", 0, "mon˸", "held"), ("hold", 1, "˸or", "unreviewed")],
         )
+        policy["position_review"]["keep"][3] = "mon˸"
+        revised, report = apply_batch(model, registry, policy, {})
+        self.assertEqual(revised["occurrences"]["o"]["transliterations"]["keep"], {"text": inherited})
+        self.assertEqual(report["remaining_colon_layers"][0]["status"], "retained")
+        self.assertEqual(report["positional_changes"]["notation_only"], 2)
         decisions = policy["position_review"]["fix"]
         decisions.append(decisions[0])
         with self.assertRaisesRegex(ValueError, "duplicate graphic position layers"):

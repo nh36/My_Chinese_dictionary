@@ -298,7 +298,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                         comparison_only = True
                         disposition("comparison", "historical_only", oid, key, label, label, reason)
                     else:
-                        if new is not None:
+                        if new is not None and new != old:
                             edits.append([label, new])
                         disposition("default", "implemented" if new is not None else "unresolved", oid, key,
                                     label, new if new is not None else label, reason)
@@ -350,7 +350,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 comparison_only = True
                 disposition("comparison", "historical_only", oid, key, old, old, reason)
                 continue
-            if new is not None:
+            if new is not None and new != old:
                 edits.append([old, new, *placement])
             disposition("position", "implemented" if new is not None else "unresolved", oid, key,
                         old, new if new is not None else old, reason)
