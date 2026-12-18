@@ -290,6 +290,26 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Out-of-scope semantic label plant"):
             apply_batch(model, registry, policy, {})
 
+    def test_registered_furnace_label_replaces_field_without_counting_punctuation(self):
+        inherited = r"ra₃\textsuperscript{·ager}"
+        model = {"layout": [{"graph": "o"}, {"occurrence": "o", "root": "r"}], "readings": {},
+                 "occurrences": {"o": {"series": "01-51", "graph_tokens": ["盧"],
+                                       "transliterations": {"r": {"text": inherited}}}}}
+        decision = ["01-51 盧", root_anchor(inherited), "·ager", "·forn", "Furnace, not field."]
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {}, "position_review": {"r": decision}}
+        registry = {"items": [{"graph_raw": "田", "abbreviation": "forn", "expanded_latin": "forn(us)",
+                               "scope": "only_in", "only_in": ["盧"]}]}
+        revised, audit = apply_batch(model, registry, policy, {})
+        self.assertEqual(graphic_transliteration(revised["occurrences"]["o"]["transliterations"]["r"]),
+                         r"ra₃\textsuperscript{·forn}")
+        self.assertEqual(audit["counts"]["label"], {"implemented": 1})
+        self.assertEqual(audit["positional_changes"], {"notation_only": 0, "with_label_change": 0})
+        registry["items"][0]["only_in"] = ["甫"]
+        with self.assertRaisesRegex(ValueError, "Out-of-scope semantic label forn"):
+            apply_batch(model, registry, policy, {})
+
     def test_graphic_only_heads_report_references_without_copying_values(self):
         root = {"transliterations": {"r": {"text": "ka"}}}
         model = {

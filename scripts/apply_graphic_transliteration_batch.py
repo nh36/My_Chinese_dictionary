@@ -344,15 +344,27 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         for decision in position_layers.values():
             old, new, reason, placement = reviewed_position(
                 rid, decision, key, root["text"], layers, allow_relocation=True)
-            if old.rstrip(":˸") in policy["default_prefixes"] or not ({":", "˸"} & set(old)):
+            ordinary_label_change = (
+                isinstance(new, str) and old != new and not placement
+                and re.fullmatch(r"(?:[a-z]+·|·[a-z]+)", old)
+                and re.fullmatch(r"(?:[a-z]+·|·[a-z]+)", new)
+                and old.startswith("·") == new.startswith("·")
+            )
+            if old.rstrip(":˸") in policy["default_prefixes"] or (
+                    not ordinary_label_change and not ({":", "˸"} & set(old))):
                 raise ValueError(f"Reviewed position does not identify a remaining colon layer: {rid}")
+            if ordinary_label_change:
+                target = inventory.get(new.strip("·"), {})
+                if target.get("scope") == "only_in" and not set(graphs) & set(target["only_in"]):
+                    raise ValueError(f"Out-of-scope semantic label {new.strip('·')}: {key}")
             if placement == ["comparison"]:
                 comparison_only = True
                 disposition("comparison", "historical_only", oid, key, old, old, reason)
                 continue
             if new is not None and new != old:
                 edits.append([old, new, *placement])
-            disposition("position", "implemented" if new is not None else "unresolved", oid, key,
+            disposition("label" if ordinary_label_change else "position",
+                        "implemented" if new is not None else "unresolved", oid, key,
                         old, new if new is not None else old, reason)
         if comparison_only:
             if (edits or len(layers) != 1 or "graphic_presentation" in root
