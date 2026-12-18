@@ -224,7 +224,9 @@ In 18-03, 羈、買、賣、羅 and 罹 quote the copied `herb:ray` as **inherit
 
 01-72 巫 uses `ma₂` and 誣 uses `dic·ma₂`. Schuessler 01-72 and Shengfu 13626–13627 support the common a-base for both 武夫 words, and the [*Shuōwén*](https://www.zdic.net/hans/%E8%AA%A3) identifies 言 and whole 巫 in 誣. An exact reviewed prose clause now explains the rounded Baxter–Sagart alternative in place of the obsolete rootless instruction; both readings and glosses remain distinct.
 
-01-61 素 uses `sa₂` for the whole graph. Schuessler 01-61 and Shengfu 12707 give the 桑故 word an a-base without a dorsal consonant; the prose retains the competing Baxter–Sagart coda. The written silk association does not establish a separable phonetic or a merger with 穌. There are now 388 supplied values and 39 remaining rootless reading-bearing occurrences: 29 comparisons, three shared introductions and seven scholarly holds.
+01-61 素 uses `sa₂` for the whole graph. Schuessler 01-61 and Shengfu 12707 give the 桑故 word an a-base without a dorsal consonant; the prose retains the competing Baxter–Sagart coda. The written silk association does not establish a separable phonetic or a merger with 穌.
+
+36-15 閃 uses whole-graph `lem`, following the lateral and e-vowel of Shengfu 11721 and 11720 for the two exact doorway cuts. Schuessler's tentative a-vowel remains a competing analysis; the display does not specify the lateral's voicing or assign the enclosed 人 the phonetic of 覢. There are now 389 supplied values and 38 remaining rootless reading-bearing occurrences: 29 comparisons, three shared introductions and six scholarly holds.
 
 The second 09-20 寧 still shows the inherited 丂 analysis, now as a historical comparison alongside live `neṅ₃`. The [*Shuōwén* and Duan](https://www.zdic.net/hans/%E5%AF%A7) support the written 丂 with 寍 phonetic for the wish particle but distinguish the peace word; Shengfu 10062–10063 distinguishes the graphs at the same 奴丁 cut. That does not justify printing `halit` as an active determiner for the combined entry. Its hierarchy, reading and gloss are unchanged.
 
