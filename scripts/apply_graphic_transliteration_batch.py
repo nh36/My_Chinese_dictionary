@@ -336,7 +336,8 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             if rootless_first and isinstance(decision, dict):
                 anchored.pop(reading)
                 if status := decision.get("status"):
-                    if (status not in {"inherited_shared", "comparative"} or key != decision["target"]
+                    if (status not in {"inherited_shared", "comparative", "scholarly_hold"}
+                            or key != decision["target"] or not decision.get("evidence")
                             or result["readings"][reading]["transcription"] != decision["transcription"]):
                         raise ValueError(f"Stale graphic omission anchor: {reading}")
                     omitted[oid] = (status, decision["evidence"])
