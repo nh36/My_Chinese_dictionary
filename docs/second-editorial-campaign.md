@@ -50,7 +50,9 @@ The 77-token inherited lower 心 cohort is fully screened: 70 ordinary layers no
 
 In the 29-token lower 土 cohort, 28 now use `·terr`; 壓 remains held because the received standards disagree on whether 土 is below or under the open surround of 厭. Both printed 堅 occurrences keep their own anchors, and the two 墮 occurrences retain their numbered and unnumbered bases.
 
-There are now 818 punctuation corrections beyond the original 40 門 changes. The 679 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes preserve the 26 applied convergence groups and the 50-group blanket-change counterfactual.
+All 29 lower 火 and 灬 tokens now use `·ign`. The display of 煑 and 煮 remains shared, without extending it to vessel-backed 䰞. The 然 family retains the inner fire in each compound, including the independent outer fire in 燃 and the normalized bamboo of 𥳚. The inherited outer `cor` for 㒄 remains a separate analytical question because the received graph has 亻.
+
+There are now 847 punctuation corrections beyond the original 40 門 changes. The 650 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes preserve the 26 applied convergence groups and the 50-group blanket-change counterfactual.
 
 The [reading-anchored match register](../data/editorial/graphic_pass1_anchored_convergences.json) covers the 24 additional equal-display groups involving restored values. Add `--anchored-convergences data/editorial/graphic_pass1_anchored_convergences.json` to the cumulative Pass 1 application command to reject unreviewed equal displays, changed membership (including an extra occurrence of the same graph), and stale decisions. The broad bare `lay` group is recorded as an inherited unresolved label, not as a merger. The register checks the display and membership, not the underlying scholarly analysis.
 
