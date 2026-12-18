@@ -292,6 +292,28 @@ class GraphicPresentationTests(unittest.TestCase):
                      r"myn\textsuperscript{˸aur}"):
             self.assertEqual(graphic_transliteration({"text": text}), text)
 
+    def test_exact_position_can_relocate_but_not_rename_a_determiner(self):
+        inherited = r"\textsuperscript{mon˸}ṅym"
+        model = {
+            "layout": [{"root": "r", "occurrence": "o"}], "readings": {},
+            "occurrences": {"o": {"series": "38-10", "graph_tokens": ["嵒"],
+                                  "transliterations": {"r": {"text": inherited}}}},
+        }
+        registry = {"items": [{"graph_raw": "山", "abbreviation": "mon", "expanded_latin": "mons"},
+                              {"graph_raw": "石", "abbreviation": "lap", "expanded_latin": "lapis"}]}
+        position = ["38-10 嵒", root_anchor(inherited), "mon˸", "·mon", "Lower mountain.", "suffix"]
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "position_review": {"r": position}}
+        revised, _ = apply_batch(model, registry, policy, {})
+        root = revised["occurrences"]["o"]["transliterations"]["r"]
+        self.assertEqual(graphic_transliteration(root), r"ṅym\textsuperscript{·mon}")
+        self.assertEqual(root["text"], inherited)
+        position[3] = "·lap"
+        with self.assertRaisesRegex(ValueError, "Invalid reviewed positional relocation"):
+            apply_batch(model, registry, policy, {})
+
     def test_exact_provisional_root_replacement_cannot_overwrite_an_established_root(self):
         inherited = r"xx\textoverset{x}{x}"
         model = {"layout": [{"root": "r", "occurrence": "o"}], "occurrences": {

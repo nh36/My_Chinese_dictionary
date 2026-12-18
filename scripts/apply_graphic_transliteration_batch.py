@@ -145,11 +145,15 @@ def verify_printed_labels(used: set[str], document: str) -> None:
         raise ValueError(f"Missing printed semantic labels: {sorted(used - printed)}")
 
 
-def reviewed_position(rid: str, decision: list, key: str, text: str, layers: list) -> tuple:
-    expected_key, anchor, old, new, reason = decision
+def reviewed_position(rid: str, decision: list, key: str, text: str, layers: list,
+                      *, allow_relocation: bool = False) -> tuple:
+    expected_key, anchor, old, new, reason, *placement = decision
     if key != expected_key or root_anchor(text) != anchor or layers.count(old) != 1:
         raise ValueError(f"Stale reviewed positional layer: {rid}")
-    return old, new, reason
+    if placement and (not allow_relocation or placement != ["suffix"] or old[-1:] not in (":", "˸")
+                      or new != "·" + old[:-1]):
+        raise ValueError(f"Invalid reviewed positional relocation: {rid}")
+    return old, new, reason, placement
 
 
 def anchored_matches(model: dict, selected: dict) -> list:
@@ -249,7 +253,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                     disposition("default", "implemented", oid, key, label, part + "·",
                                 "Inherited determiner and visible local decomposition agree; ordinary position.")
                 elif rid in position_review and position_review[rid][2] == label:
-                    old, new, reason = reviewed_position(rid, position_review.pop(rid), key, root["text"], layers)
+                    old, new, reason, _ = reviewed_position(rid, position_review.pop(rid), key, root["text"], layers)
                     if new is not None:
                         edits.append([label, new])
                     disposition("default", "implemented" if new is not None else "unresolved", oid, key,
@@ -290,11 +294,12 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                     "Use the registered Latin label for the same inherited graphic layer; no phonetic reassignment.")
                 disposition("han", "implemented", oid, key, label, new, reason)
         if rid in position_review:
-            old, new, reason = reviewed_position(rid, position_review.pop(rid), key, root["text"], layers)
+            old, new, reason, placement = reviewed_position(
+                rid, position_review.pop(rid), key, root["text"], layers, allow_relocation=True)
             if old.rstrip(":˸") in policy["default_prefixes"] or not ({":", "˸"} & set(old)):
                 raise ValueError(f"Reviewed position does not identify a remaining colon layer: {rid}")
             if new is not None:
-                edits.append([old, new])
+                edits.append([old, new, *placement])
             disposition("position", "implemented" if new is not None else "unresolved", oid, key,
                         old, new if new is not None else old, reason)
         if edits:
