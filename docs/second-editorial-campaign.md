@@ -112,7 +112,9 @@ All twelve ordinary lower 牛, 缶 and 鬲 layers now take dots. The existing eq
 
 Sixteen lower `fem` spellings have been reviewed. Fourteen take dots, including the inner 女 of 䓾 beneath its outer herb layer. 夎 is held because the received lower graph is not 女; 嬮 is held because received forms differ between partial surround and ordinary stacking.
 
-There are now 957 punctuation-only corrections beyond the original 40 門 changes. The 538 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes account for 27 applied convergence groups and retain the 50-group blanket-change counterfactual.
+All twelve screened lower 日 layers and twenty ordinary lower 貝 layers now take dots. The distinct inherited 賀 analyses in 18-04 and 18-18 keep their own bases; 昬 and 暋 keep their pre-existing equal display without becoming lexical variants. 贏, 贗 and 齎 retain their inherited separators because their shell layer is embedded or partially surrounded, not ordinarily stacked.
+
+There are now 989 punctuation-only corrections beyond the original 40 門 changes. The 506 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes account for 27 applied convergence groups and retain the 50-group blanket-change counterfactual.
 
 The [Han-layer register](../reports/graphic_transliteration_han_adjudications.md) now records 88 of 96 replacements. The new label `prehend`, from Latin *prehendere* ‘to grasp’, renders the transmitted holding analysis of 𢀜 in the instrument 筑. It neither recasts the river word as an instrument nor treats 𢀜 as interchangeable with 丮. The received 盟 now shows its lower 皿 with `maṅ·vas`; a stable root anchor and inherited-text hash constrain the change of side without editing the phonetic base. The historical 囧 analysis remains visible in compatibility replay. Eight Han layers are still held.
 
