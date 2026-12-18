@@ -11,6 +11,7 @@ import shutil
 import subprocess
 from tempfile import TemporaryDirectory
 
+from editorial_graphics import graphic_transliteration
 from editorial_model import FANQIE_CLAUSES, title_aliases, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import parse_braced, split_latex_comment
@@ -181,7 +182,7 @@ def render_semantic(model: dict, registry: dict) -> str:
             nodes.append(display)
             continue
         if root := node.get("root"):
-            root_text = model["occurrences"][node["occurrence"]]["transliterations"][root]["text"]
+            root_text = graphic_transliteration(model["occurrences"][node["occurrence"]]["transliterations"][root])
             nodes.append(r"\dicttranslit{" + root_text + "}")
             continue
         if footnote := node.get("footnote"):
@@ -232,7 +233,8 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
         if graph := node.get("graph"):
             expected.append(("graph", model["occurrences"][graph]["graphic_expression"]))
         elif root := node.get("root"):
-            expected.append(("translit", model["occurrences"][node["occurrence"]]["transliterations"][root]["text"]))
+            expected.append(("translit", graphic_transliteration(
+                model["occurrences"][node["occurrence"]]["transliterations"][root])))
         elif rid := node.get("reading"):
             reading = model["readings"][rid]
             expected.append(("reading", reading["transcription"]))

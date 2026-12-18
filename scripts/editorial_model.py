@@ -7,6 +7,8 @@ from hashlib import sha256
 import json
 import re
 
+from editorial_graphics import graphic_transliteration
+
 
 VERSION = 1
 SERIES_ID = re.compile(r"[0-9]{2}-[0-9]{2}")
@@ -112,6 +114,9 @@ def validate_inventory(model: dict, registry: dict) -> None:
             raise ValueError(f"Occurrence outside an ordinary table: {oid}")
         if not item["graphic_expression"] or not item["graph_tokens"]:
             raise ValueError(f"Unidentified graph occurrence: {oid}")
+        for root in item.get("transliterations", {}).values():
+            if "graphic_presentation" in root:
+                graphic_transliteration(root)
         visited = {oid}
         parent = item["parent"]
         while parent is not None:

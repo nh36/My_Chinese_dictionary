@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "active_pass": 1,
+  "checkpoint": 1,
+  "issues": [
+    {
+      "id": "GT-001",
+      "status": "verified",
+      "original": "Hand-edited 闍, 閭 and 䦱 use port:; the review edition uses port:, port˸ and port·.",
+      "problem": "Ordinary 門 enclosure is represented inconsistently without a meaningful distinction.",
+      "decision": "Author approved prefixal port· as the default. Change only the 40 scoped colon forms; retain all phonetic values, other semantic layers and the four existing dot forms.",
+      "evidence": "graphic_port_decisions.json; original main.tex; Pass 1 approval specification",
+      "regression": "tests.test_editorial_graphics; 40-substitution projection diff; exact compatibility replay"
+    },
+    {
+      "id": "GT-002",
+      "status": "awaiting authorial decision",
+      "problem": "IDS finds 門-bearing forms not marked port; structural presence does not establish a semantic determiner.",
+      "proposal": "Keep 門-series and inherited phonetic relationships unchanged. Adjudicate unlabelled candidate compounds and 闋 tect· separately.",
+      "evidence": "Pass 1 report and other_direct_ids_or_gate_heads"
+    },
+    {
+      "id": "GT-003",
+      "status": "awaiting authorial decision",
+      "problem": "84 Han-bearing superscript spellings occur 96 times; not all are straightforward semantic placeholders.",
+      "proposal": "Reuse validated exact or variant registry entries before coining abbreviations. Consider gress for 彳 in 𢕕.",
+      "evidence": "han_superscripts in the Pass 1 audit; existing canonical semantic inventory",
+      "regression": "Complete superscript coverage at Checkpoint 1; semantic validation gate remains open"
+    },
+    {
+      "id": "GT-004",
+      "status": "awaiting authorial decision",
+      "original": "The review edition prints distinct 瞯 and 瞷 occurrences in 23-05.",
+      "problem": "瞯 lacks a structured and visible graphic transliteration; 415 other first graph-token keys also screen as lacking a structured root.",
+      "proposal": "Adjudicate lexical first introductions against the TeX. Consider a shared ocul·ken graphic analysis for 瞯 and 瞷 without merging readings or senses.",
+      "evidence": "23-05 and missing_first_structured_roots in the Pass 1 audit"
+    },
+    {
+      "id": "GT-005",
+      "status": "under investigation",
+      "problem": "Most roots preserve inherited TeX but do not distinguish phonetic identity, value and significant position as explicit fields.",
+      "proposal": "Keep inherited roots; encode determiner, placement, base and optional significant relations only for approved analyses.",
+      "evidence": "Structured occurrence records, graphic_presentation pilot and substantive collision examples",
+      "regression": "Ordered rendered surfaces are checked, but do not validate graphic analysis."
+    },
+    {
+      "id": "GT-006",
+      "status": "awaiting authorial decision",
+      "problem": "Unrestricted punctuation normalization can erase meaningful distinctions even though the scoped port correction creates no new collision.",
+      "proposal": "Preserve direction for 忠/忡, retain significant contrasts in 暈/暉 and 裹/裸, and consider intentional convergence for 鵝/鵞.",
+      "evidence": "Pass 1 collision report and inherited exact transliterations"
+    }
+  ],
+  "deferred": [
+    {"id": "DEF-002", "pass": 2, "status": "deferred", "issue": "Deterministic, source-sensitive fǎnqiè romanization independent of exact witness verification."},
+    {"id": "DEF-003", "pass": 3, "status": "deferred", "issue": "Unglossed readings and Chinese expressions quoted without definitions."},
+    {"id": "DEF-004", "pass": 4, "status": "deferred", "issue": "Whether paired or variant graphic forms share a lexical item is not decided by a transliteration collision."},
+    {"id": "DEF-005", "pass": 5, "status": "deferred", "issue": "Scope and recovery of substantive original footnotes."},
+    {"id": "DEF-006", "pass": 6, "status": "deferred", "issue": "Column crowding, commentary size and line spacing, including review proof p. 184."},
+    {"id": "DEF-007", "pass": 7, "status": "deferred", "issue": "Historical identities of unclear components, including 𦣞 and 𭯍; distinguish received structure from palaeographic formation."},
+    {"id": "DEF-008", "pass": null, "status": "deferred", "issue": "Scholarly English throughout; remove internal editorial terminology and reconsider cut as a noun without wholesale rewriting during Pass 1."}
+  ]
+}

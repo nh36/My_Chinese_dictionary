@@ -1,0 +1,31 @@
+# Second editorial campaign
+
+The public [all-chapter review edition](https://github.com/nh36/My_Chinese_dictionary/releases/tag/all-chapter-review-2026-12-17) establishes a reproducible editorial baseline, not proof that every inherited analysis is correct. The legacy canonical edition remains the default. Preserve both frozen representations and record scholarly revisions separately.
+
+| Pass | Subject | Objective |
+|---:|---|---|
+| 1 | Graphic transliteration | Correct phonetic values, Latin semantic superscripts, positional punctuation and missing graphic transliterations; complete the Latin label inventory. |
+| 2 | Fǎnqiè romanization | Determine source-sensitive Hill Middle Chinese romanization independently of exact attestation verification. |
+| 3 | Gloss completeness | Supply missing definitions and explain cited Chinese expressions. |
+| 4 | Lexical identity | Harmonise definitions for readings of the same word without erasing genuine semantic distinctions. |
+| 5 | Footnotes and apparatus | Recover substantive original observations and attach them at their proper graphic or reading scope. |
+| 6 | Typography | Regularise spacing, commentary size and visual hierarchy; establish PDF-level layout checks. |
+| 7 | Palaeography | Reassess historical phonetic relationships and *Shuōwén jiězì* analyses and document illustrations. |
+
+Scholarly English is a concern throughout, but not a wholesale revision in Pass 1. **Only Pass 1 is authorized.** The next pass and the completion of each pass require explicit authorial approval. A decision to share a review PDF is not approval to replace the canonical edition.
+
+## Status: Pass 1, Checkpoint 1
+
+The baseline, controlled 門 correction, population diagnostics and revised notation specification are in the [Checkpoint 1 report](../reports/graphic_transliteration_checkpoint_1.md). The [structured issue and deferred-work ledger](../data/editorial/second_campaign_issues.json) records authorial decisions, outstanding analyses, evidence and checks; [GT-001](../data/editorial/graphic_port_decisions.json) is the accepted scope of the initial correction. The [machine-readable audit](../reports/graphic_transliteration_checkpoint_1.json) records all Han superscripts, the first-root screen and the collision results. The actual correction is carried in the separate private working store; it has not been applied to published assets.
+
+Checkpoint sequence: **1** baseline, diagnostic and controlled correction; **2** authorial adjudication of proposals and exceptions; **3** representative implementation pilot; **4** dictionary-wide execution; **5** final audit and acceptance. At the end of Checkpoint 1, GT-002–004 and GT-006 require decisions or contextual adjudication and GT-005 remains under investigation. Do not treat successful screens as scholarly closure.
+
+Resume from the recoverable Pass 1 checkpoint named in the private handoff, not by regenerating from `main.tex` or the frozen replay. For a fresh diagnostic, run `python3 scripts/audit_graphic_transliterations.py --inventory "$review_baseline_store" --output "$scratch/graphic-audit.json"`; add `--store "$new_private_store"` to persist the scoped presentation decisions. The input is the structured review baseline; compare any regenerated output to the pinned release before adopting it. Keep correspondence, unpublished source material and working-store archives out of Git.
+
+## Approved notation for Pass 1
+
+Use the **single middle dot `·`** as the default separator between determiner and phonetic. A prefixal or suffixal superscript expresses its placement in the analysis, not a mandatory inference about physical layout. Use ordinary `:` within the superscript only for significant vertical relationships and superscript `x` only for significant enclosure. Avoid the raised Unicode colon `˸` in new decisions; retained inherited forms are evidence, not examples of the new default.
+
+The approved ordinary prefix forms are `port·` 門, `cla·` 囗, `herb·` 艸, `bamb·` 竹, `tect·` 宀 and `infirm·` 疒. These are defaults only when the component is identified as semantic. Preserve chained or suffixal layers, repeated components, subordinate phonetics, division oversets, numbered values, `discr` and `prior`. Graphic variants can share a transliteration where the analysis is the same. Do not use a decomposition or Unicode identity as the analysis.
+
+The governing principle is *minimal sufficient graphic information*. For approved ordinary cases, record the base phonetic, its abstract value and the determiner and its placement; add an exceptional relation only when it carries information. Preserve inherited text and provenance and render an approved decision from structured data; do not edit the generated TeX or treat the proposal register as an approved inventory.

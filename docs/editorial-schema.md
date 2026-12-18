@@ -177,6 +177,10 @@ change to visible commentary or layout. It does not adjudicate whether
 every intended change from the frozen edition is justified. Do not publish
 an unreviewed preview or change the default build yet.
 
+Graphic-transliteration work is tracked in the [second editorial campaign](second-editorial-campaign.md).
+Its scoped presentation decisions live alongside inherited roots; the semantic
+renderer applies them without changing compatibility replay.
+
 Linkage is not claim classification. The review renderer normalizes
 recognized bare romanised titles in structured commentary, lexical glosses,
 and footnotes, preserving quotations, LaTeX arguments and URLs. Ambiguous
