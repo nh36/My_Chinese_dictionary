@@ -62,7 +62,9 @@ All 27 lower-wood occurrences have an exact disposition. Twenty-two use `·arb`;
 
 All nine lower-insect layers now use `·insect`. The spelling-specific distinction of single 虫 and doubled 䖵 remains in the displayed graphs, not as an additional constructed semantic layer. 螽 and the alternate spelling in 15-04 keep separate graphic analyses, and 𧈲 is not promoted from an inherited component to an independent rhyme-book head.
 
-There are now 878 punctuation corrections beyond the original 40 門 changes. The 619 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes preserve the 26 applied convergence groups and the 50-group blanket-change counterfactual.
+All six lower-mountain layers now use `·mon`. The two 嶞 occurrences retain separate anchors and their numbered and unnumbered values. This does not assign a mountain gloss to the inherited non-topographic senses of 㞼 or 密.
+
+There are now 884 punctuation corrections beyond the original 40 門 changes. The 613 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes preserve the 26 applied convergence groups and the 50-group blanket-change counterfactual.
 
 The [reading-anchored match register](../data/editorial/graphic_pass1_anchored_convergences.json) covers the 25 additional equal-display groups involving restored values. Add `--anchored-convergences data/editorial/graphic_pass1_anchored_convergences.json` to the cumulative Pass 1 application command to reject unreviewed equal displays, changed membership (including an extra occurrence of the same graph), and stale decisions. The broad bare `lay` group is recorded as an inherited unresolved label, not as a merger. The register checks the display and membership, not the underlying scholarly analysis.
 
