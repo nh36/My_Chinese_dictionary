@@ -47,6 +47,25 @@ def anchored_addition(model: dict, reading: str, decision: list, layout: list | 
     return value, evidence, legacy
 
 
+def recover_root_owner(occurrences: dict, oid: str, decision: dict, layout: list) -> dict:
+    target = occurrences[oid]
+    root_id = decision["root"]
+    # This inherited display prints the root immediately before the graph.
+    root_node, separator, graph_node, comment = layout[-4:] if len(layout) >= 4 else ({}, {}, {}, {})
+    owner = occurrences.get(root_node.get("occurrence"), {})
+    root = owner.get("transliterations", {}).get(root_id)
+    if (graph_node.get("graph") != oid or root_node.get("root") != root_id
+            or separator.get("literal") != "},\n" or "literal" not in comment
+            or not root or root.get("graphic_presentation")
+            or root_anchor(root["text"]) != decision["anchor"]
+            or graph_key(owner) != decision["source"] or graph_key(target) != decision["target"]
+            or target.get("transliterations")):
+        raise ValueError(f"Stale graphic ownership anchor: {oid}")
+    target["transliterations"] = {root_id: owner["transliterations"].pop(root_id)}
+    layout[-4] = {**root_node, "occurrence": oid}
+    return root
+
+
 def new_collisions(entries: list, field: str) -> list:
     groups = defaultdict(list)
     for row in entries:
@@ -216,7 +235,14 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             oid = result["readings"][reading]["occurrence"]
             occurrence = occurrences[oid]
             key = graph_key(occurrence)
-            if oid not in first_reading and not occurrence.get("transliterations") and (reading in anchored or key in remaining):
+            rootless_first = oid not in first_reading and not occurrence.get("transliterations")
+            decision = anchored.get(reading)
+            if rootless_first and isinstance(decision, dict):
+                root = recover_root_owner(occurrences, oid, decision, new_layout)
+                anchored.pop(reading)
+                disposition("ownership", "implemented", oid, key, decision["source"],
+                            graphic_transliteration(root), decision["evidence"])
+            elif rootless_first and (reading in anchored or key in remaining):
                 legacy_literal = ""
                 if reading in anchored:
                     value, evidence, legacy_literal = anchored_addition(result, reading, anchored.pop(reading), new_layout)

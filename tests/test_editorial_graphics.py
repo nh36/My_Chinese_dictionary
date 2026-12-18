@@ -6,7 +6,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from audit_graphic_transliterations import apply_port
 from apply_graphic_transliteration_batch import (
-    add_root, anchored_addition, apply_batch, classify_convergences, new_collisions, verify_printed_labels,
+    add_root, anchored_addition, apply_batch, classify_convergences, new_collisions, recover_root_owner,
+    verify_printed_labels,
 )
 from editorial_graphics import check_added_root, graphic_transliteration, root_anchor
 from migrate_editorial_inventory import replay
@@ -57,6 +58,25 @@ class GraphicPresentationTests(unittest.TestCase):
         self.assertEqual(graphic_transliteration(model["occurrences"]["o"]["transliterations"][node["root"]]), value)
         with self.assertRaisesRegex(ValueError, "Stale graphic recovery literal"):
             anchored_addition(model, "r", decision, model["layout"])
+
+    def test_graphic_ownership_recovery_preserves_replay_and_rejects_drift(self):
+        body = r"{\textsuperscript{tibia·}}qoy"
+        occurrences = {
+            "old": {"series": "19-07", "graph_tokens": ["和"], "transliterations": {
+                "root": {"text": body, "prefix": r"\large{"}, "other": {"text": "qoy"}}},
+            "new": {"series": "19-07", "graph_tokens": ["龢"], "graphic_expression": "龢"},
+        }
+        layout = [{"root": "root", "occurrence": "old"}, {"literal": "},\n"},
+                  {"graph": "new", "markup": "龢"}, {"literal": "\t%he2\n"}]
+        model = {"occurrences": occurrences, "layout": layout}
+        before = replay(model)
+        decision = {"source": "19-07 和", "target": "19-07 龢", "root": "root", "anchor": root_anchor(body)}
+        with self.assertRaisesRegex(ValueError, "Stale graphic ownership"):
+            recover_root_owner(occurrences, "new", {**decision, "anchor": "stale"}, layout)
+        recover_root_owner(occurrences, "new", decision, layout)
+        self.assertEqual(list(occurrences["old"]["transliterations"]), ["other"])
+        self.assertEqual(occurrences["new"]["transliterations"]["root"]["text"], body)
+        self.assertEqual(replay(model), before)
 
     def test_unclassified_convergence_is_rejected(self):
         rows = [
