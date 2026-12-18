@@ -236,6 +236,22 @@ The **416 frozen first-introduction candidates** were reconciled by exact occurr
 
 The four remaining rootless holds need different evidence: 黍 needs a choice among three incompatible onsets; 屄 lacks an exact *Guǎngyùn* head and the later witnesses do not resolve its possible coda; the sideways-glance etymology does not establish a base for the exact surname 乜; and 𡕢 has two exact cuts with different cited spellings and reconstructed vowels. None is a reason to copy a neighboring value or conflate readings in this pass.
 
+### Doorway and Latin inventory reconciliation
+
+The 26 direct-IDS or gate-head candidates outside the original scoped normalization have individual dispositions:
+
+| Candidates | Treatment |
+|---|---|
+| 闃、闋、閫、閘、闒、閹 | Use the established branch value with `port·`. 闋 replaces `tect·`; 閹 retains both readings over the distinct 奄 base. |
+| 闊 (20-01) | Retain the 契闊 comparison without copying the graphic analysis of 22-01 闊. |
+| 門、悶、捫、聞、問、閩 (33-35) | Keep 門 phonetic and preserve the separate layers for heart, hand, ear, mouth and serpent. |
+| 閒、間、閑 | Preserve the separate whole-graph analyses of interval and barrier. Neither the shared leisure sense nor the door frame reassigns the phonetic values. |
+| 誾、𢠶、閵 | Do not add a gate determiner. The *Shuōwén* treats 門 as phonetic in 誾, disputed by Duan; 𢠶 inherits an abbreviated 關 in the old 患 spelling; the bird word 閵 itself serves as an inherited phonetic, with no established internal gate determiner. |
+| 開、𨵑、閉、閇 | Preserve the graphic distinction between the transmitted whole opening and closing forms and their written variants. The early opening graph's hands and bar and the closing graph's securing sign do not furnish independent sound bases to which a layer can be transferred. |
+| 閏、閃、闖 | Keep `nun`, `lem` and `tym` respectively. The calendrical, peeking and horse-exiting glosses motivate graphic interpretations; they do not supply independent bases for the enclosed components or make all three formations equivalent. |
+
+The registry additions since the frozen diagnostic are `gress` (*gressus*), `loric` (*lorica*), `plant` (*planta*), `cithar` (*cithara*), `ment` (*mentum*), `libat` (*libatio*), `prehend` (*prehendere*) and `mult` (*multus*). The [registry](../data/semantic_components/canonical_semantics.json) records their graphic scope. The five initially unregistered forms are treated as `carn`, `gran`, enclosure with `latebr`, `luna` and `rod` respectively; `discr` and `prior` remain intentionally non-unique analytical labels.
+
 The second 09-20 寧 still shows the inherited 丂 analysis, now as a historical comparison alongside live `neṅ₃`. The [*Shuōwén* and Duan](https://www.zdic.net/hans/%E5%AF%A7) support the written 丂 with 寍 phonetic for the wish particle but distinguish the peace word; Shengfu 10062–10063 distinguishes the graphs at the same 奴丁 cut. That does not justify printing `halit` as an active determiner for the combined entry. Its hierarchy, reading and gloss are unchanged.
 
 05-18 翌 drops the unsupported 昱 layer. The transmitted loan comparison does not insert 昱 into the received 羽-over-立 spelling of the following-day word. Its `ryk` matches 翊 in display only; its own `yik` and gloss remain. 09-25 靜 drops the semantic 爭 claim: the *Shuōwén* treats 爭 as phonetic, while Shengfu places the exact 疾郢 form in the wider 生 domain. Keep its placement and its `tseṅ` without treating the shared display with 竫 and 晶 as a merger, or settling the historical role of 青.

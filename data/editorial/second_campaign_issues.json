@@ -14,18 +14,18 @@
     },
     {
       "id": "GT-002",
-      "status": "partially implemented",
+      "status": "reviewed",
       "problem": "IDS finds 門-bearing forms not marked port; structural presence does not establish a semantic determiner.",
       "decision": "Correct 闋 and supply port· for 闃, 閫, 閘 and 闒. Do not mark the 門 phonetic series as door-determined. The independent graphic treatment of 奄 in 36-08 now permits port·qom₂ for 閹; retain its two readings and keep other comparative and cross-series attachments distinct.",
-      "evidence": "Pass 1 report and other_direct_ids_or_gate_heads"
+      "evidence": "The Doorway and Latin inventory reconciliation classifies all 26 candidates in other_direct_ids_or_gate_heads; check the current commentary on 誾, 𢠶, 開, 閉, 閵, 閏 and 闖."
     },
     {
       "id": "GT-003",
-      "status": "partially implemented",
+      "status": "reviewed",
       "problem": "84 Han-bearing superscript spellings occur 96 times; not all are straightforward semantic placeholders.",
       "decision": "Use Latin graphic labels in 90 occurrences, including coram for the paired figures in 卿, prehend for the grasping layer in 筑, an exact relocation for the lower vessel in 盟, and herb for the outer layer of 薛. Quote the older analyses of 藝, 寧 and 㓄 as historical comparisons. Remove unsupported semantic layers from 翌, 靜 and 賾 while preserving their inherited base values. No active Han placeholder remains; the graphic role of 𦣞 in 賾 and the active base for 㓄 remain open.",
       "evidence": "han_superscripts in the Pass 1 audit; existing canonical semantic inventory",
-      "regression": "Complete superscript coverage at Checkpoint 1; semantic validation gate remains open"
+      "regression": "All 96 scoped layers accounted for; audit and rendered surface verification distinguish active Latin notation from historical comparisons and exact removals."
     },
     {
       "id": "GT-004",
@@ -49,7 +49,7 @@
       "problem": "Unrestricted punctuation normalization can erase meaningful distinctions even though the scoped port correction creates no new collision.",
       "decision": "Preserve direction for 忠/忡 and the significant 暈/暉 and 裹/裸 contrasts. Implement the authorized 鵝/鵞 convergence. Gate new convergences in the implemented punctuation tranche against an explicit register.",
       "evidence": "graphic_pass1_convergences.json and graphic_pass1_anchored_convergences.json; wider counterfactual screen remains a research queue",
-      "regression": "The cumulative application gates 31 positional and partial-base convergence groups and 38 equal-display groups involving anchored restorations. 岵 and 𡻮 share only their notation; 羍/𦍒 and 𡙜/奪 are distinct graph records treated as variants at the exact same cuts. Changed anchored membership, even a second occurrence of the same graph, requires review; no group merges lexical records."
+      "regression": "The cumulative application gates 43 positional and partial-base convergence groups and 38 equal-display groups involving anchored restorations. The blanket-normalization counterfactual would change 1,479 inherited surfaces and produce 50 groups. 岵 and 𡻮 share only their notation; 羍/𦍒 and 𡙜/奪 are distinct graph records treated as variants at the exact same cuts. Changed anchored membership, even a second occurrence of the same graph, requires review; no group merges lexical records."
     },
     {
       "id": "GT-008",
@@ -62,7 +62,7 @@
       "id": "GT-009",
       "status": "partially implemented",
       "problem": "An inherited xx placeholder is not an abstract graphic root. Assigning its descendants one at a time risks freezing a mistaken base or obscuring the series' internal sound relations.",
-      "decision": "Use exact inherited-text anchoring to replace the 俞 placeholder with lo₂, apart from 10-25 窳 lo. The nineteen members retain the separate 侯, surname and voiceless lateral evidence without making it part of the graphic base. 朱 and 主 still require an explicit account of the dental and retroflex branches, and 壴 of the retroflex head, voiced-affricate 尌 and 樹, and 廚 branch.",
+      "decision": "All seven bare provisional bases have exact replacements. The 俞 placeholder becomes lo₂, apart from 10-25 窳 lo. The 朱 and 主 dental and retroflex branches and the 壴, 尌/樹 and 廚 treatments are distinct; a shared rhyme domain does not establish one onset history.",
       "evidence": "Schuessler 2009, pp. 149–151 (K. 125, 127–129); Baxter–Sagart GSR 0125a, 0127a, 0127j, 0127m, 0128a, 0128g, 0129a, 0129c and 0129g; original and integrated chapter 10",
       "regression": "Do not propagate the inherited placeholder as a restored root or treat all readings of one graphic introduction as one historical word."
     }
