@@ -310,6 +310,25 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Out-of-scope semantic label forn"):
             apply_batch(model, registry, policy, {})
 
+    def test_reviewed_outer_layer_preserves_the_phonetic_and_existing_inner_layer(self):
+        inherited = r"s\textoverset{a}{o}ṅ\textsuperscript{·cor}"
+        model = {"layout": [{"graph": "o"}, {"occurrence": "o", "root": "r"}], "readings": {},
+                 "occurrences": {"o": {"series": "12-19", "graph_tokens": ["聰"],
+                                       "transliterations": {"r": {"text": inherited}}}}}
+        decision = ["12-19 聰", root_anchor(inherited), "·cor", "aur·", "Ear outside 悤.", "add_prefix"]
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {}, "position_review": {"r": decision}}
+        registry = {"items": [{"graph_raw": "耳", "abbreviation": "aur"},
+                               {"graph_raw": "心", "abbreviation": "cor"}]}
+        revised, audit = apply_batch(model, registry, policy, {})
+        self.assertEqual(graphic_transliteration(revised["occurrences"]["o"]["transliterations"]["r"]),
+                         r"\textsuperscript{aur·}" + inherited)
+        self.assertEqual(audit["counts"]["outer_layer"], {"implemented": 1})
+        decision[1] = root_anchor("soṅ")
+        with self.assertRaisesRegex(ValueError, "Stale reviewed positional layer"):
+            apply_batch(model, registry, policy, {})
+
     def test_graphic_only_heads_report_references_without_copying_values(self):
         root = {"transliterations": {"r": {"text": "ka"}}}
         model = {

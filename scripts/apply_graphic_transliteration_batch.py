@@ -155,6 +155,12 @@ def reviewed_position(rid: str, decision: list, key: str, text: str, layers: lis
         raise ValueError(f"Stale reviewed positional layer: {rid}")
     if placement == ["comparison"] and new is None and reason:
         return old, new, reason, placement
+    if placement == ["add_prefix"]:
+        if (not allow_relocation or not reason or not isinstance(new, str)
+                or not re.fullmatch(r"[a-z]+·", new) or new in layers
+                or text.startswith(r"\textsuperscript{")):
+            raise ValueError(f"Invalid reviewed outer graphic layer: {rid}")
+        return old, new, reason, placement
     if placement:
         to_prefix = placement == ["prefix"] and old[:1] in (":", "˸") and new == old[1:] + "·"
         to_suffix = placement == ["suffix"] and old[-1:] in (":", "˸") and new == "·" + old[:-1]
@@ -344,6 +350,10 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         for decision in position_layers.values():
             old, new, reason, placement = reviewed_position(
                 rid, decision, key, root["text"], layers, allow_relocation=True)
+            if placement == ["add_prefix"]:
+                edits.append(["", new])
+                disposition("outer_layer", "implemented", oid, key, old, new, reason)
+                continue
             ordinary_label_change = (
                 isinstance(new, str) and old != new and not placement
                 and re.fullmatch(r"(?:[a-z]+·|·[a-z]+)", old)
