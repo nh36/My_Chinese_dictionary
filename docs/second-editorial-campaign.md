@@ -116,7 +116,9 @@ All twelve screened lower 日 layers and twenty ordinary lower 貝 layers now ta
 
 Twenty-four ordinary lower 虫 layers now take dots. 閩 marks its enclosed 虫 with superscript x, separating it from ordinary lower 虫 in 蚉 without altering either inherited base. 蠃 remains held for its embedded lower layer, on the same structural grounds as 贏.
 
-There are now 1,014 punctuation-only corrections beyond the original 40 門 changes. The 481 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes account for 27 applied convergence groups and retain the 50-group blanket-change counterfactual.
+All 27 screened upper 髟 layers take ordinary dots. Both 鬌 occurrences keep their distinct series values; 鬚 and 鬖 preserve upper 髟 without confusing it with the hair-shaped material inside 須 or 參. The rare 𩭾 retains its graph and its separate relationship to 敄.
+
+There are now 1,041 punctuation-only corrections beyond the original 40 門 changes. The 454 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes account for 27 applied convergence groups and retain the 50-group blanket-change counterfactual.
 
 The [Han-layer register](../reports/graphic_transliteration_han_adjudications.md) now records 88 of 96 replacements. The new label `prehend`, from Latin *prehendere* ‘to grasp’, renders the transmitted holding analysis of 𢀜 in the instrument 筑. It neither recasts the river word as an instrument nor treats 𢀜 as interchangeable with 丮. The received 盟 now shows its lower 皿 with `maṅ·vas`; a stable root anchor and inherited-text hash constrain the change of side without editing the phonetic base. The historical 囧 analysis remains visible in compatibility replay. Eight Han layers are still held.
 
