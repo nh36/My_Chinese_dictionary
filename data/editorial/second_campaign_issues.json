@@ -1,7 +1,14 @@
 {
   "schema_version": 1,
-  "active_pass": 1,
+  "active_pass": 2,
   "checkpoint": 2,
+  "pass_1_closeout": {
+    "status": "accepted",
+    "review_revision": "b4d4d591d",
+    "scope": "Dictionary-wide one-dot and Latin determiner work complete; carry all implemented graphic decisions into the working edition.",
+    "open": ["01-50 黍", "07-30 屄", "07-34 乜", "36-28 𡕢", "38-29 㓄", "25-39 嶲", "18-08 㗬|18-08 多|18-09 也|18-09 它|18-09 𡩆"],
+    "evidence_registers": ["graphic_pass1_recoveries.json", "graphic_pass1_position_review.json", "graphic_pass1_convergences.json"]
+  },
   "issues": [
     {
       "id": "GT-001",
@@ -29,7 +36,7 @@
     },
     {
       "id": "GT-004",
-      "status": "partially implemented",
+      "status": "reviewed with scholarly holds",
       "original": "The review edition prints distinct 瞯 and 瞷 occurrences in 23-05.",
       "problem": "瞯 lacks a structured and visible graphic transliteration; 415 other first graph-token keys also screen as lacking a structured root.",
       "decision": "Add 391 graphic values, including the 士 layer on the existing division-marked 胥 value in 壻, the independent 巫 base with the 言 compound in 誣, and independent whole-graph values for 素, 閃, 尿 and 處. Recover the printed 怖, 彫, 可 and 我 values, complete the partial 耶 display, correct ownership for 龢, and replace seven provisional roots. All 36 remaining rootless reading-bearing occurrences have dispositions: four scholarly holds, 29 deliberate comparisons (including 01-70 无) and repeated 句, 雨 and 臾 sharing printed heading values. Of 30 graphic-only headings, 26 share a previous introduction, three intentionally lack a separate display (including the second 虖), and one is a reference.",
@@ -45,7 +52,7 @@
     },
     {
       "id": "GT-006",
-      "status": "partially implemented",
+      "status": "reviewed with scholarly holds",
       "problem": "Unrestricted punctuation normalization can erase meaningful distinctions even though the scoped port correction creates no new collision.",
       "decision": "Preserve direction for 忠/忡 and the significant 暈/暉 and 裹/裸 contrasts. Implement the authorized 鵝/鵞 convergence. Gate new convergences in the implemented punctuation tranche against an explicit register.",
       "evidence": "graphic_pass1_convergences.json and graphic_pass1_anchored_convergences.json; wider counterfactual screen remains a research queue",
@@ -53,14 +60,14 @@
     },
     {
       "id": "GT-008",
-      "status": "partially implemented",
+      "status": "reviewed with scholarly holds",
       "problem": "Ordinary inherited colons and Latin label inconsistencies remain distributed across the dictionary.",
       "decision": "Measure 1,450 structured notation-only corrections (including 憃) and 24 with accompanying label changes beyond the initial 40 門 changes. Count six structured colon removals (including 𢇫), two structured Han-bearing dot-layer removals (靜 and 賾), two anchored literal removals (19-16 隳 and 18-08 㗬), and two literal punctuation normalizations (瞽 and 奓) separately. Ten historical comparisons include 匆, 矣, 藝, 寧 and 㓄. The commandery use of 嶲 is the only structured colon hold; no split literal layer remains held.",
       "evidence": "graphic_pass1_batch2.json; graphic_pass1_position_review.json; graphic_transliteration_checkpoint_2.md; remaining_colon_layers and remaining_colon_counts in the cumulative batch report"
     },
     {
       "id": "GT-009",
-      "status": "partially implemented",
+      "status": "implemented",
       "problem": "An inherited xx placeholder is not an abstract graphic root. Assigning its descendants one at a time risks freezing a mistaken base or obscuring the series' internal sound relations.",
       "decision": "All seven bare provisional bases have exact replacements. The 俞 placeholder becomes lo₂, apart from 10-25 窳 lo. The 朱 and 主 dental and retroflex branches and the 壴, 尌/樹 and 廚 treatments are distinct; a shared rhyme domain does not establish one onset history.",
       "evidence": "Schuessler 2009, pp. 149–151 (K. 125, 127–129); Baxter–Sagart GSR 0125a, 0127a, 0127j, 0127m, 0128a, 0128g, 0129a, 0129c and 0129g; original and integrated chapter 10",
@@ -68,7 +75,6 @@
     }
   ],
   "deferred": [
-    {"id": "DEF-002", "pass": 2, "status": "deferred", "issue": "Deterministic, source-sensitive fǎnqiè romanization independent of exact witness verification."},
     {"id": "DEF-003", "pass": 3, "status": "deferred", "issue": "Unglossed readings and Chinese expressions quoted without definitions."},
     {"id": "DEF-004", "pass": 4, "status": "deferred", "issue": "Whether paired or variant graphic forms share a lexical item is not decided by a transliteration collision."},
     {"id": "DEF-005", "pass": 5, "status": "deferred", "issue": "Scope and recovery of substantive original footnotes."},

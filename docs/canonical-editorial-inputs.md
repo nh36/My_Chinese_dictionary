@@ -46,6 +46,15 @@ acquisition and provisional inference are not part of this build.
 
 ## Clean-build verification
 
+Before any canonical publication, identify the approved editorial revision and
+compare a fresh build against that revision's reviewed semantic inventory and
+publication proof. At `a6777ce`, the default builder already picked up eight
+Pass 1 rows and the revised `tabur` entry from the shared registry even though
+the archived canonical output still matched its frozen baseline. A matching
+archive therefore does not validate the current default build. The working
+edition intentionally carries the Pass 1 registry forward; neither the shared
+input nor a working proof is approval to replace the canonical release.
+
 At commit `f1538937a6b48ac30dd49746202a2cf886b9920d`, two independent
 copies produced from `git archive` were tested after removing both `build/`
 and `data/entries/integrated_series/` from each copy. In each copy the command
