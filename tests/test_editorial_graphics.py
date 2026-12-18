@@ -539,6 +539,25 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "differs from the inventory"):
             verify_semantic_surfaces(revised, registry, rendered.replace(quoted, rf"\dicttranslit{{{inherited}}}"))
 
+        with_readings = {
+            **model,
+            "readings": {"r1": {"occurrence": "buy"}, "r2": {"occurrence": "vine"}},
+            "layout": [
+                {"graph": "buy"}, {"root": "old", "occurrence": "buy"}, {"reading": "r1"},
+                {"graph": "vine"}, {"root": "live", "occurrence": "vine"}, {"reading": "r2"},
+            ],
+        }
+        _, readings_report = apply_batch(with_readings, registry, policy, {"蘿": ["⿱艸羅"]})
+        self.assertEqual(readings_report["historical_only_readings"], [
+            {"occurrence": "buy", "key": "18-03 買", "evidence": "Quoted comparison."},
+        ])
+        self.assertFalse(readings_report["missing_roots"])
+        occurrences["buy"]["transliterations"]["other"] = {"text": "may"}
+        with_readings["layout"].insert(2, {"root": "other", "occurrence": "buy"})
+        _, readings_report = apply_batch(with_readings, registry, policy, {"蘿": ["⿱艸羅"]})
+        self.assertFalse(readings_report["historical_only_readings"])
+        del occurrences["buy"]["transliterations"]["other"]
+
         ordinary = inherited.replace("herb:", "herb·")
         occurrences["buy"]["transliterations"]["old"]["text"] = ordinary
         policy["expected_default_candidates"] = 1

@@ -560,13 +560,20 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
 
     first = set()
     missing = []
+    historical_only_readings = []
+    comparison_evidence = {row["occurrence"]: row["evidence"] for row in dispositions
+                           if row["kind"] == "comparison"}
     for node in result["layout"]:
         oid = node.get("graph")
         if oid not in first_reading:
             continue
         o = occurrences[oid]
         key, tokens = graph_key(o), tuple(o["graph_tokens"])
-        if not o.get("transliterations"):
+        roots = o.get("transliterations", {})
+        if roots and all(root.get("graphic_presentation", {}).get("comparison_only") for root in roots.values()):
+            historical_only_readings.append({"occurrence": oid, "key": key,
+                                             "evidence": comparison_evidence.get(oid)})
+        if not roots:
             parent = occurrences.get(o.get("parent"), {})
             parent_values = [root["text"] for root in parent.get("transliterations", {}).values()]
             status = "unresolved"
@@ -624,6 +631,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         "anchored_matches": matches,
         "added_roots": sum(d["kind"] == "addition" for d in dispositions),
         "missing_roots": missing,
+        "historical_only_readings": historical_only_readings,
         "determiner_only_roots": determiner_only_roots,
         "graphic_only_heads": graphic_only_heads(result, first_reading, policy.get("graphic_only_review", {})),
     }
