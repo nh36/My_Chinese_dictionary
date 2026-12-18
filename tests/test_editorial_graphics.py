@@ -11,6 +11,7 @@ from apply_graphic_transliteration_batch import (
 )
 from editorial_graphics import check_added_root, graphic_transliteration, root_anchor
 from migrate_editorial_inventory import replay
+from render_editorial_book import graphic_inventory_rows
 
 
 class GraphicPresentationTests(unittest.TestCase):
@@ -156,6 +157,19 @@ class GraphicPresentationTests(unittest.TestCase):
         decision["target"] = "12-01 凍"
         with self.assertRaisesRegex(ValueError, "Stale graphic omission anchor"):
             apply_batch(model, {"items": []}, policy, {})
+
+    def test_reading_tranche_can_print_its_registered_determiner(self):
+        model = {"layout": [{"graph": "o"}, {"reading": "r"}],
+                 "readings": {"r": {"occurrence": "o", "transcription": "giuX"}},
+                 "occurrences": {"o": {"series": "01-19", "graph_tokens": ["image:U+29C24.png"]}}}
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "anchored_inventory_additions": ["libat"],
+                  "anchored_additions": {"r": ["01-19 image:U+29C24.png", "giuX", "ka·libat", "Libation layer."]}}
+        registry = {"items": [{"graph_raw": "鬯", "abbreviation": "libat", "expanded_latin": "libatio"}]}
+        revised, _ = apply_batch(model, registry, policy, {})
+        self.assertEqual(graphic_inventory_rows(revised), [r"\item 鬯 \textbf{libat} libatio"])
 
     def test_scoped_port_leaves_phonetic_value_and_outer_semantic_layer_intact(self):
         inherited = r"\textsuperscript{hom·}{\textsuperscript{port˸}}k\textoverset{b}{a}ṅ₂"

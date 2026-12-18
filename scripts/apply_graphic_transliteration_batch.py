@@ -141,8 +141,12 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
     holds = dict(han_review.get("holds", {}))
     if not replacements.keys().isdisjoint(holds) or (replacements.keys() | holds.keys()) - policy["han_hold"].keys():
         raise ValueError("Han review must target previously held occurrences")
+    inventory_additions = (*policy["graphic_inventory_additions"], *han_review.get("inventory_additions", []),
+                           *policy.get("anchored_inventory_additions", []))
+    if len(set(inventory_additions)) != len(inventory_additions):
+        raise ValueError("Duplicate graphic inventory additions")
     result["graphic_inventory"] = [{k: inventory[label][k] for k in ("graph_raw", "abbreviation", "expanded_latin")}
-                                   for label in (*policy["graphic_inventory_additions"], *han_review.get("inventory_additions", []))]
+                                   for label in inventory_additions]
     occurrences = result["occurrences"]
     explicit = set(policy["explicit_edits"])
     position_review = dict(policy.get("position_review", {}))
@@ -374,12 +378,15 @@ def main() -> None:
     policy = load("data/editorial/graphic_pass1_batch2.json")
     policy["convergences"] = load("data/editorial/graphic_pass1_convergences.json")
     anchored_additions = {}
+    anchored_inventory = []
     for path in args.anchored_additions or ():
         extra = json.loads(path.read_bytes())
+        anchored_inventory.extend(extra.pop("inventory_additions", ()))
         if overlap := anchored_additions.keys() & extra.keys():
             raise ValueError(f"Duplicate graphic addition anchors: {sorted(overlap)}")
         anchored_additions.update(extra)
     policy["anchored_additions"] = anchored_additions
+    policy["anchored_inventory_additions"] = anchored_inventory
     if args.han_review:
         policy["han_review"] = json.loads(args.han_review.read_bytes())
     if args.position_review:
