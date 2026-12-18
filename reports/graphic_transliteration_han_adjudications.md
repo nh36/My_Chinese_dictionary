@@ -17,6 +17,8 @@ The remaining candidates have distinct reasons for holding. In 藝 the *Jíyùn*
 
 The CUHK accounts of [翊/翌](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%BF%8C) and [卿](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf//search.php?word=%E5%8D%BF) distinguish loans, historical phonetics, and earlier and later forms. Those distinctions preclude a one-character conversion into a Latin determiner. In 㓄 the *Guǎngyùn* senses are digging and reddish-black ([C00433](https://dict.variants.moe.edu.tw/dictView.jsp?ID=79214&la=0)); neither establishes 冘 as semantic.
 
+For 賾, the [reported *Jīngdiǎn shìwén* variant 嘖](https://zi.tools/zi/%E8%B3%BE) in the Jing recension of the *Yìjīng* places the same obscurity word in a graph with 口, while the *Shuōwén* analyzes that graph's shouting word with 口 and phonetic 責. The textual variant supports considering substitution or loan; it does not transfer the mouth or shouting interpretation to 賾 or establish `ment` there.
+
 Use the batch's `--han-review data/editorial/graphic_pass1_han_adjudications.json` option to apply these decisions. It checks the inherited superscript, rejects stale or ambiguous targets, and verifies that the new Latin entries are registered and printed.
 
 The [407-page review PDF](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-han-adjudication/book.pdf) and [paired excerpt](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-han-adjudication/before-after.pdf) are public and pending authorial approval. They show this Han tranche and the cumulative 101 additions at `a6dd259f8`; the later root recoveries are not in this proof. The canonical edition and earlier review proof remain unchanged.
