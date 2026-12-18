@@ -54,8 +54,16 @@
       "id": "GT-008",
       "status": "partially implemented",
       "problem": "Ordinary inherited colons and Latin label inconsistencies remain distributed across the dictionary.",
-      "decision": "Apply four more exact predictable-prefix repairs: preserve the nested 寬 layer in 髖 and 臗 and the nested 芡 layer in 𥟕, and use the registered 广 label in 𢊰. Normalize 13 lower-bird and 17 net cases, including the historical suffix in 禽. Keep the 鴛/鵷 distinction and the prior equal display of 䍖 and 罦 without merging records. Six default cases and three net analyses have individual scholarly holds. Other non-default inventory questions remain open.",
+      "decision": "Apply four more exact predictable-prefix repairs: preserve the nested 寬 layer in 髖 and 臗 and the nested 芡 layer in 𥟕, and use the registered 广 label in 𢊰. Normalize 13 lower-bird, 17 net and 19 lower-hand cases. Keep the 鴛/鵷 distinction and the prior equal display of 䍖 and 罦 without merging records. Six default cases, three net cases and three hand cases have individual scholarly holds. Other non-default inventory questions remain open.",
       "evidence": "graphic_pass1_batch2.json; graphic_pass1_position_review.json; graphic_transliteration_checkpoint_2.md"
+    },
+    {
+      "id": "GT-009",
+      "status": "reviewed evidence; further decision needed",
+      "problem": "An inherited xx placeholder is not an abstract graphic root. Assigning its descendants one at a time risks freezing a mistaken base or obscuring the series' internal sound relations.",
+      "decision": "Treat the chapter 10 provisional heads as families. 朱 and 主 require an explicit account of the dental and retroflex branches, and 壴 of the retroflex head, voiced-affricate 尌 and 樹, and 廚 branch. For 俞 a lateral base lo is independently supported, but determine the numbering alongside 10-25 窳 and the treatment of the separate 侯 and surname comparisons before applying it across the descendants.",
+      "evidence": "Schuessler 2009, pp. 149–151 (K. 125, 127–129); Baxter–Sagart GSR 0125a, 0127a, 0127j, 0127m, 0128a, 0128g, 0129a, 0129c and 0129g; original and integrated chapter 10",
+      "regression": "Do not propagate the inherited placeholder as a restored root or treat all readings of one graphic introduction as one historical word."
     }
   ],
   "deferred": [
