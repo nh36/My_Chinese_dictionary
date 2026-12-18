@@ -162,7 +162,9 @@ def fanqie_review(model: dict) -> dict:
                 approved = reviewed.get(start + match.start())
                 candidates = sorted(local[sid, cut], key=lambda item: item["attestation"])
                 forms = {item["transcription"] for item in candidates}
-                disposition = (reviewed_dispositions[approved["kind"]] if approved else
+                derived = approved.get("pass2") if approved else None
+                disposition = ("reviewed_independent_derivation" if derived else
+                               reviewed_dispositions[approved["kind"]] if approved else
                                "already_paired" if interpretation else
                                "conflicting_local_interpretations" if len(forms) > 1 else
                                "local_candidate_needs_context_check" if forms else
@@ -177,8 +179,9 @@ def fanqie_review(model: dict) -> dict:
                 rows.append({"note": nid, "series": sid, "line_in_note": line,
                              "column": match.start() + 1, "transmitted": cut,
                              "explicit_interpretation": interpretation,
-                             "reviewed_interpretation": approved.get("transcription") if approved else None,
-                             "unpaired_reason": approved.get("reason") if approved else None,
+                             "reviewed_interpretation": (derived["transcription"] if derived else
+                                                         approved.get("transcription") if approved else None),
+                             "unpaired_reason": approved.get("reason") if approved and not derived else None,
                              "local_candidates": candidates, "inherited_candidates": inherited_candidates,
                              "disposition": disposition})
             start += len(text)
@@ -246,10 +249,11 @@ def suffixless_fanqie_screen(model: dict) -> dict:
                                  "uncued_context_hint": hint,
                                  "local_candidates": sorted(candidates),
                                  "disposition": ("reviewed_not_fanqie" if non_cut else
+                                                 "reviewed_independent_derivation" if approval and "pass2" in approval else
                                                  "reviewed_inherited_interpretation" if approval and
                                                  "evidence_fanqie" in approval else
                                                  "reviewed_unpaired" if approval else "candidate"),
-                                 "unpaired_reason": approval.get("reason") if approval else None})
+                                 "unpaired_reason": approval.get("reason") if approval and "pass2" not in approval else None})
             start += len(text)
     rows.sort(key=lambda row: (row["series"], row["note"], row["line_in_note"], row["column"]))
     return {"screened_mentions": len(rows), "distinct_spellings": len({row["spelling"] for row in rows}),

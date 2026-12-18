@@ -14,13 +14,34 @@ The public [all-chapter review edition](https://github.com/nh36/My_Chinese_dicti
 
 Scholarly English is a concern throughout, but not a wholesale revision in Pass 1. The author accepted Pass 1 and authorized Pass 2. A decision to share a review PDF is not approval to replace the canonical edition or to begin Pass 3.
 
-## Status: Pass 2 active; Pass 1 closed
+## Pass 2 handoff
+
+The [Pass 2 review proof](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-2-fanqie-review/book.pdf) carries forward the accepted Pass 1 corrections. It is not the canonical edition. Pass 2 is awaiting authorial review; Pass 3 has not begun.
+
+| Citation type | Earlier pairings retained | Newly paired | Chinese only |
+|---|---:|---:|---:|
+| Explicit 切/反 | 405 | 25 | 76 |
+| Bare | 1,026 | 77 | 106 |
+| Interposed annotation | 0 | 0 | 2 |
+| **Total** | **1,431** | **102** | **184** |
+
+These are occurrences in the reviewed commentary, not unique spellings or lexical attestations. Three screened non-cuts are excluded. Existing authorial pairings, including the inline pair, were not replaced.
+
+`scripts/apply_fanqie_pass.py` indexes the inherited work-scoped reading records. It takes the onset from other cuts using the same upper speller, and the rime (including tone and medial) from other cuts using the same lower speller. Neither role uses the target speller pair. A proposed reading must also have one uncontested whole reading for the exact pair in the same work. This final requirement corroborates pronunciation; it does not attest the target graph or verify the edition or witness. Only manually scoped occurrences receive changes. The decisions store separates the exact transmitted surface, phonological basis, and inherited attestation claim; alternative spellers are not silently regularized.
+
+Withholding the exact pair entirely produced 49 agreements, 125 disagreements and 1,256 inconclusive results against 1,430 accepted clause readings. That rules out composition alone for assignment: the speller roles can be polyphonic and may not distinguish the required rime or division. Restoring same-work whole-cut evidence while leaving it out of the role counts yielded 861 agreements and three differences. This is a corroboration check on overlapping evidence, not an independent accuracy estimate. The three differences are 呼訝 in 02-10 (`xaeH` vs. `haeH`), 烏侯切 in 10-10 (`quw` vs. `・uw`), and 烏何切 in 18-01 (`qa` vs. `・a`); the accepted forms remain printed. The full discrepancy and hold records are retained in the restricted audit.
+
+The leading questions for review are the separate Dunhuang cuts 如与反 and 知與反 (01-01); whether 方〈芳〉廢切 means alternate upper spellers or a correction (30-16); how to read the annotation in 式任〈荏〉切 (38-24); and the competing county-name cuts in *Lóngkān shǒujiàn*, *Guǎngyùn* and *Jíyùn* (34-23). They remain in Chinese where the evidence does not establish a pairing. In contrast, the two 丑用切 citations (12-08) receive the same reading without collapsing the witnesses' different spellings of the head, and 子力切 (29-30) is paired for the citation of 即/卽 without reassigning the neighboring lexical reading of 楖.
+
+To reproduce the review, run `scripts/apply_fanqie_pass.py --inventory <Pass 1 store> --decisions <restricted decisions.json> --audit <new restricted audit.json> --store <new store>`. Export a review preview via `scripts/export_editorial_publication.py`, then build the sanitized projection with `scripts/render_editorial_book.py --publication <projection> --release-dir <new directory>`. The ledger pins the decisions, preview and frozen replay digests. The restricted decisions, audit and working store are not release assets.
+
+## Pass 1 closeout
 
 The dictionary-wide one-dot and Latin determiner work is complete for this campaign. The final Pass 1 proof and exact decisions below are carried forward in the structured working edition. The four rootless readings, historical-only 㓄, the 山 question in commandery 嶲 and the five bare `lay` comparisons remain open scholarly analyses, not open screening tasks. The shared-registry divergence is recorded in the [canonical publication checklist](canonical-editorial-inputs.md#clean-build-verification).
 
 The [implementation report](../reports/graphic_transliteration_checkpoint_2.md), [batch decisions](../data/editorial/graphic_pass1_batch2.json), and [convergence register](../data/editorial/graphic_pass1_convergences.json) record the corrections and open cases. They supersede the corresponding proposals below, not the frozen baselines. The final Pass 1 proof is not a canonical release.
 
-The [current 409-page approval review PDF](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-graphic-layers/book.pdf), [three supplemental before-and-after pages](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-graphic-layers/before-after.pdf), and [aggregate build metadata](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-graphic-layers/build-metadata.json) are public and **pending authorial approval**, as marked on the title page. This snapshot is pinned to `b4d4d591d` and includes the corrections to 埋, 竾 and 尵. The [preceding Han-dispositions proof](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-han-dispositions/book.pdf) and [its twelve paired pages](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-han-dispositions/before-after.pdf) remain available, as do the [407-page lower-heart proof and seven pairs](https://github.com/nh36/My_Chinese_dictionary/releases/tag/pass-1-graphic-review-lower-heart-checkpoint). The canonical edition is unchanged.
+The [archival 409-page Pass 1 review PDF](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-graphic-layers/book.pdf), [three supplemental before-and-after pages](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-graphic-layers/before-after.pdf), and [aggregate build metadata](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-graphic-layers/build-metadata.json) remain public. This snapshot is pinned to `b4d4d591d` and includes the corrections to 埋, 竾 and 尵. The [preceding Han-dispositions proof](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-han-dispositions/book.pdf) and [its twelve paired pages](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-han-dispositions/before-after.pdf) remain available, as do the [407-page lower-heart proof and seven pairs](https://github.com/nh36/My_Chinese_dictionary/releases/tag/pass-1-graphic-review-lower-heart-checkpoint). The canonical edition is unchanged.
 
 | Measure | Current proof | Since the lower-heart proof |
 |---|---:|---:|

@@ -7,6 +7,7 @@ from hashlib import sha256
 import json
 import re
 
+from editorial_fanqie import ANNOTATED_FANQIE, spellers, split_hill
 from editorial_graphics import check_added_root, graphic_transliteration
 
 
@@ -88,6 +89,44 @@ def has_inherited_cut_source(attestation: dict) -> bool:
     return bool(attestation.get("verification") in {"specified_unverified", "unspecified"}
                 and attestation.get("work")
                 and (attestation.get("locator") or (attestation.get("source_ref") or {}).get("url")))
+
+
+def valid_fanqie_derivation(clause, readings, attestations, registry):
+    derived = clause["pass2"]
+    phonology = derived["phonology"]
+    source = derived["attestation"]
+    cut = clause["fanqie"]
+    pair, work = phonology["spellers"], phonology["work"]
+    onset, rime = phonology["onset"], phonology["rime"]
+    if (not spellers(cut) or spellers(pair) != pair
+            or work not in registry["works"]
+            or source["work"] not in registry["works"]
+            or not source["reason"].strip() or source["status"] != "inherited_claim_not_reverified"
+            or source["work"] != work
+            or (pair != spellers(cut) and not phonology.get("variant_evidence"))
+            or (ANNOTATED_FANQIE.fullmatch(cut) and not phonology.get("annotation_evidence"))
+            or derived["transcription"] != phonology["reading"]
+            or split_hill(derived["transcription"]) != (onset, rime)):
+        return False
+    for role, key in enumerate(("upper_basis", "lower_basis", "whole_basis")):
+        ids = phonology[key]
+        if not ids or len(ids) != len(set(ids)):
+            return False
+        for aid in ids:
+            attestation = attestations.get(aid, {})
+            text = attestation.get("transmitted_fanqie") or ""
+            other = spellers(text)
+            form = readings.get(attestation.get("reading"), {}).get("transcription") or ""
+            parts = split_hill(form)
+            if (not other or ANNOTATED_FANQIE.fullmatch(text) or not parts or attestation["work"] != work
+                   or not (attestation["verification"] == "verified" or has_inherited_cut_source(attestation))):
+                return False
+            if role == 2:
+                if other != pair or form != derived["transcription"]:
+                   return False
+            elif other == pair or other[role] != pair[role] or parts[role] != (onset, rime)[role]:
+                return False
+    return True
 
 
 def validate_inventory(model: dict, registry: dict) -> None:
@@ -199,6 +238,9 @@ def validate_inventory(model: dict, registry: dict) -> None:
             if (clause["id"] in identities or not previous_end <= start < end <= len(item["text"])
                     or item["text"][start:end] != clause["original"]):
                 raise ValueError(f"Stale or overlapping commentary clause: {nid}")
+            if "pass2" in clause and (clause["kind"] != "reviewed_unpaired_fanqie"
+                                     or not valid_fanqie_derivation(clause, readings, attestations, registry)):
+                raise ValueError(f"Invalid independent fanqie derivation: {nid}")
             if clause["kind"] in FANQIE_CLAUSES:
                 if not clause["support"] or not clause["original"].endswith(clause["fanqie"]):
                     qualifier = "exact" if clause["kind"] == "reviewed_fanqie" else "matching inherited"

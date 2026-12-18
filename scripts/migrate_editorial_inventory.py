@@ -12,6 +12,7 @@ import re
 from unicodedata import category
 
 from audit_retrospective_editions import extract_surface
+from editorial_fanqie import ANNOTATED_FANQIE, BARE_FANQIE, FANQIE, FANQIE_SURFACE
 from editorial_model import (PRINTED_FOOTNOTES, VERSION, earliest_verified, fanqie_evidence_cut, has_inherited_cut_source, mint_id,
                              title_aliases, validate_inventory)
 from editorial_store import write_store
@@ -24,13 +25,6 @@ XREF = re.compile(r"\\gsclink\{(\d\d-\d\d)\}")
 SEMANTIC = re.compile(r"\\textsuperscript\{([^{}]*)\}")
 READING_PREFIX = re.compile(r"\\textit\s*\{")
 GRAPH_TAIL = re.compile(r"\s+(?:\{*\\large\b|\\textit\b)|\s+=\s+|\s*\\footnote\b")
-FANQIE_GRAPH = r"[\u3400-\u9fff\uf900-\ufaff\U00020000-\U000323af]"
-FANQIE_SURFACE = rf"{FANQIE_GRAPH}{{2}}[切反]"
-FANQIE = re.compile(rf"({FANQIE_SURFACE})")
-BARE_FANQIE = re.compile(rf"(?<!{FANQIE_GRAPH}){FANQIE_GRAPH}{{2}}(?!{FANQIE_GRAPH})")
-ANNOTATED_FANQIE = re.compile(
-    rf"{FANQIE_GRAPH}(?:〈{FANQIE_GRAPH}〉{FANQIE_GRAPH}|{FANQIE_GRAPH}〈{FANQIE_GRAPH}〉)[切反]"
-)
 PROSE_MACRO = re.compile(
     rf"(?P<cut>{FANQIE_SURFACE})\s*\(\\textit\{{(?P<interpretation>[^{{}}\n]+)\}}\)"
     r"|\\textit\{(?P<title>[^{}\n]+)\}"

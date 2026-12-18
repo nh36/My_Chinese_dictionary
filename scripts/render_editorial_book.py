@@ -116,7 +116,10 @@ def reviewed_prose(note: dict) -> str:
         elif clause["kind"] == "reviewed_unpaired_fanqie":
             cut = clause["fanqie"]
             fragments.append(clause["original"].removesuffix(cut))
-            fragments.append(rf"\dictcut{{{cut}}}")
+            if "pass2" in clause:
+                fragments.append(render_fanqie(clause["pass2"]["transcription"], cut))
+            else:
+                fragments.append(rf"\dictcut{{{cut}}}")
         else:
             fragments.append(clause["public"])
         cursor = clause["end"]

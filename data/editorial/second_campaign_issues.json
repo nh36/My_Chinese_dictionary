@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
   "active_pass": 2,
-  "checkpoint": 2,
+  "checkpoint": 3,
+  "pass_2_handoff": {
+    "status": "awaiting_authorial_review",
+    "scope": "Recovered working commentary: 506 explicit, 1209 bare and two annotated cuts. Three screened non-cuts excluded.",
+    "retained_pairings": 1431,
+    "new_pairings": {"explicit": 25, "bare": 77, "annotated": 0},
+    "unpaired": {"explicit": 76, "bare": 106, "annotated": 2},
+    "validation": {
+      "pair_held_out": {"agreed": 49, "differed": 125, "non_unique_or_unsupported": 1256},
+      "exact_cut_with_independent_roles": {"agreed": 861, "differed": 3},
+      "inline_pair_retained_without_inference": 1
+    },
+    "decisions_sha256": "b285456240cfaca9e5f92d1ed74f667a8df801f2025dcbef492f19f21a19e031",
+    "review_tex_sha256": "999116235233a52c4d9588f2a8d5016733fc793c27f2a24e65da416472433a12",
+    "compatibility_tex_sha256": "67896bde98ea6c44121fe94d4e68d46bbfc693ce433a1ef12088f7c29a513fc0",
+    "review_release": "pass-2-fanqie-review",
+    "method_and_review": "docs/second-editorial-campaign.md#pass-2-handoff",
+    "pass_3": "not_started"
+  },
   "pass_1_closeout": {
     "status": "accepted",
     "review_revision": "b4d4d591d",

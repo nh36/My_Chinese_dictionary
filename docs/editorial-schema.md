@@ -286,6 +286,15 @@ bare citations among the sampled contextual patterns. It was not an
 exhaustive search for two-character strings. The detailed screen stays
 local; the public audit reports only aggregate counts.
 
+The counts above describe the inherited review. The [Pass 2 handoff](second-editorial-campaign.md#pass-2-handoff)
+records the updated totals. New sound-only pairings add `pass2` to the
+previously unpaired clause, preserving its exact anchor and reason.
+`phonology` names the work, spellers, onset, rime, and independent
+role evidence alongside the whole-cut evidence. A separate `attestation`
+records the inherited source claim without upgrading verification. The
+review renderer prints the paired sound with the unchanged transmitted
+surface; the compatibility renderer still replays the original prose.
+
 The closeout reviews complete passages and classifies their scope in the
 private working store. All 1,298 series commentaries across the 38 chapters
 have been reviewed. The inactive 03-51 position and the active cross-references
