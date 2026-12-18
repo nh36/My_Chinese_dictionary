@@ -16,6 +16,34 @@ def graph_key(occurrence: dict) -> str:
     return occurrence["series"] + " " + "".join(occurrence["graph_tokens"])
 
 
+def graphic_only_heads(model: dict, read_occurrences: set) -> list:
+    occurrences = model["occurrences"]
+    printed = [node["graph"] for node in model["layout"] if "graph" in node]
+    rooted = defaultdict(list)
+    for oid in printed:
+        occurrence = occurrences[oid]
+        if occurrence.get("transliterations"):
+            key = occurrence["series"], tuple(occurrence["graph_tokens"])
+            rooted[key].append(oid)
+
+    candidates = []
+    for oid in printed:
+        occurrence = occurrences[oid]
+        if (oid in read_occurrences or occurrence.get("transliterations")
+                or occurrence.get("role") not in {"head", "subordinate_phonetic"}):
+            continue
+        key = occurrence["series"], tuple(occurrence["graph_tokens"])
+        provenance = occurrence.get("provenance", {})
+        candidates.append({
+            "occurrence": oid,
+            "key": graph_key(occurrence),
+            "role": occurrence["role"],
+            "baseline_line": provenance.get("baseline_line"),
+            "same_series_rooted_occurrences": rooted[key],
+        })
+    return candidates
+
+
 def add_root(model: dict, oid: str, reading: str, text: str, evidence: str, legacy_literal: str = "") -> dict:
     occurrence = model["occurrences"][oid]
     if occurrence.get("transliterations"):
@@ -374,6 +402,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         "anchored_matches": matches,
         "added_roots": sum(d["kind"] == "addition" for d in dispositions),
         "missing_roots": missing,
+        "graphic_only_heads": graphic_only_heads(result, first_reading),
     }
 
 

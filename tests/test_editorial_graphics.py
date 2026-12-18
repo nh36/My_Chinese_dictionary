@@ -197,6 +197,35 @@ class GraphicPresentationTests(unittest.TestCase):
         revised, _ = apply_batch(model, registry, policy, {})
         self.assertEqual(graphic_inventory_rows(revised), [r"\item 鬯 \textbf{libat} libatio"])
 
+    def test_graphic_only_heads_report_references_without_copying_values(self):
+        root = {"transliterations": {"r": {"text": "ka"}}}
+        model = {
+            "layout": [
+                {"graph": "a"}, {"graph": "b"}, {"graph": "c"},
+                {"graph": "d"}, {"reading": "rd"}, {"graph": "e"},
+            ],
+            "readings": {"rd": {"occurrence": "d", "transcription": "ka"}},
+            "occurrences": {
+                "a": {"series": "01-01", "graph_tokens": ["古"], "role": "head", **root},
+                "b": {"series": "01-01", "graph_tokens": ["古"], "role": "subordinate_phonetic"},
+                "c": {"series": "02-01", "graph_tokens": ["古"], "role": "head"},
+                "d": {"series": "03-01", "graph_tokens": ["古"], "role": "head"},
+                "e": {"series": "03-01", "graph_tokens": ["古"], "role": "member"},
+            },
+        }
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {}}
+        revised, report = apply_batch(model, {"items": []}, policy, {})
+        self.assertEqual([row["occurrence"] for row in report["missing_roots"]], ["d"])
+        self.assertEqual(
+            [(row["occurrence"], row["same_series_rooted_occurrences"])
+             for row in report["graphic_only_heads"]],
+            [("b", ["a"]), ("c", [])],
+        )
+        self.assertEqual(revised["layout"], model["layout"])
+        self.assertEqual(revised["occurrences"], model["occurrences"])
+
     def test_scoped_port_leaves_phonetic_value_and_outer_semantic_layer_intact(self):
         inherited = r"\textsuperscript{hom·}{\textsuperscript{port˸}}k\textoverset{b}{a}ṅ₂"
         root = {"text": inherited, "graphic_presentation": {
