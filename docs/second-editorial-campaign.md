@@ -247,6 +247,8 @@ The **416 frozen first-introduction candidates** were reconciled by exact occurr
 
 The four remaining rootless holds need different evidence: 黍 needs a choice among three incompatible onsets; 屄 lacks an exact *Guǎngyùn* head and the later witnesses do not resolve its possible coda; the sideways-glance etymology does not establish a base for the exact surname 乜; and 𡕢 has two exact cuts with different cited spellings and reconstructed vowels. None is a reason to copy a neighboring value or conflate readings in this pass.
 
+The [received *Shuōwén* account of 𡕢](https://zi.tools/zi/%F0%A1%95%A2) describes a covering of the head and compares the sound with 范. This supports investigating the 亡范 side without transferring it to 明忝. Duan's comparison with the horse ornament written 錽 concerns a distinct graph and sense; Shengfu 09651 places it beside only the 亡范 row. For 嶲, the [annotated *Hànshū* geography](https://zh.wikisource.org/wiki/漢書顏師古註/地理志) gives 先蕊 for the commandery name and preserves Ying Shao's derivation from the river name 嶲水. It corroborates separating this reading from the bird witnesses, but neither proves nor refutes a semantic function for 山 in the transmitted spelling.
+
 ### Doorway and Latin inventory reconciliation
 
 The 26 direct-IDS or gate-head candidates outside the original scoped normalization have individual dispositions:
