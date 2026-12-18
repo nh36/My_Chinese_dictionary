@@ -224,7 +224,17 @@ def render_semantic(model: dict, registry: dict) -> str:
     head, sep, body = text.partition(r"\begin{document}")
     if not sep:
         raise ValueError("Editorial document layout has no document boundary")
-    if rows := graphic_inventory_rows(model):
+    rows = []
+    for item, row in zip(model.get("graphic_inventory", []), graphic_inventory_rows(model), strict=True):
+        if inherited := item.get("inherited_note"):
+            label_row = row.rsplit(" ", 1)[0]
+            marker = label_row + " --- " + inherited
+            body, replacements = re.subn(r"(?m)^" + re.escape(marker) + r"$", lambda _: label_row, body)
+            if replacements != 1:
+                raise ValueError(f"Graphic inventory note has no unique inherited row: {item['abbreviation']}")
+        else:
+            rows.append(row)
+    if rows:
         if body.count(GRAPHIC_INVENTORY_END) != 1:
             raise ValueError("Graphic inventory list has no unique insertion point")
         body = body.replace(GRAPHIC_INVENTORY_END, "\n".join(rows) + "\n" + GRAPHIC_INVENTORY_END)

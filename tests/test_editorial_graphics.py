@@ -17,6 +17,26 @@ from render_editorial_book import graphic_inventory_rows, render_semantic, verif
 
 
 class GraphicPresentationTests(unittest.TestCase):
+    def test_retired_inventory_note_is_removed_only_from_the_exact_review_row(self):
+        inherited = r"\item 鼓 \textbf{tabur} --- (only in 鼛?)"
+        model = {"series": {}, "occurrences": {}, "readings": {},
+                 "layout": [{"literal": "\\begin{document}\n" + inherited + "\n"}]}
+        registry = {"works": {}, "items": [{"graph_raw": "鼓", "abbreviation": "tabur",
+                                             "expanded_latin": "tabur", "scope": "general", "notes": None,
+                                             "sources": [{"label_notes": "(only in 鼛?)"}]}]}
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "graphic_inventory_note_removals": {"tabur": "(only in 鼛?)"}}
+        revised, _ = apply_batch(model, registry, policy, {})
+        self.assertIn(inherited + "\n", replay(revised))
+        proof = render_semantic(revised, registry)
+        self.assertIn(r"\item 鼓 \textbf{tabur}" + "\n", proof)
+        self.assertNotIn(inherited, proof)
+        revised["layout"][0]["literal"] += inherited + "\n"
+        with self.assertRaisesRegex(ValueError, "no unique inherited row"):
+            render_semantic(revised, registry)
+
     def test_scoped_edits_keep_multiple_layers_overset_and_subscript(self):
         inherited = r"\textsuperscript{hom·}{\textsuperscript{vest˸}}k\textoverset{b}{a}ṅ₂"
         decision = {"decision": "GT-008", "anchor": root_anchor(inherited),

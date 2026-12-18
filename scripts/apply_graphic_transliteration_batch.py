@@ -227,6 +227,15 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         raise ValueError("Duplicate graphic inventory additions")
     result["graphic_inventory"] = [{k: inventory[label][k] for k in ("graph_raw", "abbreviation", "expanded_latin")}
                                    for label in inventory_additions]
+    for label, note in policy.get("graphic_inventory_note_removals", {}).items():
+        item = inventory[label]
+        if (label in inventory_additions or not note or item["scope"] != "general" or item["notes"]
+                or not any(source["label_notes"] == note for source in item["sources"])):
+            raise ValueError(f"Stale graphic inventory note removal: {label}")
+        result["graphic_inventory"].append({
+            **{key: item[key] for key in ("graph_raw", "abbreviation", "expanded_latin")},
+            "inherited_note": note,
+        })
     occurrences = result["occurrences"]
     explicit = set(policy["explicit_edits"])
     position_review = {}
