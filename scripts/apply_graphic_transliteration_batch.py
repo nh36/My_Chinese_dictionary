@@ -252,6 +252,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
 
     remaining = {f"{series} {g}": text for series, rows in policy["additions"].items() for g, text in rows.items()}
     anchored = dict(policy.get("anchored_additions", {}))
+    omitted = {}
     first_reading = set()
     new_layout = []
     for node in result["layout"]:
@@ -262,10 +263,17 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             rootless_first = oid not in first_reading and not occurrence.get("transliterations")
             decision = anchored.get(reading)
             if rootless_first and isinstance(decision, dict):
-                root = recover_root_owner(occurrences, oid, decision, new_layout)
                 anchored.pop(reading)
-                disposition("ownership", "implemented", oid, key, decision["source"],
-                            graphic_transliteration(root), decision["evidence"])
+                if status := decision.get("status"):
+                    if (status not in {"inherited_shared", "comparative"} or key != decision["target"]
+                            or result["readings"][reading]["transcription"] != decision["transcription"]):
+                        raise ValueError(f"Stale graphic omission anchor: {reading}")
+                    omitted[oid] = (status, decision["evidence"])
+                    disposition("omission", status, oid, key, None, None, decision["evidence"])
+                else:
+                    root = recover_root_owner(occurrences, oid, decision, new_layout)
+                    disposition("ownership", "implemented", oid, key, decision["source"],
+                                graphic_transliteration(root), decision["evidence"])
             elif rootless_first and (reading in anchored or key in remaining):
                 legacy_literal = ""
                 if reading in anchored:
@@ -308,7 +316,9 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             parent = occurrences.get(o.get("parent"), {})
             parent_values = [root["text"] for root in parent.get("transliterations", {}).values()]
             status = "unresolved"
-            if recorded := policy.get("existing_root_evidence", {}).get(key):
+            if oid in omitted:
+                status, obstacle = omitted[oid]
+            elif recorded := policy.get("existing_root_evidence", {}).get(key):
                 obstacle = recorded
                 status = "existing_display"
             elif key == "20-01 闊":

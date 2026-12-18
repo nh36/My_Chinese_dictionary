@@ -138,6 +138,25 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Stale reviewed positional layer"):
             apply_batch(model, registry, policy, {})
 
+    def test_comparison_disposition_does_not_add_a_root_or_transfer_to_other_occurrences(self):
+        model = {"layout": [{"graph": "a"}, {"reading": "ra"}, {"graph": "b"}, {"reading": "rb"}],
+                 "readings": {"ra": {"occurrence": "a", "transcription": "tuwṅ"},
+                              "rb": {"occurrence": "b", "transcription": "tuwṅ"}},
+                 "occurrences": {"a": {"series": "12-06", "graph_tokens": ["凍"]},
+                                 "b": {"series": "12-01", "graph_tokens": ["凍"]}}}
+        decision = {"target": "12-06 凍", "transcription": "tuwṅ", "status": "comparative",
+                    "evidence": "Comparison under 冬, not a graphic derivative."}
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "anchored_additions": {"ra": decision}}
+        revised, report = apply_batch(model, {"items": []}, policy, {})
+        self.assertEqual(revised["layout"], model["layout"])
+        self.assertEqual([item["status"] for item in report["missing_roots"]], ["comparative", "unresolved"])
+        decision["target"] = "12-01 凍"
+        with self.assertRaisesRegex(ValueError, "Stale graphic omission anchor"):
+            apply_batch(model, {"items": []}, policy, {})
+
     def test_scoped_port_leaves_phonetic_value_and_outer_semantic_layer_intact(self):
         inherited = r"\textsuperscript{hom·}{\textsuperscript{port˸}}k\textoverset{b}{a}ṅ₂"
         root = {"text": inherited, "graphic_presentation": {

@@ -3,6 +3,28 @@
   "reading-dab180985db552bc279ca227": ["13-26 彫", "tew", "tiw·crin", "Recover the already printed suffix and 周 base; move the nonstandard internal size command out of the semantic projection while replaying it exactly.", "6ee986e2e1dd7a4453f73aaf133a9b731edcb49b33dc5f2c4eade297e125bd30"],
   "reading-5ca7b54e4b81f049806e7261": ["18-09 施", "śie", "vex·lay", "The Shuowen explicitly assigns 㫃 as the banner determiner and 也 as phonetic, corroborated by the flag gloss (CUHK and Taiwan MOE A01761); preserve all readings without assuming 方 is a square determiner."],
   "reading-2466628cec5761097e9f3ffe": ["01-42 賒", "śiae", "conch·la", "The inherited book gives the same credit gloss and reading to adjacent 賖, which already carries conch·la. Keep both spellings: the received 佘-shaped phonetic in 賒 differs graphically from 余 in 賖 but does not require a separate value for this word."],
+  "reading-e8998803af90df9c73604238": ["01-19 榘", "kiuX", "\\textsuperscript{sagit·}k\\textoverset{b}{a}\\textsuperscript{·arb}", "The inherited subgroup explicitly calls 榘 a spelling of 矩, and Mand2MC gives kiuX independently for 0095c and 0095e. The received 榘 has 矩 over 木 (CJKVI U+6998): retain the entire established 矩 value, including its arrow layer and division overset, and represent added 木 without asserting a different pronunciation."],
+  "reading-24d71ba4da892f06ec92a551": ["12-06 冬", "təwṅ", "tuṅ", "The winter head repeats 15-03 冬 with the same reading and the same winter and surname senses (GSR 1002a); that independently established occurrence prints tuṅ. Restore the value for the head only, not for the 東 comparisons."],
+  "reading-fdde0f2e58358bf242eb117b": {
+    "target": "10-01 句", "transcription": "kiuH", "status": "inherited_shared",
+    "evidence": "The same graph is repeated immediately after the 句 heading and its printed ko. Its four readings introduce no separate graphic analysis; do not print ko twice."
+  },
+  "reading-4c3176e51836c3b3eabcb9b3": {
+    "target": "12-06 凍", "transcription": "tuwṅ", "status": "comparative",
+    "evidence": "The ice graph uses 東, not the enclosing 冬 head. This occurrence compares freezing readings and does not introduce a 冬-derived graphic value."
+  },
+  "reading-a8433b43b5a1609ab89761fd": {
+    "target": "12-06 棟", "transcription": "tuwṅH", "status": "comparative",
+    "evidence": "The ridgepole graph uses 木 and 東, not 冬. Keep the lexical comparison without presenting it as a graphic derivative of this head."
+  },
+  "reading-b7800dc718c2a3dcedc5ec76": {
+    "target": "12-06 涷", "transcription": "tuwṅ", "status": "comparative",
+    "evidence": "The water and downpour word writes 東 with water, not 冬. Preserve both readings in the comparison without supplying a 冬 analysis."
+  },
+  "reading-8ae063d1867b467161ddd0d0": {
+    "target": "12-06 蝀", "transcription": "tuwṅ", "status": "comparative",
+    "evidence": "The rainbow graph writes 東 with 虫, not 冬. It is a reading comparison, not another introduction of the 東 graphic family."
+  },
   "reading-a6079849b63c5e41ce8fc437": {
     "source": "19-07 和",
     "target": "19-07 龢",
