@@ -102,14 +102,24 @@ def root_anchor(text: str) -> str:
     return sha256(text.encode("utf-8")).hexdigest()
 
 
+def literal_graphic_layer(literal: str, side: str) -> str:
+    if side == "prefix":
+        pattern = r"\s*%[a-z0-9]+\n\{\{\\textsuperscript\{([a-z]+[·:˸])\}\}\s*"
+    else:
+        pattern = r"\{\\textsuperscript\{([·:˸][a-z]+)\}\}\},\n"
+    match = re.fullmatch(pattern, literal)
+    return match[1] if match else ""
+
+
 def reviewed_literal_layer(literal: str, old: str, new: str | None) -> str:
     marker = r"\textsuperscript{" + old + "}"
-    if re.fullmatch(r"[:˸][a-z]+", old) and literal == "{" + marker + "}},\n":
+    if old.startswith((":", "˸")) and literal_graphic_layer(literal, "suffix") == old:
         if new == "":
             return "},\n"
         ordinary = "·" + old[1:]
-    elif re.fullmatch(r"[a-z]+[:˸]", old) and re.fullmatch(
-            r"\s*%[a-z0-9]+\n\{\{" + re.escape(marker) + r"\}\s*", literal):
+    elif old.endswith((":", "˸")) and literal_graphic_layer(literal, "prefix") == old:
+        if new == "":
+            return literal.replace("{" + marker + "}", "", 1)
         ordinary = old[:-1] + "·"
     else:
         raise ValueError("Invalid reviewed legacy graphic layer")

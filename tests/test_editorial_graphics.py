@@ -634,6 +634,18 @@ class GraphicPresentationTests(unittest.TestCase):
         revised, report = apply_batch(model, registry, policy, {})
         self.assertIn(inherited + r"\dicttranslit{lay}", render_semantic(revised, registry))
         self.assertEqual(report["counts"]["legacy_layer"], {"unresolved": 1})
+        decision[5] = ""
+        model["occurrences"]["sick"] = {"series": "18-08", "graph_tokens": ["痑"],
+                                        "transliterations": {"s": {"text": "lay", "prefix": r"\large{"}}}
+        model["layout"].extend([
+            {"kind": "legacy_presentation", "literal": "\t%duo3\n" + r"{{\textsuperscript{infirm·}}"},
+            {"root": "s", "occurrence": "sick"}, {"literal": "},\n"},
+        ])
+        revised, report = apply_batch(model, registry, policy, {})
+        self.assertIn("%zha1\n" + r"{\dicttranslit{lay}},", render_semantic(revised, registry))
+        self.assertIn(r"{{\textsuperscript{infirm·}}\dicttranslit{lay}},", render_semantic(revised, registry))
+        self.assertEqual(report["counts"]["legacy_layer"], {"implemented": 1})
+        self.assertEqual(replay(revised), replay(model))
 
     def test_exact_removal_rejects_erasing_the_entire_graphic_value(self):
         inherited = r"r\textoverset{b}{y}m₂\textsuperscript{˸spirit}"

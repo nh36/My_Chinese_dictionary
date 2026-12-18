@@ -9,7 +9,7 @@ import re
 
 from audit_graphic_transliterations import has_han, roots, surface_key
 from editorial_graphics import (
-    DETERMINER_ONLY, GRAPHIC_BASE, RECOVERED_LITERAL, SUPERSCRIPT, graphic_transliteration,
+    DETERMINER_ONLY, GRAPHIC_BASE, RECOVERED_LITERAL, SUPERSCRIPT, graphic_transliteration, literal_graphic_layer,
     reviewed_literal_layer, root_anchor,
 )
 from editorial_store import ROOT, load_inventory, write_store
@@ -464,10 +464,19 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             remaining_colons.append({"root": rid, "occurrence": oid, "key": key,
                                      "anchor": root_anchor(root["text"]), "index": i, "layer": layer,
                                      "status": status, "evidence": review["evidence"] if review else None})
-        if literal_edit:
-            _, _, _, side, old, new, _ = literal_edit
+        for side, neighbor in (("prefix", index - 1), ("suffix", index + 1)):
+            if not 0 <= neighbor < len(result["layout"]):
+                continue
+            adjacent = result["layout"][neighbor]
+            old = (literal_graphic_layer(adjacent["literal"], side)
+                   if adjacent.get("kind") == "legacy_presentation" else "")
+            if not old:
+                continue
+            old_edit, new = adjacent.get("graphic_layer_edit", (old, old))
+            if old_edit != old:
+                raise ValueError(f"Graphic layer does not match the neighboring root: {rid}")
             old_layer = r"\textsuperscript{" + old + "}"
-            new_layer = old_layer if new is None else (r"\textsuperscript{" + new + "}" if new else "")
+            new_layer = r"\textsuperscript{" + new + "}" if new else ""
             if side == "prefix":
                 before, after = old_layer + before, new_layer + after
             else:
