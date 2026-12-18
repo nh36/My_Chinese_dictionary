@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from audit_graphic_transliterations import apply_port
 from apply_graphic_transliteration_batch import (
-    add_root, anchored_addition, apply_batch, classify_convergences, new_collisions, recover_root_owner,
+    add_root, anchored_addition, apply_batch, classify_anchored_matches, classify_convergences, new_collisions, recover_root_owner,
     verify_printed_labels,
 )
 from editorial_graphics import check_added_root, graphic_transliteration, root_anchor
@@ -98,6 +98,20 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "gress"):
             verify_printed_labels({"gress"}, heading + body)
         verify_printed_labels({"gress"}, heading + r"\item 彳 \textbf{gress} gressus" + "\n" + body)
+
+    def test_anchored_match_register_detects_a_new_occurrence_of_the_same_graph(self):
+        surface = r"\textsuperscript{aq·}wa"
+        groups = [{"surface": surface, "members": [
+            {"key": "01-23 污"}, {"key": "01-23 汙"},
+        ]}]
+        decisions = {surface: ["intentional_variant", ["01-23 汙", "01-23 污"]]}
+        classify_anchored_matches(groups, decisions)
+        self.assertEqual(groups[0]["disposition"], "intentional_variant")
+        groups[0]["members"].append({"key": "01-23 污"})
+        with self.assertRaisesRegex(ValueError, "Unreviewed anchored match"):
+            classify_anchored_matches(groups, decisions)
+        with self.assertRaisesRegex(ValueError, "Stale anchored match"):
+            classify_anchored_matches([], decisions)
 
     def test_reviewed_han_layer_preserves_the_phonetic_body_and_requires_exact_token(self):
         inherited = r"k\textoverset{b}{y}m\textsuperscript{˸云}"

@@ -48,7 +48,8 @@
       "status": "partially implemented",
       "problem": "Unrestricted punctuation normalization can erase meaningful distinctions even though the scoped port correction creates no new collision.",
       "decision": "Preserve direction for 忠/忡 and the significant 暈/暉 and 裹/裸 contrasts. Implement the authorized 鵝/鵞 convergence. Gate new convergences in the implemented punctuation tranche against an explicit register.",
-      "evidence": "graphic_pass1_convergences.json; wider counterfactual screen remains a research queue"
+      "evidence": "graphic_pass1_convergences.json and graphic_pass1_anchored_convergences.json; wider counterfactual screen remains a research queue",
+      "regression": "The cumulative application gates 26 punctuation convergence groups and 23 equal-display groups involving anchored restorations. Changed membership, even a second occurrence of the same graph, requires review; no group merges lexical records."
     },
     {
       "id": "GT-008",

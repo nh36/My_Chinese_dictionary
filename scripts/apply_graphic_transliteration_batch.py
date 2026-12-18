@@ -129,6 +129,21 @@ def anchored_matches(model: dict, selected: dict) -> list:
             if len(members) > 1 and any(member["new"] for member in members)]
 
 
+def classify_anchored_matches(groups: list, decisions: dict) -> None:
+    seen = set()
+    for group in groups:
+        surface = group["surface"]
+        decision, expected = decisions.get(surface, (None, ()))
+        members = [member["key"] for member in group["members"]]
+        if (decision not in {"shared_notation", "intentional_variant", "unresolved_inherited_label"}
+                or sorted(members) != sorted(expected)):
+            raise ValueError(f"Unreviewed anchored match: {surface}: {members}")
+        group["disposition"] = decision
+        seen.add(surface)
+    if stale := decisions.keys() - seen:
+        raise ValueError(f"Stale anchored match decisions: {sorted(stale)}")
+
+
 def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[dict, dict]:
     result = deepcopy(source)
     labels = defaultdict(set)
@@ -345,6 +360,9 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         first.add(tokens)
     applied = new_collisions(entries, "after")
     classify_convergences(applied, policy["convergences"])
+    matches = anchored_matches(result, policy.get("anchored_additions", {}))
+    if "anchored_convergences" in policy:
+        classify_anchored_matches(matches, policy["anchored_convergences"])
     return result, {
         "default_candidates": dict(defaults),
         "dispositions": dispositions,
@@ -353,7 +371,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         "hypothetical_punctuation_edits": sum(a["before"] != a["hypothetical"] for a in entries),
         "hypothetical_collisions": new_collisions(entries, "hypothetical"),
         "applied_collisions": applied,
-        "anchored_matches": anchored_matches(result, policy.get("anchored_additions", {})),
+        "anchored_matches": matches,
         "added_roots": sum(d["kind"] == "addition" for d in dispositions),
         "missing_roots": missing,
     }
@@ -366,6 +384,7 @@ def main() -> None:
     parser.add_argument("--store", type=Path, help="new private working store")
     parser.add_argument("--semantic-tex", type=Path, help="check the printed list in a rendered review proof")
     parser.add_argument("--anchored-additions", type=Path, action="append", help="optional reading-specific decisions")
+    parser.add_argument("--anchored-convergences", type=Path, help="require reviewed membership of added-root matches")
     parser.add_argument("--han-review", type=Path, help="optional source-backed decisions for previously held Han layers")
     parser.add_argument("--position-review", type=Path, help="optional exact decisions for held positional layers")
     args = parser.parse_args()
@@ -387,6 +406,8 @@ def main() -> None:
         anchored_additions.update(extra)
     policy["anchored_additions"] = anchored_additions
     policy["anchored_inventory_additions"] = anchored_inventory
+    if args.anchored_convergences:
+        policy["anchored_convergences"] = json.loads(args.anchored_convergences.read_bytes())
     if args.han_review:
         policy["han_review"] = json.loads(args.han_review.read_bytes())
     if args.position_review:
