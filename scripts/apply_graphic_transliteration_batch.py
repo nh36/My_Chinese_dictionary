@@ -225,8 +225,11 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                            *policy.get("anchored_inventory_additions", []))
     if len(set(inventory_additions)) != len(inventory_additions):
         raise ValueError("Duplicate graphic inventory additions")
-    result["graphic_inventory"] = [{k: inventory[label][k] for k in ("graph_raw", "abbreviation", "expanded_latin")}
-                                   for label in inventory_additions]
+    result["graphic_inventory"] = [
+        {k: inventory[label][k] for k in ("graph_raw", "abbreviation", "expanded_latin", "only_in")
+         if k != "only_in" or inventory[label].get("scope") == "only_in"}
+        for label in inventory_additions
+    ]
     for label, note in policy.get("graphic_inventory_note_removals", {}).items():
         item = inventory[label]
         if (label in inventory_additions or not note or item["scope"] != "general" or item["notes"]
@@ -468,6 +471,16 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
     result["layout"] = new_layout
     if unknown := latin_usage(result) - inventory.keys():
         raise ValueError(f"Unregistered effective semantic labels: {sorted(unknown)}")
+    scoped_labels = {item["abbreviation"]: set(item["only_in"]) for item in result["graphic_inventory"]
+                     if "only_in" in item}
+    if scoped_labels:
+        for occurrence in occurrences.values():
+            graphs = set(occurrence["graph_tokens"])
+            for root in occurrence.get("transliterations", {}).values():
+                for layer in SUPERSCRIPT.findall(graphic_transliteration(root)):
+                    label = layer.strip("·:˸ˣ")
+                    if label in scoped_labels and not graphs & scoped_labels[label]:
+                        raise ValueError(f"Out-of-scope semantic label {label}: {graph_key(occurrence)}")
 
     first = set()
     missing = []

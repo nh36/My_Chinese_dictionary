@@ -66,7 +66,13 @@ def graphic_inventory_rows(model: dict) -> list[str]:
         if not (re.fullmatch(r"[^\x00-\x7f\s]+", graph) and re.fullmatch(r"[a-z]+", label)
                 and re.fullmatch(r"[a-z]+", latin)):
             raise ValueError("Invalid added graphic inventory row")
-        rows.append(rf"\item {graph} \textbf{{{label}}} {latin}")
+        scope = ""
+        if "only_in" in item:
+            targets = item["only_in"]
+            if not targets or not all(re.fullmatch(r"[^\x00-\x7f\s]+", target) for target in targets):
+                raise ValueError("Invalid added graphic inventory scope")
+            scope = " --- (only in " + "、".join(targets) + ")"
+        rows.append(rf"\item {graph} \textbf{{{label}}} {latin}" + scope)
     return rows
 
 

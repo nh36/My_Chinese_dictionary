@@ -273,6 +273,23 @@ class GraphicPresentationTests(unittest.TestCase):
         revised, _ = apply_batch(model, registry, policy, {})
         self.assertEqual(graphic_inventory_rows(revised), [r"\item 鬯 \textbf{libat} libatio"])
 
+    def test_scoped_paw_layer_prints_its_scope_and_cannot_be_used_elsewhere(self):
+        inherited = r"per\textsuperscript{˸ager}"
+        model = {"layout": [{"graph": "o"}, {"occurrence": "o", "root": "r"}], "readings": {},
+                 "occurrences": {"o": {"series": "24-54", "graph_tokens": ["番"],
+                                       "transliterations": {"r": {"text": inherited}}}}}
+        policy = {"graphic_inventory_additions": ["plant"], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "position_review": {"r": ["24-54 番", root_anchor(inherited), "˸ager", "·plant", "Paw pad."]}}
+        registry = {"items": [{"graph_raw": "田", "abbreviation": "plant", "expanded_latin": "planta",
+                               "scope": "only_in", "only_in": ["番"]}]}
+        revised, _ = apply_batch(model, registry, policy, {})
+        self.assertEqual(graphic_inventory_rows(revised), [r"\item 田 \textbf{plant} planta --- (only in 番)"])
+        registry["items"][0]["only_in"] = ["甫"]
+        with self.assertRaisesRegex(ValueError, "Out-of-scope semantic label plant"):
+            apply_batch(model, registry, policy, {})
+
     def test_graphic_only_heads_report_references_without_copying_values(self):
         root = {"transliterations": {"r": {"text": "ka"}}}
         model = {
