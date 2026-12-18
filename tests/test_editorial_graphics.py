@@ -565,19 +565,39 @@ class GraphicPresentationTests(unittest.TestCase):
                  "layout": [{"literal": "\\begin{document}\n{"},
                             {"root": "r", "occurrence": "o"},
                             {"kind": "legacy_presentation", "literal": inherited}]}
-        decision = ["19-16 隳", root_anchor("loy₂"), root_anchor(inherited), ":tu", "Not 爾."]
+        decision = ["19-16 隳", root_anchor("loy₂"), root_anchor(inherited), "suffix", ":tu", "", "Not 爾."]
         policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
                   "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
                   "additions": {}, "missing_evidence": {}, "convergences": {},
-                  "legacy_suffix_removals": {"r": decision}}
+                  "legacy_layer_edits": {"r": decision}}
         registry = {"works": {}, "items": []}
         revised, report = apply_batch(model, registry, policy, {})
         self.assertIn(r"{\dicttranslit{loy₂}},", render_semantic(revised, registry))
         self.assertEqual(replay(revised), replay(model))
-        self.assertEqual(report["counts"]["legacy_suffix"], {"implemented": 1})
+        self.assertEqual(report["counts"]["legacy_layer"], {"implemented": 1})
         model["layout"][-1]["literal"] = inherited.replace(":tu", ":cor")
-        with self.assertRaisesRegex(ValueError, "Stale reviewed legacy suffix"):
+        with self.assertRaisesRegex(ValueError, "Stale reviewed legacy layer"):
             apply_batch(model, registry, policy, {})
+
+    def test_legacy_prefix_normalization_preserves_comment_and_root(self):
+        inherited = "\t%zha1\n" + r"{{\textsuperscript{magn:}}"
+        occurrence = {"series": "18-08", "graph_tokens": ["奓"],
+                      "transliterations": {"r": {"text": "lay", "prefix": r"\large{"}}}
+        model = {"series": {}, "readings": {}, "occurrences": {"o": occurrence},
+                 "layout": [{"literal": "\\begin{document}\n"},
+                            {"kind": "legacy_presentation", "literal": inherited},
+                            {"root": "r", "occurrence": "o"}, {"literal": "},\n"}]}
+        decision = ["18-08 奓", root_anchor("lay"), root_anchor(inherited),
+                    "prefix", "magn:", "magn·", "Written 大."]
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "legacy_layer_edits": {"r": decision}}
+        registry = {"works": {}, "items": [{"graph_raw": "大", "abbreviation": "magn"}]}
+        revised, _ = apply_batch(model, registry, policy, {})
+        self.assertIn("%zha1\n" + r"{{\textsuperscript{magn·}}\dicttranslit{lay}},",
+                      render_semantic(revised, registry))
+        self.assertEqual(replay(revised), replay(model))
 
     def test_exact_removal_rejects_erasing_the_entire_graphic_value(self):
         inherited = r"r\textoverset{b}{y}m₂\textsuperscript{˸spirit}"

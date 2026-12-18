@@ -11,7 +11,7 @@ import shutil
 import subprocess
 from tempfile import TemporaryDirectory
 
-from editorial_graphics import graphic_transliteration
+from editorial_graphics import graphic_transliteration, reviewed_literal_layer
 from editorial_model import FANQIE_CLAUSES, title_aliases, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import parse_braced, split_latex_comment
@@ -179,11 +179,10 @@ def render_semantic(model: dict, registry: dict) -> str:
     for node in semantic_layout(model, tokenize):
         if "literal" in node:
             literal = node["literal"]
-            if label := node.get("omit_graphic_suffix"):
-                if (node.get("kind") != "legacy_presentation" or not re.fullmatch(r"[:˸][a-z]+", label)
-                        or literal != r"{\textsuperscript{" + label + "}}},\n"):
-                    raise ValueError("Invalid reviewed legacy graphic suffix")
-                literal = "},\n"
+            if edit := node.get("graphic_layer_edit"):
+                if node.get("kind") != "legacy_presentation":
+                    raise ValueError("Invalid reviewed legacy graphic layer")
+                literal = reviewed_literal_layer(literal, *edit)
             nodes.append(literal)
             continue
         if work := node.get("work"):

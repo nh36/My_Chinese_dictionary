@@ -9,7 +9,8 @@ import re
 
 from audit_graphic_transliterations import has_han, roots, surface_key
 from editorial_graphics import (
-    DETERMINER_ONLY, GRAPHIC_BASE, RECOVERED_LITERAL, SUPERSCRIPT, graphic_transliteration, root_anchor,
+    DETERMINER_ONLY, GRAPHIC_BASE, RECOVERED_LITERAL, SUPERSCRIPT, graphic_transliteration,
+    reviewed_literal_layer, root_anchor,
 )
 from editorial_store import ROOT, load_inventory, write_store
 
@@ -256,7 +257,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         position_review[rid] = by_layer
     provisional_roots = dict(policy.get("provisional_roots", {}))
     base_completions = dict(policy.get("base_completions", {}))
-    legacy_suffix_removals = dict(policy.get("legacy_suffix_removals", {}))
+    legacy_layer_edits = dict(policy.get("legacy_layer_edits", {}))
     han_special = set(policy["han_hold"]) | set(policy["han_overrides"])
     defaults = Counter()
     dispositions, entries, remaining_colons, determiner_only_roots = [], [], [], []
@@ -277,17 +278,21 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         disposition_start = len(dispositions)
         edits = []
         layers = SUPERSCRIPT.findall(before)
-        if rid in legacy_suffix_removals:
-            target, anchor, literal_anchor, label, reason = legacy_suffix_removals.pop(rid)
-            following = result["layout"][index + 1:index + 2]
-            expected = r"{\textsuperscript{" + label + "}}},\n"
+        literal_edit = legacy_layer_edits.pop(rid, None)
+        if literal_edit:
+            target, anchor, literal_anchor, side, old, new, reason = literal_edit
+            neighbor = index + {"prefix": -1, "suffix": 1}[side]
+            adjacent = result["layout"][neighbor:neighbor + 1] if neighbor >= 0 else []
             if (target != key or anchor != root_anchor(root["text"]) or not reason
-                    or not re.fullmatch(r"[:˸][a-z]+", label)
-                    or not following or following[0] != {"kind": "legacy_presentation", "literal": expected}
-                    or literal_anchor != root_anchor(expected)):
-                raise ValueError(f"Stale reviewed legacy suffix: {rid}")
-            following[0]["omit_graphic_suffix"] = label
-            disposition("legacy_suffix", "implemented", oid, key, label, "", reason)
+                    or not adjacent or adjacent[0].keys() != {"kind", "literal"}
+                    or adjacent[0]["kind"] != "legacy_presentation"
+                    or literal_anchor != root_anchor(adjacent[0]["literal"])
+                    or (old[0] in ":˸") != (side == "suffix")
+                    or (new and new.strip("·") not in inventory)):
+                raise ValueError(f"Stale reviewed legacy layer: {rid}")
+            reviewed_literal_layer(adjacent[0]["literal"], old, new)
+            adjacent[0]["graphic_layer_edit"] = [old, new]
+            disposition("legacy_layer", "implemented", oid, key, old, new, reason)
         position_layers = position_review.pop(rid, {})
         comparison_only = False
         scoped = policy["explicit_edits"].get(key)
@@ -433,6 +438,14 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             determiner_only_roots.append({"root": rid, "occurrence": oid, "key": key, "anchor": anchor,
                                           "status": status})
         after = graphic_transliteration(root)
+        if literal_edit:
+            _, _, _, side, old, new, _ = literal_edit
+            old_layer = r"\textsuperscript{" + old + "}"
+            new_layer = r"\textsuperscript{" + new + "}" if new else ""
+            if side == "prefix":
+                before, after = old_layer + before, new_layer + after
+            else:
+                before, after = before + old_layer, after + new_layer
         reviewed_layers = {d["display"]: d for d in dispositions[disposition_start:]}
         for i, layer in enumerate(SUPERSCRIPT.findall(after)):
             if ":" not in layer and "˸" not in layer:
@@ -451,7 +464,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         entries.append({"occurrence": oid, "root": rid, "key": key, "before": before,
                         "after": after, "hypothetical": hypothetical})
     unapplied = (explicit | han_special | replacements.keys() | holds.keys() | position_review.keys()
-                 | provisional_roots.keys() | base_completions.keys() | legacy_suffix_removals.keys())
+                 | provisional_roots.keys() | base_completions.keys() | legacy_layer_edits.keys())
     if unapplied or sum(defaults.values()) != policy["expected_default_candidates"]:
         raise ValueError(f"Batch inputs have drifted: {sorted(unapplied)}, {defaults}")
 

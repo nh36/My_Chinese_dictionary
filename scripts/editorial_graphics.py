@@ -102,6 +102,22 @@ def root_anchor(text: str) -> str:
     return sha256(text.encode("utf-8")).hexdigest()
 
 
+def reviewed_literal_layer(literal: str, old: str, new: str) -> str:
+    marker = r"\textsuperscript{" + old + "}"
+    if re.fullmatch(r"[:˸][a-z]+", old) and literal == "{" + marker + "}},\n":
+        if new == "":
+            return "},\n"
+        ordinary = "·" + old[1:]
+    elif re.fullmatch(r"[a-z]+[:˸]", old) and re.fullmatch(
+            r"\s*%[a-z0-9]+\n\{\{" + re.escape(marker) + r"\}\s*", literal):
+        ordinary = old[:-1] + "·"
+    else:
+        raise ValueError("Invalid reviewed legacy graphic layer")
+    if new != ordinary:
+        raise ValueError("Invalid reviewed legacy graphic layer")
+    return literal.replace(marker, r"\textsuperscript{" + new + "}", 1)
+
+
 RECOVERED_LITERAL = r"\{[^\n%]*\},\n(?:[ \t]*%[^\n]*\n)*"
 
 

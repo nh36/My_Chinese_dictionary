@@ -4,8 +4,10 @@
     "pluv": "雨", "cav": "穴"
   },
   "expected_default_candidates": 640,
-  "legacy_suffix_removals": {
-    "root-af5e05412cf035da3f016362": ["19-16 隳", "e0b0a86de1e6862c74ddc825ad1f346761ce69fb464ed75d6cc042b9f6a1bdc6", "3bab92b2797b410c30913a01ab71a40e5b591d610980cbf33d6b9c2d65002ed8", ":tu", "The separately printed K. 11 comparison has the same unsupported 爾 label as the 19-09 entry, but stores it in a literal suffix. Drop only the suffix in the review edition, retaining loy₂ and the comparison reading hiwie."]
+  "legacy_layer_edits": {
+    "root-af5e05412cf035da3f016362": ["19-16 隳", "e0b0a86de1e6862c74ddc825ad1f346761ce69fb464ed75d6cc042b9f6a1bdc6", "3bab92b2797b410c30913a01ab71a40e5b591d610980cbf33d6b9c2d65002ed8", "suffix", ":tu", "", "The K. 11 comparison stores the unsupported 爾 label in a literal suffix. Retain loy₂ and hiwie."],
+    "root-f3b329aaa806795293ba9355": ["01-02 瞽", "2b10444794b25219d0afd0ab7c1b79ec67d2d14b0d1e205c45b03740bf9092bc", "0e8ea1784ee155c3b1fe5c9e82a68de9fb94e144bbf694f2c2750270819e4b18", "suffix", ":ocul", "·ocul", "The Shuowen identifies lower 目 with 鼓 phonetic. The exact blindness word has the ordinary lower eye layer; preserve its division overset."],
+    "root-36a1263d6f132958a0dd9c1d": ["18-08 奓", "360cdbba702f58890c261b2c4ec7d6cc3c214850a584ed74deaa7700cdefe07a", "40dca2151acbfe8c9a949cda1692ee28e0a1af60f745b1eb49cafdf0dfc21b96", "prefix", "magn:", "magn·", "The received opening graph has upper 大. The Shuowen relates the written form to 奢, also with 大, without requiring the same phonetic analysis. Use the ordinary dot and preserve the inherited lay."]
   },
   "base_completions": {
     "root-6896acf9938a7fd8156ffea7": ["01-34 耶", "f38a85c369dd39580d57d8bd80db29b97c96c5f7ddd1c3a173295714f57cd6d6", "qa", "The inherited structured display contains only the ear layer and has no literal base attached. Restore the exact aur-plus-qa value already printed for 01-47 耶 with the same exact yae question-particle reading. The two placements retain their independent attachments."]
