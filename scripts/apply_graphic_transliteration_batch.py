@@ -96,8 +96,14 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
     inventory = {item["abbreviation"]: item for item in registry["items"]}
     for item in registry["items"]:
         labels[item["graph_raw"]].add(item["abbreviation"])
+    han_review = policy.get("han_review", {})
+    reviewed = han_review.get("replacements", {})
+    replacements = dict(reviewed)
+    holds = dict(han_review.get("holds", {}))
+    if not replacements.keys().isdisjoint(holds) or (replacements.keys() | holds.keys()) - policy["han_hold"].keys():
+        raise ValueError("Han review must target previously held occurrences")
     result["graphic_inventory"] = [{k: inventory[label][k] for k in ("graph_raw", "abbreviation", "expanded_latin")}
-                                   for label in policy["graphic_inventory_additions"]]
+                                   for label in (*policy["graphic_inventory_additions"], *han_review.get("inventory_additions", []))]
     occurrences = result["occurrences"]
     explicit = set(policy["explicit_edits"])
     han_special = set(policy["han_hold"]) | set(policy["han_overrides"])
@@ -148,7 +154,17 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 han_special.discard(key)
                 base = label.strip("·:˸")
                 if key in policy["han_hold"]:
-                    disposition("han", "unresolved", oid, key, label, label, policy["han_hold"][key])
+                    if key in reviewed:
+                        if key not in replacements:
+                            raise ValueError(f"Ambiguous reviewed Han layer: {key}")
+                        expected, new, reason = replacements.pop(key)
+                        if label != expected:
+                            raise ValueError(f"Stale reviewed Han layer: {key}")
+                        edits.append([label, new])
+                        disposition("han", "implemented", oid, key, label, new, reason)
+                    else:
+                        reason = holds.pop(key, policy["han_hold"][key])
+                        disposition("han", "unresolved", oid, key, label, label, reason)
                     continue
                 matches = labels[base]
                 use = policy["han_overrides"].get(key)
@@ -175,8 +191,8 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 else match[1]) + "}", before)
         entries.append({"occurrence": oid, "root": rid, "key": key, "before": before,
                         "after": after, "hypothetical": hypothetical})
-    if explicit or han_special or sum(defaults.values()) != policy["expected_default_candidates"]:
-        raise ValueError(f"Batch inputs have drifted: {sorted(explicit | han_special)}, {defaults}")
+    if explicit or han_special or replacements or holds or sum(defaults.values()) != policy["expected_default_candidates"]:
+        raise ValueError(f"Batch inputs have drifted: {sorted(explicit | han_special | replacements.keys() | holds.keys())}, {defaults}")
 
     remaining = {f"{series} {g}": text for series, rows in policy["additions"].items() for g, text in rows.items()}
     anchored = dict(policy.get("anchored_additions", {}))
@@ -271,6 +287,7 @@ def main() -> None:
     parser.add_argument("--store", type=Path, help="new private working store")
     parser.add_argument("--semantic-tex", type=Path, help="check the printed list in a rendered review proof")
     parser.add_argument("--anchored-additions", type=Path, help="optional reading-specific decisions after Checkpoint 2")
+    parser.add_argument("--han-review", type=Path, help="optional source-backed decisions for previously held Han layers")
     args = parser.parse_args()
     load = lambda name: json.loads((ROOT / name).read_bytes())
     ids = defaultdict(list)
@@ -282,6 +299,8 @@ def main() -> None:
     policy["convergences"] = load("data/editorial/graphic_pass1_convergences.json")
     if args.anchored_additions:
         policy["anchored_additions"] = json.loads(args.anchored_additions.read_bytes())
+    if args.han_review:
+        policy["han_review"] = json.loads(args.han_review.read_bytes())
     model, report = apply_batch(load_inventory(args.inventory), load("data/semantic_components/canonical_semantics.json"),
                                 policy, ids)
     if args.semantic_tex:

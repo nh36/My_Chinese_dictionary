@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from audit_graphic_transliterations import apply_port
 from apply_graphic_transliteration_batch import (
-    add_root, anchored_addition, classify_convergences, new_collisions, verify_printed_labels,
+    add_root, anchored_addition, apply_batch, classify_convergences, new_collisions, verify_printed_labels,
 )
 from editorial_graphics import check_added_root, graphic_transliteration, root_anchor
 
@@ -62,6 +62,24 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "gress"):
             verify_printed_labels({"gress"}, heading + body)
         verify_printed_labels({"gress"}, heading + r"\item 彳 \textbf{gress} gressus" + "\n" + body)
+
+    def test_reviewed_han_layer_preserves_the_phonetic_body_and_requires_exact_token(self):
+        inherited = r"k\textoverset{b}{y}m\textsuperscript{˸云}"
+        model = {"layout": [{"root": "r", "occurrence": "o"}], "occurrences": {
+            "o": {"series": "38-03", "graph_tokens": ["侌"], "transliterations": {"r": {"text": inherited}}},
+        }}
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {"38-03 侌": "Held."},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "han_review": {"replacements": {"38-03 侌": ["˸云", "·nimb", "Cloud layer."]}}}
+        registry = {"items": [{"graph_raw": "雲", "abbreviation": "nimb", "expanded_latin": "nimbus"}]}
+        revised, report = apply_batch(model, registry, policy, {})
+        rendered = graphic_transliteration(revised["occurrences"]["o"]["transliterations"]["r"])
+        self.assertEqual(rendered, inherited.replace("˸云", "·nimb"))
+        self.assertEqual(report["counts"]["han"], {"implemented": 1})
+        policy["han_review"]["replacements"]["38-03 侌"][0] = ":云"
+        with self.assertRaisesRegex(ValueError, "Stale reviewed Han layer"):
+            apply_batch(model, registry, policy, {})
 
     def test_scoped_port_leaves_phonetic_value_and_outer_semantic_layer_intact(self):
         inherited = r"\textsuperscript{hom·}{\textsuperscript{port˸}}k\textoverset{b}{a}ṅ₂"
