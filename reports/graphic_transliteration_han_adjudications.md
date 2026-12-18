@@ -1,6 +1,6 @@
 # Pass 1 — source-backed Han-layer adjudication
 
-The [decision register](../data/editorial/graphic_pass1_han_adjudications.json) applies nine further corrections without changing a reading or phonetic base. Of 96 Han-bearing occurrences, 90 were replaced, two are historical comparisons, two unsupported layers were removed, and two remain live scholarly holds, not approved notation. This does not close Pass 1.
+The [decision register](../data/editorial/graphic_pass1_han_adjudications.json) and [anchored layer decisions](../data/editorial/graphic_pass1_position_review.json) account for all 96 Han-bearing occurrences: 90 Latin replacements, three historical comparisons and three unsupported layers removed. No active Han placeholder remains. This does not close Pass 1.
 
 | Occurrence | Decision and evidence |
 |---|---|
@@ -17,7 +17,7 @@ The remaining candidates have distinct reasons for holding. In 藝 the *Jíyùn*
 
 For [卿](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%8D%BF), the existing `coram` denotes the paired facing figures, not ordinary `hom`. The transmitted paired figure and the early meal interpretation support the graphic label without making the meal scene the proven origin of every official use. In [翌](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%BF%8C), the *Shuōwén* comparison with 昱 does not make 昱 an appended light determiner in the received 羽-over-立 graph. The exact following-day word retains `ryk` and `yik`; the equal display with 翊 does not merge them or resolve the competing early analyses. In 㓄 the *Guǎngyùn* senses are digging and reddish-black ([C00433](https://dict.variants.moe.edu.tw/dictView.jsp?ID=79214&la=0)); neither establishes 冘 as semantic.
 
-For 賾, the [reported *Jīngdiǎn shìwén* variant 嘖](https://zi.tools/zi/%E8%B3%BE) in the Jing recension of the *Yìjīng* places the same obscurity word in a graph with 口, while the *Shuōwén* analyzes that graph's shouting word with 口 and phonetic 責. The textual variant supports considering substitution or loan; it does not transfer the mouth or shouting interpretation to 賾 or establish `ment` there.
+For 賾, the [reported *Jīngdiǎn shìwén* variant 嘖](https://zi.tools/zi/%E8%B3%BE) in the Jing recension of the *Yìjīng* places the same obscurity word in a graph with 口, while the *Shuōwén* analyzes that graph's shouting word with 口 and phonetic 責. The textual variant supports considering substitution or loan; it does not transfer the mouth or shouting interpretation to 賾 or establish `ment` there. Shengfu 01917 assigns exact 士革 to 朿; retain `tsek` without the 𦣞 layer or a merger with 朿. For 㓄, print the older analysis only as a historical comparison. The exact 知鴆 reading remains attached to both senses; the evidence supports investigating 冘 as phonetic, not promoting either proposed base to the active notation.
 
 Use the batch's `--han-review data/editorial/graphic_pass1_han_adjudications.json` option to apply these decisions. It checks the inherited superscript, rejects stale or ambiguous targets, and verifies that the new Latin entries are registered and printed.
 

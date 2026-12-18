@@ -23,7 +23,7 @@
       "id": "GT-003",
       "status": "partially implemented",
       "problem": "84 Han-bearing superscript spellings occur 96 times; not all are straightforward semantic placeholders.",
-      "decision": "Use Latin graphic labels in 90 occurrences, including coram for the paired figures in 卿, prehend for the grasping layer in 筑, an exact relocation for the lower vessel in 盟, and herb for the outer layer of 薛. Quote the cloud analysis in 藝 and the 丂 analysis in 寧 historically while keeping their numbered values and exact readings live. Remove unsupported semantic layers from 翌 and 靜 while preserving their inherited base values. Two live contextual analyses remain held (賾 and 㓄).",
+      "decision": "Use Latin graphic labels in 90 occurrences, including coram for the paired figures in 卿, prehend for the grasping layer in 筑, an exact relocation for the lower vessel in 盟, and herb for the outer layer of 薛. Quote the older analyses of 藝, 寧 and 㓄 as historical comparisons. Remove unsupported semantic layers from 翌, 靜 and 賾 while preserving their inherited base values. No active Han placeholder remains; the graphic role of 𦣞 in 賾 and the active base for 㓄 remain open.",
       "evidence": "han_superscripts in the Pass 1 audit; existing canonical semantic inventory",
       "regression": "Complete superscript coverage at Checkpoint 1; semantic validation gate remains open"
     },
@@ -55,7 +55,7 @@
       "id": "GT-008",
       "status": "partially implemented",
       "problem": "Ordinary inherited colons and Latin label inconsistencies remain distributed across the dictionary.",
-      "decision": "Measure 1,450 structured notation-only corrections (including 憃) and 24 with accompanying label changes beyond the initial 40 門 changes. Count five structured colon removals, one structured Han-bearing dot-layer removal (靜), two anchored literal removals (19-16 隳 and 18-08 㗬), and two literal punctuation normalizations (瞽 and 奓) separately. Nine historical comparisons include 匆, 矣, 藝 and 寧. Two structured colon holds remain (嶲 and 𢇫); no split literal layer remains held.",
+      "decision": "Measure 1,450 structured notation-only corrections (including 憃) and 24 with accompanying label changes beyond the initial 40 門 changes. Count five structured colon removals, two structured Han-bearing dot-layer removals (靜 and 賾), two anchored literal removals (19-16 隳 and 18-08 㗬), and two literal punctuation normalizations (瞽 and 奓) separately. Ten historical comparisons include 匆, 矣, 藝, 寧 and 㓄. Two structured colon holds remain (嶲 and 𢇫); no split literal layer remains held.",
       "evidence": "graphic_pass1_batch2.json; graphic_pass1_position_review.json; graphic_transliteration_checkpoint_2.md; remaining_colon_layers and remaining_colon_counts in the cumulative batch report"
     },
     {
