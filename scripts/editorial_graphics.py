@@ -72,6 +72,11 @@ def graphic_transliteration(root: dict) -> str:
             if old == "" and re.fullmatch(r"·[a-z]+", new) and not suffix and new not in labels:
                 suffix = r"\textsuperscript{" + new + "}"
                 continue
+            if new == "" and old and labels == [old] and len(decision["edits"]) == 1:
+                marker = r"\textsuperscript{" + old + "}"
+                if re.fullmatch(GRAPHIC_BASE, text.replace(marker, "", 1)):
+                    replacements[old] = ""
+                    continue
             if (old in replacements or labels.count(old) != 1
                     or not re.fullmatch(GRAPHIC_LABEL, new)):
                 raise ValueError("Invalid graphic superscript replacement")

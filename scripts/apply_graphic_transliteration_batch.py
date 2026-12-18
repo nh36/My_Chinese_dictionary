@@ -366,7 +366,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                                for old, new, *_ in edits)):
                     raise ValueError(f"Overlapping decision batches at {key}")
                 edits.insert(0, [prior["inherited"], "port·"])
-            if any(new.strip("·:ˣ") not in inventory for _, new, *_ in edits):
+            if any(new and new.strip("·:ˣ") not in inventory for _, new, *_ in edits):
                 raise ValueError(f"Unregistered replacement at {key}")
             root["graphic_presentation"] = {"decision": "GT-008", "anchor": root_anchor(root["text"]), "edits": edits}
         if rid in provisional_roots:
@@ -510,16 +510,21 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
     if "anchored_convergences" in policy:
         classify_anchored_matches(matches, policy["anchored_convergences"])
     positional_changes = {"notation_only": 0, "with_label_change": 0}
+    removed_layers = []
     for row in dispositions:
         old, new = row["inherited"], row["display"]
         if (row["kind"] in {"default", "position", "scoped"} and row["status"] == "implemented"
                 and old != new and re.search(r"[:˸]", old)):
-            same_label = re.sub(r"[·:˸ˣ]", "", old) == re.sub(r"[·:˸ˣ]", "", new)
-            positional_changes["notation_only" if same_label else "with_label_change"] += 1
+            if new == "":
+                removed_layers.append(row)
+            else:
+                same_label = re.sub(r"[·:˸ˣ]", "", old) == re.sub(r"[·:˸ˣ]", "", new)
+                positional_changes["notation_only" if same_label else "with_label_change"] += 1
     return result, {
         "default_candidates": dict(defaults),
         "dispositions": dispositions,
         "positional_changes": positional_changes,
+        "removed_positional_layers": removed_layers,
         "counts": {kind: dict(Counter(d["status"] for d in dispositions if d["kind"] == kind))
                    for kind in sorted({d["kind"] for d in dispositions})},
         "hypothetical_punctuation_edits": sum(a["before"] != a["hypothetical"] for a in entries),

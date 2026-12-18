@@ -483,6 +483,18 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "differs from the inventory"):
             verify_semantic_surfaces(revised, registry, rendered.replace(quoted, rf"\dicttranslit{{{inherited}}}"))
 
+    def test_exact_removal_rejects_erasing_the_entire_graphic_value(self):
+        inherited = r"r\textoverset{b}{y}m₂\textsuperscript{˸spirit}"
+        root = {"text": inherited, "graphic_presentation": {
+            "decision": "GT-008", "anchor": root_anchor(inherited), "edits": [["˸spirit", ""]],
+        }}
+        self.assertEqual(graphic_transliteration(root), r"r\textoverset{b}{y}m₂")
+        for value in (r"\textsuperscript{˸spirit}", inherited + r"\textsuperscript{·gran}"):
+            root["text"] = value
+            root["graphic_presentation"]["anchor"] = root_anchor(value)
+            with self.assertRaisesRegex(ValueError, "Invalid graphic superscript replacement"):
+                graphic_transliteration(root)
+
     def test_remaining_colon_queue_distinguishes_holds_retained_and_unscreened_layers(self):
         inherited = r"\textsuperscript{mon˸}ryp\textsuperscript{˸or}"
         model = {
