@@ -565,6 +565,30 @@ class GraphicPresentationTests(unittest.TestCase):
         self.assertEqual(report["counts"]["han"], {"removed": 1})
         self.assertEqual(replay(revised), replay(model))
 
+    def test_graphic_commentary_supersedes_stale_public_wording_only(self):
+        inherited = "Leave this graphic display unfilled."
+        model = {"series": {}, "readings": {}, "occurrences": {},
+                 "layout": [{"literal": "\\begin{document}\n"}, {"series_note": "n"}],
+                 "notes": {"n": {"text": inherited, "kind": "published_series_commentary",
+                                 "disposition": "public", "clauses": [
+                                     {"id": "c", "start": 0, "end": len(inherited), "original": inherited,
+                                      "kind": "editorial_instruction_with_public_explanation",
+                                      "public": "No graphic value assigned."}]}}}
+        decision = ["n", "c", inherited, "No graphic value assigned.",
+                    "The graphic value follows the rounded form.", "Source-backed restoration."]
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "anchored_commentary": [decision]}
+        registry = {"works": {}, "items": []}
+        revised, _ = apply_batch(model, registry, policy, {})
+        self.assertIn(r"\dictcommentary{The graphic value follows the rounded form.}",
+                      render_semantic(revised, registry))
+        self.assertEqual(replay(revised), replay(model))
+        decision[3] = "Unrelated wording."
+        with self.assertRaisesRegex(ValueError, "Stale graphic commentary decision"):
+            apply_batch(model, registry, policy, {})
+
     def test_legacy_suffix_removal_preserves_compatibility_and_the_numbered_base(self):
         inherited = r"{\textsuperscript{:tu}}}," + "\n"
         occurrence = {"series": "19-16", "graph_tokens": ["隳"],

@@ -247,6 +247,14 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             "inherited_note": note,
         })
     occurrences = result["occurrences"]
+    for (nid, cid, original, public, replacement, reason) in policy.get("anchored_commentary", ()):
+        note = result.get("notes", {}).get(nid, {})
+        clauses = [clause for clause in note.get("clauses", ()) if clause["id"] == cid]
+        if (note.get("kind") != "published_series_commentary" or note.get("disposition") != "public"
+                or len(clauses) != 1 or clauses[0]["original"] != original
+                or clauses[0].get("public") != public or not replacement.strip() or not reason.strip()):
+            raise ValueError(f"Stale graphic commentary decision: {nid}/{cid}")
+        clauses[0].update(public=replacement, reason=reason, kind="reviewed_scholarly_clarification")
     explicit = set(policy["explicit_edits"])
     position_review = {}
     for rid, decision in policy.get("position_review", {}).items():
@@ -633,14 +641,17 @@ def main() -> None:
     policy["convergences"] = read_decisions(ROOT / "data/editorial/graphic_pass1_convergences.json")
     anchored_additions = {}
     anchored_inventory = []
+    anchored_commentary = []
     for path in args.anchored_additions or ():
         extra = read_decisions(path)
         anchored_inventory.extend(extra.pop("inventory_additions", ()))
+        anchored_commentary.extend(extra.pop("commentary", ()))
         if overlap := anchored_additions.keys() & extra.keys():
             raise ValueError(f"Duplicate graphic addition anchors: {sorted(overlap)}")
         anchored_additions.update(extra)
     policy["anchored_additions"] = anchored_additions
     policy["anchored_inventory_additions"] = anchored_inventory
+    policy["anchored_commentary"] = anchored_commentary
     if args.anchored_convergences:
         policy["anchored_convergences"] = read_decisions(args.anchored_convergences)
     if args.han_review:
