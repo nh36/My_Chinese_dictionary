@@ -359,6 +359,8 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                         review = position_layers.get(label)
                         if review and review[5:] == ["comparison"]:
                             disposition("han", "historical_only", oid, key, label, label, review[4])
+                        elif review and review[3] == "" and not review[5:]:
+                            disposition("han", "removed", oid, key, label, "", review[4])
                         else:
                             disposition("han", "unresolved", oid, key, label, label, reason)
                     continue
@@ -390,8 +392,9 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 and re.fullmatch(r"(?:[a-z]+·|·[a-z]+)", new)
                 and old.startswith("·") == new.startswith("·")
             )
+            held_han_removal = new == "" and has_han(old) and key in policy["han_hold"]
             if old.rstrip(":˸") in policy["default_prefixes"] or (
-                    not ordinary_label_change and not ({":", "˸"} & set(old))):
+                    not ordinary_label_change and not held_han_removal and not ({":", "˸"} & set(old))):
                 raise ValueError(f"Reviewed position does not identify a remaining colon layer: {rid}")
             if ordinary_label_change:
                 target = inventory.get(new.strip("·"), {})

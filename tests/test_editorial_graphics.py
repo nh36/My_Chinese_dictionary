@@ -557,6 +557,14 @@ class GraphicPresentationTests(unittest.TestCase):
         self.assertEqual(report["counts"]["han"], {"historical_only": 1})
         self.assertEqual(replay(revised), replay(model))
 
+        han = r"ray\textsuperscript{·艸}"
+        occurrences["buy"]["transliterations"]["old"]["text"] = han
+        policy["position_review"]["old"] = ["18-03 買", root_anchor(han), "·艸", "", "Net, not grass."]
+        revised, report = apply_batch(model, registry, policy, {"蘿": ["⿱艸羅"]})
+        self.assertIn(r"\dicttranslit{ray}", render_semantic(revised, registry))
+        self.assertEqual(report["counts"]["han"], {"removed": 1})
+        self.assertEqual(replay(revised), replay(model))
+
     def test_legacy_suffix_removal_preserves_compatibility_and_the_numbered_base(self):
         inherited = r"{\textsuperscript{:tu}}}," + "\n"
         occurrence = {"series": "19-16", "graph_tokens": ["隳"],
