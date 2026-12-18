@@ -548,6 +548,15 @@ class GraphicPresentationTests(unittest.TestCase):
         self.assertEqual(report["counts"]["comparison"], {"historical_only": 1})
         self.assertEqual(replay(revised), replay(model))
 
+        han = inherited.replace("herb:", "艸:")
+        occurrences["buy"]["transliterations"]["old"]["text"] = han
+        policy["han_hold"] = {"18-03 買": "Literal graphic identity does not establish a determiner."}
+        policy["position_review"]["old"][1:3] = [root_anchor(han), "艸:"]
+        revised, report = apply_batch(model, registry, policy, {"蘿": ["⿱艸羅"]})
+        self.assertIn(rf"\dicttranslitcomparison{{{han}}}", render_semantic(revised, registry))
+        self.assertEqual(report["counts"]["han"], {"historical_only": 1})
+        self.assertEqual(replay(revised), replay(model))
+
     def test_exact_removal_rejects_erasing_the_entire_graphic_value(self):
         inherited = r"r\textoverset{b}{y}m₂\textsuperscript{˸spirit}"
         root = {"text": inherited, "graphic_presentation": {

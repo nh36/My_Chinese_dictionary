@@ -334,7 +334,11 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                         disposition("han", "implemented", oid, key, label, new, reason)
                     else:
                         reason = holds.pop(key, policy["han_hold"][key])
-                        disposition("han", "unresolved", oid, key, label, label, reason)
+                        review = position_layers.get(label)
+                        if review and review[5:] == ["comparison"]:
+                            disposition("han", "historical_only", oid, key, label, label, review[4])
+                        else:
+                            disposition("han", "unresolved", oid, key, label, label, reason)
                     continue
                 matches = labels[base]
                 use = policy["han_overrides"].get(key)
