@@ -16,7 +16,7 @@ def graph_key(occurrence: dict) -> str:
     return occurrence["series"] + " " + "".join(occurrence["graph_tokens"])
 
 
-def graphic_only_heads(model: dict, read_occurrences: set) -> list:
+def graphic_only_heads(model: dict, read_occurrences: set, review: dict) -> list:
     occurrences = model["occurrences"]
     printed = [node["graph"] for node in model["layout"] if "graph" in node]
     rooted = defaultdict(list)
@@ -27,6 +27,7 @@ def graphic_only_heads(model: dict, read_occurrences: set) -> list:
             rooted[key].append(oid)
 
     candidates = []
+    pending = dict(review)
     for oid in printed:
         occurrence = occurrences[oid]
         if (oid in read_occurrences or occurrence.get("transliterations")
@@ -34,13 +35,24 @@ def graphic_only_heads(model: dict, read_occurrences: set) -> list:
             continue
         key = occurrence["series"], tuple(occurrence["graph_tokens"])
         provenance = occurrence.get("provenance", {})
-        candidates.append({
+        candidate = {
             "occurrence": oid,
             "key": graph_key(occurrence),
             "role": occurrence["role"],
             "baseline_line": provenance.get("baseline_line"),
             "same_series_rooted_occurrences": rooted[key],
-        })
+            "status": "unreviewed",
+        }
+        if oid in pending:
+            target, line, status, evidence = pending.pop(oid)
+            if (target != candidate["key"] or line != candidate["baseline_line"]
+                    or status not in {"inherited_shared", "intentional_no_display", "reference_only", "unresolved"}
+                    or (status == "inherited_shared" and not rooted[key]) or not evidence):
+                raise ValueError(f"Stale graphic-only heading decision: {oid}")
+            candidate.update(status=status, evidence=evidence)
+        candidates.append(candidate)
+    if pending:
+        raise ValueError(f"Unmatched graphic-only heading decisions: {sorted(pending)}")
     return candidates
 
 
@@ -409,7 +421,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         "anchored_matches": matches,
         "added_roots": sum(d["kind"] == "addition" for d in dispositions),
         "missing_roots": missing,
-        "graphic_only_heads": graphic_only_heads(result, first_reading),
+        "graphic_only_heads": graphic_only_heads(result, first_reading, policy.get("graphic_only_review", {})),
     }
 
 

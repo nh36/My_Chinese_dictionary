@@ -215,7 +215,8 @@ class GraphicPresentationTests(unittest.TestCase):
         }
         policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
                   "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
-                  "additions": {}, "missing_evidence": {}, "convergences": {}}
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "graphic_only_review": {"b": ["01-01 古", None, "inherited_shared", "Repeated heading."]}}
         revised, report = apply_batch(model, {"items": []}, policy, {})
         self.assertEqual([row["occurrence"] for row in report["missing_roots"]], ["d"])
         self.assertEqual(
@@ -225,6 +226,10 @@ class GraphicPresentationTests(unittest.TestCase):
         )
         self.assertEqual(revised["layout"], model["layout"])
         self.assertEqual(revised["occurrences"], model["occurrences"])
+        self.assertEqual([row["status"] for row in report["graphic_only_heads"]], ["inherited_shared", "unreviewed"])
+        policy["graphic_only_review"]["b"][1] = 1
+        with self.assertRaisesRegex(ValueError, "Stale graphic-only heading"):
+            apply_batch(model, {"items": []}, policy, {})
 
     def test_scoped_port_leaves_phonetic_value_and_outer_semantic_layer_intact(self):
         inherited = r"\textsuperscript{hom·}{\textsuperscript{port˸}}k\textoverset{b}{a}ṅ₂"
