@@ -5,7 +5,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from audit_graphic_transliterations import apply_port
-from apply_graphic_transliteration_batch import add_root, classify_convergences, new_collisions
+from apply_graphic_transliteration_batch import add_root, classify_convergences, new_collisions, verify_printed_labels
 from editorial_graphics import check_added_root, graphic_transliteration, root_anchor
 
 
@@ -42,6 +42,13 @@ class GraphicPresentationTests(unittest.TestCase):
             classify_convergences(groups, {})
         classify_convergences(groups, {"18-05 鵝|18-05 鵞": "intentional_variant"})
         self.assertEqual(groups[0]["disposition"], "intentional_variant")
+
+    def test_used_label_requires_printed_inventory_entry(self):
+        heading = r"\markright{Semantic Component Abbreviations}" + "\n"
+        body = r"\end{itemize}\textbf{gress}"
+        with self.assertRaisesRegex(ValueError, "gress"):
+            verify_printed_labels({"gress"}, heading + body)
+        verify_printed_labels({"gress"}, heading + r"\item 彳 \textbf{gress} gressus" + "\n" + body)
 
     def test_scoped_port_leaves_phonetic_value_and_outer_semantic_layer_intact(self):
         inherited = r"\textsuperscript{hom·}{\textsuperscript{port˸}}k\textoverset{b}{a}ṅ₂"

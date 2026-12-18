@@ -2,6 +2,8 @@
 
 This tranche is for review. It does not complete Pass 1, authorize Pass 2, or change the canonical edition.
 
+[Full 407-page PDF](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-checkpoint-2/book.pdf) · [Before-and-after PDF](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-checkpoint-2/before-after.pdf) · [Review prerelease and build metadata](https://github.com/nh36/My_Chinese_dictionary/releases/tag/pass-1-graphic-review-checkpoint-2)
+
 | Population | This tranche | Cumulative / remaining |
 |---|---:|---|
 | Predictable-prefix punctuation only | 627 | 667 with the 40 initial `port` corrections |
@@ -25,4 +27,17 @@ The remaining gate screen is not a list of omissions. 門 itself and 問, 悶, �
 
 The 㱿 cluster uses its existing `khrok` value with separately represented graphic layers; shared values for witnesses such as 叡/睿 do not merge sources or readings. The remaining missing-root figures are a work queue, not a count of confirmed errors or of individually resolved scholarly questions. In particular, do not propagate by Unicode across series or infer roots from a single Middle Chinese reading. The early 殳, 車 and 夏 clusters, provisional families such as 朱 and 主, and the remaining Han-bearing layers require further evidence review.
 
+| Early case | Disposition |
+|---|---|
+| 01-01 䀇 | Both hand-edited witnesses omit a root here. The original annotation explicitly doubts the *Shuōwén* 古-phonetic account; the received 古/缶/皿 structure alone does not select a transliteration. Hold. |
+| 01-02 鼔 | Both witnesses omit a displayed value, but share the established 鼓 family; supply the inherited division-marked base for the verbal graph without merging it with the drum noun. |
+| 01-03 股, 羖 | Both witnesses omit the abstract value. The received flesh and sheep determiners are clear, and 殳 acts as phonetic, but the matching received reading does not choose the root or erase the reconstructed onset difference. Hold both. |
+| 01-10 車, 庫 | Both witnesses omit the roots. 硨 has `lap·ka` in the integrated text; that supports investigating a 車 value, not copying `ka` across both inherited 車 readings or into 庫 without addressing the distinct onsets and the 庫 reconstruction. |
+| 01-15 夏, 廈, 厦, 嗄 | Both witnesses omit a value for 夏 and its house variants. Received 厂/广 and 口 layers are evidence to retain. The rising and departing 夏 reconstructions and the two hoarseness cuts cannot be reduced to one abstract form without a separate analysis. |
+| 19-07 龢 | The inherited `tibia·qoy` is printed *before* the graph. The rootless structured occurrence is a layout/ownership problem; do not insert a duplicate as if the value were absent from the printed page. |
+
 The full regression suite passed 980 tests. Structural comparison against Checkpoint 1 found 728 changed inherited display surfaces and 85 added root nodes, with no changes to lexical records, graphic attachments or the relative order of inherited nodes. Compatibility replay still matches the frozen TeX byte for byte. Mechanical checks do not resolve competing graphic analyses.
+
+The printed-inventory gate also verifies that all plain Latin labels in effective roots appear as entries in the compiled proof's semantic inventory. It supplements the registry check; neither gate treats an inherited Han label as an approved Latin mapping.
+
+The full proof has all 1,300 active series destinations and no XeLaTeX missing-character diagnostics. Representative paired excerpts and full-book pages 25, 231, 360 and 405 were inspected for positional contrasts, nesting, oversets, restored roots and rare graphs. The review PDF is a separate artifact; the editable inventory and editorial dossiers are not included.

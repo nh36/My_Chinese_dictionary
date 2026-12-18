@@ -5,8 +5,9 @@ from collections import Counter, defaultdict
 from copy import deepcopy
 import json
 from pathlib import Path
+import re
 
-from audit_graphic_transliterations import has_han, surface_key
+from audit_graphic_transliterations import has_han, roots, surface_key
 from editorial_graphics import SUPERSCRIPT, graphic_transliteration, root_anchor
 from editorial_store import ROOT, load_inventory, write_store
 
@@ -48,6 +49,20 @@ def classify_convergences(groups: list, decisions: dict) -> None:
         seen.add(key)
     if stale := decisions.keys() - seen:
         raise ValueError(f"Stale convergence decisions: {sorted(stale)}")
+
+
+def latin_usage(model: dict) -> set[str]:
+    tokens = {token.strip("·:˸ˣ") for _, root in roots(model)
+              for token in SUPERSCRIPT.findall(graphic_transliteration(root))}
+    return {token for token in tokens if re.fullmatch(r"[a-z]+", token)}
+
+
+def verify_printed_labels(used: set[str], document: str) -> None:
+    _, heading, body = document.partition(r"\markright{Semantic Component Abbreviations}")
+    inventory, end, _ = body.partition(r"\end{itemize}")
+    printed = set(re.findall(r"(?m)^\\item .*?\\textbf\{([a-z]+)\}", inventory))
+    if not heading or not end or used - printed:
+        raise ValueError(f"Missing printed semantic labels: {sorted(used - printed)}")
 
 
 def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[dict, dict]:
@@ -168,6 +183,8 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
     if remaining:
         raise ValueError(f"Missing addition anchors: {sorted(remaining)}")
     result["layout"] = new_layout
+    if unknown := latin_usage(result) - inventory.keys():
+        raise ValueError(f"Unregistered effective semantic labels: {sorted(unknown)}")
 
     first = set()
     missing = []
@@ -215,6 +232,7 @@ def main() -> None:
     parser.add_argument("--inventory", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--store", type=Path, help="new private working store")
+    parser.add_argument("--semantic-tex", type=Path, help="check the printed list in a rendered review proof")
     args = parser.parse_args()
     load = lambda name: json.loads((ROOT / name).read_bytes())
     ids = defaultdict(list)
@@ -226,6 +244,8 @@ def main() -> None:
     policy["convergences"] = load("data/editorial/graphic_pass1_convergences.json")
     model, report = apply_batch(load_inventory(args.inventory), load("data/semantic_components/canonical_semantics.json"),
                                 policy, ids)
+    if args.semantic_tex:
+        verify_printed_labels(latin_usage(model), args.semantic_tex.read_text(encoding="utf-8"))
     if args.store:
         write_store(model, args.store, load("data/editorial/lexicographical_sources.json"))
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
