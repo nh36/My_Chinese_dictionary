@@ -178,7 +178,13 @@ def render_semantic(model: dict, registry: dict) -> str:
     tokenize = prose_tokenizer(model, registry)
     for node in semantic_layout(model, tokenize):
         if "literal" in node:
-            nodes.append(node["literal"])
+            literal = node["literal"]
+            if label := node.get("omit_graphic_suffix"):
+                if (node.get("kind") != "legacy_presentation" or not re.fullmatch(r"[:˸][a-z]+", label)
+                        or literal != r"{\textsuperscript{" + label + "}}},\n"):
+                    raise ValueError("Invalid reviewed legacy graphic suffix")
+                literal = "},\n"
+            nodes.append(literal)
             continue
         if work := node.get("work"):
             nodes.append(rf"\dictwork{{{registry['works'][work]['pinyin']}}}")

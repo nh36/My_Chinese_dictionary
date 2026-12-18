@@ -256,6 +256,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         position_review[rid] = by_layer
     provisional_roots = dict(policy.get("provisional_roots", {}))
     base_completions = dict(policy.get("base_completions", {}))
+    legacy_suffix_removals = dict(policy.get("legacy_suffix_removals", {}))
     han_special = set(policy["han_hold"]) | set(policy["han_overrides"])
     defaults = Counter()
     dispositions, entries, remaining_colons, determiner_only_roots = [], [], [], []
@@ -276,6 +277,17 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         disposition_start = len(dispositions)
         edits = []
         layers = SUPERSCRIPT.findall(before)
+        if rid in legacy_suffix_removals:
+            target, anchor, literal_anchor, label, reason = legacy_suffix_removals.pop(rid)
+            following = result["layout"][index + 1:index + 2]
+            expected = r"{\textsuperscript{" + label + "}}},\n"
+            if (target != key or anchor != root_anchor(root["text"]) or not reason
+                    or not re.fullmatch(r"[:˸][a-z]+", label)
+                    or not following or following[0] != {"kind": "legacy_presentation", "literal": expected}
+                    or literal_anchor != root_anchor(expected)):
+                raise ValueError(f"Stale reviewed legacy suffix: {rid}")
+            following[0]["omit_graphic_suffix"] = label
+            disposition("legacy_suffix", "implemented", oid, key, label, "", reason)
         position_layers = position_review.pop(rid, {})
         comparison_only = False
         scoped = policy["explicit_edits"].get(key)
@@ -439,7 +451,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         entries.append({"occurrence": oid, "root": rid, "key": key, "before": before,
                         "after": after, "hypothetical": hypothetical})
     unapplied = (explicit | han_special | replacements.keys() | holds.keys() | position_review.keys()
-                 | provisional_roots.keys() | base_completions.keys())
+                 | provisional_roots.keys() | base_completions.keys() | legacy_suffix_removals.keys())
     if unapplied or sum(defaults.values()) != policy["expected_default_candidates"]:
         raise ValueError(f"Batch inputs have drifted: {sorted(unapplied)}, {defaults}")
 

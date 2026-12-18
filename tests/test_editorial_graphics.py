@@ -557,6 +557,28 @@ class GraphicPresentationTests(unittest.TestCase):
         self.assertEqual(report["counts"]["han"], {"historical_only": 1})
         self.assertEqual(replay(revised), replay(model))
 
+    def test_legacy_suffix_removal_preserves_compatibility_and_the_numbered_base(self):
+        inherited = r"{\textsuperscript{:tu}}}," + "\n"
+        occurrence = {"series": "19-16", "graph_tokens": ["隳"],
+                      "transliterations": {"r": {"text": "loy₂", "prefix": r"\large{"}}}
+        model = {"series": {}, "readings": {}, "occurrences": {"o": occurrence},
+                 "layout": [{"literal": "\\begin{document}\n{"},
+                            {"root": "r", "occurrence": "o"},
+                            {"kind": "legacy_presentation", "literal": inherited}]}
+        decision = ["19-16 隳", root_anchor("loy₂"), root_anchor(inherited), ":tu", "Not 爾."]
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "legacy_suffix_removals": {"r": decision}}
+        registry = {"works": {}, "items": []}
+        revised, report = apply_batch(model, registry, policy, {})
+        self.assertIn(r"{\dicttranslit{loy₂}},", render_semantic(revised, registry))
+        self.assertEqual(replay(revised), replay(model))
+        self.assertEqual(report["counts"]["legacy_suffix"], {"implemented": 1})
+        model["layout"][-1]["literal"] = inherited.replace(":tu", ":cor")
+        with self.assertRaisesRegex(ValueError, "Stale reviewed legacy suffix"):
+            apply_batch(model, registry, policy, {})
+
     def test_exact_removal_rejects_erasing_the_entire_graphic_value(self):
         inherited = r"r\textoverset{b}{y}m₂\textsuperscript{˸spirit}"
         root = {"text": inherited, "graphic_presentation": {
