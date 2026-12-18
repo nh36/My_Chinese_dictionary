@@ -54,8 +54,12 @@ def root_anchor(text: str) -> str:
 
 
 def check_added_root(root: dict) -> None:
-    if (set(root["graphic_addition"]) != {"decision", "evidence", "reading"}
-            or not all(root["graphic_addition"].values())
+    addition = root["graphic_addition"]
+    legacy = addition.get("legacy_literal", "")
+    if (addition.keys() - {"decision", "evidence", "reading", "legacy_literal"}
+            or {"decision", "evidence", "reading"} - addition.keys()
+            or not all(addition.values())
+            or (legacy and not re.fullmatch(r"\{[^\n%]*\},\n", legacy))
             or not re.fullmatch(r"(?:[^\s{}\\%#&$]|\\textsuperscript\{[·:]?[a-z]+[·:ˣ]?\}"
                                 r"|\\textoverset\{[ab]\}\{[^{}\\]+\})+", root["text"])):
         raise ValueError("Invalid added graphic transliteration")

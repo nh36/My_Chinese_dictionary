@@ -9,6 +9,7 @@ from apply_graphic_transliteration_batch import (
     add_root, anchored_addition, apply_batch, classify_convergences, new_collisions, verify_printed_labels,
 )
 from editorial_graphics import check_added_root, graphic_transliteration, root_anchor
+from migrate_editorial_inventory import replay
 
 
 class GraphicPresentationTests(unittest.TestCase):
@@ -39,9 +40,23 @@ class GraphicPresentationTests(unittest.TestCase):
                          "r2": {"occurrence": "b", "transcription": "tha"}},
         }
         decision = ["18-09 拖", "daX", "man·lay", "Shared graphic treatment."]
-        self.assertEqual(anchored_addition(model, "r1", decision), ("man·lay", "Shared graphic treatment."))
+        self.assertEqual(anchored_addition(model, "r1", decision), ("man·lay", "Shared graphic treatment.", ""))
         with self.assertRaisesRegex(ValueError, "Stale graphic addition anchor"):
             anchored_addition(model, "r2", decision)
+
+    def test_graphic_recovery_replays_the_unmodified_literal(self):
+        inherited = "\t%diao1\n" + r"{tiw\large{\textsuperscript{·crin}}}," + "\n"
+        model = {"occurrences": {"o": {"series": "13-26", "graph_tokens": ["彫"]}},
+                 "readings": {"r": {"occurrence": "o", "transcription": "tew"}},
+                 "layout": [{"kind": "legacy_presentation", "literal": inherited}]}
+        decision = ["13-26 彫", "tew", r"tiw\textsuperscript{·crin}", "Inherited suffix.", root_anchor(inherited)]
+        value, reason, legacy = anchored_addition(model, "r", decision, model["layout"])
+        node = add_root(model, "o", "r", value, reason, legacy)
+        model["layout"].append(node)
+        self.assertEqual(replay(model), inherited)
+        self.assertEqual(graphic_transliteration(model["occurrences"]["o"]["transliterations"][node["root"]]), value)
+        with self.assertRaisesRegex(ValueError, "Stale graphic recovery literal"):
+            anchored_addition(model, "r", decision, model["layout"])
 
     def test_unclassified_convergence_is_rejected(self):
         rows = [

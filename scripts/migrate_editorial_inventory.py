@@ -313,6 +313,7 @@ def replay(model: dict) -> str:
         if "root" in node:
             root = model["occurrences"][node["occurrence"]]["transliterations"][node["root"]]
             if "graphic_addition" in root:
+                parts.append(root["graphic_addition"].get("legacy_literal", ""))
                 continue
             parts.append(root["prefix"] + root["text"] + "}")
             continue

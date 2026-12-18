@@ -16,22 +16,35 @@ def graph_key(occurrence: dict) -> str:
     return occurrence["series"] + " " + "".join(occurrence["graph_tokens"])
 
 
-def add_root(model: dict, oid: str, reading: str, text: str, evidence: str) -> dict:
+def add_root(model: dict, oid: str, reading: str, text: str, evidence: str, legacy_literal: str = "") -> dict:
     occurrence = model["occurrences"][oid]
     if occurrence.get("transliterations"):
         raise ValueError(f"Graphic addition already has a root: {graph_key(occurrence)}")
     root = {"text": text, "graphic_addition": {"decision": "GT-004", "evidence": evidence, "reading": reading}}
+    if legacy_literal:
+        root["graphic_addition"]["legacy_literal"] = legacy_literal
     rid = "graphic-root-" + root_anchor(oid + ":" + reading)[:24]
     occurrence["transliterations"] = {rid: root}
     return {"root": rid, "occurrence": oid}
 
 
-def anchored_addition(model: dict, reading: str, decision: list) -> tuple[str, str]:
-    key, transcription, value, evidence = decision
+def anchored_addition(model: dict, reading: str, decision: list, layout: list | None = None) -> tuple[str, str, str]:
+    key, transcription, value, evidence, *recovery = decision
     record = model["readings"][reading]
     if graph_key(model["occurrences"][record["occurrence"]]) != key or record["transcription"] != transcription:
         raise ValueError(f"Stale graphic addition anchor: {reading}")
-    return value, evidence
+    legacy = ""
+    if recovery:
+        node = layout[-1] if layout else {}
+        literal = node.get("literal", "")
+        if len(recovery) != 1 or node.get("kind") != "legacy_presentation" or root_anchor(literal) != recovery[0]:
+            raise ValueError(f"Stale graphic recovery literal: {reading}")
+        prefix, legacy, end = literal.rsplit("\n", 2)
+        if end or not legacy.startswith("{") or not legacy.endswith("},"):
+            raise ValueError(f"Invalid graphic recovery literal: {reading}")
+        layout[-1] = {**node, "literal": prefix + "\n"}
+        legacy += "\n"
+    return value, evidence, legacy
 
 
 def new_collisions(entries: list, field: str) -> list:
@@ -204,8 +217,9 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             occurrence = occurrences[oid]
             key = graph_key(occurrence)
             if oid not in first_reading and not occurrence.get("transliterations") and (reading in anchored or key in remaining):
+                legacy_literal = ""
                 if reading in anchored:
-                    value, evidence = anchored_addition(result, reading, anchored.pop(reading))
+                    value, evidence, legacy_literal = anchored_addition(result, reading, anchored.pop(reading), new_layout)
                 else:
                     evidence = ("Author-approved shared graphic value with 瞷." if key == "23-05 瞯" else
                                 "Retained series hierarchy and received graphic analysis; preserve the established phonetic value.")
@@ -221,8 +235,9 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                         value = left + r"\textsuperscript{·" + right + "}"
                     else:
                         raise ValueError(f"Unregistered added determiner: {key}")
-                new_layout.append(add_root(result, oid, reading, value, evidence))
-                disposition("addition", "implemented", oid, key, None, value, evidence)
+                new_layout.append(add_root(result, oid, reading, value, evidence, legacy_literal))
+                disposition("recovery" if legacy_literal else "addition", "implemented", oid, key,
+                            legacy_literal or None, value, evidence)
             first_reading.add(oid)
         new_layout.append(node)
     if remaining or anchored:
@@ -286,7 +301,7 @@ def main() -> None:
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--store", type=Path, help="new private working store")
     parser.add_argument("--semantic-tex", type=Path, help="check the printed list in a rendered review proof")
-    parser.add_argument("--anchored-additions", type=Path, help="optional reading-specific decisions after Checkpoint 2")
+    parser.add_argument("--anchored-additions", type=Path, action="append", help="optional reading-specific decisions")
     parser.add_argument("--han-review", type=Path, help="optional source-backed decisions for previously held Han layers")
     args = parser.parse_args()
     load = lambda name: json.loads((ROOT / name).read_bytes())
@@ -297,8 +312,13 @@ def main() -> None:
             ids[fields[1]].extend(part.split("[")[0] for part in fields[2:])
     policy = load("data/editorial/graphic_pass1_batch2.json")
     policy["convergences"] = load("data/editorial/graphic_pass1_convergences.json")
-    if args.anchored_additions:
-        policy["anchored_additions"] = json.loads(args.anchored_additions.read_bytes())
+    anchored_additions = {}
+    for path in args.anchored_additions or ():
+        extra = json.loads(path.read_bytes())
+        if overlap := anchored_additions.keys() & extra.keys():
+            raise ValueError(f"Duplicate graphic addition anchors: {sorted(overlap)}")
+        anchored_additions.update(extra)
+    policy["anchored_additions"] = anchored_additions
     if args.han_review:
         policy["han_review"] = json.loads(args.han_review.read_bytes())
     model, report = apply_batch(load_inventory(args.inventory), load("data/semantic_components/canonical_semantics.json"),
