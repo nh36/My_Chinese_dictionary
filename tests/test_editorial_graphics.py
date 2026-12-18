@@ -116,6 +116,28 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Stale reviewed Han layer"):
             apply_batch(model, registry, policy, {})
 
+    def test_exact_position_review_normalizes_only_the_nested_layer(self):
+        inherited = r"\textsuperscript{oss·}\textsuperscript{tect˸}ɡon"
+        root = {"text": inherited}
+        model = {"layout": [{"root": "r", "occurrence": "o"}], "occurrences": {
+            "o": {"series": "25-07", "graph_tokens": ["髖"], "transliterations": {"r": root}},
+        }}
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {"tect": ["宀"]},
+                  "expected_default_candidates": 1, "additions": {}, "missing_evidence": {},
+                  "convergences": {}, "position_review": {
+                      "r": ["25-07 髖", root_anchor(inherited), "tect˸", "tect·", "Inherited from 寬."],
+                  }}
+        registry = {"items": [{"graph_raw": "宀", "abbreviation": "tect"},
+                              {"graph_raw": "骨", "abbreviation": "oss"}]}
+        revised, report = apply_batch(model, registry, policy, {"髖": ["⿰骨寬"]})
+        self.assertEqual(graphic_transliteration(revised["occurrences"]["o"]["transliterations"]["r"]),
+                         inherited.replace("tect˸", "tect·"))
+        self.assertEqual(report["counts"]["default"], {"implemented": 1})
+        root["text"] += "₂"
+        with self.assertRaisesRegex(ValueError, "Stale reviewed positional layer"):
+            apply_batch(model, registry, policy, {})
+
     def test_scoped_port_leaves_phonetic_value_and_outer_semantic_layer_intact(self):
         inherited = r"\textsuperscript{hom·}{\textsuperscript{port˸}}k\textoverset{b}{a}ṅ₂"
         root = {"text": inherited, "graphic_presentation": {

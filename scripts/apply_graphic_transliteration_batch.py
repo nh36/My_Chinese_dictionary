@@ -138,6 +138,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                                    for label in (*policy["graphic_inventory_additions"], *han_review.get("inventory_additions", []))]
     occurrences = result["occurrences"]
     explicit = set(policy["explicit_edits"])
+    position_review = dict(policy.get("position_review", {}))
     han_special = set(policy["han_hold"]) | set(policy["han_overrides"])
     defaults = Counter()
     dispositions, entries = [], []
@@ -179,6 +180,15 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                     edits.append([label, part + "·"])
                     disposition("default", "implemented", oid, key, label, part + "·",
                                 "Inherited determiner and visible local decomposition agree; ordinary position.")
+                elif rid in position_review:
+                    expected_key, anchor, old, new, reason = position_review.pop(rid)
+                    if (key != expected_key or root_anchor(root["text"]) != anchor or old != label
+                            or SUPERSCRIPT.findall(before).count(label) != 1):
+                        raise ValueError(f"Stale reviewed positional layer: {rid}")
+                    if new is not None:
+                        edits.append([label, new])
+                    disposition("default", "implemented" if new is not None else "unresolved", oid, key,
+                                label, new if new is not None else label, reason)
                 else:
                     disposition("default", "unresolved", oid, key, label, label,
                                 "The expected component is not explicit in the local decomposition; review the inherited layer.")
@@ -223,8 +233,9 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 else match[1]) + "}", before)
         entries.append({"occurrence": oid, "root": rid, "key": key, "before": before,
                         "after": after, "hypothetical": hypothetical})
-    if explicit or han_special or replacements or holds or sum(defaults.values()) != policy["expected_default_candidates"]:
-        raise ValueError(f"Batch inputs have drifted: {sorted(explicit | han_special | replacements.keys() | holds.keys())}, {defaults}")
+    unapplied = explicit | han_special | replacements.keys() | holds.keys() | position_review.keys()
+    if unapplied or sum(defaults.values()) != policy["expected_default_candidates"]:
+        raise ValueError(f"Batch inputs have drifted: {sorted(unapplied)}, {defaults}")
 
     remaining = {f"{series} {g}": text for series, rows in policy["additions"].items() for g, text in rows.items()}
     anchored = dict(policy.get("anchored_additions", {}))
@@ -329,6 +340,7 @@ def main() -> None:
     parser.add_argument("--semantic-tex", type=Path, help="check the printed list in a rendered review proof")
     parser.add_argument("--anchored-additions", type=Path, action="append", help="optional reading-specific decisions")
     parser.add_argument("--han-review", type=Path, help="optional source-backed decisions for previously held Han layers")
+    parser.add_argument("--position-review", type=Path, help="optional exact decisions for held positional layers")
     args = parser.parse_args()
     load = lambda name: json.loads((ROOT / name).read_bytes())
     ids = defaultdict(list)
@@ -347,6 +359,8 @@ def main() -> None:
     policy["anchored_additions"] = anchored_additions
     if args.han_review:
         policy["han_review"] = json.loads(args.han_review.read_bytes())
+    if args.position_review:
+        policy["position_review"] = json.loads(args.position_review.read_bytes())
     model, report = apply_batch(load_inventory(args.inventory), load("data/semantic_components/canonical_semantics.json"),
                                 policy, ids)
     if args.semantic_tex:
