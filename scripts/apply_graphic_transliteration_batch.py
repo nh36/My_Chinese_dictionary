@@ -212,7 +212,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
     provisional_roots = dict(policy.get("provisional_roots", {}))
     han_special = set(policy["han_hold"]) | set(policy["han_overrides"])
     defaults = Counter()
-    dispositions, entries = [], []
+    dispositions, entries, remaining_colons = [], [], []
 
     def disposition(kind, state, oid, key, old, new, evidence):
         dispositions.append({"kind": kind, "status": state, "occurrence": oid, "key": key,
@@ -227,6 +227,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         before = graphic_transliteration(root)
         key = graph_key(occurrence)
         graphs = occurrence["graph_tokens"]
+        disposition_start = len(dispositions)
         edits = []
         layers = SUPERSCRIPT.findall(before)
         scoped = policy["explicit_edits"].get(key)
@@ -315,6 +316,16 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             root["graphic_presentation"] = {"decision": "GT-009", "anchor": anchor, "replacement": value}
             disposition("provisional_root", "implemented", oid, key, before, value, reason)
         after = graphic_transliteration(root)
+        reviewed_layers = {d["display"]: d for d in dispositions[disposition_start:]}
+        for i, layer in enumerate(SUPERSCRIPT.findall(after)):
+            if ":" not in layer and "˸" not in layer:
+                continue
+            review = reviewed_layers.get(layer)
+            status = "unreviewed" if not review else (
+                "held" if review["status"] == "unresolved" else "retained")
+            remaining_colons.append({"root": rid, "occurrence": oid, "key": key,
+                                     "anchor": root_anchor(root["text"]), "index": i, "layer": layer,
+                                     "status": status, "evidence": review["evidence"] if review else None})
         hypothetical = SUPERSCRIPT.sub(
             lambda match: r"\textsuperscript{" + (
                 match[1].replace("˸", "·").replace(":", "·")
@@ -428,6 +439,8 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                    for kind in sorted({d["kind"] for d in dispositions})},
         "hypothetical_punctuation_edits": sum(a["before"] != a["hypothetical"] for a in entries),
         "hypothetical_collisions": new_collisions(entries, "hypothetical"),
+        "remaining_colon_layers": remaining_colons,
+        "remaining_colon_counts": dict(Counter(row["status"] for row in remaining_colons)),
         "applied_collisions": applied,
         "anchored_matches": matches,
         "added_roots": sum(d["kind"] == "addition" for d in dispositions),

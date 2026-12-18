@@ -314,6 +314,35 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid reviewed positional relocation"):
             apply_batch(model, registry, policy, {})
 
+    def test_remaining_colon_queue_distinguishes_holds_retained_and_unscreened_layers(self):
+        inherited = r"\textsuperscript{mon˸}ryp\textsuperscript{˸or}"
+        model = {
+            "layout": [{"root": rid, "occurrence": "o"} for rid in ("keep", "hold", "fix")],
+            "readings": {},
+            "occurrences": {"o": {"series": "37-02", "graph_tokens": ["岌"],
+                                  "transliterations": {rid: {"text": inherited}
+                                                       for rid in ("keep", "hold", "fix")}}},
+        }
+        registry = {"items": [{"graph_raw": "山", "abbreviation": "mon", "expanded_latin": "mons"},
+                              {"graph_raw": "口", "abbreviation": "or", "expanded_latin": "oris"}]}
+        anchor = root_anchor(inherited)
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "position_review": {
+                      "keep": ["37-02 岌", anchor, "mon˸", "mon:", "Distinguish lateral graph."],
+                      "hold": ["37-02 岌", anchor, "mon˸", None, "Component uncertain."],
+                      "fix": ["37-02 岌", anchor, "mon˸", "mon·", "Ordinary position."],
+                  }}
+        _, report = apply_batch(model, registry, policy, {})
+        self.assertEqual(report["remaining_colon_counts"], {"retained": 1, "held": 1, "unreviewed": 3})
+        self.assertEqual(
+            [(row["root"], row["index"], row["layer"], row["status"]) for row in report["remaining_colon_layers"]],
+            [("keep", 0, "mon:", "retained"), ("keep", 1, "˸or", "unreviewed"),
+             ("hold", 0, "mon˸", "held"), ("hold", 1, "˸or", "unreviewed"),
+             ("fix", 1, "˸or", "unreviewed")],
+        )
+
     def test_exact_provisional_root_replacement_cannot_overwrite_an_established_root(self):
         inherited = r"xx\textoverset{x}{x}"
         model = {"layout": [{"root": "r", "occurrence": "o"}], "occurrences": {
