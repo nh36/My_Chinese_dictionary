@@ -1,0 +1,11 @@
+# Pass 1 — reading-anchored root restoration
+
+This continuation adds 16 graphic roots to the Chapter 1–38 working edition after the [published Checkpoint 2 proof](graphic_transliteration_checkpoint_2.md). It does not change the canonical edition, close Pass 1, or start Pass 2.
+
+The [decision register](../data/editorial/graphic_pass1_anchored_additions.json) records each first-reading identifier, exact expected graph and Middle Chinese surface, graphic value, and evidence. The two occurrences of 拖 share `man·lay` without sharing a reading record. The original annotation explicitly gives 酉 and 㐌 for the image-backed U+28811; the restoration retains the image and all three readings. The rice graph 糳 keeps the lower 米 layer; 邠 takes 邑, not 阜. Cases with different transmitted spellings, such as 肇/肈 and 拜/𢷎, retain distinct printed glyphs, reading records and witness status.
+
+Ten new appearances of an existing surface were checked as groups. `law`, `pot`, `arb·sat` and `arc·lay` attach the received forms of 肈, 𢷎, 榝 and 㢮 to already established local values. `lay`, `amb·lay`, `vin·lay`, `man·lay`, `carn·lay` and `vest·lay` share graphic notation without merging repeated occurrences, graphs, glosses or series. The machine-readable audit enumerates all group members, including earlier `lay` records between 多 and 㐌.
+
+There are now 101 added root nodes across the implementation tranches. Of the 331 distinct printed occurrences still screening without structured roots, three already display an inherited transliteration (怖, 彫 and 龢) and require migration or ownership correction rather than supplying another visible form. 闊 remains the one recorded comparative omission; 327 need further editorial review. The first-graph screen has 322 remaining candidates. These counts do not equate screening flags with confirmed errors.
+
+The anchored decisions can be applied alongside the Checkpoint 2 manifest by passing `--anchored-additions data/editorial/graphic_pass1_anchored_additions.json` to `scripts/apply_graphic_transliteration_batch.py`. Without that option the earlier printed edition is reproduced. The next corpus review should address rootless or provisional parents separately from simple missing members of established series.

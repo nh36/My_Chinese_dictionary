@@ -5,7 +5,9 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from audit_graphic_transliterations import apply_port
-from apply_graphic_transliteration_batch import add_root, classify_convergences, new_collisions, verify_printed_labels
+from apply_graphic_transliteration_batch import (
+    add_root, anchored_addition, classify_convergences, new_collisions, verify_printed_labels,
+)
 from editorial_graphics import check_added_root, graphic_transliteration, root_anchor
 
 
@@ -29,6 +31,17 @@ class GraphicPresentationTests(unittest.TestCase):
             check_added_root({**root, "text": r"\input{unchecked}"})
         with self.assertRaisesRegex(ValueError, "already has a root"):
             add_root(model, "o", "r", "ken", "Shared graphic value.")
+
+    def test_reading_specific_graphic_anchor_rejects_another_occurrence_of_same_graph(self):
+        model = {
+            "occurrences": {oid: {"series": "18-09", "graph_tokens": ["拖"]} for oid in ("a", "b")},
+            "readings": {"r1": {"occurrence": "a", "transcription": "daX"},
+                         "r2": {"occurrence": "b", "transcription": "tha"}},
+        }
+        decision = ["18-09 拖", "daX", "man·lay", "Shared graphic treatment."]
+        self.assertEqual(anchored_addition(model, "r1", decision), ("man·lay", "Shared graphic treatment."))
+        with self.assertRaisesRegex(ValueError, "Stale graphic addition anchor"):
+            anchored_addition(model, "r2", decision)
 
     def test_unclassified_convergence_is_rejected(self):
         rows = [

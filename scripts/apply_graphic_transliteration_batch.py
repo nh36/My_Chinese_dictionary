@@ -26,6 +26,14 @@ def add_root(model: dict, oid: str, reading: str, text: str, evidence: str) -> d
     return {"root": rid, "occurrence": oid}
 
 
+def anchored_addition(model: dict, reading: str, decision: list) -> tuple[str, str]:
+    key, transcription, value, evidence = decision
+    record = model["readings"][reading]
+    if graph_key(model["occurrences"][record["occurrence"]]) != key or record["transcription"] != transcription:
+        raise ValueError(f"Stale graphic addition anchor: {reading}")
+    return value, evidence
+
+
 def new_collisions(entries: list, field: str) -> list:
     groups = defaultdict(list)
     for row in entries:
@@ -63,6 +71,23 @@ def verify_printed_labels(used: set[str], document: str) -> None:
     printed = set(re.findall(r"(?m)^\\item .*?\\textbf\{([a-z]+)\}", inventory))
     if not heading or not end or used - printed:
         raise ValueError(f"Missing printed semantic labels: {sorted(used - printed)}")
+
+
+def anchored_matches(model: dict, selected: dict) -> list:
+    if not selected:
+        return []
+    groups = defaultdict(list)
+    for node in model["layout"]:
+        if rid := node.get("root"):
+            oid = node["occurrence"]
+            occurrence = model["occurrences"][oid]
+            root = occurrence["transliterations"][rid]
+            reading = root.get("graphic_addition", {}).get("reading")
+            groups[surface_key(graphic_transliteration(root))].append({
+                "key": graph_key(occurrence), "occurrence": oid, "root": rid, "new": reading in selected,
+            })
+    return [{"surface": surface, "members": members} for surface, members in sorted(groups.items())
+            if len(members) > 1 and any(member["new"] for member in members)]
 
 
 def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[dict, dict]:
@@ -154,6 +179,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         raise ValueError(f"Batch inputs have drifted: {sorted(explicit | han_special)}, {defaults}")
 
     remaining = {f"{series} {g}": text for series, rows in policy["additions"].items() for g, text in rows.items()}
+    anchored = dict(policy.get("anchored_additions", {}))
     first_reading = set()
     new_layout = []
     for node in result["layout"]:
@@ -161,10 +187,13 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             oid = result["readings"][reading]["occurrence"]
             occurrence = occurrences[oid]
             key = graph_key(occurrence)
-            if oid not in first_reading and key in remaining and not occurrence.get("transliterations"):
-                evidence = ("Author-approved shared graphic value with 瞷." if key == "23-05 瞯" else
-                            "Retained series hierarchy and received graphic analysis; preserve the established phonetic value.")
-                value = remaining.pop(key)
+            if oid not in first_reading and not occurrence.get("transliterations") and (reading in anchored or key in remaining):
+                if reading in anchored:
+                    value, evidence = anchored_addition(result, reading, anchored.pop(reading))
+                else:
+                    evidence = ("Author-approved shared graphic value with 瞷." if key == "23-05 瞯" else
+                                "Retained series hierarchy and received graphic analysis; preserve the established phonetic value.")
+                    value = remaining.pop(key)
                 left, sep, right = value.partition("·")
                 if value.startswith(r"\textsuperscript{"):
                     if any(label.strip("·:ˣ") not in inventory for label in SUPERSCRIPT.findall(value)):
@@ -180,8 +209,8 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 disposition("addition", "implemented", oid, key, None, value, evidence)
             first_reading.add(oid)
         new_layout.append(node)
-    if remaining:
-        raise ValueError(f"Missing addition anchors: {sorted(remaining)}")
+    if remaining or anchored:
+        raise ValueError(f"Missing addition anchors: {sorted(remaining.keys() | anchored.keys())}")
     result["layout"] = new_layout
     if unknown := latin_usage(result) - inventory.keys():
         raise ValueError(f"Unregistered effective semantic labels: {sorted(unknown)}")
@@ -197,7 +226,14 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         if not o.get("transliterations"):
             parent = occurrences.get(o.get("parent"), {})
             parent_values = [root["text"] for root in parent.get("transliterations", {}).values()]
-            if not parent:
+            status = "unresolved"
+            if recorded := policy.get("existing_root_evidence", {}).get(key):
+                obstacle = recorded
+                status = "existing_display"
+            elif key == "20-01 闊":
+                obstacle = policy["missing_evidence"][key]
+                status = "comparative"
+            elif not parent:
                 obstacle = "No established root at this principal head; series value requires review."
             elif any(r"\textoverset{x}{x}" in value for value in parent_values):
                 obstacle = "Parent carries a provisional division placeholder, not an authorized phonetic value."
@@ -208,7 +244,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             else:
                 obstacle = "Parent has a value, but its transfer or the function of an additional layer is not yet adjudicated."
             missing.append({"occurrence": oid, "key": key, "first_graph_key": tokens not in first,
-                            "status": "unresolved" if key != "20-01 闊" else "comparative",
+                            "status": status,
                             "parent": graph_key(parent) if parent else None, "parent_values": parent_values,
                             "evidence": policy["missing_evidence"].get(key, obstacle)})
         first.add(tokens)
@@ -222,6 +258,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         "hypothetical_punctuation_edits": sum(a["before"] != a["hypothetical"] for a in entries),
         "hypothetical_collisions": new_collisions(entries, "hypothetical"),
         "applied_collisions": applied,
+        "anchored_matches": anchored_matches(result, policy.get("anchored_additions", {})),
         "added_roots": sum(d["kind"] == "addition" for d in dispositions),
         "missing_roots": missing,
     }
@@ -233,6 +270,7 @@ def main() -> None:
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--store", type=Path, help="new private working store")
     parser.add_argument("--semantic-tex", type=Path, help="check the printed list in a rendered review proof")
+    parser.add_argument("--anchored-additions", type=Path, help="optional reading-specific decisions after Checkpoint 2")
     args = parser.parse_args()
     load = lambda name: json.loads((ROOT / name).read_bytes())
     ids = defaultdict(list)
@@ -242,6 +280,8 @@ def main() -> None:
             ids[fields[1]].extend(part.split("[")[0] for part in fields[2:])
     policy = load("data/editorial/graphic_pass1_batch2.json")
     policy["convergences"] = load("data/editorial/graphic_pass1_convergences.json")
+    if args.anchored_additions:
+        policy["anchored_additions"] = json.loads(args.anchored_additions.read_bytes())
     model, report = apply_batch(load_inventory(args.inventory), load("data/semantic_components/canonical_semantics.json"),
                                 policy, ids)
     if args.semantic_tex:
