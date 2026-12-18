@@ -102,7 +102,9 @@ All fifteen remaining lower 食 and 米 layers have been reviewed. Thirteen now 
 
 All nine remaining lower 石 layers have been reviewed. Eight take dots, including the already equal displays of 磐 and 礬; this does not merge the two records or their upper phonetics. 磨, like 糜, retains the inherited colon while the open 麻 surround is under review.
 
-There are now 921 punctuation-only corrections beyond the original 40 門 changes. The 574 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes account for 27 applied convergence groups and retain the 50-group blanket-change counterfactual.
+All fourteen remaining lower 黑 and 玉-layer candidates have been reviewed. Ten take ordinary dots; 黶 remains held for the open 厭 surround. 望 and 靈 do not straightforwardly contain lower 玉 in their received forms, and the placement of 玉 inside the right-hand layer of 𤫀 is not ordinary stacking. Their inherited treatments are retained with individual reasons.
+
+There are now 931 punctuation-only corrections beyond the original 40 門 changes. The 564 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes account for 27 applied convergence groups and retain the 50-group blanket-change counterfactual.
 
 The [Han-layer register](../reports/graphic_transliteration_han_adjudications.md) now records 88 of 96 replacements. The new label `prehend`, from Latin *prehendere* ‘to grasp’, renders the transmitted holding analysis of 𢀜 in the instrument 筑. It neither recasts the river word as an instrument nor treats 𢀜 as interchangeable with 丮. The received 盟 now shows its lower 皿 with `maṅ·vas`; a stable root anchor and inherited-text hash constrain the change of side without editing the phonetic base. The historical 囧 analysis remains visible in compatibility replay. Eight Han layers are still held.
 
