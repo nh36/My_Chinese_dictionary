@@ -5,6 +5,7 @@ import re
 
 
 SUPERSCRIPT = re.compile(r"\\textsuperscript\{([^{}]*)\}")
+GRAPHIC_LABEL = r"[·:ˣ]?[a-z]+[·:ˣ]?"
 PORT_PREFIX = re.compile(
     r"^(?:[{}\s]|\\textsuperscript\{[^{}]*\})*?"
     r"\\textsuperscript\{(port[:˸·])\}"
@@ -33,7 +34,7 @@ def graphic_transliteration(root: dict) -> str:
                 suffix = r"\textsuperscript{" + new + "}"
                 continue
             if (old in replacements or labels.count(old) != 1
-                    or not re.fullmatch(r"[·:]?[a-z]+[·:ˣ]?", new)):
+                    or not re.fullmatch(GRAPHIC_LABEL, new)):
                 raise ValueError("Invalid graphic superscript replacement")
             replacements[old] = new
         revised = SUPERSCRIPT.sub(lambda m: r"\textsuperscript{" + replacements.get(m[1], m[1]) + "}", text)
@@ -60,6 +61,6 @@ def check_added_root(root: dict) -> None:
             or {"decision", "evidence", "reading"} - addition.keys()
             or not all(addition.values())
             or (legacy and not re.fullmatch(r"\{[^\n%]*\},\n", legacy))
-            or not re.fullmatch(r"(?:[^\s{}\\%#&$]|\\textsuperscript\{[·:]?[a-z]+[·:ˣ]?\}"
+            or not re.fullmatch(rf"(?:[^\s{{}}\\%#&$]|\\textsuperscript\{{{GRAPHIC_LABEL}\}}"
                                 r"|\\textoverset\{[ab]\}\{[^{}\\]+\})+", root["text"])):
         raise ValueError("Invalid added graphic transliteration")

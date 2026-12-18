@@ -35,6 +35,18 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "already has a root"):
             add_root(model, "o", "r", "ken", "Shared graphic value.")
 
+    def test_enclosed_determiner_keeps_the_marker_on_the_inside(self):
+        inherited = r"myn\textsuperscript{˸cor}"
+        value = r"myn\textsuperscript{ˣcor}"
+        self.assertEqual(graphic_transliteration({
+            "text": inherited, "graphic_presentation": {
+                "decision": "GT-008", "anchor": root_anchor(inherited), "edits": [["˸cor", "ˣcor"]],
+            },
+        }), value)
+        check_added_root({"text": value, "graphic_addition": {
+            "decision": "GT-004", "evidence": "Heart enclosed by 門.", "reading": "r",
+        }})
+
     def test_reading_specific_graphic_anchor_rejects_another_occurrence_of_same_graph(self):
         model = {
             "occurrences": {oid: {"series": "18-09", "graph_tokens": ["拖"]} for oid in ("a", "b")},
