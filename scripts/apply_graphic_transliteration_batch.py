@@ -326,8 +326,12 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             disposition("position", "implemented" if new is not None else "unresolved", oid, key,
                         old, new if new is not None else old, reason)
         if edits:
-            if root["text"] != before:
-                raise ValueError(f"Overlapping decision batches at {key}")
+            if prior := root.get("graphic_presentation"):
+                if (prior["decision"] != "GT-001"
+                        or any(old in {prior["inherited"], "port·"} or new.strip("·:ˣ") == "port"
+                               for old, new, *_ in edits)):
+                    raise ValueError(f"Overlapping decision batches at {key}")
+                edits.insert(0, [prior["inherited"], "port·"])
             if any(new.strip("·:ˣ") not in inventory for _, new, *_ in edits):
                 raise ValueError(f"Unregistered replacement at {key}")
             root["graphic_presentation"] = {"decision": "GT-008", "anchor": root_anchor(root["text"]), "edits": edits}

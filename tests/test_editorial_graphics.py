@@ -295,6 +295,32 @@ class GraphicPresentationTests(unittest.TestCase):
         self.assertEqual(graphic_transliteration(root), inherited.replace("port˸", "port·"))
         self.assertEqual(root["text"], inherited)
 
+    def test_exact_inner_layer_edit_preserves_the_scoped_gate_decision(self):
+        inherited = r"\textsuperscript{port˸}\textsuperscript{ser˸}kon"
+        root = {"text": inherited, "graphic_presentation": {
+            "decision": "GT-001", "inherited": "port˸", "separator": "·",
+        }}
+        model = {"layout": [{"root": "r", "occurrence": "o"}], "occurrences": {
+            "o": {"series": "25-09", "graph_tokens": ["關"], "transliterations": {"r": root}},
+        }}
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "position_review": {
+                      "r": ["25-09 關", root_anchor(inherited), "ser˸", "ser·", "Abbreviated silk."],
+                  }}
+        registry = {"items": [{"graph_raw": "門", "abbreviation": "port"},
+                              {"graph_raw": "絲", "abbreviation": "ser"}]}
+        revised, report = apply_batch(model, registry, policy, {})
+        edited = revised["occurrences"]["o"]["transliterations"]["r"]
+        self.assertEqual(graphic_transliteration(edited), inherited.replace("˸", "·"))
+        self.assertEqual(edited["text"], inherited)
+        self.assertEqual(report["positional_changes"], {"notation_only": 1, "with_label_change": 0})
+
+        policy["explicit_edits"]["25-09 關"] = ["port·", "ser·", "Overwrite gate."]
+        with self.assertRaisesRegex(ValueError, "Overlapping decision batches"):
+            apply_batch(model, registry, policy, {})
+
     def test_graphic_layer_relocation_preserves_the_base_and_other_layers(self):
         inherited = r"\textsuperscript{囧˸}\textsuperscript{cor·}m\textoverset{a}{a}ṅ₂"
         model = {
