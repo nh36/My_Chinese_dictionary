@@ -152,7 +152,8 @@ def verify_printed_labels(used: set[str], document: str) -> None:
 def reviewed_position(rid: str, decision: list, key: str, text: str, layers: list,
                       *, allow_relocation: bool = False) -> tuple:
     expected_key, anchor, old, new, reason, *placement = decision
-    if key != expected_key or root_anchor(text) != anchor or layers.count(old) != 1:
+    bare_addition = placement == ["add_prefix"] and old == "" and not layers
+    if key != expected_key or root_anchor(text) != anchor or not (bare_addition or layers.count(old) == 1):
         raise ValueError(f"Stale reviewed positional layer: {rid}")
     if placement == ["comparison"] and new is None and reason:
         return old, new, reason, placement

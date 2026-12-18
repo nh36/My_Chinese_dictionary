@@ -204,6 +204,27 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Stale reviewed positional layer"):
             apply_batch(model, registry, policy, {})
 
+    def test_exact_prefix_addition_to_a_bare_graphic_base(self):
+        inherited = r"la\textsubscript{2}"
+        model = {"layout": [{"graph": "o"}, {"occurrence": "o", "root": "r"}], "readings": {},
+                 "occurrences": {"o": {"series": "18-09", "graph_tokens": ["竾"],
+                                       "graphic_expression": "竾",
+                                       "transliterations": {"r": {"prefix": r"\large{", "text": inherited}}}}}
+        decision = ["18-09 竾", root_anchor(inherited), "", "bamb·", "The bamboo instrument.", "add_prefix"]
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {}, "position_review": {"r": decision}}
+        registry = {"items": [{"graph_raw": "竹", "abbreviation": "bamb"}]}
+        revised, _ = apply_batch(model, registry, policy, {})
+        self.assertEqual(graphic_transliteration(revised["occurrences"]["o"]["transliterations"]["r"]),
+                         r"\textsuperscript{bamb·}" + inherited)
+        self.assertEqual(replay(revised), replay(model))
+        layered = inherited + r"\textsuperscript{·bamb}"
+        model["occurrences"]["o"]["transliterations"]["r"]["text"] = layered
+        decision[1] = root_anchor(layered)
+        with self.assertRaisesRegex(ValueError, "Stale reviewed positional layer"):
+            apply_batch(model, registry, policy, {})
+
     def test_batch_defaults_preserve_phonetics_and_require_graphic_evidence(self):
         manifest = Path(__file__).resolve().parents[1] / "data/editorial/graphic_pass1_batch2.json"
         defaults = json.loads(manifest.read_text(encoding="utf-8"))["default_prefixes"]
