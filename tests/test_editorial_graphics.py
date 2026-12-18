@@ -1,3 +1,4 @@
+import json
 import unittest
 from pathlib import Path
 import sys
@@ -181,6 +182,40 @@ class GraphicPresentationTests(unittest.TestCase):
         root["text"] += "₂"
         with self.assertRaisesRegex(ValueError, "Stale reviewed positional layer"):
             apply_batch(model, registry, policy, {})
+
+    def test_batch_defaults_preserve_phonetics_and_require_graphic_evidence(self):
+        manifest = Path(__file__).resolve().parents[1] / "data/editorial/graphic_pass1_batch2.json"
+        defaults = json.loads(manifest.read_text(encoding="utf-8"))["default_prefixes"]
+        cases = [
+            ("cla", "囗", "固", "⿴囗古"), ("herb", "艹", "苟", "⿱艹句"),
+            ("bamb", "⺮", "笱", "⿱⺮句"), ("tect", "宀", "室", "⿱宀至"),
+            ("infirm", "疒", "痣", "⿸疒志"), ("pluv", "雨", "雹", "⿱雨包"),
+            ("cav", "穴", "窌", "⿱穴卯"),
+        ]
+        model = {"layout": [], "occurrences": {}}
+        registry = {"items": [{"graph_raw": "木", "abbreviation": "arb"}]}
+        ids = {}
+        for label, component, graph, decomposition in cases:
+            ids[graph] = [decomposition]
+            registry["items"].append({"graph_raw": component, "abbreviation": label})
+            for witness, token in (("matching", graph), ("absent", "凡")):
+                oid = f"{label}-{witness}"
+                raw = rf"\textsuperscript{{arb·}}\textsuperscript{{{label}˸}}k\textoverset{{b}}{{a}}₂"
+                model["layout"].append({"root": oid, "occurrence": oid})
+                model["occurrences"][oid] = {"series": "00-00", "graph_tokens": [token],
+                                             "transliterations": {oid: {"text": raw}}}
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": defaults,
+                  "expected_default_candidates": len(model["layout"]), "additions": {},
+                  "missing_evidence": {}, "convergences": {}}
+        revised, report = apply_batch(model, registry, policy, ids)
+        self.assertEqual(report["counts"]["default"], {"implemented": len(cases), "unresolved": len(cases)})
+        for oid, occurrence in revised["occurrences"].items():
+            label, witness = oid.split("-")
+            raw = model["occurrences"][oid]["transliterations"][oid]["text"]
+            expected = raw.replace(label + "˸", label + "·") if witness == "matching" else raw
+            with self.subTest(label=label, witness=witness):
+                self.assertEqual(graphic_transliteration(occurrence["transliterations"][oid]), expected)
 
     def test_occurrence_disposition_does_not_add_a_root_or_transfer_to_other_occurrences(self):
         model = {"layout": [{"graph": "a"}, {"reading": "ra"}, {"graph": "b"}, {"reading": "rb"}],
