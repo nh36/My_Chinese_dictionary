@@ -102,7 +102,7 @@ def root_anchor(text: str) -> str:
     return sha256(text.encode("utf-8")).hexdigest()
 
 
-def reviewed_literal_layer(literal: str, old: str, new: str) -> str:
+def reviewed_literal_layer(literal: str, old: str, new: str | None) -> str:
     marker = r"\textsuperscript{" + old + "}"
     if re.fullmatch(r"[:˸][a-z]+", old) and literal == "{" + marker + "}},\n":
         if new == "":
@@ -113,6 +113,8 @@ def reviewed_literal_layer(literal: str, old: str, new: str) -> str:
         ordinary = old[:-1] + "·"
     else:
         raise ValueError("Invalid reviewed legacy graphic layer")
+    if new is None:
+        return literal
     if new != ordinary:
         raise ValueError("Invalid reviewed legacy graphic layer")
     return literal.replace(marker, r"\textsuperscript{" + new + "}", 1)

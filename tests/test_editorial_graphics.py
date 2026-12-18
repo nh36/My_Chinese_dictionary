@@ -598,6 +598,10 @@ class GraphicPresentationTests(unittest.TestCase):
         self.assertIn("%zha1\n" + r"{{\textsuperscript{magn·}}\dicttranslit{lay}},",
                       render_semantic(revised, registry))
         self.assertEqual(replay(revised), replay(model))
+        decision[5] = None
+        revised, report = apply_batch(model, registry, policy, {})
+        self.assertIn(inherited + r"\dicttranslit{lay}", render_semantic(revised, registry))
+        self.assertEqual(report["counts"]["legacy_layer"], {"unresolved": 1})
 
     def test_exact_removal_rejects_erasing_the_entire_graphic_value(self):
         inherited = r"r\textoverset{b}{y}m₂\textsuperscript{˸spirit}"

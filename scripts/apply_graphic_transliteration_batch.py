@@ -281,6 +281,8 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         literal_edit = legacy_layer_edits.pop(rid, None)
         if literal_edit:
             target, anchor, literal_anchor, side, old, new, reason = literal_edit
+            if side not in {"prefix", "suffix"} or not old:
+                raise ValueError(f"Invalid reviewed legacy layer: {rid}")
             neighbor = index + {"prefix": -1, "suffix": 1}[side]
             adjacent = result["layout"][neighbor:neighbor + 1] if neighbor >= 0 else []
             if (target != key or anchor != root_anchor(root["text"]) or not reason
@@ -291,8 +293,11 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                     or (new and new.strip("·") not in inventory)):
                 raise ValueError(f"Stale reviewed legacy layer: {rid}")
             reviewed_literal_layer(adjacent[0]["literal"], old, new)
-            adjacent[0]["graphic_layer_edit"] = [old, new]
-            disposition("legacy_layer", "implemented", oid, key, old, new, reason)
+            if new is None:
+                disposition("legacy_layer", "unresolved", oid, key, old, old, reason)
+            else:
+                adjacent[0]["graphic_layer_edit"] = [old, new]
+                disposition("legacy_layer", "implemented", oid, key, old, new, reason)
         position_layers = position_review.pop(rid, {})
         comparison_only = False
         scoped = policy["explicit_edits"].get(key)
@@ -438,14 +443,6 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             determiner_only_roots.append({"root": rid, "occurrence": oid, "key": key, "anchor": anchor,
                                           "status": status})
         after = graphic_transliteration(root)
-        if literal_edit:
-            _, _, _, side, old, new, _ = literal_edit
-            old_layer = r"\textsuperscript{" + old + "}"
-            new_layer = r"\textsuperscript{" + new + "}" if new else ""
-            if side == "prefix":
-                before, after = old_layer + before, new_layer + after
-            else:
-                before, after = before + old_layer, after + new_layer
         reviewed_layers = {d["display"]: d for d in dispositions[disposition_start:]}
         for i, layer in enumerate(SUPERSCRIPT.findall(after)):
             if ":" not in layer and "˸" not in layer:
@@ -456,6 +453,14 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             remaining_colons.append({"root": rid, "occurrence": oid, "key": key,
                                      "anchor": root_anchor(root["text"]), "index": i, "layer": layer,
                                      "status": status, "evidence": review["evidence"] if review else None})
+        if literal_edit:
+            _, _, _, side, old, new, _ = literal_edit
+            old_layer = r"\textsuperscript{" + old + "}"
+            new_layer = old_layer if new is None else (r"\textsuperscript{" + new + "}" if new else "")
+            if side == "prefix":
+                before, after = old_layer + before, new_layer + after
+            else:
+                before, after = before + old_layer, after + new_layer
         hypothetical = SUPERSCRIPT.sub(
             lambda match: r"\textsuperscript{" + (
                 match[1].replace("˸", "·").replace(":", "·")
