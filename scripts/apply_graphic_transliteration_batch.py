@@ -135,6 +135,7 @@ def classify_convergences(groups: list, decisions: dict) -> None:
 
 def latin_usage(model: dict) -> set[str]:
     tokens = {token.strip("·:˸ˣ") for _, root in roots(model)
+              if not root.get("graphic_presentation", {}).get("comparison_only")
               for token in SUPERSCRIPT.findall(graphic_transliteration(root))}
     return {token for token in tokens if re.fullmatch(r"[a-z]+", token)}
 
@@ -152,6 +153,8 @@ def reviewed_position(rid: str, decision: list, key: str, text: str, layers: lis
     expected_key, anchor, old, new, reason, *placement = decision
     if key != expected_key or root_anchor(text) != anchor or layers.count(old) != 1:
         raise ValueError(f"Stale reviewed positional layer: {rid}")
+    if placement == ["comparison"] and new is None and reason:
+        return old, new, reason, placement
     if placement:
         to_prefix = placement == ["prefix"] and old[:1] in (":", "˸") and new == old[1:] + "·"
         to_suffix = placement == ["suffix"] and old[-1:] in (":", "˸") and new == "·" + old[:-1]
@@ -181,6 +184,8 @@ def anchored_matches(model: dict, selected: dict) -> list:
             oid = node["occurrence"]
             occurrence = model["occurrences"][oid]
             root = occurrence["transliterations"][rid]
+            if root.get("graphic_presentation", {}).get("comparison_only"):
+                continue
             reading = root.get("graphic_addition", {}).get("reading")
             groups[surface_key(graphic_transliteration(root))].append({
                 "key": graph_key(occurrence), "occurrence": oid, "root": rid, "new": reading in selected,
@@ -254,6 +259,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         edits = []
         layers = SUPERSCRIPT.findall(before)
         position_layers = position_review.pop(rid, {})
+        comparison_only = False
         scoped = policy["explicit_edits"].get(key)
         if scoped and (not scoped[0] or scoped[0] in layers):
             if key not in explicit:
@@ -273,16 +279,21 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 if label == old_explicit:
                     disposition("default", "superseded_by_scoped_correction", oid, key, label, None,
                                 "The inherited label itself requires revision; see the scoped determination.")
+                elif label in position_layers:
+                    old, new, reason, mode = reviewed_position(
+                        rid, position_layers.pop(label), key, root["text"], layers)
+                    if mode == ["comparison"]:
+                        comparison_only = True
+                        disposition("comparison", "historical_only", oid, key, label, label, reason)
+                    else:
+                        if new is not None:
+                            edits.append([label, new])
+                        disposition("default", "implemented" if new is not None else "unresolved", oid, key,
+                                    label, new if new is not None else label, reason)
                 elif any(visible & set(d) for graph in graphs for d in ids.get(graph, [])):
                     edits.append([label, part + "·"])
                     disposition("default", "implemented", oid, key, label, part + "·",
                                 "Inherited determiner and visible local decomposition agree; ordinary position.")
-                elif label in position_layers:
-                    old, new, reason, _ = reviewed_position(rid, position_layers.pop(label), key, root["text"], layers)
-                    if new is not None:
-                        edits.append([label, new])
-                    disposition("default", "implemented" if new is not None else "unresolved", oid, key,
-                                label, new if new is not None else label, reason)
                 else:
                     disposition("default", "unresolved", oid, key, label, label,
                                 "The expected component is not explicit in the local decomposition; review the inherited layer.")
@@ -323,10 +334,22 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 rid, decision, key, root["text"], layers, allow_relocation=True)
             if old.rstrip(":˸") in policy["default_prefixes"] or not ({":", "˸"} & set(old)):
                 raise ValueError(f"Reviewed position does not identify a remaining colon layer: {rid}")
+            if placement == ["comparison"]:
+                comparison_only = True
+                disposition("comparison", "historical_only", oid, key, old, old, reason)
+                continue
             if new is not None:
                 edits.append([old, new, *placement])
             disposition("position", "implemented" if new is not None else "unresolved", oid, key,
                         old, new if new is not None else old, reason)
+        if comparison_only:
+            if (edits or len(layers) != 1 or "graphic_presentation" in root
+                    or rid in provisional_roots or rid in base_completions):
+                raise ValueError(f"Overlapping historical graphic comparison: {key}")
+            root["graphic_presentation"] = {
+                "decision": "GT-008", "anchor": root_anchor(root["text"]), "comparison_only": True,
+            }
+            continue
         if edits:
             if prior := root.get("graphic_presentation"):
                 if (prior["decision"] != "GT-001"

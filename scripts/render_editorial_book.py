@@ -31,6 +31,7 @@ MACROS = r"""
   \begin{tabular}[b]{@{}c@{}}{\dictsize{8}{10}#1}\\[-0.2em]#2\end{tabular}}
 \newcommand{\dictscript}[1]{\raisebox{0.65ex}{\normalfont\dictsize{8}{10}#1}}
 \newcommand{\dicttranslit}[1]{{\rmfamily\dictsize{14}{17}\let\textsuperscript\dictscript#1}}
+\newcommand{\dicttranslitcomparison}[1]{\mbox{{\dictsize{10}{12}inherited comparison: }\dicttranslit{#1}}}
 \newcommand{\dictreading}[1]{{\fontsize{12}{14}\selectfont\itshape#1}}
 \newcommand{\dictcomparison}[2]{\dictgraph{#1} #2}
 \newcommand{\dictgloss}[1]{{\dictsize{10}{12}`#1'}}
@@ -159,6 +160,12 @@ def semantic_layout(model: dict, tokenize):
             yield node
 
 
+def transliteration_surface(record: dict) -> tuple[str, str]:
+    role = ("translitcomparison" if record.get("graphic_presentation", {}).get("comparison_only")
+            else "translit")
+    return role, graphic_transliteration(record)
+
+
 def render_semantic(model: dict, registry: dict) -> str:
     nodes = []
     labels = set()
@@ -195,7 +202,8 @@ def render_semantic(model: dict, registry: dict) -> str:
             continue
         if root := node.get("root"):
             record = model["occurrences"][node["occurrence"]]["transliterations"][root]
-            nodes.append(r"\dicttranslit{" + graphic_transliteration(record) + "}")
+            role, text = transliteration_surface(record)
+            nodes.append(rf"\dict{role}{{{text}}}")
             if "graphic_addition" in record:
                 nodes.append(r",\space ")
             continue
@@ -251,8 +259,8 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
         if graph := node.get("graph"):
             expected.append(("graph", model["occurrences"][graph]["graphic_expression"]))
         elif root := node.get("root"):
-            expected.append(("translit", graphic_transliteration(
-                model["occurrences"][node["occurrence"]]["transliterations"][root])))
+            expected.append(transliteration_surface(
+                model["occurrences"][node["occurrence"]]["transliterations"][root]))
         elif rid := node.get("reading"):
             reading = model["readings"][rid]
             expected.append(("reading", reading["transcription"]))
@@ -271,7 +279,7 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
     _, boundary, body = document.partition(r"\begin{document}")
     if not boundary:
         raise ValueError("Semantic proof has no document boundary")
-    command = re.compile(r"(?<!\\)\\dict(graph|translit|reading|attestation|gloss|charfootnote|comparison)(?=\{)")
+    command = re.compile(r"(?<!\\)\\dict(graph|translit(?:comparison)?|reading|attestation|gloss|charfootnote|comparison)(?=\{)")
     actual = []
     end = 0
     for match in command.finditer(body):

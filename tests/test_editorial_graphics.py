@@ -13,7 +13,7 @@ from apply_graphic_transliteration_batch import (
 )
 from editorial_graphics import check_added_root, graphic_transliteration, root_anchor
 from migrate_editorial_inventory import replay
-from render_editorial_book import graphic_inventory_rows
+from render_editorial_book import graphic_inventory_rows, render_semantic, verify_semantic_surfaces
 
 
 class GraphicPresentationTests(unittest.TestCase):
@@ -432,6 +432,36 @@ class GraphicPresentationTests(unittest.TestCase):
         root["graphic_presentation"]["anchor"] = root_anchor(root["text"])
         with self.assertRaisesRegex(ValueError, "Invalid graphic superscript relocation"):
             graphic_transliteration(root)
+
+    def test_historical_graphic_comparison_is_not_a_lexical_surface(self):
+        inherited = r"{\textsuperscript{herb:}}ray"
+        occurrences = {
+            "buy": {"series": "18-03", "graph_tokens": ["買"], "transliterations": {
+                "old": {"text": inherited, "prefix": r"\large{"}}},
+            "vine": {"series": "18-03", "graph_tokens": ["蘿"], "transliterations": {
+                "live": {"text": inherited, "prefix": r"\large{"}}},
+        }
+        registry = {"works": {}, "items": [{"graph_raw": "艸", "abbreviation": "herb", "expanded_latin": "herba"}]}
+        model = {"series": {}, "readings": {}, "occurrences": occurrences,
+                 "layout": [{"literal": "\\begin{document}\n"},
+                            {"root": "old", "occurrence": "buy"}, {"root": "live", "occurrence": "vine"}]}
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {"herb": "艸"}, "expected_default_candidates": 2,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "position_review": {"old": ["18-03 買", root_anchor(inherited), "herb:", None,
+                                               "Quoted comparison.", "comparison"]}}
+        revised, report = apply_batch(model, registry, policy, {"蘿": ["⿱艸羅"]})
+        self.assertEqual(replay(revised), replay(model))
+        self.assertEqual(report["counts"]["comparison"], {"historical_only": 1})
+        self.assertFalse(report["remaining_colon_layers"])
+        rendered = render_semantic(revised, registry)
+        quoted = rf"\dicttranslitcomparison{{{inherited}}}"
+        self.assertIn(quoted, rendered)
+        self.assertIn(r"\dicttranslit{{\textsuperscript{herb·}}ray}", rendered)
+        self.assertEqual(verify_semantic_surfaces(revised, registry, rendered),
+                         {"translit": 1, "translitcomparison": 1})
+        with self.assertRaisesRegex(ValueError, "differs from the inventory"):
+            verify_semantic_surfaces(revised, registry, rendered.replace(quoted, rf"\dicttranslit{{{inherited}}}"))
 
     def test_remaining_colon_queue_distinguishes_holds_retained_and_unscreened_layers(self):
         inherited = r"\textsuperscript{mon˸}ryp\textsuperscript{˸or}"

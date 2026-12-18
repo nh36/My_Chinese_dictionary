@@ -20,6 +20,12 @@ def graphic_transliteration(root: dict) -> str:
     decision = root.get("graphic_presentation")
     if decision is None:
         return text
+    if "comparison_only" in decision:
+        if (set(decision) != {"decision", "anchor", "comparison_only"}
+                or decision["decision"] != "GT-008" or decision["comparison_only"] is not True
+                or decision["anchor"] != root_anchor(text)):
+            raise ValueError("Stale or invalid historical graphic comparison")
+        return text
     if "completion" in decision:
         if (set(decision) != {"decision", "anchor", "completion"}
                 or decision["decision"] != "GT-004" or not DETERMINER_ONLY.fullmatch(text)
