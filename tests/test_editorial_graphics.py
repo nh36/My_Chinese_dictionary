@@ -409,6 +409,30 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid reviewed positional relocation"):
             apply_batch(model, registry, policy, {})
 
+    def test_exact_vessel_relocation_keeps_the_overset_and_other_suffix(self):
+        inherited = r"p\textoverset{a}{o}p₂\textsuperscript{·av}\textsuperscript{˸vas}"
+        model = {
+            "layout": [{"root": "r", "occurrence": "o"}], "readings": {},
+            "occurrences": {"o": {"series": "35-20", "graph_tokens": ["𥁔"],
+                                  "transliterations": {"r": {"text": inherited}}}},
+        }
+        registry = {"items": [{"graph_raw": "皿", "abbreviation": "vas", "expanded_latin": "vas"},
+                              {"graph_raw": "鳥", "abbreviation": "av", "expanded_latin": "avis"}]}
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "position_review": {"r": ["35-20 𥁔", root_anchor(inherited), "˸vas", "vas·",
+                                              "Vessel on the left.", "prefix"]}}
+        revised, _ = apply_batch(model, registry, policy, {})
+        root = revised["occurrences"]["o"]["transliterations"]["r"]
+        self.assertEqual(root["text"], inherited)
+        self.assertEqual(graphic_transliteration(root),
+                         r"\textsuperscript{vas·}p\textoverset{a}{o}p₂\textsuperscript{·av}")
+        root["text"] += r"\textsuperscript{·or}"
+        root["graphic_presentation"]["anchor"] = root_anchor(root["text"])
+        with self.assertRaisesRegex(ValueError, "Invalid graphic superscript relocation"):
+            graphic_transliteration(root)
+
     def test_remaining_colon_queue_distinguishes_holds_retained_and_unscreened_layers(self):
         inherited = r"\textsuperscript{mon˸}ryp\textsuperscript{˸or}"
         model = {

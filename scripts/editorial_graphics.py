@@ -46,12 +46,19 @@ def graphic_transliteration(root: dict) -> str:
             old, new, *placement = edit
             if placement:
                 marker = r"\textsuperscript{" + old + "}"
-                if (placement != ["suffix"] or suffix or not text.startswith(marker)
-                        or old in replacements or labels.count(old) != 1
-                        or new in labels or not re.fullmatch(r"·[a-z]+", new)):
+                to_prefix = (placement == ["prefix"] and not prefix and text.endswith(marker)
+                             and re.fullmatch(r"[a-z]+·", new))
+                to_suffix = (placement == ["suffix"] and not suffix and text.startswith(marker)
+                             and re.fullmatch(r"·[a-z]+", new))
+                if (not (to_prefix or to_suffix) or old in replacements
+                        or labels.count(old) != 1 or new in labels):
                     raise ValueError("Invalid graphic superscript relocation")
                 replacements[old] = ""
-                suffix = r"\textsuperscript{" + new + "}"
+                moved = r"\textsuperscript{" + new + "}"
+                if to_prefix:
+                    prefix = moved
+                else:
+                    suffix = moved
                 continue
             if old == "" and re.fullmatch(r"[a-z]+·", new) and not prefix and new not in labels:
                 prefix = r"\textsuperscript{" + new + "}"

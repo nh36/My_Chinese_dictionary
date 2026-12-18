@@ -152,9 +152,11 @@ def reviewed_position(rid: str, decision: list, key: str, text: str, layers: lis
     expected_key, anchor, old, new, reason, *placement = decision
     if key != expected_key or root_anchor(text) != anchor or layers.count(old) != 1:
         raise ValueError(f"Stale reviewed positional layer: {rid}")
-    if placement and (not allow_relocation or placement != ["suffix"] or old[-1:] not in (":", "˸")
-                      or new != "·" + old[:-1]):
-        raise ValueError(f"Invalid reviewed positional relocation: {rid}")
+    if placement:
+        to_prefix = placement == ["prefix"] and old[:1] in (":", "˸") and new == old[1:] + "·"
+        to_suffix = placement == ["suffix"] and old[-1:] in (":", "˸") and new == "·" + old[:-1]
+        if not allow_relocation or not (to_prefix or to_suffix):
+            raise ValueError(f"Invalid reviewed positional relocation: {rid}")
     return old, new, reason, placement
 
 
