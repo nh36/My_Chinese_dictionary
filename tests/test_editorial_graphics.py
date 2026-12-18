@@ -91,6 +91,23 @@ class GraphicPresentationTests(unittest.TestCase):
         self.assertEqual(occurrences["new"]["transliterations"]["root"]["text"], body)
         self.assertEqual(replay(model), before)
 
+    def test_graphic_recovery_keeps_trailing_comment_in_compatibility_order(self):
+        inherited = "}}\n" + r"{\Large{qay}}," + "\n%ke3\n"
+        model = {"occurrences": {"o": {"series": "18-01", "graph_tokens": ["可"]}},
+                 "readings": {"r": {"occurrence": "o", "transcription": "khaX"}},
+                 "layout": [{"kind": "legacy_presentation", "literal": inherited}]}
+        decision = ["18-01 可", "khaX", "qay", "Recover printed value.", root_anchor(inherited)]
+        value, reason, legacy = anchored_addition(model, "r", decision, model["layout"])
+        node = add_root(model, "o", "r", value, reason, legacy)
+        model["layout"].append(node)
+        self.assertEqual(model["layout"][0]["literal"], "}}\n")
+        check_added_root(model["occurrences"]["o"]["transliterations"][node["root"]])
+        self.assertEqual(replay(model), inherited)
+        invalid = inherited + "ordinary text\n"
+        layout = [{"kind": "legacy_presentation", "literal": invalid}]
+        with self.assertRaisesRegex(ValueError, "Invalid graphic recovery literal"):
+            anchored_addition(model, "r", [*decision[:-1], root_anchor(invalid)], layout)
+
     def test_unclassified_convergence_is_rejected(self):
         rows = [
             {"occurrence": "a", "key": "18-05 鵝", "before": r"ṅay\textsuperscript{·av}",

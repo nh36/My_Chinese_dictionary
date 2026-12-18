@@ -75,13 +75,16 @@ def root_anchor(text: str) -> str:
     return sha256(text.encode("utf-8")).hexdigest()
 
 
+RECOVERED_LITERAL = r"\{[^\n%]*\},\n(?:[ \t]*%[^\n]*\n)*"
+
+
 def check_added_root(root: dict) -> None:
     addition = root["graphic_addition"]
     legacy = addition.get("legacy_literal", "")
     if (addition.keys() - {"decision", "evidence", "reading", "legacy_literal"}
             or {"decision", "evidence", "reading"} - addition.keys()
             or not all(addition.values())
-            or (legacy and not re.fullmatch(r"\{[^\n%]*\},\n", legacy))
+            or (legacy and not re.fullmatch(RECOVERED_LITERAL, legacy))
             or not re.fullmatch(rf"(?:[^\s{{}}\\%#&$]|\\textsuperscript\{{{GRAPHIC_LABEL}\}}"
                                 r"|\\textoverset\{[ab]\}\{[^{}\\]+\})+", root["text"])):
         raise ValueError("Invalid added graphic transliteration")

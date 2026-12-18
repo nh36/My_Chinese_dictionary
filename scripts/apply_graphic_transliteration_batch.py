@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 
 from audit_graphic_transliterations import has_han, roots, surface_key
-from editorial_graphics import SUPERSCRIPT, graphic_transliteration, root_anchor
+from editorial_graphics import RECOVERED_LITERAL, SUPERSCRIPT, graphic_transliteration, root_anchor
 from editorial_store import ROOT, load_inventory, write_store
 
 
@@ -79,11 +79,11 @@ def anchored_addition(model: dict, reading: str, decision: list, layout: list | 
         literal = node.get("literal", "")
         if len(recovery) != 1 or node.get("kind") != "legacy_presentation" or root_anchor(literal) != recovery[0]:
             raise ValueError(f"Stale graphic recovery literal: {reading}")
-        prefix, legacy, end = literal.rsplit("\n", 2)
-        if end or not legacy.startswith("{") or not legacy.endswith("},"):
+        match = re.search(rf"^{RECOVERED_LITERAL}\Z", literal, re.MULTILINE)
+        if not match:
             raise ValueError(f"Invalid graphic recovery literal: {reading}")
-        layout[-1] = {**node, "literal": prefix + "\n"}
-        legacy += "\n"
+        layout[-1] = {**node, "literal": literal[:match.start()]}
+        legacy = match.group()
     return value, evidence, legacy
 
 
