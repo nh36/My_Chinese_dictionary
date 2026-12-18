@@ -130,9 +130,11 @@ All fourteen screened lower silk layers and thirteen ordinary lower flesh layers
 
 Eleven separately anchored lower 目 layers now use dots. The lateral spelling 眦 does not require distinguishing the inherited eye-corner analysis of 眥 in this occurrence; the pre-existing display equality of 眚 and 省 is preserved without merging their readings.
 
-There are now 1,137 punctuation-only corrections beyond the original 40 門 changes. The 363 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes account for 28 applied convergence groups and retain the 50-group blanket-change counterfactual.
+Ten separately stacked lower 衣 layers and twelve lower 言 layers also take dots. This does not decide the split clothing frames of 裏 and related graphs or the nested speech layer of 藹.
 
-The cumulative batch report emits `remaining_colon_layers`, keyed by occurrence, root, inherited-text hash and layer index. Its 363 tokens comprise 303 unreviewed layers, 53 explicit holds (including colon-bearing Han holds) and seven explicitly retained colons. `remaining_colon_counts` measures the review queue separately from the visible punctuation count. Neither the queue nor the collision gate judges the underlying scholarly analysis.
+There are now 1,159 punctuation-only corrections beyond the original 40 門 changes. The 341 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes account for 28 applied convergence groups and retain the 50-group blanket-change counterfactual.
+
+The cumulative batch report emits `remaining_colon_layers`, keyed by occurrence, root, inherited-text hash and layer index. Its 341 tokens comprise 281 unreviewed layers, 53 explicit holds (including colon-bearing Han holds) and seven explicitly retained colons. `remaining_colon_counts` measures the review queue separately from the visible punctuation count. Neither the queue nor the collision gate judges the underlying scholarly analysis.
 
 The [Han-layer register](../reports/graphic_transliteration_han_adjudications.md) now records 88 of 96 replacements. The new label `prehend`, from Latin *prehendere* ‘to grasp’, renders the transmitted holding analysis of 𢀜 in the instrument 筑. It neither recasts the river word as an instrument nor treats 𢀜 as interchangeable with 丮. The received 盟 now shows its lower 皿 with `maṅ·vas`; a stable root anchor and inherited-text hash constrain the change of side without editing the phonetic base. The historical 囧 analysis remains visible in compatibility replay. Eight Han layers are still held.
 
