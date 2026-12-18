@@ -105,6 +105,13 @@ def verify_printed_labels(used: set[str], document: str) -> None:
         raise ValueError(f"Missing printed semantic labels: {sorted(used - printed)}")
 
 
+def reviewed_position(rid: str, decision: list, key: str, text: str, layers: list) -> tuple:
+    expected_key, anchor, old, new, reason = decision
+    if key != expected_key or root_anchor(text) != anchor or layers.count(old) != 1:
+        raise ValueError(f"Stale reviewed positional layer: {rid}")
+    return old, new, reason
+
+
 def anchored_matches(model: dict, selected: dict) -> list:
     if not selected:
         return []
@@ -157,8 +164,9 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         key = graph_key(occurrence)
         graphs = occurrence["graph_tokens"]
         edits = []
+        layers = SUPERSCRIPT.findall(before)
         scoped = policy["explicit_edits"].get(key)
-        if scoped and (not scoped[0] or scoped[0] in SUPERSCRIPT.findall(before)):
+        if scoped and (not scoped[0] or scoped[0] in layers):
             if key not in explicit:
                 raise ValueError(f"Ambiguous scoped edit at {key}")
             explicit.remove(key)
@@ -168,7 +176,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             disposition("scoped", "implemented", oid, key, old, new, reason)
         else:
             old_explicit = None
-        for label in SUPERSCRIPT.findall(before):
+        for label in layers:
             part = label.rstrip(":˸")
             if label != part and part in policy["default_prefixes"]:
                 defaults[part] += 1
@@ -180,11 +188,8 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                     edits.append([label, part + "·"])
                     disposition("default", "implemented", oid, key, label, part + "·",
                                 "Inherited determiner and visible local decomposition agree; ordinary position.")
-                elif rid in position_review:
-                    expected_key, anchor, old, new, reason = position_review.pop(rid)
-                    if (key != expected_key or root_anchor(root["text"]) != anchor or old != label
-                            or SUPERSCRIPT.findall(before).count(label) != 1):
-                        raise ValueError(f"Stale reviewed positional layer: {rid}")
+                elif rid in position_review and position_review[rid][2] == label:
+                    old, new, reason = reviewed_position(rid, position_review.pop(rid), key, root["text"], layers)
                     if new is not None:
                         edits.append([label, new])
                     disposition("default", "implemented" if new is not None else "unresolved", oid, key,
@@ -219,6 +224,14 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 reason = "Confirmed variant or approved determiner mapping." if key in policy["han_overrides"] else (
                     "Use the registered Latin label for the same inherited graphic layer; no phonetic reassignment.")
                 disposition("han", "implemented", oid, key, label, new, reason)
+        if rid in position_review:
+            old, new, reason = reviewed_position(rid, position_review.pop(rid), key, root["text"], layers)
+            if old.rstrip(":˸") in policy["default_prefixes"] or not ({":", "˸"} & set(old)):
+                raise ValueError(f"Reviewed position does not identify a remaining colon layer: {rid}")
+            if new is not None:
+                edits.append([old, new])
+            disposition("position", "implemented" if new is not None else "unresolved", oid, key,
+                        old, new if new is not None else old, reason)
         if edits:
             if root["text"] != before:
                 raise ValueError(f"Overlapping decision batches at {key}")
