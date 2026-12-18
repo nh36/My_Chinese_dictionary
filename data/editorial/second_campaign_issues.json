@@ -39,7 +39,7 @@
       "id": "GT-005",
       "status": "implemented for scoped decisions",
       "problem": "Most roots preserve inherited TeX but do not distinguish phonetic identity, value and significant position as explicit fields.",
-      "decision": "Anchor ordered superscript changes to the exact inherited text and additions to the first reading of the same occurrence. Preserve compatibility replay.",
+      "decision": "Anchor ordered superscript changes to exact inherited text and additions to the first reading of the same occurrence. For a determiner-only display, distinguish a missing base from an already printed adjacent base before using an exact completion. Preserve compatibility replay.",
       "evidence": "Structured occurrence records, graphic_presentation pilot and substantive collision examples",
       "regression": "Ordered rendered surfaces are checked, but do not validate graphic analysis."
     },

@@ -327,6 +327,39 @@ class GraphicPresentationTests(unittest.TestCase):
                      r"myn\textsuperscript{˸aur}"):
             self.assertEqual(graphic_transliteration({"text": text}), text)
 
+    def test_partial_base_completion_does_not_duplicate_a_literal_base(self):
+        inherited = r"\textsuperscript{aur·}"
+        closing = {"kind": "legacy_presentation", "literal": "},\n"}
+        already_printed = {"kind": "legacy_presentation", "literal": "qa},\n"}
+        model = {
+            "layout": [
+                {"root": "r", "occurrence": "a"}, closing,
+                {"root": "s", "occurrence": "b"}, already_printed,
+            ],
+            "occurrences": {
+                "a": {"series": "01-34", "graph_tokens": ["耶"], "transliterations": {"r": {"text": inherited}}},
+                "b": {"series": "01-47", "graph_tokens": ["耶"], "transliterations": {"s": {"text": inherited}}},
+            },
+        }
+        registry = {"items": [{"graph_raw": "耳", "abbreviation": "aur"}]}
+        decision = ["01-34 耶", root_anchor(inherited), "qa", "Same attested question particle."]
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {}, "base_completions": {"r": decision}}
+        revised, report = apply_batch(model, registry, policy, {})
+        self.assertEqual(revised["layout"], model["layout"])
+        root = revised["occurrences"]["a"]["transliterations"]["r"]
+        self.assertEqual(root["text"], inherited)
+        self.assertEqual(graphic_transliteration(root), inherited + "qa")
+        self.assertEqual([row["status"] for row in report["determiner_only_roots"]], ["completed", "inherited_base"])
+        decision[2] = r"\input{book}"
+        with self.assertRaisesRegex(ValueError, "invalid graphic base completion"):
+            apply_batch(model, registry, policy, {})
+        decision[2] = "qa"
+        model["layout"][1] = already_printed
+        with self.assertRaisesRegex(ValueError, "Stale or overlapping graphic base completion"):
+            apply_batch(model, registry, policy, {})
+
     def test_exact_position_can_relocate_but_not_rename_a_determiner(self):
         inherited = r"\textsuperscript{mon˸}ṅym"
         model = {

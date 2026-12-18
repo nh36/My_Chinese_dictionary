@@ -6,6 +6,8 @@ import re
 
 SUPERSCRIPT = re.compile(r"\\textsuperscript\{([^{}]*)\}")
 GRAPHIC_LABEL = r"[·:ˣ]?[a-z]+[·:ˣ]?"
+GRAPHIC_BASE = r"(?:[^\W\d_]|\\textoverset\{[ab]\}\{[^\W\d_]+\})+[₀-₉]*"
+DETERMINER_ONLY = re.compile(rf"(?:\\textsuperscript\{{{GRAPHIC_LABEL}\}})+")
 PROVISIONAL_ROOT = r"xx\textoverset{x}{x}"
 PORT_PREFIX = re.compile(
     r"^(?:[{}\s]|\\textsuperscript\{[^{}]*\})*?"
@@ -18,6 +20,13 @@ def graphic_transliteration(root: dict) -> str:
     decision = root.get("graphic_presentation")
     if decision is None:
         return text
+    if "completion" in decision:
+        if (set(decision) != {"decision", "anchor", "completion"}
+                or decision["decision"] != "GT-004" or not DETERMINER_ONLY.fullmatch(text)
+                or decision["anchor"] != root_anchor(text)
+                or not re.fullmatch(GRAPHIC_BASE, decision["completion"])):
+            raise ValueError("Stale or invalid graphic base completion")
+        return text + decision["completion"]
     if "replacement" in decision:
         if (set(decision) != {"decision", "anchor", "replacement"}
                 or decision["decision"] != "GT-009" or text != PROVISIONAL_ROOT

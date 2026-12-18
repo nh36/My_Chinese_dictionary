@@ -8,7 +8,9 @@ from pathlib import Path
 import re
 
 from audit_graphic_transliterations import has_han, roots, surface_key
-from editorial_graphics import RECOVERED_LITERAL, SUPERSCRIPT, graphic_transliteration, root_anchor
+from editorial_graphics import (
+    DETERMINER_ONLY, GRAPHIC_BASE, RECOVERED_LITERAL, SUPERSCRIPT, graphic_transliteration, root_anchor,
+)
 from editorial_store import ROOT, load_inventory, write_store
 
 
@@ -210,15 +212,16 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
     explicit = set(policy["explicit_edits"])
     position_review = dict(policy.get("position_review", {}))
     provisional_roots = dict(policy.get("provisional_roots", {}))
+    base_completions = dict(policy.get("base_completions", {}))
     han_special = set(policy["han_hold"]) | set(policy["han_overrides"])
     defaults = Counter()
-    dispositions, entries, remaining_colons = [], [], []
+    dispositions, entries, remaining_colons, determiner_only_roots = [], [], [], []
 
     def disposition(kind, state, oid, key, old, new, evidence):
         dispositions.append({"kind": kind, "status": state, "occurrence": oid, "key": key,
                              "inherited": old, "display": new, "evidence": evidence})
 
-    for node in result["layout"]:
+    for index, node in enumerate(result["layout"]):
         if "root" not in node:
             continue
         oid, rid = node["occurrence"], node["root"]
@@ -315,6 +318,22 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 raise ValueError(f"Stale or overlapping provisional root: {rid}")
             root["graphic_presentation"] = {"decision": "GT-009", "anchor": anchor, "replacement": value}
             disposition("provisional_root", "implemented", oid, key, before, value, reason)
+        if DETERMINER_ONLY.fullmatch(before) or rid in base_completions:
+            following = result["layout"][index + 1] if index + 1 < len(result["layout"]) else {}
+            literal = following.get("literal", "") if following.get("kind") == "legacy_presentation" else ""
+            status = "inherited_base" if re.fullmatch(GRAPHIC_BASE + r"\},\n", literal) else "unresolved"
+            anchor = root_anchor(root["text"])
+            if rid in base_completions:
+                target, expected_anchor, value, reason = base_completions.pop(rid)
+                if (literal != "},\n" or key != target or anchor != expected_anchor
+                        or "graphic_presentation" in root or not DETERMINER_ONLY.fullmatch(before) or not reason):
+                    raise ValueError(f"Stale or overlapping graphic base completion: {rid}")
+                root["graphic_presentation"] = {"decision": "GT-004", "anchor": anchor, "completion": value}
+                status = "completed"
+                disposition("base_completion", "implemented", oid, key, before,
+                            graphic_transliteration(root), reason)
+            determiner_only_roots.append({"root": rid, "occurrence": oid, "key": key, "anchor": anchor,
+                                          "status": status})
         after = graphic_transliteration(root)
         reviewed_layers = {d["display"]: d for d in dispositions[disposition_start:]}
         for i, layer in enumerate(SUPERSCRIPT.findall(after)):
@@ -333,7 +352,8 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 else match[1]) + "}", before)
         entries.append({"occurrence": oid, "root": rid, "key": key, "before": before,
                         "after": after, "hypothetical": hypothetical})
-    unapplied = explicit | han_special | replacements.keys() | holds.keys() | position_review.keys() | provisional_roots.keys()
+    unapplied = (explicit | han_special | replacements.keys() | holds.keys() | position_review.keys()
+                 | provisional_roots.keys() | base_completions.keys())
     if unapplied or sum(defaults.values()) != policy["expected_default_candidates"]:
         raise ValueError(f"Batch inputs have drifted: {sorted(unapplied)}, {defaults}")
 
@@ -445,6 +465,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         "anchored_matches": matches,
         "added_roots": sum(d["kind"] == "addition" for d in dispositions),
         "missing_roots": missing,
+        "determiner_only_roots": determiner_only_roots,
         "graphic_only_heads": graphic_only_heads(result, first_reading, policy.get("graphic_only_review", {})),
     }
 
