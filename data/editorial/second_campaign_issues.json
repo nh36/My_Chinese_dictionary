@@ -32,7 +32,7 @@
       "status": "partially implemented",
       "original": "The review edition prints distinct 瞯 and 瞷 occurrences in 23-05.",
       "problem": "瞯 lacks a structured and visible graphic transliteration; 415 other first graph-token keys also screen as lacking a structured root.",
-      "decision": "Add 309 roots, including 㫊 and the distinct 呶 and 怓 treatments. Recover the printed 怖, 彫 and 可 values, correct ownership for 龢, and replace the provisional 俞, 婁, 朱, 主, 壴 and 臾 roots. Of 119 rootless structured occurrences, 75 have no specific disposition, 13 are scholarly holds, 28 are deliberate comparisons and repeated 句, 雨 and 臾 share printed heading values. Of 30 graphic-only headings, 26 share a previous introduction, two intentionally lack a separate display, one is a reference, and only 虖 remains open.",
+      "decision": "Add 313 roots, including 固-based 個 and 箇 and both 施 layers of 葹 and 椸. Recover the printed 怖, 彫 and 可 values, correct ownership for 龢, and replace the provisional 俞, 婁, 朱, 主, 壴 and 臾 roots. Of 115 rootless structured occurrences, 71 have no specific disposition, 13 are scholarly holds, 28 are deliberate comparisons and repeated 句, 雨 and 臾 share printed heading values. Of 30 graphic-only headings, 26 share a previous introduction, two intentionally lack a separate display, one is a reference, and only 虖 remains open.",
       "evidence": "23-05; missing_first_structured_roots in the Pass 1 audit; graphic_pass1_anchored_additions.json and graphic_pass1_recoveries.json"
     },
     {
@@ -49,7 +49,7 @@
       "problem": "Unrestricted punctuation normalization can erase meaningful distinctions even though the scoped port correction creates no new collision.",
       "decision": "Preserve direction for 忠/忡 and the significant 暈/暉 and 裹/裸 contrasts. Implement the authorized 鵝/鵞 convergence. Gate new convergences in the implemented punctuation tranche against an explicit register.",
       "evidence": "graphic_pass1_convergences.json and graphic_pass1_anchored_convergences.json; wider counterfactual screen remains a research queue",
-      "regression": "The cumulative application gates 27 punctuation convergence groups and 27 equal-display groups involving anchored restorations. The five 18-01 qay displays and the two 饕 positions share only their notation. Changed anchored membership, even a second occurrence of the same graph, requires review; no group merges lexical records."
+      "regression": "The cumulative application gates 27 punctuation convergence groups and 29 equal-display groups involving anchored restorations. The two 個 records and the four-member 箇 display group retain their distinct placements; the two 饕 positions share only their notation. Changed anchored membership, even a second occurrence of the same graph, requires review; no group merges lexical records."
     },
     {
       "id": "GT-008",
