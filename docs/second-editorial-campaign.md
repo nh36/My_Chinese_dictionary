@@ -48,7 +48,9 @@ Nineteen lower 手 occurrences now use `·man`, including both separately printe
 
 The 77-token inherited lower 心 cohort is fully screened: 70 ordinary layers now use `·cor`, 悶 uses enclosed `ˣcor`, and six remain individually held. 慼, 感 and 懕 have received-standard differences in placement. An unrestricted change would also newly join 態 with 恥, 悤 with 匆 and 聰, and 憃 with two graphs in the 童/重 family. Held membership is not approval of these convergences. Both 惌 occurrences were edited at their own anchors; the old-spelling pairs 𢟮/懣 and 𢟪/㤅 retain their already shared displays without merging readings.
 
-There are now 790 punctuation corrections beyond the original 40 門 changes. The 707 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes preserve the 26 applied convergence groups and the 50-group blanket-change counterfactual.
+In the 29-token lower 土 cohort, 28 now use `·terr`; 壓 remains held because the received standards disagree on whether 土 is below or under the open surround of 厭. Both printed 堅 occurrences keep their own anchors, and the two 墮 occurrences retain their numbered and unnumbered bases.
+
+There are now 818 punctuation corrections beyond the original 40 門 changes. The 679 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes preserve the 26 applied convergence groups and the 50-group blanket-change counterfactual.
 
 The [reading-anchored match register](../data/editorial/graphic_pass1_anchored_convergences.json) covers the 24 additional equal-display groups involving restored values. Add `--anchored-convergences data/editorial/graphic_pass1_anchored_convergences.json` to the cumulative Pass 1 application command to reject unreviewed equal displays, changed membership (including an extra occurrence of the same graph), and stale decisions. The broad bare `lay` group is recorded as an inherited unresolved label, not as a merger. The register checks the display and membership, not the underlying scholarly analysis.
 
