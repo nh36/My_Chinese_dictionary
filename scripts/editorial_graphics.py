@@ -6,6 +6,7 @@ import re
 
 SUPERSCRIPT = re.compile(r"\\textsuperscript\{([^{}]*)\}")
 GRAPHIC_LABEL = r"[·:ˣ]?[a-z]+[·:ˣ]?"
+PROVISIONAL_ROOT = r"xx\textoverset{x}{x}"
 PORT_PREFIX = re.compile(
     r"^(?:[{}\s]|\\textsuperscript\{[^{}]*\})*?"
     r"\\textsuperscript\{(port[:˸·])\}"
@@ -17,6 +18,13 @@ def graphic_transliteration(root: dict) -> str:
     decision = root.get("graphic_presentation")
     if decision is None:
         return text
+    if "replacement" in decision:
+        if (set(decision) != {"decision", "anchor", "replacement"}
+                or decision["decision"] != "GT-009" or text != PROVISIONAL_ROOT
+                or decision["anchor"] != root_anchor(text)
+                or not re.fullmatch(r"[^\W\d_]+[₀-₉]*", decision["replacement"])):
+            raise ValueError("Stale or invalid provisional-root decision")
+        return decision["replacement"]
     if "edits" in decision:
         if (set(decision) != {"decision", "anchor", "edits"}
                 or not decision["decision"] or decision["anchor"] != root_anchor(text)

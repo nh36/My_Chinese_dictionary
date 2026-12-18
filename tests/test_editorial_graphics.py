@@ -239,6 +239,25 @@ class GraphicPresentationTests(unittest.TestCase):
                      r"myn\textsuperscript{˸aur}"):
             self.assertEqual(graphic_transliteration({"text": text}), text)
 
+    def test_exact_provisional_root_replacement_cannot_overwrite_an_established_root(self):
+        inherited = r"xx\textoverset{x}{x}"
+        model = {"layout": [{"root": "r", "occurrence": "o"}], "occurrences": {
+            "o": {"series": "10-23", "graph_tokens": ["俞"], "transliterations": {"r": {"text": inherited}}},
+        }}
+        policy = {"graphic_inventory_additions": [], "explicit_edits": {}, "han_hold": {},
+                  "han_overrides": {}, "default_prefixes": {}, "expected_default_candidates": 0,
+                  "additions": {}, "missing_evidence": {}, "convergences": {},
+                  "provisional_roots": {"r": ["10-23 俞", root_anchor(inherited), "lo₂", "Level assent."]}}
+        revised, report = apply_batch(model, {"items": []}, policy, {})
+        root = revised["occurrences"]["o"]["transliterations"]["r"]
+        self.assertEqual(root["text"], inherited)
+        self.assertEqual(graphic_transliteration(root), "lo₂")
+        self.assertEqual(report["counts"]["provisional_root"], {"implemented": 1})
+        model["occurrences"]["o"]["transliterations"]["r"]["text"] = "lo"
+        policy["provisional_roots"]["r"][1] = root_anchor("lo")
+        with self.assertRaisesRegex(ValueError, "provisional-root decision"):
+            apply_batch(model, {"items": []}, policy, {})
+
     def test_stale_suffix_or_duplicate_annotation_is_rejected(self):
         decision = {"decision": "GT-001", "inherited": "port:", "separator": "·"}
         for text in (r"\textsuperscript{port˸}quay", r"quay\textsuperscript{port:}",

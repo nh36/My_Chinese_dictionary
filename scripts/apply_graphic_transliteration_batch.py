@@ -193,6 +193,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
     occurrences = result["occurrences"]
     explicit = set(policy["explicit_edits"])
     position_review = dict(policy.get("position_review", {}))
+    provisional_roots = dict(policy.get("provisional_roots", {}))
     han_special = set(policy["han_hold"]) | set(policy["han_overrides"])
     defaults = Counter()
     dispositions, entries = [], []
@@ -285,6 +286,12 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
             if any(new.strip("·:ˣ") not in inventory for _, new in edits):
                 raise ValueError(f"Unregistered replacement at {key}")
             root["graphic_presentation"] = {"decision": "GT-008", "anchor": root_anchor(root["text"]), "edits": edits}
+        if rid in provisional_roots:
+            target, anchor, value, reason = provisional_roots.pop(rid)
+            if target != key or "graphic_presentation" in root:
+                raise ValueError(f"Stale or overlapping provisional root: {rid}")
+            root["graphic_presentation"] = {"decision": "GT-009", "anchor": anchor, "replacement": value}
+            disposition("provisional_root", "implemented", oid, key, before, value, reason)
         after = graphic_transliteration(root)
         hypothetical = SUPERSCRIPT.sub(
             lambda match: r"\textsuperscript{" + (
@@ -293,7 +300,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 else match[1]) + "}", before)
         entries.append({"occurrence": oid, "root": rid, "key": key, "before": before,
                         "after": after, "hypothetical": hypothetical})
-    unapplied = explicit | han_special | replacements.keys() | holds.keys() | position_review.keys()
+    unapplied = explicit | han_special | replacements.keys() | holds.keys() | position_review.keys() | provisional_roots.keys()
     if unapplied or sum(defaults.values()) != policy["expected_default_candidates"]:
         raise ValueError(f"Batch inputs have drifted: {sorted(unapplied)}, {defaults}")
 

@@ -32,7 +32,7 @@
       "status": "partially implemented",
       "original": "The review edition prints distinct 瞯 and 瞷 occurrences in 23-05.",
       "problem": "瞯 lacks a structured and visible graphic transliteration; 415 other first graph-token keys also screen as lacking a structured root.",
-      "decision": "Add 207 roots, including the approved 瞯/瞷 analysis, three rare-graph analyses, 29 occurrences in 01-23–01-26, 31 restorations elsewhere in chapter 01, nine in 36-08, ten in 12-04, ten in 17-04 and nine in 16-04. Recover the printed 怖 and 彫 values and assign the inherited tibia·qoy to 龢. Of 222 rootless structured occurrences, 193 require investigation; 27 are deliberate comparisons, including the entire 01-67 K. 771 block, and repeated 句 and 雨 share their already printed heading values. Separately screen 30 graphic-only headings. The 01-45 and 01-18 partial reviews distinguish the remaining questions in 輿, 虡 and 處.",
+      "decision": "Add 226 roots, including the approved 瞯/瞷 analysis, three rare-graph analyses, 29 occurrences in 01-23–01-26, 31 restorations elsewhere in chapter 01, nine in 36-08, ten in 12-04, ten in 17-04, nine in 16-04 and nineteen in 10-23. Recover the printed 怖 and 彫 values and assign the inherited tibia·qoy to 龢. Of 203 rootless structured occurrences, 174 require investigation; 27 are deliberate comparisons, including the entire 01-67 K. 771 block, and repeated 句 and 雨 share their already printed heading values. Separately screen 30 graphic-only headings. The 01-45 and 01-18 partial reviews distinguish the remaining questions in 輿, 虡 and 處.",
       "evidence": "23-05; missing_first_structured_roots in the Pass 1 audit; graphic_pass1_anchored_additions.json and graphic_pass1_recoveries.json"
     },
     {
@@ -60,9 +60,9 @@
     },
     {
       "id": "GT-009",
-      "status": "reviewed evidence; further decision needed",
+      "status": "partially implemented",
       "problem": "An inherited xx placeholder is not an abstract graphic root. Assigning its descendants one at a time risks freezing a mistaken base or obscuring the series' internal sound relations.",
-      "decision": "Treat the chapter 10 provisional heads as families. 朱 and 主 require an explicit account of the dental and retroflex branches, and 壴 of the retroflex head, voiced-affricate 尌 and 樹, and 廚 branch. For 俞 a lateral base lo is independently supported, but determine the numbering alongside 10-25 窳 and the treatment of the separate 侯 and surname comparisons before applying it across the descendants.",
+      "decision": "Use exact inherited-text anchoring to replace the 俞 placeholder with lo₂, apart from 10-25 窳 lo. The nineteen members retain the separate 侯, surname and voiceless lateral evidence without making it part of the graphic base. 朱 and 主 still require an explicit account of the dental and retroflex branches, and 壴 of the retroflex head, voiced-affricate 尌 and 樹, and 廚 branch.",
       "evidence": "Schuessler 2009, pp. 149–151 (K. 125, 127–129); Baxter–Sagart GSR 0125a, 0127a, 0127j, 0127m, 0128a, 0128g, 0129a, 0129c and 0129g; original and integrated chapter 10",
       "regression": "Do not propagate the inherited placeholder as a restored root or treat all readings of one graphic introduction as one historical word."
     }
