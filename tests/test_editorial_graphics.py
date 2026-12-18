@@ -8,7 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from audit_graphic_transliterations import apply_port
 from apply_graphic_transliteration_batch import (
     add_root, anchored_addition, apply_batch, classify_anchored_matches, classify_convergences, new_collisions, recover_root_owner,
-    verify_printed_labels,
+    unique_position_keys, verify_printed_labels,
 )
 from editorial_graphics import check_added_root, graphic_transliteration, root_anchor
 from migrate_editorial_inventory import replay
@@ -400,16 +400,28 @@ class GraphicPresentationTests(unittest.TestCase):
                   "position_review": {
                       "keep": ["37-02 岌", anchor, "mon˸", "mon:", "Distinguish lateral graph."],
                       "hold": ["37-02 岌", anchor, "mon˸", None, "Component uncertain."],
-                      "fix": ["37-02 岌", anchor, "mon˸", "mon·", "Ordinary position."],
+                      "fix": [
+                          ["37-02 岌", anchor, "mon˸", "mon·", "Ordinary prefix."],
+                          ["37-02 岌", anchor, "˸or", "·or", "Ordinary suffix."],
+                      ],
                   }}
-        _, report = apply_batch(model, registry, policy, {})
-        self.assertEqual(report["remaining_colon_counts"], {"retained": 1, "held": 1, "unreviewed": 3})
+        revised, report = apply_batch(model, registry, policy, {})
+        fixed = revised["occurrences"]["o"]["transliterations"]["fix"]
+        self.assertEqual(fixed["text"], inherited)
+        self.assertEqual(graphic_transliteration(fixed), r"\textsuperscript{mon·}ryp\textsuperscript{·or}")
+        self.assertEqual(report["remaining_colon_counts"], {"retained": 1, "held": 1, "unreviewed": 2})
+        self.assertEqual(report["positional_changes"], {"notation_only": 3, "with_label_change": 0})
         self.assertEqual(
             [(row["root"], row["index"], row["layer"], row["status"]) for row in report["remaining_colon_layers"]],
             [("keep", 0, "mon:", "retained"), ("keep", 1, "˸or", "unreviewed"),
-             ("hold", 0, "mon˸", "held"), ("hold", 1, "˸or", "unreviewed"),
-             ("fix", 1, "˸or", "unreviewed")],
+             ("hold", 0, "mon˸", "held"), ("hold", 1, "˸or", "unreviewed")],
         )
+        decisions = policy["position_review"]["fix"]
+        decisions.append(decisions[0])
+        with self.assertRaisesRegex(ValueError, "duplicate graphic position layers"):
+            apply_batch(model, registry, policy, {})
+        with self.assertRaisesRegex(ValueError, "Duplicate graphic position root"):
+            json.loads('{"fix": [], "fix": []}', object_pairs_hook=unique_position_keys)
 
     def test_exact_provisional_root_replacement_cannot_overwrite_an_established_root(self):
         inherited = r"xx\textoverset{x}{x}"

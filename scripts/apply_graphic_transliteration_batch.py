@@ -158,6 +158,15 @@ def reviewed_position(rid: str, decision: list, key: str, text: str, layers: lis
     return old, new, reason, placement
 
 
+def unique_position_keys(pairs: list) -> dict:
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"Duplicate graphic position root: {key}")
+        result[key] = value
+    return result
+
+
 def anchored_matches(model: dict, selected: dict) -> list:
     if not selected:
         return []
@@ -210,7 +219,13 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                                    for label in inventory_additions]
     occurrences = result["occurrences"]
     explicit = set(policy["explicit_edits"])
-    position_review = dict(policy.get("position_review", {}))
+    position_review = {}
+    for rid, decision in policy.get("position_review", {}).items():
+        decisions = [decision] if decision and isinstance(decision[0], str) else decision
+        by_layer = {item[2]: item for item in decisions}
+        if not by_layer or len(by_layer) != len(decisions):
+            raise ValueError(f"Empty or duplicate graphic position layers: {rid}")
+        position_review[rid] = by_layer
     provisional_roots = dict(policy.get("provisional_roots", {}))
     base_completions = dict(policy.get("base_completions", {}))
     han_special = set(policy["han_hold"]) | set(policy["han_overrides"])
@@ -233,6 +248,7 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
         disposition_start = len(dispositions)
         edits = []
         layers = SUPERSCRIPT.findall(before)
+        position_layers = position_review.pop(rid, {})
         scoped = policy["explicit_edits"].get(key)
         if scoped and (not scoped[0] or scoped[0] in layers):
             if key not in explicit:
@@ -256,8 +272,8 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                     edits.append([label, part + "·"])
                     disposition("default", "implemented", oid, key, label, part + "·",
                                 "Inherited determiner and visible local decomposition agree; ordinary position.")
-                elif rid in position_review and position_review[rid][2] == label:
-                    old, new, reason, _ = reviewed_position(rid, position_review.pop(rid), key, root["text"], layers)
+                elif label in position_layers:
+                    old, new, reason, _ = reviewed_position(rid, position_layers.pop(label), key, root["text"], layers)
                     if new is not None:
                         edits.append([label, new])
                     disposition("default", "implemented" if new is not None else "unresolved", oid, key,
@@ -297,9 +313,9 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 reason = "Confirmed variant or approved determiner mapping." if key in policy["han_overrides"] else (
                     "Use the registered Latin label for the same inherited graphic layer; no phonetic reassignment.")
                 disposition("han", "implemented", oid, key, label, new, reason)
-        if rid in position_review:
+        for decision in position_layers.values():
             old, new, reason, placement = reviewed_position(
-                rid, position_review.pop(rid), key, root["text"], layers, allow_relocation=True)
+                rid, decision, key, root["text"], layers, allow_relocation=True)
             if old.rstrip(":˸") in policy["default_prefixes"] or not ({":", "˸"} & set(old)):
                 raise ValueError(f"Reviewed position does not identify a remaining colon layer: {rid}")
             if new is not None:
@@ -452,9 +468,17 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
     matches = anchored_matches(result, policy.get("anchored_additions", {}))
     if "anchored_convergences" in policy:
         classify_anchored_matches(matches, policy["anchored_convergences"])
+    positional_changes = {"notation_only": 0, "with_label_change": 0}
+    for row in dispositions:
+        old, new = row["inherited"], row["display"]
+        if (row["kind"] in {"default", "position", "scoped"} and row["status"] == "implemented"
+                and old != new and re.search(r"[:˸]", old)):
+            same_label = re.sub(r"[·:˸ˣ]", "", old) == re.sub(r"[·:˸ˣ]", "", new)
+            positional_changes["notation_only" if same_label else "with_label_change"] += 1
     return result, {
         "default_candidates": dict(defaults),
         "dispositions": dispositions,
+        "positional_changes": positional_changes,
         "counts": {kind: dict(Counter(d["status"] for d in dispositions if d["kind"] == kind))
                    for kind in sorted({d["kind"] for d in dispositions})},
         "hypothetical_punctuation_edits": sum(a["before"] != a["hypothetical"] for a in entries),
@@ -504,7 +528,7 @@ def main() -> None:
     if args.han_review:
         policy["han_review"] = json.loads(args.han_review.read_bytes())
     if args.position_review:
-        policy["position_review"] = json.loads(args.position_review.read_bytes())
+        policy["position_review"] = json.loads(args.position_review.read_bytes(), object_pairs_hook=unique_position_keys)
     model, report = apply_batch(load_inventory(args.inventory), load("data/semantic_components/canonical_semantics.json"),
                                 policy, ids)
     if args.semantic_tex:
