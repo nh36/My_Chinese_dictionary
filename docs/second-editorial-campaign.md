@@ -18,7 +18,18 @@ Scholarly English is a concern throughout, but not a wholesale revision in Pass 
 
 The [implementation report](../reports/graphic_transliteration_checkpoint_2.md), [batch decisions](../data/editorial/graphic_pass1_batch2.json), and [convergence register](../data/editorial/graphic_pass1_convergences.json) record the current corrections and open cases. They supersede the corresponding proposals below, not the frozen baselines. Only Pass 1 remains authorized; this checkpoint is not a request to adopt the structured edition.
 
-The [current 407-page approval review PDF](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-lower-heart-checkpoint/book.pdf), [seven paired before-and-after pages](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-lower-heart-checkpoint/before-after.pdf), and [aggregate build metadata](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-lower-heart-checkpoint/build-metadata.json) are public and **pending authorial approval**, as marked on the title page. This snapshot is pinned to `57bc6f8bb` and includes the new 𠔼 and 了 displays, the distinctions in 望, 㠱, 翌 and 寧, and the lower heart in 憃. It predates 嫩, 巫, 誣 and 素. The samples and title were inspected visually; all 1,300 destinations and three anonymous downloads were checked. The [preceding approval proof and nine pairs](https://github.com/nh36/My_Chinese_dictionary/releases/tag/pass-1-graphic-review-restored-composition) remain available. The canonical edition is unchanged.
+The [current 409-page approval review PDF](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-han-dispositions/book.pdf), [twelve paired before-and-after pages](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-han-dispositions/before-after.pdf), and [aggregate build metadata](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-han-dispositions/build-metadata.json) are public and **pending authorial approval**, as marked on the title page. The proof is pinned to `8a9bba297`; the title and paired pages were inspected visually, and all 1,300 destinations and three anonymous downloads were verified. The [preceding 407-page proof and seven pairs](https://github.com/nh36/My_Chinese_dictionary/releases/tag/pass-1-graphic-review-lower-heart-checkpoint) remain available. The canonical edition is unchanged.
+
+| Measure | Current proof | Since the preceding proof |
+|---|---:|---:|
+| Structured punctuation normalizations, beyond the original 40 門 changes | 1,450, plus 24 with label changes | No change |
+| Unsupported structured and split layers removed | 10 | +4 |
+| Original Han layers with Latin replacements, removed, or quoted historically | 90 / 3 / 3 | +0 / +2 / +1; zero still active |
+| New graphic values | 391 | +7 |
+| Rootless reading-bearing comparisons or shared introductions | 32 | No change |
+| Scholarly holds without any structured value | 4 | −7 |
+
+These are occurrence counts; the Han layer accounting overlaps the removal and historical-comparison categories. The 1,010-test suite and byte-identical frozen replay passed. Four rootless holds, the historical-only 㓄 analysis, and the positional hold on the commandery graph 嶲 are scholarly questions, not unreviewed candidates.
 
 The [preceding scoped-layers proof](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-scoped-layers/book.pdf) and [its pairs](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-1-graphic-review-scoped-layers/before-after.pdf) show the restricted `plant` entry and 番, the facing figures in 卿, the cover in 冪, the vertical colon in 態, and the complete cliff frames on two unrelated phonetic bases.
 
