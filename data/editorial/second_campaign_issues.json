@@ -32,7 +32,7 @@
       "status": "partially implemented",
       "original": "The review edition prints distinct 瞯 and 瞷 occurrences in 23-05.",
       "problem": "瞯 lacks a structured and visible graphic transliteration; 415 other first graph-token keys also screen as lacking a structured root.",
-      "decision": "Add 144 roots, including the approved 瞯/瞷 analysis, three rare-graph analyses, 29 occurrences in 01-23–01-26, and six compounds in 01-16, 01-57, 01-62 and 01-69. Recover the printed 怖 and 彫 values and assign the inherited tibia·qoy to 龢. Of 285 rootless structured occurrences, 270 require investigation; thirteen are deliberate comparisons and repeated 句 and 雨 share their already printed heading values.",
+      "decision": "Add 150 roots, including the approved 瞯/瞷 analysis, three rare-graph analyses, 29 occurrences in 01-23–01-26, and twelve restorations elsewhere in chapter 01. Recover the printed 怖 and 彫 values and assign the inherited tibia·qoy to 龢. Of 279 rootless structured occurrences, 264 require investigation; thirteen are deliberate comparisons and repeated 句 and 雨 share their already printed heading values.",
       "evidence": "23-05; missing_first_structured_roots in the Pass 1 audit; graphic_pass1_anchored_additions.json and graphic_pass1_recoveries.json"
     },
     {
@@ -49,7 +49,7 @@
       "problem": "Unrestricted punctuation normalization can erase meaningful distinctions even though the scoped port correction creates no new collision.",
       "decision": "Preserve direction for 忠/忡 and the significant 暈/暉 and 裹/裸 contrasts. Implement the authorized 鵝/鵞 convergence. Gate new convergences in the implemented punctuation tranche against an explicit register.",
       "evidence": "graphic_pass1_convergences.json and graphic_pass1_anchored_convergences.json; wider counterfactual screen remains a research queue",
-      "regression": "The cumulative application gates 26 punctuation convergence groups and 23 equal-display groups involving anchored restorations. Changed membership, even a second occurrence of the same graph, requires review; no group merges lexical records."
+      "regression": "The cumulative application gates 26 punctuation convergence groups and 24 equal-display groups involving anchored restorations. Changed membership, even a second occurrence of the same graph, requires review; no group merges lexical records."
     },
     {
       "id": "GT-008",
