@@ -92,7 +92,9 @@ All six lower-mountain layers now use `·mon`. The two 嶞 occurrences retain se
 
 All sixteen remaining lower instances of 耳, 黽, 瓦 and 革 have been reviewed. Fifteen now take the ordinary dot; 聞 takes `ˣaur` because the received ear is inside 門, not below it. 鞌 and 鞍 retain their different graphic positions; 瓮 remains distinct from the 雍-based 甕.
 
-There are now 900 punctuation corrections beyond the original 40 門 changes. The 597 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes preserve the 26 applied convergence groups and the 50-group blanket-change counterfactual.
+All fifteen remaining lower 食 and 米 layers have been reviewed. Thirteen now take dots. 糜 and 饜 keep their inherited separators pending the treatment of the open surrounds 麻 and 厭. The two separately placed 饕 entries now share the same graphic display: both already share the word's cut and coveting sense, and neither placement nor gloss has been merged.
+
+There are now 913 punctuation corrections beyond the original 40 門 changes. The 584 remaining colon-bearing superscript tokens include significant and explicitly held uses and are not an error count. The reviewed changes account for 27 applied convergence groups and retain the 50-group blanket-change counterfactual.
 
 The [reading-anchored match register](../data/editorial/graphic_pass1_anchored_convergences.json) covers the 26 additional equal-display groups involving restored values. Add `--anchored-convergences data/editorial/graphic_pass1_anchored_convergences.json` to the cumulative Pass 1 application command to reject unreviewed equal displays, changed membership (including an extra occurrence of the same graph), and stale decisions. The broad bare `lay` group is recorded as an inherited unresolved label, not as a merger. The register checks the display and membership, not the underlying scholarly analysis.
 
