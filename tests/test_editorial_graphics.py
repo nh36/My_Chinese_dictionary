@@ -539,6 +539,15 @@ class GraphicPresentationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "differs from the inventory"):
             verify_semantic_surfaces(revised, registry, rendered.replace(quoted, rf"\dicttranslit{{{inherited}}}"))
 
+        ordinary = inherited.replace("herb:", "herb·")
+        occurrences["buy"]["transliterations"]["old"]["text"] = ordinary
+        policy["expected_default_candidates"] = 1
+        policy["position_review"]["old"][1:3] = [root_anchor(ordinary), "herb·"]
+        revised, report = apply_batch(model, registry, policy, {"蘿": ["⿱艸羅"]})
+        self.assertIn(rf"\dicttranslitcomparison{{{ordinary}}}", render_semantic(revised, registry))
+        self.assertEqual(report["counts"]["comparison"], {"historical_only": 1})
+        self.assertEqual(replay(revised), replay(model))
+
     def test_exact_removal_rejects_erasing_the_entire_graphic_value(self):
         inherited = r"r\textoverset{b}{y}m₂\textsuperscript{˸spirit}"
         root = {"text": inherited, "graphic_presentation": {

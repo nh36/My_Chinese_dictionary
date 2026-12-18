@@ -354,6 +354,10 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 edits.append(["", new])
                 disposition("outer_layer", "implemented", oid, key, old, new, reason)
                 continue
+            if placement == ["comparison"]:
+                comparison_only = True
+                disposition("comparison", "historical_only", oid, key, old, old, reason)
+                continue
             ordinary_label_change = (
                 isinstance(new, str) and old != new and not placement
                 and re.fullmatch(r"(?:[a-z]+·|·[a-z]+)", old)
@@ -367,10 +371,6 @@ def apply_batch(source: dict, registry: dict, policy: dict, ids: dict) -> tuple[
                 target = inventory.get(new.strip("·"), {})
                 if target.get("scope") == "only_in" and not set(graphs) & set(target["only_in"]):
                     raise ValueError(f"Out-of-scope semantic label {new.strip('·')}: {key}")
-            if placement == ["comparison"]:
-                comparison_only = True
-                disposition("comparison", "historical_only", oid, key, old, old, reason)
-                continue
             if new is not None and new != old:
                 edits.append([old, new, *placement])
             disposition("label" if ordinary_label_change else "position",
