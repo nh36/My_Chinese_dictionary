@@ -173,5 +173,12 @@ class ReviewEditorialGlossesTest(unittest.TestCase):
                          "variant_or_comparison")
         lead = {"verification": "unverified", "graph_relation": "exact"}
         self.assertEqual(source_label_reason([lead], reviewed, None, None, None), "source_lead")
-        self.assertEqual(source_label_reason([lead], reviewed, None, None, {"question": "Which reading?"}),
+        self.assertEqual(source_label_reason([lead], reviewed, None, None, {"type": "reading"}),
                          "reading_uncertain")
+        self.assertEqual(source_label_reason([lead], reviewed, None, None, {"type": "definition"}),
+                         "source_lead")
+
+    def test_prose_screen_checks_unexplained_graphic_formula_in_footnotes(self):
+        self.assertEqual([f["expression"] for f in prose_flags("SWJZ: 从鬲。⺸聲。")],
+                         ["从鬲。⺸聲。"])
+        self.assertEqual(prose_flags("``从皿从缶，古聲'' ``with 皿 and 缶, and 古 as phonetic''."), [])

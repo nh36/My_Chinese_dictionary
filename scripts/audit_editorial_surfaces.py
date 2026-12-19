@@ -33,6 +33,7 @@ REFERRAL = re.compile(r"^\s*(?:cross[- ]refer(?:ence)?|refer(?:s|red|ence)?)\s+t
 PROSE_EXPRESSION = re.compile(
     rf"\b(?:phrase|expression|quotation|wording|reads|quotes|cites|written|glosses|defines|explains|"
     rf"line|compound)\s+({HAN}{{2,}})", re.I)
+GRAPHIC_ANALYSIS = re.compile(r"(从[\u2e80-\u2fdf\u3400-\u9fff\U00020000-\U000323af，、。]+?聲。?)")
 PROSE_FLAGS = {
     "fanqie_wording": re.compile(r"\b(?:cut|cuts)\b(?!\s+(?:wood|grass|off|down|into|a piece)\b)", re.I),
     "qualification": re.compile(r"\bexact\b(?!\s+graphic match\b)", re.I),
@@ -87,8 +88,9 @@ def prose_flags(text):
     flags = [{"reason": reason, "offset": m.start(), "match": m[0]}
              for reason, expression in PROSE_FLAGS.items() for m in expression.finditer(text)]
     flags.extend({"reason": "expression", "offset": m.start(1), "expression": m[1]}
-                 for m in PROSE_EXPRESSION.finditer(text)
-                 if not re.match(r"\s*(?:[‘“`]|[,(]\s*[‘“`])", text[m.end():]))
+                 for pattern in (PROSE_EXPRESSION, GRAPHIC_ANALYSIS)
+                 for m in pattern.finditer(text)
+                 if not re.match(r"\s*(?:''\s*)?(?:[‘“`]|[,(]\s*[‘“`])", text[m.end():]))
     return flags
 
 
@@ -111,7 +113,7 @@ def source_label_reason(witnesses, reviewed_sources, label, work, hold):
     relations = [w["graph_relation"] for w in witnesses] + [s["relation"] for s in reviewed_sources]
     if relations and all(r in {"variant", "comparison"} for r in relations):
         return "variant_or_comparison"
-    if hold:
+    if hold and hold.get("type") == "reading":
         return "reading_uncertain"
     return "source_lead" if relations else "no_witness_checked"
 
@@ -309,7 +311,11 @@ def attach_source_leads(queue, index):
                   else "matching_editorial_graph" if matches else "graph_only" if leads else "no_head")
         row["guangyun_lead_status"] = status
         tally[status] += 1
+        if leads and row["label_reason"] == "no_witness_checked":
+            row["label_reason"] = "source_lead"
     queue["guangyun_lead_counts"] = tally
+    queue["label_reasons"] = Counter(row["label_reason"] for row in queue["items"]
+                                     if row["kind"] == "lexical_reading")
 
 
 def main():
