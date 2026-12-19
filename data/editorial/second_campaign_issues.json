@@ -1,22 +1,23 @@
 {
   "schema_version": 1,
   "active_pass": 3,
-  "checkpoint": 8,
+  "checkpoint": 9,
   "pass_3_progress": {
-    "status": "in_progress",
+    "status": "awaiting_authorial_review",
     "reviewed_pass_2_baseline": "fa741dfdb936e9470414394867c92fd60147dcec",
     "first_checkpoint_series": ["35-20", "01-01", "01-08"],
-    "readings_reviewed": 2138,
-    "missing_glosses_filled": 2059,
-    "missing_glosses_remaining": 212,
+    "gloss_decisions": 2152,
+    "missing_glosses_filled": 2073,
+    "missing_glosses_remaining": 198,
     "incomplete_glosses_remaining": 8,
-    "explicit_reading_holds": 106,
+    "explicit_reading_holds": 206,
+    "untriaged_reading_occurrences": 0,
     "expression_candidates_remaining": 1,
     "expression_screen_dispositions": {"fanqie_not_lexical": 6, "already_explained": 2, "unresolved": 1},
-    "source_labels_earned": {"GY": 1288, "JY": 294},
-    "source_labels_visible": {"GY": 1347, "JY": 294},
+    "source_labels_earned": {"GY": 1288, "JY": 300},
+    "source_labels_visible": {"GY": 1347, "JY": 300},
     "first_proof": "pass-3-gloss-checkpoint-1",
-    "latest_proof": "pass-3-gloss-checkpoint-6"
+    "latest_proof": "pass-3-gloss-checkpoint-7"
   },
   "pass_2_standardization": {
     "status": "authorially_reviewed",
@@ -137,7 +138,7 @@
     }
   ],
   "deferred": [
-    {"id": "DEF-003", "pass": 3, "status": "in_progress", "issue": "Review the visible reading gloss queue and Chinese expressions quoted without definitions. Keep display-only equivalences separate from Pass 4 lexical identity."},
+    {"id": "DEF-003", "pass": 3, "status": "awaiting_authorial_review", "issue": "The visible gloss queue has no untriaged occurrences. Remaining glosses and cited expressions have occurrence-specific holds pending authorial review. Keep display-only equivalences separate from Pass 4 lexical identity."},
     {"id": "DEF-004", "pass": 4, "status": "deferred", "issue": "Whether paired or variant graphic forms share a lexical item is not decided by a transliteration collision."},
     {"id": "DEF-005", "pass": 5, "status": "deferred", "issue": "Scope and recovery of substantive original footnotes."},
     {"id": "DEF-006", "pass": 6, "status": "deferred", "issue": "Column crowding, commentary size, line spacing and the effect of local note depth on column balance, after the systematic footnote pass. The MC 影 glyph spacing is a separate Pass 3 correction."},
