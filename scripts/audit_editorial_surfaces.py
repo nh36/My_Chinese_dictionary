@@ -29,6 +29,7 @@ GENERIC = re.compile(r"\b(?:an?|some|a kind of)\s+(?:insect|bird|fish|plant|herb
 UNKNOWN = re.compile(r"\b(?:unknown|unexplained|undefined|(?:of )?uncertain meaning|sense uncertain|"
                      r"without (?:a |separate )*(?:gloss|definition)|"
                      r"no (?:\w+ ){0,2}(?:meaning|gloss|definition)(?!\w)|not (?:explained|defined|glossed))\b", re.I)
+REFERRAL = re.compile(r"^\s*(?:cross[- ]refer(?:ence)?|refer(?:s|red|ence)?)\s+to\b", re.I)
 PROSE_EXPRESSION = re.compile(
     rf"\b(?:phrase|expression|quotation|wording|reads|quotes|cites|written|glosses|defines|explains|"
     rf"line|compound)\s+({HAN}{{2,}})", re.I)
@@ -56,6 +57,8 @@ def gloss_flags(text):
         wording = clause[0]
         if UNKNOWN.search(wording):
             flags.append({"reason": "meaning_not_supplied", "clause": wording})
+        if REFERRAL.search(wording):
+            flags.append({"reason": "referral", "clause": wording})
         for match in CITATION.finditer(wording):
             before = wording[:match.start()].strip(" ,.:–—")
             after = wording[match.end():].strip(" ,.:–—!?")

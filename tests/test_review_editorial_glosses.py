@@ -147,6 +147,7 @@ class ReviewEditorialGlossesTest(unittest.TestCase):
                              ("low; in the word 青瑣", "bare_citation"),
                              ("a plant, glossed 菩", "unexplained_definition"),
                              ("in the name 突厥", "bare_citation"),
+                             ("cross-reference to the level reading", "referral"),
                              ("meaning unknown", "meaning_not_supplied")):
             with self.subTest(text=text):
                 self.assertIn(reason, {flag["reason"] for flag in gloss_flags(text)})
