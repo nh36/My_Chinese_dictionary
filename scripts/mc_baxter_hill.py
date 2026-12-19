@@ -8,22 +8,21 @@ import unicodedata
 from dataclasses import dataclass, asdict
 
 INITIALS = {'tsrh':'tṣh','tsyh':'ch','dzr':'dẓ','tsr':'tṣ','tsy':'c','dzy':'j','trh':'ṭh','tsh':'tsh','ng':'ṅ','ny':'ñ','sy':'ś','zy':'ź','tr':'ṭ','dr':'ḍ','nr':'ṇ','sr':'ṣ','zr':'ẓ','ts':'ts','dz':'dz','kh':'kh','th':'th','ph':'ph',"'":'・','’':'・','x':'h','h':'ḫ',**{x:x for x in 'kgtdnpbmszly'}}
-# Initial y is distinct: Table 3 explicitly gives yang > yaṅ.
 PALATAL = {'tsy','tsyh','dzy','ny','sy','zy'}
 
 
 @dataclass(frozen=True)
 class Syllable:
     initial: str
-    medial: str
+    division: int | None
     rounding: bool
-    chongniu: bool
+    chongniu_rank: int | None
     nucleus: str
     coda: str
     tone: str
 
 
-def convert(value):
+def convert(value, *, published=False, chongniu_rank=None):
     result = {'original': value, 'normalized_baxter': None, 'nwh': None, 'status': 'unresolved', 'rules': []}
     if value is None or not str(value).strip():
         result['status'] = 'missing'
@@ -52,7 +51,8 @@ def convert(value):
         result['reason'] = 'missing nucleus or contradictory rime/tone'
         return result
     remainder = core
-    is_chongniu = remainder.startswith('ji') or remainder.startswith('jwi')
+    encoded_rank_iv = remainder.startswith(('ji', 'jwi'))
+    is_chongniu = encoded_rank_iv and chongniu_rank in (None, 4)
     division_medial = 'j' if remainder.startswith('j') else ''
     if division_medial:
         remainder = remainder[1:]
@@ -62,32 +62,32 @@ def convert(value):
     if not remainder or not re.fullmatch(r'[iueao+ɨæɛ]+w?', remainder):
         result['reason'] = 'unsupported or ambiguous nucleus syntax'
         return result
-    normalized_nucleus = remainder.replace('æ', 'ae').replace('ɛ', 'ea').replace('+', 'ɨ')
-    result['syllable'] = asdict(Syllable(initial, division_medial, rounded, is_chongniu, normalized_nucleus, coda, tone))
-    # j before the vowel signals division III; final j is a coda.
-    medial = ''
-    if rime.startswith('jwi'):
-        medial, rime = 'ywi', rime[3:]
-        result['rules'].append('rounded chongniu jwi > ywi (provisional ordering)')
-    elif rime.startswith('ji'):
-        medial, rime = 'yi', rime[2:]
-        # In -jiw, i is the nucleus, not just a medial.
-        if rime == 'w': rime = 'w'
-        result['rules'].append('chongniu ji > yi')
-    elif rime.startswith('j'):
-        medial, rime = 'i', rime[1:]
+    vowels = str.maketrans({'æ': 'ae', 'ɛ': 'ea', '+': 'ɨ', 'o': 'ə'})
+    if chongniu_rank == 4 and not encoded_rank_iv:
+        result['reason'] = 'rank IV is not encoded by this source spelling'
+        return result
+    division = 3 if division_medial or initial in PALATAL or initial == 'y' else None
+    syllable = Syllable(
+        INITIALS[initial], division, rounded, 4 if is_chongniu else None,
+        remainder.translate(vowels), {'ng': 'ṅ', 'j': 'y'}.get(coda, coda), tone)
+    result['syllable'] = asdict(syllable)
+    rounding = 'w' if syllable.rounding else ''
+    if syllable.chongniu_rank == 4:
+        medial = 'y' + rounding
+        result['rules'].append('rounded chongniu jwi > ywi (provisional ordering)' if rounding else 'chongniu ji > yi')
+    elif division_medial:
+        medial = 'i' + rounding
         result['rules'].append('division III j > i')
-    elif initial in PALATAL and not rime.startswith('i'):
-        medial = 'i'
-        result['rules'].append('palatal initial implies division III')
-    if rime.endswith('ng'):
-        rime = rime[:-2] + 'ṅ'
+    elif (initial in PALATAL or (initial == 'y' and not published)) and not rime.startswith('i'):
+        medial = 'i' + rounding
+        result['rules'].append('implicit division III > i')
+    else:
+        medial = rounding
+    if coda == 'ng':
         result['rules'].append('coda ng > ṅ')
-    elif rime.endswith('j'):
-        rime = rime[:-1] + 'y'
+    elif coda == 'j':
         result['rules'].append('coda j > y')
-    rime = rime.replace('o','ə').replace('+','ɨ').replace('æ','ae').replace('ɛ','ea')
-    result['nwh'] = INITIALS[initial] + medial + rime + tone
+    result['nwh'] = syllable.initial + medial + syllable.nucleus + syllable.coda + syllable.tone
     result['status'] = 'rule_converted'
     result['rules'].insert(0, f'initial {initial} > {INITIALS[initial]}')
     return result
@@ -116,7 +116,7 @@ def reverse(value):
             modes.append(('ji', rest[2:]))
         if rest.startswith('i'):
             modes.append(('j', rest[1:]))
-            if initial in PALATAL:
+            if initial in PALATAL or initial == 'y':
                 modes.append(('', rest[1:]))
         for prefix, tail in modes:
             tail = tail.replace('ṅ', 'ng').replace('ə', 'o').replace('ɨ', '+')

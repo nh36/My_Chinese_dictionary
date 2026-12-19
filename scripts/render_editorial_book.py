@@ -12,7 +12,8 @@ import subprocess
 from tempfile import TemporaryDirectory
 
 from editorial_graphics import graphic_transliteration, reviewed_literal_layer
-from editorial_mc_display import apply_prose_edits, cut_form, cut_surface, display_mc
+from editorial_mc_display import (apply_prose_edits, cut_form, cut_surface, display_mc,
+                                  reviewed_surface, validate_mc_display)
 from editorial_model import FANQIE_CLAUSES, title_aliases, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import parse_braced, split_latex_comment
@@ -35,6 +36,7 @@ MACROS = r"""
 \newcommand{\dicttranslitcomparison}[1]{\mbox{{\dictsize{10}{12}inherited comparison: }\dicttranslit{#1}}}
 \newcommand{\dictreading}[1]{{\fontsize{12}{14}\selectfont\itshape#1}}
 \newcommand{\dictprosemc}[1]{\dictreading{#1}}
+\newcommand{\dictmcquote}[1]{\textup{`#1'}}
 \newcommand{\dictcomparison}[2]{\dictgraph{#1} #2}
 \newcommand{\dictgloss}[1]{{\dictsize{10}{12}`#1'}}
 \newcommand{\dictattestation}[1]{\raisebox{-0.3ex}{\normalfont\dictsize{8}{10}#1}}
@@ -104,7 +106,8 @@ def alphabetic_marker(number: int) -> str:
 
 
 def comparison_arguments(comparison: dict) -> tuple[str, str]:
-    return comparison["graph"], ", ".join(rf"\dictreading{{{reading}}}" for reading in comparison["readings"])
+    readings = reviewed_surface(comparison["readings"], comparison.get("mc_comparison"))
+    return comparison["graph"], ", ".join(rf"\dictreading{{{reading}}}" for reading in readings)
 
 
 def reviewed_prose(note: dict) -> str:
@@ -126,7 +129,8 @@ def reviewed_prose(note: dict) -> str:
             fragments.append(clause["public"])
         cursor = clause["end"]
     fragments.append(text[cursor:])
-    return apply_prose_edits("".join(fragments), note.get("mc_prose_edits", ()))
+    text = apply_prose_edits("".join(fragments), note.get("mc_prose_edits", ()))
+    return reviewed_surface(text, note.get("mc_surface_edit"))
 
 
 def semantic_footnote(notes: dict, nid: str) -> str:
@@ -188,7 +192,12 @@ def render_semantic(model: dict, registry: dict) -> str:
                 if node.get("kind") != "legacy_presentation":
                     raise ValueError("Invalid reviewed legacy graphic layer")
                 literal = reviewed_literal_layer(literal, *edit)
-            nodes.append(apply_prose_edits(literal, node.get("mc_prose_edits", ())))
+            if separator := node.get("mc_separator"):
+                if literal != separator["original"]:
+                    raise ValueError("Stale suppressed reading separator")
+                literal = literal.replace(";", "", 1)
+            literal = apply_prose_edits(literal, node.get("mc_prose_edits", ()))
+            nodes.append(reviewed_surface(literal, node.get("mc_surface_edit")))
             continue
         if work := node.get("work"):
             nodes.append(rf"\dictwork{{{registry['works'][work]['pinyin']}}}")
@@ -197,7 +206,9 @@ def render_semantic(model: dict, registry: dict) -> str:
             nodes.append(rf"\dictxref{{{target}}}")
             continue
         if fanqie := node.get("fanqie"):
-            nodes.append(render_fanqie(node.get("interpretation"), fanqie))
+            nodes.append(render_fanqie(display_mc({"transcription": node["interpretation"],
+                                                   "mc_display": node.get("mc_display")})
+                                       if node.get("interpretation") else None, fanqie))
             continue
         if cid := node.get("comparison"):
             graph, readings = comparison_arguments(model["comparisons"][cid])
@@ -229,6 +240,10 @@ def render_semantic(model: dict, registry: dict) -> str:
             nodes.append(rf"\dictcharfootnote{{{alphabetic_marker(note['number'])}}}{{{body}}}")
             continue
         reading = model["readings"][node["reading"]]
+        if suppress_reading(node, reading):
+            continue
+        if model.get("mc_closeout") and reading.get("mc_review"):
+            raise ValueError("Unresolved notation in an ordinary reading")
         nodes.append(rf"\dictreading{{{display_mc(reading)}}}")
         if label := reading_attestation_label(reading, model["attestations"], registry):
             nodes.append(rf"\dictattestation{{{label}}}")
@@ -262,7 +277,91 @@ def render_semantic(model: dict, registry: dict) -> str:
         works = "; ".join(rf"{work['label']} = \dictwork{{{work['pinyin']}}}"
                           for work in registry["works"].values() if work.get("label") in labels)
         body = left + header + "\n" + SOURCE_LEGEND + r"\noindent " + works + r".\par" + right
-    return head + MACROS + sep + body
+    if model.get("mc_closeout"):
+        cover = r"{\Huge\bfseries A Chinese Historical Phonology Dictionary\par}"
+        if body.count(cover) != 1:
+            raise ValueError("No unique Pass 2 cover heading")
+        body = body.replace(cover, cover + "\n" +
+                            r"\vspace{1em}{\large Pass 2 Review Edition --- Pending Authorial Approval\par}"
+                            "\n" + r"{Corrected Middle Chinese transcription. This is not the canonical edition.\par}")
+        division = (r"Division-III syllables are marked with \texttt{i}, except where the initial or "
+                    r"other notation already makes the category clear.")
+        if body.count(division) != 1:
+            raise ValueError("No unique inherited division-III explanation")
+        body = body.replace(division, r"Division III is written \texttt{i}, including after the palatal "
+                            r"glide initial \texttt{y}. For example, Baxter \dictmcquote{yengX} is "
+                            r"\dictprosemc{yieṅX}.")
+    document = head + MACROS + sep + body
+    if model.get("mc_closeout"):
+        audit_mc_surfaces(document)
+    return document
+
+
+def suppress_reading(node, reading):
+    if edit := node.get("mc_suppress"):
+        if (set(node) != {"reading", "italic_prefix", "mc_suppress"}
+                or edit["reading"] != node["reading"] or edit["original"] != reading["transcription"]
+                or not edit["basis"].strip()):
+            raise ValueError("Invalid or stale suppressed reading")
+        return True
+    return False
+
+
+# The semantic proof still contains inherited italics for titles, terminology,
+# graphic forms and Tibetan. No dictionary reading belongs on this list.
+NON_MC_ITALICS = frozenset({
+    "Odes", "Longkan shoujian", "Guangya", "ibid.", "Zihui bu", "Zhengzitong", "Zhuangzi",
+    "Tongjian", "w", "wr", "xiéshēng", "lyṅ", "lym", "Song shu", "Zhou li", "Libu yunlüe",
+    "Shi jing", "Hongwu zhengyun", "Libian", "Analects", "Nan Qi shu", "Tongdian",
+    "Dictionary of Chinese Character Variants", "bse", "Xing zi ming chu", "Xingqing lun",
+    "Xuanhe huapu", "Wulin jiushi", "Sisheng pianhai", "Zihui", "Wenyuan", "Jingdian shiwen",
+    "Chongxiu Guangyun", "kǎishū", "xíngshēng", "Shuōwén", "Minimal Old Chinese and Later Han Chinese",
+    "The Book of Odes", "Grammata Serica Recensa", "A Handbook of Old Chinese Phonology",
+    "Old Chinese: A New Reconstruction", "aqua", "arbor", "dico", "manus", "'Phags-pa",
+    "chóngniǔ", "go", "shengfu", "r-l", "m-",
+})
+
+
+def audit_mc_surfaces(document, *, analyses=None):
+    """Scan every MC macro, including those nested inside footnotes and comparisons."""
+    _, boundary, body = remove_comment_text(document).partition(r"\begin{document}")
+    if not boundary:
+        raise ValueError("Missing TeX body for MC audit")
+    commands = re.compile(r"\\(dictreading|dictfanqie|dictprosemc|dictmcquote|textit|emph|itshape)\b")
+    counts = {}
+    line, position = 1, 0
+    for match in commands.finditer(body):
+        macro = match[1]
+        if macro == "itshape" or body[match.end():match.end() + 1] != "{":
+            raise ValueError(f"Unclassified italic or MC surface: {body[match.start():match.start()+70]!r}")
+        form, _ = parse_braced(body, match.end())
+        if macro in {"emph", "textit"}:
+            if form not in NON_MC_ITALICS:
+                raise ValueError(f"Unclassified italic surface: {form!r}")
+        elif macro == "dictmcquote":
+            if not form or not re.fullmatch(r"[a-zA-Zḫṅñśṣṭẓźḍṇɨəæɛ+・’'ʔꞏ]+", form):
+                raise ValueError(f"Invalid literal MC quotation: {form!r}")
+        else:
+            analysis = validate_mc_display(form)
+            if analyses is not None:
+                line += body.count("\n", position, match.start())
+                position = match.start()
+                analyses.append({"macro": macro, "line": line,
+                                 "form": form, **analysis})
+        counts[macro] = counts.get(macro, 0) + 1
+    for match in re.finditer(r"\\dictcommentary\{", body):
+        prose, _ = parse_braced(body, match.end() - 1)
+        prose = re.sub(r"\\dict(?:reading|fanqie|prosemc|mcquote|translit|work)\{[^{}]+\}", "", prose)
+        for token in re.findall(r"(?<![\w\\-])[a-zəɨṅḫśṣẓṭṇñḍź・XH]+(?!\w)", prose):
+            if re.search(r"[a-z][XH]$", token):
+                raise ValueError(f"Unmarked Middle Chinese in commentary: {token!r}")
+            if re.search(r"[əɨṅḫśṣẓṭṇñḍź・]|[a-z][XH]$", token):
+                try:
+                    validate_mc_display(token)
+                except ValueError:
+                    continue
+                raise ValueError(f"Unmarked Middle Chinese in commentary: {token!r}")
+    return counts
 
 
 def remove_comment_text(document: str) -> str:
@@ -289,6 +388,8 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
                 model["occurrences"][node["occurrence"]]["transliterations"][root]))
         elif rid := node.get("reading"):
             reading = model["readings"][rid]
+            if suppress_reading(node, reading):
+                continue
             expected.append(("reading", display_mc(reading)))
             if label := reading_attestation_label(reading, model["attestations"], registry):
                 expected.append(("attestation", label))
@@ -326,6 +427,11 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
             raise ValueError(f"Semantic TeX surface {index} differs from the inventory ({wanted[0]})")
     if len(actual) != len(expected):
         raise ValueError(f"Semantic TeX has {len(actual)} scholarly surfaces; expected {len(expected)}")
+    if model.get("mc_closeout"):
+        audit_mc_surfaces(document)
+        regenerated = render_semantic(model, registry)
+        if document != (remove_comment_text(regenerated) if comments_removed else regenerated):
+            raise ValueError("Review differs from the audited MC rendering")
     return {role: sum(surface[0] == role for surface in actual)
             for role in sorted({surface[0] for surface in actual})}
 

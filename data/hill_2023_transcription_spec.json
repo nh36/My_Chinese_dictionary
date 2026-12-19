@@ -58,8 +58,11 @@
     "rounding": "preserve w (§3.2.2)"
   },
   "implementation_inferences": {
-    "initial_y": "no automatic i; yang > yaṅ explicitly in Table 3, generalization beyond published examples",
     "rounded_chongniu": "jwi > ywi provisionally; relative position of w preserved; not explicitly specified in article"
+  },
+  "working_dictionary": {
+    "initial_y": "Baxter initial y encodes the palatal glide and division III; write both as y-i (yengX > yieṅX). A written i already present in the rime is not doubled.",
+    "published_initial_y": "Table 3 quotes yang > yaṅ; preserve that literal example separately."
   },
   "normalization": "U+2019, U+02BC, U+0294 initial apostrophes normalize to ASCII apostrophe; NFC; lower-case final x/h is normalized to X/H"
 }

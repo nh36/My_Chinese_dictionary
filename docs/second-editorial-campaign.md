@@ -16,11 +16,11 @@ Scholarly English is a concern throughout, but not a wholesale revision in Pass 
 
 ## Pass 2 closeout: Hill 2023
 
-The [current review proof](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-2-hill-2023-review/book.pdf) uses Hill’s [2023 Indological transcription](https://doi.org/10.1163/19606028-bja10028), §§3.1–3.5. Pass 2 is closed for authorial review. The previous proof is archival; neither review supplants the canonical edition, and Pass 3 has not begun.
+The [current review proof](https://github.com/nh36/My_Chinese_dictionary/releases/tag/pass-2-hill-2023-review) uses Hill’s [2023 Indological transcription](https://doi.org/10.1163/19606028-bja10028), §§3.1–3.5, with the authorial clarification that Baxter initial `y` supplies both initial `y` and division III `i`. Thus `yengX` is `yieṅX`, not `yeṅX`. The [134-occurrence list](../reports/pass_2_initial_y_displays.csv) includes lexical and cut displays, the suppressed duplicate, and the separately labeled quotation. Literal published spellings remain unchanged in the fixtures. Pass 2 is closed awaiting authorial review. The review does not replace the canonical edition; Pass 3 has not begun.
 
-The audit recorded **1,285 changed lexical displays** and **142 notation updates to previously paired cuts**. Twenty-eight of the lexical changes needed a full-syllable decision beyond changing the initial or directly converting an identified Baxter spelling; these include the rounded chóngniǔ treatment of 蜎 in 23-17 (`qiwienX` → `・ywienX`, supported by the exact Mand2MC/Baxter pair), not a change to `・iwienX` by initial substitution alone. In particular, 曉 is `h`, 影 is `・` (U+30FB), and 匣 is `ḫ`. A matching inherited `h` alone is not evidence: the exact paired historical reading, the source's identified small rhyme, or supporting work-specific speller evidence is required. Cited source spellings, graphic labels, and Old Chinese are not normalized by this rule.
+曉 is `h`, 影 is `・` (U+30FB), and 匣 and 云 are `ḫ`. In 16-08, 24-14, 36-14 and 37-04, the exact *Guǎngyùn* category distinguishes inherited 云 spellings with `y-` from the true palatal glide. Rounded rank IV is reviewed against the historical category and an exact inherited/Baxter reading pair, not inferred from a similar sequence of Roman letters. Graphic labels, their U+00B7 separator, Old Chinese, and literal source quotations are unchanged by this policy.
 
-The new phonological interpretations account for **eight more citation occurrences**, independently of notation. Of the original reviewed scope, **1,541 are paired and 176 still print Chinese only**. All three of the previously retained forms now agree with the confirmed 2023 values: **02-10** 呼訝 `haeH`; **10-10** 烏侯切 `・uw`; **18-01** 烏何切 `・a`. With the same display forms used in the audit, the exact-work whole-cut check with independent roles gave 1,053 agreements and no automatic disagreements; the strict held-out check still produces disagreements and is not sufficient for assigning a reading.
+**1,541 citation occurrences are paired and 176 remain Chinese-only.** There are 1,448 standardized lexical displays and 153 standardized cut displays, with zero open notation displays. The correction changes display notation, not pairing assignments, source verification or witness identity. The rerun gave 1,063 same-work exact-cut agreements with independent speller roles and no differences. This is not an independent accuracy estimate; the held-out results are not sufficient for assigning a reading.
 
 | Entry or passage | Editorial disposition |
 |---|---|
@@ -29,7 +29,16 @@ The new phonological interpretations account for **eight more citation occurrenc
 | 34-23 葰 | 蘇瓦切 remains as transmitted, without a separate reading; it probably points to 沙瓦切 with 蘇 carried over from the host entry. *Lóngkān shǒujiàn* bare 蘇果 and 沙瓦 and *Jíyùn* 損果切 and 數瓦切 have `swaX` and `ṣwaeX` respectively for the county name. |
 | 38-13 審 and 38-24 諗 | `śimX` (式任〈荏〉切) retains 任 as transmitted and 荏 as the emendation discussed by Zhou Zumo. *Jíyùn* 式荏切 and earlier *Qièyùn* 式稔反 support the rising reading. 諗 如甚切 remains `ñimX`. |
 
-Six lexical displays remain open: **07-14 緹 `thegX`** (malformed historical pair); **09-17 郢 `yengX`** and **15-08 䑣 `yuwng`** (the exact initial-y category or inherited comparison needs resolution); **24-18 𢞩 `hiənH`** (the *Yùpiān* variant index gives no exact cut); **28-05 瑋 `hwiɨyX`** (Mand2MC’s Baxter field is malformed); and **31-22 怴 `hiwit`** (許聿 identifies 曉, but the inherited medial, Mand2MC’s rank-IV form, and the catalogue’s `xwit` disagree). The detailed occurrence evidence and dispositions remain in the private working store.
+| Reading | Closeout disposition |
+|---|---|
+| 07-14 緹 | Suppress malformed `thegX`, retained privately with Mand2MC row 6397. Exact 他禮切, Baxter `thejX`, is already printed as `theyX`. No new reading. |
+| 09-17 郢 | 以整切 prints `yieṅX` once. The legacy `yengX` record normalizes to the same display; retain both source records and defer convergence to Pass 4. |
+| 15-08 䑣 | Inherited Baxter–Sagart `yuwng` prints `yiuwṅ`: initial `y`, division `i`, nucleus `uw`, final `ṅ`, level tone. Compare 肜 and 彡 without lending their source evidence to 䑣. Exact 丑林切 `ṭhim` and its boat gloss are separate. |
+| 24-18 𢞩 | Retain `hiənH`. The *Yùpiān* variant index transmits the graph as a spelling of 憲, not an independently verified exact cut. The open question is lexical, not notational. |
+| 28-05 瑋 | Print `ḫiwɨyX` for 于鬼切, 云 III 合 微 rising. The same-work cohort supports `hjw+jX`; raw Mand2MC `hwj+jX` remains untouched. |
+| 31-22 怴 | Retain `hiwit` for 許聿切, 曉 質B合 entering: `h-i-w-it`, without rank-IV `y`. Inherited `hiwit`, anomalous Mand2MC `xjwit`, and catalogue `xwit` remain separate. |
+
+The private audit separates the 176 Chinese-only cuts from 16 occurrence-level source and lexical-identity questions. Four are the 郢 convergence and source qualifications for 䑣, 𢞩 and 羴; the others concern alternate readings or categories for 䠶, 瞡, 咶, 穎, 嗃, 瞏 (two occurrences), 騤, 繘, 僪, 鉥 and 筠. These do not license a new pronunciation, a source transfer, or gloss work. Use `scripts/closeout_editorial_mc.py` with the `db7f5caf3` private store and [the pinned *Guǎngyùn* category table](https://github.com/nk2028/tshet-uinh-data/blob/258da558e9427d3e65703f85f733a4eeb2da7b08/韻書/廣韻.csv) to regenerate the audited projection. Only the sanitized `book.tex`, current `book.pdf`, and aggregate build metadata are release assets.
 
 ## Pass 2 romanization checkpoint (archival)
 

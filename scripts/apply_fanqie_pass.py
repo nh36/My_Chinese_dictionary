@@ -12,7 +12,7 @@ import re
 
 from audit_editorial_inventory import fanqie_review, suffixless_fanqie_screen
 from editorial_fanqie import ANNOTATED_FANQIE, FANQIE, spellers, split_hill
-from editorial_mc_display import cut_form, display_mc
+from editorial_mc_display import clause_work, cut_form, display_mc, validate_mc_display
 from editorial_model import FANQIE_CLAUSES, has_inherited_cut_source, validate_inventory
 from editorial_store import ROOT, load_inventory, write_store
 
@@ -43,6 +43,8 @@ class CutNetwork:
             if reading.get("mc_review"):
                 continue
             form = display_mc(reading)
+            if model.get("mc_closeout"):
+                validate_mc_display(form)
             parts = split_hill(form)
             if not pair or not parts or ANNOTATED_FANQIE.fullmatch(cut):
                 continue
@@ -105,13 +107,9 @@ def run_pass(model: dict, decisions: dict, *, audit_existing: bool = False) -> d
                      "explicit" if FANQIE.fullmatch(cut) else "bare")
             if kind in FANQIE_CLAUSES or (audit_existing and cut_form(clause)):
                 counts[style, "accepted"] += 1
+                work = clause_work(clause, model["attestations"])
                 if "editorial_cut" in clause:
-                    work = clause["editorial_cut"]["work"]
                     pair = spellers(clause["editorial_cut"].get("analysis_cut", cut))
-                elif "pass2" in clause:
-                    work = clause["pass2"]["phonology"]["work"]
-                else:
-                    work = clause.get("work") or model["attestations"][clause["support"][0]].get("work")
                 result = network.analyze(work, pair) if work and pair else {}
                 selection = result.get("selection")
                 if selection:

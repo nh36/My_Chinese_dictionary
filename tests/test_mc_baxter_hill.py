@@ -18,7 +18,8 @@ class BaxterHillTest(unittest.TestCase):
             for source in row['baxter_printed'].split():
                 forward = convert(source)
                 self.assertIn(forward['normalized_baxter'], reverse(forward['nwh'])['alternatives'], source)
-        self.assertEqual(reverse('yaṅ')['alternatives'], ['yang'])
+        self.assertEqual(reverse('yaṅ')['alternatives'], [])
+        self.assertIn('yang', reverse('yiaṅ')['alternatives'])
         self.assertEqual(reverse('gywieṅ')['alternatives'], ['gjwieng'])
         self.assertEqual(reverse('dzieṅ')['alternatives'], ['dzieng', 'dzjeng'])
         self.assertEqual(reverse('not-a-syllable')['status'], 'unresolved')
@@ -33,7 +34,7 @@ class BaxterHillTest(unittest.TestCase):
             for source, target in zip(sources, targets):
                 if target[-1:] in ('x', 'h'):
                     target = target[:-1] + target[-1].upper()
-                self.assertEqual(convert(source)['nwh'], target, (row['location'], row['characters'], source))
+                self.assertEqual(convert(source, published=True)['nwh'], target, (row['location'], row['characters'], source))
 
     def test_preserved_earlier_converter_and_decisions(self):
         fixtures = Path(__file__).parent / 'fixtures' / 'hill_mc_20261102'
@@ -51,7 +52,15 @@ class BaxterHillTest(unittest.TestCase):
 
     def test_published_examples(self):
         for source, target in {'kjwanH':'kiwanH','dzyeX':'jieX','tsyin':'cin','pje':'pie','pjie':'pyie','ljiw':'lyiw','kjiw':'kyiw','gjwieng':'gywieṅ','yang':'yaṅ','ngjon':'ṅiən','tsyhae':'chiae','kuwng':'kuwṅ',"'a":"・a"}.items():
-            assert convert(source)['nwh'] == target
+            assert convert(source, published=True)['nwh'] == target
+
+    def test_working_initial_y_keeps_division(self):
+        result = convert('yengX')
+        self.assertEqual(result['nwh'], 'yieṅX')
+        self.assertEqual(result['syllable'], dict(initial='y', division=3, rounding=False,
+                                                 chongniu_rank=None, nucleus='e', coda='ṅ', tone='X'))
+        self.assertEqual(convert('yuwng')['nwh'], 'yiuwṅ')
+        self.assertEqual(convert('ywien')['nwh'], 'yiwien')
 
 
     def test_no_guessing(self):

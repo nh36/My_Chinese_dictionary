@@ -1,28 +1,31 @@
 {
   "schema_version": 1,
   "active_pass": 2,
-  "checkpoint": 4,
+  "checkpoint": 5,
   "pass_2_standardization": {
     "status": "closed_awaiting_authorial_review",
-    "supersedes_review_checkpoint": "42ffe97d7",
-    "display_standard": "Hill 2023 §§3.1–3.5 (10.1163/19606028-bja10028)",
+    "supersedes_review_checkpoint": "db7f5caf3",
+    "display_standard": "Hill 2023 §§3.1–3.5 (10.1163/19606028-bja10028), with authorial clarification y-i for Baxter initial y",
     "notation": {
-      "lexical_displays_standardized": 1285,
-      "existing_cut_displays_standardized": 142,
-      "lexical_displays_requiring_full_syllable_adjudication": 28,
-      "open_lexical_displays": 6,
-      "open_notation_in_paired_cuts": 0
+      "lexical_displays_standardized": 1448,
+      "existing_cut_displays_standardized": 153,
+      "legacy_displays_suppressed": 2,
+      "open_lexical_displays": 0,
+      "open_notation_in_paired_cuts": 0,
+      "remaining_notation_displays": 0,
+      "initial_y_change_index": "reports/pass_2_initial_y_displays.csv"
     },
     "philology": {
-      "new_paired_occurrences": 8,
+      "new_paired_occurrences": 0,
       "paired_total": 1541,
       "unpaired_total": 176,
+      "open_lexical_or_source_occurrences": 16,
       "adjudications": ["01-01 P.5531 如与反 and S.2071 知與反", "30-16 肺 方〈芳〉廢切",
         "34-23 葰 county-name citations", "38-13 審 and 38-24 諗 式任〈荏〉切"]
     },
-    "normalized_cut_corroboration": {"agreed": 1053, "differed": 0},
-    "decisions_sha256": "769935588d4759f5071556932638e22f31f4bf26e77198d83aedeb89e49bb83c",
-    "review_tex_sha256": "ab275777bc9cf89eae41d9037d98422e8e6fcf7eece3cbcaba32aca9acb2ed7d",
+    "normalized_cut_corroboration": {"agreed": 1063, "differed": 0},
+    "decisions_sha256": "c8c950d9c4d5408a73f7a8f7034c913bfeed528dc8408bcb54b479955269d3ab",
+    "review_tex_sha256": "b1456f79c060f944d2c80ebec3c3cc919e71237e01b362236c04d21eb72fd144",
     "review_release": "pass-2-hill-2023-review",
     "pass_3": "not_started"
   },
