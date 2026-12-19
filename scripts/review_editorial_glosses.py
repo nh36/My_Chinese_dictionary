@@ -15,6 +15,13 @@ from migrate_editorial_inventory import replay
 from render_editorial_book import reading_attestation_label, reviewed_prose, suppress_reading
 
 
+HAN_EXPRESSION = r"[\u3400-\u9fff\U00020000-\U000323af]{2,}"
+CITATION_ONLY = re.compile(
+    r"(?:in (?:the (?:expression|phrase|compound) )?|used in |only in |see )("
+    + HAN_EXPRESSION + r")[.!]?", re.IGNORECASE
+)
+
+
 def visible_readings(model):
     result = defaultdict(list)
     for index, node in enumerate(model["layout"]):
@@ -41,9 +48,15 @@ def gloss_queue(model):
         graph = model["occurrences"][reading["occurrence"]]
         reviewed = pilot.get("glosses", {}).get(rid, {})
         for index, sense in sites:
-            if reviewed and reviewed["original_sense"] == sense:
+            applied = reviewed and reviewed["original_sense"] == sense
+            english = model["senses"][sense]["english"] if sense else None
+            if applied:
+                english = reviewed["english"]
+            bare_citation = CITATION_ONLY.fullmatch(english.strip()) if english else None
+            if applied and not bare_citation:
                 continue
-            triage = ("incomplete" if reading["gloss_status"] in {"needs_revision", "known_not_incorporated"}
+            incomplete = bare_citation or reading["gloss_status"] in {"needs_revision", "known_not_incorporated"}
+            triage = ("incomplete" if incomplete
                       else "missing" if sense is None and reading["gloss_status"] == "missing" else None)
             if triage:
                 items.append({"reading": rid, "occurrence": reading["occurrence"], "layout": index,
@@ -51,14 +64,15 @@ def gloss_queue(model):
                               "original": reading["transcription"], "display": display_mc(reading),
                               "triage": triage, "attestations": sorted(attestations[rid]),
                               "hold": pilot.get("holds", {}).get(rid)})
+                if bare_citation:
+                    items[-1]["expression"] = bare_citation[1]
     evidence = gloss_evidence_queue(model)["items"]
     for item in evidence:
         item["candidate_readings"] = [rid for rid in item["candidate_readings"] if rid in visible]
     evidence = [item for item in evidence if not item["candidate_readings"]
                 or any(rid not in pilot.get("glosses", {}) for rid in item["candidate_readings"])]
     expressions = []
-    han = r"[\u3400-\u9fff\U00020000-\U000323af]{2,}"
-    cue = re.compile(r"\b(?:phrase|expression|quotation|wording|reads|quotes|cites)\s+(" + han + ")")
+    cue = re.compile(r"\b(?:phrase|expression|quotation|wording|reads|quotes|cites)\s+(" + HAN_EXPRESSION + ")")
     for nid, note in model["notes"].items():
         if not note.get("text") or note.get("disposition") != "public":
             continue

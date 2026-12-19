@@ -51,6 +51,23 @@ class ReviewEditorialGlossesTest(unittest.TestCase):
         self.assertEqual(gloss_queue(self.model)["items"], [])
         self.assertEqual(source_labels(self.model, self.registry), {})
 
+    def test_citation_only_gloss_remains_queued_until_explained(self):
+        self.model["layout"][0]["sense"] = "compound"
+        self.model["readings"]["r"]["gloss_status"] = "present"
+        self.model["senses"]["compound"] = {"english": "in the expression 𥁔盤"}
+        self.edit.update(original_sense="compound", previous_english="in the expression 𥁔盤")
+        item, = gloss_queue(self.model)["items"]
+        self.assertEqual((item["triage"], item["expression"]), ("incomplete", "𥁔盤"))
+        self.edit["english"] = "a cup, in 𥁔盤"
+        apply_decisions(self.model, self.decisions(), self.registry)
+        self.assertEqual(gloss_queue(self.model)["items"], [])
+
+    def test_citation_only_overlay_does_not_close_gloss_queue_item(self):
+        self.edit["english"] = "in 𥁔盤"
+        apply_decisions(self.model, self.decisions(), self.registry)
+        item, = gloss_queue(self.model)["items"]
+        self.assertEqual((item["triage"], item["expression"]), ("incomplete", "𥁔盤"))
+
     def test_stale_reviewed_reading_rejects_decision(self):
         self.edit["display"] = "xiəmH"
         with self.assertRaisesRegex(ValueError, "Stale Pass 3 reading/gloss anchor"):
