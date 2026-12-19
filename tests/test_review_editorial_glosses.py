@@ -73,6 +73,16 @@ class ReviewEditorialGlossesTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Stale Pass 3 reading/gloss anchor"):
             apply_decisions(self.model, self.decisions(), self.registry)
 
+    def test_edition_date_controls_order_of_exact_witnesses(self):
+        self.registry["works"]["yupian"] = {"date_range": [543, 543]}
+        self.registry["editions"] = {"expanded": {"work": "yupian", "date_range": [1013, 1013]}}
+        self.edit["sources"].append({"work": "yupian", "edition": "expanded", "locator": "vol. 1",
+                                     "cut": "孚梵切", "relation": "headed", "basis": "杯也"})
+        apply_decisions(self.model, self.decisions(), self.registry)
+        witness, = (a for a in self.model["attestations"].values() if a["work"] == "yupian")
+        self.assertEqual(witness["date_range"], [1013, 1013])
+        self.assertEqual(source_labels(self.model, self.registry), {"GY": 1})
+
     def test_secondary_reading_evidence_does_not_claim_a_historical_attestation(self):
         self.registry["resources"] = {"bs": {"kind": "secondary_compilation"}}
         self.edit["sources"] = [{"resource": "bs", "locator": "p. 2, row 4", "reading": "hiemH",

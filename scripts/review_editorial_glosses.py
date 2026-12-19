@@ -124,10 +124,13 @@ def apply_decisions(model, decisions, registry):
                     a["work"] == work and a["verification"] == "verified" and a["graph_relation"] == "exact"
                     for a in by_reading[rid]):
                 aid = mint_id("attestation", "pass3", rid, work, locator)
-                item = {"reading": rid, "work": work, "edition": source.get("edition"), "locator": locator,
+                edition = source.get("edition")
+                date = (registry.get("editions", {}).get(edition, {}).get("date_range")
+                        or registry["works"][work].get("date_range"))
+                item = {"reading": rid, "work": work, "edition": edition, "locator": locator,
                         "graph": decision["graph"], "transmitted_fanqie": cut,
                         "interpreted_reading": reading["transcription"], "graph_relation": "exact",
-                        "verification": "verified", "date_range": registry["works"][work]["date_range"],
+                        "verification": "verified", "date_range": date,
                         "chinese_definition": source["basis"], "provenance": {"pass": 3, "source": source}}
                 model["attestations"][aid] = item
                 by_reading[rid].append({**item, "id": aid})
