@@ -85,6 +85,18 @@ def earliest_verified(attestations: list[dict]) -> dict:
     return {"status": "earliest_currently_verified", "attestation": first["id"]}
 
 
+def earliest_verified_work(attestations):
+    """Identify the work even when its individual witnesses cannot be ordered."""
+    exact = [a for a in attestations if a["verification"] == "verified"
+             and a["graph_relation"] == "exact"]
+    works = {a["work"] for a in exact}
+    if len(works) < 2:
+        return next(iter(works), None)
+    return next((a["work"] for a in exact if a.get("date_range") and all(
+        b["work"] == a["work"] or (b.get("date_range") and a["date_range"][1] < b["date_range"][0])
+        for b in exact)), None)
+
+
 def has_inherited_cut_source(attestation: dict) -> bool:
     """A cited work can support interpretation without identifying a witness passage."""
     return bool(attestation.get("verification") in {"specified_unverified", "unspecified"}

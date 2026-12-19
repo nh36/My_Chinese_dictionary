@@ -6,6 +6,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from render_editorial_book import reading_gloss_surfaces
 from review_editorial_glosses import apply_decisions, gloss_queue, source_labels
+from audit_editorial_surfaces import gloss_flags, prose_flags
+from editorial_model import earliest_verified, earliest_verified_work
 
 
 class ReviewEditorialGlossesTest(unittest.TestCase):
@@ -118,3 +120,45 @@ class ReviewEditorialGlossesTest(unittest.TestCase):
                                  "relation": "secondary_reading", "basis": "Distinct level reading."}]
         with self.assertRaisesRegex(ValueError, "Invalid Pass 3 source"):
             apply_decisions(self.model, self.decisions(), self.registry)
+
+    def test_source_only_review_preserves_gloss_and_distinct_same_work_witnesses(self):
+        sources = self.edit["sources"] + [dict(self.edit["sources"][0], locator="3179.6")]
+        apply_decisions(self.model, {"glosses": {}, "holds": {}, "commentary": {}, "expressions": {},
+                                    "source_reviews": {"r": {**self.edit, "sources": sources}}}, self.registry)
+        self.assertEqual(len(self.model["attestations"]), 2)
+        self.assertEqual(self.model["pass3"]["glosses"], {})
+        self.assertEqual(gloss_queue(self.model)["items"][0]["triage"], "missing")
+        self.assertEqual(source_labels(self.model, self.registry), {"GY": 1})
+
+    def test_work_census_distinguishes_witness_overlap_from_work_overlap(self):
+        a = {"id": "a", "work": "guangyun", "verification": "verified",
+             "graph_relation": "exact", "date_range": [1008, 1008]}
+        same = dict(a, id="b")
+        other = dict(a, id="c", work="jiyun", date_range=[1008, 1067])
+        self.assertEqual(earliest_verified([a, same])["status"], "verified_but_not_ordered")
+        self.assertEqual(earliest_verified_work([a, same]), "guangyun")
+        self.assertIsNone(earliest_verified_work([a, same, other]))
+        self.assertIsNone(earliest_verified_work([a, dict(other, date_range=None)]))
+        self.assertEqual(earliest_verified_work([a, dict(other, date_range=[1037, 1067])]), "guangyun")
+
+    def test_expanded_screen_checks_multiple_clauses_without_flagging_glossed_compounds(self):
+        for text, reason in (("an insect, in 蠷螋", "generic_compound"),
+                             ("in the reversed form 䃊𥒰", "bare_citation"),
+                             ("low; in the word 青瑣", "bare_citation"),
+                             ("a plant, glossed 菩", "unexplained_definition"),
+                             ("in the name 突厥", "bare_citation"),
+                             ("meaning unknown", "meaning_not_supplied")):
+            with self.subTest(text=text):
+                self.assertIn(reason, {flag["reason"] for flag in gloss_flags(text)})
+        for text in ("mole cricket, in 螻蛄", "in 𪅖𪆷, a white egret",
+                     "in 𥒰䃊, the name of a place outside a threshing ground",
+                     "in 契丹, the name of the Khitan people"):
+            with self.subTest(text=text):
+                self.assertEqual(gloss_flags(text), [])
+
+    def test_prose_screen_distinguishes_phonological_and_literal_cut(self):
+        self.assertEqual(prose_flags("They cut wood. This is an exact graphic match."), [])
+        text = r"Exact \dictfanqie{kuX}{公戶} gives doubt; the frozen packet cites two cuts."
+        self.assertEqual({flag["reason"] for flag in prose_flags(text)},
+                         {"qualification", "pronunciation_as_definition",
+                          "production_language", "fanqie_wording"})

@@ -12,7 +12,8 @@ from editorial_mc_display import display_mc
 from editorial_model import earliest_verified, mint_id
 from editorial_store import ROOT, load_inventory, write_store
 from migrate_editorial_inventory import replay
-from render_editorial_book import reading_attestation_label, reviewed_prose, suppress_reading
+from render_editorial_book import (reading_attestation_index, reading_attestation_label,
+                                   reviewed_prose, suppress_reading)
 
 
 HAN_EXPRESSION = r"[\u3400-\u9fff\U00020000-\U000323af]{2,}"
@@ -37,8 +38,9 @@ def visible_readings(model):
 
 
 def source_labels(model, registry):
+    witnesses = reading_attestation_index(model["attestations"])
     return Counter(label for rid, sites in visible_readings(model).items()
-                   if (label := reading_attestation_label(model["readings"][rid], model["attestations"], registry))
+                   if (label := reading_attestation_label(witnesses[rid], registry))
                    for _ in sites)
 
 
@@ -102,7 +104,10 @@ def apply_decisions(model, decisions, registry):
         raise ValueError("Expected the reviewed Pass 2 store, without Pass 3 overlays")
     visible = visible_readings(model)
     overlays = {"glosses": {}, "commentary": decisions["commentary"],
-                "holds": decisions["holds"], "expressions": decisions["expressions"]}
+                "holds": decisions["holds"], "expressions": decisions["expressions"],
+                "source_reviews": decisions.get("source_reviews", {}),
+                "heading_links": decisions.get("heading_links", {}),
+                "inventory_edits": decisions.get("inventory_edits", [])}
     by_reading = defaultdict(list)
     for aid, a in model["attestations"].items():
         by_reading[a["reading"]].append({**a, "id": aid})
@@ -116,6 +121,19 @@ def apply_decisions(model, decisions, registry):
                     decision["previous_english"]) or not decision["english"].strip()
                 or not decision["sources"] or sum(s == sense for _, s in visible[rid]) != 1):
             raise ValueError(f"Stale Pass 3 reading/gloss anchor: {rid}")
+        overlays["glosses"][rid] = decision
+    for rid, decision in overlays["source_reviews"].items():
+        reading = model["readings"][rid]
+        graph = model["occurrences"][reading["occurrence"]]
+        if (rid not in visible or not decision["sources"] or
+                (graph["series"], graph["graph_tokens"], reading["transcription"], display_mc(reading)) !=
+                (decision["series"], [decision["graph"]], decision["original"], decision["display"])):
+            raise ValueError(f"Stale Pass 3 source anchor: {rid}")
+    batches = ((rid, decision, source_only) for source_only, rows in
+               ((False, overlays["glosses"]), (True, overlays["source_reviews"]))
+               for rid, decision in rows.items())
+    for rid, decision, source_only in batches:
+        reading = model["readings"][rid]
         for source in decision["sources"]:
             work, resource, cut = (source.get(k) for k in ("work", "resource", "cut"))
             locator, relation = source["locator"], source["relation"]
@@ -130,9 +148,12 @@ def apply_decisions(model, decisions, registry):
                 raise ValueError(f"Invalid Pass 3 source: {rid}")
             if relation in {"headed", "headed_cross_reference"} and not any(
                     a["work"] == work and a["verification"] == "verified" and a["graph_relation"] == "exact"
+                    and (not source_only or (a.get("edition"), a.get("locator"), a.get("transmitted_fanqie"))
+                         == (source.get("edition"), locator, cut))
                     for a in by_reading[rid]):
-                aid = mint_id("attestation", "pass3", rid, work, locator)
                 edition = source.get("edition")
+                identity = (edition or "", cut) if source_only else ()
+                aid = mint_id("attestation", "pass3", rid, work, locator, *identity)
                 date = (registry.get("editions", {}).get(edition, {}).get("date_range")
                         or registry["works"][work].get("date_range"))
                 item = {"reading": rid, "work": work, "edition": edition, "locator": locator,
@@ -143,7 +164,6 @@ def apply_decisions(model, decisions, registry):
                 model["attestations"][aid] = item
                 by_reading[rid].append({**item, "id": aid})
                 reading["earliest_attestation"] = earliest_verified(by_reading[rid])
-        overlays["glosses"][rid] = decision
     for rid, hold in overlays["holds"].items():
         reading = model["readings"][rid]
         graph = model["occurrences"][reading["occurrence"]]

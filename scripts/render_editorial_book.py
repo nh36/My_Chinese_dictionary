@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from collections import defaultdict
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -14,7 +15,7 @@ from tempfile import TemporaryDirectory
 from editorial_graphics import graphic_transliteration, reviewed_literal_layer
 from editorial_mc_display import (apply_prose_edits, cut_form, cut_surface, display_mc,
                                   reviewed_surface, validate_mc_display)
-from editorial_model import FANQIE_CLAUSES, title_aliases, validate_inventory
+from editorial_model import FANQIE_CLAUSES, earliest_verified_work, title_aliases, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import parse_braced, split_latex_comment
 from migrate_editorial_inventory import PROSE_MACRO, prose_nodes, replay
@@ -28,6 +29,8 @@ MACROS = r"""
 \DeclareRobustCommand{\dictgraph}[1]{{\dictgraphsize#1}}
 \newcommand{\dicthead}[1]{{\def\dictgraphsize{\dictsize{25}{28}}\let\huge\relax#1}}
 \newcommand{\dictsubhead}[1]{{\def\dictgraphsize{\dictsize{17}{20}}\let\Large\relax#1}}
+\newcommand{\dictgroup}[2]{\leavevmode#1\enspace
+  {\normalfont\dictsize{9}{11}\hyperlink{#2}{see earlier entry}}\par\nobreak}
 \providecommand{\textoversetlarge}[2]{}
 \renewcommand{\textoversetlarge}[2]{%
   \begin{tabular}[b]{@{}c@{}}{\dictsize{8}{10}#1}\\[-0.2em]#2\end{tabular}}
@@ -86,12 +89,30 @@ def graphic_inventory_rows(model: dict) -> list[str]:
     return rows
 
 
-def reading_attestation_label(reading: dict, attestations: dict, registry: dict) -> str | None:
-    earliest = reading["earliest_attestation"]
-    if earliest["status"] != "earliest_currently_verified" or not earliest["attestation"]:
-        return None
-    attestation = attestations[earliest["attestation"]]
-    return registry["works"][attestation["work"]].get("label")
+def heading_links(model):
+    links = model.get("pass3", {}).get("heading_links", {})
+    positions = {n["graph"]: i for i, n in enumerate(model["layout"]) if n.get("graph")}
+    for gid, edit in links.items():
+        target = edit["target"]
+        head, earlier = (model["occurrences"][key] for key in (gid, target))
+        if (head["role"] != "subordinate_phonetic" or head["series"] != earlier["series"]
+                or head["graph_tokens"] != earlier["graph_tokens"] or not head["graph_tokens"]
+                or head["graphic_expression"] != edit["original"] or not edit["basis"].strip()
+                or positions[target] >= positions[gid] or target in links):
+            raise ValueError(f"Invalid repeated heading link: {gid}")
+    return links
+
+
+def reading_attestation_index(attestations):
+    result = defaultdict(list)
+    for witness in attestations.values():
+        result[witness["reading"]].append(witness)
+    return result
+
+
+def reading_attestation_label(witnesses, registry):
+    work = earliest_verified_work(witnesses)
+    return registry["works"][work].get("label") if work else None
 
 
 def render_fanqie(transcription: str | None, transmitted: str) -> str:
@@ -220,6 +241,9 @@ def render_semantic(model: dict, registry: dict) -> str:
     nodes = []
     labels = set()
     tokenize = prose_tokenizer(model, registry)
+    witnesses = reading_attestation_index(model.get("attestations", {}))
+    links = heading_links(model)
+    heading_targets = {edit["target"] for edit in links.values()}
     for node in semantic_layout(model, tokenize):
         if "literal" in node:
             literal = node["literal"]
@@ -260,6 +284,10 @@ def render_semantic(model: dict, registry: dict) -> str:
                 display = rf"\dicthead{{{display}}}"
             elif role == "subordinate_phonetic":
                 display = rf"\dictsubhead{{{display}}}"
+            if graph in links:
+                display = rf"\dictgroup{{{display}}}{{{links[graph]['target']}}}"
+            if graph in heading_targets:
+                display = rf"\hypertarget{{{graph}}}{{}}" + display
             nodes.append(display)
             continue
         if root := node.get("root"):
@@ -279,7 +307,7 @@ def render_semantic(model: dict, registry: dict) -> str:
         if model.get("mc_closeout") and reading.get("mc_review"):
             raise ValueError("Unresolved notation in an ordinary reading")
         nodes.append(rf"\dictreading{{{display_mc(reading)}}}")
-        if label := reading_attestation_label(reading, model["attestations"], registry):
+        if label := reading_attestation_label(witnesses[node["reading"]], registry):
             nodes.append(rf"\dictattestation{{{label}}}")
             labels.add(label)
         for role, *args in reading_gloss_surfaces(model, node, tokenize, registry):
@@ -304,6 +332,14 @@ def render_semantic(model: dict, registry: dict) -> str:
         if body.count(GRAPHIC_INVENTORY_END) != 1:
             raise ValueError("Graphic inventory list has no unique insertion point")
         body = body.replace(GRAPHIC_INVENTORY_END, "\n".join(rows) + "\n" + GRAPHIC_INVENTORY_END)
+    for edit in model.get("pass3", {}).get("inventory_edits", ()):
+        old = edit["original"]
+        if not old or body.count(old) != 1 or not edit["basis"].strip():
+            raise ValueError("Stale Pass 3 graphic inventory edit")
+        left, marker, tail = body.partition(r"\markright{Schuessler Series}")
+        if old not in left:
+            raise ValueError("Graphic inventory edit outside the inventory")
+        body = left.replace(old, edit["form"], 1) + marker + tail
     if labels:
         marker = r"\markright{Schuessler Series}"
         left, header, right = body.partition(marker)
@@ -423,6 +459,7 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
     """Check ordered lexical, comparative and footnote surfaces in emitted TeX."""
     expected = []
     tokenize = prose_tokenizer(model, registry)
+    witnesses = reading_attestation_index(model.get("attestations", {}))
     for node in model["layout"]:
         if graph := node.get("graph"):
             expected.append(("graph", model["occurrences"][graph]["graphic_expression"]))
@@ -434,7 +471,7 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
             if suppress_reading(node, reading):
                 continue
             expected.append(("reading", display_mc(reading)))
-            if label := reading_attestation_label(reading, model["attestations"], registry):
+            if label := reading_attestation_label(witnesses[rid], registry):
                 expected.append(("attestation", label))
             expected.extend(reading_gloss_surfaces(model, node, tokenize, registry))
         elif fid := node.get("footnote"):

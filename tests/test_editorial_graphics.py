@@ -1,4 +1,6 @@
 import json
+import shutil
+import subprocess
 import unittest
 from pathlib import Path
 import sys
@@ -13,10 +15,43 @@ from apply_graphic_transliteration_batch import (
 )
 from editorial_graphics import check_added_root, graphic_transliteration, root_anchor
 from migrate_editorial_inventory import replay
-from render_editorial_book import graphic_inventory_rows, render_semantic, verify_semantic_surfaces
+from render_editorial_book import MACROS, graphic_inventory_rows, heading_links, render_semantic, verify_semantic_surfaces
 
 
 class GraphicPresentationTests(unittest.TestCase):
+    def test_repeated_heading_links_to_the_earlier_occurrence_not_the_series(self):
+        first = {"series": "01-57", "role": "member", "graph_tokens": ["苴"],
+                 "graphic_expression": "苴"}
+        second = dict(first, role="subordinate_phonetic", graphic_expression=r"{\Large{苴}}")
+        edit = {"target": "first", "original": second["graphic_expression"], "basis": "Earlier lexical display."}
+        model = {"layout": [{"literal": r"\begin{document}"}, {"graph": "first"},
+                            {"literal": r"\begin{itemize}\item "}, {"graph": "repeat"},
+                            {"literal": r"\end{itemize}\end{document}"}],
+                 "occurrences": {"first": first, "repeat": second},
+                 "pass3": {"heading_links": {"repeat": edit}}}
+        tex = render_semantic(model, {"works": {}})
+        self.assertIn(r"\hypertarget{first}{}\dictgraph{苴}", tex)
+        self.assertIn(r"\dictgroup{\dictsubhead{\dictgraph{{\Large{苴}}}}}{first}", tex)
+        edit["target"] = "repeat"
+        with self.assertRaisesRegex(ValueError, "Invalid repeated heading link"):
+            heading_links(model)
+
+    @unittest.skipUnless(shutil.which("xelatex") and shutil.which("pdftotext"), "requires XeLaTeX and Poppler")
+    def test_repeat_heading_and_derivative_use_separate_pdf_lines(self):
+        tex = (r"\documentclass{article}\usepackage{hyperref}" + MACROS
+               + r"\begin{document}\hypertarget{earlier}{}Earlier."
+                 r"\begin{itemize}\item \dictgroup{Parent}{earlier}Derivative."
+                 r"\end{itemize}\end{document}")
+        with TemporaryDirectory() as directory:
+            path = Path(directory)
+            (path / "book.tex").write_text(tex, encoding="utf-8")
+            subprocess.run(["xelatex", "-no-shell-escape", "-halt-on-error", "-interaction=batchmode", "book.tex"],
+                           cwd=path, check=True, capture_output=True)
+            lines = subprocess.check_output(["pdftotext", "-layout", str(path / "book.pdf"), "-"],
+                                            text=True).splitlines()
+        self.assertTrue(any("Parent" in line and "see earlier entry" in line for line in lines))
+        self.assertTrue(any("Derivative" in line and "Parent" not in line for line in lines))
+
     def test_retired_inventory_note_is_removed_only_from_the_exact_review_row(self):
         inherited = r"\item 鼓 \textbf{tabur} --- (only in 鼛?)"
         model = {"series": {}, "occurrences": {}, "readings": {},
