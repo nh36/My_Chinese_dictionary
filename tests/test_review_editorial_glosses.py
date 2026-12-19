@@ -55,3 +55,19 @@ class ReviewEditorialGlossesTest(unittest.TestCase):
         self.edit["display"] = "xiəmH"
         with self.assertRaisesRegex(ValueError, "Stale Pass 3 reading/gloss anchor"):
             apply_decisions(self.model, self.decisions(), self.registry)
+
+    def test_secondary_reading_evidence_does_not_claim_a_historical_attestation(self):
+        self.registry["resources"] = {"bs": {"kind": "secondary_compilation"}}
+        self.edit["sources"] = [{"resource": "bs", "locator": "p. 2, row 4", "reading": "hiemH",
+                                 "relation": "secondary_reading", "basis": "Reading-specific English gloss."}]
+        apply_decisions(self.model, self.decisions(), self.registry)
+        self.assertEqual(gloss_queue(self.model)["items"], [])
+        self.assertEqual(self.model["attestations"], {})
+        self.assertEqual(source_labels(self.model, self.registry), {})
+
+    def test_secondary_evidence_for_different_reading_is_rejected(self):
+        self.registry["resources"] = {"bs": {"kind": "secondary_compilation"}}
+        self.edit["sources"] = [{"resource": "bs", "locator": "p. 2, row 4", "reading": "hiem",
+                                 "relation": "secondary_reading", "basis": "Distinct level reading."}]
+        with self.assertRaisesRegex(ValueError, "Invalid Pass 3 source"):
+            apply_decisions(self.model, self.decisions(), self.registry)

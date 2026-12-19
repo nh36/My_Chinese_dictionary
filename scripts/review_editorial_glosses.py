@@ -95,9 +95,16 @@ def apply_decisions(model, decisions, registry):
                 or not decision["sources"] or sum(s == sense for _, s in visible[rid]) != 1):
             raise ValueError(f"Stale Pass 3 reading/gloss anchor: {rid}")
         for source in decision["sources"]:
-            work, locator, cut, relation = (source[k] for k in ("work", "locator", "cut", "relation"))
-            if (work not in registry["works"] or not locator or not cut or not source["basis"].strip()
-                    or relation not in {"headed", "headed_cross_reference", "variant", "comparison"}):
+            work, resource, cut = (source.get(k) for k in ("work", "resource", "cut"))
+            locator, relation = source["locator"], source["relation"]
+            secondary = relation == "secondary_reading"
+            if (not locator.strip() or not source["basis"].strip()
+                    or (secondary and (work is not None or cut is not None
+                                       or resource not in registry.get("resources", {})
+                                       or source.get("reading") != display_mc(reading)))
+                    or (not secondary and (work not in registry["works"] or not cut
+                                           or relation not in {"headed", "headed_cross_reference",
+                                                               "variant", "comparison"}))):
                 raise ValueError(f"Invalid Pass 3 source: {rid}")
             if relation in {"headed", "headed_cross_reference"} and not any(
                     a["work"] == work and a["verification"] == "verified" and a["graph_relation"] == "exact"
@@ -115,7 +122,8 @@ def apply_decisions(model, decisions, registry):
     for rid, hold in overlays["holds"].items():
         reading = model["readings"][rid]
         graph = model["occurrences"][reading["occurrence"]]
-        if (rid not in visible or (graph["series"], graph["graph_tokens"], reading["transcription"])
+        if (rid in overlays["glosses"] or rid not in visible
+                or (graph["series"], graph["graph_tokens"], reading["transcription"])
                 != (hold["series"], [hold["graph"]], hold["original"]) or not hold["question"].strip()):
             raise ValueError(f"Stale Pass 3 scholarly hold: {rid}")
     for nid, rows in overlays["expressions"].items():
