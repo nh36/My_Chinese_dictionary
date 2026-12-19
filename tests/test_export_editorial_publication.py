@@ -66,7 +66,7 @@ class EditorialPublicationTests(unittest.TestCase):
                 {"archived_note": "archived"},
                 {"literal": "\n\\end{document}\n"},
             ],
-            "attestations": {"a": {"locator": private}},
+            "attestations": {"a": {"reading": "not-rendered", "locator": private}},
         }
         with patch("export_editorial_publication.validate_inventory"):
             tex, metadata = publication_payload(model, {"works": {}})
