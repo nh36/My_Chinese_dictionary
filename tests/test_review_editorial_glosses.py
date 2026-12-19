@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from render_editorial_book import reading_gloss_surfaces
 from review_editorial_glosses import apply_decisions, gloss_queue, source_labels
-from audit_editorial_surfaces import gloss_flags, prose_flags
+from audit_editorial_surfaces import gloss_flags, prose_flags, source_label_reason
 from editorial_model import earliest_verified, earliest_verified_work
 
 
@@ -143,6 +143,8 @@ class ReviewEditorialGlossesTest(unittest.TestCase):
 
     def test_expanded_screen_checks_multiple_clauses_without_flagging_glossed_compounds(self):
         for text, reason in (("an insect, in 蠷螋", "generic_compound"),
+                             ("bird called 鵁鶄", "generic_compound"),
+                             ("a plant known as 枳椇", "generic_compound"),
                              ("in the reversed form 䃊𥒰", "bare_citation"),
                              ("low; in the word 青瑣", "bare_citation"),
                              ("a plant, glossed 菩", "unexplained_definition"),
@@ -152,6 +154,7 @@ class ReviewEditorialGlossesTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertIn(reason, {flag["reason"] for flag in gloss_flags(text)})
         for text in ("mole cricket, in 螻蛄", "in 𪅖𪆷, a white egret",
+                     "a long-legged, crested bird called 鵁鶄",
                      "in 𥒰䃊, the name of a place outside a threshing ground",
                      "in 契丹, the name of the Khitan people"):
             with self.subTest(text=text):
@@ -163,3 +166,12 @@ class ReviewEditorialGlossesTest(unittest.TestCase):
         self.assertEqual({flag["reason"] for flag in prose_flags(text)},
                          {"qualification", "pronunciation_as_definition",
                           "production_language", "fanqie_wording"})
+
+    def test_source_queue_distinguishes_checked_nonhead_from_unchecked_lead(self):
+        reviewed = [{"relation": "variant", "work": "guangyun"}]
+        self.assertEqual(source_label_reason([], reviewed, None, None, None),
+                         "variant_or_comparison")
+        lead = {"verification": "unverified", "graph_relation": "exact"}
+        self.assertEqual(source_label_reason([lead], reviewed, None, None, None), "source_lead")
+        self.assertEqual(source_label_reason([lead], reviewed, None, None, {"question": "Which reading?"}),
+                         "reading_uncertain")

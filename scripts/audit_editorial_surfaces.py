@@ -22,9 +22,9 @@ from render_editorial_book import (footnote_surface, graphic_inventory_rows, hea
 
 HAN = r"[\u3400-\u9fff\U00020000-\U000323af]"
 CITATION = re.compile(
-    rf"\b(?:in|used (?:in|for)|only in|see|(?:same|written) as)\s+"
+    rf"\b(?:in|used (?:in|for)|only in|see|called|known as|(?:same|written) as)\s+"
     rf"(?:(?:the\s+)?(?:word|phrase|compound|expression|reversed form|name|form)\s+)?({HAN}+)", re.I)
-GENERIC = re.compile(r"\b(?:an?|some|a kind of)\s+(?:insect|bird|fish|plant|herb|tree|animal|thing|word|"
+GENERIC = re.compile(r"\b(?:(?:an?|some|a kind of)\s+)?(?:insect|bird|fish|plant|herb|tree|animal|thing|word|"
                      r"object|name|place|sound|vessel|expression)\s*[,;:]?\s*$", re.I)
 UNKNOWN = re.compile(r"\b(?:unknown|unexplained|undefined|(?:of )?uncertain meaning|sense uncertain|"
                      r"without (?:a |separate )*(?:gloss|definition)|"
@@ -101,12 +101,27 @@ def stable_locator(row, counts):
     return sha256(json.dumps([key, counts[key]], ensure_ascii=False).encode()).hexdigest()[:24]
 
 
+def source_label_reason(witnesses, reviewed_sources, label, work, hold):
+    if label:
+        return "work_label"
+    if work:
+        return "verified_work_without_label"
+    if any(w["verification"] == "verified" and w["graph_relation"] == "exact" for w in witnesses):
+        return "work_chronology_unresolved"
+    relations = [w["graph_relation"] for w in witnesses] + [s["relation"] for s in reviewed_sources]
+    if relations and all(r in {"variant", "comparison"} for r in relations):
+        return "variant_or_comparison"
+    if hold:
+        return "reading_uncertain"
+    return "source_lead" if relations else "no_witness_checked"
+
+
 def collect_surfaces(model, registry, document):
     rows = []
     tokenize = prose_tokenizer(model, registry)
     witnesses = reading_attestation_index(model["attestations"])
     holds = model.get("pass3", {}).get("holds", {})
-    source_reviews = model.get("pass3", {}).get("source_reviews", {})
+    overlays = model.get("pass3", {})
     links = heading_links(model)
     current_series = None
     current_graph = None
@@ -122,13 +137,9 @@ def collect_surfaces(model, registry, document):
                         reading=rid, layout=index)
             work = earliest_verified_work(witnesses[rid])
             label = reading_attestation_label(witnesses[rid], registry)
-            status = ("work_label" if label else "verified_work_without_label" if work else
-                      "work_chronology_unresolved" if any(w["verification"] == "verified"
-                                                          and w["graph_relation"] == "exact" for w in witnesses[rid])
-                      else "variant_or_comparison" if witnesses[rid] and all(
-                          w["graph_relation"] in {"variant", "comparison"} for w in witnesses[rid])
-                      else "source_lead" if witnesses[rid] or rid in source_reviews
-                      else "reading_uncertain" if rid in holds else "no_witness_checked")
+            reviewed_sources = [source for kind in ("source_reviews", "glosses")
+                                for source in overlays.get(kind, {}).get(rid, {}).get("sources", [])]
+            status = source_label_reason(witnesses[rid], reviewed_sources, label, work, holds.get(rid))
             rows.append(dict(site, kind="lexical_reading", inherited=reading["transcription"],
                              published=display_mc(reading), label=label, label_reason=status, work=work))
             surfaces = list(reading_gloss_surfaces(model, node, tokenize, registry))
