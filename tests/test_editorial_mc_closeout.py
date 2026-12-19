@@ -105,3 +105,11 @@ class EditorialMCCloseoutTests(unittest.TestCase):
                 audit_mc_surfaces(prefix + body + bypass)
         old = r"printed yieṅ is comparative. The inherited \dictprosemc{yengX} differs from the received reading of 郢."
         self.assertIn(r"Baxter \dictmcquote{yengX}", revise_prose(old))
+
+    def test_unmarked_middle_chinese_in_footnote(self):
+        with self.assertRaisesRegex(ValueError, "Unmarked Middle Chinese in footnote"):
+            audit_mc_surfaces(r"\begin{document}\dictcharfootnote{a}{The reading is yieṅX.}")
+
+    def test_unmarked_middle_chinese_in_commentary(self):
+        with self.assertRaisesRegex(ValueError, "Unmarked Middle Chinese in commentary"):
+            audit_mc_surfaces(r"\begin{document}\dictcommentary{The entering reading is ḫak.}")

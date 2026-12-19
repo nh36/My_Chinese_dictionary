@@ -14,9 +14,21 @@ The public [all-chapter review edition](https://github.com/nh36/My_Chinese_dicti
 
 Scholarly English is a concern throughout, but not a wholesale revision in Pass 1. The author accepted Pass 1 and authorized Pass 2. A decision to share a review PDF is not approval to replace the canonical edition or to begin Pass 3.
 
+## Pass 3: reading-specific glosses
+
+Nathan reviewed the 411-page Pass 2 proof at `fa741dfdb936e9470414394867c92fd60147dcec` and authorized Pass 3. The [first working proof](https://github.com/nh36/My_Chinese_dictionary/releases/tag/pass-3-gloss-checkpoint-1) is a new checkpoint; it does not replace a historical or canonical edition.
+
+The queue starts from 14,181 visible reading occurrences, excluding both suppressed Pass 2 displays. It uses the reviewed MC form for reading the queue and retains the raw form and stable reading, graph and source IDs. The first tranche reviewed **28 readings** across 35-20 and 01-01: **12 missing glosses filled** (2,271 → 2,259); the remaining 16 inherited glosses were corrected, refined or verified. The expression screen flags candidates, not confirmed omissions: 27 → 26 after translating 01-08 胠篋 as “Prising Open Chests” where the *Zhuāngzǐ* title is cited.
+
+**DEF-009:** 𥁔 `phiəmH` at 孚梵切 now reads “a cup”, not “overflow, a spelling of 氾”. Its local note identifies the *Sòngběn* and *Zécúntáng* readings of 上同. In the same group, 泛's 孚梵切 gloss is “float on water”; the 房法切 reading means “the sound of water”. In 01-01, 䀇 gains “a vessel” and a local note explaining the citation under 𥂩, without settling the disputed bronze identification.
+
+**Source-label coverage:** GY 59 → 84; JY remains 0. Exact separately headed entries (including an explicit 上同 under its own head) can earn a label under the existing earliest-currently-verified rule. A variant cited in another graph's entry, such as 䀇 under 𥂩 or 泛 under 覂 at 方勇切, does not acquire that label just because it supports a gloss.
+
+Two decisions remain in the first 01-01 tranche: whether to print a qualified 王𤓰 “a kind of gourd” comparison on inherited 菇 `ku` without a separately located exact head under 攻乎切; and whether inherited unaspirated 苦 `kuX` is independently supported, distinct from exact 康杜切 `khuX`. Neither gets an inferred exact-source label. Continue with secure unglossed readings in series order; leave lexical convergence to Pass 4. The pilot puts witness details in reading-local notes; systematic apparatus is still Pass 5. Column balance, commentary spacing, and the extra note depth are logged in DEF-006 for Pass 6.
+
 ## Pass 2 closeout: Hill 2023
 
-The [current review proof](https://github.com/nh36/My_Chinese_dictionary/releases/tag/pass-2-hill-2023-review) uses Hill’s [2023 Indological transcription](https://doi.org/10.1163/19606028-bja10028), §§3.1–3.5, with the authorial clarification that Baxter initial `y` supplies both initial `y` and division III `i`. Thus `yengX` is `yieṅX`, not `yeṅX`. The [134-occurrence list](../reports/pass_2_initial_y_displays.csv) includes lexical and cut displays, the suppressed duplicate, and the separately labeled quotation. Literal published spellings remain unchanged in the fixtures. Pass 2 is closed awaiting authorial review. The review does not replace the canonical edition; Pass 3 has not begun.
+The [reviewed Pass 2 proof](https://github.com/nh36/My_Chinese_dictionary/releases/tag/pass-2-hill-2023-review) uses Hill’s [2023 Indological transcription](https://doi.org/10.1163/19606028-bja10028), §§3.1–3.5, with the authorial clarification that Baxter initial `y` supplies both initial `y` and division III `i`. Thus `yengX` is `yieṅX`, not `yeṅX`. The [134-occurrence list](../reports/pass_2_initial_y_displays.csv) includes lexical and cut displays, the suppressed duplicate, and the separately labeled quotation. Literal published spellings remain unchanged in the fixtures. This review does not replace the canonical edition.
 
 曉 is `h`, 影 is `・` (U+30FB), and 匣 and 云 are `ḫ`. In 16-08, 24-14, 36-14 and 37-04, the exact *Guǎngyùn* category distinguishes inherited 云 spellings with `y-` from the true palatal glide. Rounded rank IV is reviewed against the historical category and an exact inherited/Baxter reading pair, not inferred from a similar sequence of Roman letters. Graphic labels, their U+00B7 separator, Old Chinese, and literal source quotations are unchanged by this policy.
 

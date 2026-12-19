@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
-  "active_pass": 2,
-  "checkpoint": 5,
+  "active_pass": 3,
+  "checkpoint": 6,
+  "pass_3_progress": {
+    "status": "in_progress",
+    "reviewed_pass_2_baseline": "fa741dfdb936e9470414394867c92fd60147dcec",
+    "first_checkpoint_series": ["35-20", "01-01", "01-08"],
+    "readings_reviewed": 28,
+    "missing_glosses_filled": 12,
+    "missing_glosses_remaining": 2259,
+    "expression_candidates_remaining": 26,
+    "source_labels_earned": {"GY": 25, "JY": 0},
+    "source_labels_visible": {"GY": 84, "JY": 0},
+    "first_proof": "pass-3-gloss-checkpoint-1"
+  },
   "pass_2_standardization": {
-    "status": "closed_awaiting_authorial_review",
+    "status": "authorially_reviewed",
+    "reviewed_baseline": "fa741dfdb936e9470414394867c92fd60147dcec",
     "supersedes_review_checkpoint": "db7f5caf3",
     "display_standard": "Hill 2023 §§3.1–3.5 (10.1163/19606028-bja10028), with authorial clarification y-i for Baxter initial y",
     "notation": {
@@ -120,12 +133,12 @@
     }
   ],
   "deferred": [
-    {"id": "DEF-003", "pass": 3, "status": "deferred", "issue": "Unglossed readings and Chinese expressions quoted without definitions."},
+    {"id": "DEF-003", "pass": 3, "status": "in_progress", "issue": "Review the visible reading gloss queue and Chinese expressions quoted without definitions. Keep display-only equivalences separate from Pass 4 lexical identity."},
     {"id": "DEF-004", "pass": 4, "status": "deferred", "issue": "Whether paired or variant graphic forms share a lexical item is not decided by a transliteration collision."},
     {"id": "DEF-005", "pass": 5, "status": "deferred", "issue": "Scope and recovery of substantive original footnotes."},
-    {"id": "DEF-006", "pass": 6, "status": "deferred", "issue": "Column crowding, commentary size and line spacing, including review proof p. 184."},
+    {"id": "DEF-006", "pass": 6, "status": "deferred", "issue": "Column crowding, commentary size, line spacing and the effect of local note depth on column balance, after the systematic footnote pass. The MC 影 glyph spacing is a separate Pass 3 correction."},
     {"id": "DEF-007", "pass": 7, "status": "deferred", "issue": "Historical identities of unclear components, including 𦣞 and 𭯍; distinguish received structure from palaeographic formation."},
     {"id": "DEF-008", "pass": null, "status": "deferred", "issue": "Scholarly English throughout; remove internal editorial terminology and reconsider cut as a noun without wholesale rewriting during Pass 1."},
-    {"id": "DEF-009", "pass": 3, "status": "deferred", "issue": "Correct the exact gloss of 35-20 𥁔 at 孚梵. Songben 454b and Zechuntang 3179.5 both refer back to 䀀 'cup'; inherited 'overflow' belongs to following 氾 in these witnesses. Preserve the existing reading. See the edition links in the campaign record."}
+    {"id": "DEF-009", "pass": 3, "status": "implemented", "issue": "35-20 𥁔 at 孚梵切 retains phiəmH and prints 'a cup'. Sòngběn 454b and Zécúntáng 3179.5 both refer back to 䀀; 'overflow' belongs to the following 氾. The reading-local note records both witnesses."}
   ]
 }

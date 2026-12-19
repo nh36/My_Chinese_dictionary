@@ -34,9 +34,15 @@ MACROS = r"""
 \newcommand{\dictscript}[1]{\raisebox{0.65ex}{\normalfont\dictsize{8}{10}#1}}
 \newcommand{\dicttranslit}[1]{{\rmfamily\dictsize{14}{17}\let\textsuperscript\dictscript#1}}
 \newcommand{\dicttranslitcomparison}[1]{\mbox{{\dictsize{10}{12}inherited comparison: }\dicttranslit{#1}}}
-\newcommand{\dictreading}[1]{{\fontsize{12}{14}\selectfont\itshape#1}}
+\ExplSyntaxOn
+\NewDocumentCommand{\dictreading}{m}
+  {{\fontsize{12}{14}\selectfont\itshape
+    \tl_if_head_eq_charcode:nNTF {#1} ・
+      {\makebox[.5em][c]{・}\tl_tail:n {#1}} {#1}}}
+\ExplSyntaxOff
 \newcommand{\dictprosemc}[1]{\dictreading{#1}}
 \newcommand{\dictmcquote}[1]{\textup{`#1'}}
+\newcommand{\dictgraphicquote}[1]{\textup{#1}}
 \newcommand{\dictcomparison}[2]{\dictgraph{#1} #2}
 \newcommand{\dictgloss}[1]{{\dictsize{10}{12}`#1'}}
 \newcommand{\dictattestation}[1]{\raisebox{-0.3ex}{\normalfont\dictsize{8}{10}#1}}
@@ -168,17 +174,46 @@ def semantic_layout(model: dict, tokenize):
                 commentary = note["kind"] == "published_series_commentary"
                 if commentary:
                     yield {"literal": r"\dictcommentary{"}
-                yield from tokenize(reviewed_prose(note))
+                text = pass3_prose(model, note_id, reviewed_prose(note))
+                yield from tokenize(text)
                 if commentary:
                     yield {"literal": "}"}
         else:
             yield node
 
 
+def pass3_prose(model, note_id, text):
+    for edit in model.get("pass3", {}).get("commentary", {}).get(note_id, ()):
+        if text.count(edit["original"]) != 1 or not edit["basis"]:
+            raise ValueError(f"Stale Pass 3 prose edit: {note_id}")
+        text = text.replace(edit["original"], edit["form"], 1)
+    return text
+
+
+def footnote_surface(model, registry, tokenize, footnote):
+    text = semantic_footnote(model["notes"], footnote)
+    # These two inherited footnotes explicitly discuss graphic abstractions.
+    text = text.replace("The provisional lateral leṅ follows", r"The provisional lateral \dictgraphicquote{leṅ} follows")
+    text = text.replace(r"我 {\large{ṅay}} could", r"我 {\large{\dictgraphicquote{ṅay}}} could")
+    return ("charfootnote", alphabetic_marker(model["notes"][footnote]["number"]),
+            title_markup(pass3_prose(model, footnote, text), tokenize, registry))
+
+
 def transliteration_surface(record: dict) -> tuple[str, str]:
     role = ("translitcomparison" if record.get("graphic_presentation", {}).get("comparison_only")
             else "translit")
     return role, graphic_transliteration(record)
+
+
+def reading_gloss_surfaces(model, node, tokenize, registry):
+    edit = model.get("pass3", {}).get("glosses", {}).get(node["reading"])
+    sense = node.get("sense")
+    if edit and sense == edit["original_sense"]:
+        yield "gloss", title_markup(edit["english"], tokenize, registry)
+        if note := edit.get("public_note"):
+            yield "charfootnote", note["marker"], title_markup(note["text"], tokenize, registry)
+    elif sense:
+        yield "gloss", title_markup(model["senses"][sense]["english"], tokenize, registry)
 
 
 def render_semantic(model: dict, registry: dict) -> str:
@@ -235,9 +270,8 @@ def render_semantic(model: dict, registry: dict) -> str:
                 nodes.append(r",\space ")
             continue
         if footnote := node.get("footnote"):
-            note = model["notes"][footnote]
-            body = title_markup(semantic_footnote(model["notes"], footnote), tokenize, registry)
-            nodes.append(rf"\dictcharfootnote{{{alphabetic_marker(note['number'])}}}{{{body}}}")
+            _, marker, body = footnote_surface(model, registry, tokenize, footnote)
+            nodes.append(rf"\dictcharfootnote{{{marker}}}{{{body}}}")
             continue
         reading = model["readings"][node["reading"]]
         if suppress_reading(node, reading):
@@ -248,8 +282,9 @@ def render_semantic(model: dict, registry: dict) -> str:
         if label := reading_attestation_label(reading, model["attestations"], registry):
             nodes.append(rf"\dictattestation{{{label}}}")
             labels.add(label)
-        if sense := node.get("sense"):
-            nodes.append(r"\space\dictgloss{" + title_markup(model["senses"][sense]["english"], tokenize, registry) + "}")
+        for role, *args in reading_gloss_surfaces(model, node, tokenize, registry):
+            nodes.append((r"\space" if role == "gloss" else "") + rf"\dict{role}" +
+                         "".join("{" + arg + "}" for arg in args))
         nodes.append(node.get("italic_suffix", ""))
     text = "".join(nodes)
     head, sep, body = text.partition(r"\begin{document}")
@@ -291,6 +326,10 @@ def render_semantic(model: dict, registry: dict) -> str:
         body = body.replace(division, r"Division III is written \texttt{i}, including after the palatal "
                             r"glide initial \texttt{y}. For example, Baxter \dictmcquote{yengX} is "
                             r"\dictprosemc{yieṅX}.")
+        if model.get("pass3"):
+            body = body.replace("Pass 2 Review Edition --- Pending Authorial Approval", "Pass 3 Working Review")
+            body = body.replace("Corrected Middle Chinese transcription. This is not the canonical edition.",
+                                "Reading-specific glosses and local notes. This is not the canonical edition.")
     document = head + MACROS + sep + body
     if model.get("mc_closeout"):
         audit_mc_surfaces(document)
@@ -349,18 +388,22 @@ def audit_mc_surfaces(document, *, analyses=None):
                 analyses.append({"macro": macro, "line": line,
                                  "form": form, **analysis})
         counts[macro] = counts.get(macro, 0) + 1
-    for match in re.finditer(r"\\dictcommentary\{", body):
+    for match in re.finditer(r"\\(dictcommentary|dictcharfootnote)\{", body):
         prose, _ = parse_braced(body, match.end() - 1)
-        prose = re.sub(r"\\dict(?:reading|fanqie|prosemc|mcquote|translit|work)\{[^{}]+\}", "", prose)
+        if match[1] == "dictcharfootnote":
+            _, end = parse_braced(body, match.end() - 1)
+            prose, _ = parse_braced(body, end)
+        scope = "footnote" if match[1] == "dictcharfootnote" else "commentary"
+        prose = re.sub(r"\\dict(?:reading|fanqie|prosemc|mcquote|graphicquote|translit|work)\{[^{}]+\}", "", prose)
         for token in re.findall(r"(?<![\w\\-])[a-zəɨṅḫśṣẓṭṇñḍź・XH]+(?!\w)", prose):
             if re.search(r"[a-z][XH]$", token):
-                raise ValueError(f"Unmarked Middle Chinese in commentary: {token!r}")
+                raise ValueError(f"Unmarked Middle Chinese in {scope}: {token!r}")
             if re.search(r"[əɨṅḫśṣẓṭṇñḍź・]|[a-z][XH]$", token):
                 try:
                     validate_mc_display(token)
                 except ValueError:
                     continue
-                raise ValueError(f"Unmarked Middle Chinese in commentary: {token!r}")
+                raise ValueError(f"Unmarked Middle Chinese in {scope}: {token!r}")
     return counts
 
 
@@ -393,12 +436,12 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
             expected.append(("reading", display_mc(reading)))
             if label := reading_attestation_label(reading, model["attestations"], registry):
                 expected.append(("attestation", label))
+            expected.extend(reading_gloss_surfaces(model, node, tokenize, registry))
         elif fid := node.get("footnote"):
-            expected.append(("charfootnote", alphabetic_marker(model["notes"][fid]["number"]),
-                             title_markup(semantic_footnote(model["notes"], fid), tokenize, registry)))
+            expected.append(footnote_surface(model, registry, tokenize, fid))
         elif cid := node.get("comparison"):
             expected.append(("comparison", *comparison_arguments(model["comparisons"][cid])))
-        if sense := node.get("sense") or node.get("sense_display"):
+        if sense := node.get("sense_display"):
             expected.append(("gloss", title_markup(model["senses"][sense]["english"], tokenize, registry)))
     if comments_removed:
         expected = [tuple(remove_comment_text(value) for value in surface) for surface in expected]

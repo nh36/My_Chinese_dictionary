@@ -1,0 +1,57 @@
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+
+from render_editorial_book import reading_gloss_surfaces
+from review_editorial_glosses import apply_decisions, gloss_queue, source_labels
+
+
+class ReviewEditorialGlossesTest(unittest.TestCase):
+    def setUp(self):
+        self.registry = {"works": {"guangyun": {"label": "GY", "date_range": [1008, 1008]}}}
+        self.model = {
+            "occurrences": {"graph": {"series": "35-20", "graph_tokens": ["𥁔"]},
+                            "hidden": {"series": "07-14", "graph_tokens": ["緹"]}},
+            "readings": {
+                "r": {"occurrence": "graph", "transcription": "xiemH", "gloss_status": "missing",
+                      "mc_display": {"original": "xiemH", "form": "hiemH", "basis": "exact record"},
+                      "earliest_attestation": {"status": "not_established", "attestation": None}},
+                "s": {"occurrence": "hidden", "transcription": "thegX", "gloss_status": "missing"},
+            },
+            "layout": [{"reading": "r", "italic_prefix": r"\textit{"},
+                       {"reading": "s", "italic_prefix": r"\textit{",
+                        "mc_suppress": {"reading": "s", "original": "thegX", "basis": "malformed"}}],
+            "attestations": {}, "senses": {}, "notes": {}, "exceptions": [],
+        }
+        self.edit = {"series": "35-20", "graph": "𥁔", "original": "xiemH", "display": "hiemH",
+                     "original_sense": None, "previous_english": None, "english": "a cup",
+                     "sources": [{"work": "guangyun", "locator": "3179.5", "cut": "孚梵切",
+                                  "relation": "headed_cross_reference", "basis": "上同"}],
+                     "public_note": {"marker": "G1", "text": "Same as above."}}
+
+    def decisions(self):
+        return {"glosses": {"r": self.edit}, "holds": {}, "expressions": {}, "commentary": {}}
+
+    def test_queue_uses_visible_reviewed_notation_and_preserves_inherited_form(self):
+        item, = gloss_queue(self.model)["items"]
+        self.assertEqual((item["reading"], item["original"], item["display"]), ("r", "xiemH", "hiemH"))
+        apply_decisions(self.model, self.decisions(), self.registry)
+        self.assertEqual(gloss_queue(self.model)["items"], [])
+        self.assertEqual(source_labels(self.model, self.registry), {"GY": 1})
+        self.assertEqual(self.model["readings"]["r"]["transcription"], "xiemH")
+        gloss, note = reading_gloss_surfaces(self.model, self.model["layout"][0],
+                                            lambda t: [{"literal": t}], self.registry)
+        self.assertEqual((gloss, note), (("gloss", "a cup"), ("charfootnote", "G1", "Same as above.")))
+
+    def test_variant_can_gloss_but_does_not_earn_an_exact_source_label(self):
+        self.edit["sources"][0]["relation"] = "variant"
+        apply_decisions(self.model, self.decisions(), self.registry)
+        self.assertEqual(gloss_queue(self.model)["items"], [])
+        self.assertEqual(source_labels(self.model, self.registry), {})
+
+    def test_stale_reviewed_reading_rejects_decision(self):
+        self.edit["display"] = "xiəmH"
+        with self.assertRaisesRegex(ValueError, "Stale Pass 3 reading/gloss anchor"):
+            apply_decisions(self.model, self.decisions(), self.registry)
