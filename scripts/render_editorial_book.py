@@ -12,6 +12,7 @@ import subprocess
 from tempfile import TemporaryDirectory
 
 from editorial_graphics import graphic_transliteration, reviewed_literal_layer
+from editorial_mc_display import apply_prose_edits, cut_form, cut_surface, display_mc
 from editorial_model import FANQIE_CLAUSES, title_aliases, validate_inventory
 from editorial_store import load_inventory
 from inventory_tex import parse_braced, split_latex_comment
@@ -33,6 +34,7 @@ MACROS = r"""
 \newcommand{\dicttranslit}[1]{{\rmfamily\dictsize{14}{17}\let\textsuperscript\dictscript#1}}
 \newcommand{\dicttranslitcomparison}[1]{\mbox{{\dictsize{10}{12}inherited comparison: }\dicttranslit{#1}}}
 \newcommand{\dictreading}[1]{{\fontsize{12}{14}\selectfont\itshape#1}}
+\newcommand{\dictprosemc}[1]{\dictreading{#1}}
 \newcommand{\dictcomparison}[2]{\dictgraph{#1} #2}
 \newcommand{\dictgloss}[1]{{\dictsize{10}{12}`#1'}}
 \newcommand{\dictattestation}[1]{\raisebox{-0.3ex}{\normalfont\dictsize{8}{10}#1}}
@@ -112,19 +114,19 @@ def reviewed_prose(note: dict) -> str:
         if clause["kind"] in FANQIE_CLAUSES:
             cut = clause["fanqie"]
             fragments.append(clause["original"].removesuffix(cut))
-            fragments.append(render_fanqie(clause["transcription"], cut))
+            fragments.append(render_fanqie(cut_form(clause), cut))
         elif clause["kind"] == "reviewed_unpaired_fanqie":
             cut = clause["fanqie"]
             fragments.append(clause["original"].removesuffix(cut))
-            if "pass2" in clause:
-                fragments.append(render_fanqie(clause["pass2"]["transcription"], cut))
+            if form := cut_form(clause):
+                fragments.append(render_fanqie(form, cut_surface(clause)))
             else:
                 fragments.append(rf"\dictcut{{{cut}}}")
         else:
             fragments.append(clause["public"])
         cursor = clause["end"]
     fragments.append(text[cursor:])
-    return "".join(fragments)
+    return apply_prose_edits("".join(fragments), note.get("mc_prose_edits", ()))
 
 
 def semantic_footnote(notes: dict, nid: str) -> str:
@@ -186,7 +188,7 @@ def render_semantic(model: dict, registry: dict) -> str:
                 if node.get("kind") != "legacy_presentation":
                     raise ValueError("Invalid reviewed legacy graphic layer")
                 literal = reviewed_literal_layer(literal, *edit)
-            nodes.append(literal)
+            nodes.append(apply_prose_edits(literal, node.get("mc_prose_edits", ())))
             continue
         if work := node.get("work"):
             nodes.append(rf"\dictwork{{{registry['works'][work]['pinyin']}}}")
@@ -227,7 +229,7 @@ def render_semantic(model: dict, registry: dict) -> str:
             nodes.append(rf"\dictcharfootnote{{{alphabetic_marker(note['number'])}}}{{{body}}}")
             continue
         reading = model["readings"][node["reading"]]
-        nodes.append(rf"\dictreading{{{reading['transcription']}}}")
+        nodes.append(rf"\dictreading{{{display_mc(reading)}}}")
         if label := reading_attestation_label(reading, model["attestations"], registry):
             nodes.append(rf"\dictattestation{{{label}}}")
             labels.add(label)
@@ -287,7 +289,7 @@ def verify_semantic_surfaces(model: dict, registry: dict, document: str, *,
                 model["occurrences"][node["occurrence"]]["transliterations"][root]))
         elif rid := node.get("reading"):
             reading = model["readings"][rid]
-            expected.append(("reading", reading["transcription"]))
+            expected.append(("reading", display_mc(reading)))
             if label := reading_attestation_label(reading, model["attestations"], registry):
                 expected.append(("attestation", label))
         elif fid := node.get("footnote"):

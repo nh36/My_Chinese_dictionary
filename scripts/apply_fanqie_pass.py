@@ -12,6 +12,7 @@ import re
 
 from audit_editorial_inventory import fanqie_review, suffixless_fanqie_screen
 from editorial_fanqie import ANNOTATED_FANQIE, FANQIE, spellers, split_hill
+from editorial_mc_display import cut_form, display_mc
 from editorial_model import FANQIE_CLAUSES, has_inherited_cut_source, validate_inventory
 from editorial_store import ROOT, load_inventory, write_store
 
@@ -38,7 +39,10 @@ class CutNetwork:
             if not work or not (attestation["verification"] == "verified" or has_inherited_cut_source(attestation)):
                 continue
             pair = spellers(cut)
-            form = model["readings"][attestation["reading"]]["transcription"]
+            reading = model["readings"][attestation["reading"]]
+            if reading.get("mc_review"):
+                continue
+            form = display_mc(reading)
             parts = split_hill(form)
             if not pair or not parts or ANNOTATED_FANQIE.fullmatch(cut):
                 continue
@@ -81,7 +85,7 @@ def clause_anchor(clause: dict) -> str:
     return sha256(clause["original"].encode("utf-8")).hexdigest()
 
 
-def run_pass(model: dict, decisions: dict) -> dict:
+def run_pass(model: dict, decisions: dict, *, audit_existing: bool = False) -> dict:
     network = CutNetwork(model)
     counts = Counter()
     validation = Counter()
@@ -99,26 +103,32 @@ def run_pass(model: dict, decisions: dict) -> dict:
             pair = spellers(cut)
             style = ("annotated" if ANNOTATED_FANQIE.fullmatch(cut) else
                      "explicit" if FANQIE.fullmatch(cut) else "bare")
-            if kind in FANQIE_CLAUSES:
+            if kind in FANQIE_CLAUSES or (audit_existing and cut_form(clause)):
                 counts[style, "accepted"] += 1
-                work = clause.get("work") or model["attestations"][clause["support"][0]].get("work")
+                if "editorial_cut" in clause:
+                    work = clause["editorial_cut"]["work"]
+                    pair = spellers(clause["editorial_cut"].get("analysis_cut", cut))
+                elif "pass2" in clause:
+                    work = clause["pass2"]["phonology"]["work"]
+                else:
+                    work = clause.get("work") or model["attestations"][clause["support"][0]].get("work")
                 result = network.analyze(work, pair) if work and pair else {}
                 selection = result.get("selection")
                 if selection:
-                    validation["exact_corroborated_agreement" if selection["reading"] == clause["transcription"]
+                    validation["exact_corroborated_agreement" if selection["reading"] == cut_form(clause)
                                else "exact_corroborated_difference"] += 1
-                    if selection["reading"] != clause["transcription"]:
-                        disagreements.append({**location, "work": work, "accepted": clause["transcription"],
+                    if selection["reading"] != cut_form(clause):
+                        disagreements.append({**location, "work": work, "accepted": cut_form(clause),
                                               "method": "exact_with_role_corroboration",
                                               "automatic": selection["reading"], "basis": selection})
                 candidates = result.get("held_out", [])
                 if len(candidates) != 1:
                     validation["no_unique_supported_result"] += 1
-                elif candidates == [clause["transcription"]]:
+                elif candidates == [cut_form(clause)]:
                     validation["agreement"] += 1
                 else:
                     validation["difference_retained"] += 1
-                    disagreements.append({**location, "work": work, "accepted": clause["transcription"],
+                    disagreements.append({**location, "work": work, "accepted": cut_form(clause),
                                           "method": "pair_held_out", "automatic": candidates[0], "exact": result["exact"],
                                           "upper": result["upper"], "lower": result["lower"]})
                 continue
@@ -151,6 +161,8 @@ def run_pass(model: dict, decisions: dict) -> dict:
                 counts[style, "new"] += 1
             else:
                 unresolved.append({**location, "reason": clause["reason"],
+                                   **({"editorial_hold": clause["philological_hold"]}
+                                      if "philological_hold" in clause else {}),
                                    "source_candidates": {work: item["exact"] for work, item in options.items()
                                                          if item["exact"]}})
                 suggestions.append({**location, "anchor": clause_anchor(clause), "original": clause["original"],
@@ -179,11 +191,15 @@ def main() -> None:
     parser.add_argument("--decisions", type=Path)
     parser.add_argument("--audit", type=Path, required=True, help="restricted audit with exact occurrence evidence")
     parser.add_argument("--store", type=Path)
+    parser.add_argument("--audit-existing", action="store_true", help="audit the current, already edited store")
     args = parser.parse_args()
+    if args.audit_existing and (args.decisions or args.store):
+        parser.error("--audit-existing does not modify or export a store")
     model = load_inventory(args.inventory)
     registry = json.loads((ROOT / "data/editorial/lexicographical_sources.json").read_text())
     validate_inventory(model, registry)
-    audit = run_pass(model, json.loads(args.decisions.read_text()) if args.decisions else {})
+    audit = run_pass(model, json.loads(args.decisions.read_text()) if args.decisions else {},
+                     audit_existing=args.audit_existing)
     if args.store:
         write_store(model, args.store, registry)
     with args.audit.open("x", encoding="utf-8") as file:

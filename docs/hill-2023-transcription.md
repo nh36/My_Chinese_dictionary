@@ -43,6 +43,23 @@ data source, not transcription accuracy. They also include the intentionally
 changed initial-y and rounded-chongniu policies and must not be used to adjust
 the published rules to the spreadsheet.
 
+### Working dictionary
+
+The [Pass 2 closeout](second-editorial-campaign.md#pass-2-closeout-hill-2023)
+uses the published scheme in the review edition, not in the frozen replay
+or the canonical build. `scripts/standardize_editorial_mc.py` generates
+occurrence-level `mc_display` fields without changing the inherited reading,
+gloss IDs, or source verification. It uses exact paired historical spelling
+evidence and exact cut or speller-category evidence, not a graph-only join.
+Manual decisions are anchored to the inherited reading or the exact note
+clause. The review renderer and `scripts/apply_fanqie_pass.py --audit-existing`
+use the same decision; unresolved readings do not train the cut network.
+
+The rounded rank-IV `ywi` sequence remains an editorial extension of the
+paper’s `yi` convention, recorded where used. Editorial interpretations
+of annotated or cross-edition cuts are separate from notation decisions;
+their transmitted surfaces and source evidence remain inspectable.
+
 ### Reverse conversion
 
 `reverse()` searches normalized Baxter spellings through the same forward

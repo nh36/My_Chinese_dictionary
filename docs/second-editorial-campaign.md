@@ -14,7 +14,24 @@ The public [all-chapter review edition](https://github.com/nh36/My_Chinese_dicti
 
 Scholarly English is a concern throughout, but not a wholesale revision in Pass 1. The author accepted Pass 1 and authorized Pass 2. A decision to share a review PDF is not approval to replace the canonical edition or to begin Pass 3.
 
-## Pass 2 handoff
+## Pass 2 closeout: Hill 2023
+
+The [current review proof](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-2-hill-2023-review/book.pdf) uses Hill’s [2023 Indological transcription](https://doi.org/10.1163/19606028-bja10028), §§3.1–3.5. Pass 2 is closed for authorial review. The previous proof is archival; neither review supplants the canonical edition, and Pass 3 has not begun.
+
+The audit recorded **1,285 changed lexical displays** and **142 notation updates to previously paired cuts**. Twenty-eight of the lexical changes needed a full-syllable decision beyond changing the initial or directly converting an identified Baxter spelling; these include the rounded chóngniǔ treatment of 蜎 in 23-17 (`qiwienX` → `・ywienX`, supported by the exact Mand2MC/Baxter pair), not a change to `・iwienX` by initial substitution alone. In particular, 曉 is `h`, 影 is `・` (U+30FB), and 匣 is `ḫ`. A matching inherited `h` alone is not evidence: the exact paired historical reading, the source's identified small rhyme, or supporting work-specific speller evidence is required. Cited source spellings, graphic labels, and Old Chinese are not normalized by this rule.
+
+The new phonological interpretations account for **eight more citation occurrences**, independently of notation. Of the original reviewed scope, **1,541 are paired and 176 still print Chinese only**. All three of the previously retained forms now agree with the confirmed 2023 values: **02-10** 呼訝 `haeH`; **10-10** 烏侯切 `・uw`; **18-01** 烏何切 `・a`. With the same display forms used in the audit, the exact-work whole-cut check with independent roles gave 1,053 agreements and no automatic disagreements; the strict held-out check still produces disagreements and is not sufficient for assigning a reading.
+
+| Entry or passage | Editorial disposition |
+|---|---|
+| 01-01 古, 㼋 | P.5531 如与反 is `ñiəX`: *Guǎngyùn* gives 如與切 for 𡫽 in the 如 small rhyme and also heads 𡫽 in the 人渚切 group. Suzuki’s 汝 collation distinguishes P.5531 from S.2071 知與反. Gallica did not serve the manuscript image; the latter remains unpaired and no new lexical reading is inferred. |
+| 30-16 肺 | `phiəyH` (方〈芳〉廢切), with transmitted 方 and editorial 芳 supported by *Jíyùn* 芳廢切 and the 滂 small-rhyme category. The independently cited *Shījīng* cuts remain with the foliage sense. The exact author-approved spelling is retained rather than substituting the converter’s rounding. |
+| 34-23 葰 | 蘇瓦切 remains as transmitted, without a separate reading; it probably points to 沙瓦切 with 蘇 carried over from the host entry. *Lóngkān shǒujiàn* bare 蘇果 and 沙瓦 and *Jíyùn* 損果切 and 數瓦切 have `swaX` and `ṣwaeX` respectively for the county name. |
+| 38-13 審 and 38-24 諗 | `śimX` (式任〈荏〉切) retains 任 as transmitted and 荏 as the emendation discussed by Zhou Zumo. *Jíyùn* 式荏切 and earlier *Qièyùn* 式稔反 support the rising reading. 諗 如甚切 remains `ñimX`. |
+
+Six lexical displays remain open: **07-14 緹 `thegX`** (malformed historical pair); **09-17 郢 `yengX`** and **15-08 䑣 `yuwng`** (the exact initial-y category or inherited comparison needs resolution); **24-18 𢞩 `hiənH`** (the *Yùpiān* variant index gives no exact cut); **28-05 瑋 `hwiɨyX`** (Mand2MC’s Baxter field is malformed); and **31-22 怴 `hiwit`** (許聿 identifies 曉, but the inherited medial, Mand2MC’s rank-IV form, and the catalogue’s `xwit` disagree). The detailed occurrence evidence and dispositions remain in the private working store.
+
+## Pass 2 romanization checkpoint (archival)
 
 The [Pass 2 review proof](https://github.com/nh36/My_Chinese_dictionary/releases/download/pass-2-fanqie-review/book.pdf) carries forward the accepted Pass 1 corrections. It is not the canonical edition. Pass 2 is awaiting authorial review; Pass 3 has not begun.
 

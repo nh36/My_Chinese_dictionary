@@ -9,6 +9,7 @@ import re
 
 from editorial_fanqie import ANNOTATED_FANQIE, spellers, split_hill
 from editorial_graphics import check_added_root, graphic_transliteration
+from editorial_mc_display import cut_form, display_mc
 
 
 VERSION = 1
@@ -197,6 +198,7 @@ def validate_inventory(model: dict, registry: dict) -> None:
             raise ValueError(f"Unattached or empty lexical sense: {sid}")
     with_sense = {item["reading"] for item in senses.values()}
     for rid, item in readings.items():
+        display_mc(item)
         if item["occurrence"] not in occurrences or not item["transcription"].strip():
             raise ValueError(f"Unattached or empty reading: {rid}")
         if item["gloss_status"] not in GLOSS_STATUSES or item["status"] not in READING_STATUSES:
@@ -241,6 +243,14 @@ def validate_inventory(model: dict, registry: dict) -> None:
             if "pass2" in clause and (clause["kind"] != "reviewed_unpaired_fanqie"
                                      or not valid_fanqie_derivation(clause, readings, attestations, registry)):
                 raise ValueError(f"Invalid independent fanqie derivation: {nid}")
+            if "editorial_cut" in clause:
+                decision = clause["editorial_cut"]
+                if (clause["kind"] != "reviewed_unpaired_fanqie" or "pass2" in clause
+                        or decision["work"] not in registry["works"]
+                        or (decision.get("witness") and registry["witnesses"].get(
+                            decision["witness"], {}).get("work") != decision["work"])):
+                    raise ValueError(f"Invalid editorial cut scope: {nid}")
+            cut_form(clause)
             if clause["kind"] in FANQIE_CLAUSES:
                 if not clause["support"] or not clause["original"].endswith(clause["fanqie"]):
                     qualifier = "exact" if clause["kind"] == "reviewed_fanqie" else "matching inherited"

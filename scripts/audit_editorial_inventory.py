@@ -11,6 +11,7 @@ import json
 from pathlib import Path
 import re
 
+from editorial_mc_display import cut_form, display_mc
 from editorial_model import has_inherited_cut_source, validate_inventory
 from editorial_store import load_inventory
 from export_editorial_publication import load_publication, publication_payload
@@ -138,7 +139,7 @@ def fanqie_review(model: dict) -> dict:
         occurrence = model["occurrences"][reading["occurrence"]]
         sid = occurrence["series"]
         candidate = {"attestation": aid, "reading": attestation["reading"],
-                     "transcription": reading["transcription"], "work": attestation["work"]}
+                     "transcription": display_mc(reading), "work": attestation["work"]}
         if attestation["verification"] == "verified" and attestation["graph_relation"] == "exact":
             local[sid, cut].append(candidate)
         elif has_inherited_cut_source(attestation) and len(occurrence["graph_tokens"]) == 1:
@@ -162,8 +163,9 @@ def fanqie_review(model: dict) -> dict:
                 approved = reviewed.get(start + match.start())
                 candidates = sorted(local[sid, cut], key=lambda item: item["attestation"])
                 forms = {item["transcription"] for item in candidates}
-                derived = approved.get("pass2") if approved else None
-                disposition = ("reviewed_independent_derivation" if derived else
+                derived = approved and ("pass2" in approved or "editorial_cut" in approved)
+                disposition = ("reviewed_editorial_interpretation" if approved and "editorial_cut" in approved else
+                               "reviewed_independent_derivation" if derived else
                                reviewed_dispositions[approved["kind"]] if approved else
                                "already_paired" if interpretation else
                                "conflicting_local_interpretations" if len(forms) > 1 else
@@ -179,8 +181,7 @@ def fanqie_review(model: dict) -> dict:
                 rows.append({"note": nid, "series": sid, "line_in_note": line,
                              "column": match.start() + 1, "transmitted": cut,
                              "explicit_interpretation": interpretation,
-                             "reviewed_interpretation": (derived["transcription"] if derived else
-                                                         approved.get("transcription") if approved else None),
+                             "reviewed_interpretation": cut_form(approved) if approved else None,
                              "unpaired_reason": approved.get("reason") if approved and not derived else None,
                              "local_candidates": candidates, "inherited_candidates": inherited_candidates,
                              "disposition": disposition})
@@ -249,11 +250,12 @@ def suffixless_fanqie_screen(model: dict) -> dict:
                                  "uncued_context_hint": hint,
                                  "local_candidates": sorted(candidates),
                                  "disposition": ("reviewed_not_fanqie" if non_cut else
+                                                 "reviewed_editorial_interpretation" if approval and "editorial_cut" in approval else
                                                  "reviewed_independent_derivation" if approval and "pass2" in approval else
                                                  "reviewed_inherited_interpretation" if approval and
                                                  "evidence_fanqie" in approval else
                                                  "reviewed_unpaired" if approval else "candidate"),
-                                 "unpaired_reason": approval.get("reason") if approval and "pass2" not in approval else None})
+                                 "unpaired_reason": approval.get("reason") if approval and not cut_form(approval) else None})
             start += len(text)
     rows.sort(key=lambda row: (row["series"], row["note"], row["line_in_note"], row["column"]))
     return {"screened_mentions": len(rows), "distinct_spellings": len({row["spelling"] for row in rows}),

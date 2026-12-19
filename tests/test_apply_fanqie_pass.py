@@ -6,8 +6,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from apply_fanqie_pass import CutNetwork
 from editorial_fanqie import spellers
+from editorial_mc_display import display_mc
 from editorial_model import valid_fanqie_derivation
 from render_editorial_book import reviewed_prose
+from standardize_editorial_mc import inherited_h_category, standardize_readings
 
 
 class FanqiePassTests(unittest.TestCase):
@@ -58,3 +60,35 @@ class FanqiePassTests(unittest.TestCase):
         self.assertEqual(reviewed_prose(note), rf"\dictfanqie{{tsik}}{{{cut}}}")
         clause["pass2"]["attestation"]["work"] = "jiyun"
         self.assertFalse(valid())
+
+    def test_inherited_h_requires_the_cut_category_not_the_graph_alone(self):
+        readings = {"open": {"occurrence": "g", "transcription": "ha"},
+                    "voiced": {"occurrence": "g", "transcription": "ha"},
+                    "voiceless": {"occurrence": "g", "transcription": "ha"}}
+        model = {"readings": readings, "occurrences": {"g": {"series": "00-01", "graph_tokens": ["呵"]}},
+                 "attestations": {
+                     "a": {"reading": "voiced", "work": "guangyun", "transmitted_fanqie": "胡歌切"},
+                     "b": {"reading": "voiceless", "work": "guangyun", "transmitted_fanqie": "呼歌切"},
+                 }}
+        from collections import defaultdict
+        cuts = defaultdict(list, {("guangyun", "胡歌"): [{"category": "匣"}],
+                                  ("guangyun", "呼歌"): [{"category": "曉"}]})
+        shengfu = cuts, defaultdict(list)
+        held = standardize_readings(model, {}, shengfu, {})
+        self.assertEqual(set(held), {"open"})
+        self.assertEqual(display_mc(readings["voiced"]), "ḫa")
+        self.assertEqual(display_mc(readings["voiceless"]), "ha")
+        self.assertEqual(readings["voiced"]["transcription"], "ha")
+        self.assertFalse(inherited_h_category([("a", {**model["attestations"]["a"], "work": "jiyun"})], shengfu))
+
+    def test_authorial_cut_keeps_written_spellers_and_rejects_stale_anchor(self):
+        cut = "方〈芳〉廢切"
+        clause = {"start": 0, "end": len(cut), "original": cut, "fanqie": cut,
+                  "kind": "reviewed_unpaired_fanqie",
+                  "editorial_cut": {"transmitted": cut, "form": "phiəyH", "analysis_cut": "芳廢切",
+                                    "spelling_source": "Guangyun", "phonological_basis": "Jiyun"}}
+        note = {"text": cut, "clauses": [clause]}
+        self.assertEqual(reviewed_prose(note), rf"\dictfanqie{{phiəyH}}{{{cut}}}")
+        clause["editorial_cut"]["transmitted"] = "芳廢切"
+        with self.assertRaisesRegex(ValueError, "stale"):
+            reviewed_prose(note)
