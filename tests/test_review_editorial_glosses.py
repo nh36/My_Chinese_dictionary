@@ -68,6 +68,26 @@ class ReviewEditorialGlossesTest(unittest.TestCase):
         item, = gloss_queue(self.model)["items"]
         self.assertEqual((item["triage"], item["expression"]), ("incomplete", "𥁔盤"))
 
+    def test_unglossed_head_placeholders_remain_incomplete(self):
+        self.model["layout"][0]["sense"] = "placeholder"
+        self.model["readings"]["r"]["gloss_status"] = "present"
+        for text in ("no gloss in the Shuōwén; used as a component",
+                     "a head with no separate gloss; the entry cites another cut",
+                     "an alternate pronunciation of 裛; no separate gloss is given",
+                     "a separately headed departing reading without a gloss"):
+            with self.subTest(text=text):
+                self.model["senses"]["placeholder"] = {"english": text}
+                item, = gloss_queue(self.model)["items"]
+                self.assertEqual((item["reading"], item["triage"]), ("r", "incomplete"))
+        self.model["senses"]["placeholder"]["english"] = "a cup; no gloss in the Shuōwén"
+        self.assertEqual(gloss_queue(self.model)["items"], [])
+
+    def test_unglossed_overlay_remains_incomplete(self):
+        self.edit["english"] = "a separately headed departing reading without a gloss"
+        apply_decisions(self.model, self.decisions(), self.registry)
+        item, = gloss_queue(self.model)["items"]
+        self.assertEqual((item["reading"], item["triage"]), ("r", "incomplete"))
+
     def test_stale_reviewed_reading_rejects_decision(self):
         self.edit["display"] = "xiəmH"
         with self.assertRaisesRegex(ValueError, "Stale Pass 3 reading/gloss anchor"):

@@ -20,6 +20,12 @@ CITATION_ONLY = re.compile(
     r"(?:in (?:the (?:expression|phrase|compound) )?|used in |only in |see )("
     + HAN_EXPRESSION + r")[.!]?", re.IGNORECASE
 )
+NO_DEFINITION = re.compile(
+    r"^(?:(?:a (?:separately )?headed (?:\w+ )?reading |a head with )"
+    r"|(?:an? (?:alternate|alternative) (?:reading|pronunciation) of [^;]+;\s*))?"
+    r"(?:no (?:separate )?|without (?:a |an |any )?)(?:gloss|definition)\b",
+    re.IGNORECASE,
+)
 
 
 def visible_readings(model):
@@ -53,9 +59,11 @@ def gloss_queue(model):
             if applied:
                 english = reviewed["english"]
             bare_citation = CITATION_ONLY.fullmatch(english.strip()) if english else None
-            if applied and not bare_citation:
+            placeholder = english and NO_DEFINITION.match(english.strip())
+            if applied and not (bare_citation or placeholder):
                 continue
-            incomplete = bare_citation or reading["gloss_status"] in {"needs_revision", "known_not_incorporated"}
+            incomplete = (bare_citation or placeholder
+                          or reading["gloss_status"] in {"needs_revision", "known_not_incorporated"})
             triage = ("incomplete" if incomplete
                       else "missing" if sense is None and reading["gloss_status"] == "missing" else None)
             if triage:
